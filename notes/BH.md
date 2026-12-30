@@ -1,15 +1,15 @@
 # Bahrain (BH)
 
 ## Current system
-National system without region code. Since 2010: flag field, country name in Arabic and Latin (`البحرين` / `BAHRAIN`) and a purely numerical serial number up to six digits. There is no letter prefix and no reference to city, governorate or licensing authority. According to the ROADPOL guidelines, the first digit of some series indicates the vehicle class, not an area.
+National system with no regional code. Since 2010: a flag panel, the country name in Arabic and Latin script (`البحرين` / `BAHRAIN`) and a purely numeric serial number of up to six digits. There is no letter prefix and no indication of city, governorate or registration office. According to the ROADPOL guide, the first digit of some series denotes the vehicle class, not an area.
 
-Earlier series (embossed, Arabic, later bilingual 1993–2010) also only show the number and country name in the documents retrieved. Olav describes the 1993-2010 series as “No coding”.
+In the evidence retrieved, earlier series (embossed, in Arabic, later bilingual 1993–2010) likewise show only the number and the country name. Olav describes the 1993–2010 series as “No coding”.
 
 ## Dataset
 `[]`.
 
 ## Not recorded
-- Police, diplomats (`C.D.`), royal court, military, export, motorcycle identification `BRN`, Formula 1 special plates, class numbers.
+- Police, diplomats (`C.D.`), Royal Court, military, export, motorcycle identifier `BRN`, Formula 1 special plates, class numbers.
 
 ## Gaps
-- In a VideoEdge table under Bahrain is the sentence for commercial vehicle plates up to 2003 with province or city names. The following rows of the same table describe Iranian plates. The sentence is therefore not adopted as a Bahraini regional code.
+- In a VideoEdge table, the entry under Bahrain contains the sentence about commercial vehicle plates up to 2003 bearing province or city names. The following rows of the same table describe Iranian plates. The sentence has therefore not been adopted as a Bahraini regional code.

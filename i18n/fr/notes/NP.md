@@ -1,17 +1,17 @@
 # Népal (NP)
 
-**Actuellement:** Plaques en relief depuis juillet 2020. Le nom de la province est en haut, suivi de la lettre de classe, de deux lettres de série et jusqu'à quatre chiffres. Les sept noms latins sont actifs.
+**Actuel :** Plaques embouties depuis juillet 2020. Le nom de la province figure en haut, suivi d'une lettre de catégorie, de deux lettres de série et de quatre chiffres au maximum. Les sept noms en caractères latins sont actifs.
 
-## Dévanagari
-Le Wikipedia allemand et les Matriculas donnent les noms des provinces en Devanagari. Cette police est à nouveau autorisée depuis 2023. Matriculas rapporte une injonction en 2026 qui autorise actuellement uniquement l'utilisation du latin. Les noms et abréviations Devanagari बा.प्र. sont donc marqués `is_active: false`.
+## Devanagari
+Wikipédia en allemand et Matriculas donnent les noms des provinces en devanagari. Cette écriture était de nouveau autorisée depuis 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire selon laquelle seule l'écriture latine peut actuellement être utilisée. Les noms en devanagari et l'abréviation बा.प्र. figurent donc avec `is_active: false`.
 
-सुदूरपश्चिम est enregistré dans deux orthographes.
+सुदूरपश्चिम est enregistré sous deux graphies.
 
 ## Historique
-Les 14 zones ont été dissoutes en 2015. Les anciennes plaques commencent par le code de zonage en Devanagari. Les abréviations anglaises ME, KO et les autres sont des translittérations et ne sont pas enregistrées comme un code de plaque distincte.
+Les 14 zones ont été dissoutes en 2015. Les anciennes plaques commencent par le code de zone en devanagari. Les codes anglais ME, KO et les autres sont des translittérations et ne sont pas enregistrés comme codes de plaque distincts.
 
 ## Lacunes
-- La liste complète des numéros du bureau de la circulation sur la plaque provinciale de Devanagari est manquante. Seul l'exemple de ०१ en Bagmati est documenté.
-- Abréviations des six autres provinces selon le modèle बा.प्र. ne sont pas documentés.
-- Les noms de province numérotés tels que प्रदेश १ datant d'avant la dénomination n'ont pas été utilisés comme liste de plaque et ne sont pas inclus.
-- La réémission des plaques provinciales Devanagari en 2026 dépend de la décision de justice rapportée.
+- Il manque une liste complète des numéros des bureaux des transports figurant sur la plaque provinciale en devanagari. Seul l'exemple ०१ pour Bagmati est attesté.
+- Aucune abréviation des six autres provinces sur le modèle de बा.प्र. n'est attestée.
+- Les noms de provinces numérotés comme प्रदेश १, datant de la période précédant l'attribution des noms, ne sont pas attestés sous forme de liste de plaques et ne sont pas inclus.
+- La question de savoir si des plaques provinciales en devanagari sont encore attribuées en 2026 dépend de la décision de justice rapportée.

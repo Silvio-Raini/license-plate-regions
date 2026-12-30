@@ -16,20 +16,20 @@
 
 ## Catalogue de collectionneurs et recoupement
 - https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (catalogue de collectionneurs, texte de plaque)
-- https://www.flickr.com/groups/placas/ (groupe Flickr du catalogue)
-- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (bureaux de la circulation RUNT, uniquement pour `is_active`)
-- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parc automobile RUNT, nouvelles immatriculations 2026 à Mariquita, Tuluá et Tunja)
-- https://simutsas.com/tarifas/ (Tuluá, frais 2026 de première immatriculation)
+- https://www.flickr.com/groups/placas/ (groupe Flickr associé au catalogue)
+- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (bureaux de la circulation du RUNT, uniquement pour `is_active`)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parc de véhicules du RUNT, nouvelles immatriculations en 2026 à Mariquita, Tuluá et Tunja)
+- https://simutsas.com/tarifas/ (Tuluá, tarifs 2026 de la première immatriculation)
 - https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, première immatriculation)
 - https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, bureau de la circulation)
-- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sites ITBOY, sans Aquitania)
-- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture 2003)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sites de l'ITBOY, sans Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture en 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, noms officiels)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi archivé visant à supprimer la légende de lieu)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi classé sans suite visant à abolir la légende de lieu)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Justificatifs par légende
+## Attestations par légende
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/

@@ -1,7 +1,7 @@
 # Islas Feroe (FO)
 
-**Actual:** matrícula propia (AB 123) con banda azul “FO” desde 1996. “FO” es el símbolo de nacionalidad, no un código de región y, por lo tanto, no está registrado.
+**Actual:** desde 1996, placas propias (AB 123) con una banda azul «FO». «FO» es el distintivo de nacionalidad, no un código regional, y por eso no está registrado.
 
-**Histórico:** `FØ` (1949 hasta aproximadamente 1976, escrito “Fø” desde 1950) y `F` (alrededor de 1976–1995). Ambos se aplican a todas las Islas Feroe.
+**Histórico:** `FØ` (de 1949 hasta aproximadamente 1976, escrito «Fø» desde 1950) y `F` (aprox. 1976–1995). Ambos se aplican al conjunto de las islas Feroe.
 
-**Lagunas:** No se encontraron códigos por debajo del nivel total de la isla.
+**Lagunas:** No se han encontrado códigos por debajo del nivel del conjunto de las islas.

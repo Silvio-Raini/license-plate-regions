@@ -1,7 +1,7 @@
 # Sainte-Lucie (LC)
 
-**Actuellement:** Les premières lettres indiquent le type de véhicule (P privé, taxi TX, minibus M, état SLG).
+**Actuel :** Les premières lettres indiquent le type de véhicule (P privé, TX taxi, M minibus, SLG État).
 
-**Historique:** Aucun code de région trouvé.
+**Historique :** Aucun code régional trouvé.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.

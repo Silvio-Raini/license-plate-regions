@@ -1,9 +1,9 @@
 # Ruanda (RW)
 
-**Actual:** Desde 2007 serie nacional `R AA 111 A` sin código de región. Las letras después de `R` son letras en serie.
+**Actual:** Desde 2007, serie nacional `R AA 111 A` sin código regional. Las letras que siguen a `R` son letras de serie.
 
-**Histórico:** Desde 1962 hasta el cambio, una letra identificaba la prefectura. Posición: inicialmente prefijo, en el sufijo de la serie 1995. `K` Umutara solo se incluye en la tabla de códigos de rendszam.guru. Desde el territorio fiduciario, se registra `X` para Ruanda; `L` Urundi está bajo BI.
+**Histórico:** Desde 1962 hasta el cambio de sistema, una letra identificaba la prefectura. Posición: al principio prefijo y, en la serie de 1995, sufijo. `K` Umutara solo figura en la tabla de códigos de rendszam.guru. Del territorio en fideicomiso está registrado `X` para Ruanda; `L` Urundi figura bajo BI.
 
-**No registrado:** `CD`, `IT`, serie gubernamental con `A`, prefijo de motocicleta `W`.
+**No registrado:** `CD`, `IT`, serie gubernamental con `A`, prefijo `W` para motocicletas.
 
-**Lagunas:** La fecha exacta de finalización de las letras de la prefectura es entre 1995 (series con sufijo) y 2007 (series nacionales). Como posible intento se describe una serie intermedia `TA` de alrededor de 2003, sin lista de códigos propia. Sólo una fuente demuestra si `K` fue realmente emitido.
+**Lagunas:** La fecha exacta en que dejaron de usarse las letras de prefectura se sitúa entre 1995 (serie con sufijo) y 2007 (serie nacional). Una serie intermedia `TA` de hacia 2003 se describe como un posible ensayo, sin lista de códigos propia. Sobre si `K` llegó realmente a asignarse, solo hay constancia en una fuente.

@@ -1,16 +1,16 @@
 # Suisse (CH)
 
-**Système :** abréviation du canton (2 lettres) et numéro comptant jusqu'à 6 chiffres ; à l'arrière, s'y ajoutent les armoiries suisses et cantonales. Le numéro appartient au détenteur. Liste officielle : art. 84 VZV (SR 741.51).
+**Système :** Code cantonal (2 lettres) et numéro comptant jusqu'à 6 chiffres ; à l'arrière figurent en outre les armoiries suisses et cantonales. Le numéro appartient au détenteur. Liste officielle : art. 84 VZV (SR 741.51).
 
-**Jeu de données:** 26 entrées, toutes actives.
+**Jeu de données :** 26 entrées, toutes actives.
 
 ## Cas particuliers
 
-- Les voitures de location sont souvent échangées en `AI` et `VD` ; L'abréviation en dit alors peu sur le lieu de résidence.
-- Samnaun (`GR`) porte le bloc numérique 90001–94999. Ce n'est pas votre propre code.
-- Zurich et Berne sont autorisées à émettre des numéros à 7 chiffres si nécessaire ; rien ne change dans l'abréviation.
+- Les voitures de location sont souvent immatriculées dans les cantons `AI` et `VD` ; le code en dit alors peu sur le lieu de résidence.
+- Samnaun (`GR`) dispose du bloc de numéros 90001–94999. Il ne s'agit pas d'un code distinct.
+- Zurich et Berne peuvent attribuer des numéros à 7 chiffres si nécessaire ; le code reste inchangé.
 
-## Lacunes / volontairement non enregistré
+## Lacunes / éléments volontairement non enregistrés
 
-- Non géographiques : `M` (militaire) et autres plaques d'immatriculation fédérales, ajouts `CD`, `CC`, `AT` (diplomates ; celles-ci portent également l'abréviation cantonale).
-- Avant 1933, il existait des plaques cantonales sans lettres abrégées (blocs de numéros nationaux à partir de 1905). Pas de codes historiques.
+- Non géographiques : `M` (armée) et autres plaques fédérales, mentions complémentaires `CD`, `CC`, `AT` (diplomates ; ces plaques portent également le code cantonal).
+- Avant 1933, il existait des plaques cantonales sans code alphabétique (blocs de numéros nationaux à partir de 1905). Aucun code historique.

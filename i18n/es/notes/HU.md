@@ -1,19 +1,19 @@
 # Hungría (HU)
 
-**Actual:** Desde el 1 de julio de 2022 formato AA-123, antes de eso desde 1990 ABC-123. Ambos sin referencia regional. De 1945 a 1990, las letras también indicaron el tipo de vehículo o propietario, no la región. Todas las entradas son por lo tanto históricas.
+**Actual:** Formato AA AA-123 desde el 1.7.2022; antes, a partir de 1990, ABC-123. Ninguno de los dos tiene significado regional. También en 1945–1990 las letras designaban el tipo de vehículo o el titular, y no la región. Por ello, todos los registros son históricos.
 
-** Códigos de la Región Histórica**
-- 1910–1921: letras de distrito para la Gran Hungría; en Budapest, número romano del distrito urbano (I–X).
-- 1922–1933: letra de distrito (Bp, B, D, E, M, O, P, S); los dos primeros dígitos detrás de él formaron bloques de números relacionados con la ubicación (16–67, 80–94, `embedded`).
-- 1933-1945: dos letras, la primera generalmente para el distrito, la segunda para el tipo de vehículo (letras primero en la parte delantera, números primero en la parte posterior). Incluyendo los códigos para las áreas reorganizadas entre 1938 y 1945.
+**Códigos regionales históricos**
+- 1910–1921: letras de distrito para la Gran Hungría; en Budapest, el número romano del distrito urbano (I–X).
+- 1922–1933: letra de distrito (Bp, B, D, E, M, O, P, S); los dos primeros dígitos que la seguían formaban bloques de números vinculados a un lugar (16–67, 80–94, `embedded`).
+- 1933–1945: dos letras, la primera por lo general para el distrito y la segunda para el tipo de vehículo (delante, primero las letras; detrás, primero los dígitos). Incluye los códigos de los territorios reincorporados en 1938–1945.
 
 **Contradicciones en las fuentes**
-- totalcar.hu interpreta los dos dígitos de 1922 como el año de emisión; dos fuentes distintas de los bloques de distrito. Los bloques de distrito fueron tomados a su cargo.
-- 80-94: una fuente asigna el bloque a Budapest, uno a la zona circundante.
-- VK (Újvidék) en lugar de un doble VI; NF (Sepsiszentgyörgy, Bus) en lugar de MP; CY omitido para la zona de Budapest (probablemente CU). AQ y BQ, que sólo siguen la información de la zona, están desaparecidos.
-- El uso posterior de la serie C y J para Budapest es en `notes`, sin una segunda entrada.
+- totalcar.hu interpreta los dos dígitos de 1922 como el año de asignación; otras dos fuentes, como bloques de distrito. Se han adoptado los bloques de distrito.
+- 80–94: una fuente asigna el bloque a Budapest y otra a los alrededores.
+- VK (Újvidék) en lugar de un VI duplicado; NF (Sepsiszentgyörgy, autobús) en lugar de MP; se ha omitido CY para los alrededores de Budapest (probablemente CU). Faltan AQ y BQ, que solo se deducen de indicaciones de rangos.
+- El uso posterior de series C y J para Budapest consta en `notes`, sin un segundo registro.
 
-**Lagunas:**
-- Códigos de letras individuales para vehículos estatales 1933-1945 (relacionados con distrito), los códigos militares, policiales y postales son excluidos como placas de licencia del gobierno.
-- C para Croacia-Eslavonia (1910) y un M incierto (Miskolc) sólo están insuficientemente documentados y están desaparecidos.
-- Múltiples códigos de 1933 dependen de una sola fuente (por ejemplo, AX, VK).
+**Lagunas**
+- Los códigos de una letra de los vehículos estatales de 1933–1945 (vinculados al distrito) y los códigos militares, policiales y postales quedan excluidos por tratarse de placas de organismos públicos.
+- C para Croacia-Eslavonia (1910) y un código M incierto (Miskolc) están insuficientemente documentados y faltan.
+- Varios códigos de 1933 se basan en una sola fuente (p. ej., AX, VK).

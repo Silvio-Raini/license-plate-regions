@@ -1,9 +1,9 @@
 # Rwanda (RW)
 
-**Actuellement:** Depuis 2007, série nationale `R AA 111 A` sans indicatif régional. Les lettres après `R` sont des lettres de série.
+**Actuel :** Depuis 2007, série nationale `R AA 111 A` sans code régional. Les lettres qui suivent `R` sont des lettres de série.
 
-**Historique :** De 1962 jusqu'au changement de système, une lettre identifiait la préfecture. Position : d'abord préfixe, suffixe dans la série de 1995. `K` Umutara ne figure que dans la table des codes de rendszam.guru. Pour le territoire sous tutelle, `X` est enregistré pour le Ruanda ; `L` Urundi figure sous BI.
+**Historique :** De 1962 jusqu'au changement de système, une lettre désignait la préfecture. Position : préfixe au début, suffixe dans la série de 1995. `K` Umutara ne figure que dans le tableau des codes de rendszam.guru. Pour le territoire sous tutelle, `X` est enregistré pour le Ruanda ; `L` Urundi figure sous BI.
 
-**Non enregistré:** `CD`, `IT`, série gouvernementale avec `A`, préfixe moto `W`.
+**Non enregistré :** `CD`, `IT`, série gouvernementale avec `A`, préfixe `W` pour les motos.
 
-**Lacunes:** La date exacte de fin des lettres préfectorales se situe entre 1995 (séries avec suffixe) et 2007 (séries nationales). Une série intermédiaire `TA` vers 2003 est décrite comme une tentative possible, sans sa propre liste de codes. La question de savoir si `K` a réellement été émis n’est prouvée que par une seule source.
+**Lacunes :** La date exacte de fin des lettres de préfecture se situe entre 1995 (série avec suffixe) et 2007 (série nationale). Une série intermédiaire `TA`, vers 2003, est décrite comme un possible essai, sans liste de codes propre. Pour savoir si `K` a réellement été attribué, on ne dispose que de l'attestation d'une seule source.

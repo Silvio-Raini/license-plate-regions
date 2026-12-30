@@ -1,5 +1,5 @@
 # Pitcairn Islands (PN)
 
-**Result:** Empty list. worldlicenseplates: no official license plates; Signs “from Pitcairn” are considered fakes there.
+**Result:** Empty list. worldlicenseplates: no official plates; plates “from Pitcairn” are regarded there as fakes.
 
 **Gaps:** No local registration documented.

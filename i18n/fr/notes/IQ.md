@@ -1,7 +1,7 @@
 # Irak (IQ)
 
 ## Système actuel
-Format `GG X #####` : deux chiffres pour le gouvernorat, une lettre de série latine, jusqu'à cinq chiffres, chiffres occidentaux. Émission dans la région du Kurdistan depuis avril 2022, dans le reste de l'Irak depuis juin 2024. Les plaques du Kurdistan portent en outre `KR` sous `IRQ`.
+Format `GG X #####` : deux chiffres pour le gouvernorat, une lettre latine de série, jusqu'à cinq chiffres, chiffres occidentaux. Attribué dans la région du Kurdistan depuis avril 2022 et dans le reste de l'Irak depuis juin 2024. Les plaques du Kurdistan portent en outre `KR` sous `IRQ`.
 
 ## Jeu de données
 - 19 codes de gouvernorat `11`–`29`, actifs.
@@ -11,8 +11,8 @@ Format `GG X #####` : deux chiffres pour le gouvernorat, une lettre de série la
 ## Non enregistré
 - Plaques gouvernementales, de police, militaires et diplomatiques.
 - Lettres de série.
-- Formes kurdes des noms : le guide ROADPOL les mentionne, les plaques illustrées montrent la forme arabe.
+- Formes kurdes des noms : le guide ROADPOL les mentionne, mais les plaques illustrées portent la forme arabe.
 
 ## Lacunes
-- Le graphique de la direction de la circulation de mai 2022 indique `30` pour Nadjaf et `31` pour Wasit. Des plaques de Nadjaf émises en juin 2024 portent `28`. Pour Wasit, Wikipédia et globallicenseplates indiquent `29` ; aucune photo d'une plaque de Wasit avec `29` ou `31` n'a été consultée. Le jeu de données retient `29`.
-- Aucun nom arabe historique sur plaque n'est attesté pour Halabja.
+- L'infographie de la direction de la circulation de mai 2022 indique `30` pour Nadjaf et `31` pour Wasit. Des plaques de Nadjaf délivrées en juin 2024 portent `28`. Pour Wasit, Wikipédia et globallicenseplates indiquent `29` ; aucune photo d'une plaque de Wasit portant `29` ou `31` n'a été examinée. Le jeu de données indique `29`.
+- Aucun nom arabe historique de Halabja sur les plaques n'est attesté.

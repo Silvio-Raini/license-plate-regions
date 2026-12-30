@@ -1,6 +1,6 @@
 [
-  {"country_code": "AX", "code": "ÅL", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Véhicules automobiles (voitures, motocyclettes, cyclomoteurs, tracteurs) ; également la base de la série ÅLx."},
-  {"country_code": "AX", "code": "ÅS", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "remorque (släpvagn)."},
-  {"country_code": "AX", "code": "ÅP", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Échantillon et plaque d'immatriculation du concessionnaire, police rouge."},
-  {"country_code": "AX", "code": "ÅF", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Plaques d'immatriculation à transfert temporaire, lettrage rouge."}
+  {"country_code": "AX", "code": "ÅL", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Véhicules à moteur (voitures particulières, motos, cyclomoteurs, tracteurs) ; sert aussi de base aux séries ÅLx."},
+  {"country_code": "AX", "code": "ÅS", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Remorques (släpvagn)."},
+  {"country_code": "AX", "code": "ÅP", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Plaques d'essai et plaques de garage (concessionnaire), caractères rouges."},
+  {"country_code": "AX", "code": "ÅF", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Plaques de transit temporaire, caractères rouges."}
 ]

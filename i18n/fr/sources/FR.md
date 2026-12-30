@@ -8,4 +8,4 @@
 - https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020237128
 - https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000020237149
 - https://francoplaque.fr/site_html/f_rec3f.html
-- https://francoplaque.fr/site_html/ressources/F_Extrait_1928-1950_TB.pdf (Tableau de tous les blocs de lettres, « Pour mémoire » n°5, 2008)
+- https://francoplaque.fr/site_html/ressources/F_Extrait_1928-1950_TB.pdf (tableau de tous les blocs de lettres, « Pour mémoire » n° 5, 2008)

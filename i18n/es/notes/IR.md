@@ -1,19 +1,19 @@
 # Irán (IR)
 
-**Actual:** Las placas nacionales tienen números persas. El código de provincia o ciudad de dos dígitos se encuentra en el cuadro de la derecha, con ایران (`suffix`) encima. En las placas privadas, la letra del medio designa el distrito; esta combinación se registra como un código separado (`embedded`). Las motocicletas tienen un código de tres dígitos en la parte superior sin cero (`prefix`).
+**Actual:** Las placas nacionales llevan cifras persas. El código de dos dígitos de la provincia o ciudad figura en el recuadro de la derecha, con ایران encima (`suffix`). En las placas particulares, la letra central designa el condado; esta combinación se registra como un código propio (`embedded`). Las motocicletas llevan en la parte superior un código de tres dígitos sin cero (`prefix`).
 
 **Casos especiales:**
-- `is_active` sigue la Wikipedia persa: los códigos marcados como پایان شماره‌گذاری ya no están activos.
-- 21, 30, 38 y 78 se aplican juntos a la provincia de Teherán excluyendo la ciudad y a Alborz. 32 y 42 son utilizados por varias provincias después de la división de Khorasan.
-- Las zonas francas cuentan con sus propios códigos numéricos en diferente tipo de placa desde 2017. Los mismos dígitos pueden ser códigos nacionales; las entradas están separadas por las notas.
-- 80 y 90 son reserva y no incluidos.
-- Quedan fuera el gobierno, los militares, la policía y los diplomáticos. Sus letras no son códigos circulares.
+- `is_active` sigue a Wikipedia en persa: los códigos con la indicación پایان شماره‌گذاری ya no están activos.
+- 21, 30, 38 y 78 son comunes a la provincia de Teherán, excluida la ciudad, y a Alborz. Tras la división de Jorasán, 32 y 42 son utilizados por varias provincias.
+- Desde 2017, las zonas francas tienen sus propios códigos numéricos en otro tipo de placa. Los mismos dígitos pueden ser códigos nacionales; los registros se distinguen por las observaciones.
+- 80 y 90 están en reserva y no se incluyen.
+- Se omiten el gobierno, el ejército, la policía y los diplomáticos. Sus letras no son códigos de condado.
 
 **Lagunas / incertidumbres:**
-- Código ۷۰: Wikipedia persa y alemana lo asignan a Teherán; la Wikipedia en inglés enumera 70 como no utilizados. Grabado con las letras de la línea de la ciudad persa.
-- Código ۳۹: índice persa y nombre de Wikipedia en alemán Kermanshah, la tabla del distrito persa no nombra 39, la Wikipedia en inglés enumera 39 como no asignados. Faltan las letras circulares del 39.
-- La Wikipedia alemana enumera 80 y 90 bajo Teherán y 38 además bajo Hamadan. Wikipedia en persa e inglés enumera 80 y 90 como reserva y no asignados, respectivamente; 38 está cerca de Teherán y Alborz. Por tanto, 80 y 90 no están incluidos.
-- Las letras circulares provienen de la Wikipedia en inglés. Las tablas de distritos persas se diferencian en letras adicionales individuales y límites de series y no se comparan completamente con la lista inglesa.
-- La lista de motocicletas de la Wikipedia persa es más larga que las secciones de la Wikipedia en inglés. 711, 712 y 872 están ahí para más de una provincia.
-- Las placas históricas con nombres de ciudades delante de las placas nacionales no tienen una lista de códigos completa.
-- No se incluyen nuevas zonas francas sin código numérico documentado.
+- Código ۷۰: Wikipedia en persa y en alemán lo asignan a Teherán; Wikipedia en inglés recoge 70 como no asignado. Se incluye con las letras de la fila de la ciudad en la versión persa.
+- Código ۳۹: el índice persa y Wikipedia en alemán indican Kermanshah, la tabla persa de condados no menciona 39 y Wikipedia en inglés recoge 39 como no asignado. Faltan las letras de condado para 39.
+- Wikipedia en alemán recoge 80 y 90 bajo Teherán y 38 además bajo Hamadán. Wikipedia en persa y en inglés recogen 80 y 90 como reservados y como no asignados, respectivamente; allí 38 figura bajo Teherán y Alborz. Por eso no se incluyen 80 y 90.
+- Las letras de condado proceden de Wikipedia en inglés. Las tablas persas de condados difieren en algunas letras adicionales y límites de series, y no se han cotejado por completo con la lista inglesa.
+- La lista de motocicletas de Wikipedia en persa es más larga que los rangos de Wikipedia en inglés. En esa lista, 711, 712 y 872 figuran bajo más de una provincia.
+- No existe una lista completa de códigos para las placas históricas con nombres de ciudades anteriores a las placas nacionales.
+- No se incluyen las nuevas zonas francas sin código numérico documentado.

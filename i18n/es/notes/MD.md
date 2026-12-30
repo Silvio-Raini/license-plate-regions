@@ -1,15 +1,15 @@
-# Moldavia (MD)
+# República de Moldavia (MD)
 
 ## Sistema actual
-Desde 2015 formato nacional `ABC 123` sin referencia regional (norma actual SM 122:2024). Un identificador para Gagauzia (GE) que se debatió no se ha introducido.
+Desde 2015, formato nacional `ABC 123` sin significado regional (norma actual SM 122:2024). Se ha debatido un identificador para Gagaúzia (GE), pero no se ha introducido.
 
 ## Conjunto de datos
-- abreviatura 1992-2015, todos inactivos. `parent_region` es la República de Moldavia (los Rayones son el primer nivel).
-- Transnistria emite sus propias placas, cuya primera letra indica la ciudad o el raión. Estas ocho abreviaturas están activas y no se reconocen internacionalmente. H solo se aplica a ciclomotores en Tiráspol (ro.wikipedia no menciona H).
-- DB y TG ocurren dos veces cada uno porque la unidad designada ha cambiado.
+- Códigos de 1992–2015, todos inactivos. `parent_region` es la República de Moldavia (los raiones son el primer nivel).
+- Transnistria asigna sus propias placas, cuya primera letra indica la ciudad o el raión. Estos ocho códigos están activos, pero no tienen reconocimiento internacional. H se aplica solo a los ciclomotores en Tiráspol (ro.wikipedia no menciona H).
+- DB y TG aparecen dos veces cada uno porque la unidad que designan ha cambiado.
 
 ## Contradicciones y lagunas
-- Ceadîr-Lunga: en.wikipedia y ru.ruwiki CG, ro.wikipedia CE. Se adopta CG.
-- Las asignaciones 1999–2002 para DB (Unidad Administrativa Especial) y TG (Ciudad de Bender 2002–2015) se basan principalmente en ru.ruwiki.
-- Las series soviéticas (por ejemplo, МД, МВ) se consideraron de alcance nacional y no están cubiertas.
-- Las abreviaturas rumanas de entreguerras para el territorio moldavo actual (Bț, Chș, Ch, Oh, Sor, Tgh) están en `RO.json`.
+- Ceadîr-Lunga: en.wikipedia y ru.ruwiki dan CG; ro.wikipedia, CE. Se ha adoptado CG.
+- Las asignaciones de 1999–2002 para DB (unidad administrativa especial) y TG (ciudad de Bender 2002–2015) se basan principalmente en ru.ruwiki.
+- Las series soviéticas (p. ej., МД, МВ) se aplicaban en toda la república y no están registradas.
+- Los códigos rumanos de entreguerras para el territorio hoy moldavo (Bț, Chș, Ch, Oh, Sor, Tgh) figuran en `RO.json`.

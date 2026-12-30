@@ -1,16 +1,16 @@
 # Angola (AO)
 
-**Current:** Since Decree Presidential 202/16, three letters have stood at the beginning for the province. Lobito has its own code LTO. The 19 codes of Article 27 are active. Wikipedia confirms the same list. The decree writes BLA and MCO; Deviating information BGA and MOC are not included.
+**Current:** Since Decreto Presidencial 202/16, three letters at the start have stood for the province. Lobito has its own code, LTO. The 19 codes in Article 27 are active. Wikipedia confirms the same list. The decree gives BLA and MCO; the differing forms BGA and MOC have not been adopted.
 
-**Still valid in traffic, but no longer for new registrations:** The black plates from the 1996 and 2004 series. A communication from the traffic authority dated January 23, 2026 says that older plates will not be punished for this reason alone. `is_active` follows the allocation for new registrations and is therefore false.
+**Still valid on the road, but no longer used for new registrations:** The black plates of the 1996 and 2004 series. A notice from the traffic authority dated 23 January 2026 states that older plates would not be penalized for that reason alone. `is_active` reflects allocation for new registrations and is therefore false.
 
 **Historical:**
-- 1996–2024: two initials. The complete list comes from rendszam.guru. LD, LB, BG, KE, CB and NB have been independently sighted.
-- 1955 to around 1996: Format `Axx-00-00`. The Portuguese Wikipedia and Viegas read the two letters after A as a zone. rendszam.guru reads A and the second letter as registration office; The source excludes K, Q and W as the second letter. BB lies with Benguela in both readings.
-- Before 1955: First letter, recorded is L for Luanda.
+- 1996–2024: two initial letters. The complete list comes from rendszam.guru. Independent sightings exist mainly for LD, LB, BG, KE, CB and NB.
+- 1955 to about 1996: format `Axx-00-00`. Portuguese Wikipedia and Viegas interpret the two letters after A as a zone. rendszam.guru interprets A and the second letter as the registration office; the source excludes K, Q and W as the second letter. In both interpretations, BB falls under Benguela.
+- Before 1955: initial letter; L for Luanda is documented.
 
-**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes are municipalities; the decree only cites the example of VNA. A complete list of municipalities was not found and therefore not included as a sample.
+**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipalities was found, so no sample of them was included.
 
 ## Gaps
 
-Lei 14/24 created Icolo e Bengo, Moxico Leste and Cuando and made the rest of Cuando Cubango the province of Cubango. New plate codes for this were not found. Only rendszam.guru mentions the codes H, M, N and S of the series from 1910 and describes the information itself as partly dubious; they are not included. Whether the letters after A were continuously zones or predominantly series from 1955 to 1996 remains controversial between sources. Europlate cites a letter from 1960 saying that there were no region codes. Sightings like ATE or AVM do not fit the narrow zone lists.
+Lei 14/24 created Icolo e Bengo, Moxico Leste and Cuando and turned the remainder of Cuando Cubango into Cubango Province. No new plate codes were found for them. Only rendszam.guru gives the codes H, M, N and S of the series from 1910 onwards, and the source itself describes this information as partly doubtful; they are not included. Whether the letters after A consistently denoted zones or predominantly series from 1955 to 1996 remains disputed among the sources. Europlate quotes a letter from 1960 stating that there were no regional codes. Sightings such as ATE or AVM do not fit the narrow zone lists.

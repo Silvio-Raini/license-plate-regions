@@ -1,6 +1,6 @@
-# Sources CZ (consulté le 30.12.2026)
+# Sources CZ (consultées le 30.12.2026)
 
-- Règlement 343/2014 Coll., §26 et §28 (texte officiel) : https://www.zakonyprolidi.cz/cs/2014-343
+- Règlement 343/2014 Sb., §26 et §28 (texte officiel) : https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Československu
 - https://cs.wikipedia.org/wiki/Okresy_v_Česku

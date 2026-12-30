@@ -1,13 +1,13 @@
 # Saint-Pierre-et-Miquelon (PM)
 
-3 entrées : 1 active (`SPM` comme préfixe), 2 historiques (`SPM` comme suffixe, `975`).
+3 entrées : 1 active (`SPM` en préfixe), 2 historiques (`SPM` en suffixe, `975`).
 
-**Actuellement:** Système propre, pas le SIV français. Depuis le 7 décembre 2000 : `SPM` + 1-3 chiffres + lettre de série. Il n'existe pas de codes distincts pour les communes de Saint-Pierre et Miquelon-Langlade.
+**Actuel :** Système propre, distinct du SIV français. Depuis le 7 décembre 2000 : `SPM` + 1–3 chiffres + lettre de série. Il n'existe pas de codes distincts pour les communes de Saint-Pierre et de Miquelon-Langlade.
 
-**Historique:** Jusqu'en 1952, uniquement les numéros de série sans indicatifs régionaux. Du 2 janvier 1952 à 2000, le numéro était `SPM`.
+**Historique :** Jusqu'en 1952, uniquement des numéros d'ordre sans code territorial. Du 2 janvier 1952 à 2000, `SPM` figurait après le numéro.
 
-**975 :** Le code INSEE n'apparaît pas dans la série normale. Il est documenté dans la série administrative 1992-2008 et dans une série de garages. Le Wikipédia allemand écrit qu'un champ droit avec `975` peut être inséré. La Wikipédia anglaise montre une plaque nord-américain avec `975`. Une attribution cohérente de `975` pour les nouveaux enregistrements n'est donc pas prouvée ; l'entrée est donc définie sur `is_active: false`.
+**975 :** Le code INSEE n'apparaît pas dans la série normale. Il est attesté dans la série administrative 1992–2008 et dans une série garage. Wikipédia en allemand écrit qu'un champ à droite portant `975` peut être ajouté. Wikipédia en anglais montre une plaque nord-américaine portant `975`. Cela n'atteste donc pas une attribution systématique de `975` lors des nouvelles immatriculations ; l'entrée porte par conséquent la valeur `is_active: false`.
 
-**Non enregistré:** `D` dans l'ancienne série administrative `D 1 SPM` (lettre fonctionnelle), `W` pour les garages, séries diplomatiques et d'autorité.
+**Non enregistré :** `D` dans l'ancienne série administrative `D 1 SPM` (lettre de fonction), `W` pour les garages, séries diplomatiques et séries des autorités.
 
-**Lacunes:** Il n'a pas été possible de préciser officiellement si les nouvelles plaques ont aujourd'hui régulièrement un champ droit avec `975`. La série `SPM … W` pour garages est uniquement formulée comme « serait réservée » dans Wikipédia français.
+**Lacunes :** Aucune source officielle n'a permis d'établir si les nouvelles plaques portent aujourd'hui régulièrement un champ à droite avec `975`. Au sujet de la série `SPM … W` pour les garages, Wikipédia en français indique seulement qu'elle « serait réservée ».

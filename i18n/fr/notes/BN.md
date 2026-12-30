@@ -1,11 +1,11 @@
-# Brunéi Darussalam (BN)
+# Brunei (BN)
 
 ## Système actuel
-Une à trois lettres et jusqu'à quatre chiffres (depuis 2009 série à trois chiffres de `BAA`). Depuis 2006, la première lettre n'a plus de référence régionale.
+Une à trois lettres et jusqu'à quatre chiffres (depuis 2009, séries à trois lettres à partir de `BAA`). Depuis 2006, la première lettre n'a plus de signification régionale.
 
 ## Jeu de données
-Seules les deux lettres de bureau historiques utilisées `B` et `K`, toutes deux `is_active: false` (terminées par un identifiant régional, les lettres elles-mêmes continuent d'être attribuées).
+Uniquement les deux lettres historiques attestées des bureaux, `B` et `K`, toutes deux avec `is_active: false` (abandonnées comme identifiants régionaux ; les lettres elles-mêmes sont toujours attribuées).
 
 ## Lacunes et contradictions
-- Les sources secondaires individuelles nomment `T` pour Tutong et `U` ou série B pour Temburong. La liste officielle des identifiants (Règlement sur la circulation routière (marques d'identification), Cap. 68 Rg 14) ne contient que les séries B et K et n'est donc pas enregistrée.
-- `BG`, `BZ` (gouvernement), `BX` (occasion) et `CC`/`DC` sont non géographiques.
+- Quelques sources secondaires indiquent `T` pour Tutong et `U` ou des séries B pour Temburong. La liste officielle des identifiants (Road Traffic (Identification Marks) Regulations, Cap. 68 Rg 14) ne contient que des séries B et K ; ils ne sont donc pas enregistrés.
+- `BG`, `BZ` (gouvernement), `BX` (événement) et `CC`/`DC` ne sont pas géographiques.

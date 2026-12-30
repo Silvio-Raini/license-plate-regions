@@ -1,7 +1,7 @@
 # Îles Mariannes du Nord (MP)
 
-**Actuellement:** Format ABC 123, slogan HAFA ADAI, ci-dessous C.N.M.I.-U.S.A. La propre page de Wikipédia montre des séries continues de lettres AAA et non insulaires.
+**Actuel :** Format ABC 123, slogan HAFA ADAI, C.N.M.I.-U.S.A. en bas. La page Wikipédia propre au territoire présente des séries consécutives à partir de AAA et aucune lettre d'île.
 
-**Contradiction :** La page de présentation des territoires américains écrit que la série est « codée par division administrative », mais ne donne aucune affectation. La page unique et les plaques d'immatriculation mondiales ne décrivent pas les codes des îles. Donc pas de codes inventés pour Saipan, Tinian ou Rota.
+**Contradiction :** La page de synthèse sur les territoires américains affirme que la série est « coded by administrative division », mais ne donne aucune correspondance. La page spécifique et worldlicenseplates ne décrivent aucun code d'île. D'où l'absence de codes inventés pour Saipan, Tinian ou Rota.
 
-**Lacunes:** Si les lettres distinguent les îles, l'affectation manque dans les sources récupérées.
+**Lacunes :** Si les lettres distinguent malgré tout les îles, la correspondance fait défaut dans les sources consultées.

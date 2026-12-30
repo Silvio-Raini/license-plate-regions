@@ -1,7 +1,7 @@
 # St. Lucia (LC)
 
-**Current:** The first letters indicate the type of vehicle (P private, TX taxi, M minibus, SLG state).
+**Current:** The first letters indicate the vehicle type (P private, TX taxi, M minibus, SLG government).
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.

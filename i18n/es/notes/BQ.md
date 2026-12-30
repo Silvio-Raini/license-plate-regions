@@ -1,7 +1,7 @@
 # Caribe neerlandés (BQ)
 
-**Actual:** Los turismos comienzan con la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla también está en la placa.
+**Actual:** Las placas de los turismos empiezan por la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla figura además en la placa.
 
-**Casos especiales:** AB, BF, D, H, MF, TX, V, Z y en Saba R o D indican el tipo de vehículo y no se registran.
+**Casos especiales:** AB, BF, D, H, MF, TX, V, Z y, en Saba, R o D indican el tipo de vehículo y no están registrados.
 
-**Lagunas:** No hay códigos de isla debajo de las tres islas.
+**Lagunas:** No hay códigos de isla en un nivel inferior al de las tres islas.

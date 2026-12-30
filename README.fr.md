@@ -1,18 +1,18 @@
 # Régions des plaques d'immatriculation
 
-Codes régionaux sur les plaques d'immatriculation, listés par pays, par continent et pour le monde entier.
+Codes régionaux figurant sur les plaques d'immatriculation, répertoriés par pays, par continent et à l'échelle mondiale.
 
 Langue principale : **anglais**. Traductions : [English](README.md), [Deutsch](README.de.md), [Español](README.es.md).
 
-Les codes des plaques restent inchangés dans chaque langue. `region_name` et `parent_region` conservent la graphie des données sources. Les notes, sources et textes explicatifs sont traduits.
+Les codes d'immatriculation eux-mêmes restent inchangés dans toutes les langues. `region_name` et `parent_region` conservent la graphie des données sources. Les notes, les sources et les textes explicatifs sont traduits.
 
 ## Contenu
 
-Ce dépôt contient 250 lots de pays et territoires, soit 122 282 enregistrements au total. Chaque lot comprend un tableau JSON valide avec les huit champs, ainsi que les notes et les sources.
+Ce dépôt contient 250 ensembles consacrés à des pays et territoires, soit 122.282 entrées au total. Chaque ensemble se compose d'un tableau JSON valide comportant les huit champs de données, ainsi que de notes et de sources.
 
 L'Antarctique est inclus avec `AQ`, `TF`, `GS`, `BV` et `HM`.
 
-Chaque enregistrement conserve ces champs :
+Chaque entrée conserve les champs suivants :
 
 - `country_code`
 - `code`
@@ -23,19 +23,21 @@ Chaque enregistrement conserve ces champs :
 - `is_active`
 - `notes`
 
-## Organisation
+## Structure
 
-- [`data/countries/`](data/countries/) — fichiers JSON anglais par territoire
-- [`data/continents/`](data/continents/) — JSON combiné par continent
+- [`data/countries/`](data/countries/) — fichiers JSON en anglais pour chaque territoire
+- [`data/continents/`](data/continents/) — JSON regroupé par continent
 - [`data/world.json`](data/world.json) — JSON mondial
-- [`i18n/fr/`](i18n/fr/) — traduction française des notes de données, listes, notes et sources
-- [`coverage.json`](coverage.json) — codes inclus et nombre d'enregistrements par territoire
-
-Les listes françaises se trouvent dans [`i18n/fr/lists/`](i18n/fr/lists/).
+- [`lists/countries/`](lists/countries/) — listes par pays en anglais, avec notes et sources
+- [`lists/continents/`](lists/continents/) — listes par continent en anglais, avec notes et sources
+- [`lists/world.md`](lists/world.md) — liste mondiale en anglais, avec notes et sources
+- [`notes/`](notes/) et [`sources/`](sources/) — notes et sources en anglais
+- [`i18n/fr/`](i18n/fr/) — traduction française des notes des entrées, des listes, des notes par pays et des sources
+- [`coverage.json`](coverage.json) — codes inclus et nombre d'entrées par territoire
 
 ## Listes
 
-Chaque liste par pays, continent et mondiale contient le tableau des codes, des informations complémentaires lorsqu'elles existent, et les sources.
+Chaque liste par pays, par continent ou mondiale contient le tableau des codes, des informations complémentaires lorsqu'elles existent, ainsi que les sources.
 
 ## Couverture
 

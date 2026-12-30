@@ -1,9 +1,9 @@
 # Solomon Islands (SB)
 
-**Current:** State series MA-0000 since 2014, then MB-0000. No region code. Wikipedia’s slogan is “The Hapi Islands”.
+**Current:** Since 2014, government series MA-0000, followed by MB-0000. No regional code. Wikipedia gives the slogan as “The Hapi Islands”.
 
-**Historical:** BSI for the British Solomon Islands Protectorate.
+**Historical:** BSI for the British Solomon Islands protectorate.
 
-**Not recorded:** SIG, diplomatic and auxiliary prefixes. On Russell Island, the private company Levers Property Ltd. your own plates with CP, T, L, MAN or ST. This is not a state administrative division.
+**Not recorded:** SIG, diplomatic and aid prefixes. On Russell Island, the private company Levers Property Ltd. issued its own plates with CP, T, L, MAN or ST. This is not a government administrative division.
 
-**Gaps:** The end date of the BSI license plates is not mentioned in the source accessed. Between independence in 1978 and 2014, secondary sources describe numerical and single-letter series without region.
+**Gaps:** The end date of the BSI plates is not given in the source retrieved. Between independence in 1978 and 2014, secondary sources describe numeric and one-letter series without a region.

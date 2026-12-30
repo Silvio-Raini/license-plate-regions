@@ -1,7 +1,7 @@
-# St. Barthélemy (BL)
+# Saint Barthélemy (BL)
 
-**Current:** Since March 3, 2008, own series of numbers and letters, without department number. Since July 1, 2009, coat of arms instead of Euroband. INSEE 977 is not on the plate.
+**Current:** Since 3 March 2008, its own series of digits and letters, without a department number. Since 1 July 2009, a coat of arms instead of the Euro band. INSEE 977 does not appear on the plate.
 
-**Historical:** As part of Guadeloupe 971 as well as the island series SB, ZY and ZYA.
+**Historical:** 971 as part of Guadeloupe, as well as the island series SB, ZY and ZYA.
 
 **Gaps:** No current alphanumeric regional identifier.

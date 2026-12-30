@@ -1,7 +1,7 @@
 # Islas Heard y McDonald (HM)
 
-**Resultado:** `[]`. Sin matrículas ni códigos de región.
+**Resultado:** `[]`. Sin placas ni códigos regionales.
 
-**Antecedentes:** Territorio externo australiano deshabitado y estricta reserva natural sin carreteras. Los vehículos sólo podrán circular hasta allí con permiso.
+**Contexto:** Territorio externo australiano deshabitado y reserva natural estricta sin carreteras. Allí solo se pueden conducir vehículos con permiso.
 
-**Lagunas:** No se encontró ninguna declaración oficial específica sobre las placas de los vehículos de expedición.
+**Lagunas:** No se encontró ninguna declaración oficial específicamente sobre placas de matrícula en vehículos de expedición.

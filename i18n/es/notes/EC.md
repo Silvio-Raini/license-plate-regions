@@ -1,16 +1,16 @@
 # Ecuador (EC)
 
-**Actual:** Para vehículos con cuatro o más ruedas, la primera de tres letras indica la provincia del primer registro (24 letras, todas activas). La base es el Cuadro 1 de la normativa ANT (Res. 008-DIR-2017-ANT, reforma 2024), cotejado con la versión 2020 y Wikipedia.
+**Actual:** En los vehículos de cuatro o más ruedas, la primera de las tres letras indica la provincia de primera matriculación (24 letras, todas activas). La base es la tabla 1 del reglamento de la ANT (Res. 008-DIR-2017-ANT, reforma de 2024), cotejada con la versión de 2020 y con Wikipedia.
 
-**Histórico:** Se siguen aplicando las mismas letras provinciales. Las nuevas incorporaciones fueron `J` y `Y` a finales de 2007. No se encontraron códigos históricos propios con otros significados.
+**Histórico:** Siguen vigentes las mismas letras provinciales. A finales de 2007 se añadieron `J` e `Y`. No se encontraron códigos históricos propios con otro significado.
 
 **Casos especiales:**
 - La segunda letra indica el tipo de uso, no la región.
-- Según el art. 125, las placas de motocicletas vigentes se expiden a nivel nacional sin letras provinciales. En 2007, las placas de las motocicletas todavía llevaban la letra provincial.
-- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segundo lugar.
-- El escudo de la Comisión de Tránsito del Guayas en escudos del Guayas no es un código separado.
+- Según el art. 125, las placas actuales de motocicleta se asignan a escala nacional sin letra provincial. En 2007, las placas de motocicleta aún llevaban la letra provincial.
+- No registrados: `F` militares, diplomáticos `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segunda posición.
+- El escudo de la Comisión de Tránsito del Guayas en las placas de Guayas no constituye un código propio.
 
 **Lagunas:**
-- Los años de introducción de `K` (1989), `Q` (1998) y `Z` (2007) sólo están disponibles para Matrículas del Mundo y Plate Atlas.
-- Una tabla de registro-civil.ec contradice la tabla oficial y no fue utilizada.
-- Los identificadores regionales anteriores al sistema de letras (Matriculas del Mundo: letras desde 1979) no están documentados.
+- Los años de introducción de `K` (1989), `Q` (1998) y `Z` (2007) solo figuran en Matriculas del Mundo y Plate Atlas.
+- Una tabla de registro-civil.ec contradice la tabla oficial y no se ha utilizado.
+- No hay constancia de placas regionales anteriores al sistema de letras (Matriculas del Mundo: letras desde 1979).

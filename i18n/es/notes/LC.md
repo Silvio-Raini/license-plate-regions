@@ -1,7 +1,7 @@
 # Santa Lucía (LC)
 
-**Actual:** Las primeras letras indican el tipo de vehículo (P privado, taxi TX, minibús M, estatal SLG).
+**Actual:** Las primeras letras indican el tipo de vehículo (P particular, TX taxi, M minibús, SLG Estado).
 
-**Histórico:** No se encontraron códigos de región.
+**Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.

@@ -1,5 +1,5 @@
 # San Marino (SM)
 
-**Actual:** Una letra y hasta cuatro números con el escudo nacional (desde 1993), sin referencia a los Castelli.
+**Actual:** Una letra y hasta cuatro dígitos con el escudo del Estado (desde 1993), sin vínculo con los Castelli.
 
-**Histórico:** Serie nacional con “RSM” desde 1922. No hay códigos de región documentados, por lo tanto `[]`.
+**Histórico:** Series de ámbito nacional con «RSM» desde 1922. No hay códigos regionales documentados, de ahí `[]`.

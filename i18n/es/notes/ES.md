@@ -1,7 +1,7 @@
 # España (ES)
 
-**Actual:** Desde el 18 de septiembre de 2000, 0000 BBB a nivel nacional sin referencia regional. No hay códigos de región actuales.
+**Actual:** Desde el 18.9.2000, 0000 BBB en todo el país, sin vinculación regional. No hay códigos regionales actuales.
 
-**Histórico registrado:** 52 abreviaturas provinciales (1900–2000; números hasta 1971, luego M-0000-AA) y 11 abreviaturas reemplazadas anteriormente.
+**Códigos históricos registrados:** 52 códigos provinciales (1900–2000; números hasta 1971, después M-0000-AA) y 11 códigos sustituidos anteriormente.
 
-**No registrado:** Abreviaturas coloniales, nunca emitidas o sólo previstas (LR, AS, CB), identificadores no geográficos.
+**No registrado:** Códigos coloniales, códigos nunca asignados o solo previstos (LR, AS, CB), placas no geográficas.

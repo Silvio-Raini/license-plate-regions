@@ -1,11 +1,11 @@
 # Brunéi (BN)
 
 ## Sistema actual
-De una a tres letras y hasta cuatro números (desde 2009 series de tres dígitos de `BAA`). Desde 2006, la primera letra ya no tiene ninguna referencia regional.
+De una a tres letras y hasta cuatro dígitos (desde 2009, series de tres letras a partir de `BAA`). Desde 2006, la primera letra ya no tiene significado regional.
 
 ## Conjunto de datos
-Solo se utilizaron dos letras de oficina históricas `B` y `K`, ambas `is_active: false` (terminaron como identificador regional, las letras mismas continúan asignándose).
+Solo las dos letras históricas documentadas de las oficinas, `B` y `K`, ambas con `is_active: false` (suprimidas como identificadores regionales; las letras en sí se siguen asignando).
 
 ## Lagunas y contradicciones
-- Las fuentes secundarias individuales se denominan `T` para Tutong y `U` o serie B para Temburong. La lista oficial de identificadores (Reglamento de circulación por carretera (marcas de identificación), cap. 68 Rg 14) sólo contiene las series B y K y, por tanto, no está registrada.
-- `BG`, `BZ` (gobierno), `BX` (ocasión) y `CC`/`DC` no son geográficos.
+- Algunas fuentes secundarias indican `T` para Tutong y `U` o series B para Temburong. La lista oficial de identificadores (Road Traffic (Identification Marks) Regulations, Cap. 68 Rg 14) solo contiene series B y K, por lo que no se han registrado.
+- `BG`, `BZ` (gobierno), `BX` (evento) y `CC`/`DC` no son geográficos.

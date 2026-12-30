@@ -1,10 +1,10 @@
-# Îles Åland (AX)
+# Åland (AX)
 
-**Actuellement:** Les plaques d'immatriculation normales commencent par Å. `ÅL` pour les véhicules automobiles (depuis 2011 ÅL + cinq chiffres ou ÅLx + quatre chiffres), `ÅS` pour les remorques, `ÅP` pour les plaques d'essai, `ÅF` pour les transferts.
+**Actuel :** Les plaques ordinaires commencent par Å. `ÅL` pour les véhicules à moteur (depuis 2011, ÅL + cinq chiffres ou ÅLx + quatre chiffres), `ÅS` pour les remorques, `ÅP` pour les plaques d'essai, `ÅF` pour les transits.
 
-**Cas particuliers:**
-- Les lettres identifient Åland dans son ensemble (parfois avec le type de véhicule). Il n'y a pas de sous-régions.
-- Le symbole de nationalité « AX » (international depuis le 13 septembre 2025) ne figure pas sur la plaque.
-- Les plaques d'immatriculation personnalisées comportent 2 à 7 caractères librement choisis et ne sont pas enregistrées.
+**Cas particuliers :**
+- Les lettres désignent Åland dans son ensemble (en partie avec le type de véhicule). Il n'existe pas de sous-régions.
+- Le signe distinctif national « AX » (international depuis le 13.9.2025) ne figure pas sur la plaque.
+- Les plaques personnalisées comportent 2–7 caractères librement choisis et ne sont pas enregistrées.
 
-**Lacunes:** Les anciennes séries (ÅL noir sur blanc) sont incluses dans le code `ÅL`.
+**Lacunes :** Les séries plus anciennes (ÅL en noir sur blanc) sont comprises dans le code `ÅL`.

@@ -1,14 +1,14 @@
 # Chad (TD)
 
-**Actual:** Desde 2001, los dos primeros dígitos han sido la región, ahora provincia. La siguiente letra es el tipo de vehículo, no un código de territorio. Códigos 01 a 18 desde 2001, 19 a 22 desde 2008. Wikipedia, globallicenseplates, OpenVan y rendszam.guru.
+**Actual:** Desde 2001, los dos primeros dígitos representan la región, hoy provincia. La letra siguiente indica el tipo de vehículo, no es un código territorial. Códigos 01–18 desde 2001, 19–22 desde 2008. Wikipedia, globallicenseplates, OpenVan y rendszam.guru.
 
 **Histórico:**
-- Hallazgo: 1983–2001: prefijo visible de `T` para Chad y la abreviatura de la prefectura, como `TCB`. OpenVan y kingkong llaman al formulario completo; rendszam.guru enumera sólo el juicio perfecto.
-- 1960: código de sufijo de dos cifras. La lista 01–14 procede solo de rendszam.guru y está numerada de forma distinta al sistema vigente desde 2001.
-- AEF: número inicial `8` y los códigos de letras BT, LT, RT y T.
+- 1983–2001: prefijo visible formado por `T` de Tchad y el código de la prefectura, por ejemplo `TCB`. OpenVan y kingkong indican la forma completa; rendszam.guru solo enumera la parte correspondiente a la prefectura.
+- 1960: código sufijo de dos dígitos. La lista 01–14 procede únicamente de rendszam.guru y tiene una numeración distinta de la del sistema vigente desde 2001.
+- AEF: dígito inicial `8` y los códigos de letras BT, LT, RT y T.
 
-**No registrado:** AP, RT como abreviaturas administrativas de series posteriores, GVT, PN, GT y códigos diplomáticos.
+**No registrado:** AP, RT como códigos administrativos de las series posteriores, GVT, PN, GT y códigos diplomáticos.
 
 ## Lagunas
 
-El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas de licencia globales dicen que un nuevo código no está confirmado. Por lo tanto, 23 no está incluido. La lista de 1960 no tiene una segunda fuente. Se desconoce la subdivisión AEF más fina. rendszam.guru vio una placa con 29 y duda porque este código regional no existe.
+Solo rendszam.guru menciona el código 23 para Ennedi-Est. Wikipedia y globallicenseplates afirman que no se ha confirmado un nuevo código. Por eso el 23 no está incluido. La lista de 1960 no cuenta con una segunda fuente. Se desconoce la subdivisión más detallada de la AEF. rendszam.guru vio una placa con el 29 y la propia fuente tiene dudas, porque ese código regional no existe.

@@ -1,9 +1,9 @@
 # Îles Salomon (SB)
 
-**Actuellement:** Série d'État MA-0000 depuis 2014, puis MB-0000. Pas de code région. Le slogan de Wikipédia est « Les îles Hapi ».
+**Actuel :** Depuis 2014, série d'État MA-0000, suivie de MB-0000. Aucun code régional. Wikipédia cite le slogan « The Hapi Islands ».
 
-**Historique:** BSI pour le Protectorat britannique des Îles Salomon.
+**Historique :** BSI pour le protectorat des British Solomon Islands.
 
-**Non enregistré:** Préfixes SIG, diplomatiques et auxiliaires. À Russell Island, la société privée Levers Property Ltd. plaque avec CP, T, L, MAN ou ST. Il ne s'agit pas d'une division administrative de l'État.
+**Non enregistré :** SIG, préfixes diplomatiques et préfixes d'aide. Sur Russell Island, l'entreprise privée Levers Property Ltd. délivrait ses propres plaques portant CP, T, L, MAN ou ST. Il ne s'agit pas d'une division administrative de l'État.
 
-**Lacunes:** La date de fin des plaques d'immatriculation BSI n'est pas mentionnée dans la source consultée. Entre l'indépendance en 1978 et 2014, des sources secondaires décrivent des séries numériques et à une seule lettre sans région.
+**Lacunes :** La date de fin des plaques BSI n'est pas indiquée dans la source consultée. Entre l'indépendance en 1978 et 2014, des sources secondaires décrivent des séries numériques et des séries à une lettre sans région.

@@ -1,11 +1,11 @@
 # Cabo Verde (CV)
 
-**Actual:** Desde aproximadamente 1993, código de isla de dos letras al principio, formato `AB-12-CD`. Nueve islas habitadas principales. Santa Luzia no tiene código.
+**Actual:** Desde aproximadamente 1993, código insular de dos letras al principio, formato `AB-12-CD`. Nueve islas principales habitadas. Santa Luzia no tiene código.
 
-**Histórico:** Hasta aproximadamente 1993, sistema portugués de ultramar `CVx`, tercera letra `B` para Barlavento y `S` para Sotavento.
+**Histórico:** Hasta aproximadamente 1993, sistema portugués de ultramar `CVx`, con la tercera letra `B` para Barlavento y `S` para Sotavento.
 
-**Grupos de islas** según tabla de Matrículas del Mundo: Barlavento `BV`, `SA`, `SL`, `SN`, `SV`; Sotavento `BR`, `FG`, `MA`, `ST`.
+**Grupos de islas** según la tabla de Matriculas del Mundo: Barlavento `BV`, `SA`, `SL`, `SN`, `SV`; Sotavento `BR`, `FG`, `MA`, `ST`.
 
-**No registrado:** `FA` Militares, `CD` Diplomáticos, `CMP` Municipio de Praia, `PR CV` Presidente, `G` al final de placas gubernamentales.
+**No registrado:** `FA` fuerzas armadas, `CD` diplomáticos, `CMP` municipio de Praia, `PR CV` presidente, `G` al final de las placas gubernamentales.
 
-**Lagunas:** El autor y la información del libro marcan `BR` y `MA` como no seguros. No se obtuvo una lista oficial de islas de la autoridad de transporte.
+**Lagunas:** Author and Book Info marca `BR` y `MA` como inciertos. No se ha consultado ninguna lista oficial de islas de la autoridad de transporte.

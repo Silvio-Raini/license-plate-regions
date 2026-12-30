@@ -1,19 +1,19 @@
 # Afrique du Sud (ZA)
 
-**Actuellement:** Sauf au Cap-Occidental, le code provincial se trouve à la fin : `EC`, `FS`, `GP`, `L`, `MP`, `NC`, `NW`. Le KwaZulu-Natal attribue `ZN` depuis décembre 2023 ; les anciens codes de localisation sont invalides depuis le 1er décembre 2025. `WP` se trouve à l'extrémité de la plaque d'immatriculation souhaitée du Cap-Occidental. Les préfixes de localisation continuent d'être attribués au Cap-Occidental. `CA` et `CAW` sont épuisés et remplacés par `CAA` et `CAG`, respectivement. `CFR` a été remplacé par `CF` le 24 mars 2003. L'intention de remplacer tous les codes d'emplacement par `WC` (annonce provinciale datée du 15 novembre 2019, date limite le 31 janvier 2025) n'a pas été mise en œuvre.
+**Actuel :** Sauf dans le Western Cape, le code provincial figure à la fin : `EC`, `FS`, `GP`, `L`, `MP`, `NC`, `NW`. Le KwaZulu-Natal attribue `ZN` depuis décembre 2023 ; les anciens codes locaux ne sont plus valables depuis le 1er décembre 2025. `WP` figure à la fin des plaques personnalisées du Western Cape. Dans le Western Cape, des préfixes locaux continuent d'être attribués. `CA` et `CAW` sont épuisés et ont été remplacés respectivement par `CAA` et `CAG`. `CFR` a été remplacé par `CF` le 24 mars 2003. L'intention de remplacer tous les codes locaux par `WC` (avis provincial du 15 novembre 2019, échéance au 31 janvier 2025) n'a pas été mise en œuvre.
 
-**Historique:** Avant 1994, préfixes de localisation pour la province du Cap, le Natal, l'État libre d'Orange et le Transvaal, ainsi que les codes de pays d'origine. Le Transvaal est passé à un suffixe provincial `T` vers 1975. Après 1994, les codes de localisation du Cap oriental, du Cap Nord, de l'État libre, du Gauteng, du Mpumalanga, du Limpopo et du Nord-Ouest ont été éliminés. La même chaîne peut apparaître deux fois lors d'un changement de position : préfixe `NC` Camperdown et suffixe `NC` Northern Cape ; Préfixe `NW` Weenen et suffixe `NW` Nord-Ouest ; Suffixe `N` Province du Nord et la première lettre des codes Natal.
+**Historique :** Avant 1994, préfixes locaux de la province du Cap, du Natal, de l'État libre d'Orange et du Transvaal, auxquels s'ajoutaient les codes des homelands. Vers 1975, le Transvaal est passé à un suffixe `T` commun à toute la province. Après 1994, les codes locaux ont été supprimés dans l'Eastern Cape, le Northern Cape, le Free State, le Gauteng, le Mpumalanga, le Limpopo et le North West. Une même suite de caractères peut apparaître deux fois lorsque sa position change : préfixe `NC` pour Camperdown et suffixe `NC` pour le Northern Cape ; préfixe `NW` pour Weenen et suffixe `NW` pour le North West ; suffixe `N` pour la Northern Province et première lettre des codes du Natal.
 
-**Non enregistré:** Gouvernement, police, militaires, diplomates, administration provinciale et caractères spéciaux municipaux (`GG`, `SAP`, `DC`, `B`, `G`, `M`, `PA`, `CCT` comme symbole actuel de la ville du Cap, `KDM`, `NDM`, `NPC`, gouvernement national et police). `CCT` reste le code de lieu historique de Willowmore.
+**Non enregistré :** Gouvernement, police, armée, diplomates, administration provinciale et indicatifs spéciaux municipaux (`GG`, `SAP`, `DC`, `B`, `G`, `M`, `PA`, `CCT` en tant qu'indicatif actuel de la City of Cape Town, `KDM`, `NDM`, `NPC`, gouvernement et police des homelands). `CCT` est conservé comme code local historique de Willowmore.
 
-**Lacunes:**
-- NamWheels cite d'autres abréviations du Transvaal et des bantoustans (homelands) absentes de Wikipédia et d'authorandbookinfo.com : `TMD`, `TJS`, `TBV`, `TEB`, `TBR`, `TPH`, `TMA`, `THA`, `TSA`, `TBN`, `B02`, `B04`, `B06`, `B11`, `B12`, `B13`. Non reprises faute de deuxième source.
-- `VM` pour Mutale ne figure que chez authorandbookinfo.com ; Wikipédia répertorie `VM` comme indicatif gouvernemental du Venda.
-- Le tableau Wikipédia afrikaans de 1949 permute `CDK` et `CDN` par rapport au Wikipédia anglais.
-- Le Wikipedia afrikaans dit `GGD` au lieu de `GCD` pour Ciskei.
-- `TD` est considéré comme Standerton dans Wikipédia anglais et NamWheels, et le district de Pretoria dans Wikipédia afrikaans.
-- L'ancienne série de l'État libre d'Orange n'est documentée que via Wikipédia afrikaans (source Die Afrikanergids 1943). Plusieurs codes ont ensuite changé de sens ; c'est dans le `notes` respectif.
-- `LEB-9` et `LEB-12` sont attestés de manière contradictoire entre le Wikipédia en anglais et authorandbookinfo.com ; les deux codes sont repris avec une remarque.
-- `GN` est considéré comme Hlanganani dans le Wikipédia en anglais, comme Mhala chez authorandbookinfo.com.
-- Plate Atlas répertorie toujours `N`, `CA`, `CAW` et `CFR` sous les codes actuels en novembre 2026. Les entrées suivent les annonces et le Wikipedia anglais pour l'attribution des nouvelles inscriptions.
-- Une liste officielle complète des autorités d'enregistrement du Cap-Occidental n'était pas disponible à l'URL provinciale précédemment liée.
+**Lacunes**
+- NamWheels indique d'autres codes du Transvaal et des homelands qui sont absents de Wikipédia et d'authorandbookinfo.com : `TMD`, `TJS`, `TBV`, `TEB`, `TBR`, `TPH`, `TMA`, `THA`, `TSA`, `TBN`, `B02`, `B04`, `B06`, `B11`, `B12`, `B13`. Non repris faute de seconde source.
+- `VM` pour Mutale ne figure que sur authorandbookinfo.com ; Wikipédia répertorie `VM` comme indicatif gouvernemental du Venda.
+- Le tableau de 1949 de Wikipédia en afrikaans intervertit `CDK` et `CDN` par rapport à Wikipédia en anglais.
+- Wikipédia en afrikaans indique `GGD` au lieu de `GCD` pour le Ciskei.
+- `TD` correspond à Standerton sur Wikipédia en anglais et sur NamWheels, et au district de Pretoria sur Wikipédia en afrikaans.
+- La série antérieure de l'État libre d'Orange n'est attestée que par Wikipédia en afrikaans (source : Die Afrikanergids 1943). Plusieurs codes ont ensuite changé de signification ; cela est précisé dans le champ `notes` correspondant.
+- `LEB-9` et `LEB-12` sont attestés de façon contradictoire entre Wikipédia en anglais et authorandbookinfo.com ; les deux codes sont inclus avec une remarque.
+- `GN` correspond à Hlanganani sur Wikipédia en anglais et à Mhala sur authorandbookinfo.com.
+- En novembre 2026, Plate Atlas répertorie encore `N`, `CA`, `CAW` et `CFR` parmi les codes actuels. Les entrées suivent les avis et Wikipédia en anglais pour ce qui concerne l'attribution lors des nouvelles immatriculations.
+- Aucune liste officielle complète des Registering Authorities du Western Cape n'a pu être consultée à l'URL provinciale vers laquelle pointait auparavant un lien.

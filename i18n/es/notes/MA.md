@@ -1,23 +1,23 @@
 # Marruecos (MA)
 
 ## Sistema actual
-Desde 2000: número de serie, letra de serie árabe, a la derecha el código de la prefectura o provincia. El código sigue siendo `suffix`. La Lista 1-88 sigue el Anexo 9 del Reglamento 2711-10. Los nombres de las regiones en `parent_region` siguen la clasificación desde 2015 y no están en la placa.
+Desde 2000: número de serie, letra de serie árabe y, a la derecha, el código de la prefectura o provincia. El código se mantiene como `suffix`. La lista 1–88 sigue el anexo 9 de la Orden 2711-10. Los nombres de región en `parent_region` siguen la división administrativa vigente desde 2015 y no figuran en la placa.
 
 ## Conjunto de datos
-- códigos de prefectura vigentes y derogados en 2003, excluidos los códigos del Sáhara Occidental.
-- Reemplazado y ya no reasignado: `3`, `12`, `16`, `21`, `27`, `28`.
-- Histórico 1983 al 1 de febrero de 2000: número de ciudad y zona, escrito como en la placa con una línea vertical, por ejemplo `1|5`.
-- Español histórico: `I` y `IF` para Ifni, `ME` para Marruecos español.
+- Códigos de prefectura actuales y los suprimidos en 2003, sin los códigos del Sáhara Occidental.
+- Códigos suprimidos que ya no se asignan: `3`, `12`, `16`, `21`, `27`, `28`.
+- Histórico, de 1983 al 1 de febrero de 2000: número de ciudad y zona, escritos como en la placa con una barra vertical, por ejemplo `1|5`.
+- Histórico, español: `I` e `IF` para Ifni, `ME` para el Marruecos español.
 
-## del Sáhara Occidental
-Los códigos marroquíes `63`, `68`, `69`, `70`, `71` y `89` así como los códigos antiguos `1|8` y `2|8` están en `EH.json`. `88` Tarfaya permanece aquí porque Tarfaya no pertenece al Sáhara Occidental. `64`, `65`, `67` y `87` se encuentran en el sur de Marruecos y tampoco en el Sáhara Occidental, aunque los distintos bandos los coloquen allí.
+## Sáhara Occidental
+Los códigos marroquíes `63`, `68`, `69`, `70`, `71` y `89`, así como los antiguos códigos `1|8` y `2|8`, figuran en `EH.json`. `88` Tarfaya se mantiene aquí porque Tarfaya no se considera parte del Sáhara Occidental. `64`, `65`, `67` y `87` se encuentran en el sur de Marruecos y tampoco están en el Sáhara Occidental, aunque algunos sitios web sobre placas de matrícula los sitúen allí.
 
 ## No registrado
-- letras de serie, `WW`, `W18`, remolques.
-- Estado, policía, militares, diplomáticos, `96`–`99`.
-- `MA` como signo del país.
+- Letras de serie, `WW`, `W18`, remolques.
+- Estado, policía, ejército, diplomáticos, `96`–`99`.
+- `MA` como distintivo nacional.
 
 ## Lagunas
-- La lista de ciudades de 1983-2000 proviene esencialmente de una lista de coleccionista. Se confirma la dirección de lectura y los ejemplos individuales (`1|5` Oujda, `1|7` Tánger, `45|2` Casablanca). Otros números de ciudades aparte de `1` y `11`-`19` y `45` no están completamente documentados. La Wikipedia francesa menciona la zona `9`, falta una lista de ciudades.
-- Los códigos anteriores a 1983, uno o dos dígitos a la derecha, sólo se incluyen en la misma lista de coleccionistas, con signos de interrogación y ubicaciones conflictivas.
-- `8` se describe en una página de coleccionistas como Aïn Chock–Hay Hassani; la lista del reglamento indica Hay Hassani. Se usa la lista del reglamento.
+- La lista de ciudades de 1983–2000 procede en lo esencial de una lista de coleccionista. Están confirmados el sentido de lectura y algunos ejemplos (`1|5` Oujda, `1|7` Tánger, `45|2` Casablanca). Los demás números de ciudad, aparte de `1` y `11`–`19` así como `45`, no están completamente documentados. Wikipedia en francés menciona la zona `9`, pero falta una lista de ciudades correspondiente.
+- Los códigos anteriores a 1983, de uno o dos dígitos a la derecha, solo figuran en la misma lista de coleccionista, con signos de interrogación e indicaciones de lugar contradictorias. No incluidos.
+- En un sitio web de coleccionista, `8` se describe como Aïn Chock–Hay Hassani; la lista de la orden indica Hay Hassani. Se utiliza la lista de la orden.

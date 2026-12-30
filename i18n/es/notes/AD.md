@@ -1,5 +1,5 @@
 # Andorra (AD)
 
-**Actual:** Una letra y cuatro dígitos, a nivel nacional; sin señalización de las parroquias.
+**Actual:** Una letra y cuatro dígitos, en todo el país; sin indicación de las parroquias.
 
-**Histórico:** Serie temprana “AND 1234”. No hay códigos de región documentados, por lo tanto `[]`.
+**Histórico:** Serie de los primeros tiempos «AND 1234». No hay códigos regionales documentados, de ahí `[]`.

@@ -1,9 +1,9 @@
 # Wallis y Futuna (WF)
 
-**Actual:** Dígitos y sufijo WF. No se encontraron códigos separados para Wallis y Futuna.
+**Actual:** Dígitos y sufijo WF. No se han encontrado códigos separados para Wallis y Futuna.
 
-**Histórico:** Hasta 1977, WF estaba al frente del número.
+**Histórico:** Hasta 1977, WF iba delante del número.
 
-**No registrado:** 1 Prefecto de WF, 2 Secretario General de WF, 100 Rey de Valais de WF. Estos son números oficiales.
+**No registrado:** 1 WF prefecto, 2 WF secretario general, 100 WF rey de Wallis. Son números vinculados a un cargo.
 
-**Lagunas:** No se documenta separación de islas.
+**Lagunas:** No está documentada ninguna distinción entre islas.

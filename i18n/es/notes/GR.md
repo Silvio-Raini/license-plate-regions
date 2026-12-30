@@ -1,27 +1,27 @@
 # Grecia (GR)
 
 ## Sistema actual
-Desde 1984 `LLL-NNNN`; las dos primeras letras indican el antiguo Nomos o la dirección de matriculaciones. Los códigos están escritos en homoglifos latinos (Ρ = P, Η = H, Χ = X). `parent_region` es la periferia.
+Desde 1984, `LLL-NNNN`; las dos primeras letras designan el antiguo nomos o la dirección de matriculación. Los códigos están escritos con homoglifos latinos (Ρ = P, Η = H, Χ = X). `parent_region` es la periferia.
 
 ## Activo e inactivo
-- 31 filas están inactivas y greeklicenseplates.blogspot (alrededor de 2014/15) las enumera como agotadas. Todas las demás filas asignadas se consideran activas.
-- Las series que en ese momento todavía eran series futuras están activas con una referencia en `notes`. No se ha comprobado si se emitirán ahora.
-- Desde 2015, es posible que se hayan agotado series adicionales (especialmente Ática y Salónica); No se encontró una descripción general oficial actual.
-- KOH y KOK fueron asignaciones temporales alrededor de 2004/2005.
+- Están inactivas 31 series que greeklicenseplates.blogspot (datos de alrededor de 2014/15) da por agotadas. Todas las demás series asignadas se consideran activas.
+- Las series que entonces aún eran series futuras figuran como activas, con una indicación en `notes`. No se ha comprobado si ya se están asignando.
+- Es posible que desde 2015 se hayan agotado otras series (especialmente en Ática y Salónica); no se ha encontrado ningún listado oficial actualizado.
+- KOH y KOK fueron asignaciones temporales hacia 2004/2005.
 
 ## Monte Athos
-AO con formato `AO 000 00`. Los dos últimos dígitos designan al titular (01-20 monasterios, 21 santa comunidad). No tienen abreviatura propia y no se registran como asientos. Achaia utiliza AO de forma independiente para motocicletas.
+AO con el formato `AO 000 00`. Los dos últimos dígitos designan al titular (01–20 monasterios, 21 Santa Comunidad). No constituyen un código propio y no se han registrado como registros independientes. Independientemente de ello, Achaia utiliza AO para motocicletas.
 
 ## Histórico
-- 1972-1984 `XX-0000` por oficina de registro. Para filas divididas, el rango de números está en `notes`.
-- Letras de distrito de 1956–1972 en la barra superior, a la izquierda en escritura griega (`embedded`).
+- 1972–1984: `XX-0000` por oficina de matriculación. En las series compartidas, el rango de números figura en `notes`.
+- 1956–1972: letras de distrito en la franja superior, conservadas en alfabeto griego (`embedded`).
 
 ## No registrado (no geográfico)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardacostas, diplomáticos, alta mar (EY 1972–84), estado (KY 1972–84), series de camiones especiales.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, diplomáticos, offshore (EY 1972–84), Estado (KY 1972–84), series especiales para camiones.
 
 ## Contradicciones y lagunas
-- ZE, ZI, ZO: Wikipedia Atenas, Blog Salónica; Atenas ha sido tomada.
-- el.wikipedia también incluye MX en Lesbos y HT en Heraklion. Ninguno de los dos se adopta (MX sólo Evros, HT Xanthi).
-- 1956–1972 basado únicamente en el.wikipedia.
-- Falta la lista completa de las iniciales de las ciudades entre 1954 y 1956 y las abreviaturas de las ciudades en los taxis anteriores a 1954.
-- No se registran las asignaciones temporales de bloques de números individuales a otras regiones (muchas, especialmente entre 2003 y 2005).
+- ZE, ZI, ZO: Wikipedia indica Atenas y el blog, Salónica; se ha adoptado Atenas.
+- el.wikipedia incluye también MX en Lesbos y HT en Irakleio. No se ha adoptado ninguna de las dos (MX solo Evros, HT Xanthi).
+- El periodo 1956–1972 se basa únicamente en el.wikipedia.
+- Falta una lista completa de las iniciales de ciudades de 1954–1956 y de los códigos de ciudades en los taxis antes de 1954.
+- No se han registrado las asignaciones temporales de bloques de números concretos a otras regiones (numerosas, sobre todo en 2003–2005).

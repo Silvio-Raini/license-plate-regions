@@ -1,14 +1,14 @@
-# Regiones de matrículas
+# Regiones de las placas de matrícula
 
-Códigos regionales en las matrículas de vehículos, listados por país, continente y a escala mundial.
+Códigos regionales de las placas de matrícula de vehículos, enumerados por país, por continente y a escala mundial.
 
 Idioma principal: **inglés**. Traducciones: [English](README.md), [Deutsch](README.de.md), [Français](README.fr.md).
 
-Los códigos de las matrículas permanecen iguales en todos los idiomas. `region_name` y `parent_region` conservan la grafía de los datos de origen. Las notas, fuentes y textos explicativos están traducidos.
+Los códigos de matrícula en sí no cambian en ningún idioma. `region_name` y `parent_region` conservan la grafía de los datos de origen. Las notas, las fuentes y los textos explicativos están traducidos.
 
 ## Contenido
 
-Este repositorio contiene 250 paquetes de países y territorios con 122.282 registros en total. Cada paquete incluye un arreglo JSON válido con los ocho campos, además de notas y fuentes.
+Este repositorio contiene 250 paquetes de países y territorios con un total de 122.282 registros. Cada paquete consta de un array JSON válido con los ocho campos de datos, además de notas y fuentes.
 
 La Antártida está incluida con `AQ`, `TF`, `GS`, `BV` y `HM`.
 
@@ -25,17 +25,19 @@ Cada registro conserva estos campos:
 
 ## Estructura
 
-- [`data/countries/`](data/countries/) — archivos JSON en inglés por jurisdicción
+- [`data/countries/`](data/countries/) — archivos JSON en inglés por territorio
 - [`data/continents/`](data/continents/) — JSON combinado por continente
 - [`data/world.json`](data/world.json) — JSON mundial
-- [`i18n/es/`](i18n/es/) — traducción al español de las notas de datos, listas, notas y fuentes
-- [`coverage.json`](coverage.json) — códigos incluidos y número de registros por jurisdicción
-
-Las listas en español están en [`i18n/es/lists/`](i18n/es/lists/).
+- [`lists/countries/`](lists/countries/) — listas por país en inglés, con notas y fuentes
+- [`lists/continents/`](lists/continents/) — listas por continente en inglés, con notas y fuentes
+- [`lists/world.md`](lists/world.md) — lista mundial en inglés, con notas y fuentes
+- [`notes/`](notes/) y [`sources/`](sources/) — notas y fuentes en inglés
+- [`i18n/es/`](i18n/es/) — traducción al español de las notas de los registros, las listas, las notas por país y las fuentes
+- [`coverage.json`](coverage.json) — códigos incluidos y número de registros por territorio
 
 ## Listas
 
-Cada lista por país, continente y mundial incluye la tabla de códigos, información adicional cuando existe y las fuentes.
+Cada lista por país, por continente y mundial contiene la tabla de códigos, información adicional cuando la hay y las fuentes.
 
 ## Cobertura
 

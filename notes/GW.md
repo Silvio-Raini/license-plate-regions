@@ -1,9 +1,9 @@
 # Guinea-Bissau (GW)
 
-**Current:** Since 2006 four numbers and two letters, often a date field on the right. Matriculas del Mundo says the first letter denotes the region, but does not specify any assignment. Groups of letters seen appear like a continuous series. Without a code list, there are no current entries.
+**Current:** Since 2006, four digits and two letters, often with a date field on the right. Matriculas del Mundo says the first letter denotes the region but gives no allocation. The letter groups seen look like a consecutive series. Without a code list, no current records.
 
-**Historical:** Author and Book Info: End codes `CA` Bissau, `E` East, `N` North, `S` South. The German Wikipedia confirms a region abbreviation since 1989 without mentioning the codes. The entries are based on the collectors' list and are listed as historical because the current meaning of the letters has not been confirmed.
+**Historical:** Author and Book Info: end codes `CA` Bissau, `E` East, `N` North, `S` South. German Wikipedia confirms a regional code since 1989 without naming the codes. The records are based on the collector's list and are listed as historical because the present meaning of the letters is unconfirmed.
 
-**Colonial:** The letter `G` indicated Portuguese Guinea as a whole, not an internal region. Not recorded.
+**Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current assignment of letters; Period in which `CA`/`E`/`N`/`S` applied; official Portuguese region names on the old plates.
+**Gaps:** current allocation of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.

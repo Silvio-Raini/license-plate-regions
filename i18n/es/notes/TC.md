@@ -1,9 +1,9 @@
 # Islas Turcas y Caicos (TC)
 
-**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propia placa. A la izquierda hay un motivo isleño. Para providenciales, el nombre de isla anunciado también está documentado. El número de serie es numérico.
+**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propia placa. A la izquierda figura un motivo de la isla. Para Providenciales también está documentado el nombre de la isla escrito íntegramente. El número de serie es numérico.
 
-**Histórico:** Prefijo TC en señales más antiguas, territorio, ninguna isla. Alrededor de 2000 pequeños símbolos de esquinas; una asignación a islas no está documentada.
+**Histórico:** Prefijo TC en placas más antiguas, que designa el territorio y no una isla concreta. Hacia el año 2000, pequeños símbolos en las esquinas; no está documentada ninguna vinculación con las islas.
 
 **Lagunas:**
-- si Grand Turk, Caicos del Norte, Caicos Medio, Salt Cay y Caicos del Sur imprimen el nombre de la isla además del motivo.
-- Conciencia: significado de los símbolos de las esquinas de la serie alrededor del año 2000.
+- Determinar si Grand Turk, North Caicos, Middle Caicos, Salt Cay y South Caicos imprimen el nombre de la isla además del motivo.
+- Significado de los símbolos de las esquinas en la serie de alrededor del año 2000.

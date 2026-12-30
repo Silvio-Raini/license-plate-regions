@@ -1,3 +1,3 @@
 [
-  {"country_code": "MH", "code": "MAJURO ATOLL", "position": "suffix", "code_type": "letters", "region_name": "Majuro", "parent_region": "Marshallinseln", "is_active": true, "notes": "Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numerical. The source does not say whether every current plate bears this inscription for other atolls."}
+  {"country_code": "MH", "code": "MAJURO ATOLL", "position": "suffix", "code_type": "letters", "region_name": "Majuro", "parent_region": "Marshallinseln", "is_active": true, "notes": "Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numeric. For other atolls, the source does not say whether every current plate bears this inscription."}
 ]

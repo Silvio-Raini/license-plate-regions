@@ -1,12 +1,12 @@
-# Islandia (IS)
+# IS (Islandia)
 
-27 entradas, todas históricas.
+27 registros, todos históricos.
 
-- Sistema actual desde 1989 (hoy `AB C12`): asignado aleatoriamente, sin referencia de ubicación.
-- 1938–1988: Letra del distrito antes del número (`R 12345`). Las placas pueden permanecer en vehículos antiguos y antiguos.
-- J y JO: Aeropuerto de Keflavík (empleados islandeses y extranjeros respectivamente).
-- Ö y Ø son el mismo distrito (Keflavík) y figuran con dos grafías.
+- Sistema actual desde 1989 (hoy `AB C12`): asignación aleatoria, sin vinculación geográfica.
+- 1938–1988: letra de distrito delante del número (`R 12345`). Las placas pueden conservarse en vehículos antiguos y clásicos.
+- J y JO: aeropuerto de Keflavík (empleados islandeses y extranjeros, respectivamente).
+- Ö y Ø corresponden al mismo distrito (Keflavík) y se recogen como dos grafías.
 
-## No incluido / huecos
-- VL y VLE (Fuerzas Armadas de EE. UU., militares).
-- Abreviaturas de dos letras anteriores a 1938 (por ejemplo, RE, HF): no se encontró una lista completa.
+## No incluido / lagunas
+- VL y VLE (fuerzas armadas de EE. UU., uso militar).
+- Códigos de dos letras anteriores a 1938 (p. ej., RE, HF): no se ha encontrado ninguna lista completa.

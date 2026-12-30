@@ -2,36 +2,36 @@
 
 ## System
 
-- The distinguishing symbol (1-3 letters, also with Ä, Ö, Ü) is at the front and indicates the registration district (district or independent city).
-- Since November 1, 2012, a district can issue several characters (license plate liberalization, "old license plates"). A character can also belong to several districts.
+- The distinguishing code (1–3 letters, which may include Ä, Ö, Ü) comes first and denotes the registration district (rural district or independent city).
+- Since 1 November 2012, a district may issue several codes (license plate liberalization, “former plate codes”). A code may also belong to several districts.
 
-## Status of data
+## State of the data
 
-769 characters: 714 active, 55 not active.
+769 codes: 714 active, 55 inactive.
 
-- Not active: 52 expiring characters as well as OVP, UER and WBG (defined according to KBA, but not output).
-- 28 active characters also expire in an earlier district (e.g. AM, C, L, HZ). This is in `notes`.
+- Inactive: 52 codes being phased out, plus OVP, UER and WBG (designated according to the KBA, but not issued).
+- 28 active codes are additionally being phased out in a former district (e.g. AM, C, L, HZ). This is noted in `notes`.
 
-## Modeling
+## Modelling
 
-- One object per character. Several districts are separated by " / " in `region_name`, and in BK there are also two countries in `parent_region`.
-- Previous cancellations of a sign that is still active today in individual old districts (apart from those mentioned by the KBA) are not recorded.
+- One object per code. Multiple districts are listed in `region_name` separated by “ / ”; for BK, two federal states are also listed in `parent_region`.
+- Past abolitions, in individual former districts, of a code that is still active today (apart from those listed by the KBA) are not recorded.
 
 ## Special cases
 
-- SNH: active again since October 1st, 2026 (still expiring in the KBA list from April 16th, 2026).
-- VIB: District of Mühldorf a.Inn added (issue documented since January 2nd, 2019, missing from the KBA list).
-- MU (Munich district, since January 19, 2026) and MUC (City of Munich) are new abbreviations.
-- BU, SPR, NRÜ: Return to the Hanover region announced for 2027, still `is_active: false`.
+- SNH: active again since 01.10.2026 (still listed as being phased out in the KBA list of 16.04.2026).
+- VIB: district of Mühldorf a.Inn added (issue documented since 02.01.2019, missing from the KBA list).
+- MU (district of Munich, since 19.01.2026) and MUC (city of Munich) are new codes.
+- BU, SPR, NRÜ: return in the Region Hannover announced for 2027; still `is_active: false`.
 
 ## Excluded
 
-- Federal, state, police, military and diplomatic license plates (BD, BP, BW, BWL, BYL, BBL, HEL, LSA, LSN, MVL, NL, NRW, RPL, SAL, SH, THL, THW, X, Y, 0).
-- ROH (Rotenburg in Hanover): completely exchanged in 1995.
-- Plates before 1956 and GDR plates.
-- "AG": empty entry in a Wikipedia list, without evidence.
+- Federal, state, police, military and diplomatic plates (BD, BP, BW, BWL, BYL, BBL, HEL, LSA, LSN, MVL, NL, NRW, RPL, SAL, SH, THL, THW, X, Y, 0).
+- ROH (Rotenburg in Hannover): all plates exchanged in 1995.
+- Pre-1956 plates and GDR plates.
+- “AG”: empty record in a Wikipedia list, with no evidence.
 
 ## Gaps
 
-- The latest KBA list (as of December 5th, 2026) was not available. The text from the issue dated April 16, 2026 was used; only section A was compared with the version dated December 5, 2026 (identical).
-- Reintroduction and repeal data and "Derived from" data come from Wikipedia only.
+- The latest KBA list (as of 05.12.2026) could not be retrieved. The text of the edition of 16.04.2026 was used; only section A was compared with the version of 05.12.2026 (identical).
+- Data on reintroduction and abolition, as well as “Derived from”, come solely from Wikipedia.

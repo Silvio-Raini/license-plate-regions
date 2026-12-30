@@ -1,25 +1,25 @@
 # Filipinas (PH)
 
 ## Sistema actual
-Desde la serie 2018, la primera letra de los turismos indica la región de matriculación inicial. En las motos es la primera letra, independientemente de su ubicación. Metro Manila usa N, P, Q, T, U y X. S es gobierno y no un código de región. Desde 2024, la segunda letra de las placas gubernamentales tiene la misma letra de región.
+Desde la serie de 2018, en los turismos la primera letra indica la región de la primera matriculación. En las motocicletas es la primera letra, independientemente de su posición. Metro Manila usa N, P, Q, T, U y X. S corresponde al gobierno y no es un código regional. Desde 2024, la segunda letra de las placas gubernamentales lleva la misma letra regional.
 
 ## Conjunto de datos
-- Letras de la región actual comparadas con Wikipedia en inglés y AutoIndustriya (2023). En las motocicletas, la letra de región es la primera letra, incluso si no está en la parte delantera.
+- Letras regionales actuales, cotejadas con Wikipedia en inglés y AutoIndustriya (2023). En las motocicletas, la letra regional es la primera letra, aunque no esté al principio.
 
-- Significados históricos de las mismas letras como objetos separados con `is_active: false`.
+- Significados históricos de las mismas letras como objetos independientes con `is_active: false`.
 - Placas gubernamentales: segunda letra, `position: embedded`.
-- Impresiones de la serie 2014, hasta donde sean legibles en las fotos: `NCR` y `REGION 12`.
-- Comienzos de dos dígitos del número de expediente MV, que en ocasiones sirvió como número temporal.
-- Código de área `1` para Manila, 1933-1960.
+- Inscripciones de la serie de 2014, en la medida en que son legibles en fotos: `NCR` y `REGION 12`.
+- Dos primeros dígitos del número de expediente MV, que durante un tiempo sirvieron como número provisional.
+- Código territorial `1` para Manila, 1933–1960.
 
 ## No registrado
-- S como letra gubernamental, números diplomáticos, números de protocolo, franjas de colores de placas de motocicletas desde 2020 (no una cadena).
-- Letras de clase de vehículo del segundo y tercer dígito.
-- Adhesivos de conducción.
+- S como letra gubernamental, números diplomáticos, números protocolarios, franjas de color de las placas de motocicleta desde 2020 (sin secuencia de caracteres).
+- Letras de clase de vehículo en la segunda y la tercera posición.
+- Conduction stickers.
 
 ## Lagunas
-- La serie de 2014 llevaba la región impresa abajo; solo NCR y REGION 12 están documentadas fotográficamente. La grafía exacta de las demás regiones (por ejemplo REGION 1, CAR, REGION 4A) no se ha comprobado en una foto de placa y por ello no se incluye.
-- Falta la lista completa de códigos de área 1933-1960; Sólo Manila = 1 está documentada.
+- La serie de 2014 llevaba la región impresa abajo; solo NCR y REGION 12 están documentados fotográficamente. La grafía exacta de las demás regiones (por ejemplo, REGION 1, CAR, REGION 4A) no se ha comprobado en una foto de placa y por eso no se ha incluido.
+- Falta la lista completa de los códigos territoriales de 1933–1960; solo está documentado Manila = 1.
 - Los nombres de lugares en la parte inferior de las placas hasta 1976 y los prefijos de lugares como PS para Pasay no están completamente documentados.
-- Las fuentes formulan de manera diferente si W actualmente también se aplica a los automóviles en Luzón Central. AutoIndustriya (2023) menciona W junto con C y R para la Región 3; La Wikipedia en inglés describe la nueva asignación para motocicletas. La entrada está activa, la clase de vehículo permanece abierta.
-- Para motos, la letra de región no siempre está al principio (formatos como 123ABC). Las entradas aparecen como `prefix` porque el formato de automóvil ABC 1234 tiene la letra al frente; Wikipedia dice que en las motos la primera letra cuenta independientemente de su posición.
+- Las fuentes se expresan de forma distinta sobre si W se aplica actualmente también a los turismos en Central Luzon. AutoIndustriya (2023) menciona W junto a C y R para la región 3; Wikipedia en inglés describe la nueva asignación para motocicletas. El registro está activo y la clase de vehículo queda sin determinar.
+- En las motocicletas, la letra regional no siempre está al principio (formatos como 123ABC). Los registros figuran como `prefix` porque el formato ABC 1234 de los turismos lleva la letra al principio; Wikipedia dice que en las motocicletas cuenta la primera letra, independientemente de su posición.

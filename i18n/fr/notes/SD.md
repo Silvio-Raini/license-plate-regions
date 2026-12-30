@@ -1,22 +1,22 @@
 # Soudan (SD)
 
 ## Système actuel
-Plaques bilingues depuis 2009. A gauche il y a un numéro et le code de l'état, arabe en haut et latin en bas, et à droite le numéro de séquence. Le code d'état n'est pas au tout début, donc `embedded`. Le numéro qui le précède n'est pas expliqué dans les sources.
+Plaques bilingues depuis 2009. À gauche figurent un chiffre et le code de l'État, en arabe en haut et en caractères latins en dessous ; à droite, le numéro d'ordre. Le code de l'État ne se trouve pas tout au début, d'où `embedded`. Le chiffre qui le précède n'est pas expliqué dans les sources.
 
 ## Jeu de données
-5 entrées, toutes actives :
-- `KH` et `خ` : Khartoum. Documenté à plusieurs reprises, Wikipédia mentionne spécifiquement ce couple.
-- `G` : Al Jazirah, latin sur planches de la série 2009.
-- `RS` et `ب ح` : État de la Mer Rouge.
+5 entrées, toutes actives :
+- `KH` et `خ` : Khartoum. Attesté à plusieurs reprises ; Wikipédia mentionne explicitement cette paire.
+- `G` : Al Jazirah, en caractères latins sur les plaques de la série de 2009.
+- `RS` et `ب ح` : État de la mer Rouge.
 
 ## Non enregistré
 - Gouvernement, police, armée, diplomates, ONU, `GOV`, `C.D.`
-- Indiquez les abréviations ISO, telles que `SD-KH`. Ce ne sont pas des codes de protection.
+- Les codes ISO des États, par exemple `SD-KH`. Ce ne sont pas des codes de plaque.
 
 ## Lacunes
-- Une liste officielle complète des codes d'État pour les 18 États n'a pas été trouvée. Non inclus car seules des preuves incertaines ou contradictoires :
-  - `NS` : Global License Plates nomme Northern State, un logiciel de reconnaissance nomme River Nile, un autre site nomme des lieux contradictoires.
-  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د` : mentionnés uniquement comme observation d'un logiciel, sans seconde attribution publiée.
-  - `ك` pour Kassala : juste une page collector.
-- Les anciennes lettres provinciales arabes antérieures à 2009 sont décrites comme un système, mais à part `خ`, elles ne sont pas étiquetées. Une liste sans lettres lisibles des noms, entre autres, Bahr al-Ghazal, Nil Bleu, Équatoria oriental, Gezira, Jonglei, Lacs, Haut-Nil et Équatoria occidental. Les provinces du sud font partie du SS depuis 2011.
-- A partir de 1958, Plate Atlas donne les codes lettres de Khartoum, du Nil Bleu et de la Mer Rouge, sans les caractères eux-mêmes.
+- Aucune liste officielle complète des codes d'État pour l'ensemble des 18 États n'a été trouvée. Non inclus, car les attestations sont seulement incertaines ou contradictoires :
+  - `NS` : Global License Plates indique Northern State, un logiciel de reconnaissance indique River Nile et un autre site indique des lieux contradictoires.
+  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د` : mentionnés uniquement comme observations d'un logiciel, sans deuxième attribution publiée.
+  - `ك` pour Kassala : un seul site de collectionneur.
+- Les anciennes lettres arabes des provinces, antérieures à 2009, sont décrites en tant que système, mais, à l'exception de `خ`, leur inscription n'est pas attestée. Une liste sans lettres lisibles cite notamment Bahr al-Ghazal, Blue Nile, Eastern Equatoria, Gezira, Jonglei, Lakes, Upper Nile et Western Equatoria. Les provinces du sud appartiennent à SS depuis 2011.
+- Plate Atlas mentionne des codes alphabétiques pour Khartoum, Blue Nile et Red Sea à partir de 1958, sans donner les caractères eux-mêmes.

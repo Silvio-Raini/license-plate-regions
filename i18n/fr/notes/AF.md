@@ -1,30 +1,30 @@
 # Afghanistan (AF)
 
-**Actuellement:** Plaques bilingues depuis 2004. En haut à gauche se trouve le nom de la province en écriture persane-arabe, en bas à gauche se trouve le code latin à trois chiffres. Les deux sont enregistrés, donc deux entrées par province. Puis le numéro et la classe du véhicule.
+**Actuel :** Plaques bilingues depuis 2004. Le nom de la province en écriture perso-arabe figure en haut à gauche, le code latin à trois lettres en bas à gauche. Les deux sont enregistrés, soit deux entrées par province. Viennent ensuite le numéro et la catégorie du véhicule.
 
 ## Codes latins
-Le tableau sur Wikipédia anglais pour l'article sur la plaque d'immatriculation est pertinent. Là où Wikipédia allemand, Matriculas et la colonne « Code de plaque » de la page « Provinces d'Afghanistan » diffèrent, le code différent se trouve dans `notes`, et non comme deuxième entrée :
-- Badghis BDS contre BDG
-- Bamyan BMN à BAM
-- Faryab FRB contre FYB
-- Ghazni GZN contre GAZ
-- Kapisa KAP contre KPS
-- Sar-e Pol SPL contre SRP
+La référence retenue est le tableau de l'article de Wikipédia en anglais consacré aux plaques d'immatriculation. Lorsque Wikipédia en allemand, Matriculas et la colonne « Plate code » de la page « Provinces of Afghanistan » divergent, la variante du code figure dans `notes` et non dans une seconde entrée :
+- Badghis : BDS contre BDG
+- Bamyan : BMN contre BAM
+- Faryab : FRB contre FYB
+- Ghazni : GZN contre GAZ
+- Kapisa : KAP contre KPS
+- Sar-e Pol : SPL contre SRP
 
-Les images de signes confirment KBL avec کابل et ZBL avec زابل. Le tableau provincial répertorie KRD pour Kandahar et ZAB pour Zabul ; Les sources des plaques d'immatriculation nomment KDR et ZBL.
+Des images de plaques confirment KBL avec کابل et ZBL avec زابل. Le tableau des provinces indique KRD pour Kandahar et ZAB pour Zabul ; les sources sur les plaques d'immatriculation indiquent KDR et ZBL.
 
-`MZR` pour Mazar-i-Sharif est uniquement disponible sur Plate Atlas et est enregistré avec `is_active: false`.
+`MZR` pour Mazar-i-Sharif ne figure que chez Plate Atlas et est inclus avec `is_active: false`.
 
-## noms
-Helmand est répertorié dans les tableaux de plaques comme هملند. Panjshir comme پنجیشیر. Faryab sur Wikipédia anglais فاریاب, sur Wikipédia allemand et sur Matriculas فریاب.
+## Noms
+Helmand figure dans les tableaux de plaques sous la forme هملند, Panjshir sous la forme پنجیشیر. Faryab s'écrit فاریاب dans Wikipédia en anglais, فریاب dans Wikipédia en allemand et chez Matriculas.
 
 ## Historique
-Avant 2004, les plaques indiquaient uniquement l’écriture persane et le nom de la province. Une liste historique complète des noms n'a pas été trouvée. La photo Commons d’une ancienne plaque Ghor est trop petite pour lire l’orthographe en toute sécurité.
+Avant 2004, les plaques ne portaient que de l'écriture persane et le nom de la province en toutes lettres. Aucune liste historique complète des noms n'a été trouvée. La photo Commons d'une ancienne plaque de Ghor est trop petite pour que l'orthographe puisse être lue avec certitude.
 
 ## Non géographique
-Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL et UN. Les plaques transfrontalières d'Herat depuis janvier 2026 ne portent pas de code provincial.
+Catégories PRV, T, B, L, M, TRC, CD, TEMP, DUPL et UN. Les plaques transfrontalières de Herat en usage depuis janvier 2026 ne portent pas de code de province.
 
 ## Lacunes
-- Aucune photo trouvée pour les six codes latins contestés.
-- ROADPOL Middle East 2023 s'écarte de plusieurs codes, laissant Daykundi, Jowzjan, Nuristan et Sar-e Pol ouverts. Ces variantes ne sont pas incluses en tant que codes distincts.
-- Les orthographes pachtounes, si elles diffèrent de la forme persane, ne sont pas documentées individuellement.
+- Aucune photo trouvée pour les six codes latins litigieux.
+- ROADPOL Middle East 2023 diverge pour plusieurs codes et laisse Daykundi, Jowzjan, Nuristan et Sar-e Pol sans précision. Ces variantes ne sont pas incluses comme codes distincts.
+- Les graphies pachto, lorsqu'elles diffèrent de la forme persane, ne sont pas attestées individuellement.

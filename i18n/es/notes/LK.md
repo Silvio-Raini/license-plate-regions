@@ -1,20 +1,20 @@
 # Sri Lanka (LK)
 
-**Actual:** Desde que se eliminaron las letras provinciales, las nuevas placas no tienen código geográfico. Por lo tanto, las nueve abreviaturas de provincia están marcadas como `is_active: false` en el registro de datos. Están a la izquierda debajo del escudo de armas (`prefix`).
+**Actual:** Desde la supresión de las letras provinciales, las placas nuevas no llevan código geográfico. Por eso las nueve abreviaturas provinciales figuran en el conjunto de datos con `is_active: false`. Se sitúan a la izquierda, debajo del escudo (`prefix`).
 
-## Eliminación
-- Hirantha (verificado el 28 de diciembre de 2026, fuente Sri Lanka Mirror, 30 de diciembre de 2022): no hay letras provinciales en vehículos registrados después del 1 de enero de 2023.
-- Sunday Observer, 5 de mayo de 2024: Gazette Extraordinary No. 2352/29 del 5 de octubre de 2023; A partir del 1 de enero de 2025, el etiquetado provincial será completamente eliminado.
-- Inglés y alemán Wikipedia todavía describen las abreviaturas provinciales como un sistema válido.
+## Supresión
+- Hirantha (comprobado el 28 de diciembre de 2026, fuente Sri Lanka Mirror, 30 de diciembre de 2022): sin letras provinciales para los vehículos matriculados después del 1 de enero de 2023.
+- Sunday Observer, 5 de mayo de 2024: Gazette Extraordinary No. 2352/29 del 5 de octubre de 2023; a partir del 1 de enero de 2025 desaparece por completo la indicación de la provincia.
+- La Wikipedia en inglés y la Wikipedia en alemán todavía describen las abreviaturas provinciales como el sistema vigente.
 
 ## Histórico
-- `NE` para la Provincia Nororiental (1988 a 2007) sólo está documentado en dos fuentes secundarias.
-- Antes de 2000 había letras de distrito A a Z. No hay ninguna asignación completa en las fuentes evaluadas. La Wikipedia inglesa sólo menciona el sistema, no las letras.
+- `NE` para la provincia Nororiental (de 1988 a 2007) solo está documentado en dos fuentes secundarias.
+- Antes de 2000 existían letras de distrito de la A a la Z. En las fuentes analizadas no está documentada ninguna correspondencia completa. La Wikipedia en inglés solo menciona el sistema, no las letras.
 
 ## No geográfico
-No están registradas las series CEYLON (CL, EY, EL y otros pares), el carácter ශ්‍රී, las letras de combustible ni DP y UN.
+No se han registrado las series CEYLON (CL, EY, EL y otros pares), el carácter ශ්‍රී, las letras de combustible ni DP y UN.
 
 ## Lagunas
-- Falta la lista completa de las letras de distrito A a Z.
-- Si `SB` en lugar de `SG` fue siempre en las placas sólo se indica en una página de directorio no confiable y no se registra.
-- La fecha exacta de la que ya no se emitieron letras provinciales se contradice (2023 versus 2025).
+- Falta una lista completa de las letras de distrito de la A a la Z.
+- Que `SB` haya figurado alguna vez en placas en lugar de `SG` solo lo afirma una página de directorio poco fiable, y no se ha incluido.
+- Hay contradicciones sobre la fecha exacta a partir de la cual dejaron de asignarse letras provinciales (2023 frente a 2025).

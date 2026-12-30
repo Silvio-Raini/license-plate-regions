@@ -1,6 +1,6 @@
 # Fuentes AQ
 
-- https://en.wikipedia.org/wiki/Vehicle_registration_plate (sección Antártida)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plate (sección Antarctica)
 - http://worldlicenseplates.com/general/XX_ANTA.html
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)

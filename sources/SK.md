@@ -1,7 +1,7 @@
 # Sources SK (retrieved 30.12.2026)
 
-- Regulation 9/2009 Currently, district table (official): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
-- Version with §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
+- Regulation 9/2009 Z. z., table of districts (official): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
+- Version containing §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
 - https://sk.wikipedia.org/wiki/Zoznam_okresov_na_Slovensku
 - https://sk.wikipedia.org/wiki/Evidenčné_číslo_vozidiel_na_Slovensku
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovakia

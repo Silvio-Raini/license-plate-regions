@@ -1,15 +1,15 @@
 # Bahreïn (BH)
 
 ## Système actuel
-Système national sans code de région. Depuis 2010 : champ drapeau, nom du pays en arabe et latin (`البحرين` / `BAHRAIN`) et un numéro de série purement numérique jusqu'à six chiffres. Il n'y a pas de préfixe de lettre ni de référence à la ville, au gouvernorat ou à l'autorité délivrant les licences. Selon les directives ROADPOL, le premier chiffre de certaines séries indique la classe du véhicule et non une zone.
+Système national sans code régional. Depuis 2010 : un champ avec le drapeau, le nom du pays en caractères arabes et latins (`البحرين` / `BAHRAIN`) et un numéro de série purement numérique comptant jusqu'à six chiffres. Il n'y a ni préfixe alphabétique ni indication de ville, de gouvernorat ou de bureau d'immatriculation. Selon le guide ROADPOL, le premier chiffre de certaines séries désigne la catégorie du véhicule et non un territoire.
 
-Les séries antérieures (en relief, en arabe, puis bilingues de 1993 à 2010) n'affichent également que le numéro et le nom du pays dans les documents récupérés. Olav décrit la série 1993-2010 comme étant « sans codage ».
+Dans les attestations consultées, les séries antérieures (embouties, en arabe, puis bilingues, 1993–2010) ne portent elles aussi que le numéro et le nom du pays. Olav qualifie la série 1993–2010 de « No coding ».
 
 ## Jeu de données
 `[]`.
 
 ## Non enregistré
-- Police, diplomates (`C.D.`), cour royale, militaire, exportation, identification moto `BRN`, plaques spéciales Formule 1, numéros de classe.
+- Police, diplomates (`C.D.`), Cour royale, armée, exportation, identifiant `BRN` pour les motos, plaques spéciales de Formule 1, numéros de catégorie.
 
 ## Lacunes
-- Dans un tableau VideoEdge sous Bahreïn se trouve la phrase pour les plaques de véhicules utilitaires jusqu'en 2003 avec les noms de province ou de ville. Les lignes suivantes du même tableau décrivent les plaques iraniennes. La phrase n’est donc pas adoptée en tant que code régional bahreïnien.
+- Dans un tableau de VideoEdge, la rubrique Bahreïn contient la phrase sur les plaques de véhicules utilitaires portant, jusqu'en 2003, des noms de provinces ou de villes. Les lignes suivantes du même tableau décrivent des plaques iraniennes. Cette phrase n'a donc pas été reprise comme code régional bahreïni.

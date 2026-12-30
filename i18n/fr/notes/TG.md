@@ -1,11 +1,11 @@
 # Togo (TG)
 
-**Résultat:** `[]`. Wikipédia en anglais et Matriculas del Mundo n'appellent explicitement pas de codage régional pour le système actuel.
+**Résultat :** `[]`. Wikipédia en anglais et Matriculas del Mundo indiquent expressément que le système actuel ne comporte aucun codage régional.
 
-**Actuellement:** Depuis 2007/2008 format `1234-AB`, drapeau de gauche et `TG`. Les deux lettres forment une série continue, sans code de localisation. Les motos ne portent que des numéros.
+**Actuel :** Depuis 2007/2008, format `1234-AB`, avec à gauche le drapeau et `TG`. Les deux lettres forment une série continue et ne constituent pas un code de localité. Les motos ne portent que des chiffres.
 
-**Historique:** `RT` et `TG` sont des codes nationaux. Le Togo ne faisait pas partie de la série AOF des pays voisins. Un système régional prédécesseur n’est pas décrit dans les sources récupérées.
+**Historique :** `RT` et `TG` sont des codes nationaux. Le Togo ne faisait pas partie de la série territoriale de l'AOF utilisée par les pays voisins. Aucun système régional antérieur n'est décrit dans les sources consultées.
 
-**Non enregistré:** Gouvernement (`G`), Diplomates (`CD`).
+**Non enregistré :** Gouvernement (`G`), diplomates (`CD`).
 
-**Lacunes:** Une liste complète des anciennes séries antérieures à 2007 avec un emplacement possible n'a pas été trouvée.
+**Lacunes :** Aucune liste complète des séries plus anciennes, antérieures à 2007 et comportant éventuellement une indication de lieu, n'a été trouvée.

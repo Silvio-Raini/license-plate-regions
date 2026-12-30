@@ -2,19 +2,19 @@
 
 ## Sistema
 
-Las placas actuales de vehículos de pasajeros tienen el formato ABC 123. Las tres letras son una serie continua y no un código municipal. Wikipedia, página sobre Puerto Rico, describe la serie sin asignación comunitaria. Global License Plates establece específicamente que las letras de la serie no nombran una comunidad.
+Las placas actuales de los turismos tienen el formato ABC 123. Las tres letras forman una serie consecutiva y no son un código municipal. La página de Wikipedia sobre Puerto Rico describe la serie sin vinculación con municipios. Global License Plates afirma expresamente que las letras de serie no indican ningún municipio.
 
-La página de Wikipedia de los Territorios de EE. UU. afirma que el formato está codificado por municipio, pero no proporciona una tabla cartográfica. Esta reclamación no ha sido aceptada.
+La página de Wikipedia sobre los territorios de EE. UU. afirma que el formato está codificado por municipio, pero no ofrece ninguna tabla de correspondencias. Esta afirmación no se ha adoptado.
 
-## Entradas
+## Registros
 
-`PR.json` está vacío. No hay ningún código comunitario documentado en la placa estándar.
+`PR.json` está vacío. No hay ningún código municipal documentado en la placa estándar.
 
 ## No incluido
 
-- Las inscripciones MUNICIPAL, ESTATAL, MOTORA, ARRASTRE y similares indican el tipo de vehículo o la autoridad, no un municipio.
-- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una placa de autoridad, no una lista comunitaria.
+- MUNICIPAL, ESTATAL, MOTORA, ARRASTRE e inscripciones similares identifican el tipo de vehículo o la autoridad, no un municipio.
+- licenseplates.cc muestra un ejemplo, MU31005, bajo «Municipal». Se trata de una placa de un organismo público, no de una lista de municipios.
 
 ## Lagunas
 
-- La codificación histórica de una comunidad no está documentada ni en una tabla ni en una lista oficial. La información contradictoria en la página del territorio sigue sin estar clara.
+- Ni una tabla ni una lista oficial documentan una codificación histórica por municipios. La indicación contradictoria de la página sobre los territorios sigue sin aclararse.

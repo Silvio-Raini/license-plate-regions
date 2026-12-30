@@ -1,10 +1,10 @@
-# Sainte-Hélène (SH)
+# Sainte-Hélène, Ascension et Tristan da Cunha (SH)
 
-**Actuellement:** Trois registres distincts sur un territoire d'outre-mer.
-- Sainte-Hélène : plaques ordinaires avec uniquement des chiffres, pas de code d'île.
+**Actuel :** Trois registres distincts au sein d'un même territoire d'outre-mer.
+- Saint Helena : plaques ordinaires composées uniquement de chiffres, sans code d'île.
 - Ascension : préfixe `A`.
-- Tristan da Cunha : Préfixe `TDC` ou `T.D.C.` depuis 1969. La forme non ponctuée est dans le jeu de données ; la notation pointée est le même identifiant.
+- Tristan da Cunha : préfixe `TDC` ou `T.D.C.` depuis 1969. Le jeu de données retient la forme sans points ; la graphie avec points correspond au même identifiant.
 
-**Non enregistré:** `SHG` (Gouvernement de Sainte-Hélène), Couronne du Gouverneur.
+**Non enregistré :** `SHG` (gouvernement de Saint Helena), couronne du gouverneur.
 
-**Lacunes:** Les pages consultées ne précisent pas si les anciennes séries ont été diffusées sur Ascension ou Tristan sans ces préfixes.
+**Lacunes :** Aucune attestation dans les pages consultées quant à l'existence de séries plus anciennes sans ces préfixes à Ascension ou à Tristan.

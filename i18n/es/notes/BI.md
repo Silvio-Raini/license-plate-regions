@@ -1,7 +1,7 @@
 # Burundi (BI)
 
-**Actual:** Las placas civiles (`A 1111 A`, con bandera y `BU` desde 2009) se asignan de forma centralizada y no muestran provincia. Los pares de dígitos de la serie de 1996 (`01` a `08`) son categorías de vehículos.
+**Actual:** Las placas civiles (`A 1111 A`, con bandera y `BU` desde 2009) se asignan de forma centralizada y no indican ninguna provincia. Los pares de dígitos de la serie 1996 (del `01` al `08`) corresponden a categorías de vehículos.
 
-**Histórico registrado:** `L` marcó la parte sur de Urundi. La serie `R/U L.9999` comenzó a finales de la década de 1950 en el Territorio en Fideicomiso Ruanda-Urundi y continuó sin cambios en el Reino de Burundi hasta la serie de 1973. `X` fue para Ruanda y está bajo RW. `Z` fue la serie de avances. A partir de 1973 la serie estándar fue `B.9999`; después del agotamiento, `BD`, `BN`, `BR` siguieron como letras de serie, no como regiones.
+**Códigos históricos registrados:** `L` indicaba Urundi, la parte sur del territorio. La serie `R/U L.9999` comenzó a finales de los años 1950 en el territorio en fideicomiso de Ruanda-Urundi y continuó sin cambios en el Reino de Burundi hasta la serie 1973. `X` correspondía a Ruanda y figura bajo RW. `Z` era la serie de remolques. A partir de 1973, la serie ordinaria era `B.9999`; una vez agotada, le siguieron `BD`, `BN`, `BR` como letras de serie, no como regiones.
 
-**Lagunas:** Una codificación provincial posterior a 1973 no está documentada en las fuentes recuperadas.
+**Lagunas:** En las fuentes consultadas no está documentada ninguna codificación provincial posterior a 1973.

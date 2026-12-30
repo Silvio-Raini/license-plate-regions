@@ -1,5 +1,5 @@
 # Nauru (NR)
 
-**Actuellement:** Depuis 2015, format ABC 123. Avant cela, numérique. Pas de code région. Nauru a des districts, mais les sources consultées ne mentionnent pas les codes de district sur la plaque.
+**Actuel :** Depuis 2015, format ABC 123. Auparavant, format numérique. Aucun code régional. Nauru compte des districts, mais les sources consultées ne mentionnent aucun code de district sur la plaque.
 
-**Lacunes:** Aucun identifiant de région historique trouvé.
+**Lacunes :** Aucun identifiant régional historique trouvé.

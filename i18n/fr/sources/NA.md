@@ -1,4 +1,4 @@
-# Sources NA (consulté le 30.12.2026)
+# Sources NA (consultées le 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)

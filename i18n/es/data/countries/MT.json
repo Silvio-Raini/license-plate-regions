@@ -1,4 +1,4 @@
 [
-  {"country_code": "MT", "code": "M", "position": "suffix", "code_type": "letters", "region_name": "Malta", "parent_region": "Malta", "is_active": true, "notes": "Sólo taxis: letra de la isla al final (TAXI 001 M)."},
-  {"country_code": "MT", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Għawdex", "parent_region": "Malta", "is_active": true, "notes": "Sólo taxis en Gozo: letra de la isla al final (TAXI 001 G)."}
+  {"country_code": "MT", "code": "M", "position": "suffix", "code_type": "letters", "region_name": "Malta", "parent_region": "Malta", "is_active": true, "notes": "Solo taxis: letra de la isla al final (TAXI 001 M)."},
+  {"country_code": "MT", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Għawdex", "parent_region": "Malta", "is_active": true, "notes": "Solo taxis de Gozo: letra de la isla al final (TAXI 001 G)."}
 ]

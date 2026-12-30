@@ -1,14 +1,14 @@
 # Sweden (SE)
 
-**Current:** three letters plus three characters, without regional reference (central register since 1972/73).
+**Current:** three letters plus three characters, with no regional link (central register since 1972/73).
 
-**Historical (all `is_active: false`):** Country letters 1907–1973, with exhausted numbers with the second letter A or B. The conversion quarters in `notes` come from Transportstyrelsen.
+**Historical (all `is_active: false`):** Län letters, 1907–1973, with a second letter A or B once the numbers were exhausted. The changeover quarters in `notes` come from Transportstyrelsen.
 
 **Special cases:**
-- `AB` meant the city of Stockholm on plates. AB has only been used as the letter of the united Stockholm County since the merger; The plates did not change as a result.
-- Military plates consist only of numbers.
+- On plates, `AB` stood for the city of Stockholm. It is only since the merger that AB has served as the län letter of the unified Stockholms län; the plates did not change as a result.
+- Military plates consist of digits only.
 
 **Gaps / uncertainties:**
-- `CA`: only documented by Wikipedia (sv/en).
-- `UA`, `ZA`: documented by Wikipedia and tow.se (ZA also Plates.Gaja.hu), but missing from regulation 1951:648.
-- The transport styrelsen table does not specify a changeover quarter for AC and Z.
+- `CA`: documented only by Wikipedia (sv/en).
+- `UA`, `ZA`: documented by Wikipedia and tow.se (ZA also by Plates.Gaja.hu), but missing from Regulation 1951:648.
+- The Transportstyrelsen table gives no changeover quarter for AC and Z.

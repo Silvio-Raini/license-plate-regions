@@ -1,5 +1,5 @@
 # Vatican City (VA)
 
-**Current:** SCV (state vehicles) and CV (private vehicles) with numbers. These are vehicle categories, not regions.
+**Current:** SCV (state vehicles) and CV (private vehicles) with digits. These are vehicle categories, not regions.
 
-**Historical:** Since 1930 “S.C.V.”. Never region codes, hence `[]`.
+**Historical:** “S.C.V.” since 1930. Never any regional codes, hence `[]`.

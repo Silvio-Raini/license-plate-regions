@@ -1,7 +1,7 @@
 # Saint-Christophe-et-Niévès (KN)
 
-**Actuellement :** système commun. P désigne les véhicules privés, la deuxième lettre est une lettre de série.
+**Actuel :** Système commun. P désigne les véhicules privés ; la deuxième lettre indique la série.
 
-**Historique:** Aucun préfixe distinct de Nevis documenté.
+**Historique :** Aucun préfixe propre à Nevis n'est attesté.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.

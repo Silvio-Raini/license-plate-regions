@@ -1,15 +1,15 @@
 # Lithuania (LT)
 
-**Current:** ABC 123 without regional reference (since 2004).
+**Current:** ABC 123 with no regional significance (since 2004).
 
 **Historical (all `is_active: false`):**
-- 1932-1940: one or two letters in front for city or district. The basis is the 1932 wording cited by klubasklasika.lt, including the amendment of 1.1.1940; variants from the LT-Wikipedia (marked in `notes`).
+- 1932–1940: one or two letters at the front for the city or county. The basis is the 1932 text of the law as quoted on klubasklasika.lt, including the amendment of 1.1.1940, supplemented by variants from Lithuanian Wikipedia (marked in `notes`).
 - 1991 to the end of 2003: middle letter (`embedded`) for the district.
 
 **Special cases:**
-- V and Va changed from Vilkaviškis to Vilnius in 1940; the objects name the meaning from 1940, the earlier one stands in `notes`.
-- LRS/LRV were government series; Z and V for two-line plates denoted the format.
+- In 1940, V and Va switched from Vilkaviškis to Vilnius; the objects give the meaning from 1940 onwards, while the earlier one is in `notes`.
+- LRS/LRV were government series; Z and V on two-line plates denoted the format.
 
-**Gaps / source conflicts:**
-- Kd/Km, T/Ta and U are contradictory in the sources (see `notes`).
-- Omitted: `S` (Seinai) and `KO` (Kaunas), only at Plates.Gaja.hu and without clear assignment; K.A.M. (military); Soviet republic codes.
+**Gaps / conflicting sources:**
+- The sources contradict each other on Kd/Km, T/Ta and U (see `notes`).
+- Omitted: `S` (Seinai) and `KO` (Kaunas), found only on Plates.Gaja.hu and without a clear attribution; K.A.M. (military); Soviet republic codes.

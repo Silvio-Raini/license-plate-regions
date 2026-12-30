@@ -1,18 +1,18 @@
 # Argentina (AR)
 
-**Current:** ABC 123 nationwide since 1995, Mercosur AB 123 CD since April 2016. No region codes for new registrations. Mendoza converted on December 1st, 1994, the rest of the country on January 1st, 1995.
+**Current:** ABC 123 nationwide since 1995, Mercosur AB 123 CD since April 2016. No regional codes on new registrations. Mendoza switched over as early as 1.12.1994, the rest of the country on 1.1.1995.
 
-**Historically recorded:** 24 provincial or district letters of the RNPA system. Capital Federal began on June 1, 1964, the provinces followed until 1969. The same letters appeared on the left of motorcycle license plates above the Sigla RNPA from 1991 to 2010. The letters I and O were not assigned.
+**Historical codes recorded:** 24 provincial or district letters of the RNPA system. Capital Federal started on 1.6.1964, and the provinces followed by 1969. In 1991–2010 the same letters appeared on the left of motorcycle plates above the acronym RNPA. The letters I and O were not assigned.
 
-**V:** Tierra del Fuego, Antártida e Islas del Atlántico Sur. Territorio Nacional until 1990, then province. The letter remained V.
+**V:** Tierra del Fuego, Antártida e Islas del Atlántico Sur. A Territorio Nacional until 1990, then a province. The letter remained V.
 
 **Not recorded:**
-- Written out place and province names on municipal license plates before standardization (around 1905–1969). No codes.
-- Patent with the inscription “Provincia Patagonia” (1956): collector's source, without region code for the purposes of this list.
-- Million digits under B and C: no separate regions.
-- Unofficial provincial stickers on license plates from 1995.
-- Diplomatic, government, dealer and transport license plates.
+- Place and province names written out in full on municipal plates before standardization (about 1905–1969). Not codes.
+- Plates with the inscription “Provincia Patagonia” (1956): collector's source, without a regional code in the sense used in this list.
+- Millions digits below B and C: not separate regions.
+- Unofficial provincial stickers on plates from 1995 onwards.
+- Diplomatic, government authority, dealer and transport plates.
 
 **Gaps:**
-- The Spanish Wikipedia only mentions the Sigla RNPA on motorcycle license plates from 1991, not the provincial letter. English Wikipedia, licenseplatemania and Olav’s Plates document the letter until 2010.
-- worldlicenseplates.com incorrectly assigns Y to Tucumán; the remaining lists checked put Y for Jujuy and T for Tucumán.
+- For motorcycle plates from 1991 onwards, Spanish Wikipedia mentions only the acronym RNPA, not the provincial letter. English Wikipedia, licenseplatemania and Olav’s Plates document the letter up to 2010.
+- worldlicenseplates.com incorrectly assigns Y to Tucumán; the other lists checked give Y for Jujuy and T for Tucumán.

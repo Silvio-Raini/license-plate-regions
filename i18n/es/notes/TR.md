@@ -1,9 +1,9 @@
 # Turquía (TR)
 
-**Sistema:** `34 ABC 123`. Los primeros dos dígitos son el número de provincia (01-81), posición `prefix`.
+**Sistema:** `34 ABC 123`. Los dos primeros dígitos son el número de provincia (01-81), posición `prefix`.
 
-**Particularidades:**
-- 01-67 siguen el alfabeto, 68-81 son provincias fundadas posteriormente.
-- Los bloques de letras para distritos individuales no se registran como códigos separados.
+**Particularidades**
+- Los números 01-67 siguen el orden alfabético; 68-81 corresponden a provincias creadas posteriormente.
+- Los bloques de letras asignados a distritos concretos no están registrados como códigos independientes.
 
-**Lagunas:** ninguno en los códigos provinciales. Se excluyen deliberadamente las matrículas especiales (autoridades, diplomáticos, militares).
+**Lagunas:** ninguna en los códigos de provincia. Las placas especiales (organismos públicos, diplomáticos, militares) se han omitido deliberadamente.

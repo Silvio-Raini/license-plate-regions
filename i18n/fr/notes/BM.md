@@ -1,11 +1,11 @@
 # Bermudes (BM)
 
-**Résultat:** `[]`. Aucun code géographique actuel ni historique.
+**Résultat :** `[]`. Aucun code géographique, ni actuel ni historique.
 
-**Actuellement:** Depuis juillet 1975, les voitures particulières portent cinq numéros noirs sur fond blanc, à l'avant et à l'arrière. Le numéro est une série continue sans code de paroisse ou d'année. Les véhicules non privés utilisent des préfixes de lettres pour la classe de véhicule (par exemple L, T, CL, HA), et non pour une région. Des plaques personnalisées montrent une carte de l’île et le mot « Bermudes », mais pas de code paroissial.
+**Actuel :** Depuis juillet 1975, les voitures particulières privées portent cinq chiffres noirs sur fond blanc, à l'avant et à l'arrière. Le numéro suit une série continue, sans code de paroisse ni d'année. Les véhicules non privés utilisent des préfixes alphabétiques pour la catégorie de véhicule (p. ex. L, T, CL, HA) et non pour une région. Les plaques personnalisées montrent une carte de l'île et le mot « Bermuda », mais aucun code de paroisse.
 
-**Historique:** Avant 1975, les plaques étaient blanches sur noir. Un `P` précédent indiquait des véhicules privés. Le Règlement sur les automobiles de 1952 définit la lettre d'index comme identifiant la classe de véhicule, et non la paroisse. Les neuf paroisses n'apparaissent pas sur la plaque d'immatriculation.
+**Historique :** Avant 1975, les plaques étaient blanches sur fond noir. Un `P` placé devant désignait les véhicules privés. Les Motor Car Regulations 1952 définissent la lettre indicatrice comme désignant la catégorie de véhicule et non la paroisse. Les neuf paroisses n'apparaissent pas sur la plaque.
 
-**Non enregistré:** Forces armées américaines (`A 1234` depuis 1975), préfixes de classe, séries de motos et de cyclomoteurs.
+**Non enregistré :** Forces armées des États-Unis (`A 1234` depuis 1975), préfixes de catégorie, séries des motos et des cyclomoteurs.
 
-**Lacunes:** Aucune déclaration officielle selon laquelle les codes paroissiaux n'ont jamais existé n'a été trouvée. La classification est basée sur la règle de classe de 1952 et les descriptions de format.
+**Lacunes :** Aucune déclaration officielle affirmant qu'il n'y a jamais eu de codes de paroisse n'a été trouvée. Cette appréciation s'appuie sur la règle de 1952 relative aux catégories et sur les descriptions des formats.

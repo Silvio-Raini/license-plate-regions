@@ -1,13 +1,13 @@
 # Bahamas (BS)
 
-**Actuellement:** Deux lettres et quatre chiffres depuis octobre 2016. Les lettres sont attribuées à l'île, avec le nom de l'île ou du district en haut. Documenté officiellement : New Providence a commencé avec AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB et GR. AA est réservé et s'applique à New Providence et Grand Bahama, donc non enregistré comme code d'île. AH et AJ sont affectés à New Providence via un avis de ramassage et une photo de signature, respectivement.
+**Actuel :** Deux lettres et quatre chiffres depuis octobre 2016. Les lettres sont attribuées à l'île, et le nom de l'île ou du district figure en haut. Officiellement attesté : New Providence a commencé par AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB et GR. AA est réservé et vaut pour New Providence et Grand Bahama ; il n'est donc pas enregistré comme code d'île. AH et AJ sont rattachés à New Providence sur la base, respectivement, d'un avis de retrait et d'une photo de plaque.
 
-**Inscriptions :** OpenVan répertorie douze noms imprimés. Des îles supplémentaires ont été ajoutées à la liste des emplacements approuvés depuis 1990 environ.
+**Inscriptions :** OpenVan cite douze noms imprimés. D'autres îles proviennent de la liste des lieux d'immatriculation depuis 1990 environ.
 
-**Historique:** Avant 1990 environ, lettres F, WE, HI, I, N, NP.
+**Historique :** Avant 1990 environ, les lettres F, WE, HI, I, N, NP.
 
-**Lacunes:**
-- La liste complète actuelle des préfixes des îles familiales (Eleuthera, Exuma, Cat Island et autres) n'est pas officiellement publiée.
-- Autres préfixes de New Providence sauf AD, AH et AJ non documentés individuellement.
-- Orthographe exacte des plaques des îles qu'OpenVan ne nomme pas.
-- Si les plaques actuelles indiquent toujours NASSAU.
+**Lacunes :**
+- Aucune liste complète et actuelle des préfixes des Family Islands (Eleuthera, Exuma, Cat Island et autres) n'a été publiée officiellement.
+- En dehors d'AD, AH et AJ, les autres préfixes de New Providence ne sont pas attestés individuellement.
+- Graphie exacte, sur les plaques, du nom des îles que ne cite pas OpenVan.
+- Savoir si les plaques actuelles portent encore NASSAU.

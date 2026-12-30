@@ -1,11 +1,11 @@
 # Niger (NE)
 
-**Preuves actuelles et contradictoires :**
-- Wikipédia anglais, français et allemand : depuis 2005 au format `1A2345`, le premier chiffre est la région. Ces numéros sont répertoriés comme actifs.
-- Matriculas del Mundo : depuis juillet 2017 format deux lettres, quatre chiffres, champ gris à droite avec les lettres de région `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. Ces lettres sont également répertoriées comme actives, en référence à l’absence de confirmation Wikipédia.
+**Actuel, attestations contradictoires :**
+- Wikipédia en anglais, en français et en allemand : depuis 2005, format `1A2345`, le premier chiffre désigne la région. Ces chiffres sont répertoriés comme actifs.
+- Matriculas del Mundo : depuis juillet 2017, format à deux lettres et quatre chiffres, avec à droite un champ gris portant les lettres régionales `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. Ces lettres sont également répertoriées comme actives, avec une mention de l'absence de confirmation par Wikipédia.
 
-**Historique:** Avant 2005, le numéro de région était à la fin. Un objet par chiffre ; l'ancienne position du suffixe se trouve dans les notes.
+**Historique :** Avant 2005, le chiffre régional figurait à la fin. Un objet par chiffre ; la position plus ancienne, en suffixe, est indiquée dans les notes.
 
-**Non enregistré:** Militaires, diplomates, `ARN` de l'administration de l'État. Le numéro de région sur les plaques administratives est le même que dans le système civil.
+**Non enregistré :** Armée, diplomates, `ARN` de l'administration de l'État. Le chiffre régional des plaques administratives est le même que dans le système civil.
 
-**Lacunes:** Il n'est pas clair si la série de numéros de 2005 sera rééditée après 2017. Aucune réglementation officielle sur les codes de lettres n'a été obtenue. Les indicatifs régionaux AOF pour le Niger ne sont pas répertoriés sous forme de liste sur les pages consultées.
+**Lacunes :** Il n'est pas établi si la série de chiffres de 2005 fait encore l'objet de nouvelles attributions après 2017. Aucun règlement officiel sur les codes alphabétiques n'a été consulté. Les codes territoriaux de l'AOF pour le Niger ne sont pas attestés sous forme de liste sur les pages consultées.

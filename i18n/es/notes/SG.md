@@ -1,12 +1,12 @@
 # Singapur (SG)
 
 ## Sistema actual
-Sistema nacional sin referencia regional: La primera letra indica la clase de vehículo (`S` privado, `F` motocicleta, `G` vehículos comerciales ligeros, `X`/`Y` camiones pesados, etc.), seguida del número de serie y la letra de prueba.
+Sistema nacional sin vinculación regional: la primera letra designa la clase de vehículo (`S` privado, `F` motocicleta, `G` vehículos comerciales ligeros, `X`/`Y` camiones pesados, etc.), seguida del número de serie y de una letra de control.
 
 ## Conjunto de datos
-- `PU`: código geográfico único (Pulau Ubin), documentado oficialmente (LTA).
-- `S`: históricamente como la letra de identificación de Singapur dentro de los Asentamientos del Estrecho (allí junto a `P` Penang, `M` Melaka, `W` Provincia de Wellesley, `L` Labuan; ver MY).
+- `PU`: único código geográfico (Pulau Ubin), documentado oficialmente (LTA).
+- `S`: históricamente, letra identificativa de Singapur dentro de los Straits Settlements (junto con `P` Penang, `M` Melaka, `W` Province Wellesley, `L` Labuan; véase MY).
 
 ## No registrado
-- Prefijos de clases de vehículos, series gubernamentales, militares y diplomáticas.
-- `RU` (Uso restringido, incluidos Sentosa y el aeropuerto de Changi) se aplica a múltiples áreas permitidas y no es un código de región único; también el antiguo `SDC` de los autobuses Sentosa (abreviatura del operador).
+- Prefijos de clase de vehículo; series gubernamentales, militares y diplomáticas.
+- `RU` (Restricted Use, entre otros Sentosa y Changi Airport) se aplica a varias zonas autorizadas y no es un código regional específico; lo mismo ocurre con el antiguo `SDC` de los autobuses de Sentosa (código del operador).

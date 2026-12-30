@@ -1,7 +1,7 @@
 # Samoa (WS)
 
-**Actuellement:** Série numérique, format 1234, slogan « Penina ole Pasefika ». Pas de code région.
+**Actuel :** Série numérique, format 1234, slogan « Penina ole Pasefika ». Aucun code régional.
 
-**Historique:** Séries plus anciennes également numériques. « Gouvernement ». indique les véhicules du gouvernement.
+**Historique :** Les séries plus anciennes étaient également numériques. « Govt. » identifie les véhicules gouvernementaux.
 
-**Lacunes:** Aucun code d'île trouvé pour Upolu ou Savaiʻi.
+**Lacunes :** Aucun code d'île trouvé pour Upolu ou Savaiʻi.

@@ -1,7 +1,7 @@
-# Fuentes BE (consultado el 30.12.2026)
+# Fuentes BE (consultadas el 30.12.2026)
 
 - https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/een-voertuig-inschrijven/europese-nummerplaat (oficial)
-- https://francoplaque.fr/site_html/ressources/B_HISTOR.pdf (historial, número de bloques por provincia)
+- https://francoplaque.fr/site_html/ressources/B_HISTOR.pdf (historia, bloques de números por provincia)
 - https://nl.wikipedia.org/wiki/Belgisch_kenteken
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_belge
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belgium

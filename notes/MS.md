@@ -1,7 +1,7 @@
 # Montserrat (MS)
 
-**Current:** First letter indicates the type of vehicle (M private, R rental, H taxi).
+**Current:** The first letter indicates the vehicle type (M private, R rental, H taxi).
 
-**Historical:** No Parish Codes found.
+**Historical:** No parish codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.

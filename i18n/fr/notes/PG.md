@@ -1,17 +1,17 @@
 # Papouasie-Nouvelle-Guinée (PG)
 
-**Actuellement:** Depuis 1993 environ, la première lettre de la série ABC 123 désigne la province de l'édition. Jiwaka utilise le préfixe JWK. Selon Wikipédia, les plaques d'immatriculation des motos sont des éditions nationales ; un échantillon CA-003 indique seulement une série provinciale planifiée.
+**Actuel :** Depuis environ 1993, la première lettre de la série ABC 123 indique la province de délivrance. Jiwaka utilise le préfixe JWK. Selon Wikipédia, les plaques de moto relèvent de séries nationales ; un spécimen CA-003 laisse seulement supposer une série provinciale en projet.
 
-**Non enregistré:**
-- A était la série nationale de 1975 à 1993 environ et ne désigne pas une province.
-- P est réservé aux véhicules du gouvernement provincial, Z au gouvernement national. Q n'est pas émis.
-- Taxi T, PMV P, Hire H et Trailer TR sont des types de véhicules.
-- Diplomates DC et Consulats CC.
+**Non enregistré :**
+- A était la série nationale de 1975 à environ 1993 et ne désigne aucune province.
+- P est réservé aux véhicules des gouvernements provinciaux, Z au gouvernement national. Q n'est pas attribué.
+- Taxi T, PMV P, Hire H et remorque TR sont des types de véhicules.
+- Diplomates DC et consulats CC.
 
-**Lacunes:**
-- Aucune liste officielle de Motor Vehicle Insurance Limited n'a été trouvée. L'attribution suit Wikipédia, retenue contre deux listes secondaires.
-- H : Wikipédia « Highlands Province », autres listes « Western Highlands ». Le nom Wikipédia est dans le jeu de données, la contradiction est notée dans les notes.
-- W : Wikipédia « Wewak Province », autres listes « East Sepik ». Noté également.
-- Enga : aucune lettre distincte utilisée.
-- Les plaques territoriales historiques TP (Territoire de Papouasie), TNG (Territoire de Nouvelle-Guinée) et TP&NG sont mentionnés dans Wikipédia, mais la position exacte sur la plaque n'y est pas décrite. Par conséquent, non enregistré comme objet de code.
-- La série spéciale Bougainville ABA/ABB de 2010 est une série promotionnelle, et non un code provincial supplémentaire en dehors de U.
+**Lacunes :**
+- Aucune liste officielle de Motor Vehicle Insurance Limited n'a été trouvée. La correspondance suit Wikipédia, après comparaison avec deux listes secondaires.
+- H : Wikipédia « Highlands Province », d'autres listes « Western Highlands ». Le jeu de données reprend la dénomination de Wikipédia ; la contradiction est signalée dans les notes.
+- W : Wikipédia « Wewak Province », d'autres listes « East Sepik ». Signalé de la même manière.
+- Enga : aucune lettre propre attestée.
+- Les marques territoriales historiques TP (Territory of Papua), TNG (Territory of New Guinea) et TP&NG sont mentionnées dans Wikipédia, mais leur emplacement exact sur la plaque n'y est pas décrit. Non enregistré comme objet code pour cette raison.
+- La série spéciale ABA/ABB de Bougainville de 2010 est une série promotionnelle, et non un code provincial supplémentaire à côté de U.

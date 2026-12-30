@@ -1,7 +1,7 @@
-# Isle of Man (IM)
+# IM (Isle of Man)
 
-3 entries, all active.
+3 records, all active.
 
-- No sub-regions. MN, MAN and MANX characterize the island as a whole.
-- Current standard format since 1987: `BMN 123 A`. The first and last letters are serial letters with no reference to location and are therefore not listed individually.
-- Not included: MNA (dealer license plate).
+- No subregions. MN, MAN and MANX identify the island as a whole.
+- Current standard format since 1987: `BMN 123 A`. The first and last letters are series letters with no link to a location and are therefore not listed individually.
+- Not included: MNA (dealer plate).

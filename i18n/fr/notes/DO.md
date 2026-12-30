@@ -1,9 +1,9 @@
 # République dominicaine (DO)
 
-**Actuellement:** Depuis 2003 (décret 726-03), la première lettre indique le type de véhicule, et non la province. Une loi de 2008 qui exigeait des noms provinciaux et des couleurs provinciales n'est pas appliquée sur les plaques de circulation.
+**Actuel :** Depuis 2003 (Decreto 726-03), la première lettre désigne le type de véhicule et non la province. Une loi de 2008 qui imposait les noms et les couleurs des provinces n'est pas appliquée sur les plaques en circulation.
 
-**Historique :** 1996–2003, format LA-B123. La deuxième lettre désignait la Collecturía. Seul B = Santo Domingo est attesté. La DGII citait comme exemples Los Mina, La Romana et Santiago, sans lettres.
+**Historique :** 1996–2003, format LA-B123. La deuxième lettre désignait la Collecturía. Seul B = Santo Domingo est attesté. La DGII a cité en exemple Los Mina, La Romana et Santiago, sans lettres.
 
-**Cas particuliers:** Les ED et les EM sont des plaques d'immatriculation de l'État municipal et ne sont pas enregistrées.
+**Cas particuliers :** ED et EM sont des plaques d'État municipales et ne sont pas enregistrées.
 
-**Lacunes:** Liste complète des lettres de la Collectorías 1996-2003. Série plus ancienne avant 1996 sans lettres régionales documentées.
+**Lacunes :** Liste complète des lettres des Collecturías 1996–2003. Séries plus anciennes, antérieures à 1996, sans lettres régionales attestées.

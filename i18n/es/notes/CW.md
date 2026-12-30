@@ -1,7 +1,7 @@
 # Curazao (CW)
 
-**Actual:** Los prefijos indican el tipo de vehículo (A, B, D y otros para autos particulares; taxi TX; motocicleta MF). Sin códigos de distrito.
+**Actual:** Los prefijos indican el tipo de vehículo (A, B, D y otros para automóviles particulares; TX taxi; MF motocicleta). Sin códigos de distrito.
 
-**Histórico:** No se encontraron códigos de región.
+**Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.

@@ -1,15 +1,15 @@
 # Botsuana (BW)
 
-**Actual:** A nivel nacional desde aproximadamente 1995 `B` + tres números + tres letras, sin referencia de ubicación. Por lo tanto, no hay códigos de región activos.
+**Actual:** Desde 1995 aproximadamente, `B` + tres dígitos + tres letras en todo el país, sin vínculo con ninguna localidad. Por eso no hay códigos regionales activos.
 
-**Histórico (todos `is_active: false`):**
-- Protectorado e independencia temprana: prefijos `BPA`–`BPL` para doce distritos.
-- Posteriormente hasta aproximadamente 1995: dos letras, la segunda designaba el lugar (`BA` Francistown a `BL` Mochudi). Authorandbookinfo.com menciona además `BM`, `BO`, `BP`, `BR`, `BS`, `BT` y `BZ`.
-- Desde 1984 en Gaborone una letra con sufijo; `D` para Gaborone está documentado en `BD 4762 D`.
+**Histórico (todos con `is_active: false`):**
+- Protectorado y primeros años de independencia: prefijos `BPA`–`BPL` para doce distritos.
+- Después, hasta 1995 aproximadamente: dos letras, la segunda de las cuales designaba la localidad (de `BA` Francistown a `BL` Mochudi). authorandbookinfo.com indica además `BM`, `BO`, `BP`, `BR`, `BS`, `BT` y `BZ`.
+- A partir de 1984, una letra como sufijo en Gaborone; `D` está documentada para Gaborone en `BD 4762 D`.
 
-**No registrado:** `BPX` y `BX` (Gobierno), `BDF` (Fuerzas Armadas), Diplomáticos.
+**No registrado:** `BPX` y `BX` (gobierno), `BDF` (fuerzas armadas), diplomáticos.
 
-**Lagunas:**
-- Los códigos adicionales `BM`–`BT` y `BZ` solo están disponibles en una fuente.
-- No se encontró una lista completa de 1984 letras de sufijo distintas de `D` para Gaborone.
-- Las fuentes se contradicen sobre si el sistema de distritos terminó en 1995 o 1996 (alrededor de 1995 o 1996).
+**Lagunas**
+- Los códigos adicionales `BM`–`BT` y `BZ` solo figuran en una fuente.
+- Aparte de `D` para Gaborone, no se encontró ninguna lista completa de las letras usadas como sufijo en 1984.
+- Las fuentes se contradicen sobre si el sistema de distritos terminó en 1995 o en 1996 (1995 aproximadamente y 1996, respectivamente).

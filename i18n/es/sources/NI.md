@@ -1,4 +1,4 @@
-# Fuentes NI (consultado el 30.12.2026)
+# Fuentes NI (consultadas el 30.12.2026)
 
 - http://legislacion.asamblea.gob.ni/normaweb.nsf/d0c69e2c91d9955906256a400077164a/08c7dda585213ce7062570a10057e175?OpenDocument=
 - https://www.laprensani.com/2005/06/20/nacionales/1379792-gran-retraso-en-cambio-de-placas

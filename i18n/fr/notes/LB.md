@@ -1,18 +1,18 @@
 # Liban (LB)
 
 ## Système actuel
-Depuis 1998, la plaque privée commence par une lettre latine du bureau d'immatriculation. Le guide ROADPOL montre également la lettre arabe. La lettre latine est dans l'ensemble des données, l'arabe est `notes`, pour autant que la source le mentionne.
+Depuis 1998, la plaque privée commence par une lettre latine désignant le bureau d'immatriculation. Le guide ROADPOL montre en plus la lettre arabe. Le jeu de données indique la lettre latine ; la lettre arabe figure dans `notes` lorsque la source la donne.
 
 ## Jeu de données
-- Active : `B` Beyrouth, `Y` Aley, `G` Jounieh, `N` Nabatäa, `O` Ouzai, `S` Sidon, `T` Tripoli, `Z` Zahle.
-- Non utilisé: `K` Baalbek.
+- Actifs : `B` Beyrouth, `Y` Aley, `G` Jounieh, `N` Nabatieh, `O` Ouzai, `S` Sidon, `T` Tripoli, `Z` Zahle.
+- Non utilisé : `K` Baalbek.
 
 ## Non enregistré
-- `A`: défini ensuite à des numéros plus anciens sans lettres locales.
-- `J`, `R`, `MP`: juges, dignitaires religieux, représentants.
-- `M`, `C`, `D`, `P`: motos, commerce, diplomates, transports en commun.
+- `A` : ajouté après coup aux anciens numéros dépourvus de lettre de localité.
+- `J`, `R`, `MP` : juges, dignitaires religieux, députés.
+- `M`, `C`, `D`, `P` : motos, commerce, diplomates, transports publics.
 
 ## Lacunes
-- `S` est attribué à Sidon par Wikipedia et Globallicenseplates, par ROADPOL et matriculasdelmundo Sour/Tyre.
-- `Y` et `K` manquent chez matriculasdelmundo et dans le guide ROADPOL de 2023. Wikipédia et globallicenseplates citent les deux.
-- Wikipedia assigne Baalbek au gouvernorat de Bekaa, les plaques de licence de Baalbek-Hermel.
+- Wikipédia et globallicenseplates attribuent `S` à Sidon, ROADPOL et matriculasdelmundo à Sour/Tyre.
+- `Y` et `K` manquent sur matriculasdelmundo et dans le guide ROADPOL de 2023. Wikipédia et globallicenseplates citent les deux.
+- Wikipédia rattache Baalbek au gouvernorat de la Bekaa, globallicenseplates à celui de Baalbek-Hermel.

@@ -1,7 +1,7 @@
-# St. Vincent & Grenadines (VC)
+# St. Vincent and the Grenadines (VC)
 
-**Current:** P plus numbers for private vehicles; T, H, D indicate the vehicle type. No island codes for the Grenadines.
+**Current:** P followed by digits for private vehicles; T, H, D indicate the vehicle type. No island codes for the Grenadines.
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.

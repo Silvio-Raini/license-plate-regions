@@ -1,18 +1,18 @@
 # Lebanon (LB)
 
 ## Current system
-Since 1998, the private plate begins with a Latin letter of the registration office. The ROADPOL guide also shows the Arabic letter. The Latin letter is in the data set, the Arabic one is `notes`, as far as the source mentions it.
+Since 1998, private plates have begun with a Latin letter denoting the registration office. The ROADPOL guide additionally shows the Arabic letter. The dataset gives the Latin letter, with the Arabic one in `notes` where the source provides it.
 
 ## Dataset
-- Active: `B` Beirut, `Y` Aley, `G` Jounieh, `N` Nabatäa, `O` Ouzai, `S` Sidon, `T` Tripoli, `Z` Zahle.
+- Active: `B` Beirut, `Y` Aley, `G` Jounieh, `N` Nabatieh, `O` Ouzai, `S` Sidon, `T` Tripoli, `Z` Zahle.
 - Not in use: `K` Baalbek.
 
 ## Not recorded
-- `A`: subsequently set to older numbers without local letters.
-- `J`, `R`, `MP`: judges, religious dignitaries, representatives.
-- `M`, `C`, `D`, `P`: motorcycles, trade, diplomats, public transport.
+- `A`: added later to older numbers that had no place letter.
+- `J`, `R`, `MP`: judges, religious dignitaries, members of parliament.
+- `M`, `C`, `D`, `P`: motorcycles, commerce, diplomats, public transport.
 
 ## Gaps
-- `S` is assigned to Sidon by Wikipedia and globallicenseplates, by ROADPOL and matriculasdelmundo Sour/Tyre.
-- `Y` and `K` are missing from matriculasdelmundo and the ROADPOL guide from 2023. Wikipedia and globallicenseplates mention both.
-- Wikipedia assigns Baalbek to the Bekaa Governorate, globallicenseplates Baalbek-Hermel.
+- Wikipedia and globallicenseplates assign `S` to Sidon, while ROADPOL and matriculasdelmundo assign it to Sour/Tyre.
+- `Y` and `K` are missing from matriculasdelmundo and from the 2023 ROADPOL guide. Wikipedia and globallicenseplates list both.
+- Wikipedia places Baalbek in Bekaa Governorate, globallicenseplates in Baalbek-Hermel.

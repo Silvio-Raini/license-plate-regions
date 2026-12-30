@@ -1,5 +1,5 @@
 [
-  {"country_code": "BQ", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Bonaire", "parent_region": "Niederlande", "is_active": true, "notes": "Les voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) désignent le type de véhicule."},
-  {"country_code": "BQ", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Sint Eustatius", "parent_region": "Niederlande", "is_active": true, "notes": "Les voitures particulières commencent par E."},
-  {"country_code": "BQ", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Saba", "parent_region": "Niederlande", "is_active": true, "notes": "Les voitures particulières commencent par S ; R ou D désignent le type de véhicule."}
+  {"country_code": "BQ", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Bonaire", "parent_region": "Niederlande", "is_active": true, "notes": "Les plaques des voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) indiquent le type de véhicule."},
+  {"country_code": "BQ", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Sint Eustatius", "parent_region": "Niederlande", "is_active": true, "notes": "Les plaques des voitures particulières commencent par E."},
+  {"country_code": "BQ", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Saba", "parent_region": "Niederlande", "is_active": true, "notes": "Les plaques des voitures particulières commencent par S ; R ou D indique le type de véhicule."}
 ]

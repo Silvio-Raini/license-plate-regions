@@ -1,4 +1,4 @@
-# Fuentes BA (consultado el 30.12.2026)
+# Fuentes BA (Bosnia y Herzegovina), consultadas el 30.12.2026
 
 ## Otras fuentes
 - https://plates.gaja.hu/bih/hb/codes.html

@@ -1,23 +1,23 @@
 # Brésil (BR)
 
-**Actuellement:** Depuis septembre 2018, plaque Mercosur `ABC1D23` (premier Rio de Janeiro, à l'échelle nationale jusqu'en 2020). Les plaques grises RENAVAM `ABC·1234` (1990 à 2020 environ) restent valables. Les trois premières lettres montrent l'Unidade federativa de la première immatriculation ; la combinaison reste avec le véhicule. La plaque actuelle du Mercosur porte `BRASIL`, le symbole du Mercosur, le drapeau brésilien et `BR`, mais aucun signe UF ni aucun nom de communauté. Les premières plaques du Mercosur (septembre-novembre 2018) portaient encore le drapeau national et les armoiries municipales ; La résolution 748/2018 a supprimé cela.
+**Actuel :** Plaque Mercosur `ABC1D23` depuis septembre 2018 (d'abord à Rio de Janeiro, puis généralisée à tout le pays jusqu'en 2020). Les plaques grises RENAVAM `ABC·1234` (de 1990 à 2020 environ) restent valables. Les trois premières lettres indiquent l'Unidade federativa de première immatriculation ; la combinaison reste attachée au véhicule. La plaque Mercosur actuelle porte `BRASIL`, l'emblème du Mercosur, le drapeau brésilien et `BR`, mais ni sigle d'UF ni nom de commune. Les premières plaques Mercosur (sept.–nov. 2018) portaient encore le drapeau de l'État et les armoiries de la commune ; la Resolução 748/2018 les a supprimés.
 
-`is_active: true` ne s'applique qu'aux préfixes à trois lettres de la série la plus récemment occupée de chaque UF (en décembre 2026). Les attributions sont attribuées sur une base continue au sein de la série ; les premiers préfixes sont peut-être déjà épuisés. UF Siglas et les noms de communautés ne figurent que sur la tarjeta des plaques grises et sont donc `false`.
+`is_active: true` ne s'applique qu'aux préfixes à trois lettres de la dernière série attestée de chaque UF (état en décembre 2026). Au sein de la série, l'attribution se fait dans l'ordre ; les premiers préfixes peuvent déjà être épuisés. Les sigles d'UF et les noms de communes ne figurent plus que sur la tarjeta des plaques grises et sont donc à `false`.
 
-**Historique enregistré:**
-- Signes des 27 UF ; `GB`, `Distrito Federal` et `Guanabara` pour Rio avant 1975 et 1960, respectivement.
-- Tous les préfixes de trois lettres attribués depuis 1990, épelés individuellement. `SAV` est divisé : São Paulo seulement `SAV 0001–1000` (à partir de 09/2009), le reste plus tard Ceará.
-- `RIO` (Rio de Janeiro, du 09/2018).
-- « Placa paulistinha » (São Paulo, non reconnue par la loi fédérale) : `S`, `SA`, `SB`, `SC`, `SG`, `SJ`, `SO`, `SP`, `SR`, `SS`, `ST`.
-- Tous les 5571 noms de communautés IBGE pouvant apparaître sur la tarjeta. Les DETRAN étaient autorisés à raccourcir les noms longs ; Les réductions ne sont pas enregistrées, seulement le nom officiel. 232 noms apparaissent dans plus d'un état et sont différenciés par `parent_region`.
+**Codes historiques enregistrés :**
+- Sigles des 27 UF ; `GB`, `Distrito Federal` et `Guanabara` pour Rio avant 1975 ou 1960, selon le cas.
+- Tous les préfixes à trois lettres attribués à partir de 1990, énumérés un par un. `SAV` est partagé : São Paulo seulement `SAV 0001–1000` (à partir de 09/2009), le reste plus tard au Ceará.
+- `RIO` (Rio de Janeiro, à partir de 09/2018).
+- « Placa paulistinha » (São Paulo, non reconnue par le droit fédéral) : `S`, `SA`, `SB`, `SC`, `SG`, `SJ`, `SO`, `SP`, `SR`, `SS`, `ST`.
+- L'ensemble des 5571 noms de communes de l'IBGE qui pouvaient figurer sur la tarjeta. Les DETRAN pouvaient raccourcir les noms longs ; les formes raccourcies ne sont pas enregistrées, seul le nom officiel l'est. 232 noms existent dans plus d'un État et sont distingués au moyen de `parent_region`.
 
-**Cas particuliers et lacunes:**
-- `position` est `prefix` car le schéma ne reconnaît pas de bande supérieure. Il s'agit de l'inscription ci-dessus ou au début de la combinaison.
-- Aucune table maîtresse nationale des séries trouvée. La base est la Wikipédia espagnole (décembre 2026, avec références SENATRAN), comparée à la Wikipédia anglaise (janvier 2026) et à Vehiclesdb. Paraná `VDB–VGX` est confirmé par SENATRAN-Despacho 10438.
-- Piauí `VGY–VHJ` est inclus (liste alphabétique avec Despacho 11957) ; le tableau des états sur la même page dit « cita requerida », le texte du Despacho n'a pas été lu.
-- Acre `VHK–VHP` manquant : uniquement des informations non fondées et la table d'état chevauche celle de Piauí `VHJ`. La dernière série d'acres attestés reste `SQQ–SQU`.
-- Les listes plus anciennes se terminent plus courtes à Santa Catarina (`TPI–TQE` au lieu de `TPI–TQN`), Tocantins (`TVA–TVD` au lieu de `TVA–TVJ`), Pernambuco (`UHJ–UII` au lieu de `UHJ–UIU`) et Amapá (`UKO–UKQ` au lieu de `UKO–UKR`). La liste de décembre 2026 est incluse.
-- Des préfixes à deux lettres 1970-1990 ont été attribués aux communes, mais aucune liste nationale complète n'a été trouvée. Les exemples individuels (`FS` Itaguaí, `KN` Paracambi, Taxi `TA` Rio) ne sont pas inclus sous forme de liste.
-- 1901-1941 et 1941-1969 : Certains noms de communautés figuraient sur la plaque, sans codes standardisés et sans liste complète.
-- Symboles historiques `FN` (Fernando de Noronha) et `AR` (Acre) uniquement dans une source secondaire incorrecte ; non inclus.
-- Pas de plaques d'immatriculation particulières (diplomates, autorités, véhicules officiels).
+**Cas particuliers et lacunes :**
+- `position` vaut `prefix`, car le schéma ne prévoit pas de bande supérieure. Il s'agit de l'inscription placée au-dessus ou au début de la combinaison.
+- Aucun tableau de référence national des séries n'a été trouvé. La base est Wikipédia en espagnol (décembre 2026, avec des renvois à la SENATRAN), vérifiée par rapport à Wikipédia en anglais (janvier 2026) et à vehiclesdb. Paraná `VDB–VGX` est confirmé par le Despacho 10438 de la SENATRAN.
+- Piauí `VGY–VHJ` est inclus (liste alphabétique avec le Despacho 11957) ; le tableau des États de la même page porte la mention « cita requerida », et le texte du Despacho n'a pas été lu.
+- Acre `VHK–VHP` manque : simple indication non attestée, et le tableau des États chevauche Piauí `VHJ`. La dernière série attestée de l'Acre reste `SQQ–SQU`.
+- Les listes plus anciennes s'arrêtent plus tôt pour Santa Catarina (`TPI–TQE` au lieu de `TPI–TQN`), Tocantins (`TVA–TVD` au lieu de `TVA–TVJ`), Pernambuco (`UHJ–UII` au lieu de `UHJ–UIU`) et Amapá (`UKO–UKQ` au lieu de `UKO–UKR`). C'est la liste de décembre 2026 qui est incluse.
+- Les préfixes à deux lettres de 1970–1990 étaient attribués aux communes, mais aucune liste nationale complète n'a été trouvée. Les exemples isolés (`FS` Itaguaí, `KN` Paracambi, taxi `TA` Rio) ne sont pas inclus sous forme de liste.
+- 1901–1941 et 1941–1969 : les noms de communes figuraient parfois sur la plaque, sans codes normalisés ni liste complète.
+- Sigles historiques `FN` (Fernando de Noronha) et `AR` (Acre) présents uniquement dans une source secondaire erronée ; non inclus.
+- Pas de plaques spéciales (diplomates, administrations, véhicules officiels).

@@ -1,11 +1,11 @@
 # Monténégro (ME)
 
-**Système actuel:** 25 codes de communes (Pravilnik, Sl. list CG 10/2015 à 23/2024). Code à l'avant (`prefix`).
+**Système actuel :** 25 codes de commune (Pravilnik, Sl. list CG 10/2015 à 23/2024). Code en tête (`prefix`).
 
-**Particularités:**
-- Tuzi : Le texte du règlement s'appelle « TU », mais depuis le 19.07.2019 des plaques avec TZ (RTCG, norme, commune de Tuzi) sont émis.
-- Les plaques plus anciennes datant de la RF de Yougoslavie (jusqu'en juin 2008) utilisaient les mêmes codes de localité, qui sont toujours en vigueur aujourd'hui.
+**Particularités**
+- Tuzi : le texte du règlement indique « TU », mais ce sont des plaques portant TZ qui sont délivrées depuis le 19.07.2019 (RTCG, Standard, commune de Tuzi). C'est TZ qui est enregistré.
+- Les plaques plus anciennes, datant de l'époque de la République fédérale de Yougoslavie (jusqu'en juin 2008), utilisaient les mêmes codes de localité que ceux encore en vigueur aujourd'hui.
 
-**Historique:** Historique : IG (Ivangrad, aujourd'hui Berane), TG (Titograd, aujourd'hui Podgorica).
+**Historique :** IG (Ivangrad, aujourd'hui Berane), TG (Titograd, aujourd'hui Podgorica).
 
-**Lacunes:** Aucune connue.
+**Lacunes :** Aucune connue.

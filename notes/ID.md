@@ -1,27 +1,27 @@
 # Indonesia (ID)
 
 ## Current system
-The plate has the area abbreviation (1-2 letters) on the front, then the number, then the series letters. Perpol 7/2021 specifies the area abbreviations and their circumference; the assignment of the series letters to Kabupaten/Kota “diatur oleh Kapolda” and is not in the regulation. The series letters are therefore recorded according to the tables of the Indonesian Wikipedia, separated into motorcycles and cars and combined here.
+The plate shows the area code (1–2 letters) first, then the number, then the series letters. Perpol 7/2021 sets the area codes and the districts they cover; the allocation of series letters to Kabupaten/Kota is “diatur oleh Kapolda” and is not stated in the regulation. The series letters are therefore recorded according to the tables of the Indonesian Wikipedia, which separate motorcycles and passenger cars and are combined here.
 
-In most areas, the first series letter identifies the district (`position: embedded`). In Jawa Tengah (G, H, K, R, AA, AD) and Sulawesi Tenggara (DT) it is the last serial letter (`position: suffix`). Both positions occur in Kepulauan Riau (BP).
+In most areas the first series letter denotes the district (`position: embedded`). In Jawa Tengah (G, H, K, R, AA, AD) and Sulawesi Tenggara (DT) it is the last series letter (`position: suffix`). In Kepulauan Riau (BP) both positions occur.
 
 ## Dataset
-- 61 current area abbreviations, checked against Perpol 7/2021, the English Wikipedia and for the Papua provinces against Korlantas or Polda Papua.
-- Regional series letters and listed special series: BM XA–XJ and XK–XZ, Semarang AAG–FAG, Balaraja VAA–VZA, VAB, VBB and XLA–XLK.
-- `code` is just the serial character, not the prefix. The corresponding prefix is in `notes` because the same letter means different districts under different prefixes.
+- 61 current area codes, checked against Perpol 7/2021, the English Wikipedia and, for the Papua provinces, against Korlantas and Polda Papua.
+- Regional series letters and special series written out in full: BM XA–XJ and XK–XZ, Semarang AAG–FAG, Balaraja VAA–VZA, VAB, VBB and XLA–XLK.
+- `code` is only the series character, not the prefix. The corresponding prefix is given in `notes`, because the same letter denotes different districts under different prefixes.
 - Historical: BR, DF, DS, and BP for Belitung (1917).
 - Non-motorized: SB, YB, YK, KS, BS.
 
 ## Not recorded
 - Government, military, diplomatic and official plates (RI, CD, RF and similar).
-- Pure serial letters without circular reference.
-- Colonial examples CH, SB and SOK; SB is now the Becak abbreviation of Surabaya, the old meaning is not documented as a complete list.
+- Mere series letters with no link to a district.
+- Colonial examples CH, SB and SOK; SB is now the becak code of Surabaya, and the old meaning is not documented as a complete list.
 
 ## Gaps
-- No official complete list of series letters. detik (04/25/2024, according to Daihatsu and Auto2000) differs in many assignments, including Aceh, Tapanuli, Riau Islands, Jawa Timur and the Papua areas before 2024. The Indonesian Wikipedia is adopted, not the different list.
-- In the Wikipedia table itself contradictory and therefore omitted: AG K and AG O, DR D, KT J and KT S.
-- PG: Mamberamo Tengah and Yalimo without letters (`-*`). PS: Asmat and Mappi without letters.
-- Old PA letters of the districts that split off in 2024 are no longer listed in the current PA table and have not been reconstructed.
-- Perpol 7/2021 places Mojokerto and Jombang under W; The plate tables and the English Wikipedia are placed under S. The plate tables have been adopted.
-- Ibu Kota Nusantara does not have its own abbreviation in the verified sources; the area is below KT.
-- It has not been separately confirmed whether the Becak and carriage abbreviations will be reissued in 2026.
+- No complete official list of the series letters. detik (25.04.2024, based on Daihatsu and Auto2000) differs in many allocations, including Aceh, Tapanuli, the Riau Islands, Jawa Timur and the Papua areas before 2024. The Indonesian Wikipedia has been adopted, not the divergent list.
+- Contradictory within the Wikipedia table itself and therefore omitted: AG K and AG O, DR D, KT J and KT S.
+- PG: Mamberamo Tengah and Yalimo without a letter (`-*`). PS: Asmat and Mappi without a letter.
+- Old PA letters of the districts split off in 2024 are no longer listed in the current PA table and have not been reconstructed.
+- Perpol 7/2021 places Mojokerto and Jombang under W; the plate tables and the English Wikipedia place them under S. The plate tables have been adopted.
+- Ibu Kota Nusantara has no code of its own in the sources checked; the area falls under KT.
+- Whether the becak and carriage codes are still being issued for new registrations in 2026 has not been separately confirmed.

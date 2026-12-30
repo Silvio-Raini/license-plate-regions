@@ -1,7 +1,7 @@
 # Bouvet Island (BV)
 
-**Result:** `[]`. No license plates, no region codes.
+**Result:** `[]`. No plates, no regional codes.
 
-**Background:** Uninhabited Norwegian sideland, nature reserve since 1971, without roads. Only occasional research stays (Norvegia station).
+**Background:** Uninhabited Norwegian dependency, a nature reserve since 1971, with no roads. Only occasional research visits (Norvegia station).
 
-**Gaps:** No official Norwegian statement specifically regarding license plates found.
+**Gaps:** No official Norwegian statement found specifically on license plates.

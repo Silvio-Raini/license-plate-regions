@@ -1,17 +1,17 @@
 # Romania (RO)
 
 ## Current system
-42 abbreviations (41 districts and Bucharest), format `AB 12 CDE`, Bucharest also `B 123 ABC`. All active.
+42 codes (41 counties and Bucharest), format `AB 12 CDE`, in Bucharest also `B 123 ABC`. All active.
 
-## Historical entries
-- Pre-war period (table 1913), interwar period, region identifiers 1950–1952 and 1960–1968.
-- Until 1966 format number abbreviation (`150-Cv`, hence `suffix`), 1966–1992 `1-PL-1234` (`embedded`).
-- The same abbreviation and the same region are combined in one entry; the periods are in `notes`. The same abbreviation for another region results in a separate entry.
-- Several interwar abbreviations refer to areas that are now in Moldova, Ukraine or Bulgaria; they just stand here.
-- In 1983 IF was deleted (Ilfov then `9-B`), CL and GR were added; IF again since 2005.
+## Historical records
+- Pre-war period (1913 table), interwar period, regional identifiers 1950–1952 and 1960–1968.
+- Until 1966, number-code format (`150-Cv`, hence `suffix`); 1966–1992 `1-PL-1234` (`embedded`).
+- Occurrences of the same code for the same region are combined in a single record; the periods are given in `notes`. The same code for a different region gets a separate record.
+- Several interwar codes relate to territories that are now in Moldova, Ukraine or Bulgaria; they are listed only here.
+- In 1983 IF was withdrawn (Ilfov then used `9-B`) and CL and GR were added; IF has been back in use since 2005.
 
 ## Gaps
-- The historical tables come from en.wikipedia. Only the interwar period has been cross-checked with ru.wikipedia. Deviations there: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
-- The spelling of the abbreviations from 1913 (with spaces in the source, e.g. “P t”) has been combined.
-- City abbreviations 1908–1913 beyond Bc as well as the short-lived Transnistria plates 1941–1944 (`Tr-Nummer-Ortskürzel`, only Ods documented) are missing.
-- Yellow municipal plates (without a uniform format) are not recorded.
+- The historical tables come from en.wikipedia. Only the interwar period has been cross-checked against ru.wikipedia. Discrepancies there: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
+- The 1913 codes (written with a space in the source, e.g. “P t”) are written here without the space.
+- City codes from 1908–1913 other than Bc are missing, as are the short-lived Transnistria plates of 1941–1944 (`Tr-Nummer-Ortskürzel`, only Ods documented).
+- Yellow municipal plates (with no uniform format) are not recorded.

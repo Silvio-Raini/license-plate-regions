@@ -1,5 +1,5 @@
 [
-  {"country_code": "IM", "code": "MN", "position": "embedded", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Marks the entire island. Currently e.g. BMN 123 A (the letter before MN is a serial letter); older forms MN 1234 and 1234 MN."},
-  {"country_code": "IM", "code": "MAN", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Marks the entire island. Shapes etc. MAN 1234, MAN 123 A, 1234 MAN; still available as a personalized license plate."},
-  {"country_code": "IM", "code": "MANX", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Marks the entire island. MANX 1-999 or 1-999 MANX as your personalized license plate."}
+  {"country_code": "IM", "code": "MN", "position": "embedded", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifies the whole island. Currently e.g. BMN 123 A (the letter before MN is a series letter); older forms MN 1234 and 1234 MN."},
+  {"country_code": "IM", "code": "MAN", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifies the whole island. Forms include MAN 1234, MAN 123 A, 1234 MAN; still available as a personalized plate."},
+  {"country_code": "IM", "code": "MANX", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifies the whole island. MANX 1–999 or 1–999 MANX as a personalized plate."}
 ]

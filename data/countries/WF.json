@@ -1,4 +1,4 @@
 [
-  {"country_code": "WF", "code": "WF", "position": "suffix", "code_type": "letters", "region_name": "Wallis-et-Futuna", "parent_region": "Frankreich", "is_active": true, "notes": "Current normal series: digits followed by WF. Since January 2, 1977. Denotes the entire territory, not Wallis or Futuna separately."},
-  {"country_code": "WF", "code": "WF", "position": "prefix", "code_type": "letters", "region_name": "Wallis-et-Futuna", "parent_region": "Frankreich", "is_active": false, "notes": "Historical: Prefix WF from September 1967 until the change to the suffix in 1977. Francoplaque: WF 0101 to WF 0399, later WF 1000 to WF 1157."}
+  {"country_code": "WF", "code": "WF", "position": "suffix", "code_type": "letters", "region_name": "Wallis-et-Futuna", "parent_region": "Frankreich", "is_active": true, "notes": "Current standard series: digits followed by WF. Since 2 January 1977. Identifies the territory as a whole, not Wallis or Futuna separately."},
+  {"country_code": "WF", "code": "WF", "position": "prefix", "code_type": "letters", "region_name": "Wallis-et-Futuna", "parent_region": "Frankreich", "is_active": false, "notes": "Historical: prefix WF from September 1967 until the switch to the suffix in 1977. Francoplaque: WF 0101 to WF 0399, later WF 1000 to WF 1157."}
 ]

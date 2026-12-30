@@ -1,13 +1,13 @@
 # Denmark (DK)
 
-**Current:** nationwide consecutive license plates (two letters, five digits) with no regional reference. Central register from April 1, 1966, no geographical reference nationwide since January 1, 1969.
+**Current:** plates numbered sequentially nationwide (two letters, five digits) with no regional link. Central register from 1.4.1966; since 1.1.1969 there has been no geographical link anywhere in the country.
 
 **Historical (all `is_active: false`):**
-- 1903–1958: one letter per office or city of Copenhagen.
-- 1958–1968: two letters per registration district (`region_name` = district, `parent_region` = office).
+- 1903–1958: one letter for each county and for the City of Copenhagen.
+- 1958–1968: two letters per registration district (`region_name` = district, `parent_region` = county).
 
-**Special cases:** Historical plates for classic cars (since 1997 one letter, since 2011 two) reuse the old identifiers.
+**Special cases:** Historical plates for classic vehicles (one letter since 1997, two since 2011) reuse the old identifiers.
 
 **Gaps / not included:**
-- Greenland (GL) is not included (own ISO code, not assigned to an editor in this package).
-- Numerical identifiers of the registration offices on sample and border plates are missing.
+- Greenland (GL) is not included (separate ISO code, not assigned to any contributor in this package).
+- The numeric identifiers of the registration offices on test plates and border plates are missing.

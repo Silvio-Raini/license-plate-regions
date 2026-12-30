@@ -1,17 +1,17 @@
 # Belize (BZ)
 
-**System:** On the left side of the plate are two or three letters for district or city, followed by the class letter and number. The 14 current codes are the same for Wikipedia and Global License Plates. District abbreviations have been in effect since the system began in 1981. The plates from 1973–1981 did not yet have a district abbreviation.
+**System:** Two or three letters on the left of the plate stand for the district or locality, followed by the class letter and the number. The 14 current codes are the same on Wikipedia and Global License Plates. District codes have been in use since the system introduced in 1981. The 1973–1981 plates did not yet carry a district code.
 
-**Dataset:** 15 entries, of which 14 are active and 1 are historical.
+**Dataset:** 15 records, of which 14 are active and 1 is historical.
 
 ## Special cases
 
-- Corozal Town uses the same abbreviation CZL as the district.
-- San Ignacio and Santa Elena appear together on the Twin Towns plate: SI left, SE right.
-- dna.nl equates BZ with Belize City and calls CRZ as old Corozal. Wikipedia and Global License Plates distinguish District BZ and City of BC. This distinction has been adopted. CRZ is only available at dna.nl and is marked as historical and simply documented.
-- LPGA 2023 lists only a portion of the codes and is not the basis of the list.
+- Corozal Town uses the same code, CZL, as the district.
+- San Ignacio and Santa Elena appear together on the Twin Towns plate: SI on the left, SE on the right.
+- dna.nl equates BZ with Belize City and gives CRZ as the old code for Corozal. Wikipedia and Global License Plates distinguish between the district (BZ) and the city (BC). This distinction has been adopted. CRZ appears only on dna.nl and is marked as historical and documented by a single source.
+- LPGA 2023 lists only some of the codes and is not the basis of the list.
 
 ## Gaps
 
-- An official Belizean code list was not found.
-- There is only simple evidence as to whether CRZ was actually issued.
+- No official Belizean list of codes was found.
+- Whether CRZ was actually issued is documented by only a single source.

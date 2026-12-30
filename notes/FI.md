@@ -1,14 +1,14 @@
 # Finland (FI)
 
-**Current:** ABC-123 without regional reference (since October 1, 1989). Only Åland has its own plates (file AX).
+**Current:** ABC-123 with no regional link (since 1.10.1989). Only Åland has its own plates (file AX).
 
-**Historical (all `is_active: false`):** Provincial letter as first letter, 1922-1989. Since 1971/72 it has only referred to the region of initial registration.
+**Historical (all `is_active: false`):** Provincial letter as the first letter, 1922–1989. From 1971/72 it indicated only the region of first registration.
 
 **Special cases:**
-- Old black plates may be reissued for classic cars; this is not a new regional assignment.
-- D, P and W indicate trailers, J and short N labels indicate a small format.
-- ÅL is in the file AX.
+- Old black plates may be reissued for classic vehicles; this does not constitute a new regional assignment.
+- D, P and W denote trailers; J and short N plates denote a small format.
+- ÅL is in the AX file.
 
 **Gaps / uncertainties:**
-- The sources give slightly different beginning years for B, E, I, V, Y, Z and N; therefore “approx.”
-- Not recorded: place name plates before 1922 and the military administration of East Karelia (I-K, 1942–1944).
+- Sources give slightly different starting years for B, E, I, V, Y, Z and N; hence “about”.
+- Not recorded: plates bearing place names before 1922 and the Military Administration of East Karelia (I-K, 1942–1944).

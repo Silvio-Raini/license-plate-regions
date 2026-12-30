@@ -1,7 +1,7 @@
-# South Georgia & South Sandwich Islands (GS)
+# South Georgia and South Sandwich Islands (GS)
 
-**Result:** `[]`. There are no license plates and therefore no current or historical region codes in the checked sources.
+**Result:** `[]`. The sources checked show no vehicle license plates and therefore no current or historical regional codes.
 
-**Background:** British overseas territory with no permanent population.
+**Background:** British Overseas Territory with no permanent population.
 
-**Gaps:** No official statement from the regional administration found. There was also no registration number for vehicles from the former whaling stations or today's research stations.
+**Gaps:** No official statement from the territory's administration found. Nor are any license plates documented for vehicles of the former whaling stations or of today's research stations.

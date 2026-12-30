@@ -1,27 +1,27 @@
 # Émirats arabes unis (AE)
 
 ## Système actuel
-Chacun des sept émirats émet ses propres plaques. L'entité géographique est le nom imprimé de l'émirat ou une abréviation de l'émirat. Les lettres de série et le numéro de catégorie rouge à Abu Dhabi (1, 4-22, 50) indiquent la série de numéros ou une catégorie de vente, et non un quartier de la ville. Olav appelle donc la série « No coding ».
+Chacun des sept émirats attribue ses propres plaques. L'élément géographique est le nom de l'émirat inscrit sur la plaque ou une abréviation de l'émirat. Les lettres de série et le numéro de catégorie rouge à Abu Dhabi (1, 4–22, 50) indiquent la série de numéros ou une catégorie de vente, et non un district urbain. C'est pourquoi Olav qualifie les séries de « No coding ».
 
-Les sous-districts d'un émirat ne sont pas codés sur les plaques.
+Les sous-districts à l'intérieur d'un émirat ne sont pas codés sur les plaques.
 
 ## Jeu de données
-Textes de plaques enregistrées, dans la mesure où ils sont décrits dans les sources sous forme d'impressions :
-- Abou Dhabi : `A.D.`, `AbuDhabi`, `Abu Dhabi`, `أبو ظبي`
-- Dubaï : `DUBAI`, `دبي`
-- Charjah : `SHARJAH`, `الشارقة`, `SHJ`
-- Ajman : `AJMAN`, `عجمان`
-- Fujaïrah : `الفجيرة`
-- Ras Al Khaimah : `UAE.RAK`, `RAK`, `رأس الخيمة`
-- Umm Al Quwain : `أم القيوين` actif ; `ام القيوين` est historique car l'orthographe la plus ancienne
+Textes de plaques inclus, dans la mesure où les sources les décrivent comme inscriptions :
+- Abu Dhabi : `A.D.`, `AbuDhabi`, `Abu Dhabi`, `أبو ظبي`
+- Dubai : `DUBAI`, `دبي`
+- Sharjah : `SHARJAH`, `الشارقة`, `SHJ`
+- Ajman : `AJMAN`, `عجمان`
+- Fujairah : `الفجيرة`
+- Ras Al Khaimah : `UAE.RAK`, `RAK`, `رأس الخيمة`
+- Umm Al Quwain : `أم القيوين` actif ; `ام القيوين` historique en tant que graphie plus ancienne
 
-`U.A.E` et `الإمارات` sont des codes de pays et ne sont pas enregistrés.
+`U.A.E` et `الإمارات` sont des identifiants nationaux et ne sont pas enregistrés.
 
 ## Non enregistré
-- Diplomatique (`C.D.`, `C.C.`, `I.O.`), militaire, police, exportation, revendeur, lettres de classe vintage.
+- Diplomates (`C.D.`, `C.C.`, `I.O.`), armée, police, exportation, garages (concessionnaires), lettres de classe des véhicules de collection.
 - Lettres de série et numéros de catégorie.
 
 ## Lacunes
-- Les ouvrages de référence abrégent Fujairah en `FUJ`, Umm Al Quwain en `UAQ` et Abu Dhabi en `AD`. Ces abréviations ne sont pas imprimées sur les plaques décrites et ne sont donc pas incluses.
-- Pour la période des États de la Trêve avant 1971, les sources énumèrent les noms des villes sur des plaques peintes à la main, sans liste complète des noms.
-- La question de savoir si la conception d'Umm Al Quwain continue de porter le nom arabe depuis décembre 2020 est toujours ouverte dans les lignes directrices ROADPOL 2023 ; Les photos montrent principalement la lettre et le chiffre.
+- Les ouvrages de référence abrègent Fujairah en `FUJ`, Umm Al Quwain en `UAQ` et Abu Dhabi en `AD`. Ces abréviations ne sont pas attestées comme inscriptions sur les plaques décrites et ne sont donc pas incluses.
+- Pour l'époque des Trucial States, avant 1971, des sources mentionnent des noms de villes sur des plaques peintes à la main, sans en donner une liste complète.
+- Le guide ROADPOL de 2023 laisse ouverte la question de savoir si le modèle d'Umm Al Quwain en vigueur depuis décembre 2020 porte toujours le nom arabe ; les photos qui y figurent montrent principalement la lettre et le numéro.

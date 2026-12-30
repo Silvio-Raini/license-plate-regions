@@ -1,24 +1,24 @@
 # Libya (LY)
 
 ## Current system
-Since 2013, the municipality number is at the beginning, then a hyphen and the serial number, on the right `ليبيا`. Commercial vehicles bear an Arabic class letter in front of it (`ن`, `ر`, `ز`, `ج`, `م`); the municipality code remains the same. Foreigner-owned cars also have a country code in the blue field.
+Since 2013, the municipality number comes first, followed by a hyphen and the serial number, with `ليبيا` on the right. Commercial vehicles carry an Arabic class letter before it (`ن`, `ر`, `ز`, `ج`, `م`); the municipality code remains the same. Foreign-owned cars additionally have a country code in the blue field.
 
 ## Dataset
-67 entries: 62 active, 5 historical.
+67 records: 62 active, 5 historical.
 
-The 62 municipalities are covered by the English Wikipedia, Global License Plates and OpenVan. `23`, `29`, `31`, `34` and `39` are not assigned.
+The 62 municipality numbers are backed by English Wikipedia, Global License Plates and OpenVan. `23`, `29`, `31`, `34` and `39` are not assigned.
 
-Procurement Historical:
-- `LT` Tripoli and `LB` Benghazi, about 1950s to the late 1960s.
+Historical:
+- `LT` Tripoli and `LB` Benghazi, from about the 1950s to the late 1960s.
 - `T`, `TRIPOLI` and `CNA` from the Italian period.
 
 ## Not recorded
-- country codes of foreign holders, diplomats, military.
-- class letters.
-- sub-district codes of the series 1998-2012. Only three examples from Tripoli are shown: `7-5` Ben Ashour, `28-5` Hay Al Andalus, `45-5` City Centre. A complete list is missing.
+- Country codes of foreign vehicle owners, diplomats, military.
+- Class letters.
+- Subdistrict codes of the 1998–2012 series. Only three examples from Tripoli are documented: `7-5` Ben Ashour, `28-5` Hay Al Andalus, `45-5` city center. A complete list is lacking.
 
 ## Gaps
-- The 1963 decision of the Council of Ministers assigns paragraph `1` to the districts of Tripoli, Zawiya, Jabal al Gharbi, Khums and Misrata, paragraph `2` Benghazi, Jabal al Akhdar and Derna, paragraph `3` Sabha and Ubari, the same paragraphs today mean Sabha, Bayda and Misrata, the passage of the paragraph on the 1963 plate is not described in the text of the resolution, therefore not included as a separate data set.
-- `LF` or `ل ف` for the Fessan stands only in a forum. `LB` is supported by collector photos, `LT` by licenseplates and collector photos.
-- `BN` for Benghazi circa 1951 is a single photograph, which collectors themselves described as unusual.
-- For `46`, the mark sources only call the name Castelverde.
+- The 1963 Council of Ministers decision allocates the digit `1` to the districts of Tripoli, Zawiya, Jabal al Gharbi, Khums and Misrata, `2` to Benghazi, Jabal al Akhdar and Derna, and `3` to Sabha and Ubari. Today the same digits stand for Sabha, Bayda and Misrata. The position of the digit on the 1963 plate is not described in the text of the decision. Therefore not included as a separate record.
+- `LF` or `ل ف` for Fezzan appears only in a forum post. `LB` is supported by collectors' photos, `LT` by worldlicenseplates and collectors' photos.
+- `BN` for Benghazi around 1951 is a single photo that collectors themselves describe as unusual. Not included.
+- For `46`, the license plate sources give only the name Castelverde.

@@ -1,13 +1,13 @@
 # Serbie (RS)
 
-**Système actuel:** 81 zones d'enregistrement selon Prilog 1 du Pravilnik (Sl. glasnik 31/2025). Code au recto (`prefix`), en dessous de la même abréviation en cyrillique sous les armoiries. `parent_region` est le district administratif (upravni okrug) ou la ville de Belgrade.
+**Système actuel :** 81 zones d'immatriculation selon le Prilog 1 du Pravilnik (Sl. glasnik 31/2025). Le code figure en tête (`prefix`) ; en dessous, sous les armoiries, la même abréviation apparaît en cyrillique. `parent_region` correspond au district administratif (upravni okrug) ou à la ville de Belgrade.
 
-**Codes Kosovo :** GL, ĐA, KM, PE, PZ, PR, UR sont toujours dans la liste officielle. La Serbie a pourtant promis le 23 novembre 2022 qu’elle ne les dépenserait plus. Il s’agit donc de `is_active: false`. Le Kosovo possède son propre fichier (XK).
+**Codes du Kosovo :** GL, ĐA, KM, PE, PZ, PR, UR figurent encore sur la liste officielle. Toutefois, le 23.11.2022, la Serbie s'est engagée à ne plus les attribuer. Ils portent donc la valeur `is_active: false`. Le Kosovo a son propre fichier (XK).
 
-**Historique:** TU (Titovo Užice), KK (Kikinda). SV signifiait Svetozarevo jusqu'en 1992 et représente aujourd'hui Svilajnac ; ceci n'est noté que dans `notes`. Les anciennes abréviations du Kosovo DJ, TM, PJ sont en XK.
+**Historique :** TU (Titovo Užice), KK (Kikinda). SV désignait Svetozarevo jusqu'en 1992 et désigne aujourd'hui Svilajnac ; cela n'est mentionné que dans `notes`. Les anciens codes du Kosovo DJ, TM, PJ figurent dans XK.
 
-**Particularités:** Le code se trouve à la fin des plaques d'immatriculation des remorques. Les enregistrements contiennent uniquement la position normale `prefix`.
+**Particularités :** Sur les plaques de remorque, le code figure à la fin. Les entrées ne contiennent que la position normale `prefix`.
 
-**Lacunes:**
-- TVS (Titov Vrbas, supposément datant de quelques jours en 1991) n'est pas documenté et n'est pas inclus dans Wikipédia.
-- KK n'est documenté que par de- et mk-Wikipedia.
+**Lacunes**
+- TVS (Titov Vrbas, prétendument utilisé quelques jours en 1991) figure dans Wikipédia sans attestation et n'est pas inclus.
+- KK n'est attesté que par Wikipédia en allemand et en macédonien.

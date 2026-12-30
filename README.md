@@ -1,16 +1,16 @@
 # License plate regions
 
-Regional codes on vehicle registration plates, listed by country, continent, and worldwide.
+Regional codes on vehicle license plates, listed by country, by continent and worldwide.
 
 Primary language: **English**. Translations: [Deutsch](README.de.md), [Français](README.fr.md), [Español](README.es.md).
 
-Plate codes themselves stay unchanged in every language. `region_name` and `parent_region` keep the spelling of the source data. Notes, sources, and the explanatory texts are translated.
+The plate codes themselves remain unchanged in every language. `region_name` and `parent_region` keep the spelling used in the source data. Notes, sources and the explanatory texts are translated.
 
-## What is included
+## Contents
 
-This repository contains 250 country and territory packages with 122,282 records in total. Each package has a valid JSON array with the eight dataset fields, plus notes and sources.
+This repository contains 250 country and territory packages with a total of 122.282 records. Each package consists of a valid JSON array with the eight data fields, plus notes and sources.
 
-Antarctica is included as `AQ`, `TF`, `GS`, `BV`, and `HM`.
+Antarctica is included with `AQ`, `TF`, `GS`, `BV` and `HM`.
 
 Each record keeps these fields:
 
@@ -23,21 +23,21 @@ Each record keeps these fields:
 - `is_active`
 - `notes`
 
-## Layout
+## Structure
 
-- [`data/countries/`](data/countries/) — one JSON file per jurisdiction
+- [`data/countries/`](data/countries/) — English JSON files per territory
 - [`data/continents/`](data/continents/) — combined JSON per continent
 - [`data/world.json`](data/world.json) — worldwide JSON
-- [`lists/countries/`](lists/countries/) — country lists with notes and sources
-- [`lists/continents/`](lists/continents/) — continent lists with notes and sources
-- [`lists/world.md`](lists/world.md) — world list with notes and sources
+- [`lists/countries/`](lists/countries/) — English country lists with notes and sources
+- [`lists/continents/`](lists/continents/) — English continent lists with notes and sources
+- [`lists/world.md`](lists/world.md) — English world list with notes and sources
 - [`notes/`](notes/) and [`sources/`](sources/) — English notes and sources
-- [`i18n/de/`](i18n/de/), [`i18n/fr/`](i18n/fr/), [`i18n/es/`](i18n/es/) — German, French, and Spanish translations of data notes, lists, notes, and sources
-- [`coverage.json`](coverage.json) — included codes and record counts per jurisdiction
+- [`i18n/de/`](i18n/de/), [`i18n/fr/`](i18n/fr/) and [`i18n/es/`](i18n/es/) — German, French and Spanish versions of the record notes, lists, country notes and sources
+- [`coverage.json`](coverage.json) — included codes and record counts per territory
 
 ## Lists
 
-Every country, continent, and world list includes the code table, further information where available, and sources.
+Every country, continent and world list contains the code table, further information where available, and sources.
 
 ## Coverage
 

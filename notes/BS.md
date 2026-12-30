@@ -1,13 +1,13 @@
 # Bahamas (BS)
 
-**Current:** Two letters and four numbers since October 2016. The letters are assigned to the island, with the island or district name at the top. Officially documented: New Providence began with AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB and GR. AA is reserved and applies to New Providence and Grand Bahama, therefore not recorded as an island code. AH and AJ are assigned to New Providence via pickup notice and sign photo, respectively.
+**Current:** Two letters and four digits since October 2016. The letters are allocated to the island, and the name of the island or district appears at the top. Officially documented: New Providence started with AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB and GR. AA is reserved and applies to New Providence and Grand Bahama, so it is not recorded as an island code. AH and AJ are attributed to New Providence on the basis of a collection notice and a photo of a plate, respectively.
 
-**Inscriptions:** OpenVan lists twelve printed names. Additional islands have been added to the list of approved locations since around 1990.
+**Inscriptions:** OpenVan lists twelve printed names. Further islands are taken from the list of places of registration since about 1990.
 
-**Historical:** Before around 1990 letters F, WE, HI, I, N, NP.
+**Historical:** Before about 1990, the letters F, WE, HI, I, N, NP.
 
 **Gaps:**
-- The complete current prefix list of the Family Islands (Eleuthera, Exuma, Cat Island and others) is not officially published.
-- Other New Providence prefixes except AD, AH and AJ not individually documented.
-- Exact plate spelling of the islands that OpenVan does not name.
-- Whether current plates still say NASSAU.
+- No complete current list of prefixes for the Family Islands (Eleuthera, Exuma, Cat Island and others) has been officially published.
+- New Providence prefixes other than AD, AH and AJ are not individually documented.
+- Exact spelling on plates for the islands not listed by OpenVan.
+- Whether current plates still bear NASSAU.

@@ -1,25 +1,25 @@
 # Pakistan (PK)
 
-**Actuellement:** Aucune plaque nationale. Chaque province et territoire émet ses propres plaques. Le terme géographique est principalement le nom imprimé de la province, du territoire ou de la ville émettrice. À quelques exceptions historiques près, les lettres de la série ne sont pas des codes de région. I, O et U ne sont pas utilisés.
+**Actuel :** Aucune plaque nationale. Chaque province et chaque territoire attribue ses propres plaques. L'élément géographique est principalement le nom de la province, du territoire ou de la ville qui la délivre, inscrit sur la plaque. Hormis quelques exceptions historiques, les lettres de série ne sont pas des codes régionaux. I, O et U ne sont pas utilisés.
 
-## Capturé
-- Noms des provinces et territoires, où une source donne l'orthographe sur la plaque : PUNJAB, Sindh, Balochistan, Khyber Pakhtunkhwa, KP, ICT-ISLAMABAD, AJ&K, AJK, Azad Jammu & Kashmir, GB.
-- Villes dont l'empreinte est documentée : les six villes du KP de Peshawar, Charsadda, Nowshera, Abbottabad, Bannu, Kohat ; QUETTA ; MIRPUR ; l'abréviation de moto MR.
-- Historiquement : les initiales du Pendjab L, M et V comme seuls exemples cités.
+## Enregistré
+- Noms de provinces et de territoires, dans la mesure où une source indique leur graphie sur la plaque : PUNJAB, Sindh, Balochistan, Khyber Pakhtunkhwa, KP, ICT-ISLAMABAD, AJ&K, AJK, Azad Jammu & Kashmir, GB.
+- Villes dont l'inscription sur les plaques est attestée : les six villes de KP, Peshawar, Charsadda, Nowshera, Abbottabad, Bannu, Kohat ; QUETTA ; MIRPUR ; le code MR pour les motos.
+- Historique : les lettres initiales L, M et V au Punjab, seuls exemples cités.
 
 ## Territoires contestés
-L'Azad Jammu-et-Cachemire et le Gilgit-Baltistan sont administrés par le Pakistan. Le statut en vertu du droit international est controversé ; L’Inde revendique. Il s'agit du `notes` des entrées concernées.
+L'Azad Jammu-et-Cachemire et le Gilgit-Baltistan sont administrés par le Pakistan. Leur statut au regard du droit international est contesté ; l'Inde les revendique. Cela figure dans les `notes` des entrées concernées.
 
 ## Contradictions
-- Sindh : Wikipédia affiche le nom, ROADPOL 2023.
-- TIC : Wikipédia ICT-ISLAMABAD, légende ROADPOL « TIC - ISLAMABAD ».
-- Transports publics AJK : Wikipédia écrit le nom complet, ROADPOL AJK.
+- Sindh : Wikipédia place le nom en haut, ROADPOL 2023 en bas.
+- ICT : Wikipédia indique ICT-ISLAMABAD, la légende de ROADPOL « ICT - ISLAMABAD ».
+- AJK, transports publics : Wikipédia donne le nom complet, ROADPOL donne AJK.
 
 ## Lacunes
-- Il manque une liste complète des noms de villes imprimés en bas au Baloutchistan, au Sind, au Pendjab, dans l'ICT, en AJK et au Gilgit-Baltistan. Seuls des exemples sont cités.
-- KP dispose de bureaux d'immatriculation dans des districts supplémentaires. Wikipedia et ROADPOL ne nomment que les six villes incluses comme villes exposantes. Il n'est pas documenté si d'autres noms de districts apparaissent sur les plaques ordinaires. Les numéros spéciaux de janvier 2026 avec des noms de districts et de tribus supplémentaires ne constituent pas une série ordinaire et ne sont pas inclus.
-- Règlement AJK : chaque district imprime son nom, les motos la première et la dernière lettre. Seul Mirpur ou MR est affiché. Les dix districts sont connus, mais l’orthographe exacte des plaques des neuf autres ne l’est pas.
-- Gilgit-Baltistan : dix districts agréés, mais aucune preuve que le nom du district ou une abréviation telle que GLT figure sur la plaque.
-- Pendjab avant août 2020 : liste complète des initiales de la ville manquantes.
-- Codes de district à deux lettres d'avant les plaques provinciales d'aujourd'hui : il existe des listes de loisirs, mais pas de source complète fiable. Non enregistré.
-- Le gouvernement, l'armée, la police et les diplomates ne sont pas inclus. Les préfixes du Sindh GS, GP, GL, HC et SP ne sont pas de la géographie.
+- Il manque une liste complète des noms de villes inscrits en bas au Balochistan, au Sindh, au Punjab, dans l'ICT, en AJK et au Gilgit-Baltistan. Seuls des exemples sont cités.
+- KP dispose de bureaux d'immatriculation dans d'autres districts. Wikipédia et ROADPOL ne citent comme villes délivrant des plaques que les six qui sont incluses. La présence d'autres noms de districts sur les plaques ordinaires n'est pas attestée. Les numéros spéciaux de janvier 2026 portant d'autres noms de districts et de tribus ne constituent pas une série ordinaire et ne sont pas inclus.
+- Ordonnance d'AJK : chaque district inscrit son nom ; pour les motos, la première et la dernière lettre. Seuls Mirpur et MR, respectivement, sont illustrés. Les dix districts sont connus, mais pas la graphie exacte des neuf autres sur la plaque.
+- Gilgit-Baltistan : dix districts d'immatriculation, mais aucune attestation que le nom du district ou un code tel que GLT figure sur la plaque.
+- Punjab avant août 2020 : il manque une liste complète des lettres initiales désignant les villes.
+- Codes de district à deux lettres de l'époque antérieure aux plaques provinciales actuelles : il existe des listes d'amateurs, mais aucune source complète fiable. Non inclus.
+- Le gouvernement, l'armée, la police et les diplomates ne sont pas enregistrés. Les préfixes GS, GP, GL, HC et SP du Sindh n'ont pas de signification géographique.

@@ -1,20 +1,20 @@
-# Irlanda (IE)
+# IE (Irlanda)
 
-91 entradas: 31 activas, 60 históricas.
+91 registros: 31 activos, 60 históricos.
 
 ## Sistema actual
-- Desde 2013 `261-D-12345` (año, semestre, abreviatura, número de serie), antes desde 1987 `87-D-12345`. La abreviatura está en el medio (`embedded`).
-- 26 abreviaturas actuales. El nombre irlandés también está escrito en la placa (en `notes`).
-- LK, TN, TS, WD: abolidos en 2014, pero seguirán utilizándose para las importaciones con registro inicial hasta 2013, por lo que `is_active: true`.
+- Desde 2013, `261-D-12345` (año, semestre, código, número de serie); antes, a partir de 1987, `87-D-12345`. El código va en el centro (`embedded`).
+- 26 códigos actuales. La placa lleva además el nombre en irlandés (en `notes`).
+- LK, TN, TS, WD: suprimidos en 2014, pero se siguen asignando a importaciones con primera matriculación hasta 2013; por eso `is_active: true`.
 - `parent_region` = provincia histórica (Leinster, Munster, Connacht, Ulster).
 
 ## Antes de 1987
-- 60 abreviaturas históricas según el esquema británico (`IF 1234`, `AIF 123`, `123 AIF`). Posición `embedded`, para la abreviatura de una sola letra Z `prefix`.
-- Base: S.I. 14/1958 (oficial) más SI, ZG, ZS, IV, IS, GI añadidos en 1982-1985 (Wikipedia, dereklehane.ie).
-- Los números de año en `notes` indican el inicio aproximado.
-- ZX pertenece según S.I. 14/1958 a Kerry (oldclassiccar.co.uk nombra a Kildare de manera diferente).
-- Ahora se puede seleccionar ZV a nivel nacional para vehículos mayores de 30 años (`is_active: true`).
+- 60 códigos históricos según el esquema británico (`IF 1234`, `AIF 123`, `123 AIF`). Campo position: `embedded`; `prefix` en el caso del código de una letra Z.
+- Base: S.I. 14/1958 (oficial), más SI, ZG, ZS, IV, IS, GI, añadidos en 1982–1985 (Wikipedia, dereklehane.ie).
+- Los años que figuran en `notes` indican el inicio aproximado.
+- Según S.I. 14/1958, ZX corresponde a Kerry (oldclassiccar.co.uk discrepa e indica Kildare).
+- Hoy se puede elegir ZV en todo el país para vehículos de más de 30 años (`is_active: true`).
 
 ## No incluido
-- ZZ (registro temporal, sin referencia local), matrícula de concesionario, CD.
-- Las abreviaturas de Irlanda del Norte están en GB.json.
+- ZZ (matriculación temporal, sin vinculación geográfica), placas de concesionario, CD.
+- Los códigos de Irlanda del Norte figuran en GB.json.

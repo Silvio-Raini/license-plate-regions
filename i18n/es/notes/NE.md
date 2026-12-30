@@ -1,11 +1,11 @@
 # Níger (NE)
 
-** Pruebas actuales y contradictorias:**
-- Inglés, francés y alemán Wikipedia: desde el formato 2005 `1A2345`, el primer dígito es la región. Estos números se enumeran como activos.
-- Matriculas del Mundo: desde julio de 2017 formato dos letras, cuatro números, campo gris a la derecha con letras de la región `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. Estas letras también se enumeran como activas, con referencia a la falta de Wikipedia.
+**Actual, documentado de forma contradictoria:**
+- Wikipedia en inglés, en francés y en alemán: desde 2005, formato `1A2345`, el primer dígito es la región. Estos dígitos figuran como activos.
+- Matriculas del Mundo: desde julio de 2017, formato de dos letras y cuatro dígitos, y a la derecha un campo gris con las letras regionales `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. Estas letras también figuran como activas, con una indicación de que falta la confirmación de Wikipedia.
 
-**Histórico:** Antes de 2005, el número de región estaba al final. Un objeto por dígito; la posición de sufijo mayor está en las notas.
+**Histórico:** Antes de 2005, el dígito regional iba al final. Un objeto por dígito; la posición anterior como sufijo consta en las notas.
 
-**No registrado:** Militares, diplomáticos, `ARN` de la administración estatal. El número de la región en placas administrativas es el mismo que en el sistema civil.
+**No registrado:** Fuerzas armadas, diplomáticos, `ARN` de la administración del Estado. El dígito regional de las placas administrativas es el mismo que en el sistema civil.
 
-**Lagunas:** No está claro si la serie de números 2005 será reeditada después de 2017. No se obtuvo una regulación oficial sobre los códigos de letras. Los códigos de área de AOF para Níger no se enumeran como una lista en las páginas accedidas.
+**Lagunas:** No se ha aclarado si la serie de dígitos de 2005 sigue teniendo nuevas asignaciones después de 2017. No se consultó ningún reglamento oficial sobre los códigos de letras. Los códigos territoriales de la AOF para Níger no están documentados como lista en las páginas consultadas.

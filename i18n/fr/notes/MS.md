@@ -1,7 +1,7 @@
 # Montserrat (MS)
 
-**Actuellement:** La première lettre indique le type de véhicule (M privé, R location, H taxi).
+**Actuel :** La première lettre indique le type de véhicule (M privé, R location, H taxi).
 
-**Historique:** Aucun code paroissial trouvé.
+**Historique :** Aucun code de paroisse trouvé.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.

@@ -1,7 +1,7 @@
 # Samoa (WS)
 
-**Actual:** Serie numérica, formato 1234, lema “Penina ole Pasefika”. Sin código de región.
+**Actual:** Serie numérica, formato 1234, lema «Penina ole Pasefika». Sin código regional.
 
-**Histórico:** Las series más antiguas también son numéricas. "Gobierno". indica vehículos gubernamentales.
+**Histórico:** Las series más antiguas también eran numéricas. «Govt.» identifica los vehículos gubernamentales.
 
-**Lagunas:** No se encontraron códigos de isla para Upolu o Savaiʻi.
+**Lagunas:** No se han encontrado códigos insulares para Upolu ni Savaiʻi.

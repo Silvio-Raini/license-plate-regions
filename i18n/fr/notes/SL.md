@@ -1,13 +1,13 @@
 # Sierra Leone (SL)
 
-**Actuellement:** Depuis 1999, format à trois lettres et trois chiffres, sans préfixe de district. Le Wikipédia allemand indique qu'au-dessus de `PR` ou `COM` se trouve un code à deux chiffres du bureau d'enregistrement. Une liste de ces codes n'a pas été trouvée. Par conséquent, aucun code actuel dans le tableau.
+**Actuel :** Depuis 1999, format à trois lettres et trois chiffres, sans préfixe de district. Selon Wikipédia en allemand, un code à deux caractères du bureau d'immatriculation figure au-dessus de `PR` ou `COM`. Aucune liste de ces codes n'a été trouvée. D'où l'absence de codes actuels dans l'array.
 
-**Historique:**
-- Préfixes de district jusqu'en 1999, liste des Statoïdes et Informations Auteur et Livre, identiques. Olav confirme `WU` pour Western Area Urban. Sherbro Urban n'avait pas de code de plaque, selon Statoids.
-- Une seule lettre devant. Seuls `N` (Nord) et `F` (Ouest) sont attestés. `E` et `S` ne sont pas adoptés.
+**Historique :**
+- Préfixes de district jusqu'en 1999 ; les listes de Statoids et d'Author and Book Info sont identiques. Olav confirme `WU` pour Western Area Urban. Selon Statoids, Sherbro Urban n'avait pas de code de plaque.
+- Auparavant, une seule lettre. Seuls `N` (Northern) et `F` (Western) sont attestés. `E` et `S` n'ont pas été retenus.
 
-**Districts ultérieurs :** Falaba et Karene (2017) et d'autres districts plus récents n'ont pas de codes de plaque dans les sources.
+**Districts ultérieurs :** Falaba et Karene (2017), ainsi que d'autres districts plus récents, n'ont pas de code de plaque dans les sources.
 
-**Non enregistré:** `GV`, `NGO`, `CD`, revendeur.
+**Non enregistré :** `GV`, `NGO`, `CD`, garages (concessionnaires).
 
-**Lacunes:** Codes de travail actuels à deux chiffres ; liste complète des codes provinciaux à une lettre ; Codes de districts formés après 1999 si l'ancien système était maintenu localement.
+**Lacunes :** Codes actuels à deux caractères des bureaux d'immatriculation ; liste complète des codes de province à une lettre ; codes des districts créés après 1999, au cas où l'ancien système aurait perduré localement.

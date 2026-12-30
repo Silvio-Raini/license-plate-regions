@@ -1,15 +1,15 @@
 # Japón (JP)
 
-**Actual:** 138 información de ubicación (地域名) en la parte superior izquierda de la placa, de la oficina de registro o como nombre de un lugar local (número de Gotochi). Lista del Ministerio de Transporte (MLIT) y coincidencia de Wikipedia japonesa.
+**Actual:** 138 indicaciones de lugar (地域名) en la parte superior izquierda de la placa, procedentes de la oficina de matriculación o en forma de topónimo local (número Gotochi). La lista del Ministerio de Transporte (MLIT) y Wikipedia en japonés coinciden.
 
-**Histórico (`is_active: false`):** Formas cortas de un carácter (reeditadas hasta 1987), 東 (1961–1962), 茨城 y 埼玉 (1975, vehículos kei), 沖繩 (forma de carácter antigua).
+**Histórico (`is_active: false`):** formas abreviadas de un carácter (nuevas asignaciones hasta 1987), 東 (1961–1962), 茨城 y 埼玉 (1975, vehículos kei), 沖繩 (forma antigua de carácter).
 
 **Casos especiales:**
-- 富士山 se aplica en Shizuoka y Yamanashi (un objeto).
-- 草加 (Soka, Saitama) se decidió el 18 de diciembre de 2026, emisión aproximadamente en noviembre de 2027. Aún no en JSON.
-- Se están revisando más cifras de Gotochi para alrededor de mayo de 2029.
+- 富士山 se aplica en Shizuoka y Yamanashi (un solo objeto).
+- 草加 (Soka, Saitama) se aprobó el 18.12.2026 y se expedirá a partir de noviembre de 2027 aproximadamente. Aún no figura en el JSON.
+- Se están estudiando otros números Gotochi para mayo de 2029 aproximadamente.
 
 **Lagunas:**
-- No se registran placas de 1913-1919 (iniciales latinas, no claras).
-- Las placas para motocicletas pequeñas y ciclomotores de hasta 125 cm³ las emiten los municipios y llevan el nombre municipal. Las aproximadamente 1.700 comunidades no están registradas.
-- Los militares, los diplomáticos y las fuerzas armadas estadounidenses se omiten por defecto.
+- No se registran las placas de 1913–1919 (iniciales latinas, ambiguas).
+- Las placas de las motocicletas pequeñas y los ciclomotores de hasta 125 cm³ las expiden los municipios y llevan el nombre del municipio. Los aproximadamente 1.700 municipios no están registrados.
+- Se omiten el ejército, los diplomáticos y las fuerzas armadas de EE. UU. conforme a lo establecido.

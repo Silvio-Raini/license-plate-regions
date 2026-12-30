@@ -1,4 +1,4 @@
-# Fuentes XK (consultado el 30.12.2026)
+# Fuentes XK (Kosovo), consultadas el 30.12.2026
 
 ## Fuentes oficiales
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf

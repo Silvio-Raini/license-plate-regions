@@ -1,9 +1,9 @@
 # Érythrée (ER)
 
-**Actuellement:** Depuis 1993 format `ER` plus numéro de catégorie plus, depuis 2014 en plus d'une lettre de série. `ER` est l'identificateur du pays. Les chiffres `1` à `4` et les lettres `G`, `P`, `PR` sont des catégories de véhicules ou d'autorité, pas des régions.
+**Actuel :** Depuis 1993, format `ER` suivi d'un chiffre de catégorie et d'un numéro, avec en plus une lettre de série depuis 2014. `ER` est l'identifiant national. Les chiffres `1` à `4` et les lettres `G`, `P`, `PR` désignent des catégories de véhicules ou d'autorités, et non des régions. Plate Atlas et rendszam.guru ne décrivent aucun code régional.
 
-**Historique enregistré:** colonie italienne avec `ERITREA` et, selon Wikipédia, plus tard `ER`. Afrique orientale italienne `ER` pour le gouvernorat. Administration militaire britannique à partir de 1942 et période éthiopienne avec `አሥ·`, à partir de 1983 `አሥ`. Assab `ዓሰ` a été créée en 1981 comme région éthiopienne distincte et figure sous ET.
+**Codes historiques enregistrés :** Colonie italienne avec `ERITREA` puis, selon Wikipédia, `ER`. Afrique orientale italienne : `ER` pour le gouvernorat. Administration militaire britannique à partir de 1942 et période éthiopienne avec `አሥ·`, puis `አሥ` à partir de 1983. Assab `ዓሰ` est devenue en 1981 une région éthiopienne distincte et figure sous ET.
 
-**Non enregistré :** chiffres de catégorie, gouvernement, police, armée, diplomates, `B.A.E`.
+**Non enregistré :** Chiffres de catégorie, gouvernement, police, armée, diplomates, `B.A.E`.
 
-**Lacunes:** rendszam.guru cite le code AOI `MA` pour Massaoua, mais indique que certaines sources estiment que l'émission n'a jamais eu lieu. Il n'a donc pas été inclus. Seul Wikipédia, et non la page coloniale de rendszam.guru, indique si la forme abrégée `ER` figurait déjà avant 1936 sur des plaques civiles. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.
+**Lacunes :** rendszam.guru indique le code AOI `MA` pour Massaoua, mais précise que, selon certaines sources, il n'aurait jamais été attribué. Il n'est donc pas inclus. Seul Wikipédia, et non la page de rendszam.guru consacrée à la colonie, indique si la forme abrégée `ER` figurait déjà sur des plaques civiles avant 1936. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.

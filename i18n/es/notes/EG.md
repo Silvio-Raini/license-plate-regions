@@ -1,19 +1,19 @@
 # Egipto (EG)
 
 ## Sistema actual
-Desde agosto de 2008, las placas privadas tienen números y letras arábigas. Las letras están a la derecha de la placa, por lo tanto `suffix`. La letra del código es la primera letra o el primer par de letras en el orden de lectura del árabe. Las letras restantes son gratuitas.
+Desde agosto de 2008, las placas privadas llevan dígitos y letras árabes. Las letras figuran a la derecha de la placa, de ahí `suffix`. La letra identificativa es la primera letra, o el primer par de letras, en el sentido de lectura árabe. Las demás letras son libres.
 
-El Cairo y Giza no tienen un código fijo. El Cairo se puede reconocer por su formato de tres números y tres letras, Giza por su formato de cuatro números y dos letras. Por lo tanto, no se incluyen como código en el conjunto de datos.
+El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce por el formato de tres dígitos y tres letras, y Guiza por el de cuatro dígitos y dos letras. Por eso no figuran como código en el conjunto de datos.
 
 ## Conjunto de datos
-25 entradas, todas activas. Los equivalentes latinos de la autoridad de transporte están en `notes`; Desde el cambio inicial, sólo han aparecido letras árabes en la placa.
+25 registros, todos activos. Los equivalentes latinos de la autoridad de tráfico figuran en `notes`; desde el temprano cambio de sistema, en la propia placa solo aparecen las letras árabes.
 
 ## No registrado
-- Placas del ejército, policía, diplomáticos, aduanas.
-- Las letras de la serie gratis.
+- Ejército, policía, diplomáticos, placas aduaneras.
+- Las letras de serie libres.
 - Colores de clase.
 
 ## Lagunas
-- La tabla de Wikipedia en inglés contiene las filas `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` y `ط ن` sin nombres de gobernaciones. La Wikipedia árabe y Masrawy no asignan estos pares a ninguna gobernación. No grabado.
-- Antes de 2008, según las principales fuentes, las placas eran puramente numéricas y se registraban por gobernación, sin ningún código en la placa. Una sola descripción general menciona abreviaturas latinas como `C`, `ALX` y `GZ` en placas más antiguas. Esto no se ha contrastado con una segunda fuente y, por lo tanto, no se registra.
-- Las fuentes dicen lo contrario si las placas de Asyut dicen `ى` o `ي`. El registro de datos dice `ى`.
+- La tabla de Wikipedia en inglés contiene las filas `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` y `ط ن` sin nombre de gobernación. Wikipedia en árabe y Masrawy no asignan estos pares a ninguna gobernación. No incluidos.
+- Antes de 2008, según las fuentes principales, las placas eran puramente numéricas y se matriculaban por gobernación, sin código en la placa. Un único resumen menciona abreviaturas latinas como `C`, `ALX` y `GZ` en placas más antiguas. Este dato no se ha contrastado con una segunda fuente y, por tanto, no está registrado.
+- Las fuentes difieren sobre si en las placas de Asyut figura `ى` o `ي`. En el conjunto de datos figura `ى`.

@@ -1,7 +1,7 @@
 # Saint-Martin (MF)
 
-**Actuellement:** Depuis le 8 juin 2010 Format 0001-AAA avec logo de zone, sans numéro. L'INSEE 978 n'est pas sur la plaque.
+**Actuel :** Depuis le 8 juin 2010, format 0001-AAA avec le logo du territoire, sans numéro. Le code INSEE 978 ne figure pas sur la plaque.
 
-**Historique:** Faisant partie du Guadeloupe 971 ainsi que du SM et des séries suivantes ZA, ZZ, ZAA et ZBA.
+**Historique :** Lorsqu'elle faisait partie de la Guadeloupe : 971, ainsi que SM et les séries suivantes ZA, ZZ, ZAA et ZBA.
 
-**Lacunes:** Aucun identifiant régional alphanumérique actuel.
+**Lacunes :** Aucun identifiant régional alphanumérique actuel.

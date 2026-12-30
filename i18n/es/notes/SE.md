@@ -1,14 +1,14 @@
 # Suecia (SE)
 
-**Actual:** tres letras más tres caracteres, sin referencia regional (registro central desde 1972/73).
+**Actual:** tres letras más tres caracteres, sin vinculación regional (registro central desde 1972/73).
 
-**Histórico (todos `is_active: false`):** Letras de países de 1907 a 1973, con números agotados con la segunda letra A o B. Los cuartos de conversión en `notes` provienen de Transportstyrelsen.
+**Histórico (todos con `is_active: false`):** Letras de län 1907–1973, con una segunda letra A o B cuando se agotaban los números. Los trimestres de transición indicados en `notes` proceden de Transportstyrelsen.
 
 **Casos especiales:**
-- `AB` significaba la ciudad de Estocolmo en las placas. AB sólo se ha utilizado como la letra del condado unido de Estocolmo desde la fusión; Como resultado, las placas no cambiaron.
-- Las placas militares constan únicamente de números.
+- En las placas, `AB` designaba la ciudad de Estocolmo. Solo desde la fusión AB sirve como letra de län del Stockholms län unificado; las placas no cambiaron por ello.
+- Las placas militares constan solo de dígitos.
 
 **Lagunas / incertidumbres:**
-- `CA`: sólo documentado por Wikipedia (sv/en).
-- `UA`, `ZA`: documentado por Wikipedia y tow.se (ZA también Plates.Gaja.hu), pero falta en la regulación 1951:648.
-- La tabla de transporte styrelsen no especifica un cuarto de cambio para AC y Z.
+- `CA`: documentado solo por Wikipedia (sv/en).
+- `UA`, `ZA`: documentados por Wikipedia y tow.se (ZA también por Plates.Gaja.hu), pero no figuran en el reglamento 1951:648.
+- La tabla de Transportstyrelsen no indica ningún trimestre de transición para AC y Z.

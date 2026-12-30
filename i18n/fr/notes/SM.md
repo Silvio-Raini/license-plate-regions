@@ -1,5 +1,5 @@
 # Saint-Marin (SM)
 
-**Actuellement:** Une lettre et jusqu'à quatre chiffres avec les armoiries nationales (depuis 1993), aucune référence aux Castelli.
+**Actuel :** Une lettre et jusqu'à quatre chiffres avec les armoiries de l'État (depuis 1993), aucun lien avec les Castelli.
 
-**Historique:** Série nationale avec « RSM » depuis 1922. Aucun indicatif de région attesté, donc `[]`.
+**Historique :** Séries nationales avec « RSM » depuis 1922. Aucun code régional attesté, d'où `[]`.

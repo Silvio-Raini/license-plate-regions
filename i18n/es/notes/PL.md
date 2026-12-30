@@ -1,18 +1,18 @@
 # Polonia (PL)
 
-**Actual:** Los primeros dos o tres caracteres indican Voivodato (primera letra) y Powiat o ciudad independiente. La base jurídica es el Apéndice 13 del Reglamento Dz.U. 2024 pos. 1709 con los cambios 2025 poz. 939 y 2026 pos. 891. Las matrículas reducidas sólo llevan la letra de voivodato, las individuales y temporales llevan la letra más un número (0-9).
+**Actual:** Los dos o tres primeros caracteres indican el voivodato (1.ª letra) y el powiat o la ciudad con estatus de powiat. La base jurídica es el anexo 13 del reglamento Dz.U. 2024 poz. 1709, con las modificaciones 2025 poz. 939 y 2026 poz. 891. Las placas de tamaño reducido llevan solo la letra del voivodato; las placas individuales y temporales, una letra más un dígito (0–9).
 
-**Contenido:** Letras de voivodato, códigos de letras y dígitos, todos los códigos de powiat (380 powiats), STY, NOG, DB (caducados) y los códigos del sistema 1976-2000 (`Polen` como región principal).
+**Contenido:** Letras de los voivodatos, códigos de letra y dígito, todos los códigos de powiat (380 powiats), STY, NOG, DB (retirados) y los códigos del sistema 1976–2000 (`Polen` como región superior).
 
-**Acerca de la regla para `is_active`:** La letra principal con el primer código de un condado, así como otros códigos para los cuales wptr.pl produce una salida, están activos. Los códigos restantes asignados en el reglamento (especialmente con la segunda letra de voivodato) están en reserva con `false`. Esta es mi propia interpretación. LVB, ICZ, JNT, MGN, MKA y MOS están activos, creados en wptr.pl, pero aún sin placa grabada.
+**Sobre la regla para `is_active`:** Están activos la letra principal con el primer código de un powiat, así como otros códigos para los que wptr.pl indica una asignación. Los demás códigos adjudicados en el reglamento (sobre todo los que llevan la segunda letra del voivodato) figuran como reserva con `false`. Se trata de una interpretación propia. LVB, ICZ, JNT, MGN, MKA y MOS están activos y dados de alta en wptr.pl, pero todavía sin ninguna placa registrada.
 
-**Casos especiales:**
-- Los códigos de diferentes épocas aparecen dos veces (por ejemplo, PL: Płock hasta el año 2000, hoy Leszno).
-- Varsovia tiene muchos códigos W; los distritos de la ciudad están en `notes`.
-- La Wikipedia en inglés nombra XD, VW, MO, YZ, IK, JR, AE para las ciudades. wptr.pl no muestra ningún resultado (aparentemente relacionado con paneles reducidos), por lo que figura como reserva.
+**Casos especiales**
+- Algunos códigos de distintas épocas aparecen por duplicado (p. ej., PL: Płock hasta 2000, hoy Leszno).
+- Varsovia tiene muchos códigos W; los distritos de la ciudad figuran en `notes`.
+- La Wikipedia en inglés menciona XD, VW, MO, YZ, IK, JR, AE para ciudades. wptr.pl no muestra ninguna asignación (al parecer, guardan relación con las placas de tamaño reducido), por lo que figuran como reserva.
 
-**Lagunas:**
-- Faltan sistemas anteriores a 1976 (incluidos los de 1956 a 1976, inválidos desde 1983).
-- Faltan códigos temporales de 1976 (letra + número).
-- Se omiten las combinaciones que nunca se utilizaron en 1976 (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV).
-- Se excluyen las matrículas de servicio y autoridad (H…) según se especifica.
+**Lagunas**
+- Faltan los sistemas anteriores a 1976 (entre otros, el de 1956–1976, sin validez desde 1983).
+- Faltan los códigos temporales de 1976 (letra + dígito).
+- Se han omitido las combinaciones de 1976 que nunca se utilizaron (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV).
+- Las placas de servicio y de las autoridades (H…) quedan excluidas según lo establecido.

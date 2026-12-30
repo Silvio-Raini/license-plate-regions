@@ -14,22 +14,22 @@
 - http://authorandbookinfo.com/kingkong/where/co.htm
 - http://www.worldlicenseplates.com/world/SA_COLO.html
 
-## Collectors' catalogue and cross-checking
-- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (collectors' catalogue, plate text)
-- https://www.flickr.com/groups/placas/ (Flickr group for the catalogue)
+## Collectors' catalog and cross-checking
+- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (collectors' catalog, plate text)
+- https://www.flickr.com/groups/placas/ (Flickr group associated with the catalog)
 - https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (RUNT traffic offices, only for `is_active`)
-- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (RUNT vehicle fleet, new registrations 2026 in Mariquita, Tuluá and Tunja)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (RUNT vehicle fleet, new registrations in 2026 in Mariquita, Tuluá and Tunja)
 - https://simutsas.com/tarifas/ (Tuluá, 2026 fees for first registration)
 - https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, first registration)
 - https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, traffic office)
-- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (ITBOY locations, without Aquitania)
-- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, closure 2003)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (ITBOY offices, without Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, closure in 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, official names)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (archived bill to abolish the place legend)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (shelved bill to abolish the place legend)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Evidence per legend
+## Evidence for each legend
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/

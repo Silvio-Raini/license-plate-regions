@@ -1,7 +1,7 @@
 # Saint-Vincent-et-les-Grenadines (VC)
 
-**Actuellement:** Numéros P plus pour les véhicules privés ; T, H, D indiquent le type de véhicule. Pas de codes d'île pour les Grenadines.
+**Actuel :** P suivi de chiffres pour les véhicules privés ; T, H, D indiquent le type de véhicule. Aucun code d'île pour les Grenadines.
 
-**Historique:** Aucun code de région trouvé.
+**Historique :** Aucun code régional trouvé.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.

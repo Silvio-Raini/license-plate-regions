@@ -1,4 +1,4 @@
-# Sources ME (consulté le 30.12.2026)
+# Sources ME (Monténégro), consultées le 30.12.2026
 
 ## Sources officielles
 - https://www.nabavke.com/tdoc-cejn/documents/112418-2026-04-09-15-00-Pravilnik_o_registraciji_motornih_i.pdf

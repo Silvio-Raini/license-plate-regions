@@ -1,19 +1,19 @@
 # Bulgaria (BG)
 
 ## Sistema actual
-Formato `X NNNN XX`, la abreviatura está al principio. Desde 1992 sólo letras que tienen el mismo aspecto en cirílico y en latín; Las abreviaturas actuales están escritas en latín.
+Formato `X NNNN XX`, con el código al principio. Desde 1992, solo letras de aspecto idéntico en los alfabetos cirílico y latino; los códigos actuales están escritos en caracteres latinos.
 
 ## Casos especiales
-- Ciudad de Sofía: C (agotado a finales de 2005) y CA (agotado en noviembre de 2014) están inactivos, CB está activo. Sólo se estaba debatiendo un sucesor (CE o CK).
-- EA y EM (vehículos eléctricos) aplican a nivel nacional y no están registrados.
-- Las abreviaturas históricas (1920-1992) están escritas en cirílico. Si una abreviatura histórica tiene el mismo aspecto que una abreviatura actual para la misma región, se indica en la entrada de hoy.
-- Los códigos de serie hasta 1986 (abreviatura más letra de serie, por ejemplo, ПА para Plovdiv) están disponibles como entradas separadas; la fuente sólo los menciona para las ciudades más grandes.
-- La fuente escribe Л en parte como Λ; el registro de datos contiene Л.
-- Hoy los lugares búlgaros con abreviaturas rumanas de entreguerras (Caliacra, Durostor) están en `RO.json`.
+- Ciudad de Sofía: C (agotado a finales de 2005) y CA (agotado en noviembre de 2014) están inactivos; CB está activo. Un sucesor (CE o CK) solo llegó a debatirse.
+- EA y EM (vehículos eléctricos) se aplican en todo el país y no están registrados.
+- Los códigos históricos (1920–1992) figuran en escritura cirílica. Si un código histórico tiene el mismo aspecto que un código actual de la misma región, se anota en el registro actual.
+- Los códigos de serie hasta 1986 (código más letra de serie, p. ej., ПА para Plovdiv) figuran como registros independientes; la fuente solo los indica para las ciudades más grandes.
+- La fuente escribe a veces Л como Λ; en el conjunto de datos figura Л.
+- Las localidades hoy búlgaras que tuvieron códigos rumanos en el periodo de entreguerras (Caliacra, Durostor) figuran en `RO.json`.
 
 ## Lagunas
-- Faltan entradas de fuentes inciertas (con «?»): Битоля (Бт), Горна Оряховица (ГО), Ксанти (Бм), Скопие (Ск).
-- Las abreviaturas históricas y los códigos de series se basan únicamente en bg.wikipedia; no se encontró una segunda fuente.
-- La fuente contradice a СО y Сф (región de Sofía desde 1968); Se adopta la tabla (СО).
-- La lista de series también incluye episodios de tres dígitos de Sofía (ААВ, АВС); su significado no se fundamenta más.
-- Los códigos de serie de distritos más pequeños no están documentados.
+- No figuran los registros dudosos de la fuente (marcados con «?»): Битоля (Бт), Горна Оряховица (ГО), Ксанти (Бм), Скопие (Ск).
+- Los códigos históricos y los códigos de serie se basan únicamente en bg.wikipedia; no se ha encontrado una segunda fuente.
+- La fuente se contradice en cuanto a СО y Сф (región de Sofía desde 1968); se ha adoptado lo indicado en la tabla (СО).
+- Para Sofía, la lista de series también recoge secuencias de tres letras (ААВ, АВС); su significado no está documentado con más detalle.
+- Los códigos de serie de los distritos más pequeños no están documentados.

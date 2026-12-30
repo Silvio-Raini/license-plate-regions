@@ -1,20 +1,20 @@
-# Territorios Australes Franceses (TF)
+# Tierras Australes y Antárticas Francesas (TF)
 
-2 entradas, ambas históricas: `K` y `KER`.
+2 registros, ambos históricos: `K` y `KER`.
 
-**Actual:** Sólo en Kerguelen (Port-aux-Français) los vehículos están marcados, todos pertenecen a la administración TAAF. Formato desde 1996: dos dígitos para el año más los últimos cuatro dígitos del número de chasis, a menudo con barras F-Euro, porque las placas proceden de La Reunión. Sin código regional. Un artículo del foro de 2024 dice que ahora no se emiten nuevas placas. Esto no se pudo confirmar.
+**Actual:** Solo en Kerguelen (Port-aux-Français) hay vehículos con placa, y todos pertenecen a la administración de las TAAF. Formato desde 1996: dos dígitos para el año más los cuatro últimos dígitos del número de chasis, a menudo con eurobanda F, porque las placas proceden de La Réunion. Sin código regional. Un mensaje de 2024 en un foro sostiene que ya no se asigna ninguna placa nueva. No fue posible confirmarlo.
 
 **Histórico:**
-- `K 000`: finales de los años 1960/principios de los 1970. K = Kerguelén.
-- `KER CS 0000`, `KER MR 0000`, `0000 ST KER`: década de 1980 hasta mediados de la de 1990. `KER` se presenta como una entrada (prefijo), aunque también aparece recreada.
+- `K 000`: finales de los años 1960/principios de los años 1970. K = Kerguelen.
+- `KER CS 0000`, `KER MR 0000`, `0000 ST KER`: de los años 1980 a mediados de los años 1990. `KER` figura como un único registro (prefijo), aunque también aparece al final.
 
-**Otras áreas:** En Crozet, Ámsterdam y Adelialandia (ISO: AQ) no hay matriculaciones según francoplaque.
+**Otros territorios:** Según francoplaque, no hay matriculaciones en Crozet, Amsterdam ni en Tierra Adelia (ISO: AQ).
 
-**SIV:** Como identificador territorial francés (banda azul derecha) solo se admiten departamentos de una región. Por ello, `984` no está previsto según el art. 9 del Arrêté del 9 de febrero de 2009 y no está registrado. Las pegatinas correspondientes no son oficiales.
+**SIV:** Como identificador territorial francés (banda azul derecha) solo se admiten départements de una región. Por ello, `984` no está previsto según el art. 9 del Arrêté del 9 de febrero de 2009 y no está registrado. Las pegatinas correspondientes no son oficiales.
 
 ## Lagunas
 
-- el significado de `MR` y `ST` no está documentado. `CS` (Chef de Station), `AS` y `CD` corresponden a abreviaturas de función francoplaque, sin regiones.
-- Preciso: no se utilizan las fechas de inicio y finalización precisas de `K` y `KER`.
-- Para las Îles Éparses (parte del TAAF) no se encontró información sobre las marcas.
-- Hallazgo: no se encontró una fuente oficial de TAAF. La orden de 1969 citada en francoplaque no estaba disponible.
+- Significado de `MR` y `ST` no documentado. Según francoplaque, `CS` (Chef de Station), `AS` y `CD` son códigos de función, no regiones.
+- Fechas exactas de inicio y fin de `K` y `KER` no documentadas.
+- No se encontró información sobre placas de matrícula para las Îles Éparses (parte de las TAAF).
+- No se encontró ninguna fuente oficial de las TAAF. No fue posible consultar la instrucción de servicio de 1969 citada por francoplaque.

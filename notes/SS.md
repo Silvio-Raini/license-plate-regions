@@ -1,21 +1,21 @@
 # South Sudan (SS)
 
 ## Current system
-Since December 2017 national series `SSD`, without state code. `SSD` is the country code, not a region code, and is therefore not in the data record. Government cars carry `SSG`. Individual sources list state codes with `G` appended for state government vehicles, for example `CEG`. These are government license plates and are therefore not recorded.
+National series `SSD` since December 2017, with no state code. `SSD` is the country identifier, not a regional code, and is therefore not in the dataset. Government cars carry `SSG`. A few sources give state codes with an appended `G` for vehicles of the state governments, for example `CEG`. These are government plates and are therefore not recorded.
 
 ## Dataset
-16 historical entries, all `is_active: false`. The state series was in effect from around 2005 and was declared invalid in November 2017. As of December 13, 2017, only `SSD` will be recognized.
+16 historical records, all `is_active: false`. The state series were in use from about 2005 and were declared invalid in November 2017. From 13 December 2017, only `SSD` is recognized.
 
-More securely evidenced by the cancellation messages: `CE`, `EE`, `SSJS`, `UNS`, `NBGS`, `WS`.
+More reliably documented by the repeal reports: `CE`, `EE`, `SSJS`, `UNS`, `NBGS`, `WS`.
 Announced in 2008: `SSLS`, `SSCES`.
-Only the Italian Wikipedia mentions the two-digit codes `JO`, `LA`, `NB`, `UN`, `US`, `WA`, `WB`, `WE`. They have been recorded and marked in the notes as only being documented.
+Only Italian Wikipedia gives the two-letter codes `JO`, `LA`, `NB`, `UN`, `US`, `WA`, `WB`, `WE`. They are included and marked in the notes as documented by a single source only.
 
 ## Not recorded
-- `SSD`, `SSG`, `GOSS`, `CD`, `NGO`, Police, UN.
-- `NS` (New Sudan): wartime political abbreviation, not a state code.
+- `SSD`, `SSG`, `GOSS`, `CD`, `NGO`, police, UN.
+- `NS` (New Sudan): political code from the wartime period, not a state code.
 
 ## Gaps
-- `WS` is documented as a suspended series, but the state is not. Not assigned to Warrap or Western Equatoria.
-- Sudan Tribune wrote in 2011 that Central Equatoria begins with `EC`. All later sources name `CE`. `EC` not included.
-- Whether all ten states actually used the form `SS` plus abbreviation announced in 2008 is not proven for each state.
-- According to reports, the 28 states from 2015 did not receive their own series; the police rejected plates with the new state names.
+- `WS` is documented as a repealed series, but the state is not. Not assigned to Warrap or Western Equatoria.
+- Sudan Tribune wrote in 2011 that Central Equatoria began with `EC`. All later sources give `CE`. `EC` not included.
+- Whether all ten states actually used the form `SS` plus code announced in 2008 is not documented for every state.
+- According to reports, the 28 states of 2015 did not receive series of their own; the police rejected plates bearing the new state names.

@@ -1,5 +1,5 @@
 # Niue (NU)
 
-**Actual:** Numeric series 1234. No hay código de región.
+**Actual:** Serie numérica 1234. Sin código regional.
 
-**Lagunas:** No se han encontrado códigos históricos de la región.
+**Lagunas:** No se han encontrado códigos regionales históricos.

@@ -1,16 +1,16 @@
 # Corea del Sur (KR)
 
-**Actual:** Los vehículos privados no tienen información regional desde 2004. Sólo las placas amarillas de los vehículos comerciales (excluidos los coches de alquiler) siguen llevando uno de los 17 códigos provinciales y de ciudad (`is_active: true`). Las placas privadas más antiguas con la región todavía están en camino.
+**Actual:** Desde 2004, los vehículos privados no llevan indicación regional. Solo las placas amarillas de los vehículos comerciales (excepto los coches de alquiler) siguen llevando una de las 17 abreviaturas de provincia o ciudad (`is_active: true`). Todavía circulan placas privadas antiguas con indicación de la región.
 
-**Motocicletas:** Placas de provincia y distrito (por ejemplo, 서울 강남; unidad 시/군/구 omitida). Desde el 20 de marzo de 2026, placas a nivel nacional sin región; el formato antiguo sólo existe en casos excepcionales. Por eso todo `is_active: false`. 세종 no tiene sufijo de distrito y solo está disponible como abreviatura de provincia en JSON. La lista de 229 distritos se compara con Namuwiki y la Wikipedia coreana.
+**Motocicletas:** Placas con la provincia y el distrito (p. ej. 서울 강남; se omite la unidad 시/군/구). Desde el 20.03.2026, placas de ámbito nacional sin región; el formato antiguo ya solo se obtiene en casos excepcionales. Por eso todos figuran como `is_active: false`. 세종 no lleva añadido ningún distrito y figura en el JSON solo como abreviatura de provincia. La lista de los 229 distritos se ha cotejado con Namuwiki y la Wikipedia en coreano.
 
 **Casos especiales:**
-- Gwangju y Jeolla del Sur formaron Jeonnam-Gwangju desde el 1 de julio de 2026. El anuncio de la matrícula continúa 광주 y 전남; no se ha especificado una nueva abreviatura.
-- Para camiones comerciales se está considerando una placa a nivel nacional sin región pero aún no está decidida.
-- Los equipos de construcción utilizaron las mismas siglas provinciales hasta el 25 de noviembre de 2022.
+- Desde el 01.07.2026, Gwangju y Jeolla del Sur forman Jeonnam-Gwangju. El anuncio oficial sobre placas mantiene 광주 y 전남; no se ha fijado ninguna abreviatura nueva.
+- Se estudia una placa de ámbito nacional sin región para los camiones comerciales, pero aún no se ha aprobado.
+- La maquinaria de construcción utilizó las mismas abreviaturas de provincia hasta el 25.11.2022.
 
 **Lagunas:**
-- Nombres de distritos históricos: los cambios de nombre de 1984 a 1994 (excepto mediante encuestas de ciudades de 1986 a 1989) no están registrados en su totalidad, p. P.ej. 춘성, 원성, 천원, 의창.
-- Para las placas de motocicletas históricas, la ortografía se deriva de la regla actual. Algunas placas antiguas también tenían 시/군/구.
-- No se evalúan placas anteriores a 1973.
-- Quedan fuera los militares (incluidas las fuerzas armadas estadounidenses) y los diplomáticos.
+- Nombres históricos de distritos: los cambios de nombre de 1984–1994 (salvo los debidos a la elevación a la categoría de ciudad en 1986–1989) no están registrados por completo, p. ej. 춘성, 원성, 천원, 의창.
+- En las placas históricas de motocicleta, la grafía se ha deducido de la regla actual. Algunas placas antiguas llevaban además 시/군/구.
+- No se han analizado las placas anteriores a 1973.
+- Se omiten el ejército (incluidas las fuerzas armadas de EE. UU.) y los diplomáticos.

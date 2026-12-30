@@ -1,5 +1,5 @@
 # Tokelau (TK)
 
-**Result:** Empty list. worldlicenseplates leads Tokelau in the areas without regular registration: few vehicles without registration.
+**Result:** Empty list. worldlicenseplates lists Tokelau among the territories without regular registration: a few unregistered vehicles.
 
-**Gaps:** No license plate format and no village code found for Atafu, Nukunonu or Fakaofo.
+**Gaps:** No plate format and no village code found for Atafu, Nukunonu or Fakaofo.

@@ -1,13 +1,13 @@
 # Danemark (DK)
 
-**Actuellement:** plaques d'immatriculation consécutives à l'échelle nationale (deux lettres, cinq chiffres) sans référence régionale. Registre central du 1er avril 1966, aucune référence géographique à l'échelle nationale depuis le 1er janvier 1969.
+**Actuel :** plaques numérotées en continu à l'échelle nationale (deux lettres, cinq chiffres), sans lien régional. Registre central à partir du 1.4.1966 ; depuis le 1.1.1969, plus aucun lien géographique dans tout le pays.
 
-**Historique (tous `is_active: false`):**
-- 1903-1958: une lettre par bureau ou ville de Copenhague.
-- 1958-1968: deux lettres par circonscription (`region_name` = district, `parent_region` = bureau).
+**Historique (tous avec `is_active: false`) :**
+- 1903–1958 : une lettre pour chaque comté et pour la ville de Copenhague.
+- 1958–1968 : deux lettres par district d'immatriculation (`region_name` = district, `parent_region` = comté).
 
-**Cas particuliers:** Plaques historiques pour voitures classiques (depuis 1997 une lettre, depuis 2011 deux) réutiliser les anciens identifiants.
+**Cas particuliers :** Les plaques historiques destinées aux véhicules de collection (une lettre depuis 1997, deux depuis 2011) réutilisent les anciens identifiants.
 
-**Jeux / non inclus:**
-- Le Groenland (GL) n'est pas inclus (propre code ISO, qui n'est pas attribué à un éditeur dans ce paquet).
-- Il manque des identificateurs numériques des bureaux d'enregistrement sur les plaques d'échantillonnage et de frontière.
+**Lacunes / non inclus :**
+- Le Groenland (GL) n'est pas inclus (code ISO propre, confié à aucun contributeur dans ce lot).
+- Les identifiants numériques des bureaux d'immatriculation figurant sur les plaques d'essai et les plaques frontalières manquent.

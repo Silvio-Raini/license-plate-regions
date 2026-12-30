@@ -1,7 +1,7 @@
 # Antigua-et-Barbuda (AG)
 
-**Actuellement:** La première lettre indique le type de véhicule (A privé, taxi TX, location R, commercial C). En haut, il est écrit ANTIGUA BARBUDA, pas une paroisse.
+**Actuel :** La première lettre indique le type de véhicule (A privé, TX taxi, R location, C commercial). ANTIGUA BARBUDA figure en haut, sans indication de paroisse.
 
-**Historique:** Aucun code de région trouvé.
+**Historique :** Aucun code régional trouvé.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.

@@ -1,7 +1,7 @@
-# Guernsey (GG)
+# GG (Guernsey)
 
-1 entry, active.
+1 record, active.
 
-- Guernsey itself: only numbers (up to five digits), no region code.
-- Alderney: `AY 1234`. The official Alderney site does not mention the prefix; evidenced by Wikipedia and collector sites.
-- Sark and Herm do not allow motor vehicles other than tractors; no abbreviation.
+- Guernsey itself: digits only (up to five), no regional code.
+- Alderney: `AY 1234`. The official Alderney website does not mention the prefix; documented by Wikipedia and collectors' websites.
+- Sark and Herm allow no motor vehicles other than tractors; no code.

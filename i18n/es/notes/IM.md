@@ -1,7 +1,7 @@
-# Isla de Man (IM)
+# IM (Isla de Man)
 
-3 entradas, todas activas.
+3 registros, todos activos.
 
-- No hay subregiones. MN, MAN y MANX caracterizan a la isla en su conjunto.
-- Formato estándar actual desde 1987: `BMN 123 A`. La primera y la última letra son letras seriales sin referencia a la ubicación y, por lo tanto, no se enumeran individualmente.
-- No incluye: MNA (matrícula de concesionario).
+- Sin subregiones. MN, MAN y MANX identifican la isla en su conjunto.
+- Formato estándar actual desde 1987: `BMN 123 A`. La primera y la última letra son letras de serie sin vinculación geográfica y, por ello, no se recogen individualmente.
+- No incluido: MNA (placa de concesionario).

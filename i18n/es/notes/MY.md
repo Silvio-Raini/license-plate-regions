@@ -1,19 +1,19 @@
 # Malasia (MY)
 
 ## Sistema actual
-Península: letra de estado + letra de serie + número. Sarawak: `Q` + letra de división. Sabah: `S` + letra de división. “Inscripción sin orden” ha estado en vigor desde mayo de 2014: los vehículos pueden ser registrados con cualquier código de estado independientemente de dónde vivan.
+Península: letra del estado + letras de serie + número. Sarawak: `Q` + letra de la división. Sabah: `S` + letra de la división. Desde mayo de 2014 rige la «borderless registration»: los vehículos pueden matricularse con el código de cualquier estado, independientemente del lugar de residencia.
 
 ## Conjunto de datos
-- Abreviaciones actuales de la península, Sarawak, Sabah y Labuan (asignados el 25 de diciembre de 2026 según jpj.my); serie agotada como `is_active: false`.
+- Códigos actuales de la península, Sarawak, Sabah y Labuan (en curso de asignación a 25.12.2026, según jpj.my); series agotadas marcadas como `is_active: false`.
 - Prefijos de taxi `H…`.
-- Historia: Abreviaturas antes de 1948, Sarawak hasta 1991, Sabah antes de alrededor de 1980.
-- Los mismos caracteres aparecen múltiples veces (por ejemplo, `SL`, `P`, `K`, `B`, `S`, `W`), cada uno con una región o era diferente.
+- Histórico: códigos anteriores a 1948, Sarawak hasta 1991, Sabah antes de aproximadamente 1980.
+- Hay caracteres idénticos que aparecen varias veces (por ejemplo, `SL`, `P`, `K`, `B`, `S`, `W`), cada vez con otra región u otra época.
 
 ## No registrado
-- El histórico `S` para Singapur (Straits Settlements) está en el archivo SG.
-- Gobierno (`SG`, `QSG`, `SMJ`), militar (`Z…`), serie diplomática y conmemorativa (por ejemplo, `PUTRA`, serie universitaria).
-- Trailer (`T/…`) y placa de licencia de concesionario; limusinas de aeropuerto `LIMO #### W/B` (suffix utiliza letras estatales).
+- La `S` histórica de Singapur (Straits Settlements) figura en el archivo SG.
+- Series gubernamentales (`SG`, `QSG`, `SMJ`), militares (`Z…`), diplomáticas y conmemorativas (por ejemplo, `PUTRA`, series universitarias).
+- Remolques (`T/…`) y placas de concesionario; limusinas de aeropuerto `LIMO #### W/B` (el sufijo usa las letras de los estados).
 
 ## Lagunas
-- Códigos históricos de Sabah basados en fuentes de hobby (Platehaus, Europlate); fechas exactas no son ciertas.
-- No se prueba si todos los prefijos de taxis continuarán siendo asignados además de las nuevas placas de taxis que han sido posibles desde 2026.
+- Los códigos históricos de Sabah se basan en fuentes de aficionados (Platehaus, Europlate); los años exactos no están confirmados.
+- No está documentado si todos los prefijos de taxi se siguen asignando junto con las nuevas placas de taxi disponibles desde 2026.

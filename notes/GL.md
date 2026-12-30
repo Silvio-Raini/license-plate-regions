@@ -1,24 +1,24 @@
 # Greenland (GL)
 
-57 entries, all historical. Currently no district codes.
+57 records, all historical. Currently no district codes.
 
-**Current:** Since 2016, nationwide series `GL` plus five digits, without geographical number. `GL` is the area code, not a region code, and is therefore not recorded. The same applies to the earlier `G` (1968-1976) and `GR` (1976-2016).
+**Current:** Since 2016, a nationwide series `GL` plus five digits, without a geographical number. `GL` is the territory code, not a regional code, and is therefore not recorded. The same applies to the earlier `G` (1968–1976) and `GR` (1976–2016).
 
-**Historical:** From 1968 onwards there was a two-digit police district number after the area code. 1968–1976 a dot separated the district and serial number (`G 12.3456`). From 1976 onwards, the period was no longer used, the sequence number had a maximum of three digits, and districts with more than 999 vehicles were given additional numbers. The district designation ended with the `GL` series. dna.nl and the ROADPOL guide mention 2016; nrpl.dk and the German Wikipedia only say that the geographical division was no longer used after the font change in 2008.
+**Historical:** From 1968, the territory code was followed by a two-digit police district number. In 1968–1976 a dot separated the district from the serial number (`G 12.3456`). From 1976 the dot was dropped, the serial number had at most three digits, and districts with more than 999 vehicles received additional numbers. District marking ended with the introduction of the `GL` series. dna.nl and the ROADPOL guide give 2016; nrpl.dk and the German Wikipedia only say that the geographical division was abolished after the change of lettering in 2008.
 
-**parent_region:** current municipality, not the historical police district.
+**parent_region:** present-day municipality, not the historical police district.
 
-**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
+**Not recorded:** `UA` (tax-exempt airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
 **Gaps and contradictions, therefore not included:**
-- `12`: early lists (authorandbookinfo, nrpl.dk) mention Qullissat; dna.nl and the ROADPOL guide mention Ilulissat. The entry follows the early district list and notes the later assignment.
-- `20`: dna.nl and the ROADPOL guide mention both Qaqortoq and Nuuk; a list of collectors on nrpl.dk names Kangerlussuaq.
-- `21`: dna.nl and ROADPOL call Nanortalik, the collectors list Nuuk.
-- `31`: dna.nl and ROADPOL call Ilulissat, the collector list Narsaq.
-- `35`: dna.nl and ROADPOL call Upernavik, the collector list Ilulissat.
-- `41`: dna.nl names Kangerlussuaq and Ilulissat.
-- `50`: dna.nl and ROADPOL name Paamiut, the collector list Kangerlussuaq.
-- `71`: dna.nl puts question marks on Maniitsoq and Ilulissat.
-- `18`, `28`, `37`–`39`, `42`–`45`, `51`–`59`, `72`–`80`, `92`–`99`: not used in the retrieved lists.
-- There is no official complete list. nrpl.dk writes that the allocation of subsequent series quickly becomes an estimate without an official list.
-- Ivittuut is in the ROADPOL guide with an asterisk but no number.
+- `12`: early lists (authorandbookinfo, nrpl.dk) give Qullissat; dna.nl and the ROADPOL guide give Ilulissat. The record follows the early district list and notes the later assignment.
+- `20`: dna.nl and the ROADPOL guide give both Qaqortoq and Nuuk; a collector's list on nrpl.dk gives Kangerlussuaq.
+- `21`: dna.nl and ROADPOL give Nanortalik; the collector's list gives Nuuk.
+- `31`: dna.nl and ROADPOL give Ilulissat; the collector's list gives Narsaq.
+- `35`: dna.nl and ROADPOL give Upernavik; the collector's list gives Ilulissat.
+- `41`: dna.nl gives Kangerlussuaq and Ilulissat.
+- `50`: dna.nl and ROADPOL give Paamiut; the collector's list gives Kangerlussuaq.
+- `71`: dna.nl puts question marks next to Maniitsoq and Ilulissat.
+- `18`, `28`, `37`–`39`, `42`–`45`, `51`–`59`, `72`–`80`, `92`–`99`: not documented in the lists retrieved.
+- There is no complete official list. nrpl.dk writes that, without an official list, assigning the follow-up series quickly turns into guesswork.
+- Ivittuut appears in the ROADPOL guide with an asterisk but without a number.

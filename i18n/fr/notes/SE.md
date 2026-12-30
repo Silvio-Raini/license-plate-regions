@@ -1,14 +1,14 @@
 # Suède (SE)
 
-**Actuellement:** trois lettres plus trois caractères, sans référence régionale (registre central depuis 1972/73).
+**Actuel :** trois lettres suivies de trois caractères, sans lien régional (registre central depuis 1972/73).
 
-**Historique (tous `is_active: false`):** Lettres de pays 1907-1973, avec des chiffres épuisés avec la deuxième lettre A ou B. Les quartiers de conversion dans `notes` proviennent de Transportstyrelsen.
+**Historique (tous avec `is_active: false`) :** Lettres de län 1907–1973, complétées d'une deuxième lettre A ou B lorsque les numéros étaient épuisés. Les trimestres de basculement indiqués dans `notes` proviennent de Transportstyrelsen.
 
-**Cas particuliers:**
-- `AB` signifiait la ville de Stockholm sur les plaques. AB n'a été utilisé comme lettre du comté de Stockholm unifié que depuis la fusion ; Les plaques n’ont donc pas changé.
-- Les plaques militaires sont uniquement constituées de chiffres.
+**Cas particuliers :**
+- Sur les plaques, `AB` désignait la ville de Stockholm. AB ne sert de lettre de län du Stockholms län unifié que depuis la fusion ; les plaques n'ont pas changé pour autant.
+- Les plaques militaires ne comportent que des chiffres.
 
-**Lacunes / incertitudes:**
-- `CA` : documenté uniquement par Wikipedia (sv/en).
+**Lacunes / incertitudes :**
+- `CA` : attesté uniquement par Wikipédia (sv/en).
 - `UA`, `ZA` : attestés par Wikipédia et tow.se (ZA également par Plates.Gaja.hu), mais absents du règlement 1951:648.
-- Le tableau des styrelsen de transport ne précise pas de quart de changement pour AC et Z.
+- Le tableau de Transportstyrelsen n'indique aucun trimestre de basculement pour AC et Z.

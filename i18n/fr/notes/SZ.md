@@ -1,15 +1,15 @@
 # Eswatini (SZ)
 
-**Actuellement:** Depuis 2010 au format `JSD 136 AM`. La dernière lettre est le district : `H` Hhohho, `L` Lubombo, `M` Manzini, `S` Shiselweni. `SD` est le signe du pays et non un code régional.
+**Actuel :** Depuis 2010, format du type `JSD 136 AM`. La dernière lettre correspond au district : `H` Hhohho, `L` Lubombo, `M` Manzini, `S` Shiselweni. `SD` est l'indicatif du pays et non un code régional.
 
-**Historique:**
-- Avant 1980 : `SD` plus chiffres, sans quartier.
-- 1980–2011 : `SD` + trois chiffres + deux lettres. Le Wikipédia en anglais indique que les lettres finales désignaient au début le district et ont ensuite été émises au hasard. Les paires de lettres concrètes de cette phase ne sont pas attestées.
-- Pour la période allant jusqu'à 2010, dna.nl mentionne les lettres finales `G` (Hhohho, vers 1994-2010) et `N` (Manzini, vers 1996-2010) ainsi que `H`, `L`, `M`, `S`. `K` et `T` ont été attribués mais non utilisés.
+**Historique :**
+- Avant 1980 : `SD` plus chiffres, sans district.
+- 1980–2011 : `SD` + trois chiffres + deux lettres. Selon Wikipédia en anglais, les lettres finales désignaient d'abord le district, puis ont été attribuées au hasard. Les paires de lettres précises de cette période ne sont pas attestées.
+- Pour la période allant jusqu'en 2010, dna.nl cite les lettres finales `G` (Hhohho, environ 1994–2010) et `N` (Manzini, environ 1996–2010), ainsi que `H`, `L`, `M`, `S`. Selon cette source, `K` et `T` ont été attribuées mais n'ont pas été utilisées.
 
-**Non enregistré:** `GSD`/`GTS` (Gouvernement), diplomates, signes royaux, marque de souhait avec `SD` à la fin.
+**Non enregistré :** `GSD`/`GTS` (gouvernement), diplomates, plaques royales, plaques personnalisées se terminant par `SD`.
 
-**Lacunes:**
-- Les codes de district à deux lettres de la série jaune 1980-2011 sont manquants.
+**Lacunes**
+- Les codes de district à deux lettres de la série jaune de 1980–2011 manquent.
 - NamWheels cite `HD`, `LD`, `MD` et `SD` comme codes de district ; `SD` y entre en conflit avec l'indicatif du pays. Non repris faute de deuxième source.
-- Il n'est pas documenté si `G` et `N` apparaissent toujours sur les plaques depuis 2010 ; ils sont répertoriés comme historiques.
+- La présence éventuelle de `G` et `N` sur les plaques en usage depuis 2010 n'est pas attestée ; ces codes sont répertoriés comme historiques.

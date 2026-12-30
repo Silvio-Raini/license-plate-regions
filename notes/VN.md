@@ -1,22 +1,22 @@
 # Vietnam (VN)
 
 ## Current system
-Registration by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). As of July 1, 2025, there are 34 provinces and centrally administered cities; the codes of the merged units remain valid and will be further assigned (Thông tư 51/2025/TT-BCA). First the code of the unit that has retained its name is assigned, then the remaining codes from low to high. Exception: An Giang scores 68 first.
+Registration is handled by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). Since 1.7.2025 there have been 34 provinces and centrally administered cities; the codes of the merged units remain valid and continue to be assigned (Thông tư 51/2025/TT-BCA). The code of the unit that kept its name is assigned first, followed by the remaining codes from lowest to highest. Exception: An Giang assigns 68 first.
 
 ## Dataset
-- 80 active geographic codes (11-99 excluding 13, 42, 44, 45, 46, 80, 87, 91, 96).
-- 30 historical assignments of the same codes to the provinces before July 1, 2025 (`is_active: false`).
-- 13: historically Hà Bắc until 1997, not reassigned after that.
-- 33: historically Hà Tây until incorporation into Hà Nội in 2008; the code remains active for Hà Nội.
-- 75: The government announcement of July 9, 2025 still mentions Thừa Thiên Huế. The later rendition of Thông tư 51/2025/TT-BCA names TP Huế. In the data set, the active code is Huế; the historical entry remains Thừa Thiên Huế.
+- 80 active geographic codes (11–99 excluding 13, 42, 44, 45, 46, 80, 87, 91, 96).
+- 30 historical assignments of the same codes to the provinces that existed before 1.7.2025 (`is_active: false`).
+- 13: historically Hà Bắc until 1997; no longer issued for new registrations after that.
+- 33: historically Hà Tây until its incorporation into Hà Nội in 2008; the code remains active for Hà Nội.
+- 75: The government announcement of 9.7.2025 still gives Thừa Thiên Huế. The later reproduction of Thông tư 51/2025/TT-BCA gives TP Huế. The dataset lists Huế for the active code; the historical record remains Thừa Thiên Huế.
 
 ## Not recorded
-- 80: Central authorities, not geographical.
-- Military license plates (letter pairs such as AA, KA), diplomatic and foreigner license plates (NG, QT, NN, CV) as well as the special series LD, DA, HC and KT.
-- Reserved, never assigned codes 42, 44, 45, 46, 87, 91, 96.
+- 80: central authorities, non-geographic.
+- Military plates (letter pairs such as AA, KA), diplomatic plates and plates for foreigners (NG, QT, NN, CV), as well as the special series LD, DA, HC and KT.
+- Reserved codes that have never been assigned: 42, 44, 45, 46, 87, 91, 96.
 
 ## Gaps
-- French Colonial: three-digit location codes (XXX1111); a complete list could not be found.
-- 1978–1984: license plate with numbers and three letters of the city name; a complete list of letter codes was not found.
-- Whether 48 already referred to Bình Thuận before the founding of Đắk Nông (2004), and whether 27 belonged to Lai Châu before the founding of Đện Biên, is only indicated in an older collective source and is not taken over.
-- The statement that 40 was a code for Hà Tây before 2014 contradicts the official assignment of 33 to Hà Tây and was not adopted.
+- French colonial period: three-letter locality codes (XXX1111); no complete list was found.
+- 1978–1984: plates with digits and three letters from the city name; no complete list of the letter codes was found.
+- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older compilation source and has not been adopted.
+- The claim that 40 was a code for Hà Tây before 2014 contradicts the official assignment of 33 to Hà Tây and was not adopted.

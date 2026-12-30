@@ -1,7 +1,7 @@
 # Islas Vírgenes Británicas (VG)
 
-**Actual:** PV, CM, RT, TX y GV indican el tipo de vehículo. Muchas placas dicen "Islas Vírgenes", no el nombre de las islas individuales.
+**Actual:** PV, CM, RT, TX y GV indican el tipo de vehículo. Muchas placas llevan «Virgin Islands», no el nombre de una de las islas del archipiélago.
 
-**Histórico:** VI 1995–1996 como prefijo de territorio. Antes de eso, sólo números.
+**Histórico:** VI como prefijo del territorio en 1995–1996. Antes, solo dígitos.
 
-**Lagunas:** No hay códigos para Tortola, Virgen Gorda u otras subislas.
+**Lagunas:** No hay códigos para Tortola, Virgin Gorda u otras islas del archipiélago.

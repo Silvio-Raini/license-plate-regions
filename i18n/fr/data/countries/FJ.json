@@ -1,4 +1,4 @@
 [
-  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Préfixe de zone de taxi depuis le 23 avril 2019. Première émission de ND0001 à ND0050. Plaques bleues de la Western Division."},
-  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Préfixe de zone de taxi depuis le 23 avril 2019. Première émission de LK0001 à LK0050. Plaques bleues de la Western Division."}
+  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : ND0001 à ND0050. Plaques bleues de la Western Division."},
+  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : LK0001 à LK0050. Plaques bleues de la Western Division."}
 ]

@@ -1,24 +1,24 @@
 # Libye (LY)
 
 ## Système actuel
-Depuis 2013, le numéro de commune est au début, puis un trait d'union et le numéro d'ordre, à droite `ليبيا`. Les véhicules utilitaires portent devant eux une lettre de classe arabe (`ن`, `ر`, `ز`, `ج`, `م`) ; le code de la commune reste le même. Les voitures appartenant à des étrangers ont également un code de pays dans le champ bleu.
+Depuis 2013, le numéro de la commune figure au début, suivi d'un trait d'union et du numéro d'ordre, avec `ليبيا` à droite. Les véhicules utilitaires portent devant ce numéro une lettre de catégorie arabe (`ن`, `ر`, `ز`, `ج`, `م`) ; le code de la commune reste le même. Les voitures appartenant à des étrangers ont en outre un code de pays dans le champ bleu.
 
 ## Jeu de données
-Trouvez 67 entrées : 62 actives, 5 historiques.
+67 entrées : 62 actives, 5 historiques.
 
-Les 62 municipalités sont couvertes par Wikipedia anglais, Global License Plates et OpenVan. `23`, `29`, `31`, `34` et `39` ne sont pas attribués.
+Les 62 numéros de commune sont corroborés par Wikipédia en anglais, Global License Plates et OpenVan. `23`, `29`, `31`, `34` et `39` ne sont pas attribués.
 
-Historique des achats :
-- `LT` Tripoli et `LB` Benghazi, environ des années 1950 à la fin des années 1960.
-- `T`, `TRIPOLI` et `CNA` de la période italienne.
+Historique :
+- `LT` Tripoli et `LB` Benghazi, des années 1950 environ à la fin des années 1960.
+- `T`, `TRIPOLI` et `CNA` de l'époque italienne.
 
 ## Non enregistré
-- codes pays des titulaires étrangers, diplomates, militaires.
-- lettres de classe.
-- codes de sous-districts de la série 1998-2012. Seuls trois exemples de Tripoli sont présentés : `7-5` Ben Ashour, `28-5` Hay Al Andalus, `45-5` City Centre. Il manque une liste complète.
+- Codes de pays des titulaires étrangers, diplomates, armée.
+- Lettres de catégorie.
+- Codes de sous-district de la série 1998–2012. Seuls trois exemples de Tripoli sont attestés : `7-5` Ben Ashour, `28-5` Hay Al Andalus, `45-5` centre-ville. Il manque une liste complète.
 
 ## Lacunes
-- La décision de 1963 du Conseil des Ministres attribue le paragraphe `1` aux districts de Tripoli, Zawiya, Jabal al Gharbi, Khums et Misrata, le paragraphe `2` Benghazi, Jabal al Akhdar et Derna, le paragraphe `3` Sabha et Ubari, les mêmes paragraphes signifient aujourd'hui Sabha, Bayda et Misrata, le passage du paragraphe sur la plaque de 1963 n'est pas décrit dans le texte de la résolution, donc non inclus dans un ensemble de données distinct.
-- `LF` ou `ل ف` pour le Fessan se trouve uniquement dans un forum. `LB` est supporté par des photos de collection, `LT` par des plaques d'immatriculation et des photos de collection.
-- `BN` pour Benghazi vers 1951 repose sur une seule photo, qualifiée d'inhabituelle par les collectionneurs eux-mêmes. Non retenu.
-- Pour `46`, les sources de la marque appellent uniquement le nom Castelverde.
+- La décision du Conseil des ministres de 1963 attribue le chiffre `1` aux districts de Tripoli, Zawiya, Jabal al Gharbi, Khums et Misrata, `2` à Benghazi, Jabal al Akhdar et Derna, `3` à Sabha et Ubari. Aujourd'hui, ces mêmes chiffres désignent Sabha, Bayda et Misrata. L'emplacement du chiffre sur la plaque de 1963 n'est pas décrit dans le texte de la décision. Par conséquent, non inclus en tant qu'entrée distincte.
+- `LF` ou `ل ف` pour le Fezzan ne figure que dans un message de forum. `LB` est étayé par des photos de collectionneurs, `LT` par worldlicenseplates et des photos de collectionneurs.
+- `BN` pour Benghazi vers 1951 correspond à une photo isolée que les collectionneurs eux-mêmes qualifient d'inhabituelle. Non inclus.
+- Pour `46`, les sources sur les plaques d'immatriculation ne donnent que le nom Castelverde.

@@ -1,10 +1,10 @@
-# Islas Åland (AX)
+# Åland (AX)
 
-**Actual:** Las matrículas normales comienzan con Å. `ÅL` para vehículos de motor (desde 2011 ÅL + cinco dígitos o ÅLx + cuatro dígitos), `ÅS` para remolques, `ÅP` para placas de prueba, `ÅF` para transferencias.
+**Actual:** Las placas ordinarias empiezan por Å. `ÅL` para vehículos de motor (desde 2011, ÅL + cinco dígitos o ÅLx + cuatro dígitos), `ÅS` para remolques, `ÅP` para placas de prueba, `ÅF` para traslados.
 
 **Casos especiales:**
-- Las letras identifican Åland en su conjunto (a veces junto con el tipo de vehículo). No hay subregiones.
-- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en la placa.
-- Las matrículas personalizadas tienen entre 2 y 7 caracteres elegidos libremente y no están grabadas.
+- Las letras identifican a Åland en su conjunto (en parte, junto con el tipo de vehículo). No hay subregiones.
+- El distintivo de nacionalidad «AX» (internacional desde el 13.9.2025) no figura en la placa.
+- Las placas personalizadas tienen 2–7 caracteres elegidos libremente y no están registradas.
 
-**Lagunas:** Las series más antiguas (ÅL negro sobre blanco) se incluyen en el código `ÅL`.
+**Lagunas:** Las series más antiguas (ÅL en negro sobre blanco) están incluidas en el código `ÅL`.

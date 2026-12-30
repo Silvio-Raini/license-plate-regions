@@ -16,20 +16,20 @@
 
 ## Catálogo de coleccionistas y cotejo
 - https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (catálogo de coleccionistas, texto de placa)
-- https://www.flickr.com/groups/placas/ (grupo de Flickr del catálogo)
-- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (organismos de tránsito RUNT, solo para `is_active`)
-- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parque automotor RUNT, nuevas matrículas 2026 en Mariquita, Tuluá y Tunja)
-- https://simutsas.com/tarifas/ (Tuluá, tarifas 2026 de matrícula inicial)
-- https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, matrícula inicial)
+- https://www.flickr.com/groups/placas/ (grupo de Flickr asociado al catálogo)
+- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (organismos de tránsito del RUNT, solo para `is_active`)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parque automotor del RUNT, nuevas matriculaciones en 2026 en Mariquita, Tuluá y Tunja)
+- https://simutsas.com/tarifas/ (Tuluá, tarifas de 2026 para la primera matriculación)
+- https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, primera matriculación)
 - https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, organismo de tránsito)
-- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sedes de ITBOY, sin Aquitania)
-- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, cierre 2003)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sedes del ITBOY, sin Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, cierre en 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, nombres oficiales)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (proyecto de ley archivado para suprimir la leyenda del lugar)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (proyecto de ley archivado para abolir la leyenda de lugar)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Evidencias por leyenda
+## Constancia por leyenda
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/

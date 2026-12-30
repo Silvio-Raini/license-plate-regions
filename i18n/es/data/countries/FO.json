@@ -1,4 +1,4 @@
 [
-  {"country_code": "FO", "code": "FØ", "position": "prefix", "code_type": "letters", "region_name": "Føroyar", "parent_region": "Dänemark", "is_active": false, "notes": "Histórico: 1949 hasta alrededor de 1976; escrito como “Fø” de 1950."},
-  {"country_code": "FO", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Føroyar", "parent_region": "Dänemark", "is_active": false, "notes": "Histórico: aprox. 1976 a 1995."}
+  {"country_code": "FO", "code": "FØ", "position": "prefix", "code_type": "letters", "region_name": "Føroyar", "parent_region": "Dänemark", "is_active": false, "notes": "Histórico: de 1949 hasta aproximadamente 1976; escrito «Fø» desde 1950."},
+  {"country_code": "FO", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Føroyar", "parent_region": "Dänemark", "is_active": false, "notes": "Histórico: de aproximadamente 1976 a 1995."}
 ]

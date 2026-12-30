@@ -1,7 +1,7 @@
 # Saint-Barthélemy (BL)
 
-**Actuellement:** Depuis le 3 mars 2008, propre série de chiffres et de lettres, sans numéro de département. Depuis le 1er juillet 2009, armoiries à la place d'Euroband. L'INSEE 977 n'est pas sur la plaque.
+**Actuel :** Depuis le 3 mars 2008, série propre composée de chiffres et de lettres, sans numéro de département. Depuis le 1er juillet 2009, des armoiries remplacent la bande européenne. INSEE 977 ne figure pas sur la plaque.
 
-**Historique:** Faisant partie du Guadeloupe 971 ainsi que des séries insulaires SB, ZY et ZYA.
+**Historique :** 971 lorsque l'île faisait partie de la Guadeloupe, ainsi que les séries insulaires SB, ZY et ZYA.
 
-**Lacunes:** Aucun identifiant régional alphanumérique actuel.
+**Lacunes :** Aucun identifiant régional alphanumérique actuel.

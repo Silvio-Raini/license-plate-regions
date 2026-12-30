@@ -1,9 +1,9 @@
-# Sources HR (consulté le 30.12.2026)
+# Sources HR (Croatie), consultées le 30.12.2026
 
 ## Sources officielles
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html
 - https://www.hak.hr/datoteka/1284/popis-registarskih-oznaka-za-rh-dodatak.pdf
-- https://narodne-novine.nn.hr/clanci/sluzbeni/2006_07_86_2045.html (comitats et communes, avec annexes sous /dodatni/)
+- https://narodne-novine.nn.hr/clanci/sluzbeni/2006_07_86_2045.html (comtés et communes, avec annexes sous /dodatni/)
 - https://muzej-policije.gov.hr/zbirke-30/zbirka-osobnih-dokumenata-i-predmeta-koje-izdaje-mup/podzbirka-registarske-plocice/190
 
 ## Autres sources

@@ -1,11 +1,11 @@
 # Guam (GU)
 
-**Current:** Since February 27, 2009, two-digit village prefixes, format AB 1234.
+**Current:** Since 27 February 2009, two-letter village prefixes, format AB 1234.
 
-**Historical:** Three-digit village prefixes since 1994. Trucks of the same base bore geographical suffixes FAP, FSO, MLL, PDE, TFL, TLP.
+**Historical:** Since 1994, three-letter village prefixes. Trucks using the same baseplate bore the geographic suffixes FAP, FSO, MLL, PDE, TFL, TLP.
 
-**Difference:** Base 2009 Wikipedia table contains 22 codes and omits Chalan Pago. CP is taken from allaboutlicenseplates. Harmon HAR and Malojloj MAL were already set on the 1994 basis.
+**Discrepancy:** The Wikipedia table for the 2009 baseplate contains 22 codes and omits Chalan Pago. CP is taken from allaboutlicenseplates. Harmon HAR and Malojloj MAL had already been discontinued on the 1994 baseplate.
 
-**Not recorded:** BUS, DLR, TXI, TRL, Veterans AF and N, government plates with numbers only.
+**Not recorded:** BUS, DLR, TXI, TRL, veterans AF and N, government plates with digits only.
 
-**Gaps:** The Wikipedia page does not say whether the truck codes will continue to apply after 2009. They are recorded as historical at the 1994 base. Series areas of allaboutlicenseplates are observation points and are not adopted as codes.
+**Gaps:** The Wikipedia page does not say whether the truck codes remained valid after 2009. They are recorded as historical under the 1994 baseplate. The series ranges from allaboutlicenseplates reflect what had been observed at the time and have not been adopted as codes.

@@ -1,25 +1,25 @@
 # Philippines (PH)
 
 ## Système actuel
-Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Sur les motos, c'est la première lettre, quel que soit son emplacement. Metro Manila utilise N, P, Q, T, U et X. S est le code gouvernemental et non un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales porte la même lettre de région.
+Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Pour les motos, c'est la première lettre, quelle que soit sa position. Metro Manila utilise N, P, Q, T, U et X. S désigne le gouvernement et n'est pas un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales porte la même lettre régionale.
 
 ## Jeu de données
-- Lettres de la région actuelle vérifiées par rapport à Wikipedia anglais et AutoIndustriya (2023). Sur les motos, la lettre de région est la première lettre, même si elle n'est pas à l'avant.
+- Lettres régionales actuelles, vérifiées par rapport à Wikipédia en anglais et à AutoIndustriya (2023). Pour les motos, la lettre régionale est la première lettre, même si elle ne se trouve pas au début.
 
-- Significations historiques des mêmes lettres comme objets séparés avec `is_active: false`.
+- Significations historiques des mêmes lettres sous forme d'objets distincts avec `is_active: false`.
 - Plaques gouvernementales : deuxième lettre, `position: embedded`.
-- Mentions légales de la série 2014, dans la mesure où elles sont lisibles sur les photos : `NCR` et `REGION 12`.
-- Début à deux chiffres du numéro de dossier MV, qui servait parfois de numéro temporaire.
-- Indicatif régional `1` pour Manille, 1933-1960.
+- Inscriptions de la série 2014, dans la mesure où elles sont lisibles sur des photos : `NCR` et `REGION 12`.
+- Deux premiers chiffres du numéro de dossier MV, qui ont servi pendant un temps de numéro provisoire.
+- Code territorial `1` pour Manille, 1933–1960.
 
 ## Non enregistré
-- S comme lettre gouvernementale, numéros diplomatiques, numéros de protocole, bandes de couleur des plaques de moto depuis 2020 (pas une ficelle).
-- Lettres de classe de véhicule des deuxième et troisième chiffres.
-- Autocollants de conduction.
+- S comme lettre gouvernementale, numéros diplomatiques, numéros protocolaires, bandes de couleur des plaques de moto depuis 2020 (aucune suite de caractères).
+- Lettres de catégorie de véhicule en deuxième et troisième position.
+- Conduction stickers.
 
 ## Lacunes
-- La série 2014 a imprimé la région ci-dessous ; Seules NCR et REGION 12 sont documentées photographiquement. L'orthographe exacte des autres régions (par exemple RÉGION 1, CAR, RÉGION 4A) n'a pas été vérifiée sur une photo de plaque et n'est donc pas incluse.
-- La liste complète des indicatifs régionaux 1933-1960 est manquante ; Seule Manille = 1 est attestée.
-- Les noms de lieux au bas des plaques jusqu'en 1976 et les préfixes de lieux tels que PS pour Pasay ne sont pas entièrement documentés.
-- Les sources formulent différemment si W s'applique actuellement également aux voitures dans le centre de Luzon. AutoIndustriya (2023) mentionne W aux côtés de C et R pour la région 3 ; le Wikipedia anglais décrit la nouvelle allocation pour les motos. L'inscription est active, la classe de véhicule reste ouverte.
-- Pour les motos, la lettre de région n'est pas toujours au début (formats comme 123ABC). Les entrées sont répertoriées comme `prefix` car le format de voiture ABC 1234 a la lettre à l'avant ; Wikipédia dit que sur les motos, la première lettre compte quelle que soit sa position.
+- La série 2014 portait la région imprimée en bas ; seuls NCR et REGION 12 sont attestés par des photos. La graphie exacte des autres régions (par exemple REGION 1, CAR, REGION 4A) n'a pas été vérifiée sur une photo de plaque et n'est donc pas incluse.
+- La liste complète des codes territoriaux de 1933–1960 manque ; seul Manille = 1 est attesté.
+- Les noms de lieux figurant en bas des plaques jusqu'en 1976 et les préfixes de lieux comme PS pour Pasay ne sont pas entièrement attestés.
+- Les sources s'expriment différemment sur la question de savoir si W s'applique actuellement aussi aux voitures particulières à Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R pour la région 3 ; Wikipédia en anglais décrit la nouvelle attribution pour les motos. L'entrée est active, la catégorie de véhicule reste indéterminée.
+- Sur les motos, la lettre régionale ne se trouve pas toujours au début (formats comme 123ABC). Les entrées sont classées comme `prefix` parce que le format ABC 1234 des voitures particulières place la lettre au début ; selon Wikipédia, pour les motos, c'est la première lettre qui compte, quelle que soit sa position.

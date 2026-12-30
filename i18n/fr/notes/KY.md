@@ -1,7 +1,7 @@
 # Îles Caïmans (KY)
 
-**Actuellement:** Les plaques privées sont numériques. Les couleurs et les séries identifient le type de véhicule, et non le quartier.
+**Actuel :** Les plaques privées sont numériques. Les couleurs et les séries indiquent le type de véhicule, et non le district.
 
-**Historique:** CI 1234 comme ancienne série, code de territoire, pas de district.
+**Historique :** CI 1234 comme série plus ancienne ; code du territoire, et non d'un district.
 
-**Lacunes:** Pas d'identification de district sur la plaque.
+**Lacunes :** Aucune indication du district sur la plaque.

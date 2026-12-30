@@ -1,7 +1,7 @@
-# Fuentes SK (consultado el 30.12.2026)
+# Fuentes SK (consultadas el 30.12.2026)
 
-- Reglamento 9/2009 Actualmente, tabla distrital (oficial): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
-- Versión con §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
+- Reglamento 9/2009 Z. z., tabla de distritos (oficial): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
+- Versión que incluye el §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
 - https://sk.wikipedia.org/wiki/Zoznam_okresov_na_Slovensku
 - https://sk.wikipedia.org/wiki/Evidenčné_číslo_vozidiel_na_Slovensku
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovakia

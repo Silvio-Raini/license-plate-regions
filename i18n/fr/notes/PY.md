@@ -1,15 +1,15 @@
 # Paraguay (PY)
 
-**Actuellement:** National ABC 123 depuis le 2 octobre 2000, Mercosur ABCD 123 depuis le 1er juillet 2019. Les deux systèmes n'ont pas de code régional. Les séries A et B de 2000 à 2019 ont été attribuées principalement à Asunción, avec des initiales différentes à l'intérieur, sans règle départementale fixe. Par conséquent, ils ne sont pas enregistrés comme codes de région.
+**Actuel :** Système national ABC 123 depuis le 2.10.2000, Mercosur ABCD 123 depuis le 1.7.2019. Aucun des deux systèmes ne comporte de code régional. Les séries A et B des années 2000–2019 ont été attribuées principalement à Asunción, d'autres lettres initiales dans l'intérieur du pays, sans règle fixe par département. Elles ne sont donc pas enregistrées comme codes régionaux.
 
-**Historique enregistré:** 19 lettres départementales des plaques d'immatriculation communales de l'intérieur, format A 123456, vers 1982-2000. Asunción n'avait que des chiffres et le nom municipal, pas une lettre. Les lettres O et P ne figurent pas dans les listes adoptées.
+**Codes historiques enregistrés :** 19 lettres départementales des plaques municipales de l'intérieur du pays, format A 123456, environ 1982–2000. Asunción n'utilisait que des chiffres et le nom de la commune, sans lettre. Les lettres O et P n'apparaissent pas dans les listes retenues.
 
-**Canindeyú :** N, convenu sur Wikipédia espagnol, authorandbookinfo et OpenVan. La Wikipédia anglaise nomme P et écrit Boquerón comme « Anchois ».
+**Canindeyú :** N, selon Wikipédia en espagnol, authorandbookinfo et OpenVan, qui concordent. Wikipédia en anglais indique P et écrit « Anchovy » pour Boquerón.
 
-**S, T, U :** Les listes attribuent S Chaco, T Nueva Asunción et U Boquerón. Ces départements ont existé de 1973 à 1992. La Ley 71/1992 a fusionné le Chaco avec l'Alto Paraguay et la Nueva Asunción avec Boquerón. La plaque d'immatriculation Wikipédia indique que le S a été utilisé à partir de 1992 et correspond au Boquerón d'aujourd'hui ; OpenVan définit S et U tous deux sur Boquerón. On ne sait pas exactement quelles lettres ont réellement continué à circuler après 1992. authorandbookinfo échange également les capitales du Chaco et de Nueva Asunción par rapport à l'histoire de la région.
+**S, T, U :** Les listes attribuent S au Chaco, T à Nueva Asunción et U à Boquerón. Ces departamentos ont existé sur la période 1973–1992. La Ley 71/1992 a fusionné le Chaco avec l'Alto Paraguay et Nueva Asunción avec Boquerón. L'article de Wikipédia sur les plaques d'immatriculation affirme que S a été utilisé à partir de 1992 et correspond à l'actuel Boquerón ; OpenVan associe à la fois S et U à Boquerón. On ignore quelles lettres sont réellement restées en usage après 1992. Par ailleurs, authorandbookinfo intervertit les capitales du Chaco et de Nueva Asunción par rapport à l'histoire territoriale.
 
-**Non enregistré:** Noms et devises des communautés sur les anciennes plaques. Lettres de catégorie (P, O, C et autres) avant 1982. Plaques d'immatriculation spéciales.
+**Non enregistré :** Noms de communes et devises sur les anciennes plaques. Lettres de catégorie (P, O, C et autres) avant 1982. Plaques spéciales.
 
-**Lacunes:**
-- De 1967 à 1979, il y avait un numéro de département après la lettre de catégorie (exemple C 11-3726, Fernando de la Mora, Central = 11). La chronique espagnole de Wikipédia donne le même schéma de numérotation sans lettres de catégorie pour 1980-1981. Une liste complète des numéros de plaque d'immatriculation n'a pas été trouvée. Les classificateurs géographiques numéros 01-17 et 19 ne constituent pas une source de plaques d'immatriculation et ne sont pas adoptés.
-- worldlicenseplates confirme les codes départementaux 1968-1979 et les lettres départementales 1982-2000, mais ne publie pas de table de codes.
+**Lacunes :**
+- Sur la période 1967–1979, la lettre de catégorie était suivie d'un numéro de département (exemple : C 11-3726, Fernando de la Mora, Central = 11). Pour 1980–1981, la chronologie de Wikipédia en espagnol indique le même système de numérotation sans lettre de catégorie. Aucune liste complète des numéros utilisés sur les plaques n'a été trouvée. La classification géographique comportant les numéros 01–17 et 19 n'est pas une source sur les plaques d'immatriculation et n'a pas été retenue.
+- worldlicenseplates confirme des codes départementaux pour 1968–1979 et des lettres départementales pour 1982–2000, mais ne publie aucun tableau des codes.

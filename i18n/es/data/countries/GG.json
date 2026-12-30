@@ -1,3 +1,3 @@
 [
-  {"country_code": "GG", "code": "AY", "position": "prefix", "code_type": "letters", "region_name": "Alderney", "parent_region": "Bailiwick of Guernsey", "is_active": true, "notes": "Isla Alderney; AY más hasta cuatro dígitos. El propio Guernsey sólo utiliza números."}
+  {"country_code": "GG", "code": "AY", "position": "prefix", "code_type": "letters", "region_name": "Alderney", "parent_region": "Bailiwick of Guernsey", "is_active": true, "notes": "Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos."}
 ]

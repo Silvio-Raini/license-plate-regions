@@ -1,7 +1,7 @@
 # Île Bouvet (BV)
 
-**Résultat:** `[]`. Pas de plaques d'immatriculation, pas de code régional.
+**Résultat :** `[]`. Aucune plaque, aucun code régional.
 
-**Contexte :** Région norvégienne inhabitée, réserve naturelle depuis 1971, sans routes. Uniquement des séjours de recherche occasionnels (station Norvegia).
+**Contexte :** Dépendance norvégienne inhabitée, réserve naturelle depuis 1971, sans routes. Seulement des séjours de recherche occasionnels (station Norvegia).
 
-**Lacunes:** Aucune déclaration officielle norvégienne concernant spécifiquement les plaques d'immatriculation trouvée.
+**Lacunes :** Aucune déclaration officielle norvégienne portant spécifiquement sur les plaques d'immatriculation n'a été trouvée.

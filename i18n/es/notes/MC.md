@@ -1,7 +1,7 @@
 # Mónaco (MC)
 
-**Actual:** Cuatro caracteres (cuatro dígitos o una letra y tres dígitos), sin referencia regional; formato desde 1978.
+**Actual:** Cuatro caracteres (cuatro dígitos o una letra y tres dígitos), sin significado regional; formato en uso desde 1978.
 
-**Histórico:** Sistema propio desde 1928. Anteriormente sistema francés con la letra del distrito de Marsella (M, V); Estos códigos están en FR.json.
+**Histórico:** Sistema propio desde 1928. Antes, sistema francés con la letra de distrito de Marsella (M, V); estos códigos figuran en FR.json.
 
-Sin códigos regionales propios, por lo tanto `[]`.
+Sin códigos regionales propios, por eso `[]`.

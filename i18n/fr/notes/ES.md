@@ -1,7 +1,7 @@
 # Espagne (ES)
 
-**Actuellement:** Depuis le 18 septembre 2000, 0000 BBB à l'échelle nationale sans référence régionale. Aucun code de région actuel.
+**Actuel :** Depuis le 18.9.2000, 0000 BBB dans tout le pays, sans lien régional. Aucun code régional actuel.
 
-**Historique enregistré:** 52 abréviations provinciales (1900-2000 ; numéros jusqu'en 1971, puis M-0000-AA) et 11 abréviations précédemment remplacées.
+**Codes historiques enregistrés :** 52 codes provinciaux (1900–2000 ; numéros jusqu'en 1971, puis M-0000-AA) et 11 codes remplacés auparavant.
 
-**Non enregistré:** Abréviations coloniales, abréviations jamais émises ou uniquement planifiées (LR, AS, CB), identifiants non géographiques.
+**Non enregistré :** Codes coloniaux, codes jamais attribués ou seulement prévus (LR, AS, CB), plaques non géographiques.

@@ -2,36 +2,36 @@
 
 ## Sistema
 
-- El símbolo distintivo (1-3 letras, también con Ä, Ö, Ü) está al frente e indica el distrito de registro (distrito o ciudad independiente).
-- Desde el 1 de noviembre de 2012, un distrito puede expedir varios caracteres (liberalización de matrículas, "matrículas antiguas"). Un carácter también puede pertenecer a varios distritos.
+- El código distintivo (1–3 letras, que pueden incluir Ä, Ö, Ü) va al principio y designa el distrito de matriculación (distrito rural o ciudad independiente).
+- Desde el 1 de noviembre de 2012, un distrito puede asignar varios códigos (liberalización de las placas de matrícula, «antiguos códigos de matrícula»). Un código también puede pertenecer a varios distritos.
 
 ## Estado de los datos
 
-769 caracteres: 714 activos, 55 no activos.
+769 códigos: 714 activos, 55 inactivos.
 
-- No activo: 52 caracteres vencidos, así como OVP, UER y WBG (definidos según KBA, pero no emitidos).
-- 28 caracteres activos también caducan en un distrito anterior (por ejemplo, AM, C, L, HZ). Esto está en `notes`.
+- Inactivos: 52 códigos en proceso de retirada, además de OVP, UER y WBG (establecidos según el KBA, pero no asignados).
+- 28 códigos activos están además en proceso de retirada en un antiguo distrito (p. ej., AM, C, L, HZ). Esto se indica en `notes`.
 
 ## Modelado
 
-- Un objeto por carácter. Varios distritos están separados por "/" en `region_name`, y en BK también hay dos países en `parent_region`.
-- No se contabilizan las cancelaciones anteriores de un cartel que todavía hoy está activo en determinados distritos antiguos (aparte de los mencionados por la KBA).
+- Un objeto por código. Cuando hay varios distritos, figuran en `region_name` separados por « / »; en el caso de BK, también figuran dos estados federados en `parent_region`.
+- No están registradas las supresiones anteriores, en determinados distritos antiguos, de un código que hoy sigue activo (salvo las mencionadas por el KBA).
 
 ## Casos especiales
 
-- SNH: activo nuevamente desde el 1 de octubre de 2026 (aún expira en la lista de KBA desde el 16 de abril de 2026).
-- VIB: Distrito de Mühldorf a.Inn añadido (problema documentado desde el 2 de enero de 2019, falta en la lista de KBA).
-- MU (distrito de Múnich, desde el 19 de enero de 2026) y MUC (Ciudad de Múnich) son nuevas abreviaturas.
-- BU, SPR, NRÜ: Se anuncia el regreso a la región de Hannover para 2027, todavía `is_active: false`.
+- SNH: de nuevo activo desde el 01.10.2026 (todavía en proceso de retirada en la lista del KBA del 16.04.2026).
+- VIB: se ha añadido el distrito de Mühldorf a.Inn (asignación documentada desde el 02.01.2019; falta en la lista del KBA).
+- MU (distrito de Múnich, desde el 19.01.2026) y MUC (ciudad de Múnich) son códigos nuevos.
+- BU, SPR, NRÜ: regreso anunciado para 2027 en la Region Hannover; todavía `is_active: false`.
 
-## Excluido
+## Excluidos
 
-- Matrículas federales, estatales, policiales, militares y diplomáticas (BD, BP, BW, BWL, BYL, BBL, HEL, LSA, LSN, MVL, NL, NRW, RPL, SAL, SH, THL, THW, X, Y, 0).
-- ROH (Rotenburg en Hannover): completamente cambiado en 1995.
-- Matrículas anteriores a 1956 y matrículas de la RDA.
-- "AG": entrada vacía en una lista de Wikipedia, sin pruebas.
+- Placas federales, de los estados federados, policiales, militares y diplomáticas (BD, BP, BW, BWL, BYL, BBL, HEL, LSA, LSN, MVL, NL, NRW, RPL, SAL, SH, THL, THW, X, Y, 0).
+- ROH (Rotenburg in Hannover): todas las placas se canjearon en 1995.
+- Placas anteriores a 1956 y placas de la RDA.
+- «AG»: registro vacío en una lista de Wikipedia, sin constancia.
 
 ## Lagunas
 
-- La última lista de KBA (al 5 de diciembre de 2026) no estaba disponible. Se utilizó el texto del número del 16 de abril de 2026; sólo se comparó el apartado A con la versión del 5 de diciembre de 2026 (idéntica).
-- Los datos de reintroducción y derogación y los datos "derivados de" provienen únicamente de Wikipedia.
+- No fue posible consultar la lista más reciente del KBA (datos del 05.12.2026). Se utilizó el texto de la edición del 16.04.2026; solo la sección A se comparó con la versión del 05.12.2026 (idéntica).
+- Los datos sobre reintroducción y supresión, así como «Derivado de», proceden únicamente de Wikipedia.

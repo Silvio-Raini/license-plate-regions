@@ -1,15 +1,15 @@
 # Sao Tomé-et-Principe (ST)
 
-**Résultat:** `[]`. Ni le système actuel ni aucun système historique n'utilisent de codes régionaux.
+**Résultat :** `[]`. Ni le système actuel ni aucun système historique n'utilise de codes régionaux.
 
 ## Système actuel
 
-Les signes ordinaires commencent par le préfixe du pays `STP`, suivi de deux paires de chiffres et d'une ou deux lettres de série, par exemple `STP-12-34AA`. Les signes plus anciens se terminent après la deuxième paire de chiffres (`STP-00-00`). Les lettres de série prolongent le numéro de série et ne désignent pas un district. Le pays est divisé en districts et en région autonome de Príncipe ; Aucun code de plaque d'immatriculation distinct n'a été trouvé pour cela. `STP` est le code du pays, pas un code de région.
+Les plaques ordinaires commencent par le préfixe national `STP`, suivi de deux paires de chiffres et d'une ou deux lettres de série, par exemple `STP-12-34AA`. Les plaques plus anciennes se terminent après la deuxième paire de chiffres (`STP-00-00`). Les lettres de série prolongent le numéro d'ordre et ne désignent aucun district. Le pays se compose de districts et de la région autonome de Príncipe ; aucun code d'immatriculation propre n'a été trouvé pour ces subdivisions. `STP` est l'identifiant du pays, et non un code régional.
 
 ## Historique
 
-À partir de 1940 environ, les plaques portaient `ST` ou `S.T.P.` et un numéro de série. Les deux abréviations font référence à l'ensemble de la zone. Un code distinct pour Príncipe n'est pas documenté dans les sources récupérées. Les plaques gouvernementales sur fond rouge ne sont pas des codes régionaux et ne sont pas enregistrés.
+À partir de 1940 environ, les plaques portaient `ST` ou `S.T.P.` et un numéro d'ordre. Les deux abréviations désignent l'ensemble du territoire. Aucun code propre à Príncipe n'est attesté dans les sources consultées. Les plaques gouvernementales à fond rouge ne constituent pas des codes régionaux et ne sont pas enregistrées.
 
 ## Lacunes
 
-Aucune liste de codes régionaux trouvée. Si un code de district ou d'île existait localement, il n'est pas documenté dans les sources examinées.
+Aucune liste de codes régionaux trouvée. Si un code de district ou d'île a malgré tout existé localement, il n'est pas documenté dans les sources vérifiées.

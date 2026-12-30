@@ -1,7 +1,7 @@
 # San Cristóbal y Nieves (KN)
 
-**Actual:** Sistema común. P indica vehículos privados, la segunda letra es serie.
+**Actual:** Sistema común. P indica vehículos particulares; la segunda letra corresponde a la serie.
 
-**Histórico:** No se documenta ningún prefijo separado de Nevis.
+**Histórico:** No está documentado ningún prefijo propio de Nevis.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.

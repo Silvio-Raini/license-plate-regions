@@ -1,16 +1,16 @@
 # Chile (CL)
 
-**Actual:** Desde 1985 patente nacional Placa Única, primera AA·10-00, desde Septiembre 2007 BB·BB·10. Sin código de región para nuevos registros. Isla de Pascua utiliza las mismas placas chilenas.
+**Actual:** Placa Patente Única nacional desde 1985, primero AA·10-00 y, desde septiembre de 2007, BB·BB·10. Sin código regional en las nuevas matriculaciones. Isla de Pascua utiliza las mismas placas chilenas.
 
-**Histórico registrado:** 23 primeras letras de las placas municipales 1981–1984. Varias letras podrían designar la misma región o par de regiones; cada letra tiene su propia entrada. En el cuadro de 1981-1984 faltan las letras M, Ñ, Q y W.
+**Códigos históricos registrados:** 23 letras iniciales de las placas municipales de 1981–1984. Varias letras podían designar la misma región o el mismo par de regiones; cada letra tiene su propio registro. Las letras M, Ñ, Q y W no figuran en la tabla de 1981–1984.
 
-**Estado del área:** En 1981-1984 se aplicaron las regiones de la clasificación de 1974. Tarapacá incluía lo que hoy es Arica y Parinacota, Bío-Bío lo que hoy es Ñuble, Los Lagos lo que hoy es Los Ríos. Las entradas mencionan el nombre de la región en ese momento; las notas dan los nombres actuales que utilizan las fuentes. plate.gaja.hu asigna U y V únicamente Bío-Bío.
+**División territorial:** En 1981–1984 regían las regiones de la división de 1974. Tarapacá abarcaba la actual región de Arica y Parinacota; Bío-Bío, la actual región de Ñuble, y Los Lagos, la actual región de Los Ríos. Los registros indican el nombre que tenía entonces la región; las notes indican los nombres actuales que utilizan las fuentes. plates.gaja.hu asigna U y V solo a Bío-Bío.
 
 **No registrado:**
-- El nombre de la Comuna escrito en las placas hasta 1984 y posteriormente en los remolques municipales ligeros. Esto no es código.
-- Los pares de letras de 1985-1990 que Wikipedia describe como una distribución geográfica no intencionada. La tabla está marcada como “cita requerida” y no ha sido copiada.
-- Placas diplomáticas comenzando con O. Carabineros, colores de bomberos y zona franca.
+- El nombre de la comuna escrito completo en las placas hasta 1984 y todavía en los remolques municipales ligeros. No es un código.
+- Los pares de letras de 1985–1990, que Wikipedia describe como una distribución geográfica involuntaria. La tabla está marcada con «cita requerida» y no se ha incorporado.
+- Placas diplomáticas que empiezan por O. Carabineros, bomberos y colores de las zonas francas.
 
 **Lagunas:**
-- La Wikipedia en inglés dice que las series de remolques municipales livianos están distribuidas geográficamente por comuna. No se encontró una lista completa de la serie.
-- En las fuentes examinadas no se encuentra documentado como tabla de códigos si antes de 1981 existía un código regional uniforme en las matrículas municipales. El nombre de la comuna era la ubicación.
+- La Wikipedia en inglés afirma que las series de los remolques municipales ligeros están distribuidas geográficamente por comuna. No se encontró ninguna lista completa de series.
+- Las fuentes examinadas no documentan mediante una tabla de códigos si antes de 1981 figuraba un código regional uniforme en las placas municipales. El nombre de la comuna era la indicación del lugar.

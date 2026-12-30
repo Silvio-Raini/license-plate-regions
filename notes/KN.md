@@ -1,7 +1,7 @@
-# St. Kitts & Nevis (KN)
+# St. Kitts and Nevis (KN)
 
-**Current:** Common system. P denotes private vehicles, the second letter is series.
+**Current:** Shared system. P denotes private vehicles; the second letter indicates the series.
 
-**Historical:** No separate Nevis prefix documented.
+**Historical:** No separate prefix for Nevis documented.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.

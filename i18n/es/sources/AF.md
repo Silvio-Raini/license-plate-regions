@@ -14,4 +14,4 @@
 - https://commons.wikimedia.org/wiki/File:Afghanistan_-_License_Plate_-_PRV_-_TAK.png
 - https://commons.wikimedia.org/wiki/File:Afghanistan_-_License_Plate_-_PRV_-_HRT.png
 - https://commons.wikimedia.org/wiki/File:DSCN2390licenseplateafghanistan.jpg
-- Guía de matrículas Medio Oriente 2023, ROADPOL
+- License Plate Guide Middle East 2023, ROADPOL

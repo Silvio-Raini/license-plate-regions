@@ -1,10 +1,10 @@
-# Micronesia (FM)
+# Estados Federados de Micronesia (FM)
 
-**Actual:** Chuuk, Kosrae, Pohnpei y Yap están emitiendo sus propias placas. La Wikipedia alemana dice que el nombre del estado suele aparecer en la placa. La ortografía impresa exacta no se cita consistentemente para los cuatro estados en las páginas a las que se accede. Por lo tanto, no es un objeto de código.
+**Actual:** Chuuk, Kosrae, Pohnpei y Yap expiden sus propias placas. Según Wikipedia en alemán, por regla general el nombre del estado figura en la placa. En las páginas consultadas, la grafía exacta impresa no se cita de manera uniforme para los cuatro estados. De ahí que no haya ningún objeto de código.
 
-**No registrado:** FSM en placas gubernamentales es el gobierno federal. PV y CV en señales antiguas de Pohnpei son tipos de vehículos. Las abreviaturas de aeropuerto como KSA, PNI o TRK no son códigos de matrícula.
+**No registrado:** FSM en las placas gubernamentales designa al gobierno federal. PV y CV en las placas más antiguas de Pohnpei designan tipos de vehículo. Los códigos de aeropuerto como KSA, PNI o TRK no son códigos de matrícula.
 
 **Lagunas:**
-- La redacción de los nombres de los estados en las placas actuales no se cita para cada estado.
-- No se han recuperado las listas del municipio de Pohnpei.
-- Los nombres históricos Truk y Ponape sólo como historia, no como inscripciones documentadas en las páginas leídas.
+- El texto de los nombres de los estados en las placas actuales no se cita para todos los estados.
+- No se han consultado listas de municipios de Pohnpei.
+- En las páginas leídas, los nombres históricos Truk y Ponape aparecen solo como parte de la historia, no como inscripciones documentadas en placas.

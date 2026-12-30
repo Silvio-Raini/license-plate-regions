@@ -1,5 +1,5 @@
 # Ciudad del Vaticano (VA)
 
-**Actual:** SCV (vehículos estatales) y CV (vehículos privados) con números. Estas son categorías de vehículos, no regiones.
+**Actual:** SCV (vehículos del Estado) y CV (vehículos privados) con dígitos. Son categorías de vehículos, no regiones.
 
-**Histórico:** Desde 1930 “S.C.V.”. Nunca los códigos de la región, por lo tanto `[]`.
+**Histórico:** «S.C.V.» desde 1930. Nunca ha habido códigos regionales, de ahí `[]`.

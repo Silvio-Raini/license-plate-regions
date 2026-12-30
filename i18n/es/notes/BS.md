@@ -1,13 +1,13 @@
 # Bahamas (BS)
 
-**Actual:** Dos letras y cuatro números desde octubre de 2016. Las letras están asignadas a la isla, con el nombre de la isla o distrito en la parte superior. Documentado oficialmente: New Providence comenzó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y se aplica a New Providence y Grand Bahama, por lo que no se registra como código de isla. AH y AJ están asignados a New Providence mediante aviso de recogida y fotografía de la placa, respectivamente.
+**Actual:** Dos letras y cuatro dígitos desde octubre de 2016. Las letras se asignan a la isla, y en la parte superior figura el nombre de la isla o del distrito. Documentado oficialmente: New Providence empezó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y es válido para New Providence y Grand Bahama, por lo que no está registrado como código de isla. AH y AJ se atribuyen a New Providence a partir de un aviso de recogida y de una foto de una placa, respectivamente.
 
-**Inscripciones:** OpenVan enumera doce nombres impresos. Se han agregado islas adicionales a la lista de ubicaciones aprobadas aproximadamente desde 1990.
+**Inscripciones:** OpenVan menciona doce nombres impresos. Otras islas proceden de la lista de lugares de matriculación desde 1990 aproximadamente.
 
-**Histórico:** Antes de 1990, aproximadamente, las letras F, WE, HI, I, N, NP.
+**Histórico:** Antes de 1990 aproximadamente, las letras F, WE, HI, I, N, NP.
 
 **Lagunas:**
-- La lista completa de prefijos actuales de las Islas de la Familia (Eleuthera, Exuma, Cat Island y otras) no está publicada oficialmente.
-- Otros prefijos de New Providence excepto AD, AH y AJ no documentados individualmente.
-- Ortografía exacta de las placas de las islas que OpenVan no nombra.
-- Si las placas actuales todavía dicen NASSAU.
+- No se ha publicado oficialmente una lista completa y actual de los prefijos de las Family Islands (Eleuthera, Exuma, Cat Island y otras).
+- Aparte de AD, AH y AJ, los demás prefijos de New Providence no están documentados individualmente.
+- Grafía exacta en las placas para las islas que OpenVan no menciona.
+- Si las placas actuales todavía llevan NASSAU.

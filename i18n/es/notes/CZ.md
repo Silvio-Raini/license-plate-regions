@@ -1,16 +1,16 @@
 # Chequia (CZ)
 
-**Actual:** Desde 2001, la letra de región ocupa el segundo lugar (por ejemplo, 1A2 3456), para 14 regiones (`embedded`, activa). Desde 2015, la matrícula se conserva en caso de mudanza. Las placas de veteranos y deportivas llevan los códigos numéricos 01-14 (Ordenanza 343/2014 Sb.).
+**Actual:** Desde 2001, la letra regional ocupa la segunda posición (p. ej., 1A2 3456), para 14 regiones (`embedded`, activo). Desde 2015, la placa se conserva en caso de mudanza. Las placas de vehículos clásicos y las placas deportivas llevan los códigos numéricos 01–14 (Reglamento 343/2014 Sb.).
 
-**Histórico (1960–2001):** Códigos de distrito de los 76 Okresy, más códigos separados para ciclomotores. Las placas antiguas siguen siendo válidas, pero ya no se emiten. La región de nivel superior es la actual Kraj.
+**Histórico (1960–2001):** códigos de distrito de los 76 okresy, además de códigos propios para ciclomotores. Las placas antiguas siguen siendo válidas, pero ya no se asignan. La región superior es el kraj actual.
 
-**Casos especiales:**
-- Praga históricamente sólo figura como `A` (series AB–AZ, no desglosadas individualmente); Ciclomotores `P`.
-- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz sólo en la asignación inicial. US: nunca emitido según Wikipedia en inglés. Todos están listados en `notes`.
-- Gottwaldov (GT, GV) se llama nuevamente Zlín (ZL) desde 1990.
+**Casos especiales**
+- En la parte histórica, Praga figura solo como `A` (series AB–AZ, sin desglose individual); ciclomotores, `P`.
+- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz, solo en la asignación inicial. US: según Wikipedia en inglés, nunca expedido. Todos figuran con una indicación en `notes`.
+- Gottwaldov (GT, GV) vuelve a llamarse Zlín (ZL) desde 1990.
 
-**Lagunas:**
-- Faltan sistemas anteriores a 1960 (incluidos los de 1932 a 1954 con letras estatales).
-- Los códigos para ciclomotores sólo están documentados en la Wikipedia checa.
-- Quedan excluidas las series diplomáticas y otras series especiales (AA, DD, XX y otras).
-- Los distritos eslovacos están en `SK.json`.
+**Lagunas**
+- Faltan los sistemas anteriores a 1960 (entre otros, el de 1932–1954 con letras para las provincias).
+- Los códigos de los ciclomotores solo están documentados en Wikipedia en checo.
+- Se excluyen las series diplomáticas y otras series especiales (AA, DD, XX, entre otras).
+- Los distritos eslovacos figuran en `SK.json`.

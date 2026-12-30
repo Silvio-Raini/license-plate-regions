@@ -1,15 +1,15 @@
 # Guinea Ecuatorial (GQ)
 
-**Actual:** Dos letras al principio indican la provincia: AN, BN, BS, CS, KN, LT, WN. Soportado por Wikipedia, matriculasdelmundo, globallicenseplates y OpenVan.
+**Actual:** Dos letras al principio designan la provincia: AN, BN, BS, CS, KN, LT, WN. Documentado por Wikipedia, matriculasdelmundo, globallicenseplates y OpenVan.
 
-**Histórico registrado:**
-- Periodo español: GE, luego TEG, desde 1961 FP y RM.
-- 1969: MNB y RM, después de 1978 B en lugar de MNB. MN solo para camiones, una fuente.
+**Códigos históricos registrados:**
+- Época española: GE, después TEG y, desde 1961, FP y RM.
+- 1969: MNB y RM; después de 1978, B en lugar de MNB. MN solo para camiones, una fuente.
 - 1980: prefijo B o RM más sufijo N, S, CS, KN, L, WN.
-- A partir de 1985, prefijos actuales de dos letras.
+- Desde 1985, los actuales prefijos de dos letras.
 
-**No registrado:** CGGE, GAGE y GG eran códigos administrativos de época española. GE en las placas de hoy es una abreviatura estatal no oficial, no un código provincial.
+**No registrado:** CGGE, GAGE y GG eran códigos administrativos de la época española. En las placas actuales, GE es un código de país no oficial, no un código de provincia.
 
 ## Lagunas
 
-Djibloho, formado en 2017 a partir de Wele-Nzas, no tiene código de placa en Wikipedia, OpenVan y placas de licencia global. rendszam.guru llama a DJ; No se acepta sin una segunda confirmación. En el sistema de 1980, no se emitían placas en Annobón, según rendszam.guru. matriculasdelmundo menciona un código temprano GE; la hora es más precisa en rendszam.guru.
+Djibloho, creada en 2017 a partir de Wele-Nzas, no tiene código de placa en Wikipedia, OpenVan ni globallicenseplates. rendszam.guru indica DJ; no se ha incluido por falta de una segunda confirmación. Según rendszam.guru, en el sistema de 1980 no se expedían placas en Annobón. matriculasdelmundo menciona un código temprano GE; solo rendszam.guru ofrece una datación más precisa.

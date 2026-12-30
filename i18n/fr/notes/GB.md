@@ -1,24 +1,24 @@
-# Royaume-Uni (GB)
+# GB (Grande-Bretagne et Irlande du Nord)
 
-471 entrées : 441 actives, 30 historiques.
+471 entrées : 441 actives, 30 historiques.
 
-## Grande-Bretagne (433 actuelles + 4 abréviations historiques)
-- Format depuis 09/2001 : `AB12 CDE`. Les deux premières lettres sont la région et le district d'enregistrement (`prefix`), le numéro est la période, les autres sont aléatoires.
-- L'attribution suit le dépliant DVLA INF104 (Section 05). `region_name` = Localisation selon DVLA, `parent_region` = Région de la première lettre (K n'a pas de nom).
-- Les bureaux de DVLA ont fermé en 2013 ; les abréviations continuent de s'appliquer en tant qu'informations sur la région.
-- Non attribués et donc non inclus : FO, FU, NF, MN (réservé à l'Île de Man). I, Q, Z n'apparaissent jamais dans les abréviations.
-- 21 abréviations sont réservées uniquement à la vente spéciale DVLA (marquées en `notes` ; source non officielle).
-- TF, TJ, TK, TN : uniquement période 07 (2007), `is_active: false`. TN est couvert par la BBC, TF/TJ/TK uniquement par Wikipédia.
-- SU : INF104 l'attribue à Aberdeen, Wikipédia le répertorie comme abréviation de vente spéciale.
-- YU : INF104 l'attribue à Beverley, la table Wikipédia à Sheffield. INF104 a été adopté.
+## Grande-Bretagne (433 codes actuels + 4 historiques)
+- Format depuis 09/2001 : `AB12 CDE`. Les deux premières lettres indiquent la région et le district d'immatriculation (`prefix`), le nombre indique la période et le reste est aléatoire.
+- L'affectation suit la notice INF104 de la DVLA (section 05). `region_name` = lieu selon la DVLA, `parent_region` = région de la lettre initiale (K n'a pas de nom).
+- Les bureaux de la DVLA ont été fermés en 2013 ; les codes continuent de servir d'indication régionale.
+- Non attribués et donc non inclus : FO, FU, NF, MN (réservé pour Isle of Man). I, Q et Z n'apparaissent jamais dans les codes.
+- 21 codes sont réservés exclusivement aux ventes spéciales de la DVLA (signalés dans `notes` ; source non officielle).
+- TF, TJ, TK, TN : uniquement la période 07 (2007), `is_active: false`. TN est attesté par la BBC, TF/TJ/TK uniquement par Wikipédia.
+- SU : INF104 l'affecte à Aberdeen, Wikipédia le répertorie comme code de vente spéciale.
+- YU : INF104 l'affecte à Beverley, le tableau de Wikipédia à Sheffield. INF104 a été retenu.
 
-## Irlande du Nord (34 abréviations)
-- Format `ABZ 1234` : les lettres 2 et 3 nomment le comté ou la ville (`embedded`), la première est une lettre en série. Formes anciennes : `XZ 1234` et `1234 XZ`.
-- Actif = séries actuellement émises : IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (à partir de Wikipédia 11/2026). Tous les autres sont terminés. Les plaques d'immatriculation peuvent toujours être transférées.
-- TZ, UZ, WZ : répertoriés comme Belfast. La réaffectation selon Wikipédia en 2025 (Downpatrick, Ballymena, Armagh) n'est pas officiellement documentée.
-- Aucune liste officielle des abréviations NI n'a été trouvée. Documenté par Wikipedia et oldclassiccar.co.uk (IG et VI : Wikipedia et autres sites spécialisés).
+## Irlande du Nord (34 codes)
+- Format `ABZ 1234` : les lettres 2 et 3 indiquent le comté ou la ville (`embedded`), la première est une lettre de série. Formes plus anciennes : `XZ 1234` et `1234 XZ`.
+- Actif = série actuellement attribuée : IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (état de Wikipédia en 11/2026). Toutes les autres sont closes. Les plaques peuvent toujours être transférées.
+- TZ, UZ, WZ : répertoriés sous Belfast. La réaffectation intervenue en 2025 selon Wikipédia (Downpatrick, Ballymena, Armagh) n'est pas attestée officiellement.
+- Aucune liste officielle des codes NI n'a été trouvée. Attestés par Wikipédia et oldclassiccar.co.uk (IG et VI : Wikipédia et d'autres sites spécialisés).
 
 ## Non inclus / lacunes
-- Abréviations britanniques des systèmes antérieurs à 2001 (sans date, suffixe, préfixe), encore présentes sur les véhicules anciens. La commande portait sur le système actuel ; peut être fourni ultérieurement.
-- Abréviations spéciales sans référence de localisation : XA–XF (export), Q, LTZ en tant que série distincte, QNI.
-- TP07 a été signalé, mais est inoccupé et porté disparu.
+- Codes britanniques des systèmes antérieurs à 2001 (sans date, suffixe, préfixe), encore présents sur les véhicules anciens. La mission portait sur le système actuel ; ils peuvent être fournis ultérieurement.
+- Codes spéciaux sans lien géographique : XA–XF (exportation), Q, LTZ en tant que série distincte, QNI.
+- TP07 a été signalé, mais n'est pas attesté et est absent.

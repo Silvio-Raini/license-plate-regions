@@ -1,13 +1,13 @@
 # Turkmenistán (TM)
 
-**Actual:** Combinación latina desde 1994, con dos letras de región al final (`suffix`). Las motocicletas tienen las letras de región en el frente. Desde 2009, dos letras seriadas en lugar de una.
+**Actual:** Desde 1994, combinación en caracteres latinos, con dos letras regionales al final (`suffix`). Las motocicletas llevan las letras regionales al principio. Desde 2009, dos letras de serie en lugar de una.
 
 **Casos especiales:**
-- AG Ashgabat, AH Ahal, BN Balkan, DZ Daşoguz, LB Lebap, MR Mary.
-- AK para la ciudad de Arkadag está en la Wikipedia en inglés de Arkadag y en la Wikipedia de matrículas rusas. La matrícula alemana Wikipedia no incluye AK.
-- BN es el código actual. BL era la abreviatura soviética de 1991.
-- Las placas de extranjero con H y las de diplomático con CD no tienen código de región.
+- AG Aşgabat, AH Ahal, BN Balkan, DZ Daşoguz, LB Lebap, MR Mary.
+- AK para la ciudad de Arkadag aparece en el artículo de la Wikipedia en inglés sobre Arkadag y en el artículo de la Wikipedia en ruso sobre placas de matrícula. El artículo de la Wikipedia en alemán sobre placas de matrícula no recoge AK.
+- BN es el código actual. BL fue el código soviético a partir de 1991.
+- Las placas de extranjeros con H y las de diplomáticos con CD no tienen código regional.
 
 **Lagunas / incertidumbres:**
-- La Wikipedia en inglés proporciona una abreviatura soviética ТР para toda la República Socialista Soviética. No está incluido como código de región.
-- No estaba disponible una lista oficial de códigos turcomanos.
+- La Wikipedia en inglés indica un código soviético ТР para toda la RSS. No se ha incluido como código regional.
+- No se pudo consultar ninguna lista oficial turcomana de códigos.

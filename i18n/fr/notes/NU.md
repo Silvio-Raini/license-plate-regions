@@ -1,5 +1,5 @@
 # Niue (NU)
 
-**Actuellement:** Série numérique 1234. Aucun code de région.
+**Actuel :** Série numérique 1234. Aucun code régional.
 
-**Lacunes:** Aucun code de région historique trouvé.
+**Lacunes :** Aucun code régional historique trouvé.

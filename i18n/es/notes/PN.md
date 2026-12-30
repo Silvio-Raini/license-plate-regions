@@ -1,5 +1,5 @@
 # Islas Pitcairn (PN)
 
-**Resultado:** Lista vacía. matrículas mundiales: sin matrículas oficiales; Allí las placas que dicen “de Pitcairn” se consideran falsos.
+**Resultado:** Lista vacía. worldlicenseplates: no hay placas oficiales; las placas «de Pitcairn» se consideran allí falsificaciones.
 
-**Lagunas:** No hay registro local documentado.
+**Lagunas:** Ninguna matriculación local documentada.

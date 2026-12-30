@@ -1,13 +1,13 @@
 # Serbia (RS)
 
-**Sistema actual:** 81 áreas de registro según Prilog 1 de Pravilnik (Sl. glasnik 31/2025). Código al frente (`prefix`), debajo de la misma abreviatura en cirílico debajo del escudo. `parent_region` es el distrito administrativo (upravni okrug) o la ciudad de Belgrado.
+**Sistema actual:** 81 zonas de matriculación según el Prilog 1 del Pravilnik (Sl. glasnik 31/2025). El código va al principio (`prefix`); debajo, bajo el escudo, figura la misma abreviatura en cirílico. `parent_region` es el distrito administrativo (upravni okrug) o la ciudad de Belgrado.
 
-**Códigos de Kosovo:** GL, ĐA, KM, PE, PZ, PR, UR todavía están en la lista oficial. Sin embargo, Serbia prometió el 23 de noviembre de 2022 que ya no los gastaría. Por tanto son `is_active: false`. Kosovo tiene su propio expediente (XK).
+**Códigos de Kosovo:** GL, ĐA, KM, PE, PZ, PR, UR siguen figurando en la lista oficial. Sin embargo, el 23.11.2022 Serbia se comprometió a dejar de asignarlos. Por eso tienen el valor `is_active: false`. Kosovo tiene su propio archivo (XK).
 
-**Histórico:** TU (Titovo Užice), KK (Kikinda). SV significó Svetozarevo hasta 1992 y hoy significa Svilajnac; esto sólo se indica en `notes`. Las antiguas abreviaturas de Kosovo DJ, TM, PJ están en XK.
+**Histórico:** TU (Titovo Užice), KK (Kikinda). SV correspondía a Svetozarevo hasta 1992 y hoy corresponde a Svilajnac; esto solo se indica en `notes`. Los antiguos códigos de Kosovo DJ, TM, PJ figuran en XK.
 
-**Particularidades:** El código se encuentra al final de las placas del remolque. Los registros sólo contienen la posición normal `prefix`.
+**Particularidades:** En las placas de remolque, el código va al final. Los registros solo contienen la posición normal `prefix`.
 
-**Lagunas:**
-- TVS (Titov Vrbas, supuestamente unos días en 1991) no está documentado y no está incluido en Wikipedia.
-- KK sólo está documentado por de- y mk-Wikipedia.
+**Lagunas**
+- TVS (Titov Vrbas, supuestamente durante unos días en 1991) aparece en Wikipedia sin constancia y no se ha incluido.
+- KK solo está documentado por la Wikipedia en alemán y en macedonio.

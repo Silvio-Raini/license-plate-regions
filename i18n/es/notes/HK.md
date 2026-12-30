@@ -1,16 +1,16 @@
-# RAE de Hong Kong (China) (HK)
+# Hong Kong (HK)
 
 ## Sistema actual
-Sistema propio del departamento de transporte, independiente de China continental y Macao. Identificadores comunes: dos letras y un número, consecutivos para toda el área. Las letras no indican distritos. Hong Kong ha sido una región administrativa especial de la República Popular China desde 1997.
+Sistema propio del Departamento de Transporte, independiente de China continental y Macao. Placas ordinarias: dos letras y un número, asignados de forma consecutiva para todo el territorio. Las letras no designan distritos. Hong Kong es una región administrativa especial de la República Popular China desde 1997.
 
 ## Conjunto de datos
-- `DB`: prefijo geográfico del permiso de vehículos del pueblo en Discovery Bay.
-- `HK`: prefijo histórico 1949-1960, que marcó a Hong Kong en su conjunto.
+- `DB`: prefijo geográfico del permiso de vehículo de aldea en Discovery Bay.
+- `HK`: prefijo histórico 1949–1960 que designaba a Hong Kong en su conjunto.
 
 ## No registrado
-- `VV` (Vehículo de aldea): se aplica a varias islas y otras ubicaciones, no a un solo código de región.
-- Gobierno, policía, militar (`ZG`) y prefijos especiales (`AM`, `LC`, `A`, `F`).
-- Las placas transfronterizas continentales `粤Z·…港` pertenecen al sistema de la República Popular y se encuentran en el fichero CN.
+- `VV` (Village Vehicle): se aplica a varias islas y otras localidades; no es un código regional de un solo lugar.
+- Prefijos gubernamentales, policiales, militares (`ZG`) y especiales (`AM`, `LC`, `A`, `F`).
+- Las placas continentales transfronterizas `粤Z·…港` pertenecen al sistema de la República Popular y figuran en el archivo CN.
 
 ## Lagunas
-- La Wikipedia china incluye `DB` como prefijo común. El Departamento de Transporte exige un certificado del gobierno local para Discovery Bay. Tapa. 374N requiere el número de aprobación visible y no menciona el prefijo `DB`.
+- Wikipedia en chino indica `DB` como prefijo habitual. Para Discovery Bay, el Departamento de Transporte exige un certificado de la administración local. Cap. 374N exige que el número de permiso sea visible y no menciona el prefijo `DB`.

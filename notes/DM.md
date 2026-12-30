@@ -1,7 +1,7 @@
 # Dominica (DM)
 
-**Current:** First letter indicates the type of vehicle (P private, H taxi, T commercial).
+**Current:** The first letter indicates the vehicle type (P private, H taxi, T commercial).
 
-**Historical:** No Parish Codes found.
+**Historical:** No parish codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.

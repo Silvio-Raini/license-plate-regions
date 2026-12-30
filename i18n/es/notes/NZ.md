@@ -1,20 +1,20 @@
 # Nueva Zelanda (NZ)
 
-**Actual:** Serie Nacional sin código de región. Desde 1964, los coches de pasajeros han tenido inicialmente dos letras y hasta cuatro dígitos, y desde abril de 2001 tres letras y tres dígitos. El lugar de registro no se puede determinar generalmente desde la placa de licencia.
+**Actual:** Series nacionales sin código regional. En los turismos, primero dos letras y hasta cuatro dígitos a partir de 1964, y tres letras y tres dígitos desde abril de 2001. Por lo general, la placa no permite saber el lugar de matriculación.
 
-**Histórico registrado:**
-- 1905: Letras provinciales A, T, H, W, M, N, Z, C, O, S.
-- Ley de regulación de motores 1908: las letras distinguidas de las autoridades de registro. La base es la lista de Gacetas del 15 de mayo de 1924, página 1189, comprobada contra la lista del 5 de abril de 1923. La Ley de vehículos motorizados de 1924 entró en vigor el 1 de enero de 1925; se permitió que las placas antiguas continuaran hasta el 1 de febrero de 1925.
-- 1961: La última emisión anual de las placas nacionales de licencia se distribuyó en bloques a los lugares emisores. Las áreas se enumeran como entradas históricas porque el número identificó la ubicación.
+**Códigos históricos registrados:**
+- 1905: letras provinciales A, T, H, W, M, N, Z, C, O, S.
+- Motor Regulation Act 1908: letras distintivas de las autoridades de matriculación. La base es la lista de la Gazette del 15 de mayo de 1924, página 1189, cotejada con la lista del 5 de abril de 1923. La Motor-vehicles Act 1924 entró en vigor el 1 de enero de 1925; las placas antiguas pudieron seguir utilizándose hasta el 1 de febrero de 1925.
+- 1961: el último lote anual de placas de matrícula nacionales se repartió en bloques entre los lugares de expedición. Los rangos figuran como registros históricos porque el número permitía identificar el lugar.
 
 **No registrado:**
-- abreviaturas de la Autoridad AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. Estos son ministerios y empresas estatales, no regiones.
-- Serie diplomática CC, DC, FC, CCC, DCC, Crown CR y el vehículo sin placa del Gobernador General.
-- MN se saltó en la serie nacional de 1985 porque la combinación fue reservada para las Islas Cook. Esto no es un código regional de Nueva Zelanda. El Consejo del Condado de Malvern tuvo la abreviación MN en 1924; es una entrada histórica en su propio derecho.
+- Códigos de autoridades AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. Se trata de ministerios y empresas estatales, no de regiones.
+- Series diplomáticas CC, DC, FC, CCC, DCC, Corona CR y el vehículo sin placa del gobernador general.
+- MN se omitió en la serie nacional en 1985 porque esa combinación estaba reservada para las Islas Cook. No es un código regional neozelandés. El Malvern County Council tenía el código MN en 1924; este figura en un registro histórico aparte.
 
 **Lagunas:**
-- Wikipedia sólo da ejemplos de asignaciones posteriores de la serie de letras de 1964 en adelante (AA Southland, AF Dunedin, AI South Canterbury, CE Manawatu-Wanganui, HB Hawke's Bay, OG Wellington, ZI Auckland). No se encontró una asignación completa y por lo tanto no se agregó.
-- Para Tauranga, la Gazette de 1924 solo indica TA 401 a 1.000. En la lista no consta quién tenía los números 1 a 400.
-- Listas anteriores de la Gaceta para 1915, 1919 y 1921 sólo se guardan aleatoriamente para 1923/1924. Diferentes abreviaturas mayores que ya no ocurren en 1923 y 1924 no están completamente registradas. Excepcion: Auckland City F es sólo en 1923 y se registra.
-- Si los puntos de la Gaceta estaban en la placa no se documentan para cada autoridad. La tabla de muestra de 1905 muestra la letra provincial sin un punto.
-- La plantilla de página de 1924 Gazette escribe Kowai County Council; este formulario ha sido adoptado.
+- Wikipedia solo ofrece ejemplos de asignaciones territoriales posteriores de las series de letras a partir de 1964 (AA Southland, AF Dunedin, AI South Canterbury, CE Manawatu-Wanganui, HB Hawke's Bay, OG Wellington, ZI Auckland). No se encontró ninguna correspondencia completa y, por tanto, no se añadió.
+- Para Tauranga, la Gazette de 1924 solo indica TA 401 a 1.000. La lista no dice a quién correspondían los números del 1 al 400.
+- Las listas anteriores de la Gazette de 1915, 1919 y 1921 solo se cotejaron por muestreo con las de 1923/1924. Los códigos más antiguos divergentes que ya no aparecen en 1923 y 1924 no están registrados en su totalidad. Excepción: Auckland City F solo figura en 1923 y está registrado.
+- No está documentado para cada autoridad si los puntos de la Gazette figuraban en la placa. La placa modelo de 1905 muestra la letra provincial sin punto.
+- La página original de la Gazette de 1924 escribe Kowai County Council; se ha adoptado esta forma.

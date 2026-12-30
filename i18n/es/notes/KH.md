@@ -1,27 +1,27 @@
 # Camboya (KH)
 
 ## Sistema actual
-Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos veces: jemer en la línea superior e inglés en letras mayúsculas en la línea inferior. En el medio se encuentra la clase de vehículo (primer dígito), una o dos letras latinas y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
+Desde el 1.4.2004, las placas llevan el nombre de la provincia dos veces: en jemer en la línea superior y en inglés, en mayúsculas, en la línea inferior. Entre ambas figuran la clase de vehículo (primer dígito), una o dos letras latinas de serie y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
 
 ## Conjunto de datos
-- 25 nombres jemeres, `position: prefix` (línea superior; los valores permitidos no tienen su propia parte superior).
+- 25 nombres en jemer, `position: prefix` (línea superior; los valores permitidos no incluyen uno específico para «arriba»).
 - 25 nombres en inglés, `position: suffix` (línea inferior).
-- 1 abreviatura histórica: ភព de Phnom Penh, placas 1994–2004.
-- `parent_region` es "Camboya".
+- 1 abreviatura histórica: ភព para Phnom Penh, placas de 1994–2004.
+- `parent_region` es «Kambodscha».
 
 ## Grafías en la placa
 - Banteay Meanchey: ប.មានជ័យ (abreviado).
 - Oddar Meanchey: ឧ.មានជ័យ (abreviado).
-- Pailin: ប៉ែលិន en la placa; el nombre administrativo suele escribirse ប៉ៃលិន.
+- Pailin: ប៉ែលិន en la placa; el nombre administrativo se escribe a menudo ប៉ៃលិន.
 - Kandal: កណ្ដាល.
-- Inglés sin acento: KRATIE, TAKEO.
+- En inglés sin tilde: KRATIE, TAKEO.
 
 ## No registrado
-- Placas estatales រដ្ឋ-01 a រដ្ឋ-61 (autoridades y administraciones provinciales).
-- Policía (នគរបាល), Realeza, CD, ONG y OI.
-- Número de serie y letras de la clase de vehículo.
+- Placas estatales de រដ្ឋ-01 a រដ្ឋ-61 (autoridades y administraciones provinciales).
+- Policía (នគរបាល), casa real, CD, ONG y OI.
+- Dígito de serie y letras de la clase de vehículo.
 
 ## Lagunas
-- 1994–2004: sólo está documentada la abreviatura ភព de Phnom Penh. No se encontró una lista completa de las abreviaturas provinciales en ese momento.
-- 1990-1994: los dos primeros caracteres jemeres identificaron la provincia; los caracteres en sí no están completamente documentados. Para los extranjeros, el PP se utilizaba en Phnom Penh; falta una lista completa.
-- plateatlas enumera los nombres administrativos completos (por ejemplo, បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y dice que aún no hay comparación de fotos. tenido lugar. Las formas de las placas están tomadas de la tabla de Wikipedia y fotografías adicionales de Phnom Penh, Siem Reap y Kandal.
+- 1994–2004: solo está documentada la abreviatura ភព para Phnom Penh. No se encontró ninguna lista completa de las abreviaturas de provincia de aquella época.
+- 1990–1994: los dos primeros caracteres jemeres indicaban la provincia; los caracteres en sí no están documentados por completo. Para los extranjeros se usaba PP para Phnom Penh; falta una lista completa.
+- plateatlas recoge los nombres administrativos completos (p. ej. បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y reconoce él mismo que aún no se han cotejado con fotos. Se han adoptado las formas usadas en las placas según la tabla de Wikipedia, respaldadas además por fotos en el caso de Phnom Penh, Siem Reap y Kandal.

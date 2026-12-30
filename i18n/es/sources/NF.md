@@ -1,4 +1,4 @@
-# Fuentes NF (consultado el 30.12.2026)
+# Fuentes NF (consultadas el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html

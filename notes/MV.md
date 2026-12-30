@@ -1,19 +1,19 @@
 # Maldives (MV)
 
-**Current:** Two-line plate since 2003. Top line: serial letter, vehicle type (e.g. B1), serial letter. Bottom line: Class letter (P, C, T, G, S, D) and number.
+**Current:** Two-line plate since 2003. Top line: series letter, vehicle type (e.g. B1), series letter. Bottom line: class letter (P, C, T, G, S, D) and number.
 
-## Region code
-A geographical code is controversial.
-- Olav's Plates describes the letter at the top left as the island code in photos from December 2004 and equates A with Malé.
-- ROADPOL 2023 features the same letter as the island code: A Malé, S Addu; B and C remain open there with question marks.
-- English Wikipedia, German Wikipedia and Matriculas del Mundo describe the letters as a series or vehicle type. Matriculas specifically states that the Maldives does not use a region code.
+## Regional code
+The existence of a geographic code is disputed.
+- Based on photos from December 2004, Olav's Plates describes the top left letter as an island code and identifies A with Malé.
+- ROADPOL 2023 labels the same letter as an island code: A Malé, S Addu; B and C are left open there with question marks.
+- English Wikipedia, German Wikipedia and Matriculas del Mundo describe the letters as a series or vehicle type. Matriculas explicitly states that the Maldives do not use a regional code.
 
-In the data set, only A stands for Male because two plate sources read it that way. S for Addu is only used in ROADPOL and is not included. B and C are not resolved anywhere.
+The dataset contains only A for Malé, because two plate sources read it that way. S for Addu is documented only by ROADPOL and is not included. B and C are not decoded anywhere.
 
-## Not geographical
-A0, A1, B0, B1, B2, C0, C1, C2 and the class letters on the bottom line indicate vehicle type or use.
+## Non-geographic
+A0, A1, B0, B1, B2, C0, C1, C2 and the class letters in the bottom line designate vehicle type or use.
 
 ## Gaps
-- No complete island or atoll list for car plates.
-- The Latin atoll letters used for boat registration are not transferred to car plates.
-- Whether the upper left letter still refers to the island today or is just a series remains to be seen.
+- No complete list of islands or atolls for car plates.
+- The Latin atoll letters used in boat registration have not been carried over to car plates.
+- Whether the top left letter still designates the island today or is merely a series remains an open question.

@@ -1,15 +1,15 @@
 # Kiribati (KI)
 
-**Actual:** Dos letras y hasta cuatro números en Tarawa desde 2010. La primera letra nombra al Ayuntamiento, la segunda, la clase de vehículo. Las placas suelen ser realizados por el propio propietario.
+**Actual:** Desde 2010, en Tarawa, dos letras y hasta cuatro dígitos. La primera letra indica el Local Council y la segunda, la clase de vehículo. A menudo las placas las fabrica el propio titular.
 
-**Grabado activamente:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa solo de una fuente secundaria.
+**Registrados como activos:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa, solo a partir de una fuente secundaria.
 
-**Histórico:** abreviaturas del Consejo de tres letras y el prefijo colonial GE.
+**Histórico:** códigos de tres letras de los Councils y el prefijo colonial GE.
 
-**No registrado:** La segunda letra A, B, C, D, E, G es la clase del vehículo. La G final en las placas de GE indica vehículos gubernamentales.
+**No registrado:** La segunda letra, A, B, C, D, E, G, indica la clase de vehículo. Una G final en las placas GE identifica a los vehículos gubernamentales.
 
 **Lagunas:**
-- La Wikipedia alemana llama explícitamente a su lista "Abreviaturas de algunos ayuntamientos". Otras islas como Abaiang no figuran allí.
-- BAN, ETC, FTC, KMA, NON y XMA sólo están disponibles en matriculasdelmundo. La FTC contradice el significado tuvaluano Funafuti.
-- XMS versus XMA es una contradicción de origen.
-- Wikipedia en inglés solo describe el formato ABC 123 y no los códigos de isla.
+- Wikipedia en alemán titula expresamente su lista «Kürzel einiger Local Councils». Otras islas, como Abaiang, no figuran en ella.
+- BAN, ETC, FTC, KMA, NON y XMA solo figuran en matriculasdelmundo. FTC contradice el significado tuvaluano, Funafuti.
+- XMS frente a XMA es una contradicción entre fuentes.
+- Wikipedia en inglés solo describe el formato ABC 123 y no menciona códigos de isla.

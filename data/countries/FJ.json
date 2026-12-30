@@ -1,4 +1,4 @@
 [
-  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi zone prefix since April 23, 2019. First issuance ND0001 to ND0050. Western Division blue plates."},
-  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi zone prefix since April 23, 2019. First issuance LK0001 to LK0050. Western Division blue plates."}
+  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi zone prefix since 23 April 2019. First issue: ND0001 to ND0050. Blue plates of the Western Division."},
+  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi zone prefix since 23 April 2019. First issue: LK0001 to LK0050. Blue plates of the Western Division."}
 ]

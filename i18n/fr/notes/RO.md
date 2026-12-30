@@ -1,17 +1,17 @@
 # Roumanie (RO)
 
 ## Système actuel
-42 abréviations (41 districts et Bucarest), format `AB 12 CDE`, Bucarest également `B 123 ABC`. Tous actifs.
+42 codes (41 județe et Bucarest), format `AB 12 CDE`, à Bucarest également `B 123 ABC`. Tous actifs.
 
 ## Entrées historiques
-- Période d'avant-guerre (tableau 1913), entre-deux-guerres, identifiants de région 1950-1952 et 1960-1968.
-- Jusqu'en 1966, abréviation du numéro de format (`150-Cv`, donc `suffix`), 1966-1992 `1-PL-1234` (`embedded`).
-- La même abréviation et la même région sont regroupées en une seule entrée ; les périodes sont en `notes`. La même abréviation pour une autre région donne lieu à une entrée distincte.
-- Plusieurs abréviations de l'entre-deux-guerres font référence à des zones qui se trouvent aujourd'hui en Moldavie, en Ukraine ou en Bulgarie ; ils restent juste ici.
-- En 1983 IF a été supprimé (Ilfov puis `9-B`), CL et GR ont été ajoutés ; SI encore depuis 2005.
+- Avant-guerre (tableau de 1913), entre-deux-guerres, identifiants régionaux 1950–1952 et 1960–1968.
+- Jusqu'en 1966, format numéro-code (`150-Cv`, d'où `suffix`) ; 1966–1992 `1-PL-1234` (`embedded`).
+- Les occurrences d'un même code pour une même région sont regroupées dans une seule entrée ; les périodes figurent dans `notes`. Un même code pour une autre région donne lieu à une entrée distincte.
+- Plusieurs codes de l'entre-deux-guerres concernent des territoires situés aujourd'hui en Moldavie, en Ukraine ou en Bulgarie ; ils ne figurent qu'ici.
+- En 1983, IF a été supprimé (Ilfov utilisait alors `9-B`) et CL et GR ont été ajoutés ; IF est de nouveau en usage depuis 2005.
 
 ## Lacunes
-- Les tableaux historiques proviennent de en.wikipedia. Seule la période de l’entre-deux-guerres a été recoupée avec ru.wikipedia. Déviations là-bas : Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
-- L'orthographe des abréviations de 1913 (avec des espaces dans la source, par exemple « P t ») a été combinée.
-- Les abréviations de villes 1908-1913 au-delà de Bc ainsi que les plaques éphémères de Transnistrie 1941-1944 (`Tr-Nummer-Ortskürzel`, seul Ods attesté) sont manquants.
-- Les plaques municipales jaunes (sans format uniforme) ne sont pas enregistrés.
+- Les tableaux historiques proviennent de en.wikipedia. Seul l'entre-deux-guerres a été recoupé avec ru.wikipedia. Divergences dans cette source : Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
+- Les codes de 1913 (écrits avec un espace dans la source, p. ex. « P t ») sont ici écrits sans espace.
+- Les codes de villes de 1908–1913 autres que Bc manquent, de même que les éphémères plaques de Transnistrie de 1941–1944 (`Tr-Nummer-Ortskürzel`, seul Ods est attesté).
+- Les plaques municipales jaunes (sans format uniforme) ne sont pas enregistrées.

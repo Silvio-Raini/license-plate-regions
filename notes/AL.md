@@ -1,10 +1,10 @@
 # Albania (AL)
 
 ## Current system
-Since February 16, 2011 national format `AB 123 CD` without regional reference. The right blue band was intended for the year and region abbreviation, but in practice remains empty. That's why there are no active abbreviations.
+Since 16.02.2011, national format `AB 123 CD` with no regional link. The blue band on the right was intended for the year and a regional code, but in practice it remains blank. There are therefore no active codes.
 
 ## Dataset
-36 district abbreviations (rreth) from the format 1993–2011 (`LL NNNN L`), all `is_active: false`. `parent_region` is today's Qark (prefecture) to which the district belonged.
+36 district codes (rreth) from the 1993–2011 format (`LL NNNN L`), all `is_active: false`. `parent_region` is the present-day qark (prefecture) to which the district belonged.
 
 ## Gaps
-- License plates before 1993 (district initials from the communist era) are not documented and not recorded.
+- Pre-1993 plates (district initials from the communist era) are neither documented nor recorded.

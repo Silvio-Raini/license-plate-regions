@@ -1,11 +1,11 @@
 # Mauritania (MR)
 
-**Actual:** Formato cuatro dígitos, dos letras, dos dígitos de región, seguido por la banda azul con `RIM`. Los números de la región están delante de la banda azul, por lo tanto `suffix`. Códigos `00` a `12` según el apéndice del Decreto 80-104 de 1980 y según Wikipedia alemana.
+**Actual:** Formato: cuatro dígitos, dos letras y dos dígitos regionales, seguidos de la banda azul con `RIM`. Los dígitos regionales van antes de la banda azul, de ahí `suffix`. Códigos `00` a `12` según el anexo del Decreto 80-104 de 1980 y según la Wikipedia en alemán.
 
-**Histórico:** El decreto de 1962 no contenía números de región. La nueva fórmula se aplicó tan pronto como la vieja serie caducó.
+**Histórico:** El decreto de 1962 no contenía dígitos regionales. La nueva fórmula se aplicaba en cuanto se agotaban las series antiguas.
 
-**Nombres:** Las ortografías de la Wikipedia alemana se aplican al conjunto de datos, complementado por el decreto diferente deletreando en las notas.
+**Nombres:** En el conjunto de datos se emplean las grafías de la Wikipedia en alemán, complementadas en las notas con la grafía divergente del decreto.
 
-**No registrado:** `CD`, `CC`, `ONU`, `IT`, `TT`, `IF`, Gobierno Amarillo.
+**No registrado:** `CD`, `CC`, `ONU`, `IT`, `TT`, `IF`, placas amarillas del gobierno.
 
-**Lagunas:** Si Nouakchott recibió nuevos códigos después de la división en tres regiones no está documentado en el decreto de 1980 o en las fuentes de matrícula. No se incluyeron los códigos 13 a 15 de resúmenes no corroborados.
+**Lagunas:** Ni el decreto de 1980 ni las fuentes sobre placas documentan si Nouakchott recibió nuevos códigos tras su división en tres regiones. No se adoptaron los códigos 13 a 15 procedentes de resúmenes no documentados.

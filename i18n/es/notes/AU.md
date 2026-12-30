@@ -1,39 +1,39 @@
 # Australia (AU)
 
-**Actual:** Sin prefijo de serie nacional. El estado o territorio aparece como nombre o abreviatura en la placa. Australia Occidental también otorga prefijos de distrito a las áreas de gobierno local. Jervis Bay Territory no tiene su propio código ISO y está en este archivo. La Isla Christmas, las Islas Cocos (Keeling) y la Isla Norfolk tienen sus propios archivos CX, CC y NF.
+**Actual:** No hay prefijo de serie nacional. El estado o territorio figura en la placa como nombre o abreviatura. Western Australia asigna además prefijos de distrito de las Local Government Areas. Jervis Bay Territory no tiene código ISO propio y figura en este archivo. Christmas Island, Cocos (Keeling) Islands y Norfolk Island tienen sus propios archivos: CX, CC y NF.
 
-**Conjunto de datos:** Inscripciones estatales y territoriales, letras de serie, distritos históricos de Queensland, FIRS, vehículos pesados nacionales, distritos oficiales e históricos de WA, códigos de ubicación de WA opcionales, zonas de taxis de Victoria y Bendigo/Ballarat.
+**Conjunto de datos:** Inscripciones de estados y territorios, letras de serie, distritos históricos de Queensland, FIRS, National Heavy Vehicle, distritos de WA oficiales e históricos, códigos de localidad opcionales de WA, zonas de taxi de Victoria y Bendigo/Ballarat.
 
 ## Sistemas
 
-- ACT: prefijo general `Y`, abreviatura `ACT`. Jervis Bay: lema `Jervis Bay Territory`, serie `YJJ` después de `YZO`. La disposición de 2025 requiere `Y`, dos letras más y el eslogan, pero no nombra `YJJ`.
-- NSW: `NEW SOUTH WALES`, Slimline `NSW`. Desde 1912 `N.S.W.`
-- Queensland: `QUEENSLAND`, `QLD`. 1921–1955 Prefijo `Q`. 1914–1921 Distritos policiales `A` Brisbane a `R` Dalby y Redcliffe. La Biblioteca Estatal no incluye `S`.
-- Australia del Sur: `SA` desde el 1 de enero de 1931, desde octubre de 2008 letra serial `S` e inscripción `SOUTH AUSTRALIA`.
-- Tasmania: `Tasmania` en el eslogan `TAS`. Las letras mensuales no son códigos de ubicación.
-- Victoria: `VICTORIA`, `VIC`/`Vic` desde 1930. Zonas de taxi `M`, `U`, `R`, `C`; Históricamente `T` y `TC`. Prestigio `B` para Bendigo y Ballarat.
-- Australia Occidental: `WESTERN AUSTRALIA`, `WA`. Prefijo de distrito según Transport WA, página del 5 de agosto de 2026. Comarca con punto, Pueblo/Ciudad con espacio. `WA` también es Manjimup.
-- Territorio del Norte: `NT`/`N.T.`, serie de 2011 con `C`.Histórico `N/A`, `C/A`, `NA`, `CA`, `N/T`.
-- FIRS 1987–2019: primera letra según la Regulación 21 `J` para Jervis Bay solo en Wikipedia y plateatlas.
-- Vehículo Pesado Nacional desde 2018: segunda letra. Australia Occidental no participa. La página NHVR no nombra las letras; la tabla es de Wikipedia y plateatlas.
+- ACT: prefijo general `Y`, abreviatura `ACT`. Jervis Bay: lema `Jervis Bay Territory`, serie `YJJ` después de `YZO`. La disposición de 2025 exige `Y`, otras dos letras y el lema, pero no menciona `YJJ`.
+- NSW: `NEW SOUTH WALES`, Slimline `NSW`. Desde 1912, `N.S.W.`
+- Queensland: `QUEENSLAND`, `QLD`. Prefijo `Q` en 1921–1955. En 1914–1921, distritos policiales desde `A` Brisbane hasta `R` Dalby y Redcliffe. La State Library no recoge `S`.
+- South Australia: `SA` desde el 1 de enero de 1931; desde octubre de 2008, letra de serie `S` e inscripción `SOUTH AUSTRALIA`.
+- Tasmania: `Tasmania` en el lema, `TAS`. Las letras de los meses no son códigos de localidad.
+- Victoria: `VICTORIA`, `VIC`/`Vic` desde 1930. Zonas de taxi `M`, `U`, `R`, `C`; históricamente `T` y `TC`. Prestige `B` para Bendigo y Ballarat.
+- Western Australia: `WESTERN AUSTRALIA`, `WA`. Prefijos de distrito según Transport WA, página del 5 de agosto de 2026. Shire con punto, Town/City con espacio. `WA` es también Manjimup.
+- Northern Territory: `NT`/`N.T.`, serie con `C` desde 2011. Históricamente `N/A`, `C/A`, `NA`, `CA`, `N/T`.
+- FIRS 1987–2019: primera letra según la Regulation 21. `J` para Jervis Bay solo en Wikipedia y plateatlas.
+- National Heavy Vehicle desde 2018: segunda letra. Western Australia no participa. La página de la NHVR no indica las letras; la tabla procede de Wikipedia y plateatlas.
 
-## Australia Occidental, histórica y opcional.
+## Western Australia, histórico y opcional
 
-- dna.nl enumera códigos históricos de Shire solo de A a GU. Los códigos posteriores y las abreviaturas de las juntas de carreteras se toman del índice Carnamah, en la medida en que el prefijo esté en las placas de ejemplo de la autoridad. El índice es una lista observada de matriculaciones, no una asignación oficial. Se omiten los errores de índice obvios.
-- placas de ciudad y condado opcionales, número de formato a la izquierda y código de ubicación a la derecha, del catálogo warego.au. La autoridad confirma dichas placas pero no publica una lista de códigos, por lo que la reasignación en curso de cada código opcional no se confirma individualmente.
-- Wikipedia: `BD`, `BH`, `CMT`, `TA` y `TB` ya no se emiten. La lista oficial aún mantiene los cuatro primeros. `TB` falta allí.
+- dna.nl recoge los códigos históricos de Shire solo de A a GU. Los códigos posteriores y las abreviaturas de Road Board proceden del índice de Carnamah, en la medida en que el prefijo figura en las placas de ejemplo de la autoridad. El índice es una lista de matriculaciones basada en la observación, no una asignación oficial. Se han omitido los errores evidentes del índice.
+- Placas opcionales de Town y Shire, con el formato de número a la izquierda y código de localidad a la derecha, tomadas del catálogo warego.au. La autoridad confirma la existencia de estas placas, pero no publica ninguna lista de códigos. Por ello, la continuidad de la nueva asignación de cada código opcional no está confirmada de forma individual.
+- Wikipedia: `BD`, `BH`, `CMT`, `TA` y `TB` ya no se asignan. La lista oficial aún recoge los cuatro primeros. `TB` no figura en ella.
 
 ## No registrado
 
-- gobierno, números de distritos militares, diplomáticos, concesionarios, Commonwealth-`Z`.
-- Bloques federales de los años 1950 como rangos de series, porque más tarde se desbordaron y el estado seguía siendo reconocible por el nombre o la abreviatura.
-- Isla Hamilton `HI` 1989–2003: solo en la isla, no reconocida por Queensland.
+- Gobierno, dígitos de distritos militares, diplomáticos, concesionarios, `Z` del Commonwealth.
+- Bloques federales de los años 1950 como rangos de series, porque más tarde se desbordaron y el estado seguía siendo identificable por su nombre o abreviatura.
+- Hamilton Island `HI` 1989–2003: solo en la isla, no reconocido por Queensland.
 - Lord Howe Island utiliza placas de NSW.
-- códigos WA Club y Charity, prefijos de tipo de vehículo sin referencia a la ubicación.
+- Códigos Club y Charity de WA, prefijos de tipo de vehículo sin vínculo con un lugar.
 
 ## Lagunas
 
-- Hallazgo: No hay una lista general histórica oficial de códigos WA según GU, excepto los prefijos Carnamah observados hasta aproximadamente 1928.
-- Queensland: las letras faltantes `I`, `L`, `O` y otros distritos no se mencionan en la lista SLQ. `S` Sandgate no está documentado allí.
-- si `G` Greenough y `GN` Geraldton serán reeditados después de la fusión, no lo dice la lista oficial; ambos todavía están allí y se mantienen activamente.
-- Victoria-Taxi `R`: Wikipedia nombra la zona, la ubicación está marcada como desocupada en el artículo.
+- No existe una lista histórica oficial completa de los códigos de WA posteriores a GU, aparte de los prefijos observados de Carnamah hasta alrededor de 1928.
+- Queensland: las letras que faltan, `I`, `L`, `O`, y otros distritos no se mencionan en la lista de la SLQ. `S` Sandgate no está documentado en ella.
+- La lista oficial no indica si `G` Greenough y `GN` Geraldton se siguen asignando tras la fusión; ambos figuran todavía en ella y constan como activos.
+- Taxi de Victoria `R`: Wikipedia menciona la zona, y el pasaje está marcado en el artículo como no documentado.

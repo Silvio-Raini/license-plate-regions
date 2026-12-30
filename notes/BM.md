@@ -1,11 +1,11 @@
 # Bermuda (BM)
 
-**Result:** `[]`. No current and no historical geographical codes.
+**Result:** `[]`. No current or historical geographic codes.
 
-**Current:** Since July 1975, private cars have had five black numbers on a white background, front and back. The number is a running series without a parish or year code. Non-private vehicles use letter prefixes for vehicle class (e.g. L, T, CL, HA), not a region. Personalized plates show a map of the island and the word “Bermuda,” but no parish code.
+**Current:** Since July 1975, private passenger cars have carried five black digits on a white background, front and rear. The number belongs to a consecutive series with no parish or year code. Non-private vehicles use letter prefixes for the vehicle class (e.g. L, T, CL, HA), not for a region. Personalized plates show a map of the island and the word “Bermuda”, but no parish code.
 
-**Historical:** Prior to 1975, signs were white on black. A preceding `P` indicated private vehicles. The Motor Car Regulations 1952 define the index letter as identifying the class of vehicle, not the parish. The nine parishes do not appear on the license plate.
+**Historical:** Before 1975, plates were white on black. A prefixed `P` indicated private vehicles. The Motor Car Regulations 1952 define the index letter as an indicator of the vehicle class, not of the parish. The nine parishes do not appear on the plate.
 
-**Not recorded:** US Armed Forces (`A 1234` since 1975), class prefixes, motorcycle and moped series.
+**Not recorded:** US armed forces (`A 1234` since 1975), class prefixes, motorcycle and moped series.
 
-**Gaps:** An official statement that parish codes never existed was not found. The classification is based on the 1952 class rule and the format descriptions.
+**Gaps:** No official statement was found confirming that parish codes never existed. This assessment is based on the 1952 class rule and the descriptions of the formats.
