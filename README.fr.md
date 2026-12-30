@@ -4,7 +4,7 @@ Codes régionaux sur les plaques d'immatriculation, listés par pays, par contin
 
 Langue principale : **anglais**. Traductions : [English](README.md), [Deutsch](README.de.md), [Español](README.es.md).
 
-Les codes des plaques restent inchangés dans chaque langue. Les noms, notes, sources et textes explicatifs sont traduits.
+Les codes des plaques restent inchangés dans chaque langue. `region_name` et `parent_region` conservent la graphie des données sources. Les notes, sources et textes explicatifs sont traduits.
 
 ## Contenu
 

@@ -4,7 +4,7 @@ Regionale Codes auf Kfz-Kennzeichen, gelistet nach Land, Kontinent und weltweit.
 
 Hauptsprache: **Englisch**. Übersetzungen: [English](README.md), [Français](README.fr.md), [Español](README.es.md).
 
-Die Kennzeichencodes selbst bleiben in jeder Sprache unverändert. Namen, Hinweise, Quellen und die erklärenden Texte sind übersetzt.
+Die Kennzeichencodes selbst bleiben in jeder Sprache unverändert. `region_name` und `parent_region` behalten die Schreibweise der Quelldaten. Hinweise, Quellen und die erklärenden Texte sind übersetzt.
 
 ## Inhalt
 

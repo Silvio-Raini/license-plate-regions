@@ -4,7 +4,7 @@ Regional codes on vehicle registration plates, listed by country, continent, and
 
 Primary language: **English**. Translations: [Deutsch](README.de.md), [Français](README.fr.md), [Español](README.es.md).
 
-Plate codes themselves stay unchanged in every language. Names, notes, sources, and the explanatory texts are translated.
+Plate codes themselves stay unchanged in every language. `region_name` and `parent_region` keep the spelling of the source data. Notes, sources, and the explanatory texts are translated.
 
 ## What is included
 

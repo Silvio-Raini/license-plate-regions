@@ -4,7 +4,7 @@ Códigos regionales en las matrículas de vehículos, listados por país, contin
 
 Idioma principal: **inglés**. Traducciones: [English](README.md), [Deutsch](README.de.md), [Français](README.fr.md).
 
-Los códigos de las matrículas permanecen iguales en todos los idiomas. Los nombres, notas, fuentes y textos explicativos están traducidos.
+Los códigos de las matrículas permanecen iguales en todos los idiomas. `region_name` y `parent_region` conservan la grafía de los datos de origen. Las notas, fuentes y textos explicativos están traducidos.
 
 ## Contenido
 
