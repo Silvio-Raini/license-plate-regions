@@ -1,0 +1,27 @@
+# Uruguay (UY)
+
+**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4 janvier 2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
+
+**Codes historiques enregistrés :** À Maldonado, de 1992 au 3 janvier 2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
+
+**Lettres de Maldonado :** Les attributions retenues sont BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. C'est ainsi que les répertorient Wikipédia en anglais, Wikipédia en portugais et matriculasdelmundo. Une photo sur Wikimedia Commons montre BGA sur une plaque décrite comme celle de Piriápolis. En revanche, trois articles de presse locaux parus au tournant de l'année 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indiquent B5-BFA, B6-BGA, B7-BHA et B8-BIA. La page de Maldonado Noticias sur laquelle s'appuie Wikipédia était inaccessible lors de la consultation ; l'extrait affiché par le moteur de recherche indique B5-BEA à B8-BHA.
+
+**Non enregistré :**
+- Combinaisons spéciales de caractères indiquant le type de véhicule ou l'administration (TX, OF, CD et autres).
+- Le nom de la localité écrit en toutes lettres sur les plaques plus anciennes, par exemple PANDO sur la plaque 70-660 ou MELO sur la plaque E M-55411, ainsi que le nom du municipio sous les plaques de Maldonado et, selon matriculasdelmundo, également de Rocha : ce n'est pas un code.
+- La liste de la DGI « Códigos de Departamento y Localidad ». Montevideo y correspond à V, mais à S sur les plaques. Fray Bentos y correspond à FU, alors que l'exemple de plaque est JFB. Cerrillos y correspond à CA, alors que licenseplatemania indique C comme deuxième lettre pour Canelones. Pando y correspond à NA, alors qu'une plaque présentée comme délivrée à Pando porte AGD 791. Juan Lacaze y correspond à MA, alors que licenseplatemania indique F sur d'anciens autobus de Colonia.
+- Les séries électorales des municipios de Canelones (CAA, CDA et autres) sont des séries de la Credencial Cívica, et non des codes de plaque.
+
+**Lacunes :**
+- Dans les departamentos de l'intérieur du pays, la deuxième et parfois la troisième lettre désignent des municipios ou des localités. Même des recherches complémentaires n'ont permis de trouver aucune liste complète propre aux plaques d'immatriculation. Les intendencias, le SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino et Olav ne répertorient que les lettres départementales, à l'exception de Maldonado.
+- Seuls des exemples et des listes partielles sont attestés. Ils n'ont pas été retenus, car les listes des autres localités manquent :
+  - Wikipédia en espagnol : série JFB, J = Río Negro, FB = Fray Bentos. En 2015, Subrayado mentionne la Matrícula JFB 1252 de Fray Bentos. La photo JFB 5555 sur Commons ne montre aucun nom de localité sur la plaque. Aucune autre série de Río Negro n'est attestée. Pour les plaques plus anciennes de Fray Bentos, Wikipédia en anglais indique le format J AB 123 et l'inscription FRAY BENTOS ; AB y sert d'exemple de série, et non de code de localité.
+  - licenseplatemania : Canelones à partir de 2000, deuxième lettre C = Cerrillos. La photo correspondante montre ACP 677, sans nom de localité sur la plaque.
+  - authorandbookinfo : Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. La liste s'arrête à G. La même page était incomplète pour Maldonado et attribuait 4 à Piriápolis.
+  - plateshack : la plaque AGD 791 est décrite comme délivrée à Pando. Pour AAP 904 et AGF 320, seule la mention Canelones est indiquée.
+  - licenseplatemania : plaques plus anciennes de Colonia ; la lettre qui suit le champ L représente la localité ; A = Colonia, F = Juan L. Lacaze. Des photos montrent A-8702, A-8291 et l'autobus F-1031. Une photo de D-2835 est rattachée uniquement au departamento de Colonia. Les autres lettres de localité de Colonia ne sont pas répertoriées.
+  - Wikipédia en anglais et photo E M-55411 : le petit M et l'inscription MELO désignent Melo. Il manque une liste des autres localités de Cerro Largo.
+  - Wikipédia en anglais : sur les plaques spéciales d'Artigas GAM, GBM et les séries correspondantes, la deuxième lettre désigne la localité. Il n'est pas précisé à quelle localité correspond A ou B.
+  - licenseplatemania : une plaque ancienne de Treinta y Tres porte à droite l'inscription CERRO CHATO. Aucun code alphabétique correspondant n'est indiqué.
+- Aucune attestation ne permet de savoir si Rocha utilise aujourd'hui lui aussi la deuxième lettre pour les municipios. matriculasdelmundo ne mentionne que le bandeau portant le nom. Aucune photo d'un bandeau de Rocha avec le nom d'un municipio n'a été trouvée.
+- La liste plus ancienne d'authorandbookinfo attribue, pour Maldonado, 4 à Piriápolis et omet Aiguá, Garzón et Solís. Le tableau ultérieur de Wikipédia en portugais ainsi que Wikipédia en anglais attribuent 4 à Aiguá, 7 à Piriápolis et 8 à Solís. C'est le tableau ultérieur qui a été retenu.

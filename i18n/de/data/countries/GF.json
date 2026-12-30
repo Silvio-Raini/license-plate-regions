@@ -1,0 +1,4 @@
+[
+  {"country_code": "GF", "code": "973", "position": "blue_band_right", "code_type": "numbers", "region_name": "Guyane", "parent_region": "Frankreich", "is_active": true, "notes": "SIV seit 15. April 2009, Format AB-123-CD. Der Identifiant territorial ist Pflicht und frei wählbar, rechts im blauen Band. Das Schild folgt dem französischen System. Keine Gemeindekennung in der normalen Serie."},
+  {"country_code": "GF", "code": "973", "position": "suffix", "code_type": "numbers", "region_name": "Guyane", "parent_region": "Frankreich", "is_active": false, "notes": "Ab 12. Juli 1950 bis 13. Oktober 2009 am Ende der Nummer, zum Beispiel 1 A 973. Letzte Normalserie laut Francoplaque: 542 AQG 973. Seit Oktober 1996 durften 9 und 7 übereinander stehen. Auslaufend auf Fahrzeugen, die nicht auf das SIV umgeschrieben wurden."}
+]

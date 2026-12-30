@@ -1,0 +1,4 @@
+[
+  {"country_code": "SH", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Ascension Island", "parent_region": "St. Helena, Ascension and Tristan da Cunha", "is_active": true, "notes": "Prefix of the ordinary plates of Ascension, followed by digits. Saint Helena itself uses digits only, without an island letter."},
+  {"country_code": "SH", "code": "TDC", "position": "prefix", "code_type": "letters", "region_name": "Tristan da Cunha", "parent_region": "St. Helena, Ascension and Tristan da Cunha", "is_active": true, "notes": "Prefix since 1969, also spelled T.D.C. Up to three digits. One series for the whole island."}
+]

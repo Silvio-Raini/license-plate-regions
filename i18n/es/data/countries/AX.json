@@ -1,0 +1,6 @@
+[
+  {"country_code": "AX", "code": "ÅL", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finlandia", "is_active": true, "notes": "Vehículos de motor (turismos, motocicletas, ciclomotores, tractores); también es la base de las series ÅLx."},
+  {"country_code": "AX", "code": "ÅS", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finlandia", "is_active": true, "notes": "Remolques (släpvagn)."},
+  {"country_code": "AX", "code": "ÅP", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finlandia", "is_active": true, "notes": "Placas de prueba y de concesionario, caracteres rojos."},
+  {"country_code": "AX", "code": "ÅF", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finlandia", "is_active": true, "notes": "Placas temporales de traslado, caracteres rojos."}
+]

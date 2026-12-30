@@ -1,0 +1,5 @@
+[
+  {"country_code": "CX", "code": "CI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Seit 2003 Präfix der allgemeinen Serie CI•1234. Oben CHRISTMAS ISLAND, unten INDIAN OCEAN AUSTRALIA."},
+  {"country_code": "CX", "code": "XI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": false, "notes": "Historisch. Serie 1958 im Format XI-999; einige Schilder trugen zusätzlich CHRISTMAS ISLAND. dna.nl nennt XI ohne Datum."},
+  {"country_code": "CX", "code": "CHRISTMAS ISLAND", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Gebietsname oben auf den Schildern der Serie 1972 (nur Ziffern) und der Serie seit 2003. position prefix, weil das Schema kein oberes Band kennt."}
+]

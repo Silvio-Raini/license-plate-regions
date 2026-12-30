@@ -1,0 +1,8 @@
+[
+  {"country_code": "KW", "code": "العاصمة", "position": "prefix", "code_type": "letters", "region_name": "Al Asimah", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Gouvernorat de la capitale."},
+  {"country_code": "KW", "code": "حولي", "position": "prefix", "code_type": "letters", "region_name": "Hawalli", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Une photo d'une série 1995–2007 montre حولي."},
+  {"country_code": "KW", "code": "الأحمدي", "position": "prefix", "code_type": "letters", "region_name": "Al Ahmadi", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat en haut de la plaque."},
+  {"country_code": "KW", "code": "الفروانية", "position": "prefix", "code_type": "letters", "region_name": "Al Farwaniyah", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque."},
+  {"country_code": "KW", "code": "الجهراء", "position": "prefix", "code_type": "letters", "region_name": "Al Jahra", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Le guide ROADPOL écrit الجهرة ; la graphie usuelle du gouvernorat est الجهراء."},
+  {"country_code": "KW", "code": "مبارك الكبير", "position": "prefix", "code_type": "letters", "region_name": "Mubarak Al-Kabeer", "parent_region": "Koweït", "is_active": false, "notes": "Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque."}
+]

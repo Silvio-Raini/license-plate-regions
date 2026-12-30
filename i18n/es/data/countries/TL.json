@@ -1,0 +1,6 @@
+[
+  {"country_code": "TL", "code": "OE", "position": "prefix", "code_type": "letters", "region_name": "Oe-Cusse Ambeno", "parent_region": "Timor Oriental", "is_active": true, "notes": "Expedición de placas auténticas en Oe-Cusse a partir del 19 de octubre de 2022. Código OE según una foto de placa y la Wikipedia en alemán; turismo OE·##·###, motocicleta OE·####, con TL debajo."},
+  {"country_code": "TL", "code": "DF", "position": "prefix", "code_type": "letters", "region_name": "Timor Timur", "parent_region": "Indonesia", "is_active": false, "notes": "Histórico, 1976–1999: código provincial indonesio durante la ocupación. La anexión no fue reconocida internacionalmente; el territorio es hoy Timor-Leste."},
+  {"country_code": "TL", "code": "T", "position": "prefix", "code_type": "letters", "region_name": "Timor", "parent_region": "Portugal", "is_active": false, "notes": "Histórico, hasta 1975: placa colonial del Timor portugués, formato T-##-##."},
+  {"country_code": "TL", "code": "TP", "position": "prefix", "code_type": "letters", "region_name": "Timor Português", "parent_region": "Portugal", "is_active": false, "notes": "Histórico, hasta 1975: identificador colonial alternativo usado en paralelo a T."}
+]

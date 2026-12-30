@@ -1,0 +1,10 @@
+[
+  {"country_code": "OM", "code": "A", "position": "embedded", "code_type": "letters", "region_name": "Muscat", "parent_region": "Oman", "is_active": false, "notes": "Historisch Serie ab 1986 bis 2001, alte Schilder bis Ende Februar 2002 gültig: Distriktcode in der Mitte. Muscat."},
+  {"country_code": "OM", "code": "B", "position": "embedded", "code_type": "letters", "region_name": "Batinah", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Al Batinah, Hauptort Suhar."},
+  {"country_code": "OM", "code": "D", "position": "embedded", "code_type": "letters", "region_name": "Dhakhiliya", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Ad Dakhiliyah, Hauptort Nizwa. Die englische Wikipedia-Liste nennt D nicht; Moens 1998 und die deutsche Wikipedia nennen es."},
+  {"country_code": "OM", "code": "DH", "position": "embedded", "code_type": "letters", "region_name": "Dhahira", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Ad Dhahirah bzw. Buraimi."},
+  {"country_code": "OM", "code": "J", "position": "embedded", "code_type": "letters", "region_name": "Dhofar", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Junubiyah/Dhofar, Hauptort Salalah."},
+  {"country_code": "OM", "code": "M", "position": "embedded", "code_type": "letters", "region_name": "Musandam", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Musandam, Hauptort Khasab."},
+  {"country_code": "OM", "code": "MCT", "position": "embedded", "code_type": "letters", "region_name": "Muscat Capital Town", "parent_region": "Muscat", "is_active": false, "notes": "Historisch bis 2001: eigener Code für das Hauptstadtgebiet neben A für Muscat."},
+  {"country_code": "OM", "code": "SH", "position": "embedded", "code_type": "letters", "region_name": "Sharqiya", "parent_region": "Oman", "is_active": false, "notes": "Historisch bis 2001: Distriktcode in der Mitte. Ash Sharqiyah, Hauptort Sur."}
+]

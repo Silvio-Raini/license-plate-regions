@@ -1,0 +1,21 @@
+# Fuentes DK
+
+- http://nrpl.dk/code-1903.php
+- http://nrpl.dk/code-1919.php
+- http://nrpl.dk/code-1921.php
+- http://nrpl.dk/code-1930.php
+- http://nrpl.dk/code-1950.php
+- http://nrpl.dk/code-1958.php
+- http://nrpl.dk/sys-1958.php
+- http://nrpl.dk/comb-1966.php
+- http://nrpl.dk/timeline.php
+- https://da.wikipedia.org/wiki/Danske_nummerplader_1903-68
+- https://da.wikipedia.org/wiki/Nummerplade
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(D%C3%A4nemark)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
+- https://da.wikipedia.org/wiki/Haslev
+- https://da.wikipedia.org/wiki/Toftlund
+- https://da.wikipedia.org/wiki/Hadsund
+- https://da.wikipedia.org/wiki/Holsted
+- https://da.wikipedia.org/wiki/Grindsted
+- https://da.wikipedia.org/wiki/H%C3%B8ng

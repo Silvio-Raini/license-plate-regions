@@ -1,0 +1,4 @@
+[
+  {"country_code": "SA", "code": "جدة", "position": "prefix", "code_type": "letters", "region_name": "Jeddah", "parent_region": "Saudi-Arabien", "is_active": false, "notes": "Historisch: Stadtname links auf einem Guss-Schild, rechts die Klassenangabe خاص und die Nummer ٩٠٥. Die arabische Wikipedia nennt ab 1955 den Namen der ausstellenden Stadt; ab 1972 steht nur noch السعودية."},
+  {"country_code": "SA", "code": "الظهران", "position": "prefix", "code_type": "letters", "region_name": "Dhahran", "parent_region": "Saudi-Arabien", "is_active": false, "notes": "Historisch: Stadtname الظهران oben links, darunter خصوصي. Belegt durch ein Schild der 1960er-Jahre und ein gelbes Schildpaar mit den Nummern ١١٨٥. Sammler datieren solche Guss-Schilder auf 1955–1962."}
+]

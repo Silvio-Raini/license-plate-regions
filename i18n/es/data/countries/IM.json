@@ -1,0 +1,5 @@
+[
+  {"country_code": "IM", "code": "MN", "position": "embedded", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifica toda la isla. Actualmente, p. ej., BMN 123 A (la letra anterior a MN es una letra de serie); formas más antiguas: MN 1234 y 1234 MN."},
+  {"country_code": "IM", "code": "MAN", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifica toda la isla. Formas, entre otras: MAN 1234, MAN 123 A, 1234 MAN; sigue disponible como placa personalizada."},
+  {"country_code": "IM", "code": "MANX", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Identifica toda la isla. MANX 1–999 o 1–999 MANX como placa personalizada."}
+]

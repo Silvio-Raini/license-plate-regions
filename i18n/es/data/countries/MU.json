@@ -1,0 +1,5 @@
+[
+  {"country_code": "MU", "code": "R", "position": "embedded", "code_type": "letters", "region_name": "Rodrigues", "parent_region": "Mauricio", "is_active": true, "notes": "Desde la serie de 1992, R va entre el número y el código de mes, p. ej. 26 R MY 16. Entre los vehículos importados, las motocicletas llevan también RZ. La R puede aparecer por error detrás del código de mes y sigue siendo válida. Fuentes: rendszam.guru, plateatlas, globallicenseplates."},
+  {"country_code": "MU", "code": "RZ", "position": "embedded", "code_type": "letters", "region_name": "Rodrigues", "parent_region": "Mauricio", "is_active": true, "notes": "Rodrigues, motocicletas importadas: RZ antes de la letra del año. Fuente: rendszam.guru."},
+  {"country_code": "MU", "code": "ROD", "position": "prefix", "code_type": "letters", "region_name": "Rodrigues", "parent_region": "Mauricio", "is_active": false, "notes": "Serie especial histórica ROD más número, desde la época colonial hasta el cambio de sistema. Reabierta en 2013 para los números de la antigua serie aún no asignados, desde entonces solo como serie de pago. Fuente: rendszam.guru."}
+]

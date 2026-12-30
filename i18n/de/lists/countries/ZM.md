@@ -1,0 +1,96 @@
+# Sambia (ZM)
+
+- Kontinent: Afrika
+- Einträge: 60 (21 aktiv, 39 nicht aktiv)
+- Daten: [`ZM.json`](../../data/countries/ZM.json)
+- Hinweise: [`ZM.md`](../../notes/ZM.md)
+- Quellen: [`ZM.md`](../../sources/ZM.md)
+
+## Weitere Informationen
+
+# Sambia (ZM)
+
+**Aktuell:** Seit 1975 Format `ATA 9999`, seit 2017 mit Suffix `ZM`. Der zweite Buchstabe ist der Gebietscode `A` bis `U`. Der Third Schedule des Roads and Road Traffic Act listet die A-Serie; wenn die Nummern enden, rückt zuerst der dritte, dann der erste Buchstabe weiter, der zweite bleibt der Bezirk. 1989 wurden die meisten Büros geschlossen; die Codierung blieb.
+
+**Historisch:** Nordrhodesien und die Serie 1964, Präfixcodes der Zulassungsstellen. Wo die Seite von 1964 nur die Provinz nennt, gilt der genauere Name der nordrhodesischen Tabelle. Derselbe Buchstabe kann ab 1975 etwas anderes bedeuten; die Einträge sind durch Zeitraum und Notiz getrennt.
+
+**Nicht erfasst:** `ZP`, `PS`, `NRG`, `AB`, Anhänger-`T`, Diplomaten. Amateurlisten, die `AA` Lusaka oder `AB` Lusaka Rural als eigenen Code lesen, verwechseln den dritten Serienbuchstaben mit dem Bezirk.
+
+**Lücken:** `EF`, `EV` und `EZ` stehen in den Tabellen ohne Gebietsnamen und sind weggelassen. `BG` und `MB` sind erwähnt, aber ohne Bedeutung. Die englische Wikipedia-Seite enthält keine Codeliste.
+
+## Quellen
+
+# Quellen ZM
+
+- https://rendszam.guru/data/z/index.html
+- https://rendszam.guru/data/z/codes_1975.html
+- https://rendszam.guru/data/z/codes_1964.html
+- https://rendszam.guru/data/uk/be/nr/codes.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Zambia
+- Roads and Road Traffic Act, Third Schedule, abgerufener Gesetzestext
+- https://www.parliament.gov.zm/sites/default/files/documents/acts/Roads%20and%20Road%20Traffic%20Act.pdf
+
+## Kennzeichen
+
+| Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | embedded | letters | Greater Lusaka | Lusaka Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AAA bis AAZ. Zweiter Buchstabe der Dreiergruppe. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| B | embedded | letters | Lusaka Rural/Feira | Lusaka Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ABA bis ABZ. rendszam.guru: Lusaka Province außer Lusaka district und Kafue. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| C | embedded | letters | Ndola | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ACA bis ACZ. rendszam.guru ergänzt Lufwanyama, Masaiti und Mpongwe. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| D | embedded | letters | Kitwe | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ADA bis ADZ. Das Foto auf der englischen Wikipedia zeigt ADD. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| E | embedded | letters | Kalulushi | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AEA bis AEZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| F | embedded | letters | Mufulira | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AFA bis AFZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| G | embedded | letters | Chingola/Chililabombwe | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AGA bis AGZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| H | embedded | letters | Kabwe/Mumbwa | Central Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AHA bis AHZ. Die Überschrift bei rendszam.guru nennt fälschlich Southern province; die dort genannten Distrikte Kabwe und Mumbwa liegen in Central. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| I | embedded | letters | Mkushi/Serenje | Central Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AIA bis AIZ. rendszam.guru nennt später Luano und Chitambo. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| J | embedded | letters | Livingstone/Kalomo | Southern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AJA bis AJZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| K | embedded | letters | Choma/Namwala | Southern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AKA bis AKZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| L | embedded | letters | Mazabuka | Southern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ALA bis ALZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| M | embedded | letters | Monze/Gwembe | Southern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AMA bis AMZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| N | embedded | letters | Kafue | Lusaka Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ANA bis ANZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| O | embedded | letters | Luanshya | Copperbelt Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AOA bis AOZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| P | embedded | letters | Kasama/Mbala/Mporokoso/Luwingu/Kaputa | Northern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: APA bis APZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| Q | embedded | letters | Mpika/Isoka/Chinsali | Northern Province | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AQA bis AQZ. rendszam.guru: ab 2012 Muchinga Province; Chama 2021 zurück nach Eastern. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| R | embedded | letters | Eastern Province | Sambia | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ARA bis ARZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| S | embedded | letters | Luapula Province | Sambia | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ASA bis ASZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| T | embedded | letters | North-Western Province | Sambia | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: ATA bis ATZ. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| U | embedded | letters | Western Province | Sambia | ja | Seit 1975, Format ATA 9999: der zweite Buchstabe ist der Gebietscode, der erste und dritte sind Serienbuchstaben. Third Schedule: AUA bis AUZ. Gebiet des früheren Barotseland. Die Serie 2017 mit Suffix ZM ändert den Gebietscode nicht. Quellen: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| B | prefix | letters | Mazabuka and Namwala districts | Southern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Nordrhodesien und Serie 1964. Nicht der zweite Buchstabe B der Serie ab 1975. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| BH | prefix | letters | Broken Hill, Mkushi and Serenje districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Nordrhodesien. 1964 nur als Central province beschrieben, Lusaka ausgenommen. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| C | prefix | letters | Ndola city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Nur die Stadt. 1964-Seite fasst C unter Western province. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EA | prefix | letters | Kitwe city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EB | prefix | letters | Mazabuka and Namwala districts | Southern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EC | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| ED | prefix | letters | Northern part of the Northern Province | Northern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EE | prefix | letters | Mazabuka and Namwala districts | Southern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EG | prefix | letters | Broken Hill, Mkushi and Serenje districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EH | prefix | letters | Mufulira city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EJ | prefix | letters | Livingstone district | Southern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EK | prefix | letters | Kitwe city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EL | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EN | prefix | letters | Ndola city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EP | prefix | letters | Chingola city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| ER | prefix | letters | Luanshya city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| ES | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| ET | prefix | letters | Kitwe city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EU | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EW | prefix | letters | Ndola city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| EY | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| F | prefix | letters | Eastern province | Nordrhodesien | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| K | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| L | prefix | letters | Livingstone district | Southern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Nicht der zweite Buchstabe L der Serie ab 1975. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| M | prefix | letters | Fort Rosebery and Kawambwa districts, ab 1958 Luapula province | Northern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| N | prefix | letters | Ndola district, 1935–1947 Copperbelt province | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. 1947 ausgeschöpft, danach NN. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NA | prefix | letters | Kalulushi city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NC | prefix | letters | Chingola city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NE | prefix | letters | Bancroft city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NK | prefix | letters | Kitwe city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NL | prefix | letters | Luanshya city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NM | prefix | letters | Mufulira city | Western province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| NN | prefix | letters | Western province | Nordrhodesien | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Ab 1947 statt N. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| P | prefix | letters | Lusaka and Mumbwa districts | Central province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| S | prefix | letters | Kasempa and Mwinilunga districts | Nordrhodesien | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. 1951 in das Gebiet von X aufgegangen. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| T | prefix | letters | Northern part of the Northern Province | Northern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| W | prefix | letters | Southern part of the Northern Province | Northern province | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| X | prefix | letters | Balovale district, ab 1951 North-Western province | Nordrhodesien | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |
+| Y | prefix | letters | Barotse province, ab 1952 Barotseland protectorate | Nordrhodesien | nein | Historisch, Serie ab 1929 bzw. 1964, Format TT plus Nummer, Code am Anfang. Quelle: rendszam.guru, Nordrhodesien; die Seite von 1964 nennt oft nur die Provinz. |

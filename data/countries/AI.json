@@ -1,0 +1,4 @@
+[
+  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "United Kingdom", "is_active": false, "notes": "Historical, before 1967: plates of the colony of St. Christopher and Nevis."},
+  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "United Kingdom", "is_active": false, "notes": "For Anguilla since 1967; until 2007, A came before the number. Since then, the leading letter has indicated the vehicle type (P private)."}
+]

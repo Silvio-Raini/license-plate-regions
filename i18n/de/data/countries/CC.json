@@ -1,0 +1,5 @@
+[
+  {"country_code": "CC", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Seit 1. Juli 1992 Präfix der allgemeinen Pkw-Serie, Format C•123, unten COCOS (KEELING) ISLANDS. Motorradschilder tragen nur Ziffern und den Gebietsnamen."},
+  {"country_code": "CC", "code": "CO", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Allgemeine Serie 30. November 1969 bis 11. Februar 1977, Format CO-12. plates.gaja.hu: Kombinationen der Serie 1969 können als Old series im Format CO-999 neu ausgegeben werden."},
+  {"country_code": "CC", "code": "COCOS (KEELING) ISLANDS", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Gebietsname unten auf den Schildern seit 1992, auch auf Motorradschildern ohne Präfix C. position prefix, weil das Schema kein unteres Band kennt."}
+]

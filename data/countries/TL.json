@@ -1,0 +1,6 @@
+[
+  {"country_code": "TL", "code": "OE", "position": "prefix", "code_type": "letters", "region_name": "Oe-Cusse Ambeno", "parent_region": "East Timor", "is_active": true, "notes": "Genuine plates issued in Oe-Cusse from 19 October 2022. Code OE according to a plate photo and German Wikipedia; passenger car OE·##·###, motorcycle OE·####, with TL below."},
+  {"country_code": "TL", "code": "DF", "position": "prefix", "code_type": "letters", "region_name": "Timor Timur", "parent_region": "Indonesia", "is_active": false, "notes": "Historical, 1976–1999: Indonesian provincial code during the occupation. The annexation was not internationally recognized; the territory is now Timor-Leste."},
+  {"country_code": "TL", "code": "T", "position": "prefix", "code_type": "letters", "region_name": "Timor", "parent_region": "Portugal", "is_active": false, "notes": "Historical, until 1975: colonial plate of Portuguese Timor, format T-##-##."},
+  {"country_code": "TL", "code": "TP", "position": "prefix", "code_type": "letters", "region_name": "Timor Português", "parent_region": "Portugal", "is_active": false, "notes": "Historical, until 1975: alternative colonial identifier used alongside T."}
+]

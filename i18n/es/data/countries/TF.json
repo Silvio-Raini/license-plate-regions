@@ -1,0 +1,4 @@
+[
+  {"country_code": "TF", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Îles Kerguelen", "parent_region": "Terres australes et antarctiques françaises", "is_active": false, "notes": "Histórico, documentado para finales de los años 1960/principios de los años 1970. Formato K 000 (primer dígito = tipo de vehículo); flota interna en Port-aux-Français."},
+  {"country_code": "TF", "code": "KER", "position": "prefix", "code_type": "letters", "region_name": "Îles Kerguelen", "parent_region": "Terres australes et antarctiques françaises", "is_active": false, "notes": "Histórico, de los años 1980 a mediados de los años 1990. Formato, p. ej., KER CS 0000 o KER MR 0000; también al final (0000 ST KER)."}
+]

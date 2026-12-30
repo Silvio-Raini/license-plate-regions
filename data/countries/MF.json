@@ -1,0 +1,8 @@
+[
+  {"country_code": "MF", "code": "971", "position": "suffix", "code_type": "numbers", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, until 31 May 2010: département code of Guadeloupe. Initially 971 came first; from 1979 it came at the end."},
+  {"country_code": "MF", "code": "SM", "position": "embedded", "code_type": "letters", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, from about 1950 up to 9999 SM 971. Changeover between 971 SM 2971 and 3999 SM 971."},
+  {"country_code": "MF", "code": "ZA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, from 1987, series 11 ZA 971 to 9999 ZA 971."},
+  {"country_code": "MF", "code": "ZZ", "position": "embedded", "code_type": "letters", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, from 1993, series 11 ZZ 971 to 9999 ZZ 971."},
+  {"country_code": "MF", "code": "ZAA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, from 16 December 1996, series 11 ZAA 971 to 999 ZAZ 971."},
+  {"country_code": "MF", "code": "ZBA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Martin", "parent_region": "France", "is_active": false, "notes": "Historical, 25 August 2006 to 31 May 2010, series 11 ZBA 971 to 500 ZBJ 971."}
+]

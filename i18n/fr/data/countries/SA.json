@@ -1,0 +1,4 @@
+[
+  {"country_code": "SA", "code": "جدة", "position": "prefix", "code_type": "letters", "region_name": "Jeddah", "parent_region": "Arabie saoudite", "is_active": false, "notes": "Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية."},
+  {"country_code": "SA", "code": "الظهران", "position": "prefix", "code_type": "letters", "region_name": "Dhahran", "parent_region": "Arabie saoudite", "is_active": false, "notes": "Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962."}
+]

@@ -1,0 +1,8 @@
+[
+  {"country_code": "SZ", "code": "H", "position": "suffix", "code_type": "letters", "region_name": "Hhohho", "parent_region": "Eswatini", "is_active": true, "notes": "Letzter Buchstabe des aktuellen Formats seit 2010, Beispiel JSD 136 AH. Regionalhauptstadt Mbabane."},
+  {"country_code": "SZ", "code": "L", "position": "suffix", "code_type": "letters", "region_name": "Lubombo", "parent_region": "Eswatini", "is_active": true, "notes": "Letzter Buchstabe des aktuellen Formats seit 2010. Regionalhauptstadt Siteki."},
+  {"country_code": "SZ", "code": "M", "position": "suffix", "code_type": "letters", "region_name": "Manzini", "parent_region": "Eswatini", "is_active": true, "notes": "Letzter Buchstabe des aktuellen Formats seit 2010, Beispiel JSD 136 AM."},
+  {"country_code": "SZ", "code": "S", "position": "suffix", "code_type": "letters", "region_name": "Shiselweni", "parent_region": "Eswatini", "is_active": true, "notes": "Letzter Buchstabe des aktuellen Formats seit 2010. Regionalhauptstadt Nhlangano."},
+  {"country_code": "SZ", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Hhohho", "parent_region": "Eswatini", "is_active": false, "notes": "Historisch. dna.nl: letzter Buchstabe für Hhohho etwa 1994–2010, Regionalhauptstadt Pigg's Peak."},
+  {"country_code": "SZ", "code": "N", "position": "suffix", "code_type": "letters", "region_name": "Manzini", "parent_region": "Eswatini", "is_active": false, "notes": "Historisch. dna.nl: letzter Buchstabe für Manzini etwa 1996–2010."}
+]

@@ -1,0 +1,14 @@
+[
+  {"country_code": "GM", "code": "BJL", "position": "prefix", "code_type": "letters", "region_name": "Banjul", "parent_region": "Gambie", "is_active": true, "notes": "Capitale et Greater Banjul. Souvent attribué aussi à des véhicules de Kanifing."},
+  {"country_code": "GM", "code": "KM", "position": "prefix", "code_type": "letters", "region_name": "Kanifing", "parent_region": "Gambie", "is_active": true, "notes": "Kanifing Municipal ou Kombo. Plus rare que BJL."},
+  {"country_code": "GM", "code": "WCR", "position": "prefix", "code_type": "letters", "region_name": "West Coast Region", "parent_region": "Gambie", "is_active": true, "notes": "Depuis le changement de nom des divisions, au plus tard sur les plaques à partir de 2019. Prédécesseur : WD."},
+  {"country_code": "GM", "code": "NBR", "position": "prefix", "code_type": "letters", "region_name": "North Bank Region", "parent_region": "Gambie", "is_active": true, "notes": "Code régional actuel. Prédécesseur : NBD."},
+  {"country_code": "GM", "code": "LRR", "position": "prefix", "code_type": "letters", "region_name": "Lower River Region", "parent_region": "Gambie", "is_active": true, "notes": "Code régional actuel. Prédécesseur : LRD."},
+  {"country_code": "GM", "code": "CRR", "position": "prefix", "code_type": "letters", "region_name": "Central River Region", "parent_region": "Gambie", "is_active": true, "notes": "Code régional actuel. Prédécesseur : CRD."},
+  {"country_code": "GM", "code": "URR", "position": "prefix", "code_type": "letters", "region_name": "Upper River Region", "parent_region": "Gambie", "is_active": true, "notes": "Code régional actuel. Prédécesseur : URD. Wikipédia en allemand mentionne la réforme administrative de 2007."},
+  {"country_code": "GM", "code": "WD", "position": "prefix", "code_type": "letters", "region_name": "Western Division", "parent_region": "Gambie", "is_active": false, "notes": "Historique, division au lieu de région. Correspond à l'actuelle West Coast Region."},
+  {"country_code": "GM", "code": "NBD", "position": "prefix", "code_type": "letters", "region_name": "North Bank Division", "parent_region": "Gambie", "is_active": false, "notes": "Historique. Correspond à la North Bank Region."},
+  {"country_code": "GM", "code": "LRD", "position": "prefix", "code_type": "letters", "region_name": "Lower River Division", "parent_region": "Gambie", "is_active": false, "notes": "Historique. Correspond à la Lower River Region."},
+  {"country_code": "GM", "code": "CRD", "position": "prefix", "code_type": "letters", "region_name": "Central River Division", "parent_region": "Gambie", "is_active": false, "notes": "Historique. Correspond à la Central River Region."},
+  {"country_code": "GM", "code": "URD", "position": "prefix", "code_type": "letters", "region_name": "Upper River Division", "parent_region": "Gambie", "is_active": false, "notes": "Historique. Correspond à l'Upper River Region."}
+]

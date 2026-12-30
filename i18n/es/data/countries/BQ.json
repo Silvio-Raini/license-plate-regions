@@ -1,0 +1,5 @@
+[
+  {"country_code": "BQ", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Bonaire", "parent_region": "Países Bajos", "is_active": true, "notes": "Las placas de los turismos empiezan por B; los demás prefijos (AB, BF, D, H, MF, TX, V, Z) indican el tipo de vehículo."},
+  {"country_code": "BQ", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Sint Eustatius", "parent_region": "Países Bajos", "is_active": true, "notes": "Las placas de los turismos empiezan por E."},
+  {"country_code": "BQ", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Saba", "parent_region": "Países Bajos", "is_active": true, "notes": "Las placas de los turismos empiezan por S; R o D indican el tipo de vehículo."}
+]

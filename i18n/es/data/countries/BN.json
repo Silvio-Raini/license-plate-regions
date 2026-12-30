@@ -1,0 +1,4 @@
+[
+  {"country_code": "BN", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Brunei-Muara", "parent_region": "Brunéi", "is_active": false, "notes": "Histórico hasta 2006: oficina de matriculación de Brunei-Muara. La letra se sigue asignando, sin significado regional."},
+  {"country_code": "BN", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Belait", "parent_region": "Brunéi", "is_active": false, "notes": "Histórico hasta 2006: oficina de matriculación de Kuala Belait. De KA a KH, exclusivamente allí; a partir de KJ, también Bandar Seri Begawan."}
+]

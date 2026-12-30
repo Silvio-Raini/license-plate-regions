@@ -1,0 +1,6 @@
+[
+  {"country_code": "AX", "code": "ÅL", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finland", "is_active": true, "notes": "Motor vehicles (passenger cars, motorcycles, mopeds, tractors); also the basis of the ÅLx series."},
+  {"country_code": "AX", "code": "ÅS", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finland", "is_active": true, "notes": "Trailers (släpvagn)."},
+  {"country_code": "AX", "code": "ÅP", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finland", "is_active": true, "notes": "Test and dealer plates, red lettering."},
+  {"country_code": "AX", "code": "ÅF", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finland", "is_active": true, "notes": "Temporary transfer plates, red lettering."}
+]
