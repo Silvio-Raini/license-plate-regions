@@ -1,6 +1,6 @@
 # Hungary (HU)
 
-**Current:** Format AA AA-123 since 1.7.2022; before that, from 1990, ABC-123. Neither has any regional significance. In 1945–1990, too, the letters denoted the vehicle type or the holder, not the region. All records are therefore historical.
+**Current:** Format AA AA-123 since 1 July 2022; before that, from 1990, ABC-123. Neither has any regional significance. In 1945–1990, too, the letters denoted the vehicle type or the holder, not the region. All records are therefore historical.
 
 **Historical regional codes**
 - 1910–1921: district letters for Greater Hungary; in Budapest, the Roman numeral of the city district (I–X).

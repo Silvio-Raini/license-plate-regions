@@ -38,22 +38,22 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ciego de Ávila | Kuba | no | Historical 1978–2013, first letter. |
-| B | prefix | letters | La Habana | Kuba | no | Historical, first letter of the former province of La Habana until 2011; thereafter Mayabeque. Portuguese Wikipedia also assigns B to Artemisa; English and German Wikipedia leave Artemisa open. 1974–1978: private vehicles BA–BZ, letter in the middle. |
-| C | prefix | letters | Camagüey | Kuba | no | Historical 1978–2013, first letter. |
-| F | prefix | letters | Cienfuegos | Kuba | no | Historical 1978–2013, first letter. |
-| G | prefix | letters | Granma | Kuba | no | Historical 1978–2013, first letter. |
-| H | prefix | letters | Ciudad de La Habana | Kuba | no | Historical 1978–2013, first letter. Historical 1974–1978: state vehicles HA–HZ. From 1978, H stands for Ciudad de La Habana; the former province of La Habana used B. In the 1974–1978 format, the province letter was in the middle. |
-| I | prefix | letters | Isla de la Juventud | Kuba | no | Historical 1978–2013, first letter. Special municipality. |
-| M | prefix | letters | Matanzas | Kuba | no | Historical 1978–2013, first letter. In 1974–1978, M stood for state vehicles of Matanzas (MA–MZ); in the 12 AB 34 format, the letter was in the middle. |
-| N | prefix | letters | Guantánamo | Kuba | no | Historical 1978–2013, first letter. |
-| O | prefix | letters | Holguín | Kuba | no | Historical 1978–2013, first letter. |
-| P | prefix | letters | Pinar del Río | Kuba | no | Historical 1978–2013, first letter. In 1974–1978, P stood for state vehicles of Pinar del Río (PA–PZ); in the 12 AB 34 format, the letter was in the middle. |
-| S | prefix | letters | Sancti Spíritus | Kuba | no | Historical 1978–2013, first letter. |
-| T | prefix | letters | Las Tunas | Kuba | no | Historical 1978–2013, first letter. Historical 1974–1978: private vehicles TA–TZ. Oriente comprised the later eastern provinces. From 1978, T stands for Las Tunas. In the 1974–1978 format, the province letter was in the middle. |
-| U | prefix | letters | Santiago de Cuba | Kuba | no | Historical 1978–2013, first letter. |
-| V | prefix | letters | Villa Clara | Kuba | no | Historical 1978–2013, first letter. Historical 1974–1978: private vehicles VA–VZ. Las Villas corresponds to the later province of Villa Clara and neighboring provinces. From 1978, V stands for Villa Clara. In the 1974–1978 format, the province letter was in the middle. |
-| R | embedded | letters | Pinar del Río | Kuba | no | Historical 1974–1978: private vehicles RA–RZ. |
-| Z | embedded | letters | Matanzas | Kuba | no | Historical 1974–1978: private vehicles ZA–ZZ. |
-| L | embedded | letters | Las Villas | Kuba | no | Historical 1974–1978: state vehicles LA–LZ. |
-| Y | embedded | letters | Camagüey | Kuba | no | Historical 1974–1978: private vehicles YA–YZ. |
+| A | prefix | letters | Ciego de Ávila | Cuba | no | Historical 1978–2013, first letter. |
+| B | prefix | letters | La Habana | Cuba | no | Historical, first letter of the former province of La Habana until 2011; thereafter Mayabeque. Portuguese Wikipedia also assigns B to Artemisa; English and German Wikipedia leave Artemisa open. 1974–1978: private vehicles BA–BZ, letter in the middle. |
+| C | prefix | letters | Camagüey | Cuba | no | Historical 1978–2013, first letter. |
+| F | prefix | letters | Cienfuegos | Cuba | no | Historical 1978–2013, first letter. |
+| G | prefix | letters | Granma | Cuba | no | Historical 1978–2013, first letter. |
+| H | prefix | letters | Ciudad de La Habana | Cuba | no | Historical 1978–2013, first letter. Historical 1974–1978: state vehicles HA–HZ. From 1978, H stands for Ciudad de La Habana; the former province of La Habana used B. In the 1974–1978 format, the province letter was in the middle. |
+| I | prefix | letters | Isla de la Juventud | Cuba | no | Historical 1978–2013, first letter. Special municipality. |
+| M | prefix | letters | Matanzas | Cuba | no | Historical 1978–2013, first letter. In 1974–1978, M stood for state vehicles of Matanzas (MA–MZ); in the 12 AB 34 format, the letter was in the middle. |
+| N | prefix | letters | Guantánamo | Cuba | no | Historical 1978–2013, first letter. |
+| O | prefix | letters | Holguín | Cuba | no | Historical 1978–2013, first letter. |
+| P | prefix | letters | Pinar del Río | Cuba | no | Historical 1978–2013, first letter. In 1974–1978, P stood for state vehicles of Pinar del Río (PA–PZ); in the 12 AB 34 format, the letter was in the middle. |
+| S | prefix | letters | Sancti Spíritus | Cuba | no | Historical 1978–2013, first letter. |
+| T | prefix | letters | Las Tunas | Cuba | no | Historical 1978–2013, first letter. Historical 1974–1978: private vehicles TA–TZ. Oriente comprised the later eastern provinces. From 1978, T stands for Las Tunas. In the 1974–1978 format, the province letter was in the middle. |
+| U | prefix | letters | Santiago de Cuba | Cuba | no | Historical 1978–2013, first letter. |
+| V | prefix | letters | Villa Clara | Cuba | no | Historical 1978–2013, first letter. Historical 1974–1978: private vehicles VA–VZ. Las Villas corresponds to the later province of Villa Clara and neighboring provinces. From 1978, V stands for Villa Clara. In the 1974–1978 format, the province letter was in the middle. |
+| R | embedded | letters | Pinar del Río | Cuba | no | Historical 1974–1978: private vehicles RA–RZ. |
+| Z | embedded | letters | Matanzas | Cuba | no | Historical 1974–1978: private vehicles ZA–ZZ. |
+| L | embedded | letters | Las Villas | Cuba | no | Historical 1974–1978: state vehicles LA–LZ. |
+| Y | embedded | letters | Camagüey | Cuba | no | Historical 1974–1978: private vehicles YA–YZ. |

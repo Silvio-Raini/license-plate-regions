@@ -1,4 +1,4 @@
-# Sources SK (retrieved 30.12.2026)
+# Sources SK (retrieved 30 December 2026)
 
 - Regulation 9/2009 Z. z., table of districts (official): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
 - Version containing §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html

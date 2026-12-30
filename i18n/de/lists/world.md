@@ -1,6 +1,6 @@
 # Weltliste
 
-- Einträge: 122282 (54178 aktiv, 68104 nicht aktiv)
+- Einträge: 122.282 (54.178 aktiv, 68.104 nicht aktiv)
 - Daten: [`world.json`](../data/world.json)
 
 ## Kontinentlisten
@@ -45,7 +45,7 @@
 - [Brunei Darussalam (BN)](countries/BN.md) — 2 Einträge
 - [Bolivien (BO)](countries/BO.md) — 9 Einträge
 - [Bonaire, Sint Eustatius und Saba (BQ)](countries/BQ.md) — 3 Einträge
-- [Brasilien (BR)](countries/BR.md) — 20055 Einträge
+- [Brasilien (BR)](countries/BR.md) — 20.055 Einträge
 - [Bahamas (BS)](countries/BS.md) — 35 Einträge
 - [Bhutan (BT)](countries/BT.md) — 8 Einträge
 - [Bouvetinsel (BV)](countries/BV.md) — 0 Einträge
@@ -115,14 +115,14 @@
 - [Kroatien (HR)](countries/HR.md) — 47 Einträge
 - [Haiti (HT)](countries/HT.md) — 10 Einträge
 - [Ungarn (HU)](countries/HU.md) — 529 Einträge
-- [Indonesien (ID)](countries/ID.md) — 1377 Einträge
+- [Indonesien (ID)](countries/ID.md) — 1.377 Einträge
 - [Irland (IE)](countries/IE.md) — 91 Einträge
 - [Israel (IL)](countries/IL.md) — 110 Einträge
 - [Isle of Man (IM)](countries/IM.md) — 3 Einträge
-- [Indien (IN)](countries/IN.md) — 1793 Einträge
+- [Indien (IN)](countries/IN.md) — 1.793 Einträge
 - [Britisches Territorium im Indischen Ozean (IO)](countries/IO.md) — 4 Einträge
 - [Irak (IQ)](countries/IQ.md) — 39 Einträge
-- [Iran (IR)](countries/IR.md) — 1316 Einträge
+- [Iran (IR)](countries/IR.md) — 1.316 Einträge
 - [Island (IS)](countries/IS.md) — 27 Einträge
 - [Italien (IT)](countries/IT.md) — 340 Einträge
 - [Jersey (JE)](countries/JE.md) — 2 Einträge
@@ -171,7 +171,7 @@
 - [Mauritius (MU)](countries/MU.md) — 3 Einträge
 - [Malediven (MV)](countries/MV.md) — 1 Einträge
 - [Malawi (MW)](countries/MW.md) — 45 Einträge
-- [Mexiko (MX)](countries/MX.md) — 40445 Einträge
+- [Mexiko (MX)](countries/MX.md) — 40.445 Einträge
 - [Malaysia (MY)](countries/MY.md) — 99 Einträge
 - [Mosambik (MZ)](countries/MZ.md) — 32 Einträge
 - [Namibia (NA)](countries/NA.md) — 79 Einträge
@@ -193,7 +193,7 @@
 - [Papua-Neuguinea (PG)](countries/PG.md) — 21 Einträge
 - [Philippinen (PH)](countries/PH.md) — 77 Einträge
 - [Pakistan (PK)](countries/PK.md) — 22 Einträge
-- [Polen (PL)](countries/PL.md) — 1094 Einträge
+- [Polen (PL)](countries/PL.md) — 1.094 Einträge
 - [St. Pierre und Miquelon (PM)](countries/PM.md) — 3 Einträge
 - [Pitcairninseln (PN)](countries/PN.md) — 0 Einträge
 - [Puerto Rico (PR)](countries/PR.md) — 0 Einträge
@@ -247,7 +247,7 @@
 - [Ukraine (UA)](countries/UA.md) — 142 Einträge
 - [Uganda (UG)](countries/UG.md) — 39 Einträge
 - [Amerikanische Überseeinseln (UM)](countries/UM.md) — 4 Einträge
-- [Vereinigte Staaten (US)](countries/US.md) — 42121 Einträge
+- [Vereinigte Staaten (US)](countries/US.md) — 42.121 Einträge
 - [Uruguay (UY)](countries/UY.md) — 35 Einträge
 - [Usbekistan (UZ)](countries/UZ.md) — 129 Einträge
 - [Vatikanstadt (VA)](countries/VA.md) — 0 Einträge

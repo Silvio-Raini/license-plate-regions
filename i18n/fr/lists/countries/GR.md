@@ -253,7 +253,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomat
 | TY | prefix | letters | Chania | Kriti | oui | État vers 2014/15 : attribuée aux motos. |
 | XI | prefix | letters | Chios | Voreio Aigaio | oui |  |
 | XO | prefix | letters | Chios | Voreio Aigaio | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 7, numéros 1000–3999. |
-| AO | prefix | letters | Agio Oros | Griechenland | oui | République monastique autonome du mont Athos, format AO 000 00 : les deux derniers chiffres indiquent le titulaire (01–20 l'un des 20 monastères, 21 Sainte Communauté et autorités). |
+| AO | prefix | letters | Agio Oros | Grèce | oui | République monastique autonome du mont Athos, format AO 000 00 : les deux derniers chiffres indiquent le titulaire (01–20 l'un des 20 monastères, 21 Sainte Communauté et autorités). |
 | BA | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
 | BB | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
 | BE | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
@@ -452,11 +452,11 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomat
 | Α | embedded | letters | Athina | Attiki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. Également utilisée en 1954–1956 comme lettre initiale au format L-NNNN. |
 | Β | embedded | letters | Volos | Thessalia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Δ | embedded | letters | Drama | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
-| Ηπ | embedded | letters | Ipeiros | Griechenland | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Ηπ | embedded | letters | Ipeiros | Grèce | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Θ | embedded | letters | Thessaloniki | Kentriki Makedonia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. Également utilisée en 1954–1956 comme lettre initiale au format L-NNNN. |
 | Θρ | embedded | letters | Thraki | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Κ | embedded | letters | Kozani | Dytiki Makedonia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
-| Κρ | embedded | letters | Kriti | Griechenland | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Κρ | embedded | letters | Kriti | Grèce | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Λ | embedded | letters | Lamia | Sterea Ellada | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Λρ | embedded | letters | Larisa | Thessalia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
 | Μ | embedded | letters | Mytilini | Voreio Aigaio | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |

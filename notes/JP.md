@@ -6,10 +6,10 @@
 
 **Special cases:**
 - 富士山 applies in Shizuoka and Yamanashi (one object).
-- 草加 (Soka, Saitama) was approved on 18.12.2026, with issue starting around November 2027. Not yet in the JSON.
+- 草加 (Soka, Saitama) was approved on 18 December 2026, with issue starting around November 2027. Not yet in the JSON.
 - Further Gotochi numbers for around May 2029 are under consideration.
 
 **Gaps:**
 - Plates from 1913–1919 (Latin initial letters, ambiguous) are not recorded.
-- Plates for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the name of the municipality. The roughly 1.700 municipalities are not recorded.
+- Plates for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the name of the municipality. The roughly 1,700 municipalities are not recorded.
 - The military, diplomats and US armed forces are omitted as specified.

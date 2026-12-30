@@ -1,4 +1,4 @@
-# Sources HU (retrieved 30.12.2026)
+# Sources HU (retrieved 30 December 2026)
 
 - https://hu.wikipedia.org/wiki/Magyarországi_forgalmi_rendszámok
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hungary

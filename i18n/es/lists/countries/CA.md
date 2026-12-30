@@ -188,7 +188,7 @@
 | A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento tras agotarse la serie puramente numérica. Victoria y Vancouver Island. Para 1940, el significado geográfico de A no está confirmado. |
 | B | prefix | letters | Vancouver | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para Vancouver tras agotarse la serie numérica. Para 1940, el significado geográfico de B no está confirmado. |
 | F | prefix | letters | New Westminster | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para New Westminster. En 1948 F se utilizó para tractores agrícolas y dejó de usarse como prefijo regional de turismos. |
-| H | prefix | letters | Lower Mainland außer Vancouver und New Westminster | British Columbia | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
+| H | prefix | letters | Lower Mainland excepto Vancouver y New Westminster | British Columbia | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
 | A | prefix | letters | Victoria | British Columbia | no | Histórico 1948: prefijo de Victoria (A1–A3000) según la lista de asignación de la Motor Vehicle Branch. Para 1948, allaboutlicenseplates asocia A a Vancouver Island en general. |
 | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1948: prefijo de Vancouver (J1–J9999) según la lista de asignación. |
 | W | prefix | letters | New Westminster | British Columbia | no | Histórico 1948: prefijo de New Westminster (W1–W2500) según la lista de asignación. |

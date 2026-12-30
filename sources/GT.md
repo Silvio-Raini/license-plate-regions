@@ -1,4 +1,4 @@
-# Sources GT (retrieved 30.12.2026)
+# Sources GT (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala
 - https://globallicenseplates.com/en/countries/guatemala/

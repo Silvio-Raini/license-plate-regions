@@ -26,7 +26,7 @@
 
 ## Sources
 
-# Sources BW (retrieved 30.12.2026)
+# Sources BW (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Botswana)

@@ -32,7 +32,7 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CA | suffix | letters | Bissau | Guinea-Bissau | non | Historique : Author and Book Info, Centro Autónomo Bissau. Wikipédia en allemand indique que deux lettres désignent la région depuis 1989, sans en donner la liste. |
-| E | suffix | letters | Leste | Guinea-Bissau | non | Historique : une lettre finale E pour l'Est, chef-lieu Bafatá selon la liste de collectionneur. Désignation administrative portugaise dans la source : East. |
-| N | suffix | letters | Norte | Guinea-Bissau | non | Historique : lettre finale N pour le Nord, chef-lieu Teixeira Pinto selon la liste de collectionneur. |
-| S | suffix | letters | Sul | Guinea-Bissau | non | Historique : lettre finale S pour le Sud, chef-lieu Bolama selon la liste de collectionneur. |
+| CA | suffix | letters | Bissau | Guinée-Bissau | non | Historique : Author and Book Info, Centro Autónomo Bissau. Wikipédia en allemand indique que deux lettres désignent la région depuis 1989, sans en donner la liste. |
+| E | suffix | letters | Leste | Guinée-Bissau | non | Historique : une lettre finale E pour l'Est, chef-lieu Bafatá selon la liste de collectionneur. Désignation administrative portugaise dans la source : East. |
+| N | suffix | letters | Norte | Guinée-Bissau | non | Historique : lettre finale N pour le Nord, chef-lieu Teixeira Pinto selon la liste de collectionneur. |
+| S | suffix | letters | Sul | Guinée-Bissau | non | Historique : lettre finale S pour le Sud, chef-lieu Bolama selon la liste de collectionneur. |

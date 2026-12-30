@@ -35,5 +35,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 971 | blue_band_right | numbers | Guadeloupe | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The identifiant territorial is mandatory and may be freely chosen; it appears in the blue band on the right. The plate follows the French system. As part of Guadeloupe, Saint-Barthélemy and Saint-Martin also carried 971. Their own series are listed under BL and MF. |
-| 971 | suffix | numbers | Guadeloupe | Frankreich | no | From 1950 to 13 October 2009 at the end of the number, for example 1 A 971. Last standard series according to Francoplaque: 891 BAP 971. From October 1996 onwards, the 9 and 7 could be placed one above the other. Being phased out on vehicles that have not been re-registered in the SIV. |
+| 971 | blue_band_right | numbers | Guadeloupe | France | yes | SIV since 15 April 2009, format AB-123-CD. The identifiant territorial is mandatory and may be freely chosen; it appears in the blue band on the right. The plate follows the French system. As part of Guadeloupe, Saint-Barthélemy and Saint-Martin also carried 971. Their own series are listed under BL and MF. |
+| 971 | suffix | numbers | Guadeloupe | France | no | From 1950 to 13 October 2009 at the end of the number, for example 1 A 971. Last standard series according to Francoplaque: 891 BAP 971. From October 1996 onwards, the 9 and 7 could be placed one above the other. Being phased out on vehicles that have not been re-registered in the SIV. |

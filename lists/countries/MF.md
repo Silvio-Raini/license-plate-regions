@@ -27,9 +27,9 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 971 | suffix | numbers | Saint-Martin | Frankreich | no | Historical, until 31 May 2010: département code of Guadeloupe. Initially 971 came first; from 1979 it came at the end. |
-| SM | embedded | letters | Saint-Martin | Frankreich | no | Historical, from about 1950 up to 9999 SM 971. Changeover between 971 SM 2971 and 3999 SM 971. |
-| ZA | embedded | letters | Saint-Martin | Frankreich | no | Historical, from 1987, series 11 ZA 971 to 9999 ZA 971. |
-| ZZ | embedded | letters | Saint-Martin | Frankreich | no | Historical, from 1993, series 11 ZZ 971 to 9999 ZZ 971. |
-| ZAA | embedded | letters | Saint-Martin | Frankreich | no | Historical, from 16 December 1996, series 11 ZAA 971 to 999 ZAZ 971. |
-| ZBA | embedded | letters | Saint-Martin | Frankreich | no | Historical, 25 August 2006 to 31 May 2010, series 11 ZBA 971 to 500 ZBJ 971. |
+| 971 | suffix | numbers | Saint-Martin | France | no | Historical, until 31 May 2010: département code of Guadeloupe. Initially 971 came first; from 1979 it came at the end. |
+| SM | embedded | letters | Saint-Martin | France | no | Historical, from about 1950 up to 9999 SM 971. Changeover between 971 SM 2971 and 3999 SM 971. |
+| ZA | embedded | letters | Saint-Martin | France | no | Historical, from 1987, series 11 ZA 971 to 9999 ZA 971. |
+| ZZ | embedded | letters | Saint-Martin | France | no | Historical, from 1993, series 11 ZZ 971 to 9999 ZZ 971. |
+| ZAA | embedded | letters | Saint-Martin | France | no | Historical, from 16 December 1996, series 11 ZAA 971 to 999 ZAZ 971. |
+| ZBA | embedded | letters | Saint-Martin | France | no | Historical, 25 August 2006 to 31 May 2010, series 11 ZBA 971 to 500 ZBJ 971. |

@@ -10,7 +10,7 @@
 
 # Norfolk Island (NF)
 
-**Current:** Purely numeric serial number, black on yellow. `N·I` or `N.I` appears at the top. Photos of `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (23.12.2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series in use since 1960.
+**Current:** Purely numeric serial number, black on yellow. `N·I` or `N.I` appears at the top. Photos of `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (23 December 2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series in use since 1960.
 
 **Dataset:** 2 records. `NI` is active, `N/I` historical.
 
@@ -31,7 +31,7 @@
 
 ## Sources
 
-# Sources NF (retrieved 30.12.2026)
+# Sources NF (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html
@@ -45,5 +45,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | yes | Currently appears as the inscription N·I or N.I at the top of the yellow plates; the serial number itself is purely numeric. Historically, from the Second World War until March 1960, also used as a prefix before the number, written NI or stacked. position prefix, because the schema has no top band. |
-| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Historical, until March 1960, format N/I before the number. Documented only on dna.nl. |
+| NI | prefix | letters | Norfolk Island | Norfolk Island | yes | Currently appears as the inscription N·I or N.I at the top of the yellow plates; the serial number itself is purely numeric. Historically, from the Second World War until March 1960, also used as a prefix before the number, written NI or stacked. position prefix, because the schema has no top band. |
+| N/I | prefix | letters | Norfolk Island | Norfolk Island | no | Historical, until March 1960, format N/I before the number. Documented only on dna.nl. |

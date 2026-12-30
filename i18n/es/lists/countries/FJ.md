@@ -33,5 +33,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de ND0001 a ND0050. Placas azules de la Western Division. |
-| LK | prefix | letters | Lautoka | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de LK0001 a LK0050. Placas azules de la Western Division. |
+| ND | prefix | letters | Nadi | Fiyi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de ND0001 a ND0050. Placas azules de la Western Division. |
+| LK | prefix | letters | Lautoka | Fiyi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de LK0001 a LK0050. Placas azules de la Western Division. |

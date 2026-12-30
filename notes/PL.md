@@ -2,7 +2,7 @@
 
 **Current:** The first two or three characters indicate the voivodeship (1st letter) and the powiat or city with powiat status. The legal basis is Annex 13 to Regulation Dz.U. 2024 poz. 1709, with the amendments 2025 poz. 939 and 2026 poz. 891. Reduced-size plates bear only the voivodeship letter; individual and temporary plates bear a letter plus a digit (0–9).
 
-**Contents:** Voivodeship letters, letter-digit codes, all powiat codes (380 powiats), STY, NOG, DB (discontinued) and the codes of the 1976–2000 system (`Polen` as parent region).
+**Contents:** Voivodeship letters, letter-digit codes, all powiat codes (380 powiats), STY, NOG, DB (discontinued) and the codes of the 1976–2000 system (`Poland` as parent region).
 
 **On the rule for `is_active`:** The main letter with the first code of a powiat is active, as are further codes for which wptr.pl lists an issue. The remaining codes allocated in the regulation (mainly those with the second voivodeship letter) are held in reserve with `false`. This is the compiler's own interpretation. LVB, ICZ, JNT, MGN, MKA and MOS are active and have been set up on wptr.pl, but no plate has been recorded for them yet.
 

@@ -33,5 +33,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 973 | blue_band_right | numbers | Guyane | Frankreich | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
-| 973 | suffix | numbers | Guyane | Frankreich | non | Du 12 juillet 1950 au 13 octobre 2009 à la fin du numéro, par exemple 1 A 973. Dernière série normale selon Francoplaque : 542 AQG 973. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
+| 973 | blue_band_right | numbers | Guyane | France | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
+| 973 | suffix | numbers | Guyane | France | non | Du 12 juillet 1950 au 13 octobre 2009 à la fin du numéro, par exemple 1 A 973. Dernière série normale selon Francoplaque : 542 AQG 973. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |

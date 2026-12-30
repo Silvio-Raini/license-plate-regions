@@ -19,10 +19,10 @@
 
 ## Casos especiales
 
-- SNH: de nuevo activo desde el 01.10.2026 (todavía en proceso de retirada en la lista del KBA del 16.04.2026).
-- VIB: se ha añadido el distrito de Mühldorf a.Inn (asignación documentada desde el 02.01.2019; falta en la lista del KBA).
-- MU (distrito de Múnich, desde el 19.01.2026) y MUC (ciudad de Múnich) son códigos nuevos.
-- BU, SPR, NRÜ: regreso anunciado para 2027 en la Region Hannover; todavía `is_active: false`.
+- SNH: de nuevo activo desde el 1 de octubre de 2026 (todavía en proceso de retirada en la lista del KBA del 16 de abril de 2026).
+- VIB: se ha añadido el distrito de Mühldorf a.Inn (asignación documentada desde el 2 de enero de 2019; falta en la lista del KBA).
+- MU (distrito de Múnich, desde el 19 de enero de 2026) y MUC (ciudad de Múnich) son códigos nuevos.
+- BU, SPR, NRÜ: regreso anunciado para 2027 en la región de Hannover; todavía `is_active: false`.
 
 ## Excluidos
 
@@ -33,5 +33,5 @@
 
 ## Lagunas
 
-- No fue posible consultar la lista más reciente del KBA (datos del 05.12.2026). Se utilizó el texto de la edición del 16.04.2026; solo la sección A se comparó con la versión del 05.12.2026 (idéntica).
+- No fue posible consultar la lista más reciente del KBA (datos del 5 de diciembre de 2026). Se utilizó el texto de la edición del 16 de abril de 2026; solo la sección A se comparó con la versión del 5 de diciembre de 2026 (idéntica).
 - Los datos sobre reintroducción y supresión, así como «Derivado de», proceden únicamente de Wikipedia.

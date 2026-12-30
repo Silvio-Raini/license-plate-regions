@@ -1,14 +1,14 @@
 # Vietnam (VN)
 
 ## Sistema actual
-La matriculación corre a cargo del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de la provincia o de la ciudad (`position: prefix`, `code_type: numbers`). Desde el 1.7.2025 hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen vigentes y se continúan asignando (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre y después los demás códigos, de menor a mayor. Excepción: An Giang asigna primero el 68.
+La matriculación corre a cargo del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de la provincia o de la ciudad (`position: prefix`, `code_type: numbers`). Desde el 1 de julio de 2025 hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen vigentes y se continúan asignando (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre y después los demás códigos, de menor a mayor. Excepción: An Giang asigna primero el 68.
 
 ## Conjunto de datos
 - 80 códigos geográficos activos (11–99 excepto 13, 42, 44, 45, 46, 80, 87, 91, 96).
-- 30 correspondencias históricas de los mismos códigos con las provincias anteriores al 1.7.2025 (`is_active: false`).
+- 30 correspondencias históricas de los mismos códigos con las provincias anteriores al 1 de julio de 2025 (`is_active: false`).
 - 13: históricamente Hà Bắc hasta 1997; desde entonces ya no se asigna.
 - 33: históricamente Hà Tây hasta su incorporación a Hà Nội en 2008; el código sigue activo para Hà Nội.
-- 75: el comunicado del Gobierno del 9.7.2025 todavía indica Thừa Thiên Huế. La reproducción posterior de Thông tư 51/2025/TT-BCA indica TP Huế. En el conjunto de datos figura Huế para el código activo; el registro histórico sigue siendo Thừa Thiên Huế.
+- 75: el comunicado del Gobierno del 9 de julio de 2025 todavía indica Thừa Thiên Huế. La reproducción posterior de Thông tư 51/2025/TT-BCA indica TP Huế. En el conjunto de datos figura Huế para el código activo; el registro histórico sigue siendo Thừa Thiên Huế.
 
 ## No registrado
 - 80: autoridades centrales, código no geográfico.

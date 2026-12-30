@@ -1,8 +1,8 @@
 # Uruguay (UY)
 
-**Current:** Format ABC 1234 (motorcycles ABC 123), in the Mercosur design since 2015. The first letter indicates the departamento (A–S, excluding Ñ) and continues to be assigned. In Maldonado, since 4.1.2019 the second letter has denoted the municipio (BA–BH); the name also appears on a strip below the plate.
+**Current:** Format ABC 1234 (motorcycles ABC 123), in the Mercosur design since 2015. The first letter indicates the departamento (A–S, excluding Ñ) and continues to be assigned. In Maldonado, since 4 January 2019 the second letter has denoted the municipio (BA–BH); the name also appears on a strip below the plate.
 
-**Historical codes recorded:** In Maldonado, from 1992 until 3.1.2019 the first digit after B indicated the municipio (1–8). The same department letters already appeared on many plates before the national series. According to worldlicenseplates, Montevideo (S) and Paysandú (I) received their letters only with the series introduced in 2000.
+**Historical codes recorded:** In Maldonado, from 1992 until 3 January 2019 the first digit after B indicated the municipio (1–8). The same department letters already appeared on many plates before the national series. According to worldlicenseplates, Montevideo (S) and Paysandú (I) received their letters only with the series introduced in 2000.
 
 **Maldonado letters:** The following have been adopted: BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. This is how English and Portuguese Wikipedia and matriculasdelmundo list them. A photo on Wikimedia Commons shows BGA on a plate described as Piriápolis. Three local news reports from the turn of the year 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa), however, give B5-BFA, B6-BGA, B7-BHA and B8-BIA. The Maldonado Noticias page cited by Wikipedia was unreachable at the time of retrieval; the search snippet gives B5-BEA to B8-BHA.
 

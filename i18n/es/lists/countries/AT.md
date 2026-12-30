@@ -32,7 +32,7 @@
 
 ## Fuentes
 
-# Fuentes AT (consultadas el 30.12.2026)
+# Fuentes AT (consultadas el 30 de diciembre de 2026)
 
 - KDV 1967, § 26 y anexo 5d (RIS, fuente oficial): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
@@ -44,7 +44,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| E | prefix | letters | Eisenstadt und Rust | Burgenland | sí | Ciudades estatutarias de Eisenstadt y Rust (LPD Burgenland). |
+| E | prefix | letters | Eisenstadt y Rust | Burgenland | sí | Ciudades estatutarias de Eisenstadt y Rust (LPD Burgenland). |
 | EU | prefix | letters | Eisenstadt-Umgebung | Burgenland | sí | Distrito administrativo. |
 | ND | prefix | letters | Neusiedl am See | Burgenland | sí | Distrito administrativo. |
 | MA | prefix | letters | Mattersburg | Burgenland | sí | Distrito administrativo. |
@@ -52,82 +52,82 @@
 | OW | prefix | letters | Oberwart | Burgenland | sí | Distrito administrativo. |
 | GS | prefix | letters | Güssing | Burgenland | sí | Distrito administrativo. |
 | JE | prefix | letters | Jennersdorf | Burgenland | sí | Distrito administrativo. |
-| K | prefix | letters | Klagenfurt am Wörthersee | Kärnten | sí | Ciudad estatutaria (LPD). |
-| VI | prefix | letters | Villach | Kärnten | sí | Ciudad estatutaria (LPD). |
-| VL | prefix | letters | Villach-Land | Kärnten | sí | Distrito administrativo. |
-| WO | prefix | letters | Wolfsberg | Kärnten | sí | Distrito administrativo. |
-| SP | prefix | letters | Spittal an der Drau | Kärnten | sí | Distrito administrativo. |
-| FE | prefix | letters | Feldkirchen | Kärnten | sí | Distrito administrativo. |
-| HE | prefix | letters | Hermagor | Kärnten | sí | Distrito administrativo. |
-| SV | prefix | letters | St. Veit an der Glan | Kärnten | sí | Distrito administrativo. |
-| KL | prefix | letters | Klagenfurt-Land | Kärnten | sí | Distrito administrativo. |
-| VK | prefix | letters | Völkermarkt | Kärnten | sí | Distrito administrativo. |
-| P | prefix | letters | St. Pölten | Niederösterreich | sí | Ciudad estatutaria (LPD). |
-| AM | prefix | letters | Amstetten | Niederösterreich | sí | Distrito administrativo. |
-| BN | prefix | letters | Baden | Niederösterreich | sí | Distrito administrativo. |
-| BL | prefix | letters | Bruck an der Leitha | Niederösterreich | sí | Distrito administrativo. |
-| GF | prefix | letters | Gänserndorf | Niederösterreich | sí | Distrito administrativo. |
-| GD | prefix | letters | Gmünd | Niederösterreich | sí | Distrito administrativo. |
-| HL | prefix | letters | Hollabrunn | Niederösterreich | sí | Distrito administrativo. |
-| HO | prefix | letters | Horn | Niederösterreich | sí | Distrito administrativo. |
-| KO | prefix | letters | Korneuburg | Niederösterreich | sí | Distrito administrativo. |
-| KR | prefix | letters | Krems (Land) | Niederösterreich | sí | Distrito administrativo. |
-| LF | prefix | letters | Lilienfeld | Niederösterreich | sí | Distrito administrativo. |
-| ME | prefix | letters | Melk | Niederösterreich | sí | Distrito administrativo. |
-| MI | prefix | letters | Mistelbach | Niederösterreich | sí | Distrito administrativo. |
-| MD | prefix | letters | Mödling | Niederösterreich | sí | Distrito administrativo. |
-| NK | prefix | letters | Neunkirchen | Niederösterreich | sí | Distrito administrativo. |
-| PL | prefix | letters | St. Pölten (Land) | Niederösterreich | sí | Distrito administrativo. |
-| SB | prefix | letters | Scheibbs | Niederösterreich | sí | Distrito administrativo. |
-| TU | prefix | letters | Tulln | Niederösterreich | sí | Distrito administrativo. |
-| WT | prefix | letters | Waidhofen an der Thaya | Niederösterreich | sí | Distrito administrativo. |
-| WB | prefix | letters | Wiener Neustadt (Land) | Niederösterreich | sí | Distrito administrativo. |
-| ZT | prefix | letters | Zwettl | Niederösterreich | sí | Distrito administrativo. |
-| WN | prefix | letters | Wiener Neustadt | Niederösterreich | sí | Ciudad estatutaria (LPD). |
-| KS | prefix | letters | Krems an der Donau | Niederösterreich | sí | Ciudad estatutaria (administración municipal). |
-| WY | prefix | letters | Waidhofen an der Ybbs | Niederösterreich | sí | Ciudad estatutaria (administración municipal). |
-| SW | prefix | letters | Schwechat | Niederösterreich | sí | Zona de competencia de la Dirección de Policía del estado federado para la ciudad de Schwechat y partes del aeropuerto de Viena-Schwechat. |
-| KG | prefix | letters | Klosterneuburg | Niederösterreich | sí | Oficina delegada de la BH Tulln; código propio desde 2020 (antes TU, hasta 2016 WU). |
-| L | prefix | letters | Linz | Oberösterreich | sí | Ciudad estatutaria (LPD). |
-| BR | prefix | letters | Braunau am Inn | Oberösterreich | sí | Distrito administrativo. |
-| EF | prefix | letters | Eferding | Oberösterreich | sí | Distrito administrativo. |
-| FR | prefix | letters | Freistadt | Oberösterreich | sí | Distrito administrativo. |
-| GM | prefix | letters | Gmunden | Oberösterreich | sí | Distrito administrativo. |
-| GR | prefix | letters | Grieskirchen | Oberösterreich | sí | Distrito administrativo. |
-| KI | prefix | letters | Kirchdorf an der Krems | Oberösterreich | sí | Distrito administrativo. |
-| LL | prefix | letters | Linz-Land | Oberösterreich | sí | Distrito administrativo. |
-| PE | prefix | letters | Perg | Oberösterreich | sí | Distrito administrativo. |
-| RI | prefix | letters | Ried im Innkreis | Oberösterreich | sí | Distrito administrativo. |
-| RO | prefix | letters | Rohrbach im Mühlkreis | Oberösterreich | sí | Distrito administrativo. |
-| SD | prefix | letters | Schärding | Oberösterreich | sí | Distrito administrativo. |
-| SE | prefix | letters | Steyr-Land | Oberösterreich | sí | Distrito administrativo. |
-| UU | prefix | letters | Urfahr-Umgebung | Oberösterreich | sí | Distrito administrativo. |
-| VB | prefix | letters | Vöcklabruck | Oberösterreich | sí | Distrito administrativo. |
-| WL | prefix | letters | Wels-Land | Oberösterreich | sí | Distrito administrativo. |
-| SR | prefix | letters | Steyr | Oberösterreich | sí | Ciudad estatutaria (LPD). |
-| WE | prefix | letters | Wels | Oberösterreich | sí | Ciudad estatutaria (LPD). |
-| S | prefix | letters | Salzburg | Salzburg | sí | Ciudad estatutaria (LPD). |
-| SL | prefix | letters | Salzburg-Umgebung | Salzburg | sí | Distrito administrativo (Flachgau). |
-| HA | prefix | letters | Hallein | Salzburg | sí | Distrito administrativo (Tennengau). |
-| JO | prefix | letters | St. Johann im Pongau | Salzburg | sí | Distrito administrativo (Pongau). |
-| ZE | prefix | letters | Zell am See | Salzburg | sí | Distrito administrativo (Pinzgau). |
-| TA | prefix | letters | Tamsweg | Salzburg | sí | Distrito administrativo (Lungau). |
-| G | prefix | letters | Graz | Steiermark | sí | Ciudad estatutaria (LPD). |
-| GU | prefix | letters | Graz-Umgebung | Steiermark | sí | Distrito administrativo. |
-| BM | prefix | letters | Bruck-Mürzzuschlag | Steiermark | sí | Desde julio de 2013; antes distrito de Bruck an der Mur. |
-| DL | prefix | letters | Deutschlandsberg | Steiermark | sí | Distrito administrativo. |
-| HF | prefix | letters | Hartberg-Fürstenfeld | Steiermark | sí | Desde julio de 2013; sustituye a FF y HB. |
-| MT | prefix | letters | Murtal | Steiermark | sí | Desde 2012; sustituye a JU y KF. |
-| LB | prefix | letters | Leibnitz | Steiermark | sí | Distrito administrativo. |
-| LN | prefix | letters | Leoben (Land) | Steiermark | sí | Distrito administrativo de Leoben sin la ciudad de Leoben (LE). |
-| LI | prefix | letters | Liezen | Steiermark | sí | Distrito administrativo. |
-| MU | prefix | letters | Murau | Steiermark | sí | Distrito administrativo. |
-| SO | prefix | letters | Südoststeiermark | Steiermark | sí | Desde julio de 2013; sustituye a FB y RA. |
-| VO | prefix | letters | Voitsberg | Steiermark | sí | Distrito administrativo. |
-| WZ | prefix | letters | Weiz | Steiermark | sí | Distrito administrativo. |
-| GB | prefix | letters | Gröbming | Steiermark | sí | Delegación administrativa de la BH Liezen. |
-| LE | prefix | letters | Leoben (Stadt) | Steiermark | sí | Zona de competencia de la Dirección de Policía del estado federado para la ciudad de Leoben. |
-| BA | prefix | letters | Bad Aussee | Steiermark | sí | Oficina delegada de la BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf); vuelve a asignarse desde el 7 de abril de 2025. |
+| K | prefix | letters | Klagenfurt am Wörthersee | Carintia | sí | Ciudad estatutaria (LPD). |
+| VI | prefix | letters | Villach | Carintia | sí | Ciudad estatutaria (LPD). |
+| VL | prefix | letters | Villach-Land | Carintia | sí | Distrito administrativo. |
+| WO | prefix | letters | Wolfsberg | Carintia | sí | Distrito administrativo. |
+| SP | prefix | letters | Spittal an der Drau | Carintia | sí | Distrito administrativo. |
+| FE | prefix | letters | Feldkirchen | Carintia | sí | Distrito administrativo. |
+| HE | prefix | letters | Hermagor | Carintia | sí | Distrito administrativo. |
+| SV | prefix | letters | St. Veit an der Glan | Carintia | sí | Distrito administrativo. |
+| KL | prefix | letters | Klagenfurt-Land | Carintia | sí | Distrito administrativo. |
+| VK | prefix | letters | Völkermarkt | Carintia | sí | Distrito administrativo. |
+| P | prefix | letters | St. Pölten | Baja Austria | sí | Ciudad estatutaria (LPD). |
+| AM | prefix | letters | Amstetten | Baja Austria | sí | Distrito administrativo. |
+| BN | prefix | letters | Baden | Baja Austria | sí | Distrito administrativo. |
+| BL | prefix | letters | Bruck an der Leitha | Baja Austria | sí | Distrito administrativo. |
+| GF | prefix | letters | Gänserndorf | Baja Austria | sí | Distrito administrativo. |
+| GD | prefix | letters | Gmünd | Baja Austria | sí | Distrito administrativo. |
+| HL | prefix | letters | Hollabrunn | Baja Austria | sí | Distrito administrativo. |
+| HO | prefix | letters | Horn | Baja Austria | sí | Distrito administrativo. |
+| KO | prefix | letters | Korneuburg | Baja Austria | sí | Distrito administrativo. |
+| KR | prefix | letters | Krems (distrito rural) | Baja Austria | sí | Distrito administrativo. |
+| LF | prefix | letters | Lilienfeld | Baja Austria | sí | Distrito administrativo. |
+| ME | prefix | letters | Melk | Baja Austria | sí | Distrito administrativo. |
+| MI | prefix | letters | Mistelbach | Baja Austria | sí | Distrito administrativo. |
+| MD | prefix | letters | Mödling | Baja Austria | sí | Distrito administrativo. |
+| NK | prefix | letters | Neunkirchen | Baja Austria | sí | Distrito administrativo. |
+| PL | prefix | letters | St. Pölten (distrito rural) | Baja Austria | sí | Distrito administrativo. |
+| SB | prefix | letters | Scheibbs | Baja Austria | sí | Distrito administrativo. |
+| TU | prefix | letters | Tulln | Baja Austria | sí | Distrito administrativo. |
+| WT | prefix | letters | Waidhofen an der Thaya | Baja Austria | sí | Distrito administrativo. |
+| WB | prefix | letters | Wiener Neustadt (distrito rural) | Baja Austria | sí | Distrito administrativo. |
+| ZT | prefix | letters | Zwettl | Baja Austria | sí | Distrito administrativo. |
+| WN | prefix | letters | Wiener Neustadt | Baja Austria | sí | Ciudad estatutaria (LPD). |
+| KS | prefix | letters | Krems an der Donau | Baja Austria | sí | Ciudad estatutaria (administración municipal). |
+| WY | prefix | letters | Waidhofen an der Ybbs | Baja Austria | sí | Ciudad estatutaria (administración municipal). |
+| SW | prefix | letters | Schwechat | Baja Austria | sí | Zona de competencia de la Dirección de Policía del estado federado para la ciudad de Schwechat y partes del aeropuerto de Viena-Schwechat. |
+| KG | prefix | letters | Klosterneuburg | Baja Austria | sí | Oficina delegada de la BH Tulln; código propio desde 2020 (antes TU, hasta 2016 WU). |
+| L | prefix | letters | Linz | Alta Austria | sí | Ciudad estatutaria (LPD). |
+| BR | prefix | letters | Braunau am Inn | Alta Austria | sí | Distrito administrativo. |
+| EF | prefix | letters | Eferding | Alta Austria | sí | Distrito administrativo. |
+| FR | prefix | letters | Freistadt | Alta Austria | sí | Distrito administrativo. |
+| GM | prefix | letters | Gmunden | Alta Austria | sí | Distrito administrativo. |
+| GR | prefix | letters | Grieskirchen | Alta Austria | sí | Distrito administrativo. |
+| KI | prefix | letters | Kirchdorf an der Krems | Alta Austria | sí | Distrito administrativo. |
+| LL | prefix | letters | Linz-Land | Alta Austria | sí | Distrito administrativo. |
+| PE | prefix | letters | Perg | Alta Austria | sí | Distrito administrativo. |
+| RI | prefix | letters | Ried im Innkreis | Alta Austria | sí | Distrito administrativo. |
+| RO | prefix | letters | Rohrbach im Mühlkreis | Alta Austria | sí | Distrito administrativo. |
+| SD | prefix | letters | Schärding | Alta Austria | sí | Distrito administrativo. |
+| SE | prefix | letters | Steyr-Land | Alta Austria | sí | Distrito administrativo. |
+| UU | prefix | letters | Urfahr-Umgebung | Alta Austria | sí | Distrito administrativo. |
+| VB | prefix | letters | Vöcklabruck | Alta Austria | sí | Distrito administrativo. |
+| WL | prefix | letters | Wels-Land | Alta Austria | sí | Distrito administrativo. |
+| SR | prefix | letters | Steyr | Alta Austria | sí | Ciudad estatutaria (LPD). |
+| WE | prefix | letters | Wels | Alta Austria | sí | Ciudad estatutaria (LPD). |
+| S | prefix | letters | Salzburgo | Salzburgo | sí | Ciudad estatutaria (LPD). |
+| SL | prefix | letters | Salzburg-Umgebung | Salzburgo | sí | Distrito administrativo (Flachgau). |
+| HA | prefix | letters | Hallein | Salzburgo | sí | Distrito administrativo (Tennengau). |
+| JO | prefix | letters | St. Johann im Pongau | Salzburgo | sí | Distrito administrativo (Pongau). |
+| ZE | prefix | letters | Zell am See | Salzburgo | sí | Distrito administrativo (Pinzgau). |
+| TA | prefix | letters | Tamsweg | Salzburgo | sí | Distrito administrativo (Lungau). |
+| G | prefix | letters | Graz | Estiria | sí | Ciudad estatutaria (LPD). |
+| GU | prefix | letters | Graz-Umgebung | Estiria | sí | Distrito administrativo. |
+| BM | prefix | letters | Bruck-Mürzzuschlag | Estiria | sí | Desde julio de 2013; antes distrito de Bruck an der Mur. |
+| DL | prefix | letters | Deutschlandsberg | Estiria | sí | Distrito administrativo. |
+| HF | prefix | letters | Hartberg-Fürstenfeld | Estiria | sí | Desde julio de 2013; sustituye a FF y HB. |
+| MT | prefix | letters | Murtal | Estiria | sí | Desde 2012; sustituye a JU y KF. |
+| LB | prefix | letters | Leibnitz | Estiria | sí | Distrito administrativo. |
+| LN | prefix | letters | Leoben (distrito rural) | Estiria | sí | Distrito administrativo de Leoben sin la ciudad de Leoben (LE). |
+| LI | prefix | letters | Liezen | Estiria | sí | Distrito administrativo. |
+| MU | prefix | letters | Murau | Estiria | sí | Distrito administrativo. |
+| SO | prefix | letters | Sureste de Estiria | Estiria | sí | Desde julio de 2013; sustituye a FB y RA. |
+| VO | prefix | letters | Voitsberg | Estiria | sí | Distrito administrativo. |
+| WZ | prefix | letters | Weiz | Estiria | sí | Distrito administrativo. |
+| GB | prefix | letters | Gröbming | Estiria | sí | Delegación administrativa de la BH Liezen. |
+| LE | prefix | letters | Leoben (ciudad) | Estiria | sí | Zona de competencia de la Dirección de Policía del estado federado para la ciudad de Leoben. |
+| BA | prefix | letters | Bad Aussee | Estiria | sí | Oficina delegada de la BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf); vuelve a asignarse desde el 7 de abril de 2025. |
 | I | prefix | letters | Innsbruck | Tirol | sí | Ciudad estatutaria (LPD). |
 | IL | prefix | letters | Innsbruck-Land | Tirol | sí | Distrito administrativo. |
 | IM | prefix | letters | Imst | Tirol | sí | Distrito administrativo. |
@@ -141,20 +141,20 @@
 | FK | prefix | letters | Feldkirch | Vorarlberg | sí | Distrito administrativo. |
 | BZ | prefix | letters | Bludenz | Vorarlberg | sí | Distrito administrativo. |
 | DO | prefix | letters | Dornbirn | Vorarlberg | sí | Distrito administrativo. |
-| W | prefix | letters | Wien | Wien | sí | Capital federal (ciudad y estado federado); también identificador de los órganos del estado federado de Viena. |
-| B | prefix | letters | Land Burgenland | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), B era el identificador general del estado federado. |
-| K | prefix | letters | Land Kärnten | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), K era el identificador general del estado federado. |
-| N | prefix | letters | Land Niederösterreich | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), N era el identificador general del estado federado. |
-| O | prefix | letters | Land Oberösterreich | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), O era el identificador general del estado federado. |
-| S | prefix | letters | Land Salzburg | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), S era el identificador general del estado federado. |
-| ST | prefix | letters | Land Steiermark | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), St era el identificador general del estado federado. |
-| T | prefix | letters | Land Tirol | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), T era el identificador general del estado federado. |
-| V | prefix | letters | Land Vorarlberg | Österreich | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), V era el identificador general del estado federado. |
-| FB | prefix | letters | Feldbach | Steiermark | no | En proceso de retirada; SO desde julio de 2013. |
-| RA | prefix | letters | Radkersburg | Steiermark | no | En proceso de retirada; SO desde julio de 2013. |
-| FF | prefix | letters | Fürstenfeld | Steiermark | no | En proceso de retirada; HF desde julio de 2013. |
-| HB | prefix | letters | Hartberg | Steiermark | no | En proceso de retirada; HF desde julio de 2013. |
-| JU | prefix | letters | Judenburg | Steiermark | no | En proceso de retirada; MT desde 2012. |
-| KF | prefix | letters | Knittelfeld | Steiermark | no | En proceso de retirada; MT desde 2012. |
-| MZ | prefix | letters | Mürzzuschlag | Steiermark | no | En proceso de retirada; BM desde julio de 2013. |
-| WU | prefix | letters | Wien-Umgebung | Niederösterreich | no | En proceso de retirada; distrito disuelto a finales de 2016, sucedido por BL, KO, PL, TU o, desde 2020, KG. |
+| W | prefix | letters | Viena | Viena | sí | Capital federal (ciudad y estado federado); también identificador de los órganos del estado federado de Viena. |
+| B | prefix | letters | Estado federado de Burgenland | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), B era el identificador general del estado federado. |
+| K | prefix | letters | Estado federado de Carintia | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), K era el identificador general del estado federado. |
+| N | prefix | letters | Estado federado de Baja Austria | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), N era el identificador general del estado federado. |
+| O | prefix | letters | Estado federado de Alta Austria | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), O era el identificador general del estado federado. |
+| S | prefix | letters | Estado federado de Salzburgo | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), S era el identificador general del estado federado. |
+| ST | prefix | letters | Estado federado de Estiria | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), St era el identificador general del estado federado. |
+| T | prefix | letters | Estado federado de Tirol | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), T era el identificador general del estado federado. |
+| V | prefix | letters | Estado federado de Vorarlberg | Austria | sí | Solo presidentes del parlamento del estado federado y miembros del gobierno y de la defensoría del pueblo del estado federado (§ 26, apdo. 3 del KDV). En las antiguas placas negras (sistema de 1947–1990), V era el identificador general del estado federado. |
+| FB | prefix | letters | Feldbach | Estiria | no | En proceso de retirada; SO desde julio de 2013. |
+| RA | prefix | letters | Radkersburg | Estiria | no | En proceso de retirada; SO desde julio de 2013. |
+| FF | prefix | letters | Fürstenfeld | Estiria | no | En proceso de retirada; HF desde julio de 2013. |
+| HB | prefix | letters | Hartberg | Estiria | no | En proceso de retirada; HF desde julio de 2013. |
+| JU | prefix | letters | Judenburg | Estiria | no | En proceso de retirada; MT desde 2012. |
+| KF | prefix | letters | Knittelfeld | Estiria | no | En proceso de retirada; MT desde 2012. |
+| MZ | prefix | letters | Mürzzuschlag | Estiria | no | En proceso de retirada; BM desde julio de 2013. |
+| WU | prefix | letters | Wien-Umgebung | Baja Austria | no | En proceso de retirada; distrito disuelto a finales de 2016, sucedido por BL, KO, PL, TU o, desde 2020, KG. |

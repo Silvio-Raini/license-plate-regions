@@ -27,7 +27,7 @@
 
 ## Fuentes
 
-# Fuentes CZ (consultadas el 30.12.2026)
+# Fuentes CZ (consultadas el 30 de diciembre de 2026)
 
 - Reglamento 343/2014 Sb., §26 y §28 (texto oficial): https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku
@@ -41,36 +41,36 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | embedded | letters | Hlavní město Praha | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| S | embedded | letters | Středočeský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| U | embedded | letters | Ústecký kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| L | embedded | letters | Liberecký kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| K | embedded | letters | Karlovarský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| H | embedded | letters | Královéhradecký kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| E | embedded | letters | Pardubický kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| P | embedded | letters | Plzeňský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| C | embedded | letters | Jihočeský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| J | embedded | letters | Kraj Vysočina | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| B | embedded | letters | Jihomoravský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| M | embedded | letters | Olomoucký kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| T | embedded | letters | Moravskoslezský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| Z | embedded | letters | Zlínský kraj | Tschechien | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
-| 01 | prefix | numbers | Hlavní město Praha | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 11 | prefix | numbers | Středočeský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 13 | prefix | numbers | Ústecký kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 08 | prefix | numbers | Liberecký kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 07 | prefix | numbers | Karlovarský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 05 | prefix | numbers | Královéhradecký kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 04 | prefix | numbers | Pardubický kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 10 | prefix | numbers | Plzeňský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 03 | prefix | numbers | Jihočeský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 06 | prefix | numbers | Kraj Vysočina | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 02 | prefix | numbers | Jihomoravský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 09 | prefix | numbers | Olomoucký kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 12 | prefix | numbers | Moravskoslezský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| 14 | prefix | numbers | Zlínský kraj | Tschechien | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
-| A | prefix | letters | Hlavní město Praha | Tschechien | no | Histórico (sistema 1960–2001): las series de Praga AB–AZ empezaban por A (AA estaba reservada a los diplomáticos). Las placas antiguas siguen siendo válidas. |
-| P | prefix | letters | Hlavní město Praha | Tschechien | no | Histórico (sistema 1960–2001): código propio solo para ciclomotores. |
+| A | embedded | letters | Hlavní město Praha | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| S | embedded | letters | Středočeský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| U | embedded | letters | Ústecký kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| L | embedded | letters | Liberecký kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| K | embedded | letters | Karlovarský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| H | embedded | letters | Královéhradecký kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| E | embedded | letters | Pardubický kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| P | embedded | letters | Plzeňský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| C | embedded | letters | Jihočeský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| J | embedded | letters | Kraj Vysočina | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| B | embedded | letters | Jihomoravský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| M | embedded | letters | Olomoucký kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| T | embedded | letters | Moravskoslezský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| Z | embedded | letters | Zlínský kraj | Chequia | sí | Letra regional desde 2001, segundo carácter de la placa (p. ej., 1A2 3456); en las placas de concesionario, las placas temporales de traslado y otras placas especiales va al principio. Desde 2015, la placa se conserva en caso de mudanza. |
+| 01 | prefix | numbers | Hlavní město Praha | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 11 | prefix | numbers | Středočeský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 13 | prefix | numbers | Ústecký kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 08 | prefix | numbers | Liberecký kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 07 | prefix | numbers | Karlovarský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 05 | prefix | numbers | Královéhradecký kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 04 | prefix | numbers | Pardubický kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 10 | prefix | numbers | Plzeňský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 03 | prefix | numbers | Jihočeský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 06 | prefix | numbers | Kraj Vysočina | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 02 | prefix | numbers | Jihomoravský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 09 | prefix | numbers | Olomoucký kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 12 | prefix | numbers | Moravskoslezský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| 14 | prefix | numbers | Zlínský kraj | Chequia | sí | Código numérico de la región, solo en placas de vehículos clásicos (V) y placas deportivas (R). |
+| A | prefix | letters | Hlavní město Praha | Chequia | no | Histórico (sistema 1960–2001): las series de Praga AB–AZ empezaban por A (AA estaba reservada a los diplomáticos). Las placas antiguas siguen siendo válidas. |
+| P | prefix | letters | Hlavní město Praha | Chequia | no | Histórico (sistema 1960–2001): código propio solo para ciclomotores. |
 | BN | prefix | letters | okres Benešov | Středočeský kraj | no | Histórico (sistema 1960–2001); las placas antiguas siguen siendo válidas. La región superior es el kraj actual. También en ciclomotores. |
 | BE | prefix | letters | okres Beroun | Středočeský kraj | no | Histórico (sistema 1960–2001); las placas antiguas siguen siendo válidas. La región superior es el kraj actual. También en ciclomotores. |
 | KD | prefix | letters | okres Kladno | Středočeský kraj | no | Histórico (sistema 1960–2001); las placas antiguas siguen siendo válidas. La región superior es el kraj actual. También en ciclomotores. |

@@ -40,24 +40,24 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | National Capital District | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Port Moresby. First letter of the series since about 1993. |
-| C | prefix | letters | Central Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| D | prefix | letters | Western Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Western (Fly) Province. |
-| E | prefix | letters | Eastern Highlands Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| F | prefix | letters | Milne Bay Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| G | prefix | letters | Gulf Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| H | prefix | letters | Highlands Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Highlands Province” and does not assign the letter to any single present-day province. Other secondary sources equate H with Western Highlands. Enga has no letter of its own in the lists retrieved. |
-| I | prefix | letters | Chimbu Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Chimbu/Simbu Province. |
-| J | prefix | letters | Manus Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Manus Island. |
-| JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Three-letter prefix, not just the first letter. |
-| K | prefix | letters | West New Britain Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| L | prefix | letters | Morobe Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. Euro-Flag plates often carry the provincial flag of Morobe. |
-| M | prefix | letters | Madang Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. Euro-Flag plates often carry the provincial flag of Madang. |
-| N | prefix | letters | New Ireland Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| O | prefix | letters | Oro Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| R | prefix | letters | East New Britain Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| S | prefix | letters | Southern Highlands Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
-| T | prefix | letters | Hela Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Since the province was established; Wikipedia lists T among the provincial letters. |
-| U | prefix | letters | Autonomous Region of Bougainville | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Bouganville”. |
-| V | prefix | letters | West Sepik Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik, formerly Sandaun. |
-| W | prefix | letters | Wewak Province | Papua-Neuguinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Wewak Province”. Wewak is the capital of East Sepik. Other secondary sources equate W with East Sepik. The official name of the province is East Sepik. |
+| B | prefix | letters | National Capital District | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Port Moresby. First letter of the series since about 1993. |
+| C | prefix | letters | Central Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| D | prefix | letters | Western Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Western (Fly) Province. |
+| E | prefix | letters | Eastern Highlands Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| F | prefix | letters | Milne Bay Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| G | prefix | letters | Gulf Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| H | prefix | letters | Highlands Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Highlands Province” and does not assign the letter to any single present-day province. Other secondary sources equate H with Western Highlands. Enga has no letter of its own in the lists retrieved. |
+| I | prefix | letters | Chimbu Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Chimbu/Simbu Province. |
+| J | prefix | letters | Manus Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Manus Island. |
+| JWK | prefix | letters | Jiwaka Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Three-letter prefix, not just the first letter. |
+| K | prefix | letters | West New Britain Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| L | prefix | letters | Morobe Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. Euro-Flag plates often carry the provincial flag of Morobe. |
+| M | prefix | letters | Madang Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. Euro-Flag plates often carry the provincial flag of Madang. |
+| N | prefix | letters | New Ireland Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| O | prefix | letters | Oro Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| R | prefix | letters | East New Britain Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| S | prefix | letters | Southern Highlands Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
+| T | prefix | letters | Hela Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since the province was established; Wikipedia lists T among the provincial letters. |
+| U | prefix | letters | Autonomous Region of Bougainville | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Bouganville”. |
+| V | prefix | letters | West Sepik Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik, formerly Sandaun. |
+| W | prefix | letters | Wewak Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Wewak Province”. Wewak is the capital of East Sepik. Other secondary sources equate W with East Sepik. The official name of the province is East Sepik. |

@@ -29,4 +29,4 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | oui | Wikipédia : les plaques actuelles portent le slogan MAJURO ATOLL. L'inscription nomme l'atoll ; la série elle-même est numérique. Pour les autres atolls, la source ne précise pas si chaque plaque actuelle porte cette inscription. |
+| MAJURO ATOLL | suffix | letters | Majuro | Îles Marshall | oui | Wikipédia : les plaques actuelles portent le slogan MAJURO ATOLL. L'inscription nomme l'atoll ; la série elle-même est numérique. Pour les autres atolls, la source ne précise pas si chaque plaque actuelle porte cette inscription. |

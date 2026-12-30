@@ -48,7 +48,7 @@ Arizona: códigos de condado 1922–1944 y nombres de condado 1936–1938; Arkan
 
 ## Parte 2: de Nebraska a Wyoming
 
-Datos del 30 de diciembre de 2026. 26 043 registros, de los cuales 729 son activos y 25 314 históricos.
+Datos del 30 de diciembre de 2026. 26.043 registros, de los cuales 729 son activos y 25.314 históricos.
 
 Los estados sin registro propio en el archivo JSON no tienen en las placas estándar códigos de condado actuales ni históricamente documentados. Es el caso de North Dakota, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Vermont, Virginia, West Virginia y Wisconsin. West Virginia codifica el mes de vencimiento, no el condado. Wisconsin codificaba antes las clases de peso.
 

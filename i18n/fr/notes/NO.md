@@ -2,7 +2,7 @@
 
 **Actuel :** Deux lettres indiquent le bureau d'immatriculation, suivies de cinq chiffres.
 
-**Règle pour `is_active` :** `true` uniquement pour la série à cinq chiffres en cours de chaque bureau d'immatriculation pour les voitures particulières (selon les numéros les plus élevés observés, d'après olavsplates, état au 29.12.2026). Les séries précédentes, les codes réservés aux plaques à quatre chiffres et aux plaques de concessionnaire ainsi que les lettres historiques sont à `false`.
+**Règle pour `is_active` :** `true` uniquement pour la série à cinq chiffres en cours de chaque bureau d'immatriculation pour les voitures particulières (selon les numéros les plus élevés observés, d'après olavsplates, état au 29 décembre 2026). Les séries précédentes, les codes réservés aux plaques à quatre chiffres et aux plaques de concessionnaire ainsi que les lettres historiques sont à `false`.
 
 **Cas particuliers :**
 - Les séries pour véhicules électriques (famille EL) s'appliquent à l'échelle nationale ; ES/EX/EY/EZ sont enregistrés comme anciens codes régionaux avec `false`. Selon SNL, les voitures électriques peuvent de nouveau recevoir des numéros de district depuis 2025.

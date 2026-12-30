@@ -2,7 +2,7 @@
 
 **Actual:** Dos letras indican la oficina de matriculación, seguidas de cinco dígitos.
 
-**Regla para `is_active`:** `true` solo para la serie en curso de cinco dígitos de cada oficina de matriculación para turismos (según los números más altos avistados en olavsplates, datos del 29.12.2026). Las series anteriores, los códigos exclusivos de placas de cuatro dígitos y de placas de concesionario, así como las letras históricas, tienen el valor `false`.
+**Regla para `is_active`:** `true` solo para la serie en curso de cinco dígitos de cada oficina de matriculación para turismos (según los números más altos avistados en olavsplates, datos del 29 de diciembre de 2026). Las series anteriores, los códigos exclusivos de placas de cuatro dígitos y de placas de concesionario, así como las letras históricas, tienen el valor `false`.
 
 **Casos especiales:**
 - Las series para vehículos eléctricos (familia EL) se aplican a escala nacional; ES/EX/EY/EZ están registrados como antiguos códigos regionales con `false`. Según SNL, desde 2025 los coches eléctricos pueden volver a recibir números de distrito.

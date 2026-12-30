@@ -10,9 +10,9 @@
 
 # Uruguay (UY)
 
-**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4.1.2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
+**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4 janvier 2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
 
-**Codes historiques enregistrés :** À Maldonado, de 1992 au 3.1.2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
+**Codes historiques enregistrés :** À Maldonado, de 1992 au 3 janvier 2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
 
 **Lettres de Maldonado :** Les attributions retenues sont BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. C'est ainsi que les répertorient Wikipédia en anglais, Wikipédia en portugais et matriculasdelmundo. Une photo sur Wikimedia Commons montre BGA sur une plaque décrite comme celle de Piriápolis. En revanche, trois articles de presse locaux parus au tournant de l'année 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indiquent B5-BFA, B6-BGA, B7-BHA et B8-BIA. La page de Maldonado Noticias sur laquelle s'appuie Wikipédia était inaccessible lors de la consultation ; l'extrait affiché par le moteur de recherche indique B5-BEA à B8-BHA.
 
@@ -83,7 +83,7 @@
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | prefix | letters | Canelones | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
-| B | prefix | letters | Maldonado | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. Maldonado n'est passé au format alphanumérique Mercosur que le 4.1.2019. |
+| B | prefix | letters | Maldonado | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. Maldonado n'est passé au format alphanumérique Mercosur que le 4 janvier 2019. |
 | C | prefix | letters | Rocha | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
 | D | prefix | letters | Treinta y Tres | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
 | E | prefix | letters | Cerro Largo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
@@ -101,19 +101,19 @@
 | Q | prefix | letters | Durazno | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
 | R | prefix | letters | Tacuarembó | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
 | S | prefix | letters | Montevideo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. worldlicenseplates : la lettre S est apparue avec la série nationale introduite en 2000 ; les plaques plus anciennes de Montevideo ne portaient pas de lettre départementale. S figure aussi sur les plaques de l'État délivrées de façon centralisée. |
-| BA | prefix | letters | Maldonado | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BB | prefix | letters | San Carlos | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BC | prefix | letters | Pan de Azúcar | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BD | prefix | letters | Aiguá | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BE | prefix | letters | Punta del Este | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BF | prefix | letters | Garzón | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BG | prefix | letters | Piriápolis | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| BH | prefix | letters | Solís | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
-| 1 | embedded | numbers | Maldonado | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 2 | embedded | numbers | San Carlos | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 3 | embedded | numbers | Pan de Azúcar | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 4 | embedded | numbers | Aiguá | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 5 | embedded | numbers | Punta del Este | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 6 | embedded | numbers | Garzón | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 7 | embedded | numbers | Piriápolis | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
-| 8 | embedded | numbers | Solís | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| BA | prefix | letters | Maldonado | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BB | prefix | letters | San Carlos | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BC | prefix | letters | Pan de Azúcar | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BD | prefix | letters | Aiguá | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BE | prefix | letters | Punta del Este | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BF | prefix | letters | Garzón | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BG | prefix | letters | Piriápolis | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BH | prefix | letters | Solís | Maldonado | oui | Depuis le 4 janvier 2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| 1 | embedded | numbers | Maldonado | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 2 | embedded | numbers | San Carlos | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 3 | embedded | numbers | Pan de Azúcar | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 4 | embedded | numbers | Aiguá | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 5 | embedded | numbers | Punta del Este | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 6 | embedded | numbers | Garzón | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 7 | embedded | numbers | Piriápolis | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
+| 8 | embedded | numbers | Solís | Maldonado | non | Historique jusqu'au 3 janvier 2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |

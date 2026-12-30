@@ -29,5 +29,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CN | prefix | letters | Anguilla | Vereinigtes Königreich | no | Historical, before 1967: plates of the colony of St. Christopher and Nevis. |
-| A | prefix | letters | Anguilla | Vereinigtes Königreich | no | For Anguilla since 1967; until 2007, A came before the number. Since then, the leading letter has indicated the vehicle type (P private). |
+| CN | prefix | letters | Anguilla | United Kingdom | no | Historical, before 1967: plates of the colony of St. Christopher and Nevis. |
+| A | prefix | letters | Anguilla | United Kingdom | no | For Anguilla since 1967; until 2007, A came before the number. Since then, the leading letter has indicated the vehicle type (P private). |

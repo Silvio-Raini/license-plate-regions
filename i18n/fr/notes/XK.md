@@ -1,6 +1,6 @@
 # Kosovo (XK)
 
-**Système actuel :** Plaques RKS (depuis le 06.12.2010) commençant par un code régional à deux chiffres 01–07 (`prefix`, `numbers`), selon l'instruction administrative MPB 01/2026. `region_name` est en albanais ; le nom serbe figure dans `notes`.
+**Système actuel :** Plaques RKS (depuis le 6 décembre 2010) commençant par un code régional à deux chiffres 01–07 (`prefix`, `numbers`), selon l'instruction administrative MPB 01/2026. `region_name` est en albanais ; le nom serbe figure dans `notes`.
 
 **Particularités**
 - Le code 01 (Prishtinë) dispose en outre de numéros d'ordre à quatre chiffres (1001–9999).

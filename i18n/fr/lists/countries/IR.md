@@ -1,7 +1,7 @@
 # Iran (IR)
 
 - Continent : Asie
-- Entrées : 1316 (889 actives, 427 inactives)
+- Entrées : 1 316 (889 actives, 427 inactives)
 - Données : [`IR.json`](../../data/countries/IR.json)
 - Notes : [`IR.md`](../../notes/IR.md)
 - Sources : [`IR.md`](../../sources/IR.md)

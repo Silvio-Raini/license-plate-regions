@@ -49,20 +49,20 @@ Textes de plaques inclus, dans la mesure où les sources les décrivent comme de
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A.D. | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Abréviation en caractères latins sur les plaques d'Abu Dhabi, souvent à côté de أبو ظبي. Le numéro de catégorie rouge n'est pas un numéro de district. |
-| AbuDhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Logotype du modèle en vigueur depuis 2016, sans espace. |
-| Abu Dhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins avec espace, notamment sur les plaques de moto. |
-| أبو ظبي | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. Également décrit sans espace, sous la forme أبوظبي, sur les plaques de remorque. |
-| DUBAI | embedded | letters | Dubai | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins. La lettre de série qui le précède indique la série de numéros et non un district. |
-| دبي | embedded | letters | Dubai | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| SHARJAH | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins depuis la série du 1er août 2008. Un numéro de catégorie de 1 à 4 n'est pas un numéro de district. |
-| الشارقة | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| SHJ | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Abréviation sur le modèle plus récent pour taxis, à côté de الشارقة. |
-| AJMAN | embedded | letters | Ajman | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins, souvent sous la forme UAE AJMAN. La lettre de série n'est pas un numéro de district. |
-| عجمان | embedded | letters | Ajman | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| الفجيرة | suffix | letters | Fujairah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe, placé à droite sur les plaques décrites. Aucun nom FUJAIRAH en caractères latins n'est attesté sur ces plaques. |
-| UAE.RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Identifiant en caractères latins sur les plaques de Ras al-Khaimah, à côté de رأس الخيمة. |
-| RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Abréviation en caractères latins, également écrite UAE RAK ou R.A.K. |
-| رأس الخيمة | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| أم القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe sur le modèle en vigueur depuis 2008. Des plaques plus anciennes portent aussi ام القيوين sans hamza. |
-| ام القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | non | Graphie plus ancienne sans hamza sur les plaques antérieures au modèle de 2008. Historique dans la mesure où ces plaques ont été remplacées. |
+| A.D. | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Abréviation en caractères latins sur les plaques d'Abu Dhabi, souvent à côté de أبو ظبي. Le numéro de catégorie rouge n'est pas un numéro de district. |
+| AbuDhabi | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Logotype du modèle en vigueur depuis 2016, sans espace. |
+| Abu Dhabi | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Nom de l'émirat en caractères latins avec espace, notamment sur les plaques de moto. |
+| أبو ظبي | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Nom de l'émirat en arabe. Également décrit sans espace, sous la forme أبوظبي, sur les plaques de remorque. |
+| DUBAI | embedded | letters | Dubai | Émirats arabes unis | oui | Nom de l'émirat en caractères latins. La lettre de série qui le précède indique la série de numéros et non un district. |
+| دبي | embedded | letters | Dubai | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| SHARJAH | embedded | letters | Sharjah | Émirats arabes unis | oui | Nom de l'émirat en caractères latins depuis la série du 1er août 2008. Un numéro de catégorie de 1 à 4 n'est pas un numéro de district. |
+| الشارقة | embedded | letters | Sharjah | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| SHJ | embedded | letters | Sharjah | Émirats arabes unis | oui | Abréviation sur le modèle plus récent pour taxis, à côté de الشارقة. |
+| AJMAN | embedded | letters | Ajman | Émirats arabes unis | oui | Nom de l'émirat en caractères latins, souvent sous la forme UAE AJMAN. La lettre de série n'est pas un numéro de district. |
+| عجمان | embedded | letters | Ajman | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| الفجيرة | suffix | letters | Fujairah | Émirats arabes unis | oui | Nom de l'émirat en arabe, placé à droite sur les plaques décrites. Aucun nom FUJAIRAH en caractères latins n'est attesté sur ces plaques. |
+| UAE.RAK | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Identifiant en caractères latins sur les plaques de Ras al-Khaimah, à côté de رأس الخيمة. |
+| RAK | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Abréviation en caractères latins, également écrite UAE RAK ou R.A.K. |
+| رأس الخيمة | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| أم القيوين | embedded | letters | Umm Al Quwain | Émirats arabes unis | oui | Nom de l'émirat en arabe sur le modèle en vigueur depuis 2008. Des plaques plus anciennes portent aussi ام القيوين sans hamza. |
+| ام القيوين | embedded | letters | Umm Al Quwain | Émirats arabes unis | non | Graphie plus ancienne sans hamza sur les plaques antérieures au modèle de 2008. Historique dans la mesure où ces plaques ont été remplacées. |

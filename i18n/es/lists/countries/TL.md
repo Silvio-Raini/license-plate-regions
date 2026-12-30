@@ -14,7 +14,7 @@
 Desde 2002, serie nacional sin identificador regional: cinco dígitos para los turismos (p. ej., 24•180), con TL o, anteriormente, TLS debajo. Motocicletas: una letra de serie y cuatro dígitos. Gobierno G, diplomáticos CD, alquiler TR – sin carácter geográfico.
 
 ## Conjunto de datos
-- `OE`: único código regional actual, el del exclave de Oe-Cusse Ambeno (RAEOA). TATOLI informa de la expedición de placas auténticas el 19.10.2022; el código OE en sí aparece en la foto de esa expedición (OE·30·002 TL, motocicleta OE·0001) y en la Wikipedia en alemán.
+- `OE`: único código regional actual, el del exclave de Oe-Cusse Ambeno (RAEOA). TATOLI informa de la expedición de placas auténticas el 19 de octubre de 2022; el código OE en sí aparece en la foto de esa expedición (OE·30·002 TL, motocicleta OE·0001) y en la Wikipedia en alemán.
 - `DF`: código indonesio histórico, 1976–1999. La anexión no estaba reconocida por el derecho internacional.
 - `T` y `TP`: período colonial hasta 1975.
 
@@ -40,7 +40,7 @@ Desde 2002, serie nacional sin identificador regional: cinco dígitos para los t
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| OE | prefix | letters | Oe-Cusse Ambeno | Osttimor | sí | Expedición de placas auténticas en Oe-Cusse a partir del 19.10.2022. Código OE según una foto de placa y la Wikipedia en alemán; turismo OE·##·###, motocicleta OE·####, con TL debajo. |
-| DF | prefix | letters | Timor Timur | Indonesien | no | Histórico, 1976–1999: código provincial indonesio durante la ocupación. La anexión no fue reconocida internacionalmente; el territorio es hoy Timor-Leste. |
+| OE | prefix | letters | Oe-Cusse Ambeno | Timor Oriental | sí | Expedición de placas auténticas en Oe-Cusse a partir del 19 de octubre de 2022. Código OE según una foto de placa y la Wikipedia en alemán; turismo OE·##·###, motocicleta OE·####, con TL debajo. |
+| DF | prefix | letters | Timor Timur | Indonesia | no | Histórico, 1976–1999: código provincial indonesio durante la ocupación. La anexión no fue reconocida internacionalmente; el territorio es hoy Timor-Leste. |
 | T | prefix | letters | Timor | Portugal | no | Histórico, hasta 1975: placa colonial del Timor portugués, formato T-##-##. |
 | TP | prefix | letters | Timor Português | Portugal | no | Histórico, hasta 1975: identificador colonial alternativo usado en paralelo a T. |

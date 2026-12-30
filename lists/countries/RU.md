@@ -217,7 +217,7 @@
 | 85 | suffix | numbers | Zaporizka oblast | Ukraine | yes | Part of Ukraine under international law; wholly or partly occupied by Russia, annexation (2022) not recognized (UN General Assembly ES-11/4). Code is assigned by the Russian authorities; issued since 2022 |
 | 185 | suffix | numbers | Zaporizka oblast | Ukraine | yes | Part of Ukraine under international law; wholly or partly occupied by Russia, annexation (2022) not recognized (UN General Assembly ES-11/4). Code is assigned by the Russian authorities; issued since 2022 |
 | 188 | suffix | numbers | Kharkivska oblast | Ukraine | no | Part of Ukraine under international law; issued only in August 2022 in the Russian-occupied territory; issue ended with the loss of Kupiansk |
-| 94 | suffix | numbers | Baykonur i drugie territorii za predelami Rossii | Kasachstan | yes | For territories outside the Russian Federation, mainly Baikonur (leased by Russia; Kazakhstan under international law) |
+| 94 | suffix | numbers | Baykonur i drugie territorii za predelami Rossii | Kazakhstan | yes | For territories outside the Russian Federation, mainly Baikonur (leased by Russia; Kazakhstan under international law) |
 | 20 | suffix | numbers | Chechenskaya Respublika | Severo-Kavkazskiy federalnyy okrug | no | Historical, until 2000; annulled and replaced by 95 |
 | 80 | suffix | numbers | Aginskiy Buryatskiy avtonomnyy okrug | Dalnevostochnyy federalnyy okrug | no | Historical, until 2008; territory merged into Zabaykalskiy kray. Code now used for the occupied Donetsk territory |
 | 81 | suffix | numbers | Komi-Permyatskiy avtonomnyy okrug | Privolzhskiy federalnyy okrug | no | Historical, until 2005; territory merged into Permskiy kray. Code now used for the occupied Luhansk territory |

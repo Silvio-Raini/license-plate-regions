@@ -1,4 +1,4 @@
-# Sources SI (Slovenia), retrieved 30.12.2026
+# Sources SI (Slovenia), retrieved 30 December 2026
 
 ## Official sources
 - https://pisrs.si/pregledPredpisa?id=PRAV10486

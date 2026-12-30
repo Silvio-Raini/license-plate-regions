@@ -28,4 +28,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Cayman Islands | Vereinigtes Königreich | no | Older series CI 1234. Current private plates are numeric; CI is not a district code. |
+| CI | prefix | letters | Cayman Islands | United Kingdom | no | Older series CI 1234. Current private plates are numeric; CI is not a district code. |

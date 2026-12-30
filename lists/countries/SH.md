@@ -31,5 +31,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | yes | Prefix of the ordinary plates of Ascension, followed by digits. Saint Helena itself uses digits only, without an island letter. |
-| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | yes | Prefix since 1969, also spelled T.D.C. Up to three digits. One series for the whole island. |
+| A | prefix | letters | Ascension Island | St. Helena, Ascension and Tristan da Cunha | yes | Prefix of the ordinary plates of Ascension, followed by digits. Saint Helena itself uses digits only, without an island letter. |
+| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension and Tristan da Cunha | yes | Prefix since 1969, also spelled T.D.C. Up to three digits. One series for the whole island. |

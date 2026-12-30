@@ -29,5 +29,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| FØ | prefix | letters | Føroyar | Dänemark | no | Histórico: de 1949 hasta aproximadamente 1976; escrito «Fø» desde 1950. |
-| F | prefix | letters | Føroyar | Dänemark | no | Histórico: de aproximadamente 1976 a 1995. |
+| FØ | prefix | letters | Føroyar | Dinamarca | no | Histórico: de 1949 hasta aproximadamente 1976; escrito «Fø» desde 1950. |
+| F | prefix | letters | Føroyar | Dinamarca | no | Histórico: de aproximadamente 1976 a 1995. |

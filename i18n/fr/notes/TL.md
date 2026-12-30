@@ -4,7 +4,7 @@
 Depuis 2002, série nationale sans identifiant régional : cinq chiffres pour les voitures particulières (p. ex. 24•180), avec TL ou auparavant TLS en dessous. Motos : une lettre de série et quatre chiffres. Gouvernement G, diplomates CD, location TR – sans signification géographique.
 
 ## Jeu de données
-- `OE` : seul code régional actuel, celui de l'exclave d'Oe-Cusse Ambeno (RAEOA). TATOLI rapporte la délivrance de plaques authentiques le 19.10.2022 ; le code OE lui-même figure sur la photo de cette délivrance (OE·30·002 TL, moto OE·0001) et sur Wikipédia en allemand.
+- `OE` : seul code régional actuel, celui de l'exclave d'Oe-Cusse Ambeno (RAEOA). TATOLI rapporte la délivrance de plaques authentiques le 19 octobre 2022 ; le code OE lui-même figure sur la photo de cette délivrance (OE·30·002 TL, moto OE·0001) et sur Wikipédia en allemand.
 - `DF` : code indonésien historique, 1976–1999. L'annexion n'était pas reconnue en droit international.
 - `T` et `TP` : période coloniale jusqu'en 1975.
 

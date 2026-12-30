@@ -1,6 +1,6 @@
 # Eslovaquia (SK)
 
-**Actual:** Serie independiente del distrito (AA-001AA) desde el 1.1.2023. Las placas nuevas ya no tienen vínculo regional.
+**Actual:** Serie independiente del distrito (AA-001AA) desde el 1 de enero de 2023. Las placas nuevas ya no tienen vínculo regional.
 
 **Por eso todos los registros llevan `is_active: false`:** los códigos de distrito del Reglamento 9/2009 siguen siendo válidos en los vehículos existentes. Según el §41e, todavía pueden expedirse las existencias restantes de placas antiguas; no es posible documentar para qué distritos ocurre realmente.
 

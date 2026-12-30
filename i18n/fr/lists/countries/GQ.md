@@ -45,20 +45,20 @@ Djibloho, créée en 2017 à partir de Wele-Nzas, n'a pas de code de plaque dans
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AN | prefix | letters | Annobón | Äquatorialguinea | oui | Préfixe des plaques ordinaires depuis le système de 1985. |
-| BN | prefix | letters | Bioko Norte | Äquatorialguinea | oui | Depuis 1985. Auparavant, la province était identifiée par le suffixe N placé après le préfixe régional B. |
-| BS | prefix | letters | Bioko Sur | Äquatorialguinea | oui | Depuis 1985. Auparavant, suffixe S après le préfixe B. |
-| CS | prefix | letters | Centro Sur | Äquatorialguinea | oui | Préfixe depuis 1985. Dans le système de 1980, CS était un suffixe placé après RM. |
-| KN | prefix | letters | Kié-Ntem | Äquatorialguinea | oui | Préfixe depuis 1985. Dans le système de 1980, KN était un suffixe placé après RM. |
-| LT | prefix | letters | Litoral | Äquatorialguinea | oui | Depuis 1985. matriculasdelmundo écrit LC dans une légende ; le tableau des codes de la même page et les autres sources indiquent LT. |
-| WN | prefix | letters | Wele-Nzas | Äquatorialguinea | oui | Préfixe depuis 1985. Dans le système de 1980, WN était un suffixe placé après RM. |
-| B | prefix | letters | Bioko | Äquatorialguinea | non | Historique. Après 1978, B a remplacé le préfixe MNB. Dans le système de 1980, il était suivi d'un suffixe de province. |
-| RM | prefix | letters | Río Muni | Äquatorialguinea | non | Historique. Province espagnole à partir de 1961, puis préfixe régional jusqu'au passage aux préfixes de province. À partir de 1980, avec un suffixe de province. |
-| MNB | prefix | letters | Región de Macías Nguema Bioko | Äquatorialguinea | non | Historique à partir de 1969 pour l'ancienne province de Fernando Poo. Remplacé par B après 1978. |
-| MN | prefix | letters | Macías Nguema | Äquatorialguinea | non | Historique. rendszam.guru signale MN sur des plaques de camions de la série de 1969, probablement une forme abrégée de Macías Nguema. Cette source est la seule. |
-| FP | prefix | letters | Fernando Poo | Äquatorialguinea | non | Historique, province espagnole. Préfixe à partir de l'Orden du 20 juin 1961, auparavant TEG. Annobón faisait partie de cette province et n'avait pas de code propre. |
-| TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Äquatorialguinea | non | Historique, préfixe territorial à partir de 1929. Divisé en FP et RM en 1961. |
-| GE | prefix | letters | Guinea Ecuatorial | Äquatorialguinea | non | Historique. rendszam.guru : code territorial de 1926 jusqu'au milieu des années 1930, puis remplacé par TEG. L'actuel GE sur les plaques CEMAC n'est qu'un code pays non officiel. |
+| AN | prefix | letters | Annobón | Guinée équatoriale | oui | Préfixe des plaques ordinaires depuis le système de 1985. |
+| BN | prefix | letters | Bioko Norte | Guinée équatoriale | oui | Depuis 1985. Auparavant, la province était identifiée par le suffixe N placé après le préfixe régional B. |
+| BS | prefix | letters | Bioko Sur | Guinée équatoriale | oui | Depuis 1985. Auparavant, suffixe S après le préfixe B. |
+| CS | prefix | letters | Centro Sur | Guinée équatoriale | oui | Préfixe depuis 1985. Dans le système de 1980, CS était un suffixe placé après RM. |
+| KN | prefix | letters | Kié-Ntem | Guinée équatoriale | oui | Préfixe depuis 1985. Dans le système de 1980, KN était un suffixe placé après RM. |
+| LT | prefix | letters | Litoral | Guinée équatoriale | oui | Depuis 1985. matriculasdelmundo écrit LC dans une légende ; le tableau des codes de la même page et les autres sources indiquent LT. |
+| WN | prefix | letters | Wele-Nzas | Guinée équatoriale | oui | Préfixe depuis 1985. Dans le système de 1980, WN était un suffixe placé après RM. |
+| B | prefix | letters | Bioko | Guinée équatoriale | non | Historique. Après 1978, B a remplacé le préfixe MNB. Dans le système de 1980, il était suivi d'un suffixe de province. |
+| RM | prefix | letters | Río Muni | Guinée équatoriale | non | Historique. Province espagnole à partir de 1961, puis préfixe régional jusqu'au passage aux préfixes de province. À partir de 1980, avec un suffixe de province. |
+| MNB | prefix | letters | Región de Macías Nguema Bioko | Guinée équatoriale | non | Historique à partir de 1969 pour l'ancienne province de Fernando Poo. Remplacé par B après 1978. |
+| MN | prefix | letters | Macías Nguema | Guinée équatoriale | non | Historique. rendszam.guru signale MN sur des plaques de camions de la série de 1969, probablement une forme abrégée de Macías Nguema. Cette source est la seule. |
+| FP | prefix | letters | Fernando Poo | Guinée équatoriale | non | Historique, province espagnole. Préfixe à partir de l'Orden du 20 juin 1961, auparavant TEG. Annobón faisait partie de cette province et n'avait pas de code propre. |
+| TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Guinée équatoriale | non | Historique, préfixe territorial à partir de 1929. Divisé en FP et RM en 1961. |
+| GE | prefix | letters | Guinea Ecuatorial | Guinée équatoriale | non | Historique. rendszam.guru : code territorial de 1926 jusqu'au milieu des années 1930, puis remplacé par TEG. L'actuel GE sur les plaques CEMAC n'est qu'un code pays non officiel. |
 | N | suffix | letters | Bioko Norte | Bioko | non | Historique, dans le système de 1980 : suffixe après le préfixe B. |
 | S | suffix | letters | Bioko Sur | Bioko | non | Historique, dans le système de 1980 : suffixe après le préfixe B. |
 | CS | suffix | letters | Centro Sur | Río Muni | non | Historique, dans le système de 1980 : suffixe après le préfixe RM. Plus tard toujours utilisé, cette fois comme préfixe. |

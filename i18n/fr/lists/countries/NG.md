@@ -746,10 +746,10 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 | WSH | prefix | letters | Wushishi | Niger | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. Des listes compilées divergentes indiquent le code WSU pour Wushishi. |
 | BKY | suffix | letters | Bosso | Niger | non | Historique. Attesté pour Bosso (Maikunkele) en 2010. Les listes actuelles indiquent MAK. |
 | LGM | suffix | letters | Gbako | Niger | non | Historique. Attesté pour Gbako (Lemu) en 2010. Les listes actuelles indiquent LMU. |
-| BD | prefix | letters | Bendel | Nigeria | non | Historique. Code d'État de l'ancien Bendel, par exemple BD 6662 BB. |
-| BYA | prefix | letters | Jos | Nigeria | non | Historique. Attesté au début des années 1960 comme code de la ville de Jos. |
-| LA | prefix | letters | Lagos | Nigeria | non | Historique. Attesté dans les années 1950 comme immatriculation de Lagos ; plus tard code d'État de Lagos, par exemple LA 1570 D. |
-| ON | prefix | letters | Onitsha | Nigeria | non | Historique. Attesté dans les années 1940 comme immatriculation d'Onitsha. |
+| BD | prefix | letters | Bendel | Nigéria | non | Historique. Code d'État de l'ancien Bendel, par exemple BD 6662 BB. |
+| BYA | prefix | letters | Jos | Nigéria | non | Historique. Attesté au début des années 1960 comme code de la ville de Jos. |
+| LA | prefix | letters | Lagos | Nigéria | non | Historique. Attesté dans les années 1950 comme immatriculation de Lagos ; plus tard code d'État de Lagos, par exemple LA 1570 D. |
+| ON | prefix | letters | Onitsha | Nigéria | non | Historique. Attesté dans les années 1940 comme immatriculation d'Onitsha. |
 | AKM | prefix | letters | Abeokuta North | Ogun | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | AAB | prefix | letters | Abeokuta South | Ogun | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | TTD | prefix | letters | Ado-Odo/Ota | Ogun | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. Des listes compilées divergentes indiquent le code OTA pour Ado-Odo/Ota. |

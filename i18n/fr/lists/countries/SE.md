@@ -40,47 +40,47 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Stockholms stad | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. La ville fait partie du Stockholms län depuis 1968. |
-| AA | prefix | letters | Stockholms stad | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. La ville fait partie du Stockholms län depuis 1968. |
-| AB | prefix | letters | Stockholms stad | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. La ville fait partie du Stockholms län depuis 1968. |
-| B | prefix | letters | Stockholms län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. |
-| BA | prefix | letters | Stockholms län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| BB | prefix | letters | Stockholms län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| AC | prefix | letters | Västerbottens län | Schweden | non | Historique : lettre de län 1907–1973. |
-| BD | prefix | letters | Norrbottens län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
-| C | prefix | letters | Uppsala län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1972. |
-| CA | prefix | letters | Uppsala län | Schweden | non | Historique : lettre de län 1907–1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. Code attesté uniquement par Wikipédia (sv/en). |
-| D | prefix | letters | Södermanlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
-| E | prefix | letters | Östergötlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
-| EA | prefix | letters | Östergötlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| F | prefix | letters | Jönköpings län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
-| FA | prefix | letters | Jönköpings län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| G | prefix | letters | Kronobergs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
-| H | prefix | letters | Kalmar län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
-| I | prefix | letters | Gotlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
-| K | prefix | letters | Blekinge län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. |
-| L | prefix | letters | Kristianstads län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Fait partie du Skåne län depuis 1997. |
-| LA | prefix | letters | Kristianstads län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
-| M | prefix | letters | Malmöhus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Fait partie du Skåne län depuis 1997. |
-| MA | prefix | letters | Malmöhus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
-| MB | prefix | letters | Malmöhus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
-| N | prefix | letters | Hallands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. |
-| O | prefix | letters | Göteborgs och Bohus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
-| OA | prefix | letters | Göteborgs och Bohus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
-| OB | prefix | letters | Göteborgs och Bohus län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
-| P | prefix | letters | Älvsborgs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
-| PA | prefix | letters | Älvsborgs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
-| R | prefix | letters | Skaraborgs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
-| S | prefix | letters | Värmlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
-| SA | prefix | letters | Värmlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| T | prefix | letters | Örebro län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
-| TA | prefix | letters | Örebro län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. |
-| U | prefix | letters | Västmanlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
-| UA | prefix | letters | Västmanlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. |
-| W | prefix | letters | Kopparbergs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Le län s'appelle Dalarnas län depuis 1997. |
-| WA | prefix | letters | Kopparbergs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. Le län s'appelle Dalarnas län depuis 1997. |
-| X | prefix | letters | Gävleborgs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. |
-| XA | prefix | letters | Gävleborgs län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. Série suivante après épuisement de la lettre de base. |
-| Y | prefix | letters | Västernorrlands län | Schweden | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. |
-| Z | prefix | letters | Jämtlands län | Schweden | non | Historique : lettre de län 1907–1973. |
-| ZA | prefix | letters | Jämtlands län | Schweden | non | Historique : lettre de län 1907–1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. |
+| A | prefix | letters | Stockholms stad | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. La ville fait partie du Stockholms län depuis 1968. |
+| AA | prefix | letters | Stockholms stad | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. La ville fait partie du Stockholms län depuis 1968. |
+| AB | prefix | letters | Stockholms stad | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. La ville fait partie du Stockholms län depuis 1968. |
+| B | prefix | letters | Stockholms län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. |
+| BA | prefix | letters | Stockholms län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| BB | prefix | letters | Stockholms län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| AC | prefix | letters | Västerbottens län | Suède | non | Historique : lettre de län 1907–1973. |
+| BD | prefix | letters | Norrbottens län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
+| C | prefix | letters | Uppsala län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1972. |
+| CA | prefix | letters | Uppsala län | Suède | non | Historique : lettre de län 1907–1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. Code attesté uniquement par Wikipédia (sv/en). |
+| D | prefix | letters | Södermanlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
+| E | prefix | letters | Östergötlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
+| EA | prefix | letters | Östergötlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| F | prefix | letters | Jönköpings län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
+| FA | prefix | letters | Jönköpings län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| G | prefix | letters | Kronobergs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
+| H | prefix | letters | Kalmar län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. |
+| I | prefix | letters | Gotlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
+| K | prefix | letters | Blekinge län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. |
+| L | prefix | letters | Kristianstads län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Fait partie du Skåne län depuis 1997. |
+| LA | prefix | letters | Kristianstads län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
+| M | prefix | letters | Malmöhus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Fait partie du Skåne län depuis 1997. |
+| MA | prefix | letters | Malmöhus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
+| MB | prefix | letters | Malmöhus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Skåne län depuis 1997. |
+| N | prefix | letters | Hallands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. |
+| O | prefix | letters | Göteborgs och Bohus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
+| OA | prefix | letters | Göteborgs och Bohus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
+| OB | prefix | letters | Göteborgs och Bohus län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 3e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
+| P | prefix | letters | Älvsborgs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
+| PA | prefix | letters | Älvsborgs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Série suivante après épuisement de la lettre de base. Fait partie du Västra Götalands län depuis 1998. |
+| R | prefix | letters | Skaraborgs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 2e trimestre 1973. Fait partie du Västra Götalands län depuis 1998. |
+| S | prefix | letters | Värmlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
+| SA | prefix | letters | Värmlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| T | prefix | letters | Örebro län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
+| TA | prefix | letters | Örebro län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. |
+| U | prefix | letters | Västmanlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. |
+| UA | prefix | letters | Västmanlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. |
+| W | prefix | letters | Kopparbergs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Le län s'appelle Dalarnas län depuis 1997. |
+| WA | prefix | letters | Kopparbergs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 1e trimestre 1973. Série suivante après épuisement de la lettre de base. Le län s'appelle Dalarnas län depuis 1997. |
+| X | prefix | letters | Gävleborgs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. |
+| XA | prefix | letters | Gävleborgs län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. Série suivante après épuisement de la lettre de base. |
+| Y | prefix | letters | Västernorrlands län | Suède | non | Historique : lettre de län 1907–1973. Basculement du län : 4e trimestre 1972. |
+| Z | prefix | letters | Jämtlands län | Suède | non | Historique : lettre de län 1907–1973. |
+| ZA | prefix | letters | Jämtlands län | Suède | non | Historique : lettre de län 1907–1973. Série suivante après épuisement de la lettre de base. Ne figure pas dans le règlement 1951:648. |

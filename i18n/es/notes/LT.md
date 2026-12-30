@@ -3,7 +3,7 @@
 **Actual:** ABC 123 sin significado regional (desde 2004).
 
 **Histórico (todos con `is_active: false`):**
-- 1932–1940: una o dos letras al principio para la ciudad o el condado. La base es el texto legal de 1932 citado en klubasklasika.lt, incluida la modificación del 1.1.1940; se añaden variantes de Wikipedia en lituano (señaladas en `notes`).
+- 1932–1940: una o dos letras al principio para la ciudad o el condado. La base es el texto legal de 1932 citado en klubasklasika.lt, incluida la modificación del 1 de enero de 1940; se añaden variantes de Wikipedia en lituano (señaladas en `notes`).
 - De 1991 a finales de 2003: letra central (`embedded`) para el distrito.
 
 **Casos especiales:**

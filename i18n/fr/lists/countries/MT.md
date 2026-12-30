@@ -26,5 +26,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | suffix | letters | Malta | Malta | oui | Taxis uniquement : lettre de l'île à la fin (TAXI 001 M). |
-| G | suffix | letters | Għawdex | Malta | oui | Taxis de Gozo uniquement : lettre de l'île à la fin (TAXI 001 G). |
+| M | suffix | letters | Malte | Malte | oui | Taxis uniquement : lettre de l'île à la fin (TAXI 001 M). |
+| G | suffix | letters | Għawdex | Malte | oui | Taxis de Gozo uniquement : lettre de l'île à la fin (TAXI 001 G). |

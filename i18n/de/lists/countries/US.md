@@ -1,7 +1,7 @@
 # Vereinigte Staaten (US)
 
 - Kontinent: Nordamerika
-- Einträge: 42121 (1989 aktiv, 40132 nicht aktiv)
+- Einträge: 42.121 (1.989 aktiv, 40.132 nicht aktiv)
 - Daten: [`US.json`](../../data/countries/US.json)
 - Hinweise: [`US.md`](../../notes/US.md)
 - Quellen: [`US.md`](../../sources/US.md)

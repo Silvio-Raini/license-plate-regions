@@ -1,6 +1,6 @@
 # Isla Norfolk (NF)
 
-**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior figura `N·I` o `N.I`. Las fotos de `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23.12.2026) y plates.gaja.hu confirman `N.I` / `N·I` en la serie en uso desde 1960.
+**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior figura `N·I` o `N.I`. Las fotos de `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23 de diciembre de 2026) y plates.gaja.hu confirman `N.I` / `N·I` en la serie en uso desde 1960.
 
 **Conjunto de datos:** 2 registros. `NI` está activo; `N/I` es histórico.
 

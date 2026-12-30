@@ -1,6 +1,6 @@
 # Afrika
 
-- Einträge: 2941 (1537 aktiv, 1404 nicht aktiv)
+- Einträge: 2.941 (1.537 aktiv, 1.404 nicht aktiv)
 - Daten: [`africa.json`](../../data/continents/africa.json)
 
 ## Länderlisten

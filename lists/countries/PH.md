@@ -50,80 +50,80 @@ Since the 2018 series, the first letter on passenger cars indicates the region o
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ilocos Region | Philippinen | yes | Since 2018, motorcycles only; passenger cars in the Ilocos Region use I. |
-| A | prefix | letters | Ilocos Region und Cordillera Administrative Region | Philippinen | no | Historical, 1981–2014, as the first letter. |
-| B | prefix | letters | Cagayan Valley | Philippinen | yes | Since 1981. |
-| C | prefix | letters | Central Luzon | Philippinen | yes | 1981–2003 and again since 2016/2018. |
-| D | prefix | letters | Calabarzon | Philippinen | yes | Since 2016/2018; previously part of Southern Tagalog. |
-| D | prefix | letters | Calabarzon und Mimaropa | Philippinen | no | Historical, 1981–1999: undivided Southern Tagalog. |
-| E | prefix | letters | Bicol Region | Philippinen | yes | Since 1981. |
-| F | prefix | letters | Western Visayas | Philippinen | yes | Since 1981. Negros Occidental remains under F; the Negros Island Region, re-established in 2024, has no code of its own. |
-| G | prefix | letters | Central Visayas | Philippinen | yes | 1981–2004 and again since 2016/2018. Negros Oriental and Siquijor remain under G. |
-| H | prefix | letters | Eastern Visayas | Philippinen | yes | Since 1981. |
-| I | prefix | letters | Ilocos Region | Philippinen | yes | Since 2016/2018, mainly passenger cars. |
-| J | prefix | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | yes | Since 1981. Bangsamoro (BARMM) has no code of its own and uses J. |
-| K | prefix | letters | Northern Mindanao | Philippinen | yes | Since 1981. |
-| L | prefix | letters | Davao Region | Philippinen | yes | Since 2016/2018, Davao only; Caraga has Z. |
-| L | prefix | letters | Davao Region und Caraga | Philippinen | no | Historical 1981–2014. |
-| M | prefix | letters | Soccsksargen | Philippinen | yes | Since 1981. |
-| N | prefix | letters | Metro Manila | Philippinen | yes | National Capital Region. 1981–1985, 2009–2010 and since 2016/2018. |
-| O | prefix | letters | Calabarzon | Philippinen | yes | Since 2016/2018, mainly motorcycles, after the D series started to run short. |
-| P | prefix | letters | Metro Manila | Philippinen | yes | 1985–1991, 2010–2011 and since 2016/2018. |
-| Q | prefix | letters | Metro Manila | Philippinen | yes | Since 2016/2018. In the 1981 series, Q was not a regional letter. |
-| R | prefix | letters | Central Luzon | Philippinen | yes | Since 2003. |
-| T | prefix | letters | Metro Manila | Philippinen | yes | 1991–1995, 2011–2012 and since 2016/2018. |
-| U | prefix | letters | Metro Manila | Philippinen | yes | 1995–1997, 2012–2013 and since 2016/2018. |
-| V | prefix | letters | Mimaropa | Philippinen | yes | Since 2016/2018. |
-| V | prefix | letters | Calabarzon und Mimaropa | Philippinen | no | Historical 1999–2014. |
-| W | prefix | letters | Central Luzon | Philippinen | yes | Currently Central Luzon. AutoIndustriya (2023) lists W alongside C and R; English Wikipedia describes the new issue for motorcycles with a blue stripe. |
-| W | prefix | letters | Metro Manila | Philippinen | no | Historical, 1997–2001 and 2013–2014. |
-| X | prefix | letters | Metro Manila | Philippinen | yes | 2001–2005 and since 2016/2018. |
-| Y | prefix | letters | Cordillera Administrative Region | Philippinen | yes | Since 2016/2018. |
-| Y | prefix | letters | Central Visayas | Philippinen | no | Historical 2004–2014. |
-| Z | prefix | letters | Caraga | Philippinen | yes | Since 2016/2018. |
-| Z | prefix | letters | Metro Manila | Philippinen | no | Historical 2005–2009. |
-| A | embedded | letters | Ilocos Region | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| B | embedded | letters | Cagayan Valley | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| C | embedded | letters | Central Luzon | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| D | embedded | letters | Calabarzon | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| E | embedded | letters | Bicol Region | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| F | embedded | letters | Western Visayas | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| G | embedded | letters | Central Visayas | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| H | embedded | letters | Eastern Visayas | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| I | embedded | letters | Ilocos Region | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| K | embedded | letters | Northern Mindanao | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| L | embedded | letters | Davao Region | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| M | embedded | letters | Soccsksargen | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| N | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates, example SNA; first letter S. |
-| O | embedded | letters | Calabarzon | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| P | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| Q | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| R | embedded | letters | Central Luzon | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| T | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| U | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| V | embedded | letters | Mimaropa | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| W | embedded | letters | Central Luzon | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| X | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| Y | embedded | letters | Cordillera Administrative Region | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| Z | embedded | letters | Caraga | Philippinen | yes | Since 2024, second letter on government plates; first letter S. |
-| NCR | suffix | letters | Metro Manila | Philippinen | no | Historical, 2014 series: regional code below the number. Photos ZKY 932 and TGM 803. |
-| REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | no | Historical, 2014 series: inscription below the number. Photo ABV 1463. |
-| 01 | prefix | numbers | Ilocos Region | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 02 | prefix | numbers | Cagayan Valley | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 03 | prefix | numbers | Central Luzon | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 04 | prefix | numbers | Calabarzon und Mimaropa | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 05 | prefix | numbers | Bicol Region | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 06 | prefix | numbers | Western Visayas und Negros Occidental | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 07 | prefix | numbers | Central Visayas, Negros Oriental und Siquijor | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 08 | prefix | numbers | Eastern Visayas | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 09 | prefix | numbers | Zamboanga Peninsula | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 10 | prefix | numbers | Northern Mindanao | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 11 | prefix | numbers | Davao Region | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 12 | prefix | numbers | Soccsksargen | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 13 | prefix | numbers | Metro Manila | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 14 | prefix | numbers | Cordillera Administrative Region | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 15 | prefix | numbers | Caraga | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 17 | prefix | numbers | Bangsamoro | Philippinen | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
-| 18 | prefix | numbers | Metro Manila | Philippinen | yes | First two digits of the MV file number, alongside 13; for a time used as a temporary number for public utility vehicles. |
-| 1 | prefix | numbers | Manila | Philippinen | no | Historical, 1933–1960: territorial code. Manila dropped the 1 from 1942 onward. |
+| A | prefix | letters | Ilocos Region | Philippines | yes | Since 2018, motorcycles only; passenger cars in the Ilocos Region use I. |
+| A | prefix | letters | Ilocos Region and Cordillera Administrative Region | Philippines | no | Historical, 1981–2014, as the first letter. |
+| B | prefix | letters | Cagayan Valley | Philippines | yes | Since 1981. |
+| C | prefix | letters | Central Luzon | Philippines | yes | 1981–2003 and again since 2016/2018. |
+| D | prefix | letters | Calabarzon | Philippines | yes | Since 2016/2018; previously part of Southern Tagalog. |
+| D | prefix | letters | Calabarzon and Mimaropa | Philippines | no | Historical, 1981–1999: undivided Southern Tagalog. |
+| E | prefix | letters | Bicol Region | Philippines | yes | Since 1981. |
+| F | prefix | letters | Western Visayas | Philippines | yes | Since 1981. Negros Occidental remains under F; the Negros Island Region, re-established in 2024, has no code of its own. |
+| G | prefix | letters | Central Visayas | Philippines | yes | 1981–2004 and again since 2016/2018. Negros Oriental and Siquijor remain under G. |
+| H | prefix | letters | Eastern Visayas | Philippines | yes | Since 1981. |
+| I | prefix | letters | Ilocos Region | Philippines | yes | Since 2016/2018, mainly passenger cars. |
+| J | prefix | letters | Zamboanga Peninsula and Bangsamoro | Philippines | yes | Since 1981. Bangsamoro (BARMM) has no code of its own and uses J. |
+| K | prefix | letters | Northern Mindanao | Philippines | yes | Since 1981. |
+| L | prefix | letters | Davao Region | Philippines | yes | Since 2016/2018, Davao only; Caraga has Z. |
+| L | prefix | letters | Davao Region and Caraga | Philippines | no | Historical 1981–2014. |
+| M | prefix | letters | Soccsksargen | Philippines | yes | Since 1981. |
+| N | prefix | letters | Metro Manila | Philippines | yes | National Capital Region. 1981–1985, 2009–2010 and since 2016/2018. |
+| O | prefix | letters | Calabarzon | Philippines | yes | Since 2016/2018, mainly motorcycles, after the D series started to run short. |
+| P | prefix | letters | Metro Manila | Philippines | yes | 1985–1991, 2010–2011 and since 2016/2018. |
+| Q | prefix | letters | Metro Manila | Philippines | yes | Since 2016/2018. In the 1981 series, Q was not a regional letter. |
+| R | prefix | letters | Central Luzon | Philippines | yes | Since 2003. |
+| T | prefix | letters | Metro Manila | Philippines | yes | 1991–1995, 2011–2012 and since 2016/2018. |
+| U | prefix | letters | Metro Manila | Philippines | yes | 1995–1997, 2012–2013 and since 2016/2018. |
+| V | prefix | letters | Mimaropa | Philippines | yes | Since 2016/2018. |
+| V | prefix | letters | Calabarzon and Mimaropa | Philippines | no | Historical 1999–2014. |
+| W | prefix | letters | Central Luzon | Philippines | yes | Currently Central Luzon. AutoIndustriya (2023) lists W alongside C and R; English Wikipedia describes the new issue for motorcycles with a blue stripe. |
+| W | prefix | letters | Metro Manila | Philippines | no | Historical, 1997–2001 and 2013–2014. |
+| X | prefix | letters | Metro Manila | Philippines | yes | 2001–2005 and since 2016/2018. |
+| Y | prefix | letters | Cordillera Administrative Region | Philippines | yes | Since 2016/2018. |
+| Y | prefix | letters | Central Visayas | Philippines | no | Historical 2004–2014. |
+| Z | prefix | letters | Caraga | Philippines | yes | Since 2016/2018. |
+| Z | prefix | letters | Metro Manila | Philippines | no | Historical 2005–2009. |
+| A | embedded | letters | Ilocos Region | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| B | embedded | letters | Cagayan Valley | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| C | embedded | letters | Central Luzon | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| D | embedded | letters | Calabarzon | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| E | embedded | letters | Bicol Region | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| F | embedded | letters | Western Visayas | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| G | embedded | letters | Central Visayas | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| H | embedded | letters | Eastern Visayas | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| I | embedded | letters | Ilocos Region | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| J | embedded | letters | Zamboanga Peninsula and Bangsamoro | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| K | embedded | letters | Northern Mindanao | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| L | embedded | letters | Davao Region | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| M | embedded | letters | Soccsksargen | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| N | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates, example SNA; first letter S. |
+| O | embedded | letters | Calabarzon | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| P | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| Q | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| R | embedded | letters | Central Luzon | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| T | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| U | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| V | embedded | letters | Mimaropa | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| W | embedded | letters | Central Luzon | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| X | embedded | letters | Metro Manila | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| Y | embedded | letters | Cordillera Administrative Region | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| Z | embedded | letters | Caraga | Philippines | yes | Since 2024, second letter on government plates; first letter S. |
+| NCR | suffix | letters | Metro Manila | Philippines | no | Historical, 2014 series: regional code below the number. Photos ZKY 932 and TGM 803. |
+| REGION 12 | suffix | alphanumeric | Soccsksargen | Philippines | no | Historical, 2014 series: inscription below the number. Photo ABV 1463. |
+| 01 | prefix | numbers | Ilocos Region | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 02 | prefix | numbers | Cagayan Valley | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 03 | prefix | numbers | Central Luzon | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 04 | prefix | numbers | Calabarzon and Mimaropa | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 05 | prefix | numbers | Bicol Region | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 06 | prefix | numbers | Western Visayas and Negros Occidental | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 07 | prefix | numbers | Central Visayas, Negros Oriental and Siquijor | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 08 | prefix | numbers | Eastern Visayas | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 09 | prefix | numbers | Zamboanga Peninsula | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 10 | prefix | numbers | Northern Mindanao | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 11 | prefix | numbers | Davao Region | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 12 | prefix | numbers | Soccsksargen | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 13 | prefix | numbers | Metro Manila | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 14 | prefix | numbers | Cordillera Administrative Region | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 15 | prefix | numbers | Caraga | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 17 | prefix | numbers | Bangsamoro | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
+| 18 | prefix | numbers | Metro Manila | Philippines | yes | First two digits of the MV file number, alongside 13; for a time used as a temporary number for public utility vehicles. |
+| 1 | prefix | numbers | Manila | Philippines | no | Historical, 1933–1960: territorial code. Manila dropped the 1 from 1942 onward. |

@@ -13,5 +13,5 @@
 ## Lacunes
 - Les tableaux historiques proviennent de en.wikipedia. Seul l'entre-deux-guerres a été recoupé avec ru.wikipedia. Divergences dans cette source : Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - Les codes de 1913 (écrits avec un espace dans la source, p. ex. « P t ») sont ici écrits sans espace.
-- Les codes de villes de 1908–1913 autres que Bc manquent, de même que les éphémères plaques de Transnistrie de 1941–1944 (`Tr-Nummer-Ortskürzel`, seul Ods est attesté).
+- Les codes de villes de 1908–1913 autres que Bc manquent, de même que les éphémères plaques de Transnistrie de 1941–1944 (`Tr-numéro-code de localité`, seul Ods est attesté).
 - Les plaques municipales jaunes (sans format uniforme) ne sont pas enregistrées.

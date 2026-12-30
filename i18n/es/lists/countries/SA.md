@@ -53,5 +53,5 @@ La Wikipedia en árabe dice que, a partir de 1955, las placas llevaban el nombre
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| جدة | prefix | letters | Jeddah | Saudi-Arabien | no | Histórico: nombre de la ciudad a la izquierda en una placa de fundición; a la derecha, la indicación de clase خاص y el número ٩٠٥. La Wikipedia en árabe menciona, a partir de 1955, el nombre de la ciudad expedidora; a partir de 1972 ya solo figura السعودية. |
-| الظهران | prefix | letters | Dhahran | Saudi-Arabien | no | Histórico: nombre de la ciudad الظهران arriba a la izquierda y, debajo, خصوصي. Documentado por una placa de los años 1960 y un par de placas amarillas con los números ١١٨٥. Los coleccionistas fechan este tipo de placas de fundición en 1955–1962. |
+| جدة | prefix | letters | Jeddah | Arabia Saudí | no | Histórico: nombre de la ciudad a la izquierda en una placa de fundición; a la derecha, la indicación de clase خاص y el número ٩٠٥. La Wikipedia en árabe menciona, a partir de 1955, el nombre de la ciudad expedidora; a partir de 1972 ya solo figura السعودية. |
+| الظهران | prefix | letters | Dhahran | Arabia Saudí | no | Histórico: nombre de la ciudad الظهران arriba a la izquierda y, debajo, خصوصي. Documentado por una placa de los años 1960 y un par de placas amarillas con los números ١١٨٥. Los coleccionistas fechan este tipo de placas de fundición en 1955–1962. |

@@ -1,13 +1,13 @@
 # Cambodia (KH)
 
 ## Current system
-Since 1.4.2004, plates have carried the province name twice: in Khmer on the top line and in English in capital letters on the bottom line. Between them are the vehicle class (first digit), one or two Latin series letters and four digits. There are 25 provinces, including Phnom Penh; Tboung Khmum was split off from Kampong Cham in 2013.
+Since 1 April 2004, plates have carried the province name twice: in Khmer on the top line and in English in capital letters on the bottom line. Between them are the vehicle class (first digit), one or two Latin series letters and four digits. There are 25 provinces, including Phnom Penh; Tboung Khmum was split off from Kampong Cham in 2013.
 
 ## Dataset
 - 25 Khmer names, `position: prefix` (top line; the permitted values include no separate value for “top”).
 - 25 English names, `position: suffix` (bottom line).
 - 1 historical abbreviation: ភព for Phnom Penh, 1994–2004 plates.
-- `parent_region` is “Kambodscha”.
+- `parent_region` is “Cambodia”.
 
 ## Spellings on the plate
 - Banteay Meanchey: ប.មានជ័យ (shortened).

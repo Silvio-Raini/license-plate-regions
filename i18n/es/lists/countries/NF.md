@@ -10,7 +10,7 @@
 
 # Isla Norfolk (NF)
 
-**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior figura `N·I` o `N.I`. Las fotos de `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23.12.2026) y plates.gaja.hu confirman `N.I` / `N·I` en la serie en uso desde 1960.
+**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior figura `N·I` o `N.I`. Las fotos de `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23 de diciembre de 2026) y plates.gaja.hu confirman `N.I` / `N·I` en la serie en uso desde 1960.
 
 **Conjunto de datos:** 2 registros. `NI` está activo; `N/I` es histórico.
 
@@ -31,7 +31,7 @@
 
 ## Fuentes
 
-# Fuentes NF (consultadas el 30.12.2026)
+# Fuentes NF (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html
@@ -45,5 +45,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | sí | Actualmente figura como inscripción N·I o N.I en la parte superior de las placas amarillas; el número de serie en sí es puramente numérico. Históricamente, desde la Segunda Guerra Mundial hasta marzo de 1960, también se usó como prefijo delante del número, escrito NI o con las letras superpuestas. position prefix, porque el esquema no contempla una banda superior. |
-| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Histórico, hasta marzo de 1960, formato N/I delante del número. Documentado solo en dna.nl. |
+| NI | prefix | letters | Norfolk Island | Isla Norfolk | sí | Actualmente figura como inscripción N·I o N.I en la parte superior de las placas amarillas; el número de serie en sí es puramente numérico. Históricamente, desde la Segunda Guerra Mundial hasta marzo de 1960, también se usó como prefijo delante del número, escrito NI o con las letras superpuestas. position prefix, porque el esquema no contempla una banda superior. |
+| N/I | prefix | letters | Norfolk Island | Isla Norfolk | no | Histórico, hasta marzo de 1960, formato N/I delante del número. Documentado solo en dna.nl. |

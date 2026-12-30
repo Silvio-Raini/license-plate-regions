@@ -99,9 +99,9 @@
 | NA | blue_band_right | letters | Napoli | Campania | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | NO | blue_band_right | letters | Novara | Piemonte | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | NU | blue_band_right | letters | Nuoro | Sardegna | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
-| OG | blue_band_right | letters | Ogliastra | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28.10.2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
+| OG | blue_band_right | letters | Ogliastra | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28 de octubre de 2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
 | OR | blue_band_right | letters | Oristano | Sardegna | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
-| OT | blue_band_right | letters | Gallura Nord-Est Sardegna | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28.10.2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
+| OT | blue_band_right | letters | Gallura Nord-Est Sardegna | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28 de octubre de 2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
 | PA | blue_band_right | letters | Palermo | Sicilia | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | PC | blue_band_right | letters | Piacenza | Emilia-Romagna | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | PD | blue_band_right | letters | Padova | Veneto | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
@@ -129,7 +129,7 @@
 | SP | blue_band_right | letters | La Spezia | Liguria | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | SR | blue_band_right | letters | Siracusa | Sicilia | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | SS | blue_band_right | letters | Sassari | Sardegna | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
-| SU | blue_band_right | letters | Sulcis Iglesiente | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28.10.2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. En 2017–2025, código de la provincia de Sud Sardegna. |
+| SU | blue_band_right | letters | Sulcis Iglesiente | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28 de octubre de 2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. En 2017–2025, código de la provincia de Sud Sardegna. |
 | SV | blue_band_right | letters | Savona | Liguria | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | TA | blue_band_right | letters | Taranto | Puglia | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | TE | blue_band_right | letters | Teramo | Abruzzo | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
@@ -146,17 +146,17 @@
 | VE | blue_band_right | letters | Venezia | Veneto | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | VI | blue_band_right | letters | Vicenza | Veneto | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | VR | blue_band_right | letters | Verona | Veneto | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
-| VS | blue_band_right | letters | Medio Campidano | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28.10.2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
+| VS | blue_band_right | letters | Medio Campidano | Sardegna | sí | Según el DPR 4.8.2026 n. 183, en vigor desde el 28 de octubre de 2026. Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. Ya se usó en 2008–2016. |
 | VT | blue_band_right | letters | Viterbo | Lazio | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | VV | blue_band_right | letters | Vibo Valentia | Calabria | sí | Desde 1999, pegatina provincial opcional en la banda azul de la derecha; en 1927–1994 formaba parte de la placa. |
 | GI | suffix | letters | Girgenti | Sicilia | no | Histórico, 1927: hoy Agrigento (AG). |
 | CG | suffix | letters | Castrogiovanni | Sicilia | no | Histórico, 1927: hoy Enna (EN). |
 | CU | suffix | letters | Cuneo | Piemonte | no | Histórico, 1927–1928; sustituido por CN. |
 | PU | suffix | letters | Perugia | Umbria | no | Histórico, 1927–1932; sustituido por PG (PU corresponde hoy a Pesaro e Urbino). |
-| FU | suffix | letters | Fiume | Italien | no | Histórico 1927–1930. |
-| FM | prefix | letters | Fiume | Italien | no | Histórico, 1930–1944 (FM corresponde hoy a Fermo). |
-| PL | prefix | letters | Pola | Italien | no | Histórico hasta 1947. |
-| ZA | prefix | letters | Zara | Italien | no | Histórico hasta 1943. |
+| FU | suffix | letters | Fiume | Italia | no | Histórico 1927–1930. |
+| FM | prefix | letters | Fiume | Italia | no | Histórico, 1930–1944 (FM corresponde hoy a Fermo). |
+| PL | prefix | letters | Pola | Italia | no | Histórico hasta 1947. |
+| ZA | prefix | letters | Zara | Italia | no | Histórico hasta 1943. |
 | AU | prefix | letters | Apuania | Toscana | no | Histórico, 1939–1949; hoy Massa-Carrara (MS). |
 | PS | prefix | letters | Pesaro e Urbino | Marche | no | En proceso de retirada: asignado hasta 1999, sustituido por PU. |
 | FO | prefix | letters | Forlì | Emilia-Romagna | no | En proceso de retirada: asignado hasta 1999, sustituido por FC. |
@@ -268,114 +268,114 @@
 | X3 | prefix | alphanumeric | Sassari | Sardegna | sí | Solo en placas temporales de traslado (targa provvisoria): código de la oficina de matriculación. Según it.wiki, también para Gallura. |
 | X4 | prefix | alphanumeric | Oristano | Sardegna | sí | Solo en placas temporales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | Z | prefix | letters | Trieste | Friuli-Venezia Giulia | no | Histórico, hasta 1994: placa temporal de traslado de Trieste (Z sin dígito), código sustituido por E4. |
-| 1 | prefix | numbers | Alessandria | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 2 | prefix | numbers | Ancona | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 3 | prefix | numbers | Aquila | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 4 | prefix | numbers | Arezzo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 5 | prefix | numbers | Ascoli Piceno | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 6 | prefix | numbers | Avellino | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 7 | prefix | numbers | Bari | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 8 | prefix | numbers | Belluno | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 9 | prefix | numbers | Benevento | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 10 | prefix | numbers | Bergamo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 11 | prefix | numbers | Bologna | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 12 | prefix | numbers | Brescia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 13 | prefix | numbers | Cagliari | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 14 | prefix | numbers | Caltanissetta | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 15 | prefix | numbers | Campobasso | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 16 | prefix | numbers | Caserta | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 17 | prefix | numbers | Catania | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 18 | prefix | numbers | Catanzaro | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 19 | prefix | numbers | Chieti | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 20 | prefix | numbers | Como | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 21 | prefix | numbers | Cosenza | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 22 | prefix | numbers | Cremona | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 23 | prefix | numbers | Cuneo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 24 | prefix | numbers | Ferrara | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 25 | prefix | numbers | Firenze | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 26 | prefix | numbers | Foggia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 27 | prefix | numbers | Forlì | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 28 | prefix | numbers | Genova | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 29 | prefix | numbers | Girgenti | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 30 | prefix | numbers | Grosseto | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 31 | prefix | numbers | Lecce | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 32 | prefix | numbers | Livorno | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 33 | prefix | numbers | Lucca | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 34 | prefix | numbers | Macerata | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 35 | prefix | numbers | Mantova | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 36 | prefix | numbers | Massa | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 37 | prefix | numbers | Messina | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 38 | prefix | numbers | Milano | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 39 | prefix | numbers | Modena | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 40 | prefix | numbers | Napoli | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 41 | prefix | numbers | Novara | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 42 | prefix | numbers | Padova | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 43 | prefix | numbers | Palermo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 44 | prefix | numbers | Parma | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 45 | prefix | numbers | Pavia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 46 | prefix | numbers | Perugia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 47 | prefix | numbers | Pesaro | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 48 | prefix | numbers | Piacenza | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 49 | prefix | numbers | Pisa | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 50 | prefix | numbers | Porto Maurizio | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 51 | prefix | numbers | Potenza | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 52 | prefix | numbers | Ravenna | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 53 | prefix | numbers | Reggio Calabria | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 54 | prefix | numbers | Reggio Emilia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 55 | prefix | numbers | Roma | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 56 | prefix | numbers | Rovigo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 57 | prefix | numbers | Salerno | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 58 | prefix | numbers | Sassari | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 59 | prefix | numbers | Siena | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 60 | prefix | numbers | Siracusa | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 61 | prefix | numbers | Sondrio | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 62 | prefix | numbers | Teramo | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 63 | prefix | numbers | Torino | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 64 | prefix | numbers | Trapani | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 65 | prefix | numbers | Treviso | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 66 | prefix | numbers | Udine | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 67 | prefix | numbers | Venezia | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 68 | prefix | numbers | Verona | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 69 | prefix | numbers | Vicenza | Italien | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
-| 70 | prefix | numbers | Pola | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 71 | prefix | numbers | La Spezia | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 72 | prefix | numbers | Ionio | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 73 | prefix | numbers | Trento | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 74 | prefix | numbers | Trieste | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 75 | prefix | numbers | Zara | Italien | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
-| 76 | prefix | numbers | Carnaro | Italien | no | Histórico 1924–1927: número de provincia en rojo delante del número de serie. |
-| IA | suffix | letters | Circolo Ferroviario di Ispezione di Ancona | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IB | suffix | letters | Circolo Ferroviario di Ispezione di Bari | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IC | suffix | letters | Circolo Ferroviario di Ispezione di Bologna | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| ID | suffix | letters | Circolo Ferroviario di Ispezione di Bolzano | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IE | suffix | letters | Circolo Ferroviario di Ispezione di Brescia | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IF | suffix | letters | Circolo Ferroviario di Ispezione di Cagliari | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IG | suffix | letters | Circolo Ferroviario di Ispezione di Catanzaro | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IH | suffix | letters | Circolo Ferroviario di Ispezione di Firenze | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| II | suffix | letters | Circolo Ferroviario di Ispezione di Genova | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IL | suffix | letters | Circolo Ferroviario di Ispezione di Milano | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IN | suffix | letters | Circolo Ferroviario di Ispezione di Napoli | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IO | suffix | letters | Circolo Ferroviario di Ispezione di Palermo | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IP | suffix | letters | Circolo Ferroviario di Ispezione di Roma | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IQ | suffix | letters | Circolo Ferroviario di Ispezione di Torino | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IR | suffix | letters | Circolo Ferroviario di Ispezione di Trieste | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| IS | suffix | letters | Circolo Ferroviario di Ispezione di Verona | Italien | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
-| A | suffix | letters | Circolo di Ancona | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Ba | suffix | letters | Circolo di Bari | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Bo | suffix | letters | Circolo di Bologna | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Bz | suffix | letters | Circolo di Bolzano | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Bs | suffix | letters | Circolo di Brescia | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Ca | suffix | letters | Circolo di Cagliari | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Cz | suffix | letters | Circolo di Catanzaro | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| F | suffix | letters | Circolo di Firenze | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| G | suffix | letters | Circolo di Genova | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| M | suffix | letters | Circolo di Milano | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| N | suffix | letters | Circolo di Napoli | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| P | suffix | letters | Circolo di Palermo | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| R | suffix | letters | Circolo di Roma | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| To | suffix | letters | Circolo di Torino | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Ts | suffix | letters | Circolo di Trieste | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Vr | suffix | letters | Circolo di Verona | Italien | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Pd | suffix | letters | Circolo di Padova | Italien | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Pe | suffix | letters | Circolo di Pescara | Italien | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
-| Ud | suffix | letters | Circolo di Udine | Italien | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| 1 | prefix | numbers | Alessandria | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 2 | prefix | numbers | Ancona | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 3 | prefix | numbers | Aquila | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 4 | prefix | numbers | Arezzo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 5 | prefix | numbers | Ascoli Piceno | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 6 | prefix | numbers | Avellino | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 7 | prefix | numbers | Bari | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 8 | prefix | numbers | Belluno | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 9 | prefix | numbers | Benevento | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 10 | prefix | numbers | Bergamo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 11 | prefix | numbers | Bologna | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 12 | prefix | numbers | Brescia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 13 | prefix | numbers | Cagliari | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 14 | prefix | numbers | Caltanissetta | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 15 | prefix | numbers | Campobasso | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 16 | prefix | numbers | Caserta | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 17 | prefix | numbers | Catania | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 18 | prefix | numbers | Catanzaro | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 19 | prefix | numbers | Chieti | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 20 | prefix | numbers | Como | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 21 | prefix | numbers | Cosenza | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 22 | prefix | numbers | Cremona | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 23 | prefix | numbers | Cuneo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 24 | prefix | numbers | Ferrara | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 25 | prefix | numbers | Firenze | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 26 | prefix | numbers | Foggia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 27 | prefix | numbers | Forlì | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 28 | prefix | numbers | Genova | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 29 | prefix | numbers | Girgenti | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 30 | prefix | numbers | Grosseto | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 31 | prefix | numbers | Lecce | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 32 | prefix | numbers | Livorno | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 33 | prefix | numbers | Lucca | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 34 | prefix | numbers | Macerata | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 35 | prefix | numbers | Mantova | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 36 | prefix | numbers | Massa | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 37 | prefix | numbers | Messina | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 38 | prefix | numbers | Milano | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 39 | prefix | numbers | Modena | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 40 | prefix | numbers | Napoli | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 41 | prefix | numbers | Novara | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 42 | prefix | numbers | Padova | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 43 | prefix | numbers | Palermo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 44 | prefix | numbers | Parma | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 45 | prefix | numbers | Pavia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 46 | prefix | numbers | Perugia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 47 | prefix | numbers | Pesaro | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 48 | prefix | numbers | Piacenza | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 49 | prefix | numbers | Pisa | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 50 | prefix | numbers | Porto Maurizio | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 51 | prefix | numbers | Potenza | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 52 | prefix | numbers | Ravenna | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 53 | prefix | numbers | Reggio Calabria | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 54 | prefix | numbers | Reggio Emilia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 55 | prefix | numbers | Roma | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 56 | prefix | numbers | Rovigo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 57 | prefix | numbers | Salerno | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 58 | prefix | numbers | Sassari | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 59 | prefix | numbers | Siena | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 60 | prefix | numbers | Siracusa | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 61 | prefix | numbers | Sondrio | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 62 | prefix | numbers | Teramo | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 63 | prefix | numbers | Torino | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 64 | prefix | numbers | Trapani | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 65 | prefix | numbers | Treviso | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 66 | prefix | numbers | Udine | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 67 | prefix | numbers | Venezia | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 68 | prefix | numbers | Verona | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 69 | prefix | numbers | Vicenza | Italia | no | Histórico 1905–1927: número de provincia en rojo delante del número de serie. |
+| 70 | prefix | numbers | Pola | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 71 | prefix | numbers | La Spezia | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 72 | prefix | numbers | Ionio | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 73 | prefix | numbers | Trento | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 74 | prefix | numbers | Trieste | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 75 | prefix | numbers | Zara | Italia | no | Histórico 1923–1927: número de provincia en rojo delante del número de serie. |
+| 76 | prefix | numbers | Carnaro | Italia | no | Histórico 1924–1927: número de provincia en rojo delante del número de serie. |
+| IA | suffix | letters | Circolo Ferroviario di Ispezione di Ancona | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IB | suffix | letters | Circolo Ferroviario di Ispezione di Bari | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IC | suffix | letters | Circolo Ferroviario di Ispezione di Bologna | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| ID | suffix | letters | Circolo Ferroviario di Ispezione di Bolzano | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IE | suffix | letters | Circolo Ferroviario di Ispezione di Brescia | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IF | suffix | letters | Circolo Ferroviario di Ispezione di Cagliari | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IG | suffix | letters | Circolo Ferroviario di Ispezione di Catanzaro | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IH | suffix | letters | Circolo Ferroviario di Ispezione di Firenze | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| II | suffix | letters | Circolo Ferroviario di Ispezione di Genova | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IL | suffix | letters | Circolo Ferroviario di Ispezione di Milano | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IN | suffix | letters | Circolo Ferroviario di Ispezione di Napoli | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IO | suffix | letters | Circolo Ferroviario di Ispezione di Palermo | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IP | suffix | letters | Circolo Ferroviario di Ispezione di Roma | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IQ | suffix | letters | Circolo Ferroviario di Ispezione di Torino | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IR | suffix | letters | Circolo Ferroviario di Ispezione di Trieste | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| IS | suffix | letters | Circolo Ferroviario di Ispezione di Verona | Italia | no | Histórico, 1927–1933: placas provisionales de prueba/traslado, código detrás del número. |
+| A | suffix | letters | Circolo di Ancona | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Ba | suffix | letters | Circolo di Bari | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Bo | suffix | letters | Circolo di Bologna | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Bz | suffix | letters | Circolo di Bolzano | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Bs | suffix | letters | Circolo di Brescia | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Ca | suffix | letters | Circolo di Cagliari | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Cz | suffix | letters | Circolo di Catanzaro | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| F | suffix | letters | Circolo di Firenze | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| G | suffix | letters | Circolo di Genova | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| M | suffix | letters | Circolo di Milano | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| N | suffix | letters | Circolo di Napoli | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| P | suffix | letters | Circolo di Palermo | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| R | suffix | letters | Circolo di Roma | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| To | suffix | letters | Circolo di Torino | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Ts | suffix | letters | Circolo di Trieste | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Vr | suffix | letters | Circolo di Verona | Italia | no | Histórico, 1933–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Pd | suffix | letters | Circolo di Padova | Italia | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Pe | suffix | letters | Circolo di Pescara | Italia | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |
+| Ud | suffix | letters | Circolo di Udine | Italia | no | Histórico, 1946–1959: placas provisionales. Se supone que la posición es la misma que en 1927 (la fuente solo indica los nuevos códigos). |

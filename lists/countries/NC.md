@@ -32,4 +32,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NC | suffix | letters | Nouvelle-Calédonie | Frankreich | yes | Since 1 April 1953: one to six digits followed by NC. Identifies the territory as a whole. Code de la route, Article R. 112. |
+| NC | suffix | letters | Nouvelle-Calédonie | France | yes | Since 1 April 1953: one to six digits followed by NC. Identifies the territory as a whole. Code de la route, Article R. 112. |

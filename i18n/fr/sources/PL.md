@@ -1,4 +1,4 @@
-# Sources PL (consultées le 30.12.2026)
+# Sources PL (consultées le 30 décembre 2026)
 
 - Règlement Dz.U. 2024 poz. 1709, annexe 13 (officiel) : https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Modification 2025 poz. 939 : https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf

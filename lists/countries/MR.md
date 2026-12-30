@@ -32,16 +32,16 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00 | suffix | numbers | Nouakchott | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree's list and the license plate sources checked contain no separate codes for the present three regions of Nouakchott. |
-| 01 | suffix | numbers | Hodh Ech Chargui | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree spells it Hodh El Chargi; German Wikipedia, Hodh Ech Chargui. |
-| 02 | suffix | numbers | Hodh El Gharbi | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 03 | suffix | numbers | Assaba | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 04 | suffix | numbers | Gorgol | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 05 | suffix | numbers | Brakna | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 06 | suffix | numbers | Trarza | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 07 | suffix | numbers | Adrar | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 08 | suffix | numbers | Dakhlet Nouadhibou | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree spells it Dakhlet-Nouadhibou. |
-| 09 | suffix | numbers | Tagant | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 10 | suffix | numbers | Guidimaka | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree and German Wikipedia spell it Guidimaka. |
-| 11 | suffix | numbers | Tiris Zemmour | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| 12 | suffix | numbers | Inchiri | Mauretanien | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 00 | suffix | numbers | Nouakchott | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree's list and the license plate sources checked contain no separate codes for the present three regions of Nouakchott. |
+| 01 | suffix | numbers | Hodh Ech Chargui | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree spells it Hodh El Chargi; German Wikipedia, Hodh Ech Chargui. |
+| 02 | suffix | numbers | Hodh El Gharbi | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 03 | suffix | numbers | Assaba | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 04 | suffix | numbers | Gorgol | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 05 | suffix | numbers | Brakna | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 06 | suffix | numbers | Trarza | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 07 | suffix | numbers | Adrar | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 08 | suffix | numbers | Dakhlet Nouadhibou | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree spells it Dakhlet-Nouadhibou. |
+| 09 | suffix | numbers | Tagant | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 10 | suffix | numbers | Guidimaka | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree and German Wikipedia spell it Guidimaka. |
+| 11 | suffix | numbers | Tiris Zemmour | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
+| 12 | suffix | numbers | Inchiri | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |

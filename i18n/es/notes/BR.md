@@ -1,15 +1,15 @@
 # Brasil (BR)
 
-**Actual:** Placa Mercosur `ABC1D23` desde septiembre de 2018 (primero en Rio de Janeiro y en todo el país a más tardar en 2020). Las placas grises RENAVAM `ABC·1234` (de 1990 a 2020 aproximadamente) siguen siendo válidas. Las tres primeras letras indican la Unidade federativa de la primera matriculación; la combinación permanece con el vehículo. La placa Mercosur actual lleva `BRASIL`, el emblema del Mercosur, la bandera de Brasil y `BR`, pero ninguna sigla de UF ni nombre de municipio. Las primeras placas Mercosur (sept.–nov. de 2018) todavía llevaban la bandera del estado y el escudo municipal; la Resolução 748/2018 los suprimió.
+**Actual:** Placa Mercosur `ABC1D23` desde septiembre de 2018 (primero en Rio de Janeiro y en todo el país a más tardar en 2020). Las placas grises RENAVAM `ABC·1234` (de 1990 a 2020 aproximadamente) siguen siendo válidas. Las tres primeras letras indican la Unidade federativa de la primera matriculación; la combinación permanece con el vehículo. La placa Mercosur actual lleva `BRASIL`, el emblema del Mercosur, la bandera de Brasil y `BR`, pero ninguna sigla de UF ni nombre de municipio. Las primeras placas Mercosur (septiembre–noviembre de 2018) todavía llevaban la bandera del estado y el escudo municipal; la Resolução 748/2018 los suprimió.
 
 `is_active: true` se aplica solo a los prefijos de tres letras de la última serie documentada de cada UF (datos de diciembre de 2026). Dentro de la serie, la asignación es consecutiva; los primeros prefijos pueden estar ya agotados. Las siglas de UF y los nombres de municipios ya solo figuran en la tarjeta de las placas grises y por eso están en `false`.
 
 **Códigos históricos registrados:**
 - Siglas de las 27 UF; `GB`, `Distrito Federal` y `Guanabara` para Rio antes de 1975 o de 1960, según el caso.
-- Todos los prefijos de tres letras asignados desde 1990, enumerados uno por uno. `SAV` está dividido: São Paulo solo `SAV 0001–1000` (desde 09/2009), el resto más tarde para Ceará.
-- `RIO` (Rio de Janeiro, desde 09/2018).
+- Todos los prefijos de tres letras asignados desde 1990, enumerados uno por uno. `SAV` está dividido: São Paulo solo `SAV 0001–1000` (desde septiembre de 2009), el resto más tarde para Ceará.
+- `RIO` (Rio de Janeiro, desde septiembre de 2018).
 - «Placa paulistinha» (São Paulo, no reconocida por la legislación federal): `S`, `SA`, `SB`, `SC`, `SG`, `SJ`, `SO`, `SP`, `SR`, `SS`, `ST`.
-- La totalidad de los 5571 nombres de municipios del IBGE que podían figurar en la tarjeta. Los DETRAN podían acortar los nombres largos; las formas acortadas no están registradas, solo el nombre oficial. 232 nombres existen en más de un estado y se distinguen mediante `parent_region`.
+- La totalidad de los 5.571 nombres de municipios del IBGE que podían figurar en la tarjeta. Los DETRAN podían acortar los nombres largos; las formas acortadas no están registradas, solo el nombre oficial. 232 nombres existen en más de un estado y se distinguen mediante `parent_region`.
 
 **Casos especiales y lagunas:**
 - `position` es `prefix` porque el esquema no contempla una banda superior. Se refiere a la inscripción situada encima o al principio de la combinación.

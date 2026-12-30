@@ -33,5 +33,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : de ND0001 à ND0050. Plaques bleues de la Western Division. |
-| LK | prefix | letters | Lautoka | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : de LK0001 à LK0050. Plaques bleues de la Western Division. |
+| ND | prefix | letters | Nadi | Fidji | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : de ND0001 à ND0050. Plaques bleues de la Western Division. |
+| LK | prefix | letters | Lautoka | Fidji | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première attribution : de LK0001 à LK0050. Plaques bleues de la Western Division. |

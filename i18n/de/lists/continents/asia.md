@@ -1,6 +1,6 @@
 # Asien
 
-- Einträge: 7332 (5303 aktiv, 2029 nicht aktiv)
+- Einträge: 7.332 (5.303 aktiv, 2.029 nicht aktiv)
 - Daten: [`asia.json`](../../data/continents/asia.json)
 
 ## Länderlisten
@@ -13,11 +13,11 @@
 - [Bhutan (BT)](../countries/BT.md) — 8 Einträge
 - [China (CN)](../countries/CN.md) — 547 Einträge
 - [Sonderverwaltungsregion Hongkong (HK)](../countries/HK.md) — 2 Einträge
-- [Indonesien (ID)](../countries/ID.md) — 1377 Einträge
+- [Indonesien (ID)](../countries/ID.md) — 1.377 Einträge
 - [Israel (IL)](../countries/IL.md) — 110 Einträge
-- [Indien (IN)](../countries/IN.md) — 1793 Einträge
+- [Indien (IN)](../countries/IN.md) — 1.793 Einträge
 - [Irak (IQ)](../countries/IQ.md) — 39 Einträge
-- [Iran (IR)](../countries/IR.md) — 1316 Einträge
+- [Iran (IR)](../countries/IR.md) — 1.316 Einträge
 - [Jordanien (JO)](../countries/JO.md) — 2 Einträge
 - [Japan (JP)](../countries/JP.md) — 191 Einträge
 - [Kirgisistan (KG)](../countries/KG.md) — 31 Einträge

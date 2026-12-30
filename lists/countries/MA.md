@@ -193,6 +193,6 @@ The Moroccan codes `63`, `68`, `69`, `70`, `71` and `89`, as well as the old cod
 | 4\|7 | suffix | alphanumeric | Larache | Zone 7 | no | Historical, 1983 to 1 February 2000. The city number before the bar, the zone after it. |
 | 5\|7 | suffix | alphanumeric | Al Hoceima | Zone 7 | no | Historical, 1983 to 1 February 2000. The city number before the bar, the zone after it. |
 | 45\|2 | suffix | alphanumeric | Casablanca | Zone 2 | no | Historical, 1983 to 1 February 2000. The city number before the bar, the zone after it. Documented by a collector's photo; the city number lies outside the series 1 and 11–19. |
-| I | prefix | letters | Ifni | Marokko | no | Historical, 1951 to 1961: Spanish province code for Ifni. In 1969 Ifni passed to Morocco. |
-| IF | prefix | letters | Ifni | Marokko | no | Historical, 1961 to 1969: Spanish province code for Ifni, successor to I. Abolished on 30 June 1969. |
-| ME | prefix | letters | Spanisch-Marokko | Marokko | no | Historical, 1929 to 1956: Spanish code for the protectorate of Spanish Morocco. Abolished on 7 April 1956. |
+| I | prefix | letters | Ifni | Morocco | no | Historical, 1951 to 1961: Spanish province code for Ifni. In 1969 Ifni passed to Morocco. |
+| IF | prefix | letters | Ifni | Morocco | no | Historical, 1961 to 1969: Spanish province code for Ifni, successor to I. Abolished on 30 June 1969. |
+| ME | prefix | letters | Spanish Morocco | Morocco | no | Historical, 1929 to 1956: Spanish code for the protectorate of Spanish Morocco. Abolished on 7 April 1956. |

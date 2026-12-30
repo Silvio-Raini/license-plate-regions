@@ -2,7 +2,7 @@
 
 **Actual:** Los dos o tres primeros caracteres indican el voivodato (1.ª letra) y el powiat o la ciudad con estatus de powiat. La base jurídica es el anexo 13 del reglamento Dz.U. 2024 poz. 1709, con las modificaciones 2025 poz. 939 y 2026 poz. 891. Las placas de tamaño reducido llevan solo la letra del voivodato; las placas individuales y temporales, una letra más un dígito (0–9).
 
-**Contenido:** Letras de los voivodatos, códigos de letra y dígito, todos los códigos de powiat (380 powiats), STY, NOG, DB (retirados) y los códigos del sistema 1976–2000 (`Polen` como región superior).
+**Contenido:** Letras de los voivodatos, códigos de letra y dígito, todos los códigos de powiat (380 powiats), STY, NOG, DB (retirados) y los códigos del sistema 1976–2000 (`Polonia` como región superior).
 
 **Sobre la regla para `is_active`:** Están activos la letra principal con el primer código de un powiat, así como otros códigos para los que wptr.pl indica una asignación. Los demás códigos adjudicados en el reglamento (sobre todo los que llevan la segunda letra del voivodato) figuran como reserva con `false`. Se trata de una interpretación propia. LVB, ICZ, JNT, MGN, MKA y MOS están activos y dados de alta en wptr.pl, pero todavía sin ninguna placa registrada.
 

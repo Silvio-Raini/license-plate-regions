@@ -1,4 +1,4 @@
-# Sources BA (Bosnia and Herzegovina), retrieved 30.12.2026
+# Sources BA (Bosnia and Herzegovina), retrieved 30 December 2026
 
 ## Further sources
 - https://plates.gaja.hu/bih/hb/codes.html

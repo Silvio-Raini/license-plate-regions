@@ -34,5 +34,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 974 | blue_band_right | numbers | La Réunion | Frankreich | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
-| 974 | suffix | numbers | La Réunion | Frankreich | non | À la fin du numéro de juillet 1950 au 13 octobre 2009. Francoplaque assortit le mois de début d'un point d'interrogation. Dernière série normale : 388 BZK 974. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
+| 974 | blue_band_right | numbers | La Réunion | France | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
+| 974 | suffix | numbers | La Réunion | France | non | À la fin du numéro de juillet 1950 au 13 octobre 2009. Francoplaque assortit le mois de début d'un point d'interrogation. Dernière série normale : 388 BZK 974. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |

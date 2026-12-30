@@ -1,7 +1,7 @@
 # Mexiko (MX)
 
 - Kontinent: Nordamerika
-- Einträge: 40445 (40306 aktiv, 139 nicht aktiv)
+- Einträge: 40.445 (40.306 aktiv, 139 nicht aktiv)
 - Daten: [`MX.json`](../../data/countries/MX.json)
 - Hinweise: [`MX.md`](../../notes/MX.md)
 - Quellen: [`MX.md`](../../sources/MX.md)

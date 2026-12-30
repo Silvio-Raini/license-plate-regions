@@ -1,13 +1,13 @@
 # Cambodge (KH)
 
 ## Système actuel
-Depuis le 1.4.2004, les plaques portent deux fois le nom de la province : en khmer sur la ligne du haut et en anglais, en majuscules, sur la ligne du bas. Entre les deux figurent la catégorie du véhicule (premier chiffre), une ou deux lettres latines de série et quatre chiffres. Il y a 25 provinces, Phnom Penh comprise ; Tboung Khmum a été détachée de Kampong Cham en 2013.
+Depuis le 1er avril 2004, les plaques portent deux fois le nom de la province : en khmer sur la ligne du haut et en anglais, en majuscules, sur la ligne du bas. Entre les deux figurent la catégorie du véhicule (premier chiffre), une ou deux lettres latines de série et quatre chiffres. Il y a 25 provinces, Phnom Penh comprise ; Tboung Khmum a été détachée de Kampong Cham en 2013.
 
 ## Jeu de données
 - 25 noms khmers, `position: prefix` (ligne du haut ; les valeurs autorisées ne comportent pas de valeur distincte pour « en haut »).
 - 25 noms anglais, `position: suffix` (ligne du bas).
 - 1 abréviation historique : ភព pour Phnom Penh, plaques de 1994–2004.
-- `parent_region` vaut « Kambodscha ».
+- `parent_region` vaut « Cambodge ».
 
 ## Graphies sur la plaque
 - Banteay Meanchey : ប.មានជ័យ (abrégé).

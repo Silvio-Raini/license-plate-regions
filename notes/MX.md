@@ -2,7 +2,7 @@
 
 **System:** Each state has its own plates, but the series is unique nationwide. The plate shows the state name or an abbreviation and the two-digit Código fiscal 01–32. In addition, the letter series for each vehicle class is assigned to a state. Ciudad de México uses different formats for passenger cars and none of the passenger car letter groups AA–ZH. The letters I, Ñ, O and Q are not used in the series.
 
-**Dataset:** 40445 records, of which 40306 are active and 139 historical. The active ones are the fiscal codes, the abbreviations in NOM-001-SCT-2-2016 and the series from this standard that are listed in full. The historical ones are older abbreviations and the 1940–1965 prefix systems.
+**Dataset:** 40,445 records, of which 40,306 are active and 139 historical. The active ones are the fiscal codes, the abbreviations in NOM-001-SCT-2-2016 and the series from this standard that are listed in full. The historical ones are older abbreviations and the 1940–1965 prefix systems.
 
 ## What is listed in full
 
@@ -15,7 +15,7 @@
 
 - The same two letters often denote different states for passenger cars and for trucks. The series are therefore kept separate and assigned to their vehicle class in the notes.
 - In the truck table, FY and FZ are given for both Durango and Guanajuato. For trailers, BK and BL are given for both Baja California Sur and Campeche. The records are retained and mention the overlap.
-- Morelos trucks are printed in the NOM as UN-0001-A to NZ-9999-Z. The range runs backwards. The quantity of 1 379 862 corresponds to six letter pairs, and NU–NZ would be free between NT and PA. However, NU–NZ is not printed and is therefore not included.
+- Morelos trucks are printed in the NOM as UN-0001-A to NZ-9999-Z. The range runs backwards. The quantity of 1,379,862 corresponds to six letter pairs, and NU–NZ would be free between NT and PA. However, NU–NZ is not printed and is therefore not included.
 - Police series such as AG, BC, BS are government plates and are not included.
 - In 1962–63 the abbreviation came at the end; in 1964–65 it was at the front again. The dataset has `suffix`; the note mentions both positions.
 - The Spanish Wikipedia has a differing column of abbreviations, including BN, DU, MX. The DOF standards are authoritative.

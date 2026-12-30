@@ -1,6 +1,6 @@
 # Slovaquie (SK)
 
-**Actuel :** Série indépendante du district (AA-001AA) depuis le 1.1.2023. Les nouvelles plaques n'ont plus aucun lien régional.
+**Actuel :** Série indépendante du district (AA-001AA) depuis le 1er janvier 2023. Les nouvelles plaques n'ont plus aucun lien régional.
 
 **Toutes les entrées sont donc `is_active: false` :** les codes de district du règlement 9/2009 restent valables sur les véhicules existants. Selon le §41e, les stocks restants d'anciennes plaques peuvent encore être délivrés ; il est impossible d'attester pour quels districts c'est effectivement le cas.
 

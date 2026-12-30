@@ -1,13 +1,13 @@
 # Südamerika
 
-- Einträge: 20532 (1154 aktiv, 19378 nicht aktiv)
+- Einträge: 20.532 (1.154 aktiv, 19.378 nicht aktiv)
 - Daten: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Länderlisten
 
 - [Argentinien (AR)](../countries/AR.md) — 24 Einträge
 - [Bolivien (BO)](../countries/BO.md) — 9 Einträge
-- [Brasilien (BR)](../countries/BR.md) — 20055 Einträge
+- [Brasilien (BR)](../countries/BR.md) — 20.055 Einträge
 - [Chile (CL)](../countries/CL.md) — 23 Einträge
 - [Kolumbien (CO)](../countries/CO.md) — 230 Einträge
 - [Ecuador (EC)](../countries/EC.md) — 24 Einträge

@@ -1,4 +1,4 @@
-# Sources CX (consultées le 30.12.2026)
+# Sources CX (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
 - https://matriculasdelmundo.com/navidad.html

@@ -32,4 +32,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | embedded | letters | Santo Domingo | Dominikanische Republik | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Collecturías is lacking. |
+| B | embedded | letters | Santo Domingo | Dominican Republic | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Collecturías is lacking. |

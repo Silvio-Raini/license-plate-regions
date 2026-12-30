@@ -193,6 +193,6 @@ Los códigos marroquíes `63`, `68`, `69`, `70`, `71` y `89`, así como los anti
 | 4\|7 | suffix | alphanumeric | Larache | Zone 7 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. |
 | 5\|7 | suffix | alphanumeric | Al Hoceima | Zone 7 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. |
 | 45\|2 | suffix | alphanumeric | Casablanca | Zone 2 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. Documentado por una foto de coleccionista; el número de ciudad queda fuera de la serie 1 y 11–19. |
-| I | prefix | letters | Ifni | Marokko | no | Histórico, de 1951 a 1961: código de provincia español para Ifni. En 1969 Ifni pasó a Marruecos. |
-| IF | prefix | letters | Ifni | Marokko | no | Histórico, de 1961 a 1969: código de provincia español para Ifni, sucesor de I. Suprimido el 30 de junio de 1969. |
-| ME | prefix | letters | Spanisch-Marokko | Marokko | no | Histórico, de 1929 a 1956: código español del protectorado del Marruecos español. Suprimido el 7 de abril de 1956. |
+| I | prefix | letters | Ifni | Marruecos | no | Histórico, de 1951 a 1961: código de provincia español para Ifni. En 1969 Ifni pasó a Marruecos. |
+| IF | prefix | letters | Ifni | Marruecos | no | Histórico, de 1961 a 1969: código de provincia español para Ifni, sucesor de I. Suprimido el 30 de junio de 1969. |
+| ME | prefix | letters | Marruecos español | Marruecos | no | Histórico, de 1929 a 1956: código español del protectorado del Marruecos español. Suprimido el 7 de abril de 1956. |

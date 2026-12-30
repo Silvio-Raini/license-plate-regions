@@ -1,6 +1,6 @@
 # Finlande (FI)
 
-**Actuel :** ABC-123 sans lien régional (depuis le 1.10.1989). Seul l'archipel d'Åland a ses propres plaques (fichier AX).
+**Actuel :** ABC-123 sans lien régional (depuis le 1er octobre 1989). Seul l'archipel d'Åland a ses propres plaques (fichier AX).
 
 **Historique (tous avec `is_active: false`) :** Lettre provinciale en première position, 1922–1989. À partir de 1971/72, elle ne désignait plus que la région de première immatriculation.
 

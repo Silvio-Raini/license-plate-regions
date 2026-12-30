@@ -1,4 +1,4 @@
-# Fuentes PL (consultadas el 30.12.2026)
+# Fuentes PL (consultadas el 30 de diciembre de 2026)
 
 - Reglamento Dz.U. 2024 poz. 1709, anexo 13 (oficial): https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Modificación 2025 poz. 939: https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf

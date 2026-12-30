@@ -4,7 +4,7 @@
 Since 2002, a national series without a regional identifier: five digits for passenger cars (e.g. 24•180), with TL or formerly TLS below. Motorcycles have one series letter and four digits. Government G, diplomats CD, rental TR – not geographic.
 
 ## Dataset
-- `OE`: the only current regional code, for the exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports that genuine plates were issued on 19.10.2022; the code OE itself appears in the photo of that issue (OE·30·002 TL, motorcycle OE·0001) and on German Wikipedia.
+- `OE`: the only current regional code, for the exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports that genuine plates were issued on 19 October 2022; the code OE itself appears in the photo of that issue (OE·30·002 TL, motorcycle OE·0001) and on German Wikipedia.
 - `DF`: historical Indonesian code, 1976–1999. The annexation was not recognized under international law.
 - `T` and `TP`: colonial period until 1975.
 

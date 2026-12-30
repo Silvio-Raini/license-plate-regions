@@ -1,6 +1,6 @@
 # Amérique du Nord
 
-- Entrées : 83025 (42387 actives, 40638 inactives)
+- Entrées : 83 025 (42 387 actives, 40 638 inactives)
 - Données : [`north-america.json`](../../data/continents/north-america.json)
 
 ## Listes par pays
@@ -33,7 +33,7 @@
 - [Saint-Martin (MF)](../countries/MF.md) — 6 entrées
 - [Martinique (MQ)](../countries/MQ.md) — 2 entrées
 - [Montserrat (MS)](../countries/MS.md) — 0 entrée
-- [Mexique (MX)](../countries/MX.md) — 40445 entrées
+- [Mexique (MX)](../countries/MX.md) — 40 445 entrées
 - [Nicaragua (NI)](../countries/NI.md) — 19 entrées
 - [Panama (PA)](../countries/PA.md) — 97 entrées
 - [Saint-Pierre-et-Miquelon (PM)](../countries/PM.md) — 3 entrées
@@ -42,7 +42,7 @@
 - [Saint-Martin (partie néerlandaise) (SX)](../countries/SX.md) — 0 entrée
 - [Îles Turques-et-Caïques (TC)](../countries/TC.md) — 7 entrées
 - [Trinité-et-Tobago (TT)](../countries/TT.md) — 0 entrée
-- [États-Unis (US)](../countries/US.md) — 42121 entrées
+- [États-Unis (US)](../countries/US.md) — 42 121 entrées
 - [Saint-Vincent-et-les-Grenadines (VC)](../countries/VC.md) — 0 entrée
 - [Îles Vierges britanniques (VG)](../countries/VG.md) — 1 entrée
 - [Îles Vierges des États-Unis (VI)](../countries/VI.md) — 4 entrées
@@ -494,7 +494,7 @@ Sources : [MS](../../sources/MS.md)
 
 **Système :** Chaque État a ses propres plaques, mais la série est unique à l'échelle nationale. La plaque porte le nom de l'État ou une abréviation, ainsi que le Código fiscal à deux chiffres 01–32. En outre, pour chaque catégorie de véhicules, la série de lettres est attribuée à un État. Ciudad de México utilise d'autres formats pour les voitures particulières et aucun des groupes de lettres AA–ZH des voitures particulières. Les lettres I, Ñ, O et Q ne figurent pas dans les séries.
 
-**Jeu de données :** 40445 entrées, dont 40306 actives et 139 historiques. Sont actifs les codes fiscaux, les abréviations de la NOM-001-SCT-2-2016 et les séries de cette norme qui ont été détaillées. Sont historiques les abréviations plus anciennes et les systèmes de préfixes de 1940–1965.
+**Jeu de données :** 40 445 entrées, dont 40 306 actives et 139 historiques. Sont actifs les codes fiscaux, les abréviations de la NOM-001-SCT-2-2016 et les séries de cette norme qui ont été détaillées. Sont historiques les abréviations plus anciennes et les systèmes de préfixes de 1940–1965.
 
 ## Ce qui est détaillé
 
@@ -507,7 +507,7 @@ Sources : [MS](../../sources/MS.md)
 
 - Les deux mêmes lettres désignent souvent des États différents pour les voitures particulières et pour les camions. Les séries sont donc séparées et rattachées à leur catégorie de véhicules dans les notes.
 - Dans le tableau des camions, FY et FZ figurent à la fois pour Durango et pour Guanajuato. Pour les remorques, BK et BL figurent à la fois pour Baja California Sur et pour Campeche. Les entrées sont conservées et signalent le chevauchement.
-- Dans la NOM, les camions de Morelos sont imprimés sous la forme UN-0001-A à NZ-9999-Z. La plage va à rebours. La quantité de 1 379 862 correspond à six paires de lettres, et NU–NZ serait libre entre NT et PA. Mais NU–NZ n'est pas imprimé et n'est donc pas inclus.
+- Dans la NOM, les camions de Morelos sont imprimés sous la forme UN-0001-A à NZ-9999-Z. La plage va à rebours. La quantité de 1 379 862 correspond à six paires de lettres, et NU–NZ serait libre entre NT et PA. Mais NU–NZ n'est pas imprimé et n'est donc pas inclus.
 - Les séries de police telles que AG, BC, BS sont des plaques gouvernementales et ne sont pas incluses.
 - En 1962–63, l'abréviation était placée à la fin ; en 1964–65, de nouveau au début. Le jeu de données indique `suffix` ; la note mentionne les deux positions.
 - Wikipédia en espagnol comporte une colonne d'abréviations divergente, avec notamment BN, DU, MX. Ce sont les normes du DOF qui font foi.
@@ -899,7 +899,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Belize (BZ)
 
-# Sources BZ (consultées le 30.12.2026)
+# Sources BZ (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize
 - https://globallicenseplates.com/en/countries/belize/region-codes/
@@ -956,7 +956,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Costa Rica (CR)
 
-# Sources CR (consultées le 30.12.2026)
+# Sources CR (consultées le 30 décembre 2026)
 
 - https://www.ctp.go.cr/Archivos/Publicaciones/225/CTP-DE-PI-COM-026-2025-Indentificar%20placas%20reguladas.pdf
 - https://www.ctp.go.cr/publicaciones?publicacion=225
@@ -1037,7 +1037,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Guatemala (GT)
 
-# Sources GT (consultées le 30.12.2026)
+# Sources GT (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala
 - https://globallicenseplates.com/en/countries/guatemala/
@@ -1049,7 +1049,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Honduras (HN)
 
-# Sources HN (consultées le 30.12.2026)
+# Sources HN (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
 - https://globallicenseplates.com/en/countries/honduras/
@@ -1121,7 +1121,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Mexique (MX)
 
-# Sources MX (consultées le 30.12.2026)
+# Sources MX (consultées le 30 décembre 2026)
 
 - https://dof.gob.mx/normasOficiales/6057/sct2a12_C/sct2a12_C.html
 - http://www.economia-noms.gob.mx/normas/noms/2010/001sct22016.pdf
@@ -1139,7 +1139,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Nicaragua (NI)
 
-# Sources NI (consultées le 30.12.2026)
+# Sources NI (consultées le 30 décembre 2026)
 
 - http://legislacion.asamblea.gob.ni/normaweb.nsf/d0c69e2c91d9955906256a400077164a/08c7dda585213ce7062570a10057e175?OpenDocument=
 - https://www.laprensani.com/2005/06/20/nacionales/1379792-gran-retraso-en-cambio-de-placas
@@ -1152,7 +1152,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Panama (PA)
 
-# Sources PA (consultées le 30.12.2026)
+# Sources PA (consultées le 30 décembre 2026)
 
 - https://www.telemetro.com/nacionales/2013/03/19/dejan-expedir-numericas-circulacion-alfanumericas/1887715.html
 - https://www.panamaamerica.com.pa/nacion/comienza-el-uso-de-letras-en-la-placa-vehicular-868832
@@ -1190,7 +1190,7 @@ Sources : [VI](../../sources/VI.md)
 
 ### Salvador (SV)
 
-# Sources SV (consultées le 30.12.2026)
+# Sources SV (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_El_Salvador
 - https://globallicenseplates.com/en/countries/el-salvador/
@@ -1344,26 +1344,26 @@ Sources : [VI](../../sources/VI.md)
 
 | Pays | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | CN | prefix | letters | Anguilla | Vereinigtes Königreich | non | Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis. |
-| AI | A | prefix | letters | Anguilla | Vereinigtes Königreich | non | Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé). |
-| BB | A | prefix | letters | Saint Andrew | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | E | prefix | letters | Saint Peter | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | G | prefix | letters | Saint George | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | J | prefix | letters | Saint John | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | L | prefix | letters | Saint Lucy | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | M | prefix | letters | Saint Michael | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | O | prefix | letters | Saint Joseph | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | P | prefix | letters | Saint Philip | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | S | prefix | letters | Saint James | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | T | prefix | letters | Saint Thomas | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BB | X | prefix | letters | Christ Church | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| BL | 971 | suffix | numbers | Saint-Barthélemy | Frankreich | non | Historique : code départemental de la Guadeloupe jusqu'au 29 février 2008. De 1962 au 16 juin 1978, 971 figurait au début. |
-| BL | SB | embedded | letters | Saint-Barthélemy | Frankreich | non | Historique, de 1962 à mai 1995. Format 971 SB … en 1962–1978 ; ensuite … SB 971. Dans quelques cas isolés, SB suivait 971. |
-| BL | ZY | embedded | letters | Saint-Barthélemy | Frankreich | non | Historique, du 15 mai 1995 à 2007 ; série de 11 ZY 971 à 9999 ZY 971. |
-| BL | ZYA | embedded | letters | Saint-Barthélemy | Frankreich | non | Historique, du 30 avril 2007 au 29 février 2008 ; dernière série comportant 971. |
-| BQ | B | prefix | letters | Bonaire | Niederlande | oui | Les plaques des voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) indiquent le type de véhicule. |
-| BQ | E | prefix | letters | Sint Eustatius | Niederlande | oui | Les plaques des voitures particulières commencent par E. |
-| BQ | S | prefix | letters | Saba | Niederlande | oui | Les plaques des voitures particulières commencent par S ; R ou D indique le type de véhicule. |
+| AI | CN | prefix | letters | Anguilla | Royaume-Uni | non | Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis. |
+| AI | A | prefix | letters | Anguilla | Royaume-Uni | non | Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé). |
+| BB | A | prefix | letters | Saint Andrew | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | E | prefix | letters | Saint Peter | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | G | prefix | letters | Saint George | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | J | prefix | letters | Saint John | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | L | prefix | letters | Saint Lucy | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | M | prefix | letters | Saint Michael | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | O | prefix | letters | Saint Joseph | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | P | prefix | letters | Saint Philip | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | S | prefix | letters | Saint James | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | T | prefix | letters | Saint Thomas | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BB | X | prefix | letters | Christ Church | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| BL | 971 | suffix | numbers | Saint-Barthélemy | France | non | Historique : code départemental de la Guadeloupe jusqu'au 29 février 2008. De 1962 au 16 juin 1978, 971 figurait au début. |
+| BL | SB | embedded | letters | Saint-Barthélemy | France | non | Historique, de 1962 à mai 1995. Format 971 SB … en 1962–1978 ; ensuite … SB 971. Dans quelques cas isolés, SB suivait 971. |
+| BL | ZY | embedded | letters | Saint-Barthélemy | France | non | Historique, du 15 mai 1995 à 2007 ; série de 11 ZY 971 à 9999 ZY 971. |
+| BL | ZYA | embedded | letters | Saint-Barthélemy | France | non | Historique, du 30 avril 2007 au 29 février 2008 ; dernière série comportant 971. |
+| BQ | B | prefix | letters | Bonaire | Pays-Bas | oui | Les plaques des voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) indiquent le type de véhicule. |
+| BQ | E | prefix | letters | Sint Eustatius | Pays-Bas | oui | Les plaques des voitures particulières commencent par E. |
+| BQ | S | prefix | letters | Saba | Pays-Bas | oui | Les plaques des voitures particulières commencent par S ; R ou D indique le type de véhicule. |
 | BS | AD | prefix | letters | New Providence | Bahamas | oui | Premier préfixe de New Providence depuis octobre 2016 ; d'autres lettres selon les besoins. |
 | BS | AH | prefix | letters | New Providence | Bahamas | oui | En 2017, plaques AH à venir chercher dans les bureaux Stadium et Carmichael Road à New Providence. |
 | BS | AJ | prefix | letters | New Providence | Bahamas | oui | Exemple attesté : AJ 6766 avec l'inscription NEW PROVIDENCE. |
@@ -1511,7 +1511,7 @@ Sources : [VI](../../sources/VI.md)
 | CA | A | prefix | letters | Vancouver Island | British Columbia | non | Historique 1941–1947 : préfixe de débordement après épuisement de la série purement numérique. Victoria et Vancouver Island. Pour 1940, la signification géographique de A n'est pas établie. |
 | CA | B | prefix | letters | Vancouver | British Columbia | non | Historique 1941–1947 : préfixe de débordement pour Vancouver après épuisement de la série numérique. Pour 1940, la signification géographique de B n'est pas établie. |
 | CA | F | prefix | letters | New Westminster | British Columbia | non | Historique 1941–1947 : préfixe de débordement pour New Westminster. En 1948, F a été utilisé pour les tracteurs agricoles et non plus comme préfixe régional des voitures particulières. |
-| CA | H | prefix | letters | Lower Mainland außer Vancouver und New Westminster | British Columbia | non | Historique 1946–1947 : préfixe de débordement pour les bureaux du Mainland, sauf Vancouver (B) et New Westminster (F). |
+| CA | H | prefix | letters | Lower Mainland sauf Vancouver et New Westminster | British Columbia | non | Historique 1946–1947 : préfixe de débordement pour les bureaux du Mainland, sauf Vancouver (B) et New Westminster (F). |
 | CA | A | prefix | letters | Victoria | British Columbia | non | Historique 1948 : préfixe de Victoria (A1–A3000) selon la liste d'attribution de la Motor Vehicle Branch. Pour 1948, allaboutlicenseplates rattache A à Vancouver Island en général. |
 | CA | J | prefix | letters | Vancouver | British Columbia | non | Historique 1948 : préfixe de Vancouver (J1–J9999) selon la liste d'attribution. |
 | CA | W | prefix | letters | New Westminster | British Columbia | non | Historique 1948 : préfixe de New Westminster (W1–W2500) selon la liste d'attribution. |
@@ -1551,26 +1551,26 @@ Sources : [VI](../../sources/VI.md)
 | CR | L | prefix | letters | Limón | Costa Rica | oui | Actuellement sur les plaques des transports publics, communiqué du CTP du 27 août 2025. Autobus : préfixe devant B. Taxi : après T. SEETAXI : après SE. Les plaques privées ABC-123 ne portent pas de code de province. |
 | CR | P | prefix | letters | Puntarenas | Costa Rica | oui | Actuellement sur les plaques des transports publics, communiqué du CTP du 27 août 2025. Autobus : préfixe devant B. Taxi : après T. SEETAXI : après SE. À ne pas confondre avec l'ancien préfixe de taxi P, que Chevry décrivait comme obsolète en 2006. Les plaques privées ABC-123 ne portent pas de code de province. |
 | CR | SJ | prefix | letters | San José | Costa Rica | non | Historique sur les plaques privées, par exemple SJ-12345 de 1961. Wikipédia : pendant un temps, les premiers caractères indiquaient la ville d'immatriculation. Les autres codes de ville de l'époque ne sont pas entièrement attestés. |
-| CU | A | prefix | letters | Ciego de Ávila | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | B | prefix | letters | La Habana | Kuba | non | Historique, première lettre de l'ancienne province de La Habana jusqu'en 2011 ; ensuite Mayabeque. Wikipédia en portugais attribue également B à Artemisa ; Wikipédia en anglais et Wikipédia en allemand laissent la question d'Artemisa ouverte. 1974–1978 : véhicules privés BA–BZ, lettre au milieu. |
-| CU | C | prefix | letters | Camagüey | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | F | prefix | letters | Cienfuegos | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | G | prefix | letters | Granma | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | H | prefix | letters | Ciudad de La Habana | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules d'État HA–HZ. À partir de 1978, H désigne Ciudad de La Habana ; l'ancienne province de La Habana utilisait B. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| CU | I | prefix | letters | Isla de la Juventud | Kuba | non | Historique 1978–2013, première lettre. Commune spéciale. |
-| CU | M | prefix | letters | Matanzas | Kuba | non | Historique 1978–2013, première lettre. En 1974–1978, M désignait les véhicules d'État de Matanzas (MA–MZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
-| CU | N | prefix | letters | Guantánamo | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | O | prefix | letters | Holguín | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | P | prefix | letters | Pinar del Río | Kuba | non | Historique 1978–2013, première lettre. En 1974–1978, P désignait les véhicules d'État de Pinar del Río (PA–PZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
-| CU | S | prefix | letters | Sancti Spíritus | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | T | prefix | letters | Las Tunas | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés TA–TZ. Oriente englobait les futures provinces orientales. À partir de 1978, T désigne Las Tunas. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| CU | U | prefix | letters | Santiago de Cuba | Kuba | non | Historique 1978–2013, première lettre. |
-| CU | V | prefix | letters | Villa Clara | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés VA–VZ. Las Villas correspond à la future province de Villa Clara et à des provinces voisines. À partir de 1978, V désigne Villa Clara. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| CU | R | embedded | letters | Pinar del Río | Kuba | non | Historique 1974–1978 : véhicules privés RA–RZ. |
-| CU | Z | embedded | letters | Matanzas | Kuba | non | Historique 1974–1978 : véhicules privés ZA–ZZ. |
-| CU | L | embedded | letters | Las Villas | Kuba | non | Historique 1974–1978 : véhicules d'État LA–LZ. |
-| CU | Y | embedded | letters | Camagüey | Kuba | non | Historique 1974–1978 : véhicules privés YA–YZ. |
-| DO | B | embedded | letters | Santo Domingo | Dominikanische Republik | non | Historique 1996–2003, format LA-B123 : la deuxième lettre désigne Santo Domingo selon Plate Planet. Il manque une liste complète des Collecturías. |
+| CU | A | prefix | letters | Ciego de Ávila | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | B | prefix | letters | La Habana | Cuba | non | Historique, première lettre de l'ancienne province de La Habana jusqu'en 2011 ; ensuite Mayabeque. Wikipédia en portugais attribue également B à Artemisa ; Wikipédia en anglais et Wikipédia en allemand laissent la question d'Artemisa ouverte. 1974–1978 : véhicules privés BA–BZ, lettre au milieu. |
+| CU | C | prefix | letters | Camagüey | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | F | prefix | letters | Cienfuegos | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | G | prefix | letters | Granma | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | H | prefix | letters | Ciudad de La Habana | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules d'État HA–HZ. À partir de 1978, H désigne Ciudad de La Habana ; l'ancienne province de La Habana utilisait B. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| CU | I | prefix | letters | Isla de la Juventud | Cuba | non | Historique 1978–2013, première lettre. Commune spéciale. |
+| CU | M | prefix | letters | Matanzas | Cuba | non | Historique 1978–2013, première lettre. En 1974–1978, M désignait les véhicules d'État de Matanzas (MA–MZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
+| CU | N | prefix | letters | Guantánamo | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | O | prefix | letters | Holguín | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | P | prefix | letters | Pinar del Río | Cuba | non | Historique 1978–2013, première lettre. En 1974–1978, P désignait les véhicules d'État de Pinar del Río (PA–PZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
+| CU | S | prefix | letters | Sancti Spíritus | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | T | prefix | letters | Las Tunas | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés TA–TZ. Oriente englobait les futures provinces orientales. À partir de 1978, T désigne Las Tunas. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| CU | U | prefix | letters | Santiago de Cuba | Cuba | non | Historique 1978–2013, première lettre. |
+| CU | V | prefix | letters | Villa Clara | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés VA–VZ. Las Villas correspond à la future province de Villa Clara et à des provinces voisines. À partir de 1978, V désigne Villa Clara. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| CU | R | embedded | letters | Pinar del Río | Cuba | non | Historique 1974–1978 : véhicules privés RA–RZ. |
+| CU | Z | embedded | letters | Matanzas | Cuba | non | Historique 1974–1978 : véhicules privés ZA–ZZ. |
+| CU | L | embedded | letters | Las Villas | Cuba | non | Historique 1974–1978 : véhicules d'État LA–LZ. |
+| CU | Y | embedded | letters | Camagüey | Cuba | non | Historique 1974–1978 : véhicules privés YA–YZ. |
+| DO | B | embedded | letters | Santo Domingo | République dominicaine | non | Historique 1996–2003, format LA-B123 : la deuxième lettre désigne Santo Domingo selon Plate Planet. Il manque une liste complète des Collecturías. |
 | GL | 01 | embedded | numbers | Nanortalik | Kommune Kujalleq | non | Historique : district de police, numéro à deux chiffres après G (1968–1976) ou GR (à partir de 1976). Indication du district supprimée en 2016. |
 | GL | 02 | embedded | numbers | Qaqortoq | Kommune Kujalleq | non | Historique : district de police. Ancien nom danois : Julianehåb. Indication du district supprimée en 2016. |
 | GL | 03 | embedded | numbers | Narsaq | Kommune Kujalleq | non | Historique : district de police. Graphie ancienne : Narssaq. Indication du district supprimée en 2016. |
@@ -1628,50 +1628,50 @@ Sources : [VI](../../sources/VI.md)
 | GL | 89 | embedded | numbers | Sisimiut | Qeqqata Kommunia | non | Historique : série suivante, mentionnée sur dna.nl et dans le guide ROADPOL 2023. |
 | GL | 90 | embedded | numbers | Aasiaat | Kommune Qeqertalik | non | Historique : série suivante, mentionnée sur dna.nl et dans le guide ROADPOL 2023. |
 | GL | 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | non | Historique : série suivante, mentionnée sur dna.nl et dans le guide ROADPOL 2023. |
-| GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Saint-Barthélemy et Saint-Martin portaient également 971 lorsqu'elles faisaient partie de la Guadeloupe. Leurs propres séries figurent sous BL et MF. |
-| GP | 971 | suffix | numbers | Guadeloupe | Frankreich | non | De 1950 au 13 octobre 2009, à la fin du numéro, par exemple 1 A 971. Dernière série normale selon Francoplaque : 891 BAP 971. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
-| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Graphie de Wikipédia. |
-| HT | Nord | suffix | letters | Nord | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| HT | Artibonite | suffix | letters | Artibonite | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Exemple : les plaques délivrées à Saint-Marc portaient Artibonite. |
-| HT | Centre | suffix | letters | Centre | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| HT | Ouest | suffix | letters | Ouest | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Photo de 2007 : Plateshack écrit « Quest ». |
-| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| HT | Sud | suffix | letters | Sud | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| HT | Grand Anse | suffix | letters | Grand Anse | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Wikipédia écrit Grand Anse ; OpenVan, Grand'Anse. |
-| HT | Nippes | suffix | letters | Nippes | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. OpenVan répertorie Nippes ; la DGI a commencé à délivrer des plaques à Miragoâne en 2008. Wikipédia ne cite pas Nippes dans la liste des noms. |
-| JM | A | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | J | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | K | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | N | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | R | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | V | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | Y | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | B | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | F | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | Z | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | C | prefix | letters | Saint Thomas | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | D | prefix | letters | Portland | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | E | prefix | letters | Saint Mary | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | G | prefix | letters | Saint Ann | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | H | prefix | letters | Trelawny | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | L | prefix | letters | Saint James | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | M | prefix | letters | Hanover | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | P | prefix | letters | Westmoreland | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | S | prefix | letters | Saint Elizabeth | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | T | prefix | letters | Manchester | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | W | prefix | letters | Manchester | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | U | prefix | letters | Clarendon | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| JM | X | prefix | letters | Saint Catherine | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| KY | CI | prefix | letters | Cayman Islands | Vereinigtes Königreich | non | Série plus ancienne CI 1234. Les plaques privées actuelles sont numériques ; CI n'est pas un code de district. |
-| MF | 971 | suffix | numbers | Saint-Martin | Frankreich | non | Historique, jusqu'au 31 mai 2010 : code du département de la Guadeloupe. Au début, 971 figurait en tête ; à partir de 1979, à la fin. |
-| MF | SM | embedded | letters | Saint-Martin | Frankreich | non | Historique, à partir de 1950 environ et jusqu'à 9999 SM 971. Changement entre 971 SM 2971 et 3999 SM 971. |
-| MF | ZA | embedded | letters | Saint-Martin | Frankreich | non | Historique, à partir de 1987, série de 11 ZA 971 à 9999 ZA 971. |
-| MF | ZZ | embedded | letters | Saint-Martin | Frankreich | non | Historique, à partir de 1993, série de 11 ZZ 971 à 9999 ZZ 971. |
-| MF | ZAA | embedded | letters | Saint-Martin | Frankreich | non | Historique, à partir du 16 décembre 1996, série de 11 ZAA 971 à 999 ZAZ 971. |
-| MF | ZBA | embedded | letters | Saint-Martin | Frankreich | non | Historique, du 25 août 2006 au 31 mai 2010, série de 11 ZBA 971 à 500 ZBJ 971. |
-| MQ | 972 | blue_band_right | numbers | Martinique | Frankreich | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
-| MQ | 972 | suffix | numbers | Martinique | Frankreich | non | De 1950 au 13 octobre 2009, à la fin du numéro, par exemple 1 A 972. Dernière série normale selon Francoplaque : 489 BCQ 972. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
+| GP | 971 | blue_band_right | numbers | Guadeloupe | France | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Saint-Barthélemy et Saint-Martin portaient également 971 lorsqu'elles faisaient partie de la Guadeloupe. Leurs propres séries figurent sous BL et MF. |
+| GP | 971 | suffix | numbers | Guadeloupe | France | non | De 1950 au 13 octobre 2009, à la fin du numéro, par exemple 1 A 971. Dernière série normale selon Francoplaque : 891 BAP 971. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
+| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Graphie de Wikipédia. |
+| HT | Nord | suffix | letters | Nord | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| HT | Nord-Est | suffix | letters | Nord-Est | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| HT | Artibonite | suffix | letters | Artibonite | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Exemple : les plaques délivrées à Saint-Marc portaient Artibonite. |
+| HT | Centre | suffix | letters | Centre | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| HT | Ouest | suffix | letters | Ouest | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Photo de 2007 : Plateshack écrit « Quest ». |
+| HT | Sud-Est | suffix | letters | Sud-Est | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| HT | Sud | suffix | letters | Sud | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| HT | Grand Anse | suffix | letters | Grand Anse | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Wikipédia écrit Grand Anse ; OpenVan, Grand'Anse. |
+| HT | Nippes | suffix | letters | Nippes | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. OpenVan répertorie Nippes ; la DGI a commencé à délivrer des plaques à Miragoâne en 2008. Wikipédia ne cite pas Nippes dans la liste des noms. |
+| JM | A | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | J | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | K | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | N | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | R | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | V | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | Y | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | B | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | F | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | Z | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | C | prefix | letters | Saint Thomas | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | D | prefix | letters | Portland | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | E | prefix | letters | Saint Mary | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | G | prefix | letters | Saint Ann | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | H | prefix | letters | Trelawny | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | L | prefix | letters | Saint James | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | M | prefix | letters | Hanover | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | P | prefix | letters | Westmoreland | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | S | prefix | letters | Saint Elizabeth | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | T | prefix | letters | Manchester | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | W | prefix | letters | Manchester | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | U | prefix | letters | Clarendon | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| JM | X | prefix | letters | Saint Catherine | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| KY | CI | prefix | letters | Cayman Islands | Royaume-Uni | non | Série plus ancienne CI 1234. Les plaques privées actuelles sont numériques ; CI n'est pas un code de district. |
+| MF | 971 | suffix | numbers | Saint-Martin | France | non | Historique, jusqu'au 31 mai 2010 : code du département de la Guadeloupe. Au début, 971 figurait en tête ; à partir de 1979, à la fin. |
+| MF | SM | embedded | letters | Saint-Martin | France | non | Historique, à partir de 1950 environ et jusqu'à 9999 SM 971. Changement entre 971 SM 2971 et 3999 SM 971. |
+| MF | ZA | embedded | letters | Saint-Martin | France | non | Historique, à partir de 1987, série de 11 ZA 971 à 9999 ZA 971. |
+| MF | ZZ | embedded | letters | Saint-Martin | France | non | Historique, à partir de 1993, série de 11 ZZ 971 à 9999 ZZ 971. |
+| MF | ZAA | embedded | letters | Saint-Martin | France | non | Historique, à partir du 16 décembre 1996, série de 11 ZAA 971 à 999 ZAZ 971. |
+| MF | ZBA | embedded | letters | Saint-Martin | France | non | Historique, du 25 août 2006 au 31 mai 2010, série de 11 ZBA 971 à 500 ZBJ 971. |
+| MQ | 972 | blue_band_right | numbers | Martinique | France | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et peut être choisi librement ; il figure à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant communal dans la série normale. |
+| MQ | 972 | suffix | numbers | Martinique | France | non | De 1950 au 13 octobre 2009, à la fin du numéro, par exemple 1 A 972. Dernière série normale selon Francoplaque : 489 BCQ 972. À partir d'octobre 1996, le 9 et le 7 pouvaient être superposés. En voie de retrait sur les véhicules qui n'ont pas été réimmatriculés dans le SIV. |
 | MX | 01 | suffix | numbers | Aguascalientes | México | oui | Código fiscal federal. Figure comme colonne D dans la NOM-EM-001-SCT-2-2000 ; présent sur la plaque depuis le système introduit vers 1998/2000, le plus souvent en bas, à côté du nom de l'État. Ne fait pas partie du numéro de série. |
 | MX | AGS | suffix | letters | Aguascalientes | México | oui | NOM-001-SCT-2-2016, tableau 5.1.4.2, Opción 1. La norme autorise le nom ou l'abréviation. |
 | MX | AS | suffix | letters | Aguascalientes | México | oui | NOM-001-SCT-2-2016, tableau 5.1.4.2, Opción 2, catalogue RENAPO. La norme autorise le nom ou l'abréviation. |
@@ -42233,10 +42233,10 @@ Sources : [VI](../../sources/VI.md)
 | PA | AH | prefix | letters | San Miguelito | Panamá | non | Mars 2013 : le RUVM a annoncé que les lettres identifieraient le district d'immatriculation. Distrito de Panamá, de AA0001 à AG9999 ; San Miguelito, AH et AI. Pour les séries ultérieures comme ET, aucune affectation à un district n'est documentée. On ne dispose d'aucune attestation indiquant si les paires font encore aujourd'hui l'objet de nouvelles attributions. |
 | PA | AI | prefix | letters | San Miguelito | Panamá | non | Mars 2013 : le RUVM a annoncé que les lettres identifieraient le district d'immatriculation. Distrito de Panamá, de AA0001 à AG9999 ; San Miguelito, AH et AI. Pour les séries ultérieures comme ET, aucune affectation à un district n'est documentée. On ne dispose d'aucune attestation indiquant si les paires font encore aujourd'hui l'objet de nouvelles attributions. |
 | PA | DAVID | suffix | letters | David | Chiriquí | non | Historique. Sur une plaque de 1968, le lieu d'immatriculation DAVID figure en bas de la plaque. On ne dispose d'aucune liste complète des noms de localités ou de provinces écrits en toutes lettres jusqu'en 2007. |
-| PM | SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | oui | Depuis le 7 décembre 2000 : SPM, puis un à trois chiffres et une lettre de série (p. ex. SPM 1 A). Identifie l'ensemble de la collectivité territoriale, et non Saint-Pierre ou Miquelon-Langlade séparément. Écart par rapport au format français 000 A 975, car les habitants voulaient conserver SPM. |
-| PM | SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | non | Historique du 2 janvier 1952 à 2000 : un à quatre chiffres suivis de SPM (p. ex. 9287 SPM). |
-| PM | 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | non | Historique : code territorial dans des séries spéciales, et non dans la série SPM normale. Série administrative du 2 janvier 1992 au 31 décembre 2008 au format 975D-1001A. Série garage avec le suffixe 975 attestée (0409 W 975, observée en 2011). 975N-1265A photographié à Saint-Pierre. |
-| TC | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
+| PM | SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre-et-Miquelon | oui | Depuis le 7 décembre 2000 : SPM, puis un à trois chiffres et une lettre de série (p. ex. SPM 1 A). Identifie l'ensemble de la collectivité territoriale, et non Saint-Pierre ou Miquelon-Langlade séparément. Écart par rapport au format français 000 A 975, car les habitants voulaient conserver SPM. |
+| PM | SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre-et-Miquelon | non | Historique du 2 janvier 1952 à 2000 : un à quatre chiffres suivis de SPM (p. ex. 9287 SPM). |
+| PM | 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre-et-Miquelon | non | Historique : code territorial dans des séries spéciales, et non dans la série SPM normale. Série administrative du 2 janvier 1992 au 31 décembre 2008 au format 975D-1001A. Série garage avec le suffixe 975 attestée (0409 W 975, observée en 2011). 975N-1265A photographié à Saint-Pierre. |
+| TC | TC | prefix | letters | Turks and Caicos Islands | Royaume-Uni | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
 | TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : cactus. |
 | TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : plage ; la plaque d'exemple 19532 indique le nom de l'île. |
 | TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : champs verts. |
@@ -42572,33 +42572,33 @@ Sources : [VI](../../sources/VI.md)
 | US | X | embedded | letters | Southern California | California | non | 1929 : lettres N à Z pour Southern California. Les lettres O et Q ne sont pas attestées comme attributions distinctes dans cette plage et ont été omises. |
 | US | Y | embedded | letters | Southern California | California | non | 1929 : lettres N à Z pour Southern California. Les lettres O et Q ne sont pas attestées comme attributions distinctes dans cette plage et ont été omises. |
 | US | Z | embedded | letters | Southern California | California | non | 1929 : lettres N à Z pour Southern California. Les lettres O et Q ne sont pas attestées comme attributions distinctes dans cette plage et ont été omises. |
-| US | A | embedded | letters | DMV-Büro Sacramento | California | non | 1930 selon California Highways and Public Works : 1A à 5F Sacramento. Lettre en deuxième position. 1932–1933 selon allaboutlicenseplates : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | B | embedded | letters | DMV-Büro Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | C | embedded | letters | DMV-Büro Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | D | embedded | letters | DMV-Büro Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | E | embedded | letters | DMV-Büro Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | F | embedded | letters | DMV-Büro Sacramento | California | non | 1930 : 1A–5F attribués immédiatement à Sacramento et 6F–9F plus tard. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F ; Oakland à partir de 2F. La lettre F seule ne suffit pas. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | G | embedded | letters | DMV-Büro Oakland | California | non | 1930 : 1G à 6H Oakland. Lettre en deuxième position. 1932–1933 : Oakland 2F–7G ; San Francisco à partir de 8G. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | H | embedded | letters | DMV-Büro Oakland | California | non | 1930 : 1G–6H Oakland ; 7H–7K San Francisco. La lettre H seule ne suffit pas. Lettre en deuxième position. |
-| US | H | embedded | letters | DMV-Büro San Francisco | California | non | 1930 : 7H–7K San Francisco ; 1G–6H Oakland. Lettre en deuxième position. |
-| US | K | embedded | letters | DMV-Büro San Francisco | California | non | 1930 : 7H–7K San Francisco ; Fresno à partir de 8K. Lettre en deuxième position. 1932–1933 : San Francisco jusqu'à 7K 5000 ; Fresno à partir de 7K 5001. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | K | embedded | letters | DMV-Büro Fresno | California | non | 1930 : Fresno de 8K à 9L. Lettre en deuxième position. 1932–1933 : Fresno de 7K 5001 à 9L. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | L | embedded | letters | DMV-Büro Fresno | California | non | 1930 : Fresno 8K–9L. Lettre en deuxième position. 1932–1933 : Fresno jusqu'à 9L. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | M | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles 1M–9X, sans U. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | N | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | P | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | R | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | S | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | T | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | V | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre U non attribuée. Lettre en deuxième position. 1932–1933 : Los Angeles. Lettre U non attribuée. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | W | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | X | embedded | letters | DMV-Büro Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | Y | embedded | letters | DMV-Büro Long Beach | California | non | 1930 : Long Beach 1Y–9Y. Lettre en deuxième position. 1932–1933 : Long Beach 1Y–8Y ; San Bernardino 9Y–2Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | Z | embedded | letters | DMV-Büro San Diego | California | non | 1930 : San Diego 1Z–9Z. Lettre en deuxième position. 1932–1933 : San Diego 3Z–9Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | F | embedded | letters | DMV-Büro Oakland | California | non | 1932–1933 : Oakland 2F–7G. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | G | embedded | letters | DMV-Büro San Francisco | California | non | 1932–1933 : San Francisco 8G–7K. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | Y | embedded | letters | DMV-Büro San Bernardino | California | non | 1932–1933 : San Bernardino 9Y–2Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
-| US | Z | embedded | letters | DMV-Büro San Bernardino | California | non | 1932–1933 : San Bernardino 9Y–2Z ; San Diego 3Z–9Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | A | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 selon California Highways and Public Works : 1A à 5F Sacramento. Lettre en deuxième position. 1932–1933 selon allaboutlicenseplates : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | B | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | C | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | D | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | E | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 : Sacramento. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | F | embedded | letters | Bureau du DMV de Sacramento | California | non | 1930 : 1A–5F attribués immédiatement à Sacramento et 6F–9F plus tard. Lettre en deuxième position. 1932–1933 : Sacramento 1A–1F ; Oakland à partir de 2F. La lettre F seule ne suffit pas. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | G | embedded | letters | Bureau du DMV d'Oakland | California | non | 1930 : 1G à 6H Oakland. Lettre en deuxième position. 1932–1933 : Oakland 2F–7G ; San Francisco à partir de 8G. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | H | embedded | letters | Bureau du DMV d'Oakland | California | non | 1930 : 1G–6H Oakland ; 7H–7K San Francisco. La lettre H seule ne suffit pas. Lettre en deuxième position. |
+| US | H | embedded | letters | Bureau du DMV de San Francisco | California | non | 1930 : 7H–7K San Francisco ; 1G–6H Oakland. Lettre en deuxième position. |
+| US | K | embedded | letters | Bureau du DMV de San Francisco | California | non | 1930 : 7H–7K San Francisco ; Fresno à partir de 8K. Lettre en deuxième position. 1932–1933 : San Francisco jusqu'à 7K 5000 ; Fresno à partir de 7K 5001. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | K | embedded | letters | Bureau du DMV de Fresno | California | non | 1930 : Fresno de 8K à 9L. Lettre en deuxième position. 1932–1933 : Fresno de 7K 5001 à 9L. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | L | embedded | letters | Bureau du DMV de Fresno | California | non | 1930 : Fresno 8K–9L. Lettre en deuxième position. 1932–1933 : Fresno jusqu'à 9L. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | M | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles 1M–9X, sans U. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | N | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | P | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | R | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | S | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | T | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | V | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre U non attribuée. Lettre en deuxième position. 1932–1933 : Los Angeles. Lettre U non attribuée. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | W | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | X | embedded | letters | Bureau du DMV de Los Angeles | California | non | 1930 : Los Angeles 1M–9X. Lettre en deuxième position. 1932–1933 : Los Angeles. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | Y | embedded | letters | Bureau du DMV de Long Beach | California | non | 1930 : Long Beach 1Y–9Y. Lettre en deuxième position. 1932–1933 : Long Beach 1Y–8Y ; San Bernardino 9Y–2Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | Z | embedded | letters | Bureau du DMV de San Diego | California | non | 1930 : San Diego 1Z–9Z. Lettre en deuxième position. 1932–1933 : San Diego 3Z–9Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | F | embedded | letters | Bureau du DMV d'Oakland | California | non | 1932–1933 : Oakland 2F–7G. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | G | embedded | letters | Bureau du DMV de San Francisco | California | non | 1932–1933 : San Francisco 8G–7K. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | Y | embedded | letters | Bureau du DMV de San Bernardino | California | non | 1932–1933 : San Bernardino 9Y–2Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
+| US | Z | embedded | letters | Bureau du DMV de San Bernardino | California | non | 1932–1933 : San Bernardino 9Y–2Z ; San Diego 3Z–9Z. Source unique : allaboutlicenseplates ; lettre en deuxième position. |
 | US | 1 | prefix | numbers | Denver County | Colorado | non | Numéro de comté historique 1932–1958. Denver a utilisé le code 1 pour la dernière fois en 1955. Aucun code de comté sur les voitures particulières depuis 2000. |
 | US | AA | prefix | letters | Denver County | Colorado | non | Code de comté historique à deux lettres 1959–1981, blocs effectivement attribués selon Wikipédia. |
 | US | AB | prefix | letters | Denver County | Colorado | non | Code de comté historique à deux lettres 1959–1981, blocs effectivement attribués selon Wikipédia. |
@@ -84364,8 +84364,8 @@ Sources : [VI](../../sources/VI.md)
 | US | 21 | prefix | numbers | Weston County | Wyoming | oui | Préfixe de comté sur le bord gauche de la plaque ; actuel. WYDOT et les Wyoming Statutes 31-2-204 répertorient les mêmes numéros 1–23. |
 | US | 22 | prefix | numbers | Teton County | Wyoming | oui | Préfixe de comté sur le bord gauche de la plaque ; actuel. WYDOT et les Wyoming Statutes 31-2-204 répertorient les mêmes numéros 1–23. |
 | US | 23 | prefix | numbers | Sublette County | Wyoming | oui | Préfixe de comté sur le bord gauche de la plaque ; actuel. WYDOT et les Wyoming Statutes 31-2-204 répertorient les mêmes numéros 1–23. |
-| VG | VI | prefix | letters | British Virgin Islands | Vereinigtes Königreich | non | Historique, utilisé comme préfixe uniquement en 1995–1996. Identifie le territoire, et non une sous-région. |
-| VI | C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | oui | Code d'île depuis 1939, actuel. Format actuel : C AB 123. |
-| VI | T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | oui | Code d'île depuis 1939. Jusqu'en 1974, également Saint John ; depuis 1975, uniquement Saint Thomas. Format actuel : T AB 123. |
-| VI | T | prefix | letters | Saint John | Amerikanische Jungferninseln | non | Sur la période 1939–1974, Saint John partageait le code T avec Saint Thomas. |
-| VI | J | prefix | letters | Saint John | Amerikanische Jungferninseln | oui | Code d'île depuis 1975, actuel. Format actuel : J AB 123. |
+| VG | VI | prefix | letters | British Virgin Islands | Royaume-Uni | non | Historique, utilisé comme préfixe uniquement en 1995–1996. Identifie le territoire, et non une sous-région. |
+| VI | C | prefix | letters | Saint Croix | Îles Vierges des États-Unis | oui | Code d'île depuis 1939, actuel. Format actuel : C AB 123. |
+| VI | T | prefix | letters | Saint Thomas | Îles Vierges des États-Unis | oui | Code d'île depuis 1939. Jusqu'en 1974, également Saint John ; depuis 1975, uniquement Saint Thomas. Format actuel : T AB 123. |
+| VI | T | prefix | letters | Saint John | Îles Vierges des États-Unis | non | Sur la période 1939–1974, Saint John partageait le code T avec Saint Thomas. |
+| VI | J | prefix | letters | Saint John | Îles Vierges des États-Unis | oui | Code d'île depuis 1975, actuel. Format actuel : J AB 123. |

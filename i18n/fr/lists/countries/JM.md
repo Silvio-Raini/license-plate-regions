@@ -31,26 +31,26 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| J | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| K | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| N | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| R | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| V | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| Y | prefix | letters | Kingston | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| B | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| F | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| Z | prefix | letters | Saint Andrew | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| C | prefix | letters | Saint Thomas | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| D | prefix | letters | Portland | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| E | prefix | letters | Saint Mary | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| G | prefix | letters | Saint Ann | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| H | prefix | letters | Trelawny | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| L | prefix | letters | Saint James | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| M | prefix | letters | Hanover | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| P | prefix | letters | Westmoreland | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| S | prefix | letters | Saint Elizabeth | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| T | prefix | letters | Manchester | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| W | prefix | letters | Manchester | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| U | prefix | letters | Clarendon | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
-| X | prefix | letters | Saint Catherine | Jamaika | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| A | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| J | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| K | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| N | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| R | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| V | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| Y | prefix | letters | Kingston | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| B | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| F | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| Z | prefix | letters | Saint Andrew | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| C | prefix | letters | Saint Thomas | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| D | prefix | letters | Portland | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| E | prefix | letters | Saint Mary | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| G | prefix | letters | Saint Ann | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| H | prefix | letters | Trelawny | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| L | prefix | letters | Saint James | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| M | prefix | letters | Hanover | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| P | prefix | letters | Westmoreland | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| S | prefix | letters | Saint Elizabeth | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| T | prefix | letters | Manchester | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| W | prefix | letters | Manchester | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| U | prefix | letters | Clarendon | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |
+| X | prefix | letters | Saint Catherine | Jamaïque | non | Historique, jusqu'en 1973 : la première lettre désigne la parish. Kingston, Saint Andrew et Manchester avaient plusieurs lettres. |

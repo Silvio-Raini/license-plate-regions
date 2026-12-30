@@ -10,7 +10,7 @@
 
 # Île Norfolk (NF)
 
-**Actuel :** Numéro d'ordre purement numérique, noir sur fond jaune. En haut figure `N·I` ou `N.I`. Les photos de `2·661`, `3•203` et `1•935` montrent l'inscription. matriculasdelmundo (23.12.2026) et plates.gaja.hu confirment `N.I` / `N·I` sur la série en cours depuis 1960.
+**Actuel :** Numéro d'ordre purement numérique, noir sur fond jaune. En haut figure `N·I` ou `N.I`. Les photos de `2·661`, `3•203` et `1•935` montrent l'inscription. matriculasdelmundo (23 décembre 2026) et plates.gaja.hu confirment `N.I` / `N·I` sur la série en cours depuis 1960.
 
 **Jeu de données :** 2 entrées. `NI` est actif, `N/I` historique.
 
@@ -31,7 +31,7 @@
 
 ## Sources
 
-# Sources NF (consultées le 30.12.2026)
+# Sources NF (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html
@@ -45,5 +45,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | oui | Figure actuellement sous la forme de l'inscription N·I ou N.I en haut des plaques jaunes ; le numéro d'ordre lui-même est purement numérique. Historiquement, de la Seconde Guerre mondiale à mars 1960, également utilisé comme préfixe devant le numéro, écrit NI ou en lettres superposées. position prefix, car le schéma ne prévoit pas de bande supérieure. |
-| N/I | prefix | letters | Norfolk Island | Norfolkinsel | non | Historique, jusqu'en mars 1960, format N/I devant le numéro. Attesté uniquement sur dna.nl. |
+| NI | prefix | letters | Norfolk Island | Île Norfolk | oui | Figure actuellement sous la forme de l'inscription N·I ou N.I en haut des plaques jaunes ; le numéro d'ordre lui-même est purement numérique. Historiquement, de la Seconde Guerre mondiale à mars 1960, également utilisé comme préfixe devant le numéro, écrit NI ou en lettres superposées. position prefix, car le schéma ne prévoit pas de bande supérieure. |
+| N/I | prefix | letters | Norfolk Island | Île Norfolk | non | Historique, jusqu'en mars 1960, format N/I devant le numéro. Attesté uniquement sur dna.nl. |

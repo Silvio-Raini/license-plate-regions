@@ -38,15 +38,15 @@ Para Nyanga, Ogooué-Ivindo y Ogooué-Lolo en el sistema de 1962, rendszam.guru 
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| G1 | embedded | alphanumeric | Estuaire | Gabun | no | Histórico hasta 2013, formato 1234 G1 A. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
-| G2 | embedded | alphanumeric | Haut-Ogooué | Gabun | no | Histórico hasta 2013. |
-| G3 | embedded | alphanumeric | Moyen-Ogooué | Gabun | no | Histórico hasta 2013. |
-| G4 | embedded | alphanumeric | Ngounié | Gabun | no | Histórico hasta 2013. |
-| G5 | embedded | alphanumeric | Nyanga | Gabun | no | Histórico hasta 2013. |
-| G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabun | no | Histórico hasta 2013. |
-| G7 | embedded | alphanumeric | Ogooué-Lolo | Gabun | no | Histórico hasta 2013. |
-| G8 | embedded | alphanumeric | Ogooué-Maritime | Gabun | no | Histórico hasta 2013. |
-| G9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico hasta 2013. |
+| G1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico hasta 2013, formato 1234 G1 A. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
+| G2 | embedded | alphanumeric | Haut-Ogooué | Gabón | no | Histórico hasta 2013. |
+| G3 | embedded | alphanumeric | Moyen-Ogooué | Gabón | no | Histórico hasta 2013. |
+| G4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico hasta 2013. |
+| G5 | embedded | alphanumeric | Nyanga | Gabón | no | Histórico hasta 2013. |
+| G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabón | no | Histórico hasta 2013. |
+| G7 | embedded | alphanumeric | Ogooué-Lolo | Gabón | no | Histórico hasta 2013. |
+| G8 | embedded | alphanumeric | Ogooué-Maritime | Gabón | no | Histórico hasta 2013. |
+| G9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico hasta 2013. |
 | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Histórico, código de ciudad. kingkong y matriculasdelmundo, este último para 1972–1989. |
 | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | no | Histórico, código de ciudad. Solo kingkong. |
 | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | no | Histórico, código de ciudad. Solo kingkong. La fuente escribe Lambraéné. |
@@ -54,11 +54,11 @@ Para Nyanga, Ogooué-Ivindo y Ogooué-Lolo en el sistema de 1962, rendszam.guru 
 | GP8 | embedded | alphanumeric | Port-Gentil | Ogooué-Maritime | no | Histórico, código de ciudad. Solo kingkong. |
 | GB9 | embedded | alphanumeric | Bitam | Woleu-Ntem | no | Histórico, código de ciudad. kingkong y matriculasdelmundo. |
 | GY9 | embedded | alphanumeric | Oyem | Woleu-Ntem | no | Histórico, código de ciudad. Solo kingkong. |
-| L1 | embedded | alphanumeric | Estuaire | Gabun | no | Histórico 1962–1989. rendszam.guru recoge el componente territorial sin la G nacional. |
-| D2 | embedded | alphanumeric | Haut-Ogooué | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| R3 | embedded | alphanumeric | Moyen-Ogooué | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| M4 | embedded | alphanumeric | Ngounié | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| P8 | embedded | alphanumeric | Ogooué-Maritime | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| B9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico 1962–1989, parte norte en torno a Bitam. rendszam.guru. |
-| Y9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico 1962–1989, parte sur en torno a Oyem. rendszam.guru. |
+| L1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico 1962–1989. rendszam.guru recoge el componente territorial sin la G nacional. |
+| D2 | embedded | alphanumeric | Haut-Ogooué | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| R3 | embedded | alphanumeric | Moyen-Ogooué | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| M4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| P8 | embedded | alphanumeric | Ogooué-Maritime | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| B9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico 1962–1989, parte norte en torno a Bitam. rendszam.guru. |
+| Y9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico 1962–1989, parte sur en torno a Oyem. rendszam.guru. |
 | 1 | prefix | numbers | Gabon | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito identificaba el Gabón francés. El segundo y el tercer dígito establecían subdivisiones adicionales; se desconoce esa correspondencia. |

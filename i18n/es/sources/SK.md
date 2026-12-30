@@ -1,4 +1,4 @@
-# Fuentes SK (consultadas el 30.12.2026)
+# Fuentes SK (consultadas el 30 de diciembre de 2026)
 
 - Reglamento 9/2009 Z. z., tabla de distritos (oficial): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
 - Versión que incluye el §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html

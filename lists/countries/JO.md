@@ -40,5 +40,5 @@ Since 2007, the number before the hyphen has indicated the vehicle class. ROADPO
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AQ | prefix | letters | Aqaba Special Economic Zone | Jordanien | yes | Since the cabinet decision of July 2025, the identifier for vehicles of the Aqaba Special Economic Zone, with the text سلطة العقبة. Applies to the authority's vehicles, not to private vehicles in Aqaba Governorate. |
-| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanien | no | Historical, from 2007: numeric code 6 for vehicles of the Aqaba Special Economic Zone. Replaced by AQ in 2025; numeric codes 1 to 9 were released for private plates. |
+| AQ | prefix | letters | Aqaba Special Economic Zone | Jordan | yes | Since the cabinet decision of July 2025, the identifier for vehicles of the Aqaba Special Economic Zone, with the text سلطة العقبة. Applies to the authority's vehicles, not to private vehicles in Aqaba Governorate. |
+| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordan | no | Historical, from 2007: numeric code 6 for vehicles of the Aqaba Special Economic Zone. Replaced by AQ in 2025; numeric codes 1 to 9 were released for private plates. |

@@ -21,7 +21,7 @@
 
 ## Sources
 
-# Sources SI (Slovénie), consultées le 30.12.2026
+# Sources SI (Slovénie), consultées le 30 décembre 2026
 
 ## Sources officielles
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -39,14 +39,14 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CE | prefix | letters | Celje | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| KP | prefix | letters | Koper | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Izola, Koper, Piran, Sežana, Ilirska Bistrica. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| KR | prefix | letters | Kranj | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| KK | prefix | letters | Krško | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Brežice, Krško, Sevnica. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| LJ | prefix | letters | Ljubljana | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| MB | prefix | letters | Maribor | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| MS | prefix | letters | Murska Sobota | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Gornja Radgona, Lendava, Ljutomer, Murska Sobota. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| GO | prefix | letters | Nova Gorica | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Ajdovščina, Idrija, Nova Gorica, Tolmin. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| NM | prefix | letters | Novo mesto | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Črnomelj, Metlika, Novo mesto, Trebnje. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| PO | prefix | letters | Postojna | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Postojna. Les armoiries communales placées après le code indiquent l'unité administrative. |
-| SG | prefix | letters | Slovenj Gradec | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| CE | prefix | letters | Celje | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| KP | prefix | letters | Koper | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Izola, Koper, Piran, Sežana, Ilirska Bistrica. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| KR | prefix | letters | Kranj | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| KK | prefix | letters | Krško | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Brežice, Krško, Sevnica. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| LJ | prefix | letters | Ljubljana | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| MB | prefix | letters | Maribor | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| MS | prefix | letters | Murska Sobota | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Gornja Radgona, Lendava, Ljutomer, Murska Sobota. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| GO | prefix | letters | Nova Gorica | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Ajdovščina, Idrija, Nova Gorica, Tolmin. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| NM | prefix | letters | Novo mesto | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Črnomelj, Metlika, Novo mesto, Trebnje. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| PO | prefix | letters | Postojna | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Postojna. Les armoiries communales placées après le code indiquent l'unité administrative. |
+| SG | prefix | letters | Slovenj Gradec | Slovénie | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. Les armoiries communales placées après le code indiquent l'unité administrative. |

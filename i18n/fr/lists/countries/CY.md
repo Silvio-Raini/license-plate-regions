@@ -31,9 +31,9 @@ Uniquement les lettres de district antérieures à 1930 (N, LL, F, L, P, K), tou
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| N | prefix | letters | Lefkosia | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
-| LL | prefix | letters | Lemesos | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
-| F | prefix | letters | Ammochostos | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
-| L | prefix | letters | Larnaka | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
-| P | prefix | letters | Pafos | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
-| K | prefix | letters | Keryneia | Zypern | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| N | prefix | letters | Lefkosia | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| LL | prefix | letters | Lemesos | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| F | prefix | letters | Ammochostos | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| L | prefix | letters | Larnaka | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| P | prefix | letters | Pafos | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |
+| K | prefix | letters | Keryneia | Chypre | non | Historique, jusqu'en 1930 : lettre de district devant le numéro (001–999). |

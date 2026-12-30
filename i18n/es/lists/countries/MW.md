@@ -36,39 +36,39 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Southern Region | Malawi | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
-| CA | prefix | letters | Central Region | Malawi | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
-| NA | prefix | letters | Northern Region | Malawi | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
-| CP | prefix | letters | Chitipa | Malawi | sí | Código de distrito según el Second Schedule. |
-| KA | prefix | letters | Karonga | Malawi | sí | Código de distrito según el Second Schedule. |
-| RU | prefix | letters | Rumphi | Malawi | sí | Código de distrito según el Second Schedule. Rumpi hasta 1971. |
-| MZ | prefix | letters | Mzimba | Malawi | sí | Código de distrito según el Second Schedule. |
-| NB | prefix | letters | Nkhata Bay | Malawi | sí | Código de distrito según el Second Schedule. |
-| LA | prefix | letters | Likoma | Malawi | sí | Distrito desde 1998, antes parte de Nkhata Bay. Second Schedule. |
-| KU | prefix | letters | Kasungu | Malawi | sí | Código de distrito según el Second Schedule. |
-| KK | prefix | letters | Nkhotakota | Malawi | sí | Código de distrito según el Second Schedule. Nombre antiguo: Kota Kota. |
-| NS | prefix | letters | Ntchisi | Malawi | sí | Código de distrito según el Second Schedule. Nchisi hasta 1971. |
-| DA | prefix | letters | Dowa | Malawi | sí | Código de distrito según el Second Schedule. |
-| MC | prefix | letters | Mchinji | Malawi | sí | Código de distrito según el Second Schedule. Sucesor del antiguo Fort Manning colonial. |
-| LL | prefix | letters | Lilongwe | Malawi | sí | Código de distrito según el Second Schedule. |
-| SA | prefix | letters | Salima | Malawi | sí | Código de distrito según el Second Schedule. |
-| DZ | prefix | letters | Dedza | Malawi | sí | Código de distrito según el Second Schedule. |
-| NU | prefix | letters | Ntcheu | Malawi | sí | Código de distrito según el Second Schedule. Ncheu hasta 1971. |
-| MH | prefix | letters | Mangochi | Malawi | sí | Código de distrito según el Second Schedule. Llamado Fort Johnson hasta su cambio de nombre en 1971. |
-| MHG | prefix | letters | Machinga | Malawi | sí | Código de distrito según el Second Schedule. |
-| ZA | prefix | letters | Zomba | Malawi | sí | Código de distrito según el Second Schedule. |
-| MN | prefix | letters | Mwanza | Malawi | sí | Distrito desde 1971, segregado de Blantyre. Second Schedule. |
-| BT | prefix | letters | Blantyre | Malawi | sí | Código de distrito según el Second Schedule y el formulario MVRA/01-2015. rendszam.guru no recoge BT y asigna Blantyre a la serie B*. |
-| CZ | prefix | letters | Chiradzulu | Malawi | sí | Desde 1998, cuando se agotó la serie CR. Second Schedule. |
-| MJ | prefix | letters | Mulanje | Malawi | sí | Código de distrito según el Second Schedule. Mlanje hasta 1971. |
-| CK | prefix | letters | Chikhwawa | Malawi | sí | Código de distrito según el Second Schedule. |
-| TO | prefix | letters | Thyolo | Malawi | sí | Código de distrito según el Second Schedule. Nombre colonial: Cholo, código CO. |
-| NE | prefix | letters | Nsanje | Malawi | sí | Código de distrito según el Second Schedule. Sucesor de Port Herald. |
-| PE | prefix | letters | Phalombe | Malawi | sí | Distrito desde 1998, formado a partir de Mulanje. Second Schedule. |
-| BLK | prefix | letters | Balaka | Malawi | sí | Distrito desde 1998, formado a partir de Machinga. Second Schedule. |
-| NN | prefix | letters | Neno | Malawi | sí | En el formulario MVRA/01-2015 y en rendszam.guru. Neno no figura en el Second Schedule consultado. Distrito desde 2003, formado a partir de Mwanza. |
-| CR | prefix | letters | Chiradzulu district | Malawi | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
-| FJ | prefix | letters | Fort Johnson district | Malawi | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
+| B | prefix | letters | Southern Region | Malaui | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
+| CA | prefix | letters | Central Region | Malaui | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
+| NA | prefix | letters | Northern Region | Malaui | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
+| CP | prefix | letters | Chitipa | Malaui | sí | Código de distrito según el Second Schedule. |
+| KA | prefix | letters | Karonga | Malaui | sí | Código de distrito según el Second Schedule. |
+| RU | prefix | letters | Rumphi | Malaui | sí | Código de distrito según el Second Schedule. Rumpi hasta 1971. |
+| MZ | prefix | letters | Mzimba | Malaui | sí | Código de distrito según el Second Schedule. |
+| NB | prefix | letters | Nkhata Bay | Malaui | sí | Código de distrito según el Second Schedule. |
+| LA | prefix | letters | Likoma | Malaui | sí | Distrito desde 1998, antes parte de Nkhata Bay. Second Schedule. |
+| KU | prefix | letters | Kasungu | Malaui | sí | Código de distrito según el Second Schedule. |
+| KK | prefix | letters | Nkhotakota | Malaui | sí | Código de distrito según el Second Schedule. Nombre antiguo: Kota Kota. |
+| NS | prefix | letters | Ntchisi | Malaui | sí | Código de distrito según el Second Schedule. Nchisi hasta 1971. |
+| DA | prefix | letters | Dowa | Malaui | sí | Código de distrito según el Second Schedule. |
+| MC | prefix | letters | Mchinji | Malaui | sí | Código de distrito según el Second Schedule. Sucesor del antiguo Fort Manning colonial. |
+| LL | prefix | letters | Lilongwe | Malaui | sí | Código de distrito según el Second Schedule. |
+| SA | prefix | letters | Salima | Malaui | sí | Código de distrito según el Second Schedule. |
+| DZ | prefix | letters | Dedza | Malaui | sí | Código de distrito según el Second Schedule. |
+| NU | prefix | letters | Ntcheu | Malaui | sí | Código de distrito según el Second Schedule. Ncheu hasta 1971. |
+| MH | prefix | letters | Mangochi | Malaui | sí | Código de distrito según el Second Schedule. Llamado Fort Johnson hasta su cambio de nombre en 1971. |
+| MHG | prefix | letters | Machinga | Malaui | sí | Código de distrito según el Second Schedule. |
+| ZA | prefix | letters | Zomba | Malaui | sí | Código de distrito según el Second Schedule. |
+| MN | prefix | letters | Mwanza | Malaui | sí | Distrito desde 1971, segregado de Blantyre. Second Schedule. |
+| BT | prefix | letters | Blantyre | Malaui | sí | Código de distrito según el Second Schedule y el formulario MVRA/01-2015. rendszam.guru no recoge BT y asigna Blantyre a la serie B*. |
+| CZ | prefix | letters | Chiradzulu | Malaui | sí | Desde 1998, cuando se agotó la serie CR. Second Schedule. |
+| MJ | prefix | letters | Mulanje | Malaui | sí | Código de distrito según el Second Schedule. Mlanje hasta 1971. |
+| CK | prefix | letters | Chikhwawa | Malaui | sí | Código de distrito según el Second Schedule. |
+| TO | prefix | letters | Thyolo | Malaui | sí | Código de distrito según el Second Schedule. Nombre colonial: Cholo, código CO. |
+| NE | prefix | letters | Nsanje | Malaui | sí | Código de distrito según el Second Schedule. Sucesor de Port Herald. |
+| PE | prefix | letters | Phalombe | Malaui | sí | Distrito desde 1998, formado a partir de Mulanje. Second Schedule. |
+| BLK | prefix | letters | Balaka | Malaui | sí | Distrito desde 1998, formado a partir de Machinga. Second Schedule. |
+| NN | prefix | letters | Neno | Malaui | sí | En el formulario MVRA/01-2015 y en rendszam.guru. Neno no figura en el Second Schedule consultado. Distrito desde 2003, formado a partir de Mwanza. |
+| CR | prefix | letters | Chiradzulu district | Malaui | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
+| FJ | prefix | letters | Fort Johnson district | Malaui | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
 | CE | prefix | letters | Chinteche district | Nyasaland | no | Histórico. Formado a partir de West Nyasa en 1943, rebautizado Nkhata Bay en 1958 con el nuevo código NB. Fuente: rendszam.guru. |
 | CO | prefix | letters | Cholo district | Nyasaland | no | Histórico. Más tarde Thyolo, código TO. Fuente: rendszam.guru. |
 | CS | prefix | letters | Central Shire district | Nyasaland | no | Histórico hasta 1943, luego absorbido por Blantyre. Fuente: rendszam.guru. |

@@ -32,13 +32,13 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 71 | suffix | numbers | Ndzuwani (Anjouan) | Komoren | yes | Since the series of around 1993. The last two digits correspond to the telephone area code. Sources: rendszam.guru, kingkong, Comoresinfos 2012. |
-| 72 | suffix | numbers | Mwali (Mohéli) | Komoren | yes | Since the series of around 1993. Sources: rendszam.guru, kingkong. |
-| 73 | suffix | numbers | Ngazidja (Grande Comore) | Komoren | yes | Since the series of around 1993. On Grande Comore, 999 Z 73 was followed by the series 001 AA 73. Sources: rendszam.guru, Comoresinfos 2012. |
-| MA | suffix | letters | Mwali (Mohéli) | Komoren | no | Historical local series, format 123 W MA. rendszam.guru cites no photograph. Mayotte is recorded under FR, not here. |
-| ND | suffix | letters | Ndzuwani (Anjouan) | Komoren | no | Historical local series, format 123 W ND. rendszam.guru cites no photograph. |
-| NG | suffix | letters | Ngazidja (Grande Comore) | Komoren | no | Historical local series, format 123 W NG. rendszam.guru cites no photograph. |
-| MOC | suffix | letters | Mwali (Mohéli) | Komoren | no | Temporary 1978 series. Source: rendszam.guru. |
-| NDC | suffix | letters | Ndzuwani (Anjouan) | Komoren | no | Temporary 1978 series. Source: rendszam.guru. |
-| NGC | suffix | letters | Ngazidja (Grande Comore) | Komoren | no | Temporary 1978 series. Source: rendszam.guru. |
-| C | suffix | letters | Comores | Komoren | no | Colonial period: the Comoros were a dependency within Madagascar; plates with the suffix C. Also applied on Mayotte, which is now recorded under FR. Source: rendszam.guru, codes of the colony of Madagascar. |
+| 71 | suffix | numbers | Ndzuwani (Anjouan) | Comoros | yes | Since the series of around 1993. The last two digits correspond to the telephone area code. Sources: rendszam.guru, kingkong, Comoresinfos 2012. |
+| 72 | suffix | numbers | Mwali (Mohéli) | Comoros | yes | Since the series of around 1993. Sources: rendszam.guru, kingkong. |
+| 73 | suffix | numbers | Ngazidja (Grande Comore) | Comoros | yes | Since the series of around 1993. On Grande Comore, 999 Z 73 was followed by the series 001 AA 73. Sources: rendszam.guru, Comoresinfos 2012. |
+| MA | suffix | letters | Mwali (Mohéli) | Comoros | no | Historical local series, format 123 W MA. rendszam.guru cites no photograph. Mayotte is recorded under FR, not here. |
+| ND | suffix | letters | Ndzuwani (Anjouan) | Comoros | no | Historical local series, format 123 W ND. rendszam.guru cites no photograph. |
+| NG | suffix | letters | Ngazidja (Grande Comore) | Comoros | no | Historical local series, format 123 W NG. rendszam.guru cites no photograph. |
+| MOC | suffix | letters | Mwali (Mohéli) | Comoros | no | Temporary 1978 series. Source: rendszam.guru. |
+| NDC | suffix | letters | Ndzuwani (Anjouan) | Comoros | no | Temporary 1978 series. Source: rendszam.guru. |
+| NGC | suffix | letters | Ngazidja (Grande Comore) | Comoros | no | Temporary 1978 series. Source: rendszam.guru. |
+| C | suffix | letters | Comores | Comoros | no | Colonial period: the Comoros were a dependency within Madagascar; plates with the suffix C. Also applied on Mayotte, which is now recorded under FR. Source: rendszam.guru, codes of the colony of Madagascar. |

@@ -28,14 +28,14 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Saint Andrew | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| E | prefix | letters | Saint Peter | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| G | prefix | letters | Saint George | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| J | prefix | letters | Saint John | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| L | prefix | letters | Saint Lucy | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| M | prefix | letters | Saint Michael | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| O | prefix | letters | Saint Joseph | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| P | prefix | letters | Saint Philip | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| S | prefix | letters | Saint James | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| T | prefix | letters | Saint Thomas | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
-| X | prefix | letters | Christ Church | Barbados | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| A | prefix | letters | Saint Andrew | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| E | prefix | letters | Saint Peter | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| G | prefix | letters | Saint George | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| J | prefix | letters | Saint John | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| L | prefix | letters | Saint Lucy | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| M | prefix | letters | Saint Michael | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| O | prefix | letters | Saint Joseph | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| P | prefix | letters | Saint Philip | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| S | prefix | letters | Saint James | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| T | prefix | letters | Saint Thomas | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |
+| X | prefix | letters | Christ Church | Barbade | oui | Lettre de la paroisse au début ; après 9999 s'ajoute une lettre de série (p. ex. MA, XF). |

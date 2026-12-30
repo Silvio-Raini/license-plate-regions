@@ -1,4 +1,4 @@
-# Fuentes LU (consultadas el 30.12.2026)
+# Fuentes LU (consultadas el 30 de diciembre de 2026)
 
 - https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/numero-immatriculation.html (oficial)
 - https://snca.public.lu/dam-assets/publications/imm/Aspect-des-plaques.pdf (oficial)

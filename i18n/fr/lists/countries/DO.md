@@ -32,4 +32,4 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | embedded | letters | Santo Domingo | Dominikanische Republik | non | Historique 1996–2003, format LA-B123 : la deuxième lettre désigne Santo Domingo selon Plate Planet. Il manque une liste complète des Collecturías. |
+| B | embedded | letters | Santo Domingo | République dominicaine | non | Historique 1996–2003, format LA-B123 : la deuxième lettre désigne Santo Domingo selon Plate Planet. Il manque une liste complète des Collecturías. |

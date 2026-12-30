@@ -35,5 +35,5 @@ Solo las dos letras históricas documentadas de las oficinas, `B` y `K`, ambas c
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Brunei-Muara | Brunei | no | Histórico hasta 2006: oficina de matriculación de Brunei-Muara. La letra se sigue asignando, sin significado regional. |
-| K | prefix | letters | Belait | Brunei | no | Histórico hasta 2006: oficina de matriculación de Kuala Belait. De KA a KH, exclusivamente allí; a partir de KJ, también Bandar Seri Begawan. |
+| B | prefix | letters | Brunei-Muara | Brunéi | no | Histórico hasta 2006: oficina de matriculación de Brunei-Muara. La letra se sigue asignando, sin significado regional. |
+| K | prefix | letters | Belait | Brunéi | no | Histórico hasta 2006: oficina de matriculación de Kuala Belait. De KA a KH, exclusivamente allí; a partir de KJ, también Bandar Seri Begawan. |

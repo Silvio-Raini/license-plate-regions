@@ -13,5 +13,5 @@
 ## Gaps
 - The historical tables come from en.wikipedia. Only the interwar period has been cross-checked against ru.wikipedia. Discrepancies there: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - The 1913 codes (written with a space in the source, e.g. “P t”) are written here without the space.
-- City codes from 1908–1913 other than Bc are missing, as are the short-lived Transnistria plates of 1941–1944 (`Tr-Nummer-Ortskürzel`, only Ods documented).
+- City codes from 1908–1913 other than Bc are missing, as are the short-lived Transnistria plates of 1941–1944 (`Tr-number-locality code`, only Ods documented).
 - Yellow municipal plates (with no uniform format) are not recorded.

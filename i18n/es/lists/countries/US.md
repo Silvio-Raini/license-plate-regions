@@ -1,7 +1,7 @@
 # Estados Unidos (US)
 
 - Continente: América del Norte
-- Registros: 42121 (1989 activos, 40132 inactivos)
+- Registros: 42.121 (1.989 activos, 40.132 inactivos)
 - Datos: [`US.json`](../../data/countries/US.json)
 - Notas: [`US.md`](../../notes/US.md)
 - Fuentes: [`US.md`](../../sources/US.md)
@@ -58,7 +58,7 @@ Arizona: códigos de condado 1922–1944 y nombres de condado 1936–1938; Arkan
 
 ## Parte 2: de Nebraska a Wyoming
 
-Datos del 30 de diciembre de 2026. 26 043 registros, de los cuales 729 son activos y 25 314 históricos.
+Datos del 30 de diciembre de 2026. 26.043 registros, de los cuales 729 son activos y 25.314 históricos.
 
 Los estados sin registro propio en el archivo JSON no tienen en las placas estándar códigos de condado actuales ni históricamente documentados. Es el caso de North Dakota, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Vermont, Virginia, West Virginia y Wisconsin. West Virginia codifica el mes de vencimiento, no el condado. Wisconsin codificaba antes las clases de peso.
 
@@ -537,33 +537,33 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 | X | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
 | Y | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
 | Z | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| A | embedded | letters | DMV-Büro Sacramento | California | no | 1930 según California Highways and Public Works: de 1A a 5F Sacramento. Letra en segunda posición. 1932–1933 según allaboutlicenseplates: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| B | embedded | letters | DMV-Büro Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| C | embedded | letters | DMV-Büro Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| D | embedded | letters | DMV-Büro Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| E | embedded | letters | DMV-Büro Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| F | embedded | letters | DMV-Büro Sacramento | California | no | 1930: 1A–5F asignados de inmediato a Sacramento y 6F–9F más tarde. Letra en segunda posición. 1932–1933: Sacramento 1A–1F; Oakland a partir de 2F. La letra F por sí sola no basta. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| G | embedded | letters | DMV-Büro Oakland | California | no | 1930: de 1G a 6H Oakland. Letra en segunda posición. 1932–1933: Oakland 2F–7G; San Francisco a partir de 8G. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| H | embedded | letters | DMV-Büro Oakland | California | no | 1930: 1G–6H Oakland; 7H–7K San Francisco. La letra H por sí sola no basta. Letra en segunda posición. |
-| H | embedded | letters | DMV-Büro San Francisco | California | no | 1930: 7H–7K San Francisco; 1G–6H Oakland. Letra en segunda posición. |
-| K | embedded | letters | DMV-Büro San Francisco | California | no | 1930: 7H–7K San Francisco; Fresno a partir de 8K. Letra en segunda posición. 1932–1933: San Francisco hasta 7K 5000; Fresno a partir de 7K 5001. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| K | embedded | letters | DMV-Büro Fresno | California | no | 1930: Fresno de 8K a 9L. Letra en segunda posición. 1932–1933: Fresno de 7K 5001 a 9L. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| L | embedded | letters | DMV-Büro Fresno | California | no | 1930: Fresno 8K–9L. Letra en segunda posición. 1932–1933: Fresno hasta 9L. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| M | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles 1M–9X, sin la U. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| N | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| P | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| R | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| S | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| T | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| V | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra U no asignada. Letra en segunda posición. 1932–1933: Los Angeles. Letra U no asignada. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| W | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| X | embedded | letters | DMV-Büro Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| Y | embedded | letters | DMV-Büro Long Beach | California | no | 1930: Long Beach 1Y–9Y. Letra en segunda posición. 1932–1933: Long Beach 1Y–8Y; San Bernardino 9Y–2Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| Z | embedded | letters | DMV-Büro San Diego | California | no | 1930: San Diego 1Z–9Z. Letra en segunda posición. 1932–1933: San Diego 3Z–9Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| F | embedded | letters | DMV-Büro Oakland | California | no | 1932–1933: Oakland 2F–7G. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| G | embedded | letters | DMV-Büro San Francisco | California | no | 1932–1933: San Francisco 8G–7K. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| Y | embedded | letters | DMV-Büro San Bernardino | California | no | 1932–1933: San Bernardino 9Y–2Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
-| Z | embedded | letters | DMV-Büro San Bernardino | California | no | 1932–1933: San Bernardino 9Y–2Z; San Diego 3Z–9Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| A | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930 según California Highways and Public Works: de 1A a 5F Sacramento. Letra en segunda posición. 1932–1933 según allaboutlicenseplates: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| B | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| C | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| D | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| E | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| F | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: 1A–5F asignados de inmediato a Sacramento y 6F–9F más tarde. Letra en segunda posición. 1932–1933: Sacramento 1A–1F; Oakland a partir de 2F. La letra F por sí sola no basta. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| G | embedded | letters | Oficina del DMV de Oakland | California | no | 1930: de 1G a 6H Oakland. Letra en segunda posición. 1932–1933: Oakland 2F–7G; San Francisco a partir de 8G. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| H | embedded | letters | Oficina del DMV de Oakland | California | no | 1930: 1G–6H Oakland; 7H–7K San Francisco. La letra H por sí sola no basta. Letra en segunda posición. |
+| H | embedded | letters | Oficina del DMV de San Francisco | California | no | 1930: 7H–7K San Francisco; 1G–6H Oakland. Letra en segunda posición. |
+| K | embedded | letters | Oficina del DMV de San Francisco | California | no | 1930: 7H–7K San Francisco; Fresno a partir de 8K. Letra en segunda posición. 1932–1933: San Francisco hasta 7K 5000; Fresno a partir de 7K 5001. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| K | embedded | letters | Oficina del DMV de Fresno | California | no | 1930: Fresno de 8K a 9L. Letra en segunda posición. 1932–1933: Fresno de 7K 5001 a 9L. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| L | embedded | letters | Oficina del DMV de Fresno | California | no | 1930: Fresno 8K–9L. Letra en segunda posición. 1932–1933: Fresno hasta 9L. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| M | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles 1M–9X, sin la U. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| N | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| P | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| R | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| S | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| T | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| V | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra U no asignada. Letra en segunda posición. 1932–1933: Los Angeles. Letra U no asignada. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| W | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| X | embedded | letters | Oficina del DMV de Los Angeles | California | no | 1930: Los Angeles 1M–9X. Letra en segunda posición. 1932–1933: Los Angeles. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| Y | embedded | letters | Oficina del DMV de Long Beach | California | no | 1930: Long Beach 1Y–9Y. Letra en segunda posición. 1932–1933: Long Beach 1Y–8Y; San Bernardino 9Y–2Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| Z | embedded | letters | Oficina del DMV de San Diego | California | no | 1930: San Diego 1Z–9Z. Letra en segunda posición. 1932–1933: San Diego 3Z–9Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| F | embedded | letters | Oficina del DMV de Oakland | California | no | 1932–1933: Oakland 2F–7G. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| G | embedded | letters | Oficina del DMV de San Francisco | California | no | 1932–1933: San Francisco 8G–7K. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| Y | embedded | letters | Oficina del DMV de San Bernardino | California | no | 1932–1933: San Bernardino 9Y–2Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
+| Z | embedded | letters | Oficina del DMV de San Bernardino | California | no | 1932–1933: San Bernardino 9Y–2Z; San Diego 3Z–9Z. Fuente única: allaboutlicenseplates; letra en segunda posición. |
 | 1 | prefix | numbers | Denver County | Colorado | no | Número de condado histórico 1932–1958. Denver usó el código 1 por última vez en 1955. Sin códigos de condado en los turismos desde 2000. |
 | AA | prefix | letters | Denver County | Colorado | no | Código de condado histórico de dos letras 1959–1981, bloques efectivamente asignados según Wikipedia. |
 | AB | prefix | letters | Denver County | Colorado | no | Código de condado histórico de dos letras 1959–1981, bloques efectivamente asignados según Wikipedia. |

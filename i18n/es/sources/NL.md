@@ -1,4 +1,4 @@
-# Fuentes NL (consultadas el 30.12.2026)
+# Fuentes NL (consultadas el 30 de diciembre de 2026)
 
 - https://kentekenkennis.nl/historie (letras provinciales 1906–1951)
 - https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (letras de zona de las placas temporales)

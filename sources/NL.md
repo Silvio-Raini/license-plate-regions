@@ -1,4 +1,4 @@
-# Sources NL (retrieved 30.12.2026)
+# Sources NL (retrieved 30 December 2026)
 
 - https://kentekenkennis.nl/historie (provincial letters 1906–1951)
 - https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (area letters of temporary plates)

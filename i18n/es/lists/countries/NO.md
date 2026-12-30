@@ -12,7 +12,7 @@
 
 **Actual:** Dos letras indican la oficina de matriculación, seguidas de cinco dígitos.
 
-**Regla para `is_active`:** `true` solo para la serie en curso de cinco dígitos de cada oficina de matriculación para turismos (según los números más altos avistados en olavsplates, datos del 29.12.2026). Las series anteriores, los códigos exclusivos de placas de cuatro dígitos y de placas de concesionario, así como las letras históricas, tienen el valor `false`.
+**Regla para `is_active`:** `true` solo para la serie en curso de cinco dígitos de cada oficina de matriculación para turismos (según los números más altos avistados en olavsplates, datos del 29 de diciembre de 2026). Las series anteriores, los códigos exclusivos de placas de cuatro dígitos y de placas de concesionario, así como las letras históricas, tienen el valor `false`.
 
 **Casos especiales:**
 - Las series para vehículos eléctricos (familia EL) se aplican a escala nacional; ES/EX/EY/EZ están registrados como antiguos códigos regionales con `false`. Según SNL, desde 2025 los coches eléctricos pueden volver a recibir números de distrito.
@@ -463,25 +463,25 @@
 | PG | prefix | letters | Arendal | Agder | no | Solo en placas de concesionario (rojas, 1971–2015; serie central desde 2015). |
 | UG | prefix | letters | Ålesund | Møre og Romsdal | no | Solo en placas de concesionario (rojas, 1971–2015; serie central desde 2015). |
 | XG | prefix | letters | Namsos | Trøndelag | no | Solo en placas de concesionario (rojas, 1971–2015; serie central desde 2015). |
-| A | prefix | letters | Oslo | Norwegen | no | Histórico: Kristiania/Oslo; 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| B | prefix | letters | Østfold | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| C | prefix | letters | Akershus | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| D | prefix | letters | Hedmark | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| E | prefix | letters | Oppland | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| F | prefix | letters | Buskerud | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| G | prefix | letters | Vestfold | Norwegen | no | Histórico: 1913–1929, después Z. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| H | prefix | letters | Telemark | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| I | prefix | letters | Aust-Agder | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| K | prefix | letters | Vest-Agder | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| L | prefix | letters | Rogaland | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| O | prefix | letters | Bergen | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| P | prefix | letters | Svalbard | Norwegen | no | Histórico: de 1967 a 1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| R | prefix | letters | Hordaland | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| S | prefix | letters | Sogn og Fjordane | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| T | prefix | letters | Møre og Romsdal | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| U | prefix | letters | Sør-Trøndelag | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| V | prefix | letters | Nord-Trøndelag | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| W | prefix | letters | Nordland | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| X | prefix | letters | Troms | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| Y | prefix | letters | Finnmark | Norwegen | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
-| Z | prefix | letters | Vestfold | Norwegen | no | Histórico: 1929–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| A | prefix | letters | Oslo | Noruega | no | Histórico: Kristiania/Oslo; 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| B | prefix | letters | Østfold | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| C | prefix | letters | Akershus | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| D | prefix | letters | Hedmark | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| E | prefix | letters | Oppland | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| F | prefix | letters | Buskerud | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| G | prefix | letters | Vestfold | Noruega | no | Histórico: 1913–1929, después Z. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| H | prefix | letters | Telemark | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| I | prefix | letters | Aust-Agder | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| K | prefix | letters | Vest-Agder | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| L | prefix | letters | Rogaland | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| O | prefix | letters | Bergen | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| P | prefix | letters | Svalbard | Noruega | no | Histórico: de 1967 a 1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| R | prefix | letters | Hordaland | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| S | prefix | letters | Sogn og Fjordane | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| T | prefix | letters | Møre og Romsdal | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| U | prefix | letters | Sør-Trøndelag | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| V | prefix | letters | Nord-Trøndelag | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| W | prefix | letters | Nordland | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| X | prefix | letters | Troms | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| Y | prefix | letters | Finnmark | Noruega | no | Histórico: 1913–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |
+| Z | prefix | letters | Vestfold | Noruega | no | Histórico: 1929–1971. Ahora solo puede elegirse para vehículos clásicos (fabricados hasta 1971). |

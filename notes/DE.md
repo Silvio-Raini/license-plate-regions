@@ -19,10 +19,10 @@
 
 ## Special cases
 
-- SNH: active again since 01.10.2026 (still listed as being phased out in the KBA list of 16.04.2026).
-- VIB: district of Mühldorf a.Inn added (documented as having been issued since 02.01.2019; missing from the KBA list).
-- MU (district of Munich, since 19.01.2026) and MUC (city of Munich) are new codes.
-- BU, SPR, NRÜ: return in the Region Hannover announced for 2027; still `is_active: false`.
+- SNH: active again since 1 October 2026 (still listed as being phased out in the KBA list of 16 April 2026).
+- VIB: district of Mühldorf a.Inn added (documented as having been issued since 2 January 2019; missing from the KBA list).
+- MU (district of Munich, since 19 January 2026) and MUC (city of Munich) are new codes.
+- BU, SPR, NRÜ: return in the Hanover Region announced for 2027; still `is_active: false`.
 
 ## Excluded
 
@@ -33,5 +33,5 @@
 
 ## Gaps
 
-- The latest KBA list (as of 05.12.2026) could not be retrieved. The text of the edition of 16.04.2026 was used; only section A was compared with the version of 05.12.2026 (identical).
+- The latest KBA list (as of 5 December 2026) could not be retrieved. The text of the edition of 16 April 2026 was used; only section A was compared with the version of 5 December 2026 (identical).
 - Data on reintroduction and abolition, as well as “Derived from”, come solely from Wikipedia.

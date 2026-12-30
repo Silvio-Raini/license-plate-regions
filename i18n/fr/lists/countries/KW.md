@@ -41,9 +41,9 @@ Six noms historiques de gouvernorats de la série en usage à partir de décembr
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| العاصمة | prefix | letters | Al Asimah | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Gouvernorat de la capitale. |
-| حولي | prefix | letters | Hawalli | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Une photo d'une série 1995–2007 montre حولي. |
-| الأحمدي | prefix | letters | Al Ahmadi | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat en haut de la plaque. |
-| الفروانية | prefix | letters | Al Farwaniyah | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
-| الجهراء | prefix | letters | Al Jahra | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Le guide ROADPOL écrit الجهرة ; la graphie usuelle du gouvernorat est الجهراء. |
-| مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
+| العاصمة | prefix | letters | Al Asimah | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Gouvernorat de la capitale. |
+| حولي | prefix | letters | Hawalli | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Une photo d'une série 1995–2007 montre حولي. |
+| الأحمدي | prefix | letters | Al Ahmadi | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat en haut de la plaque. |
+| الفروانية | prefix | letters | Al Farwaniyah | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
+| الجهراء | prefix | letters | Al Jahra | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Le guide ROADPOL écrit الجهرة ; la graphie usuelle du gouvernorat est الجهراء. |
+| مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |

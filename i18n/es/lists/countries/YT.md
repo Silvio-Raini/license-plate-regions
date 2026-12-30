@@ -36,6 +36,6 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 976 | blue_band_right | numbers | Mayotte | Frankreich | sí | SIV desde el 15 de abril de 2009. El identifiant territorial es obligatorio y de libre elección. Francoplaque señala para su implantación: sin logotipo regional encima de 976. La placa sigue el sistema francés. La Unión de las Comoras reclama Mayotte; el archivo mantiene el código ISO YT. |
-| 976 | suffix | numbers | Mayotte | Frankreich | no | Al final desde el 2 de enero de 1990 hasta el 13 de octubre de 2009, por ejemplo 11 A 976. Última serie ordinaria: 5560 AE 976. De 1990 a 2007, el código INSEE seguía siendo 985; en la placa figuraba 976. |
-| MTE | suffix | letters | Mayotte | Frankreich | no | Al final desde el 27 de septiembre de 1976 hasta el 19 de diciembre de 1989, documentado de 1 A MTE a 71 AC MTE. Francoplaque menciona una secuencia anterior, de 1 MTE a 99 MTE, como pendiente de confirmación. |
+| 976 | blue_band_right | numbers | Mayotte | Francia | sí | SIV desde el 15 de abril de 2009. El identifiant territorial es obligatorio y de libre elección. Francoplaque señala para su implantación: sin logotipo regional encima de 976. La placa sigue el sistema francés. La Unión de las Comoras reclama Mayotte; el archivo mantiene el código ISO YT. |
+| 976 | suffix | numbers | Mayotte | Francia | no | Al final desde el 2 de enero de 1990 hasta el 13 de octubre de 2009, por ejemplo 11 A 976. Última serie ordinaria: 5560 AE 976. De 1990 a 2007, el código INSEE seguía siendo 985; en la placa figuraba 976. |
+| MTE | suffix | letters | Mayotte | Francia | no | Al final desde el 27 de septiembre de 1976 hasta el 19 de diciembre de 1989, documentado de 1 A MTE a 71 AC MTE. Francoplaque menciona una secuencia anterior, de 1 MTE a 99 MTE, como pendiente de confirmación. |

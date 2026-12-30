@@ -30,7 +30,7 @@
 
 ## Fuentes
 
-# Fuentes CC (consultadas el 30.12.2026)
+# Fuentes CC (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
@@ -44,6 +44,6 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | sí | Desde el 1 de julio de 1992, prefijo de la serie general para turismos, formato C•123, con COCOS (KEELING) ISLANDS en la parte inferior. Las placas de motocicleta llevan solo dígitos y el nombre del territorio. |
-| CO | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | sí | Serie general del 30 de noviembre de 1969 al 11 de febrero de 1977, formato CO-12. plates.gaja.hu: las combinaciones de la serie de 1969 pueden ser objeto de nuevas asignaciones como Old series en el formato CO-999. |
-| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | sí | Nombre del territorio en la parte inferior de las placas desde 1992, también en las placas de motocicleta sin el prefijo C. position prefix, porque el esquema no contempla una banda inferior. |
+| C | prefix | letters | Cocos (Keeling) Islands | Islas Cocos | sí | Desde el 1 de julio de 1992, prefijo de la serie general para turismos, formato C•123, con COCOS (KEELING) ISLANDS en la parte inferior. Las placas de motocicleta llevan solo dígitos y el nombre del territorio. |
+| CO | prefix | letters | Cocos (Keeling) Islands | Islas Cocos | sí | Serie general del 30 de noviembre de 1969 al 11 de febrero de 1977, formato CO-12. plates.gaja.hu: las combinaciones de la serie de 1969 pueden ser objeto de nuevas asignaciones como Old series en el formato CO-999. |
+| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Islas Cocos | sí | Nombre del territorio en la parte inferior de las placas desde 1992, también en las placas de motocicleta sin el prefijo C. position prefix, porque el esquema no contempla una banda inferior. |

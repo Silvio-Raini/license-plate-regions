@@ -3,7 +3,7 @@
 **Actuel :** ABC 123 sans signification régionale (depuis 2004).
 
 **Historique (tous avec `is_active: false`) :**
-- 1932–1940 : une ou deux lettres en tête pour la ville ou l'apskritis. La base est le texte de loi de 1932 cité sur klubasklasika.lt, y compris la modification du 1.1.1940 ; s'y ajoutent des variantes tirées de Wikipédia en lituanien (signalées dans `notes`).
+- 1932–1940 : une ou deux lettres en tête pour la ville ou l'apskritis. La base est le texte de loi de 1932 cité sur klubasklasika.lt, y compris la modification du 1er janvier 1940 ; s'y ajoutent des variantes tirées de Wikipédia en lituanien (signalées dans `notes`).
 - De 1991 à fin 2003 : lettre centrale (`embedded`) pour le district.
 
 **Cas particuliers :**

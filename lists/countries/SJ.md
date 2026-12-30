@@ -44,6 +44,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ZN | prefix | letters | Svalbard | Norwegen | yes | Since 1971. Statens vegvesen lists ZN and FH under Svalbard. ZN is the five-digit series; highest sighting ZN 13876 on 31 August 2026. Officially Tromsø including Svalbard, in practice Svalbard, except for dealer plates. Yellow lettering on a black background. The plate follows the Norwegian system. SJ in the Norwegian list is Haugesund. |
-| FH | prefix | letters | Svalbard | Norwegen | no | Four-digit Svalbard series. The official list still includes FH. As of 9 February 2017, four-digit plates are no longer allocated on a geographic basis. Hence no geographically based new issue. |
-| P | prefix | letters | Svalbard | Norwegen | no | From 1967 to 31 March 1971, yellow on black. Norwegian Wikipedia: all former letters except P and Q can be chosen again for classic vehicle plates. |
+| ZN | prefix | letters | Svalbard | Norway | yes | Since 1971. Statens vegvesen lists ZN and FH under Svalbard. ZN is the five-digit series; highest sighting ZN 13876 on 31 August 2026. Officially Tromsø including Svalbard, in practice Svalbard, except for dealer plates. Yellow lettering on a black background. The plate follows the Norwegian system. SJ in the Norwegian list is Haugesund. |
+| FH | prefix | letters | Svalbard | Norway | no | Four-digit Svalbard series. The official list still includes FH. As of 9 February 2017, four-digit plates are no longer allocated on a geographic basis. Hence no geographically based new issue. |
+| P | prefix | letters | Svalbard | Norway | no | From 1967 to 31 March 1971, yellow on black. Norwegian Wikipedia: all former letters except P and Q can be chosen again for classic vehicle plates. |

@@ -4,11 +4,11 @@ Codes régionaux figurant sur les plaques d'immatriculation, répertoriés par p
 
 Langue principale : **anglais**. Traductions : [English](README.md), [Deutsch](README.de.md), [Español](README.es.md).
 
-Les codes d'immatriculation eux-mêmes restent inchangés dans toutes les langues. `region_name` et `parent_region` conservent la graphie des données sources. Les notes, les sources et les textes explicatifs sont traduits.
+Les champs `code`, `country_code`, `position`, `code_type` et `is_active`, ainsi que l'ordre des entrées, sont identiques dans toutes les langues. `region_name`, `parent_region` et `notes` peuvent différer. Dans `region_name` et `parent_region`, les noms de pays, les textes descriptifs en allemand et les exonymes usuels des lieux d'Allemagne, d'Autriche et de Suisse sont localisés au moyen d'une table de correspondance fixe par langue. Les noms locaux tels que `województwo łódzkie` ou `Innlandet` conservent la graphie des données sources. Les notes, les sources et les textes explicatifs sont traduits ; les nombres et les dates suivent l'usage de chaque langue.
 
 ## Contenu
 
-Ce dépôt contient 250 ensembles consacrés à des pays et territoires, soit 122.282 entrées au total. Chaque ensemble se compose d'un tableau JSON valide comportant les huit champs de données, ainsi que de notes et de sources.
+Ce dépôt contient 250 ensembles consacrés à des pays et territoires, soit 122 282 entrées au total. Chaque ensemble se compose d'un tableau JSON valide comportant les huit champs de données, ainsi que de notes et de sources.
 
 L'Antarctique est inclus avec `AQ`, `TF`, `GS`, `BV` et `HM`.
 
@@ -32,7 +32,8 @@ Chaque entrée conserve les champs suivants :
 - [`lists/continents/`](lists/continents/) — listes par continent en anglais, avec notes et sources
 - [`lists/world.md`](lists/world.md) — liste mondiale en anglais, avec notes et sources
 - [`notes/`](notes/) et [`sources/`](sources/) — notes et sources en anglais
-- [`i18n/fr/`](i18n/fr/) — traduction française des notes des entrées, des listes, des notes par pays et des sources
+- [`i18n/fr/`](i18n/fr/) — version française des entrées, des listes, des notes par pays et des sources
+- [`i18n/localization/`](i18n/localization/) — tables de correspondance fixes entre les valeurs sources allemandes et l'anglais, le français et l'espagnol
 - [`coverage.json`](coverage.json) — codes inclus et nombre d'entrées par territoire
 
 ## Listes

@@ -125,10 +125,10 @@
 | WH | embedded | letters | County Westmeath | Leinster | oui | Système actuel (p. ex. 261-WH-123) ; la plaque porte « An Iarmhí ». |
 | WW | embedded | letters | County Wicklow | Leinster | oui | Système actuel (p. ex. 261-WW-123) ; la plaque porte « Cill Mhantáin ». |
 | WX | embedded | letters | County Wexford | Leinster | oui | Système actuel (p. ex. 261-WX-123) ; la plaque porte « Loch Garman ». |
-| LK | embedded | letters | County Limerick | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
-| TN | embedded | letters | County Tipperary North Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
-| TS | embedded | letters | County Tipperary South Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
-| WD | embedded | letters | County Waterford | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
+| LK | embedded | letters | County Limerick | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31 décembre 2013 ou avant. |
+| TN | embedded | letters | County Tipperary North Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31 décembre 2013 ou avant. |
+| TS | embedded | letters | County Tipperary South Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31 décembre 2013 ou avant. |
+| WD | embedded | letters | County Waterford | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31 décembre 2013 ou avant. |
 | IC | embedded | letters | County Carlow | Leinster | non | Historique (système antérieur à 1987, 1903–1986). |
 | ID | embedded | letters | County Cavan | Ulster | non | Historique (système antérieur à 1987, 1904–1986). |
 | IE | embedded | letters | County Clare | Munster | non | Historique (système antérieur à 1987, 1904–1986). |

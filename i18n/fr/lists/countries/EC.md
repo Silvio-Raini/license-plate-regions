@@ -47,27 +47,27 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Azuay | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| B | prefix | letters | Bolívar | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| C | prefix | letters | Carchi | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| E | prefix | letters | Esmeraldas | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| G | prefix | letters | Guayas | Ecuador | oui | Première lettre, désignant la province de première immatriculation. Jusqu'à la création de la province en 2007, également utilisée pour le territoire de l'actuelle Santa Elena. |
-| H | prefix | letters | Chimborazo | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| I | prefix | letters | Imbabura | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| J | prefix | letters | Santo Domingo de los Tsáchilas | Ecuador | oui | Depuis fin 2007, après la création de la province. Auparavant, le territoire utilisait P (Pichincha). |
-| K | prefix | letters | Sucumbíos | Ecuador | oui | Lettre de province. Introduction en 1989 attestée uniquement sur Matriculas del Mundo et Plate Atlas. |
-| L | prefix | letters | Loja | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| M | prefix | letters | Manabí | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| N | prefix | letters | Napo | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| O | prefix | letters | El Oro | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| P | prefix | letters | Pichincha | Ecuador | oui | Première lettre, désignant la province de première immatriculation. Jusqu'à fin 2007, également utilisée pour Santo Domingo. |
-| Q | prefix | letters | Francisco de Orellana | Ecuador | oui | Lettre de province. Introduction en 1998 attestée uniquement sur Matriculas del Mundo et Plate Atlas. Wikipédia nomme la province Orellana. |
-| R | prefix | letters | Los Ríos | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| S | prefix | letters | Pastaza | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| T | prefix | letters | Tungurahua | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| U | prefix | letters | Cañar | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| V | prefix | letters | Morona Santiago | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| W | prefix | letters | Galápagos | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| X | prefix | letters | Cotopaxi | Ecuador | oui | Première lettre, désignant la province de première immatriculation. |
-| Y | prefix | letters | Santa Elena | Ecuador | oui | Depuis fin 2007, après la création de la province. Auparavant, le territoire utilisait G (Guayas). |
-| Z | prefix | letters | Zamora Chinchipe | Ecuador | oui | Première lettre, désignant la province de première immatriculation. Année d'introduction non attestée de manière indépendante ; Matriculas del Mundo et Plate Atlas indiquent 2007. |
+| A | prefix | letters | Azuay | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| B | prefix | letters | Bolívar | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| C | prefix | letters | Carchi | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| E | prefix | letters | Esmeraldas | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| G | prefix | letters | Guayas | Équateur | oui | Première lettre, désignant la province de première immatriculation. Jusqu'à la création de la province en 2007, également utilisée pour le territoire de l'actuelle Santa Elena. |
+| H | prefix | letters | Chimborazo | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| I | prefix | letters | Imbabura | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| J | prefix | letters | Santo Domingo de los Tsáchilas | Équateur | oui | Depuis fin 2007, après la création de la province. Auparavant, le territoire utilisait P (Pichincha). |
+| K | prefix | letters | Sucumbíos | Équateur | oui | Lettre de province. Introduction en 1989 attestée uniquement sur Matriculas del Mundo et Plate Atlas. |
+| L | prefix | letters | Loja | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| M | prefix | letters | Manabí | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| N | prefix | letters | Napo | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| O | prefix | letters | El Oro | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| P | prefix | letters | Pichincha | Équateur | oui | Première lettre, désignant la province de première immatriculation. Jusqu'à fin 2007, également utilisée pour Santo Domingo. |
+| Q | prefix | letters | Francisco de Orellana | Équateur | oui | Lettre de province. Introduction en 1998 attestée uniquement sur Matriculas del Mundo et Plate Atlas. Wikipédia nomme la province Orellana. |
+| R | prefix | letters | Los Ríos | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| S | prefix | letters | Pastaza | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| T | prefix | letters | Tungurahua | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| U | prefix | letters | Cañar | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| V | prefix | letters | Morona Santiago | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| W | prefix | letters | Galápagos | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| X | prefix | letters | Cotopaxi | Équateur | oui | Première lettre, désignant la province de première immatriculation. |
+| Y | prefix | letters | Santa Elena | Équateur | oui | Depuis fin 2007, après la création de la province. Auparavant, le territoire utilisait G (Guayas). |
+| Z | prefix | letters | Zamora Chinchipe | Équateur | oui | Première lettre, désignant la province de première immatriculation. Année d'introduction non attestée de manière indépendante ; Matriculas del Mundo et Plate Atlas indiquent 2007. |

@@ -2,7 +2,7 @@
 
 **Current:** Two letters indicate the registration office, followed by five digits.
 
-**Rule for `is_active`:** `true` only for the ongoing five-digit passenger car series of each registration office (based on the highest sighted numbers on olavsplates, as of 29.12.2026). Predecessor series, codes used only for four-digit plates and dealer plates, and historical letters are set to `false`.
+**Rule for `is_active`:** `true` only for the ongoing five-digit passenger car series of each registration office (based on the highest sighted numbers on olavsplates, as of 29 December 2026). Predecessor series, codes used only for four-digit plates and dealer plates, and historical letters are set to `false`.
 
 **Special cases:**
 - Electric vehicle series (EL family) apply nationwide; ES/EX/EY/EZ are recorded as former regional codes with `false`. According to SNL, since 2025 electric cars have once again been able to receive district numbers.

@@ -53,5 +53,5 @@ The Arabic Wikipedia says that from 1955 onwards plates bore the name of the iss
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| جدة | prefix | letters | Jeddah | Saudi-Arabien | no | Historical: city name on the left of a cast plate; on the right, the class designation خاص and the number ٩٠٥. The Arabic Wikipedia gives, from 1955 onwards, the name of the issuing city; from 1972 onwards only السعودية appears. |
-| الظهران | prefix | letters | Dhahran | Saudi-Arabien | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the numbers ١١٨٥. Collectors date such cast plates to 1955–1962. |
+| جدة | prefix | letters | Jeddah | Saudi Arabia | no | Historical: city name on the left of a cast plate; on the right, the class designation خاص and the number ٩٠٥. The Arabic Wikipedia gives, from 1955 onwards, the name of the issuing city; from 1972 onwards only السعودية appears. |
+| الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the numbers ١١٨٥. Collectors date such cast plates to 1955–1962. |

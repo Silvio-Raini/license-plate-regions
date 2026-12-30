@@ -21,7 +21,7 @@
 
 ## Sources
 
-# Sources SI (Slovenia), retrieved 30.12.2026
+# Sources SI (Slovenia), retrieved 30 December 2026
 
 ## Official sources
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -39,14 +39,14 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CE | prefix | letters | Celje | Slowenien | yes | Registration area; administrative units (upravne enote): Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. The municipal coat of arms after the code indicates the administrative unit. |
-| KP | prefix | letters | Koper | Slowenien | yes | Registration area; administrative units (upravne enote): Izola, Koper, Piran, Sežana, Ilirska Bistrica. The municipal coat of arms after the code indicates the administrative unit. |
-| KR | prefix | letters | Kranj | Slowenien | yes | Registration area; administrative units (upravne enote): Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. The municipal coat of arms after the code indicates the administrative unit. |
-| KK | prefix | letters | Krško | Slowenien | yes | Registration area; administrative units (upravne enote): Brežice, Krško, Sevnica. The municipal coat of arms after the code indicates the administrative unit. |
-| LJ | prefix | letters | Ljubljana | Slowenien | yes | Registration area; administrative units (upravne enote): Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. The municipal coat of arms after the code indicates the administrative unit. |
-| MB | prefix | letters | Maribor | Slowenien | yes | Registration area; administrative units (upravne enote): Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. The municipal coat of arms after the code indicates the administrative unit. |
-| MS | prefix | letters | Murska Sobota | Slowenien | yes | Registration area; administrative units (upravne enote): Gornja Radgona, Lendava, Ljutomer, Murska Sobota. The municipal coat of arms after the code indicates the administrative unit. |
-| GO | prefix | letters | Nova Gorica | Slowenien | yes | Registration area; administrative units (upravne enote): Ajdovščina, Idrija, Nova Gorica, Tolmin. The municipal coat of arms after the code indicates the administrative unit. |
-| NM | prefix | letters | Novo mesto | Slowenien | yes | Registration area; administrative units (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. The municipal coat of arms after the code indicates the administrative unit. |
-| PO | prefix | letters | Postojna | Slowenien | yes | Registration area; administrative units (upravne enote): Postojna. The municipal coat of arms after the code indicates the administrative unit. |
-| SG | prefix | letters | Slovenj Gradec | Slowenien | yes | Registration area; administrative units (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. The municipal coat of arms after the code indicates the administrative unit. |
+| CE | prefix | letters | Celje | Slovenia | yes | Registration area; administrative units (upravne enote): Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. The municipal coat of arms after the code indicates the administrative unit. |
+| KP | prefix | letters | Koper | Slovenia | yes | Registration area; administrative units (upravne enote): Izola, Koper, Piran, Sežana, Ilirska Bistrica. The municipal coat of arms after the code indicates the administrative unit. |
+| KR | prefix | letters | Kranj | Slovenia | yes | Registration area; administrative units (upravne enote): Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. The municipal coat of arms after the code indicates the administrative unit. |
+| KK | prefix | letters | Krško | Slovenia | yes | Registration area; administrative units (upravne enote): Brežice, Krško, Sevnica. The municipal coat of arms after the code indicates the administrative unit. |
+| LJ | prefix | letters | Ljubljana | Slovenia | yes | Registration area; administrative units (upravne enote): Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. The municipal coat of arms after the code indicates the administrative unit. |
+| MB | prefix | letters | Maribor | Slovenia | yes | Registration area; administrative units (upravne enote): Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. The municipal coat of arms after the code indicates the administrative unit. |
+| MS | prefix | letters | Murska Sobota | Slovenia | yes | Registration area; administrative units (upravne enote): Gornja Radgona, Lendava, Ljutomer, Murska Sobota. The municipal coat of arms after the code indicates the administrative unit. |
+| GO | prefix | letters | Nova Gorica | Slovenia | yes | Registration area; administrative units (upravne enote): Ajdovščina, Idrija, Nova Gorica, Tolmin. The municipal coat of arms after the code indicates the administrative unit. |
+| NM | prefix | letters | Novo mesto | Slovenia | yes | Registration area; administrative units (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. The municipal coat of arms after the code indicates the administrative unit. |
+| PO | prefix | letters | Postojna | Slovenia | yes | Registration area; administrative units (upravne enote): Postojna. The municipal coat of arms after the code indicates the administrative unit. |
+| SG | prefix | letters | Slovenj Gradec | Slovenia | yes | Registration area; administrative units (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. The municipal coat of arms after the code indicates the administrative unit. |

@@ -1,7 +1,7 @@
 # Iran (IR)
 
 - Continent: Asia
-- Records: 1316 (889 active, 427 inactive)
+- Records: 1,316 (889 active, 427 inactive)
 - Data: [`IR.json`](../../data/countries/IR.json)
 - Notes: [`IR.md`](../../notes/IR.md)
 - Sources: [`IR.md`](../../sources/IR.md)

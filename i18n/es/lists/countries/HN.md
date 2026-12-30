@@ -21,7 +21,7 @@
 
 ## Fuentes
 
-# Fuentes HN (consultadas el 30.12.2026)
+# Fuentes HN (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
 - https://globallicenseplates.com/en/countries/honduras/

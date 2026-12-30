@@ -3,7 +3,7 @@
 ## Sistema actual
 Desde el 1 de julio de 1989: dos letras para el estado o territorio de la Unión, luego el número de la Regional Transport Office, letras de serie y un número de cuatro dígitos. Ejemplo en la placa: `MH 12 AB 1234`. Delhi escribe el número de oficina sin cero inicial (`DL 1`). Andhra Pradesh asigna `AP 39` en todo el estado desde 2019 y, además, `AP 40` desde 2023.
 
-`code` es la cadena de caracteres que figura en la placa, con un espacio entre las letras y el número de oficina. En los códigos de estado, `parent_region` es «Indien»; en los códigos de oficina, es el estado o el territorio de la Unión.
+`code` es la cadena de caracteres que figura en la placa, con un espacio entre las letras y el número de oficina. En los códigos de estado, `parent_region` es «India»; en los códigos de oficina, es el estado o el territorio de la Unión.
 
 ## Conjunto de datos
 - Códigos de dos letras actuales y anteriores de los estados y territorios de la Unión.

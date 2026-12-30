@@ -14,7 +14,7 @@
 Since 2002, a national series without a regional identifier: five digits for passenger cars (e.g. 24•180), with TL or formerly TLS below. Motorcycles have one series letter and four digits. Government G, diplomats CD, rental TR – not geographic.
 
 ## Dataset
-- `OE`: the only current regional code, for the exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports that genuine plates were issued on 19.10.2022; the code OE itself appears in the photo of that issue (OE·30·002 TL, motorcycle OE·0001) and on German Wikipedia.
+- `OE`: the only current regional code, for the exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports that genuine plates were issued on 19 October 2022; the code OE itself appears in the photo of that issue (OE·30·002 TL, motorcycle OE·0001) and on German Wikipedia.
 - `DF`: historical Indonesian code, 1976–1999. The annexation was not recognized under international law.
 - `T` and `TP`: colonial period until 1975.
 
@@ -40,7 +40,7 @@ Since 2002, a national series without a regional identifier: five digits for pas
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| OE | prefix | letters | Oe-Cusse Ambeno | Osttimor | yes | Genuine plates issued in Oe-Cusse from 19.10.2022. Code OE according to a plate photo and German Wikipedia; passenger car OE·##·###, motorcycle OE·####, with TL below. |
-| DF | prefix | letters | Timor Timur | Indonesien | no | Historical, 1976–1999: Indonesian provincial code during the occupation. The annexation was not internationally recognized; the territory is now Timor-Leste. |
+| OE | prefix | letters | Oe-Cusse Ambeno | East Timor | yes | Genuine plates issued in Oe-Cusse from 19 October 2022. Code OE according to a plate photo and German Wikipedia; passenger car OE·##·###, motorcycle OE·####, with TL below. |
+| DF | prefix | letters | Timor Timur | Indonesia | no | Historical, 1976–1999: Indonesian provincial code during the occupation. The annexation was not internationally recognized; the territory is now Timor-Leste. |
 | T | prefix | letters | Timor | Portugal | no | Historical, until 1975: colonial plate of Portuguese Timor, format T-##-##. |
 | TP | prefix | letters | Timor Português | Portugal | no | Historical, until 1975: alternative colonial identifier used alongside T. |

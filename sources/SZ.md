@@ -1,4 +1,4 @@
-# Sources SZ (retrieved 30.12.2026)
+# Sources SZ (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)

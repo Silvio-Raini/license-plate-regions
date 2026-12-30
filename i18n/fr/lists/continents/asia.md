@@ -1,6 +1,6 @@
 # Asie
 
-- Entrées : 7332 (5303 actives, 2029 inactives)
+- Entrées : 7 332 (5 303 actives, 2 029 inactives)
 - Données : [`asia.json`](../../data/continents/asia.json)
 
 ## Listes par pays
@@ -13,11 +13,11 @@
 - [Bhoutan (BT)](../countries/BT.md) — 8 entrées
 - [Chine (CN)](../countries/CN.md) — 547 entrées
 - [Hong Kong (HK)](../countries/HK.md) — 2 entrées
-- [Indonésie (ID)](../countries/ID.md) — 1377 entrées
+- [Indonésie (ID)](../countries/ID.md) — 1 377 entrées
 - [Israël (IL)](../countries/IL.md) — 110 entrées
-- [Inde (IN)](../countries/IN.md) — 1793 entrées
+- [Inde (IN)](../countries/IN.md) — 1 793 entrées
 - [Irak (IQ)](../countries/IQ.md) — 39 entrées
-- [Iran (IR)](../countries/IR.md) — 1316 entrées
+- [Iran (IR)](../countries/IR.md) — 1 316 entrées
 - [Jordanie (JO)](../countries/JO.md) — 2 entrées
 - [Japon (JP)](../countries/JP.md) — 191 entrées
 - [Kirghizistan (KG)](../countries/KG.md) — 31 entrées
@@ -282,7 +282,7 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 - Exemples coloniaux CH, SB et SOK ; SB est aujourd'hui le code des becak de Surabaya, et l'ancienne signification n'est pas attestée sous forme de liste complète.
 
 ## Lacunes
-- Aucune liste officielle complète des lettres de série. detik (25.04.2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
+- Aucune liste officielle complète des lettres de série. detik (25 avril 2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
 - Contradictoires au sein même du tableau de Wikipédia et donc omis : AG K et AG O, DR D, KT J et KT S.
 - PG : Mamberamo Tengah et Yalimo sans lettre (`-*`). PS : Asmat et Mappi sans lettre.
 - Les anciennes lettres PA des districts détachés en 2024 ne figurent plus dans le tableau PA actuel et n'ont pas été reconstituées.
@@ -322,7 +322,7 @@ Sources : [IL](../../sources/IL.md)
 ## Système actuel
 Depuis le 1er juillet 1989 : deux lettres pour l'État ou le territoire de l'Union, puis le numéro du Regional Transport Office, des lettres de série et un nombre à quatre chiffres. Exemple sur la plaque : `MH 12 AB 1234`. Delhi écrit le numéro de bureau sans zéro initial (`DL 1`). L'Andhra Pradesh attribue `AP 39` dans tout l'État depuis 2019 et, en plus, `AP 40` depuis 2023.
 
-`code` est la chaîne de caractères figurant sur la plaque, avec une espace entre les lettres et le numéro de bureau. Pour les codes d'État, `parent_region` vaut « Indien » ; pour les codes de bureau, c'est l'État ou le territoire de l'Union.
+`code` est la chaîne de caractères figurant sur la plaque, avec une espace entre les lettres et le numéro de bureau. Pour les codes d'État, `parent_region` vaut « Inde » ; pour les codes de bureau, c'est l'État ou le territoire de l'Union.
 
 ## Jeu de données
 - Codes à deux lettres actuels et anciens des États et des territoires de l'Union.
@@ -423,12 +423,12 @@ Sources : [JO](../../sources/JO.md)
 
 **Cas particuliers :**
 - 富士山 s'applique à Shizuoka et à Yamanashi (un seul objet).
-- 草加 (Soka, Saitama) a été adopté le 18.12.2026, avec une attribution à partir de novembre 2027 environ. Pas encore dans le JSON.
+- 草加 (Soka, Saitama) a été adopté le 18 décembre 2026, avec une attribution à partir de novembre 2027 environ. Pas encore dans le JSON.
 - D'autres numéros Gotochi prévus pour mai 2029 environ sont à l'étude.
 
 **Lacunes :**
 - Les plaques de 1913–1919 (initiales latines, ambiguës) ne sont pas enregistrées.
-- Les plaques des petites motos et des cyclomoteurs jusqu'à 125 cm³ sont délivrées par les communes et portent le nom de la commune. Les quelque 1.700 communes ne sont pas enregistrées.
+- Les plaques des petites motos et des cyclomoteurs jusqu'à 125 cm³ sont délivrées par les communes et portent le nom de la commune. Les quelque 1 700 communes ne sont pas enregistrées.
 - L'armée, les diplomates et les forces armées des États-Unis sont exclus conformément aux consignes.
 
 Sources : [JP](../../sources/JP.md)
@@ -457,13 +457,13 @@ Sources : [KG](../../sources/KG.md)
 # Cambodge (KH)
 
 ## Système actuel
-Depuis le 1.4.2004, les plaques portent deux fois le nom de la province : en khmer sur la ligne du haut et en anglais, en majuscules, sur la ligne du bas. Entre les deux figurent la catégorie du véhicule (premier chiffre), une ou deux lettres latines de série et quatre chiffres. Il y a 25 provinces, Phnom Penh comprise ; Tboung Khmum a été détachée de Kampong Cham en 2013.
+Depuis le 1er avril 2004, les plaques portent deux fois le nom de la province : en khmer sur la ligne du haut et en anglais, en majuscules, sur la ligne du bas. Entre les deux figurent la catégorie du véhicule (premier chiffre), une ou deux lettres latines de série et quatre chiffres. Il y a 25 provinces, Phnom Penh comprise ; Tboung Khmum a été détachée de Kampong Cham en 2013.
 
 ## Jeu de données
 - 25 noms khmers, `position: prefix` (ligne du haut ; les valeurs autorisées ne comportent pas de valeur distincte pour « en haut »).
 - 25 noms anglais, `position: suffix` (ligne du bas).
 - 1 abréviation historique : ភព pour Phnom Penh, plaques de 1994–2004.
-- `parent_region` vaut « Kambodscha ».
+- `parent_region` vaut « Cambodge ».
 
 ## Graphies sur la plaque
 - Banteay Meanchey : ប.មានជ័យ (abrégé).
@@ -507,12 +507,12 @@ Sources : [KP](../../sources/KP.md)
 
 **Actuel :** Depuis 2004, les véhicules privés ne portent plus d'indication régionale. Seules les plaques jaunes des véhicules commerciaux (hors voitures de location) portent encore l'une des 17 abréviations de province ou de ville (`is_active: true`). D'anciennes plaques privées indiquant la région sont encore en circulation.
 
-**Motos :** Plaques indiquant la province et le district (p. ex. 서울 강남 ; l'unité 시/군/구 est omise). Depuis le 20.03.2026, plaques nationales sans région ; l'ancien format n'est plus disponible qu'à titre exceptionnel. Tous sont donc `is_active: false`. 세종 ne comporte pas de mention de district et ne figure dans le JSON que comme abréviation de province. La liste des 229 districts a été vérifiée à l'aide de Namuwiki et de Wikipédia en coréen.
+**Motos :** Plaques indiquant la province et le district (p. ex. 서울 강남 ; l'unité 시/군/구 est omise). Depuis le 20 mars 2026, plaques nationales sans région ; l'ancien format n'est plus disponible qu'à titre exceptionnel. Tous sont donc `is_active: false`. 세종 ne comporte pas de mention de district et ne figure dans le JSON que comme abréviation de province. La liste des 229 districts a été vérifiée à l'aide de Namuwiki et de Wikipédia en coréen.
 
 **Cas particuliers :**
-- Depuis le 01.07.2026, Gwangju et le Jeolla du Sud forment Jeonnam-Gwangju. L'avis officiel relatif aux plaques conserve 광주 et 전남 ; aucune nouvelle abréviation n'a été fixée.
+- Depuis le 1er juillet 2026, Gwangju et le Jeolla du Sud forment Jeonnam-Gwangju. L'avis officiel relatif aux plaques conserve 광주 et 전남 ; aucune nouvelle abréviation n'a été fixée.
 - Une plaque nationale sans région est à l'étude pour les camions commerciaux, mais n'a pas encore été adoptée.
-- Les engins de chantier ont utilisé les mêmes abréviations de province jusqu'au 25.11.2022.
+- Les engins de chantier ont utilisé les mêmes abréviations de province jusqu'au 25 novembre 2022.
 
 **Lacunes :**
 - Noms historiques de districts : les changements de nom intervenus en 1984–1994 (sauf ceux dus à l'accession au statut de ville en 1986–1989) ne sont pas entièrement enregistrés, p. ex. 춘성, 원성, 천원, 의창.
@@ -570,7 +570,7 @@ Depuis 2001, le nom de la province ou de la préfecture figure en écriture laot
 
 ## Jeu de données
 - 18 noms actifs, `position: prefix` (ligne supérieure ; les valeurs autorisées ne prévoient pas d'option propre pour « haut »).
-- 1 nom historique : ກຳແພງນະຄອນ pour la capitale, jusqu'au 1.3.2024. Depuis, c'est ນະຄອນຫຼວງວຽງຈັນ qui est attribué. Les anciennes plaques sont restées valables jusqu'à l'expiration de l'immatriculation.
+- 1 nom historique : ກຳແພງນະຄອນ pour la capitale, jusqu'au 1er mars 2024. Depuis, c'est ນະຄອນຫຼວງວຽງຈັນ qui est attribué. Les anciennes plaques sont restées valables jusqu'à l'expiration de l'immatriculation.
 - `parent_region` vaut "Laos".
 - La province de Vientiane est désignée par ວຽງຈັນ sur la plaque et doit être distinguée de la capitale.
 
@@ -638,7 +638,7 @@ Sources : [LK](../../sources/LK.md)
 # Myanmar (MM)
 
 ## Système actuel
-L'immatriculation relève du Road Transport Administration Department. Depuis le 1.7.2021, la ligne supérieure comporte un code régional à trois lettres, un trait d'union et le numéro du township, par exemple YGN-38. En dessous figurent le numéro de série et la désignation du véhicule. Les codes régionaux en caractères latins sont en vigueur depuis septembre 2013 ; de 2013 à 2021, sans numéro de township. Il existe 15 codes régionaux : sept régions, sept États et Naypyidaw.
+L'immatriculation relève du Road Transport Administration Department. Depuis le 1er juillet 2021, la ligne supérieure comporte un code régional à trois lettres, un trait d'union et le numéro du township, par exemple YGN-38. En dessous figurent le numéro de série et la désignation du véhicule. Les codes régionaux en caractères latins sont en vigueur depuis septembre 2013 ; de 2013 à 2021, sans numéro de township. Il existe 15 codes régionaux : sept régions, sept États et Naypyidaw.
 
 ## Jeu de données
 - 15 codes régionaux, `position: prefix`, `code_type: letters`.
@@ -659,7 +659,7 @@ L'immatriculation relève du Road Transport Administration Department. Depuis le
 
 ## Lacunes
 - 1999–2013 : plaques en écriture birmane. Selon OpenVan, le nom de la région figurait sur la plaque. Aucune liste complète des caractères utilisés sur les plaques de l'époque n'a été trouvée.
-- La liste des townships du 1.7.2021 se présente, d'après son intitulé, comme une proposition. Les exemples de Wikipédia et la liste du 12.2.2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour ceux-ci, seule la liste de 2021 est disponible.
+- La liste des townships du 1er juillet 2021 se présente, d'après son intitulé, comme une proposition. Les exemples de Wikipédia et la liste du 12 février 2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour ceux-ci, seule la liste de 2021 est disponible.
 - YGN-6 Hlaingthaya : divisé en East et West depuis 2020. Les listes de plaques et le site du gouvernement de Yangon donnent le nom non divisé. Il n'y a pas de codes de plaque distincts.
 - YGN-37 Seikkan : Wikipédia mentionne sa dissolution en 2020. Les listes de plaques et le site du gouvernement de Yangon donnent toujours le nom.
 - Dans la liste des plaques, certains noms de townships s'écartent de la graphie administrative ; les écarts figurent dans `notes`.
@@ -674,7 +674,7 @@ Sources : [MM](../../sources/MM.md)
 
 **Cas particuliers :**
 - Ulaanbaatar a cinq codes, Baganuur (БР) et Nalaikh (НА) ont les leurs ; la ville de Sükhbaatar (СБ) se distingue de la province (СҮ).
-- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25.07.2026) prévoit des plaques sans référence régionale ; les anciens numéros resteraient valables. Aucune entrée en vigueur n'est attestée. Le règlement d'immatriculation de septembre 2026 renvoie encore à la norme MNS 4410:2002.
+- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25 juillet 2026) prévoit des plaques sans référence régionale ; les anciens numéros resteraient valables. Aucune entrée en vigueur n'est attestée. Le règlement d'immatriculation de septembre 2026 renvoie encore à la norme MNS 4410:2002.
 - Un changement de politique concernant l'attribution à Ulaanbaatar est en cours en décembre 2026 ; il ne touche pas les codes eux-mêmes.
 
 **Lacunes / incertitudes :**
@@ -738,7 +738,7 @@ Sources : [MV](../../sources/MV.md)
 Péninsule : lettre de l'État + lettres de série + numéro. Sarawak : `Q` + lettre de la division. Sabah : `S` + lettre de la division. La « borderless registration » s'applique depuis mai 2014 : les véhicules peuvent être immatriculés avec le code de n'importe quel État, quel que soit le lieu de résidence.
 
 ## Jeu de données
-- Codes actuels de la péninsule, du Sarawak, du Sabah et de Labuan (en cours d'attribution le 25.12.2026 selon jpj.my) ; séries épuisées marquées `is_active: false`.
+- Codes actuels de la péninsule, du Sarawak, du Sabah et de Labuan (en cours d'attribution le 25 décembre 2026 selon jpj.my) ; séries épuisées marquées `is_active: false`.
 - Préfixes de taxi `H…`.
 - Historique : codes antérieurs à 1948, Sarawak jusqu'en 1991, Sabah avant environ 1980.
 - Des caractères identiques apparaissent plusieurs fois (par exemple `SL`, `P`, `K`, `B`, `S`, `W`), chaque fois avec une autre région ou une autre époque.
@@ -987,7 +987,7 @@ Immatriculation assurée par le Department of Land Transport. Voitures particuli
 - 77 noms de provinces (76 provinces et Bangkok) plus Betong (district situé à Yala), `position: suffix` (sous le numéro ; les quatre valeurs autorisées ne prévoient pas « en dessous »).
 - 77 codes numériques pour les bus/camions, `position: embedded`. Betong n'a pas de code numérique.
 - 3 abréviations historiques attestées.
-- `parent_region` vaut « Thailand » (aucun niveau administratif au-dessus de la province) ; pour Betong, c'est la province de Yala.
+- `parent_region` vaut « Thaïlande » (aucun niveau administratif au-dessus de la province) ; pour Betong, c'est la province de Yala.
 
 ## Cas particuliers
 - Les lettres de série désignent la catégorie du véhicule et non la région ; elles ne sont pas enregistrées.
@@ -1028,7 +1028,7 @@ Sources : [TJ](../../sources/TJ.md)
 Depuis 2002, série nationale sans identifiant régional : cinq chiffres pour les voitures particulières (p. ex. 24•180), avec TL ou auparavant TLS en dessous. Motos : une lettre de série et quatre chiffres. Gouvernement G, diplomates CD, location TR – sans signification géographique.
 
 ## Jeu de données
-- `OE` : seul code régional actuel, celui de l'exclave d'Oe-Cusse Ambeno (RAEOA). TATOLI rapporte la délivrance de plaques authentiques le 19.10.2022 ; le code OE lui-même figure sur la photo de cette délivrance (OE·30·002 TL, moto OE·0001) et sur Wikipédia en allemand.
+- `OE` : seul code régional actuel, celui de l'exclave d'Oe-Cusse Ambeno (RAEOA). TATOLI rapporte la délivrance de plaques authentiques le 19 octobre 2022 ; le code OE lui-même figure sur la photo de cette délivrance (OE·30·002 TL, moto OE·0001) et sur Wikipédia en allemand.
 - `DF` : code indonésien historique, 1976–1999. L'annexion n'était pas reconnue en droit international.
 - `T` et `TP` : période coloniale jusqu'en 1975.
 
@@ -1112,14 +1112,14 @@ Sources : [UZ](../../sources/UZ.md)
 # Vietnam (VN)
 
 ## Système actuel
-L'immatriculation relève du ministère de la Sécurité publique. Les deux premiers chiffres de l'identifiant constituent le code de la province ou de la ville (`position: prefix`, `code_type: numbers`). Depuis le 1.7.2025, on compte 34 provinces et villes relevant de l'administration centrale ; les codes des unités fusionnées restent valables et continuent d'être attribués (Thông tư 51/2025/TT-BCA). Le code de l'unité qui a conservé son nom est attribué en premier, puis les autres codes par ordre croissant. Exception : An Giang attribue d'abord le 68.
+L'immatriculation relève du ministère de la Sécurité publique. Les deux premiers chiffres de l'identifiant constituent le code de la province ou de la ville (`position: prefix`, `code_type: numbers`). Depuis le 1er juillet 2025, on compte 34 provinces et villes relevant de l'administration centrale ; les codes des unités fusionnées restent valables et continuent d'être attribués (Thông tư 51/2025/TT-BCA). Le code de l'unité qui a conservé son nom est attribué en premier, puis les autres codes par ordre croissant. Exception : An Giang attribue d'abord le 68.
 
 ## Jeu de données
 - 80 codes géographiques actifs (11–99 sauf 13, 42, 44, 45, 46, 80, 87, 91, 96).
-- 30 correspondances historiques entre ces mêmes codes et les provinces d'avant le 1.7.2025 (`is_active: false`).
+- 30 correspondances historiques entre ces mêmes codes et les provinces d'avant le 1er juillet 2025 (`is_active: false`).
 - 13 : historiquement Hà Bắc jusqu'en 1997 ; n'est plus attribué depuis.
 - 33 : historiquement Hà Tây jusqu'à son rattachement à Hà Nội en 2008 ; le code reste actif pour Hà Nội.
-- 75 : le communiqué gouvernemental du 9.7.2025 indique encore Thừa Thiên Huế. La reproduction ultérieure de Thông tư 51/2025/TT-BCA indique TP Huế. Dans le jeu de données, le code actif est associé à Huế ; l'entrée historique reste Thừa Thiên Huế.
+- 75 : le communiqué gouvernemental du 9 juillet 2025 indique encore Thừa Thiên Huế. La reproduction ultérieure de Thông tư 51/2025/TT-BCA indique TP Huế. Dans le jeu de données, le code actif est associé à Huế ; l'entrée historique reste Thừa Thiên Huế.
 
 ## Non enregistré
 - 80 : autorités centrales, code non géographique.
@@ -1756,23 +1756,23 @@ Sources : [YE](../../sources/YE.md)
 
 | Pays | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AE | A.D. | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Abréviation en caractères latins sur les plaques d'Abu Dhabi, souvent à côté de أبو ظبي. Le numéro de catégorie rouge n'est pas un numéro de district. |
-| AE | AbuDhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Logotype du modèle en vigueur depuis 2016, sans espace. |
-| AE | Abu Dhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins avec espace, notamment sur les plaques de moto. |
-| AE | أبو ظبي | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. Également décrit sans espace, sous la forme أبوظبي, sur les plaques de remorque. |
-| AE | DUBAI | embedded | letters | Dubai | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins. La lettre de série qui le précède indique la série de numéros et non un district. |
-| AE | دبي | embedded | letters | Dubai | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| AE | SHARJAH | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins depuis la série du 1er août 2008. Un numéro de catégorie de 1 à 4 n'est pas un numéro de district. |
-| AE | الشارقة | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| AE | SHJ | embedded | letters | Sharjah | Vereinigte Arabische Emirate | oui | Abréviation sur le modèle plus récent pour taxis, à côté de الشارقة. |
-| AE | AJMAN | embedded | letters | Ajman | Vereinigte Arabische Emirate | oui | Nom de l'émirat en caractères latins, souvent sous la forme UAE AJMAN. La lettre de série n'est pas un numéro de district. |
-| AE | عجمان | embedded | letters | Ajman | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| AE | الفجيرة | suffix | letters | Fujairah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe, placé à droite sur les plaques décrites. Aucun nom FUJAIRAH en caractères latins n'est attesté sur ces plaques. |
-| AE | UAE.RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Identifiant en caractères latins sur les plaques de Ras al-Khaimah, à côté de رأس الخيمة. |
-| AE | RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Abréviation en caractères latins, également écrite UAE RAK ou R.A.K. |
-| AE | رأس الخيمة | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe. |
-| AE | أم القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | oui | Nom de l'émirat en arabe sur le modèle en vigueur depuis 2008. Des plaques plus anciennes portent aussi ام القيوين sans hamza. |
-| AE | ام القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | non | Graphie plus ancienne sans hamza sur les plaques antérieures au modèle de 2008. Historique dans la mesure où ces plaques ont été remplacées. |
+| AE | A.D. | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Abréviation en caractères latins sur les plaques d'Abu Dhabi, souvent à côté de أبو ظبي. Le numéro de catégorie rouge n'est pas un numéro de district. |
+| AE | AbuDhabi | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Logotype du modèle en vigueur depuis 2016, sans espace. |
+| AE | Abu Dhabi | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Nom de l'émirat en caractères latins avec espace, notamment sur les plaques de moto. |
+| AE | أبو ظبي | embedded | letters | Abu Dhabi | Émirats arabes unis | oui | Nom de l'émirat en arabe. Également décrit sans espace, sous la forme أبوظبي, sur les plaques de remorque. |
+| AE | DUBAI | embedded | letters | Dubai | Émirats arabes unis | oui | Nom de l'émirat en caractères latins. La lettre de série qui le précède indique la série de numéros et non un district. |
+| AE | دبي | embedded | letters | Dubai | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| AE | SHARJAH | embedded | letters | Sharjah | Émirats arabes unis | oui | Nom de l'émirat en caractères latins depuis la série du 1er août 2008. Un numéro de catégorie de 1 à 4 n'est pas un numéro de district. |
+| AE | الشارقة | embedded | letters | Sharjah | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| AE | SHJ | embedded | letters | Sharjah | Émirats arabes unis | oui | Abréviation sur le modèle plus récent pour taxis, à côté de الشارقة. |
+| AE | AJMAN | embedded | letters | Ajman | Émirats arabes unis | oui | Nom de l'émirat en caractères latins, souvent sous la forme UAE AJMAN. La lettre de série n'est pas un numéro de district. |
+| AE | عجمان | embedded | letters | Ajman | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| AE | الفجيرة | suffix | letters | Fujairah | Émirats arabes unis | oui | Nom de l'émirat en arabe, placé à droite sur les plaques décrites. Aucun nom FUJAIRAH en caractères latins n'est attesté sur ces plaques. |
+| AE | UAE.RAK | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Identifiant en caractères latins sur les plaques de Ras al-Khaimah, à côté de رأس الخيمة. |
+| AE | RAK | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Abréviation en caractères latins, également écrite UAE RAK ou R.A.K. |
+| AE | رأس الخيمة | embedded | letters | Ras Al Khaimah | Émirats arabes unis | oui | Nom de l'émirat en arabe. |
+| AE | أم القيوين | embedded | letters | Umm Al Quwain | Émirats arabes unis | oui | Nom de l'émirat en arabe sur le modèle en vigueur depuis 2008. Des plaques plus anciennes portent aussi ام القيوين sans hamza. |
+| AE | ام القيوين | embedded | letters | Umm Al Quwain | Émirats arabes unis | non | Graphie plus ancienne sans hamza sur les plaques antérieures au modèle de 2008. Historique dans la mesure où ces plaques ont été remplacées. |
 | AF | بدخشان | prefix | letters | Badakhshan | Afghanistan | oui | Nom de la province en écriture perso-arabe en haut à gauche, système en vigueur depuis 2004. Code latin en dessous : BDN. Orthographe selon Wikipédia en anglais. |
 | AF | BDN | prefix | letters | Badakhshan | Afghanistan | oui | Code latin à trois lettres en bas à gauche, système en vigueur depuis 2004. Le nom de province بدخشان figure au-dessus. |
 | AF | بادغیس | prefix | letters | Badghis | Afghanistan | oui | Nom de la province en écriture perso-arabe en haut à gauche, système en vigueur depuis 2004. Code latin en dessous : BDS. Orthographe selon Wikipédia en anglais. En revanche, Wikipédia en allemand, Matriculas et le tableau des provinces de Wikipédia en anglais indiquent BDG. BDG est également le code ISO AF-BDG. |
@@ -1916,65 +1916,65 @@ Sources : [YE](../../sources/YE.md)
 | BD | মৌলভীবাজার | prefix | letters | Moulvibazar | Sylhet | oui | À gauche sur la première ligne, tableau 6 des Road Transport Rules 2022. Vient ensuite la lettre de catégorie. La série et le numéro figurant sur la deuxième ligne ne sont pas géographiques. |
 | BN | B | prefix | letters | Brunei-Muara | Brunei | non | Historique jusqu'en 2006 : bureau d'immatriculation de Brunei-Muara. La lettre est toujours attribuée, sans signification régionale. |
 | BN | K | prefix | letters | Belait | Brunei | non | Historique jusqu'en 2006 : bureau d'immatriculation de Kuala Belait. De KA à KH exclusivement dans ce bureau ; à partir de KJ, également Bandar Seri Begawan. |
-| BT | 1 | embedded | numbers | Westbhutan: Gasa, Haa, Paro, Punakha, Thimphu, Wangdue Phodrang | Bhutan | oui | Chiffre entre les traits d'union. Wikipédia en anglais (d'après Jamtsho 2020) et Plate Atlas lui attribuent ces six districts ; un exemplaire photographié à Thimphu porte BP-1. Wikipédia en allemand, ROADPOL 2023, Global License Plates et Matriculas désignent ce chiffre uniquement comme l'ouest du Bhoutan, sans liste de districts. |
-| BT | 2 | embedded | numbers | Chukha und Samtse | Bhutan | oui | Wikipédia en anglais et Plate Atlas. En revanche, Wikipédia en allemand, ROADPOL, Global License Plates et Matriculas attribuent le 2 au centre du Bhoutan. Une photo de BP-2-A7662 a été prise près de Thimphu ; le lieu de prise de vue n'est pas le lieu d'immatriculation. |
-| BT | 3 | embedded | numbers | Zentral- und Südbhutan: Bumthang, Dagana, Sarpang, Trongsa, Tsirang, Zhemgang | Bhutan | oui | Wikipédia en anglais et Plate Atlas. Divergences : Wikipédia en allemand et ROADPOL désignent le 3 comme l'est du Bhoutan ; Global License Plates comme le sud du Bhoutan ; Matriculas comme l'est du Bhoutan, en représentant le 3 comme région orientale. |
-| BT | 4 | embedded | numbers | Pemagatshel und Samdrup Jongkhar | Bhutan | oui | Wikipédia en anglais (où figure la graphie Sandrup Jonkhar) et Plate Atlas. Divergences : Wikipédia en allemand et ROADPOL désignent le 4 comme le sud du Bhoutan ; Global License Plates comme l'est du Bhoutan ; Matriculas comme le sud du Bhoutan. |
-| BT | 5 | embedded | numbers | Ostbhutan: Lhuntse, Mongar, Trashigang, Trashiyangtse | Bhutan | oui | Wikipédia en anglais et Plate Atlas. Matriculas mentionne le chiffre 5, mais laisse la région sans précision. Wikipédia en allemand, ROADPOL et Global License Plates ne répertorient que les chiffres 1 à 4. |
-| BT | W | embedded | letters | Westbhutan | Bhutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
-| BT | C | embedded | letters | Zentralbhutan | Bhutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
-| BT | E | embedded | letters | Ostbhutan | Bhutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
-| CN | 京A | prefix | letters | Peking | China | oui | Série pour Pékin ; notamment les bus et une partie des véhicules de l'administration. |
-| CN | 京B | prefix | letters | Peking | China | oui | Série pour Pékin ; voitures particulières, principalement des taxis, et motos des banlieues. |
-| CN | 京C | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京E | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京F | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京G | prefix | letters | Peking | China | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
-| CN | 京H | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京J | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京K | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京L | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京M | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京N | prefix | letters | Peking | China | oui | Série pour Pékin. |
-| CN | 京P | prefix | letters | Peking | China | oui | Série pour Pékin ; au départ, véhicules des Jeux olympiques de 2008. |
-| CN | 京Q | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| CN | 京Y | prefix | letters | Peking | China | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
-| CN | 津A | prefix | letters | Tianjin | China | oui | Série pour Tianjin ; notamment les bus. |
-| CN | 津B | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津C | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津D | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津E | prefix | letters | Tianjin | China | oui | Série pour Tianjin ; taxis. |
-| CN | 津F | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津G | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津H | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津J | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津K | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津L | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津M | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津N | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津Q | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 津R | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| CN | 沪A | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪B | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪C | prefix | letters | Shanghai | China | oui | Banlieues ; les voitures particulières ne sont pas autorisées à circuler dans la zone urbaine située à l'intérieur du périphérique extérieur. |
-| CN | 沪D | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪E | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪F | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪G | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪H | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪J | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪K | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪L | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪M | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| CN | 沪N | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
+| BT | 1 | embedded | numbers | Ouest du Bhoutan : Gasa, Haa, Paro, Punakha, Thimphu, Wangdue Phodrang | Bhoutan | oui | Chiffre entre les traits d'union. Wikipédia en anglais (d'après Jamtsho 2020) et Plate Atlas lui attribuent ces six districts ; un exemplaire photographié à Thimphu porte BP-1. Wikipédia en allemand, ROADPOL 2023, Global License Plates et Matriculas désignent ce chiffre uniquement comme l'ouest du Bhoutan, sans liste de districts. |
+| BT | 2 | embedded | numbers | Chukha et Samtse | Bhoutan | oui | Wikipédia en anglais et Plate Atlas. En revanche, Wikipédia en allemand, ROADPOL, Global License Plates et Matriculas attribuent le 2 au centre du Bhoutan. Une photo de BP-2-A7662 a été prise près de Thimphu ; le lieu de prise de vue n'est pas le lieu d'immatriculation. |
+| BT | 3 | embedded | numbers | Centre et sud du Bhoutan : Bumthang, Dagana, Sarpang, Trongsa, Tsirang, Zhemgang | Bhoutan | oui | Wikipédia en anglais et Plate Atlas. Divergences : Wikipédia en allemand et ROADPOL désignent le 3 comme l'est du Bhoutan ; Global License Plates comme le sud du Bhoutan ; Matriculas comme l'est du Bhoutan, en représentant le 3 comme région orientale. |
+| BT | 4 | embedded | numbers | Pemagatshel et Samdrup Jongkhar | Bhoutan | oui | Wikipédia en anglais (où figure la graphie Sandrup Jonkhar) et Plate Atlas. Divergences : Wikipédia en allemand et ROADPOL désignent le 4 comme le sud du Bhoutan ; Global License Plates comme l'est du Bhoutan ; Matriculas comme le sud du Bhoutan. |
+| BT | 5 | embedded | numbers | Est du Bhoutan : Lhuntse, Mongar, Trashigang, Trashiyangtse | Bhoutan | oui | Wikipédia en anglais et Plate Atlas. Matriculas mentionne le chiffre 5, mais laisse la région sans précision. Wikipédia en allemand, ROADPOL et Global License Plates ne répertorient que les chiffres 1 à 4. |
+| BT | W | embedded | letters | Ouest du Bhoutan | Bhoutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
+| BT | C | embedded | letters | Centre du Bhoutan | Bhoutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
+| BT | E | embedded | letters | Est du Bhoutan | Bhoutan | non | Historique jusque vers 1995. Format de trois lettres plus quatre chiffres : la première lettre est B, la deuxième indique la région et la troisième le type de véhicule (exemple : BWP). Source : Matriculas del Mundo. Wikipédia en allemand confirme que les anciennes plaques indiquent la provenance dans les lettres, sans préciser ces lettres. |
+| CN | 京A | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; notamment les bus et une partie des véhicules de l'administration. |
+| CN | 京B | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; voitures particulières, principalement des taxis, et motos des banlieues. |
+| CN | 京C | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京E | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京F | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京G | prefix | letters | Pékin | Chine | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
+| CN | 京H | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京J | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京K | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京L | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京M | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京N | prefix | letters | Pékin | Chine | oui | Série pour Pékin. |
+| CN | 京P | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; au départ, véhicules des Jeux olympiques de 2008. |
+| CN | 京Q | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| CN | 京Y | prefix | letters | Pékin | Chine | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
+| CN | 津A | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin ; notamment les bus. |
+| CN | 津B | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津C | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津D | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津E | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin ; taxis. |
+| CN | 津F | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津G | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津H | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津J | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津K | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津L | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津M | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津N | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津Q | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 津R | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| CN | 沪A | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪B | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪C | prefix | letters | Shanghai | Chine | oui | Banlieues ; les voitures particulières ne sont pas autorisées à circuler dans la zone urbaine située à l'intérieur du périphérique extérieur. |
+| CN | 沪D | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪E | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪F | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪G | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪H | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪J | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪K | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪L | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪M | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| CN | 沪N | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
 | CN | 沪R | prefix | letters | Chongming | Shanghai | oui | Chongming, Changxing et Hengsha ; les véhicules ne sont pas autorisés à quitter les trois îles. La page de la ville de Chongming et Wikipédia en anglais mentionnent ce code ; l'article de Wikipédia en chinois sur les plaques civiles et dataonmap ne le répertorient pas dans la liste de Shanghai. Quelques témoignages indiquent que la série est en voie de retrait. |
-| CN | 沪C·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. Depuis 1987, R en première position du numéro d'ordre. |
-| CN | 沪D·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
-| CN | 沪E·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
-| CN | 渝A | prefix | letters | Chongqing | China | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, districts du centre-ville. |
-| CN | 渝B | prefix | letters | Chongqing | China | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, autres districts urbains. |
-| CN | 渝C | prefix | letters | Yongchuan und Hechuan | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
-| CN | 渝D | prefix | letters | Chongqing | China | oui | Série complémentaire du centre-ville ; peut être choisie dans toute la ville depuis 2017. |
+| CN | 沪C·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. Depuis 1987, R en première position du numéro d'ordre. |
+| CN | 沪D·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
+| CN | 沪E·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
+| CN | 渝A | prefix | letters | Chongqing | Chine | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, districts du centre-ville. |
+| CN | 渝B | prefix | letters | Chongqing | Chine | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, autres districts urbains. |
+| CN | 渝C | prefix | letters | Yongchuan et Hechuan | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
+| CN | 渝D | prefix | letters | Chongqing | Chine | oui | Série complémentaire du centre-ville ; peut être choisie dans toute la ville depuis 2017. |
 | CN | 渝F | prefix | letters | Wanzhou | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
 | CN | 渝G | prefix | letters | Fuling | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
 | CN | 渝H | prefix | letters | Qianjiang | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
@@ -2002,18 +2002,18 @@ Sources : [YE](../../sources/YE.md)
 | CN | 晋K | prefix | letters | Jinzhong | Shanxi | oui |  |
 | CN | 晋L | prefix | letters | Linfen | Shanxi | oui |  |
 | CN | 晋M | prefix | letters | Yuncheng | Shanxi | oui |  |
-| CN | 蒙A | prefix | letters | Hohhot | Innere Mongolei | oui |  |
-| CN | 蒙B | prefix | letters | Baotou | Innere Mongolei | oui |  |
-| CN | 蒙C | prefix | letters | Wuhai | Innere Mongolei | oui |  |
-| CN | 蒙D | prefix | letters | Chifeng | Innere Mongolei | oui |  |
-| CN | 蒙E | prefix | letters | Hulunbuir | Innere Mongolei | oui |  |
-| CN | 蒙F | prefix | letters | Hinggan | Innere Mongolei | oui |  |
-| CN | 蒙G | prefix | letters | Tongliao | Innere Mongolei | oui |  |
-| CN | 蒙H | prefix | letters | Xilin Gol | Innere Mongolei | oui |  |
-| CN | 蒙J | prefix | letters | Ulanqab | Innere Mongolei | oui |  |
-| CN | 蒙K | prefix | letters | Ordos | Innere Mongolei | oui |  |
-| CN | 蒙L | prefix | letters | Bayannur | Innere Mongolei | oui |  |
-| CN | 蒙M | prefix | letters | Alxa | Innere Mongolei | oui |  |
+| CN | 蒙A | prefix | letters | Hohhot | Mongolie-Intérieure | oui |  |
+| CN | 蒙B | prefix | letters | Baotou | Mongolie-Intérieure | oui |  |
+| CN | 蒙C | prefix | letters | Wuhai | Mongolie-Intérieure | oui |  |
+| CN | 蒙D | prefix | letters | Chifeng | Mongolie-Intérieure | oui |  |
+| CN | 蒙E | prefix | letters | Hulunbuir | Mongolie-Intérieure | oui |  |
+| CN | 蒙F | prefix | letters | Hinggan | Mongolie-Intérieure | oui |  |
+| CN | 蒙G | prefix | letters | Tongliao | Mongolie-Intérieure | oui |  |
+| CN | 蒙H | prefix | letters | Xilin Gol | Mongolie-Intérieure | oui |  |
+| CN | 蒙J | prefix | letters | Ulanqab | Mongolie-Intérieure | oui |  |
+| CN | 蒙K | prefix | letters | Ordos | Mongolie-Intérieure | oui |  |
+| CN | 蒙L | prefix | letters | Bayannur | Mongolie-Intérieure | oui |  |
+| CN | 蒙M | prefix | letters | Alxa | Mongolie-Intérieure | oui |  |
 | CN | 辽A | prefix | letters | Shenyang | Liaoning | oui |  |
 | CN | 辽B | prefix | letters | Dalian | Liaoning | oui |  |
 | CN | 辽C | prefix | letters | Anshan | Liaoning | oui |  |
@@ -2230,8 +2230,8 @@ Sources : [YE](../../sources/YE.md)
 | CN | 桂R | prefix | letters | Guigang | Guangxi | oui |  |
 | CN | 琼A | prefix | letters | Haikou | Hainan | oui |  |
 | CN | 琼B | prefix | letters | Sanya | Hainan | oui |  |
-| CN | 琼C | prefix | letters | Nord-Hainan | Hainan | oui | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
-| CN | 琼D | prefix | letters | Süd-Hainan | Hainan | oui | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
+| CN | 琼C | prefix | letters | Nord de Hainan | Hainan | oui | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
+| CN | 琼D | prefix | letters | Sud de Hainan | Hainan | oui | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
 | CN | 琼E | prefix | letters | Yangpu | Hainan | oui | Zone économique de Yangpu. |
 | CN | 琼F | prefix | letters | Danzhou | Hainan | oui | Depuis le 1er juillet 2016, après l'élévation de Danzhou au rang de ville-préfecture. |
 | CN | 川A | prefix | letters | Chengdu | Sichuan | oui |  |
@@ -2350,145 +2350,145 @@ Sources : [YE](../../sources/YE.md)
 | CN | 新Q | prefix | letters | Kashgar | Xinjiang | oui | Sans Kargilik ; également Tumxuk et Caohu. |
 | CN | 新R | prefix | letters | Hotan | Xinjiang | oui | Également Kargilik. La page de la ville de Kunyu, l'article de Wikipédia en chinois sur les plaques civiles et dataonmap rattachent Kunyu à 新R ; Wikipédia en anglais indique 新S, voir Lacunes. |
 | CN | 琼C·XS | prefix | letters | Sansha | Hainan | oui | Plage de numéros propre à Sansha au sein de la série 琼C. Sansha se trouve en mer de Chine méridionale ; la revendication territoriale de la République populaire de Chine est contestée au niveau international. |
-| CN | 港 | suffix | letters | Hongkong | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Hong Kong. Hong Kong est une région administrative spéciale de la République populaire de Chine. |
-| CN | 澳 | suffix | letters | Macau | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Macao. Macao est une région administrative spéciale de la République populaire de Chine. |
-| CN | 北京 | prefix | letters | Peking | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 天津 | prefix | letters | Tianjin | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 河北 | prefix | letters | Hebei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 山西 | prefix | letters | Shanxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 内蒙古 | prefix | letters | Innere Mongolei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 辽宁 | prefix | letters | Liaoning | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 吉林 | prefix | letters | Jilin | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 黑龙江 | prefix | letters | Heilongjiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 上海 | prefix | letters | Shanghai | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 江苏 | prefix | letters | Jiangsu | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 浙江 | prefix | letters | Zhejiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 安徽 | prefix | letters | Anhui | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 福建 | prefix | letters | Fujian | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 江西 | prefix | letters | Jiangxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 山东 | prefix | letters | Shandong | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 河南 | prefix | letters | Henan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 湖北 | prefix | letters | Hubei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 湖南 | prefix | letters | Hunan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 广东 | prefix | letters | Guangdong | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 广西 | prefix | letters | Guangxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 海南 | prefix | letters | Hainan | China | non | Historique, après la création de la province en 1988 et jusqu'en 1994, sur les plaques de la série de 1986. Auparavant, Hainan faisait partie du Guangdong. |
-| CN | 四川 | prefix | letters | Sichuan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 贵州 | prefix | letters | Guizhou | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 云南 | prefix | letters | Yunnan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 西藏 | prefix | letters | Tibet | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 陕西 | prefix | letters | Shaanxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 甘肃 | prefix | letters | Gansu | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 青海 | prefix | letters | Qinghai | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 宁夏 | prefix | letters | Ningxia | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| CN | 新疆 | prefix | letters | Xinjiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 港 | suffix | letters | Hong Kong | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Hong Kong. Hong Kong est une région administrative spéciale de la République populaire de Chine. |
+| CN | 澳 | suffix | letters | Macao | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Macao. Macao est une région administrative spéciale de la République populaire de Chine. |
+| CN | 北京 | prefix | letters | Pékin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 天津 | prefix | letters | Tianjin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 河北 | prefix | letters | Hebei | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 山西 | prefix | letters | Shanxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 内蒙古 | prefix | letters | Mongolie-Intérieure | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 辽宁 | prefix | letters | Liaoning | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 吉林 | prefix | letters | Jilin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 黑龙江 | prefix | letters | Heilongjiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 上海 | prefix | letters | Shanghai | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 江苏 | prefix | letters | Jiangsu | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 浙江 | prefix | letters | Zhejiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 安徽 | prefix | letters | Anhui | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 福建 | prefix | letters | Fujian | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 江西 | prefix | letters | Jiangxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 山东 | prefix | letters | Shandong | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 河南 | prefix | letters | Henan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 湖北 | prefix | letters | Hubei | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 湖南 | prefix | letters | Hunan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 广东 | prefix | letters | Guangdong | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 广西 | prefix | letters | Guangxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 海南 | prefix | letters | Hainan | Chine | non | Historique, après la création de la province en 1988 et jusqu'en 1994, sur les plaques de la série de 1986. Auparavant, Hainan faisait partie du Guangdong. |
+| CN | 四川 | prefix | letters | Sichuan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 贵州 | prefix | letters | Guizhou | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 云南 | prefix | letters | Yunnan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 西藏 | prefix | letters | Tibet | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 陕西 | prefix | letters | Shaanxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 甘肃 | prefix | letters | Gansu | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 青海 | prefix | letters | Qinghai | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 宁夏 | prefix | letters | Ningxia | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| CN | 新疆 | prefix | letters | Xinjiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
 | CN | 广东02 | prefix | alphanumeric | Shenzhen | Guangdong | non | Historique : série de 1986 pour les véhicules de Hong Kong, attribuée à Shenzhen ; utilisée jusqu'en 2001, puis remplacée par 粤Z·…港. |
 | CN | 广东03 | prefix | alphanumeric | Zhuhai | Guangdong | non | Historique : série de 1986 pour les véhicules de Macao, attribuée à Zhuhai ; utilisée jusqu'en 2001, puis remplacée par 粤Z·…澳. |
-| CN | 01 | prefix | numbers | Peking | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 31 | prefix | numbers | Peking | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 61 | prefix | numbers | Peking | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 02 | prefix | numbers | Hebei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 32 | prefix | numbers | Hebei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 62 | prefix | numbers | Hebei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 03 | prefix | numbers | Innere Mongolei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 33 | prefix | numbers | Innere Mongolei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 63 | prefix | numbers | Innere Mongolei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 04 | prefix | numbers | Shanxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 34 | prefix | numbers | Shanxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 64 | prefix | numbers | Shanxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 05 | prefix | numbers | Liaoning | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 35 | prefix | numbers | Liaoning | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 65 | prefix | numbers | Liaoning | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 06 | prefix | numbers | Jilin | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 36 | prefix | numbers | Jilin | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 66 | prefix | numbers | Jilin | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 07 | prefix | numbers | Heilongjiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 37 | prefix | numbers | Heilongjiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 67 | prefix | numbers | Heilongjiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 08 | prefix | numbers | Shanghai | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 38 | prefix | numbers | Shanghai | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 68 | prefix | numbers | Shanghai | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 09 | prefix | numbers | Jiangsu | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 39 | prefix | numbers | Jiangsu | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 69 | prefix | numbers | Jiangsu | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 10 | prefix | numbers | Zhejiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 40 | prefix | numbers | Zhejiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 70 | prefix | numbers | Zhejiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 11 | prefix | numbers | Anhui | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 41 | prefix | numbers | Anhui | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 71 | prefix | numbers | Anhui | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 12 | prefix | numbers | Jiangxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 42 | prefix | numbers | Jiangxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 72 | prefix | numbers | Jiangxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 13 | prefix | numbers | Fujian | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 43 | prefix | numbers | Fujian | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 73 | prefix | numbers | Fujian | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 14 | prefix | numbers | Shandong | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 44 | prefix | numbers | Shandong | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 74 | prefix | numbers | Shandong | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 15 | prefix | numbers | Guangdong | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 45 | prefix | numbers | Guangdong | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 75 | prefix | numbers | Guangdong | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 16 | prefix | numbers | Guangxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 46 | prefix | numbers | Guangxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 76 | prefix | numbers | Guangxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 17 | prefix | numbers | Hubei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 47 | prefix | numbers | Hubei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 77 | prefix | numbers | Hubei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 18 | prefix | numbers | Hunan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 48 | prefix | numbers | Hunan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 78 | prefix | numbers | Hunan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 19 | prefix | numbers | Henan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 49 | prefix | numbers | Henan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 79 | prefix | numbers | Henan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 20 | prefix | numbers | Sichuan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 50 | prefix | numbers | Sichuan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 80 | prefix | numbers | Sichuan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 21 | prefix | numbers | Yunnan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 51 | prefix | numbers | Yunnan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 81 | prefix | numbers | Yunnan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 22 | prefix | numbers | Guizhou | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 52 | prefix | numbers | Guizhou | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 82 | prefix | numbers | Guizhou | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 23 | prefix | numbers | Tibet | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 53 | prefix | numbers | Tibet | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 83 | prefix | numbers | Tibet | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 24 | prefix | numbers | Shaanxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 54 | prefix | numbers | Shaanxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 84 | prefix | numbers | Shaanxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 25 | prefix | numbers | Gansu | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 55 | prefix | numbers | Gansu | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 85 | prefix | numbers | Gansu | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 26 | prefix | numbers | Qinghai | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 56 | prefix | numbers | Qinghai | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 86 | prefix | numbers | Qinghai | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 27 | prefix | numbers | Xinjiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 57 | prefix | numbers | Xinjiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 87 | prefix | numbers | Xinjiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 28 | prefix | numbers | Ningxia | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| CN | 58 | prefix | numbers | Ningxia | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 88 | prefix | numbers | Ningxia | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| CN | 29 | prefix | numbers | Tianjin | China | non | Historique, de 1967, lorsque Tianjin est redevenue une municipalité relevant directement du gouvernement central, jusqu'en 1986. |
-| CN | 59 | prefix | numbers | Tianjin | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| CN | 89 | prefix | numbers | Tianjin | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| HK | DB | prefix | letters | Discovery Bay | Hongkong | oui | Préfixe usuel du numéro de permis des voiturettes de golf et autres véhicules de village à Discovery Bay (Lantau). Le département des Transports exige une attestation distincte pour les véhicules à Discovery Bay ; le règlement Cap. 374N ne mentionne pas le préfixe DB. Ce n'est pas une plaque d'immatriculation ordinaire ; le numéro est apposé sur le véhicule. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997 et dispose de son propre système d'immatriculation. |
-| HK | HK | prefix | letters | Hongkong | Hongkong | non | Historique 1949–1960 : préfixe HK pour Hong Kong, car les plaques purement numériques ne suffisaient plus. Ce n'est pas un code de district. Des plaques sans préfixe sont restées en usage parallèlement jusqu'en 1959. Par la suite, HK n'a pas été reconduit comme série ordinaire ; le groupe de lettres H n'a suivi qu'en 1997, sans HK. |
-| ID | BL | prefix | letters | Aceh | Indonesien | oui | Code provincial selon le Perpol 7/2021 et les tableaux de Wikipédia. |
+| CN | 01 | prefix | numbers | Pékin | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 31 | prefix | numbers | Pékin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 61 | prefix | numbers | Pékin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 02 | prefix | numbers | Hebei | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 32 | prefix | numbers | Hebei | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 62 | prefix | numbers | Hebei | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 03 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 33 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 63 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 04 | prefix | numbers | Shanxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 34 | prefix | numbers | Shanxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 64 | prefix | numbers | Shanxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 05 | prefix | numbers | Liaoning | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 35 | prefix | numbers | Liaoning | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 65 | prefix | numbers | Liaoning | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 06 | prefix | numbers | Jilin | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 36 | prefix | numbers | Jilin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 66 | prefix | numbers | Jilin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 07 | prefix | numbers | Heilongjiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 37 | prefix | numbers | Heilongjiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 67 | prefix | numbers | Heilongjiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 08 | prefix | numbers | Shanghai | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 38 | prefix | numbers | Shanghai | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 68 | prefix | numbers | Shanghai | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 09 | prefix | numbers | Jiangsu | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 39 | prefix | numbers | Jiangsu | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 69 | prefix | numbers | Jiangsu | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 10 | prefix | numbers | Zhejiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 40 | prefix | numbers | Zhejiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 70 | prefix | numbers | Zhejiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 11 | prefix | numbers | Anhui | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 41 | prefix | numbers | Anhui | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 71 | prefix | numbers | Anhui | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 12 | prefix | numbers | Jiangxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 42 | prefix | numbers | Jiangxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 72 | prefix | numbers | Jiangxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 13 | prefix | numbers | Fujian | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 43 | prefix | numbers | Fujian | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 73 | prefix | numbers | Fujian | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 14 | prefix | numbers | Shandong | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 44 | prefix | numbers | Shandong | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 74 | prefix | numbers | Shandong | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 15 | prefix | numbers | Guangdong | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 45 | prefix | numbers | Guangdong | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 75 | prefix | numbers | Guangdong | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 16 | prefix | numbers | Guangxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 46 | prefix | numbers | Guangxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 76 | prefix | numbers | Guangxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 17 | prefix | numbers | Hubei | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 47 | prefix | numbers | Hubei | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 77 | prefix | numbers | Hubei | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 18 | prefix | numbers | Hunan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 48 | prefix | numbers | Hunan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 78 | prefix | numbers | Hunan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 19 | prefix | numbers | Henan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 49 | prefix | numbers | Henan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 79 | prefix | numbers | Henan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 20 | prefix | numbers | Sichuan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 50 | prefix | numbers | Sichuan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 80 | prefix | numbers | Sichuan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 21 | prefix | numbers | Yunnan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 51 | prefix | numbers | Yunnan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 81 | prefix | numbers | Yunnan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 22 | prefix | numbers | Guizhou | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 52 | prefix | numbers | Guizhou | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 82 | prefix | numbers | Guizhou | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 23 | prefix | numbers | Tibet | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 53 | prefix | numbers | Tibet | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 83 | prefix | numbers | Tibet | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 24 | prefix | numbers | Shaanxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 54 | prefix | numbers | Shaanxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 84 | prefix | numbers | Shaanxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 25 | prefix | numbers | Gansu | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 55 | prefix | numbers | Gansu | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 85 | prefix | numbers | Gansu | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 26 | prefix | numbers | Qinghai | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 56 | prefix | numbers | Qinghai | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 86 | prefix | numbers | Qinghai | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 27 | prefix | numbers | Xinjiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 57 | prefix | numbers | Xinjiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 87 | prefix | numbers | Xinjiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 28 | prefix | numbers | Ningxia | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| CN | 58 | prefix | numbers | Ningxia | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 88 | prefix | numbers | Ningxia | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| CN | 29 | prefix | numbers | Tianjin | Chine | non | Historique, de 1967, lorsque Tianjin est redevenue une municipalité relevant directement du gouvernement central, jusqu'en 1986. |
+| CN | 59 | prefix | numbers | Tianjin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| CN | 89 | prefix | numbers | Tianjin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| HK | DB | prefix | letters | Discovery Bay | Hong Kong | oui | Préfixe usuel du numéro de permis des voiturettes de golf et autres véhicules de village à Discovery Bay (Lantau). Le département des Transports exige une attestation distincte pour les véhicules à Discovery Bay ; le règlement Cap. 374N ne mentionne pas le préfixe DB. Ce n'est pas une plaque d'immatriculation ordinaire ; le numéro est apposé sur le véhicule. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997 et dispose de son propre système d'immatriculation. |
+| HK | HK | prefix | letters | Hong Kong | Hong Kong | non | Historique 1949–1960 : préfixe HK pour Hong Kong, car les plaques purement numériques ne suffisaient plus. Ce n'est pas un code de district. Des plaques sans préfixe sont restées en usage parallèlement jusqu'en 1959. Par la suite, HK n'a pas été reconduit comme série ordinaire ; le groupe de lettres H n'a suivi qu'en 1997, sans HK. |
+| ID | BL | prefix | letters | Aceh | Indonésie | oui | Code provincial selon le Perpol 7/2021 et les tableaux de Wikipédia. |
 | ID | BB | prefix | letters | Sumatera Utara bagian Barat | Sumatera Utara | oui | Partie occidentale, ancienne résidence de Tapanuli. |
 | ID | BK | prefix | letters | Sumatera Utara bagian Timur | Sumatera Utara | oui | Partie orientale, y compris Medan. |
-| ID | BA | prefix | letters | Sumatera Barat | Indonesien | oui | Code provincial. |
-| ID | BM | prefix | letters | Riau | Indonesien | oui | Code provincial. |
-| ID | BP | prefix | letters | Kepulauan Riau | Indonesien | oui | Code provincial. Historiquement, BP désignait Belitung. |
-| ID | BH | prefix | letters | Jambi | Indonesien | oui | Code provincial. |
-| ID | BG | prefix | letters | Sumatera Selatan | Indonesien | oui | Code provincial. |
-| ID | BD | prefix | letters | Bengkulu | Indonesien | oui | Code provincial. |
-| ID | BE | prefix | letters | Lampung | Indonesien | oui | Code provincial. |
-| ID | BN | prefix | letters | Kepulauan Bangka Belitung | Indonesien | oui | Code provincial. |
-| ID | A | prefix | letters | Banten | Indonesien | oui | Sans la partie orientale du Kabupaten Tangerang, qui relève de B. |
-| ID | B | prefix | letters | DKI Jakarta und Umland | Indonesien | oui | Jakarta, Kepulauan Seribu, Depok, Bekasi, ainsi que Kota Tangerang, Tangerang Selatan et la partie orientale du Kabupaten Tangerang. |
+| ID | BA | prefix | letters | Sumatera Barat | Indonésie | oui | Code provincial. |
+| ID | BM | prefix | letters | Riau | Indonésie | oui | Code provincial. |
+| ID | BP | prefix | letters | Kepulauan Riau | Indonésie | oui | Code provincial. Historiquement, BP désignait Belitung. |
+| ID | BH | prefix | letters | Jambi | Indonésie | oui | Code provincial. |
+| ID | BG | prefix | letters | Sumatera Selatan | Indonésie | oui | Code provincial. |
+| ID | BD | prefix | letters | Bengkulu | Indonésie | oui | Code provincial. |
+| ID | BE | prefix | letters | Lampung | Indonésie | oui | Code provincial. |
+| ID | BN | prefix | letters | Kepulauan Bangka Belitung | Indonésie | oui | Code provincial. |
+| ID | A | prefix | letters | Banten | Indonésie | oui | Sans la partie orientale du Kabupaten Tangerang, qui relève de B. |
+| ID | B | prefix | letters | DKI Jakarta et ses environs | Indonésie | oui | Jakarta, Kepulauan Seribu, Depok, Bekasi, ainsi que Kota Tangerang, Tangerang Selatan et la partie orientale du Kabupaten Tangerang. |
 | ID | D | prefix | letters | Jawa Barat, Priangan Tengah | Jawa Barat | oui | Bandung, Cimahi, Kabupaten Bandung et Bandung Barat. |
 | ID | E | prefix | letters | Jawa Barat, Cirebon | Jawa Barat | oui | Cirebon, Indramayu, Majalengka et Kuningan. |
-| ID | F | prefix | letters | Jawa Barat, Bogor und Priangan Barat | Jawa Barat | oui | Bogor, Sukabumi et Cianjur. |
+| ID | F | prefix | letters | Jawa Barat, Bogor et Priangan Barat | Jawa Barat | oui | Bogor, Sukabumi et Cianjur. |
 | ID | T | prefix | letters | Jawa Barat, Karawang | Jawa Barat | oui | Purwakarta, Karawang et Subang. |
 | ID | Z | prefix | letters | Jawa Barat, Priangan Timur | Jawa Barat | oui | Garut, Tasikmalaya, Ciamis, Pangandaran, Banjar et Sumedang. |
 | ID | G | prefix | letters | Jawa Tengah, Pekalongan | Jawa Tengah | oui | La lettre de district se trouve à la fin de la série. |
@@ -2497,43 +2497,43 @@ Sources : [YE](../../sources/YE.md)
 | ID | R | prefix | letters | Jawa Tengah, Banyumas | Jawa Tengah | oui | Banyumas, Cilacap, Purbalingga et Banjarnegara. La lettre de district se trouve à la fin de la série. |
 | ID | AA | prefix | letters | Jawa Tengah, Kedu | Jawa Tengah | oui | Magelang, Purworejo, Kebumen, Temanggung et Wonosobo. La lettre de district se trouve à la fin de la série. |
 | ID | AD | prefix | letters | Jawa Tengah, Surakarta | Jawa Tengah | oui | Surakarta, Sukoharjo, Klaten, Boyolali, Sragen, Karanganyar et Wonogiri. La lettre de district se trouve à la fin de la série. |
-| ID | AB | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Code provincial. |
+| ID | AB | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Code provincial. |
 | ID | L | prefix | letters | Kota Surabaya | Jawa Timur | oui | Uniquement la ville de Surabaya. |
 | ID | M | prefix | letters | Pulau Madura | Jawa Timur | oui | Pamekasan, Bangkalan, Sampang et Sumenep. |
 | ID | N | prefix | letters | Jawa Timur, Malang | Jawa Timur | oui | Malang, Probolinggo, Pasuruan, Lumajang et Batu. |
 | ID | P | prefix | letters | Jawa Timur, Besuki | Jawa Timur | oui | Bondowoso, Situbondo, Jember et Banyuwangi. |
 | ID | S | prefix | letters | Jawa Timur, Bojonegoro | Jawa Timur | oui | Bojonegoro, Tuban, Lamongan, Mojokerto et Jombang. Le Perpol 7/2021 mentionne encore Mojokerto et Jombang sous W. |
-| ID | W | prefix | letters | Jawa Timur, Gresik und Sidoarjo | Jawa Timur | oui | Tableaux des plaques actuels : Gresik et Sidoarjo. Le Perpol 7/2021 mentionne en outre Mojokerto et Jombang. |
+| ID | W | prefix | letters | Jawa Timur, Gresik et Sidoarjo | Jawa Timur | oui | Tableaux des plaques actuels : Gresik et Sidoarjo. Le Perpol 7/2021 mentionne en outre Mojokerto et Jombang. |
 | ID | AE | prefix | letters | Jawa Timur, Madiun | Jawa Timur | oui | Madiun, Ngawi, Magetan, Ponorogo et Pacitan. |
 | ID | AG | prefix | letters | Jawa Timur, Kediri | Jawa Timur | oui | Kediri, Blitar, Tulungagung, Nganjuk et Trenggalek. |
-| ID | DK | prefix | letters | Bali | Indonesien | oui | Code provincial. |
+| ID | DK | prefix | letters | Bali | Indonésie | oui | Code provincial. |
 | ID | DR | prefix | letters | Pulau Lombok | Nusa Tenggara Barat | oui | Lombok, y compris Mataram. |
 | ID | EA | prefix | letters | Pulau Sumbawa | Nusa Tenggara Barat | oui | Sumbawa, Sumbawa Barat, Dompu et Bima. |
 | ID | DH | prefix | letters | Pulau Timor | Nusa Tenggara Timur | oui | Timor, Rote, Sabu et Kupang. |
-| ID | EB | prefix | letters | Flores, Alor und Lembata | Nusa Tenggara Timur | oui | Flores et les îles environnantes, y compris Alor et Lembata. |
+| ID | EB | prefix | letters | Flores, Alor et Lembata | Nusa Tenggara Timur | oui | Flores et les îles environnantes, y compris Alor et Lembata. |
 | ID | ED | prefix | letters | Pulau Sumba | Nusa Tenggara Timur | oui | Les quatre Kabupaten de Sumba. |
-| ID | KB | prefix | letters | Kalimantan Barat | Indonesien | oui | Code provincial, successeur de BR. |
-| ID | KH | prefix | letters | Kalimantan Tengah | Indonesien | oui | Code provincial. |
-| ID | DA | prefix | letters | Kalimantan Selatan | Indonesien | oui | Code provincial. |
-| ID | KT | prefix | letters | Kalimantan Timur | Indonesien | oui | Code provincial. Ibu Kota Nusantara n'a pas de code propre et se trouve dans le territoire KT. |
-| ID | KU | prefix | letters | Kalimantan Utara | Indonesien | oui | Code provincial. |
-| ID | DB | prefix | letters | Sulawesi Utara, Festland | Sulawesi Utara | oui | Partie principale de Sulawesi Utara. |
-| ID | DL | prefix | letters | Sulawesi Utara, Inseln | Sulawesi Utara | oui | Sangihe, Talaud et Siau Tagulandang Biaro. Le Perpol 7/2021 mentionne encore l'ancienne division Sangihe Talaud. |
-| ID | DN | prefix | letters | Sulawesi Tengah | Indonesien | oui | Code provincial. |
+| ID | KB | prefix | letters | Kalimantan Barat | Indonésie | oui | Code provincial, successeur de BR. |
+| ID | KH | prefix | letters | Kalimantan Tengah | Indonésie | oui | Code provincial. |
+| ID | DA | prefix | letters | Kalimantan Selatan | Indonésie | oui | Code provincial. |
+| ID | KT | prefix | letters | Kalimantan Timur | Indonésie | oui | Code provincial. Ibu Kota Nusantara n'a pas de code propre et se trouve dans le territoire KT. |
+| ID | KU | prefix | letters | Kalimantan Utara | Indonésie | oui | Code provincial. |
+| ID | DB | prefix | letters | Sulawesi Utara, partie principale | Sulawesi Utara | oui | Partie principale de Sulawesi Utara. |
+| ID | DL | prefix | letters | Sulawesi Utara, îles | Sulawesi Utara | oui | Sangihe, Talaud et Siau Tagulandang Biaro. Le Perpol 7/2021 mentionne encore l'ancienne division Sangihe Talaud. |
+| ID | DN | prefix | letters | Sulawesi Tengah | Indonésie | oui | Code provincial. |
 | ID | DD | prefix | letters | Sulawesi Selatan bagian selatan | Sulawesi Selatan | oui | Makassar et le sud de la province. |
 | ID | DW | prefix | letters | Sulawesi Selatan bagian tengah | Sulawesi Selatan | oui | Bone, Wajo, Soppeng et Sinjai. |
 | ID | DP | prefix | letters | Sulawesi Selatan bagian utara | Sulawesi Selatan | oui | Nord de la province, y compris Parepare, Palopo et Toraja. |
-| ID | DT | prefix | letters | Sulawesi Tenggara | Indonesien | oui | Code provincial. La lettre de district se trouve à la fin de la série. |
-| ID | DM | prefix | letters | Gorontalo | Indonesien | oui | Code provincial. |
-| ID | DC | prefix | letters | Sulawesi Barat | Indonesien | oui | Code provincial. |
-| ID | DE | prefix | letters | Maluku | Indonesien | oui | Code provincial. |
-| ID | DG | prefix | letters | Maluku Utara | Indonesien | oui | Code provincial. |
-| ID | PA | prefix | letters | Papua | Indonesien | oui | Depuis les scissions de 2024, uniquement ce qui reste de la province de Papua. |
-| ID | PB | prefix | letters | Papua Barat | Indonesien | oui | Depuis mai 2024, sans Papua Barat Daya. |
-| ID | PG | prefix | letters | Papua Pegunungan | Indonesien | oui | Depuis le 24.10.2024, auparavant PA. |
-| ID | PS | prefix | letters | Papua Selatan | Indonesien | oui | Depuis juillet 2024, auparavant PA. |
-| ID | PT | prefix | letters | Papua Tengah | Indonesien | oui | Depuis août 2024, auparavant PA. |
-| ID | PY | prefix | letters | Papua Barat Daya | Indonesien | oui | Depuis mai 2024, auparavant PB. |
+| ID | DT | prefix | letters | Sulawesi Tenggara | Indonésie | oui | Code provincial. La lettre de district se trouve à la fin de la série. |
+| ID | DM | prefix | letters | Gorontalo | Indonésie | oui | Code provincial. |
+| ID | DC | prefix | letters | Sulawesi Barat | Indonésie | oui | Code provincial. |
+| ID | DE | prefix | letters | Maluku | Indonésie | oui | Code provincial. |
+| ID | DG | prefix | letters | Maluku Utara | Indonésie | oui | Code provincial. |
+| ID | PA | prefix | letters | Papua | Indonésie | oui | Depuis les scissions de 2024, uniquement ce qui reste de la province de Papua. |
+| ID | PB | prefix | letters | Papua Barat | Indonésie | oui | Depuis mai 2024, sans Papua Barat Daya. |
+| ID | PG | prefix | letters | Papua Pegunungan | Indonésie | oui | Depuis le 24 octobre 2024, auparavant PA. |
+| ID | PS | prefix | letters | Papua Selatan | Indonésie | oui | Depuis juillet 2024, auparavant PA. |
+| ID | PT | prefix | letters | Papua Tengah | Indonésie | oui | Depuis août 2024, auparavant PA. |
+| ID | PY | prefix | letters | Papua Barat Daya | Indonésie | oui | Depuis mai 2024, auparavant PB. |
 | ID | A | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | ID | B | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | ID | C | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
@@ -3841,194 +3841,194 @@ Sources : [YE](../../sources/YE.md)
 | ID | X | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | ID | Y | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | ID | Z | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
-| ID | BR | prefix | letters | Kalimantan Barat | Indonesien | non | Historique ; remplacé par KB. |
-| ID | DF | prefix | letters | Timor Timur | Indonesien | non | Historique 1976–1999, pendant l'occupation indonésienne. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
-| ID | DS | prefix | letters | Papua und Papua Barat | Indonesien | non | Historique : Papua jusqu'en juillet 2016 et Papua Barat jusqu'en mai 2013. |
+| ID | BR | prefix | letters | Kalimantan Barat | Indonésie | non | Historique ; remplacé par KB. |
+| ID | DF | prefix | letters | Timor Timur | Indonésie | non | Historique 1976–1999, pendant l'occupation indonésienne. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
+| ID | DS | prefix | letters | Papua et Papua Barat | Indonésie | non | Historique : Papua jusqu'en juillet 2016 et Papua Barat jusqu'en mai 2013. |
 | ID | BP | prefix | letters | Belitung | Hindia Belanda | non | Historique : dans la liste de 1917, BP désigne Belitung. Aujourd'hui, BP correspond à Kepulauan Riau. |
 | ID | SB | prefix | letters | Kota Surabaya | Jawa Timur | oui | Véhicules non motorisés, becak. Exemple SB 4728 AA. Délivrance par la ville, et non par le Korlantas. |
-| ID | YB | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Véhicules non motorisés, becak. Exemple YB 0886 KTB. |
-| ID | YK | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Véhicules non motorisés, calèche. Exemple YK 0255 KTB. |
+| ID | YB | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Véhicules non motorisés, becak. Exemple YB 0886 KTB. |
+| ID | YK | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Véhicules non motorisés, calèche. Exemple YK 0255 KTB. |
 | ID | KS | prefix | letters | Kota Surakarta | Jawa Tengah | oui | Véhicules non motorisés, becak. Exemple KS 001. |
 | ID | BS | suffix | letters | Kota Banjarmasin | Kalimantan Selatan | oui | Véhicules non motorisés, becak. Figure uniquement à la fin, exemple DA 100 BS. |
-| IL | JM | prefix | letters | Jerusalem | Israel | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Jérusalem. Wikipédia en hébreu indique 1936 pour le changement de système. |
-| IL | JA | prefix | letters | Jaffa | Israel | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Jaffa. Wikipédia en hébreu indique 1936 pour le changement de système. |
-| IL | HA | prefix | letters | Haifa | Israel | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Haïfa. Wikipédia en hébreu indique 1936 pour le changement de système. |
-| IL | SM | prefix | letters | Shechem-Samaria | Israel | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Sichem-Samarie. Le territoire sous mandat comprenait aussi des zones qui appartiennent aujourd'hui aux territoires palestiniens. Wikipédia en hébreu indique 1936 pour le changement de système. |
-| IL | GZ | prefix | letters | Gaza | Israel | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Gaza. Le territoire sous mandat comprenait aussi l'actuelle bande de Gaza. Wikipédia en hébreu indique 1936 pour le changement de système. |
-| IL | ים | prefix | letters | Jerusalem | Israel | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : ירושלים. |
-| IL | ת | prefix | letters | Tel Aviv | Israel | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : תל אביב. |
-| IL | כ | prefix | letters | Haifa | Israel | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : כרמל, חיפה. |
-| IL | נ | prefix | letters | Negev | Israel | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : נגב. Wikipédia en hébreu ne mentionne pas cet identifiant ; la source d'histoire automobile et un forum de collectionneurs indiquent נ pour le Néguev. |
-| IL | ג | prefix | letters | Galilee | Israel | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : גליל. |
-| IL | 00 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. Les numéros 1 à 100 étaient réservés à la poste. |
-| IL | 01 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 02 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 03 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 04 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 05 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 06 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 07 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 08 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 09 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 10 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 11 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 12 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 13 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 14 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 15 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 16 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 17 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 18 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 19 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 20 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 21 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 22 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 23 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 24 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 25 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 26 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 27 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 28 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 29 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 30 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 31 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 32 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 33 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 34 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 35 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 36 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 37 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 38 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 39 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 40 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 41 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 42 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 43 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 44 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 45 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 46 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 47 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 48 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 49 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 50 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 51 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 52 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 53 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 54 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 55 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 56 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 57 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 58 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 59 | prefix | numbers | Tel Aviv | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
-| IL | 60 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 61 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 62 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 63 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 64 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 65 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 66 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 67 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 68 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 69 | prefix | numbers | Jerusalem | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
-| IL | 70 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 71 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 72 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 73 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 74 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 75 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 76 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 77 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 78 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 79 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 80 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 81 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 82 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 83 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 84 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 85 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 86 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 87 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 88 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 89 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 90 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 91 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 92 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 93 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 94 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 95 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 96 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 97 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 98 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IL | 99 | prefix | numbers | Haifa | Israel | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
-| IN | AA | prefix | letters | Andhra Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | AB | prefix | letters | Andhra Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | AD | prefix | letters | Andhra State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | AI | prefix | letters | Andhra Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | AJ | prefix | letters | Ajmer State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | AN | prefix | letters | Andaman and Nicobar Islands | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | AP | prefix | letters | Andhra Pradesh | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | AR | prefix | letters | Arunachal Pradesh | Indien | oui | Code d'État depuis le 1er juillet 1989. L'Arunachal Pradesh est administré par l'Inde ; la Chine revendique le territoire. |
-| IN | AS | prefix | letters | Assam | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | AT | prefix | letters | Andhra Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | BE | prefix | letters | Bihar | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | BH | prefix | letters | Bihar | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | BI | prefix | letters | Bihar | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | BL | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay ; exception à la règle de la lettre initiale uniforme. |
-| IN | BM | prefix | letters | Bombay Province / Bombay State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay. |
-| IN | BP | prefix | letters | Bihar | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | BR | prefix | letters | Bihar | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | BY | prefix | letters | Bombay Province / Bombay State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. Reste de l'État, hors ville de Bombay. |
-| IN | CA | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | CG | prefix | letters | Chhattisgarh | Indien | oui | Code d'État depuis 2000, après la partition du Madhya Pradesh. |
-| IN | CG | prefix | letters | Coorg State | Indien | non | Code provincial historique antérieur à 1989 pour Coorg. Depuis 2000, CG est le code du Chhattisgarh. |
-| IN | CH | prefix | letters | Chandigarh | Indien | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
-| IN | CK | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | CM | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | CN | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | CP | prefix | letters | Central Provinces | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. Est resté en usage par la suite, également au Madhya Pradesh. |
-| IN | CR | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | CT | prefix | letters | Karnataka | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DA | prefix | letters | Delhi | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DB | prefix | letters | Delhi | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DD | prefix | letters | Dadra and Nagar Haveli and Daman and Diu | Indien | oui | Depuis le 26 janvier 2020, code du territoire de l'Union fusionné ; auparavant Daman et Diu. |
-| IN | DD | prefix | letters | Delhi | Indien | non | Retiré. |
-| IN | DE | prefix | letters | Delhi | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DH | prefix | letters | Delhi | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DI | prefix | letters | Delhi | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | DL | prefix | letters | Delhi | Indien | oui | Code du National Capital Territory depuis le 1er juillet 1989. Le numéro de bureau s'écrit sans zéro initial. |
-| IN | DM | prefix | letters | Daman and Diu | Indien | non | Retiré. |
-| IN | DN | prefix | letters | Dadra and Nagar Haveli | Indien | non | Historique, du 1er juillet 1989 au 25 janvier 2020 ; remplacé par DD après la fusion. |
-| IN | DN | prefix | letters | Delhi | Indien | non | Retiré. |
-| IN | GA | prefix | letters | Goa | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | GA | prefix | letters | Gujarat | Indien | non | Code historique du Gujarat antérieur à 1989. Aujourd'hui, GA est le code de Goa. |
-| IN | GB | prefix | letters | Gujarat | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | GC | prefix | letters | Gujarat | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | GD | prefix | letters | Goa, Daman and Diu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | GJ | prefix | letters | Gujarat | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | GR | prefix | letters | Gujarat | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | HD | prefix | letters | Hyderabad State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | HN | prefix | letters | Haryana | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | HP | prefix | letters | Himachal Pradesh | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | HR | prefix | letters | Haryana | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | HT | prefix | letters | Hyderabad State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | HY | prefix | letters | Hyderabad State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | JH | prefix | letters | Jharkhand | Indien | oui | Code d'État depuis 2001. |
-| IN | JK | prefix | letters | Jammu and Kashmir | Indien | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| IN | KA | prefix | letters | Karnataka | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | KB | prefix | letters | Kerala | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IL | JM | prefix | letters | Jerusalem | Israël | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Jérusalem. Wikipédia en hébreu indique 1936 pour le changement de système. |
+| IL | JA | prefix | letters | Jaffa | Israël | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Jaffa. Wikipédia en hébreu indique 1936 pour le changement de système. |
+| IL | HA | prefix | letters | Haifa | Israël | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Haïfa. Wikipédia en hébreu indique 1936 pour le changement de système. |
+| IL | SM | prefix | letters | Shechem-Samaria | Israël | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Sichem-Samarie. Le territoire sous mandat comprenait aussi des zones qui appartiennent aujourd'hui aux territoires palestiniens. Wikipédia en hébreu indique 1936 pour le changement de système. |
+| IL | GZ | prefix | letters | Gaza | Israël | non | Historique, Mandat britannique, introduit en 1922, remplacé à partir de 1933 par l'identifiant M, commun à tout le territoire. District de Gaza. Le territoire sous mandat comprenait aussi l'actuelle bande de Gaza. Wikipédia en hébreu indique 1936 pour le changement de système. |
+| IL | ים | prefix | letters | Jerusalem | Israël | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : ירושלים. |
+| IL | ת | prefix | letters | Tel Aviv | Israël | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : תל אביב. |
+| IL | כ | prefix | letters | Haifa | Israël | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : כרמל, חיפה. |
+| IL | נ | prefix | letters | Negev | Israël | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : נגב. Wikipédia en hébreu ne mentionne pas cet identifiant ; la source d'histoire automobile et un forum de collectionneurs indiquent נ pour le Néguev. |
+| IL | ג | prefix | letters | Galilee | Israël | non | Historique à partir de 1949 : identifiant de district en hébreu avant le numéro. Nom associé : גליל. |
+| IL | 00 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. Les numéros 1 à 100 étaient réservés à la poste. |
+| IL | 01 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 02 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 03 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 04 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 05 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 06 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 07 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 08 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 09 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 10 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 11 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 12 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 13 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 14 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 15 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 16 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 17 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 18 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 19 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 20 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 21 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 22 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 23 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 24 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 25 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 26 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 27 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 28 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 29 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 30 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 31 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 32 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 33 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 34 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 35 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 36 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 37 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 38 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 39 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 40 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 41 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 42 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 43 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 44 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 45 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 46 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 47 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 48 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 49 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 50 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 51 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 52 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 53 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 54 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 55 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 56 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 57 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 58 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 59 | prefix | numbers | Tel Aviv | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Tel Aviv. Le bloc allait de 00-101 à 59-999. |
+| IL | 60 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 61 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 62 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 63 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 64 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 65 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 66 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 67 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 68 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 69 | prefix | numbers | Jerusalem | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Jérusalem. Le bloc allait de 60-000 à 69-999. |
+| IL | 70 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 71 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 72 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 73 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 74 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 75 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 76 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 77 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 78 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 79 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 80 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 81 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 82 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 83 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 84 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 85 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 86 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 87 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 88 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 89 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 90 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 91 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 92 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 93 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 94 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 95 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 96 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 97 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 98 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IL | 99 | prefix | numbers | Haifa | Israël | non | Historique, attribution de 1958 : les deux premiers chiffres du numéro à cinq chiffres désignaient le district de Haïfa. Le bloc allait de 70-001 à 99-999. |
+| IN | AA | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | AB | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | AD | prefix | letters | Andhra State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | AI | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | AJ | prefix | letters | Ajmer State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | AN | prefix | letters | Andaman and Nicobar Islands | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | AP | prefix | letters | Andhra Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | AR | prefix | letters | Arunachal Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. L'Arunachal Pradesh est administré par l'Inde ; la Chine revendique le territoire. |
+| IN | AS | prefix | letters | Assam | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | AT | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | BE | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | BH | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | BI | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | BL | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay ; exception à la règle de la lettre initiale uniforme. |
+| IN | BM | prefix | letters | Bombay Province / Bombay State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay. |
+| IN | BP | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | BR | prefix | letters | Bihar | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | BY | prefix | letters | Bombay Province / Bombay State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Reste de l'État, hors ville de Bombay. |
+| IN | CA | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | CG | prefix | letters | Chhattisgarh | Inde | oui | Code d'État depuis 2000, après la partition du Madhya Pradesh. |
+| IN | CG | prefix | letters | Coorg State | Inde | non | Code provincial historique antérieur à 1989 pour Coorg. Depuis 2000, CG est le code du Chhattisgarh. |
+| IN | CH | prefix | letters | Chandigarh | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
+| IN | CK | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | CM | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | CN | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | CP | prefix | letters | Central Provinces | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Est resté en usage par la suite, également au Madhya Pradesh. |
+| IN | CR | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | CT | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DA | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DB | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DD | prefix | letters | Dadra and Nagar Haveli and Daman and Diu | Inde | oui | Depuis le 26 janvier 2020, code du territoire de l'Union fusionné ; auparavant Daman et Diu. |
+| IN | DD | prefix | letters | Delhi | Inde | non | Retiré. |
+| IN | DE | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DH | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DI | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | DL | prefix | letters | Delhi | Inde | oui | Code du National Capital Territory depuis le 1er juillet 1989. Le numéro de bureau s'écrit sans zéro initial. |
+| IN | DM | prefix | letters | Daman and Diu | Inde | non | Retiré. |
+| IN | DN | prefix | letters | Dadra and Nagar Haveli | Inde | non | Historique, du 1er juillet 1989 au 25 janvier 2020 ; remplacé par DD après la fusion. |
+| IN | DN | prefix | letters | Delhi | Inde | non | Retiré. |
+| IN | GA | prefix | letters | Goa | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | GA | prefix | letters | Gujarat | Inde | non | Code historique du Gujarat antérieur à 1989. Aujourd'hui, GA est le code de Goa. |
+| IN | GB | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | GC | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | GD | prefix | letters | Goa, Daman and Diu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | GJ | prefix | letters | Gujarat | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | GR | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | HD | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | HN | prefix | letters | Haryana | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | HP | prefix | letters | Himachal Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | HR | prefix | letters | Haryana | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | HT | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | HY | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | JH | prefix | letters | Jharkhand | Inde | oui | Code d'État depuis 2001. |
+| IN | JK | prefix | letters | Jammu and Kashmir | Inde | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| IN | KA | prefix | letters | Karnataka | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | KB | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | KBE | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KBF | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KBR | prefix | letters | Thrissur | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KBT | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KBV | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | KC | prefix | letters | Kerala | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | KC | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | KCE | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KCF | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KCT | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KCV | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | KD | prefix | letters | Kerala | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | KD | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | KDE | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | KE | prefix | letters | Kerala | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | KE | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | KED | prefix | letters | Kozhikode | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KEE | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KEF | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
@@ -4040,8 +4040,8 @@ Sources : [YE](../../sources/YE.md)
 | IN | KET | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KEV | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KEZ | prefix | letters | Kozhikode | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | KH | prefix | letters | Kutch State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | KL | prefix | letters | Kerala | Indien | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | KH | prefix | letters | Kutch State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | KL | prefix | letters | Kerala | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | IN | KLA | prefix | letters | Alappuzha | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KLB | prefix | letters | Pathanamthitta | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KLC | prefix | letters | Kannur | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
@@ -4066,7 +4066,7 @@ Sources : [YE](../../sources/YE.md)
 | IN | KLW | prefix | letters | Wayanad | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KLY | prefix | letters | Alappuzha | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KLZ | prefix | letters | Kozhikode | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | KR | prefix | letters | Kerala | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | KR | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | KRA | prefix | letters | Alappuzha | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KRB | prefix | letters | Pathanamthitta | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KRC | prefix | letters | Kannur | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
@@ -4087,43 +4087,43 @@ Sources : [YE](../../sources/YE.md)
 | IN | KRV | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KRY | prefix | letters | Alappuzha | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | IN | KRZ | prefix | letters | Kozhikode | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| IN | LA | prefix | letters | Ladakh | Indien | oui | Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| IN | LD | prefix | letters | Lakshadweep | Indien | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
-| IN | MA | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MB | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MD | prefix | letters | Madras State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | ME | prefix | letters | Mysore State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MF | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MG | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MH | prefix | letters | Maharashtra | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | MI | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MJ | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MK | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | ML | prefix | letters | Meghalaya | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | MM | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MN | prefix | letters | Manipur | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | MO | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MP | prefix | letters | Madhya Pradesh | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | MR | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MS | prefix | letters | Madras State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MT | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MU | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MV | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MW | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MX | prefix | letters | Maharashtra | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MY | prefix | letters | Mysore State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | MZ | prefix | letters | Maharashtra | Indien | non | Code historique du Maharashtra antérieur à 1989. Aujourd'hui, MZ est le code du Mizoram. |
-| IN | MZ | prefix | letters | Mizoram | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | NL | prefix | letters | Nagaland | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | OD | prefix | letters | Odisha | Indien | oui | Code d'État depuis le 1er septembre 2012, remplace OR. |
-| IN | OR | prefix | letters | Orissa | Indien | non | Historique, du 1er juillet 1989 au 30 août 2012 ; le nom de l'État et le code sont devenus Odisha/OD. |
-| IN | PB | prefix | letters | Punjab | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | PC | prefix | letters | Punjab | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | PJ | prefix | letters | Punjab | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | PN | prefix | letters | Punjab | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | PU | prefix | letters | Punjab | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | PY | prefix | letters | Puducherry | Indien | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
-| IN | RJ | prefix | letters | Rajasthan | Indien | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | LA | prefix | letters | Ladakh | Inde | oui | Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| IN | LD | prefix | letters | Lakshadweep | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
+| IN | MA | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MB | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MD | prefix | letters | Madras State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | ME | prefix | letters | Mysore State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MF | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MG | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MH | prefix | letters | Maharashtra | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | MI | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MJ | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MK | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | ML | prefix | letters | Meghalaya | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | MM | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MN | prefix | letters | Manipur | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | MO | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MP | prefix | letters | Madhya Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | MR | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MS | prefix | letters | Madras State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MT | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MU | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MV | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MW | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MX | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MY | prefix | letters | Mysore State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | MZ | prefix | letters | Maharashtra | Inde | non | Code historique du Maharashtra antérieur à 1989. Aujourd'hui, MZ est le code du Mizoram. |
+| IN | MZ | prefix | letters | Mizoram | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | NL | prefix | letters | Nagaland | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | OD | prefix | letters | Odisha | Inde | oui | Code d'État depuis le 1er septembre 2012, remplace OR. |
+| IN | OR | prefix | letters | Orissa | Inde | non | Historique, du 1er juillet 1989 au 30 août 2012 ; le nom de l'État et le code sont devenus Odisha/OD. |
+| IN | PB | prefix | letters | Punjab | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | PC | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | PJ | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | PN | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | PU | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | PY | prefix | letters | Puducherry | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
+| IN | RJ | prefix | letters | Rajasthan | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | IN | RJA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
 | IN | RJB | prefix | letters | Banswara | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Banswara (aujourd'hui RJ 03). |
 | IN | RJB | prefix | letters | Sikar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sikar (aujourd'hui RJ 23). |
@@ -4150,7 +4150,7 @@ Sources : [YE](../../sources/YE.md)
 | IN | RJX | prefix | letters | Tonk | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Tonk (aujourd'hui RJ 26). |
 | IN | RJY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | IN | RJZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| IN | RN | prefix | letters | Rajasthan | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | RN | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | RNA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
 | IN | RNB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | IN | RNC | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
@@ -4176,7 +4176,7 @@ Sources : [YE](../../sources/YE.md)
 | IN | RNX | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | IN | RNY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | IN | RNZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| IN | RP | prefix | letters | Rajasthan | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | RP | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | RPA | prefix | letters | Pali | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Pali (aujourd'hui RJ 22). |
 | IN | RPB | prefix | letters | Banswara | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Banswara (aujourd'hui RJ 03). |
 | IN | RPC | prefix | letters | Pali | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Pali (aujourd'hui RJ 22). |
@@ -4194,7 +4194,7 @@ Sources : [YE](../../sources/YE.md)
 | IN | RPO | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | IN | RPP | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | IN | RPZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| IN | RR | prefix | letters | Rajasthan | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | RR | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | RRA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
 | IN | RRB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | IN | RRB | prefix | letters | Sikar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sikar (aujourd'hui RJ 23). |
@@ -4217,7 +4217,7 @@ Sources : [YE](../../sources/YE.md)
 | IN | RRW | prefix | letters | Sirohi | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sirohi (aujourd'hui RJ 24). |
 | IN | RRY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | IN | RRZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| IN | RS | prefix | letters | Rajasthan | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | RS | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | RSA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
 | IN | RSB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | IN | RSB | prefix | letters | Sikar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sikar (aujourd'hui RJ 23). |
@@ -4243,36 +4243,36 @@ Sources : [YE](../../sources/YE.md)
 | IN | RSX | prefix | letters | Tonk | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Tonk (aujourd'hui RJ 26). |
 | IN | RSY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | IN | RSZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| IN | SK | prefix | letters | Sikkim | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | SS | prefix | letters | Saurashtra State | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TA | prefix | letters | Tamil Nadu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TC | prefix | letters | Tamil Nadu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TC | prefix | letters | Travancore / Travancore-Cochin | Indien | non | Code historique jusqu'en 1956. TC apparaît également comme code historique du Tamil Nadu. |
-| IN | TD | prefix | letters | Tamil Nadu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TG | prefix | letters | Telangana | Indien | oui | Code d'État depuis le 12 mars 2024 ; auparavant attribué brièvement en 2014 et remplacé par TS. |
-| IN | TL | prefix | letters | Tamil Nadu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TM | prefix | letters | Tamil Nadu | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | TN | prefix | letters | Tamil Nadu | Indien | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | SK | prefix | letters | Sikkim | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | SS | prefix | letters | Saurashtra State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TA | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TC | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TC | prefix | letters | Travancore / Travancore-Cochin | Inde | non | Code historique jusqu'en 1956. TC apparaît également comme code historique du Tamil Nadu. |
+| IN | TD | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TG | prefix | letters | Telangana | Inde | oui | Code d'État depuis le 12 mars 2024 ; auparavant attribué brièvement en 2014 et remplacé par TS. |
+| IN | TL | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TM | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TN | prefix | letters | Tamil Nadu | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | IN | TPG | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| IN | TR | prefix | letters | Tripura | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | TS | prefix | letters | Tamil Nadu | Indien | non | Code historique du Tamil Nadu antérieur à 1989. De 2014 à 2024, TS était le code du Telangana. |
-| IN | TS | prefix | letters | Telangana | Indien | non | Historique, du 18 juin 2014 au 14 mars 2024 ; les nouvelles immatriculations portent de nouveau TG. Les numéros de bureau sont restés les mêmes. |
-| IN | UA | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique des United Provinces ou de l'Uttar Pradesh, antérieur à 1989. De 2000 à 2007, UA était le code de l'Uttaranchal. |
-| IN | UA | prefix | letters | Uttaranchal | Indien | non | Historique, du 22 novembre 2000 au 31 octobre 2007 ; remplacé par UK après le changement de nom. |
-| IN | UG | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | UH | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | UK | prefix | letters | Uttarakhand | Indien | oui | Code d'État depuis le 1er novembre 2007, remplace UA. |
-| IN | UP | prefix | letters | Uttar Pradesh | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | UR | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | US | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | UT | prefix | letters | United Provinces / Uttar Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | VP | prefix | letters | Vindhya Pradesh | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | WB | prefix | letters | West Bengal | Indien | oui | Code d'État depuis le 1er juillet 1989. |
-| IN | WG | prefix | letters | West Bengal | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | WM | prefix | letters | West Bengal | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | WN | prefix | letters | West Bengal | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | WR | prefix | letters | West Bengal | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| IN | ZR | prefix | letters | Mizoram | Indien | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | TR | prefix | letters | Tripura | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | TS | prefix | letters | Tamil Nadu | Inde | non | Code historique du Tamil Nadu antérieur à 1989. De 2014 à 2024, TS était le code du Telangana. |
+| IN | TS | prefix | letters | Telangana | Inde | non | Historique, du 18 juin 2014 au 14 mars 2024 ; les nouvelles immatriculations portent de nouveau TG. Les numéros de bureau sont restés les mêmes. |
+| IN | UA | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique des United Provinces ou de l'Uttar Pradesh, antérieur à 1989. De 2000 à 2007, UA était le code de l'Uttaranchal. |
+| IN | UA | prefix | letters | Uttaranchal | Inde | non | Historique, du 22 novembre 2000 au 31 octobre 2007 ; remplacé par UK après le changement de nom. |
+| IN | UG | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | UH | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | UK | prefix | letters | Uttarakhand | Inde | oui | Code d'État depuis le 1er novembre 2007, remplace UA. |
+| IN | UP | prefix | letters | Uttar Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | UR | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | US | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | UT | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | VP | prefix | letters | Vindhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | WB | prefix | letters | West Bengal | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| IN | WG | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | WM | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | WN | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | WR | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| IN | ZR | prefix | letters | Mizoram | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | IN | AN 01 | prefix | alphanumeric | Port Blair | Andaman and Nicobar Islands | oui | Regional Transport Office de Port Blair (Sri Vijaya Puram), Andaman du Sud. La liste des districts RTO de Wikipédia en anglais ne mentionne pas Andaman ; attesté par Wikipédia en hindi et Coverfox. |
 | IN | AN 02 | prefix | alphanumeric | Car Nicobar | Andaman and Nicobar Islands | oui | District de Nicobar. Figure dans des répertoires (Coverfox, vehiclesdb) ; Wikipédia en hindi ne mentionne que AN 01. |
 | IN | AP 01 | prefix | alphanumeric | Adilabad | Andhra Pradesh | non | Historique dans l'Andhra Pradesh non divisé jusqu'en 2014 ; le territoire se trouve aujourd'hui au Telangana. |
@@ -4906,8 +4906,8 @@ Sources : [YE](../../sources/YE.md)
 | IN | KL 84 | prefix | alphanumeric | Kondotty, Malappuram District | Kerala | oui |  |
 | IN | KL 85 | prefix | alphanumeric | Ramanattukara-Feroke, Kozhikode District | Kerala | oui |  |
 | IN | KL 86 | prefix | alphanumeric | Payyannur, Kannur District | Kerala | oui |  |
-| IN | LA 01 | prefix | alphanumeric | Kargil, Padum und Dras | Ladakh | oui | Auparavant JK 07 pour Kargil. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| IN | LA 02 | prefix | alphanumeric | Leh, Nyoma, Diskit und Khalatse | Ladakh | oui | Auparavant JK 10 pour Leh. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| IN | LA 01 | prefix | alphanumeric | Kargil, Padum et Dras | Ladakh | oui | Auparavant JK 07 pour Kargil. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| IN | LA 02 | prefix | alphanumeric | Leh, Nyoma, Diskit et Khalatse | Ladakh | oui | Auparavant JK 10 pour Leh. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
 | IN | LD 01 | prefix | alphanumeric | Kavaratti | Lakshadweep | oui |  |
 | IN | LD 02 | prefix | alphanumeric | Agatti | Lakshadweep | oui |  |
 | IN | LD 03 | prefix | alphanumeric | Amini | Lakshadweep | oui |  |
@@ -7108,70 +7108,70 @@ Sources : [YE](../../sources/YE.md)
 | IR | ۶۲ | suffix | numbers | Mazandaran Free Zone | Mazandaran | oui | Zone franche, type de plaque distinct depuis 2017, et non le code de province national. Usage : temporaire. Chiffres occidentaux : 62. Le code numérique entre en conflit avec des codes nationaux ; les éléments distinctifs sont le nom de la zone, le logo et le format avec un numéro à cinq chiffres. Wikipédia en persan : le code numérique figure sur le côté droit de la plaque, en plus du nom et du logo de la zone. Wikipédia en persan. |
 | IR | ۸۸ | suffix | numbers | Qasr-e Shirin Free Zone | Kermanshah | oui | Zone franche, type de plaque distinct depuis 2017, et non le code de province national. Usage : personnel. Chiffres occidentaux : 88. Le code numérique entre en conflit avec des codes nationaux ; les éléments distinctifs sont le nom de la zone, le logo et le format avec un numéro à cinq chiffres. Wikipédia en persan : le code numérique figure sur le côté droit de la plaque, en plus du nom et du logo de la zone. Wikipédia en persan. |
 | IR | ۸۹ | suffix | numbers | Qasr-e Shirin Free Zone | Kermanshah | oui | Zone franche, type de plaque distinct depuis 2017, et non le code de province national. Usage : public. Chiffres occidentaux : 89. Le code numérique entre en conflit avec des codes nationaux ; les éléments distinctifs sont le nom de la zone, le logo et le format avec un numéro à cinq chiffres. Wikipédia en persan : le code numérique figure sur le côté droit de la plaque, en plus du nom et du logo de la zone. Wikipédia en persan. |
-| JO | AQ | prefix | letters | Aqaba Special Economic Zone | Jordanien | oui | Depuis la décision du Conseil des ministres de juillet 2025, identifiant des véhicules de la zone économique spéciale d'Aqaba, avec le texte سلطة العقبة. S'applique aux véhicules de l'autorité, et non aux véhicules privés du gouvernorat d'Aqaba. |
-| JO | 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanien | non | Historique, à partir de 2007 : code numérique 6 pour les véhicules de la zone économique spéciale d'Aqaba. Remplacé par AQ en 2025 ; les codes numériques 1 à 9 ont été libérés pour les plaques privées. |
+| JO | AQ | prefix | letters | Aqaba Special Economic Zone | Jordanie | oui | Depuis la décision du Conseil des ministres de juillet 2025, identifiant des véhicules de la zone économique spéciale d'Aqaba, avec le texte سلطة العقبة. S'applique aux véhicules de l'autorité, et non aux véhicules privés du gouvernorat d'Aqaba. |
+| JO | 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanie | non | Historique, à partir de 2007 : code numérique 6 pour les véhicules de la zone économique spéciale d'Aqaba. Remplacé par AQ en 2025 ; les codes numériques 1 à 9 ont été libérés pour les plaques privées. |
 | JP | 札幌 | prefix | letters | Sapporo | Hokkaido | oui |  |
 | JP | 函館 | prefix | letters | Hakodate | Hokkaido | oui |  |
 | JP | 旭川 | prefix | letters | Asahikawa | Hokkaido | oui |  |
 | JP | 室蘭 | prefix | letters | Muroran | Hokkaido | oui |  |
-| JP | 苫小牧 | prefix | letters | Tomakomai | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 苫小牧 | prefix | letters | Tomakomai | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 釧路 | prefix | letters | Kushiro | Hokkaido | oui |  |
-| JP | 知床 | prefix | letters | Shiretoko | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. Délivré par les bureaux de Kushiro et de Kitami. |
+| JP | 知床 | prefix | letters | Shiretoko | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. Délivré par les bureaux de Kushiro et de Kitami. |
 | JP | 帯広 | prefix | letters | Obihiro | Hokkaido | oui | Forme abrégée des débuts, avec l'ancienne forme de caractère 帶. |
-| JP | 十勝 | prefix | letters | Tokachi | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 07.05.2025. |
+| JP | 十勝 | prefix | letters | Tokachi | Hokkaido | oui | Nom de lieu local (numéro Gotochi), introduit le 7 mai 2025. |
 | JP | 北見 | prefix | letters | Kitami | Hokkaido | oui |  |
 | JP | 青森 | prefix | letters | Aomori | Aomori | oui |  |
-| JP | 弘前 | prefix | letters | Hirosaki | Aomori | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. Depuis le 07.05.2025, également pour le village d'Inakadate. |
+| JP | 弘前 | prefix | letters | Hirosaki | Aomori | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. Depuis le 7 mai 2025, également pour le village d'Inakadate. |
 | JP | 八戸 | prefix | letters | Hachinohe | Aomori | oui |  |
-| JP | 盛岡 | prefix | letters | Morioka | Iwate | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
+| JP | 盛岡 | prefix | letters | Morioka | Iwate | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
 | JP | 岩手 | prefix | letters | Iwate | Iwate | oui |  |
-| JP | 平泉 | prefix | letters | Hiraizumi | Iwate | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
-| JP | 仙台 | prefix | letters | Sendai | Miyagi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 平泉 | prefix | letters | Hiraizumi | Iwate | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
+| JP | 仙台 | prefix | letters | Sendai | Miyagi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 宮城 | prefix | letters | Miyagi | Miyagi | oui |  |
 | JP | 秋田 | prefix | letters | Akita | Akita | oui |  |
 | JP | 山形 | prefix | letters | Yamagata | Yamagata | oui |  |
 | JP | 庄内 | prefix | letters | Shonai | Yamagata | oui |  |
 | JP | 福島 | prefix | letters | Fukushima | Fukushima | oui |  |
-| JP | 会津 | prefix | letters | Aizu | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
-| JP | 郡山 | prefix | letters | Koriyama | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
-| JP | 白河 | prefix | letters | Shirakawa | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 会津 | prefix | letters | Aizu | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
+| JP | 郡山 | prefix | letters | Koriyama | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
+| JP | 白河 | prefix | letters | Shirakawa | Fukushima | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | いわき | prefix | letters | Iwaki | Fukushima | oui | Graphie en hiragana. |
 | JP | 水戸 | prefix | letters | Mito | Ibaraki | oui |  |
 | JP | 土浦 | prefix | letters | Tsuchiura | Ibaraki | oui |  |
-| JP | つくば | prefix | letters | Tsukuba | Ibaraki | oui | Nom de lieu local (numéro Gotochi), introduit le 13.02.2007. Graphie en hiragana. |
+| JP | つくば | prefix | letters | Tsukuba | Ibaraki | oui | Nom de lieu local (numéro Gotochi), introduit le 13 février 2007. Graphie en hiragana. |
 | JP | 宇都宮 | prefix | letters | Utsunomiya | Tochigi | oui |  |
-| JP | 日光 | prefix | letters | Nikko | Tochigi | oui | Nom de lieu local (numéro Gotochi), introduit le 07.05.2025. |
-| JP | 那須 | prefix | letters | Nasu | Tochigi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 日光 | prefix | letters | Nikko | Tochigi | oui | Nom de lieu local (numéro Gotochi), introduit le 7 mai 2025. |
+| JP | 那須 | prefix | letters | Nasu | Tochigi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | とちぎ | prefix | letters | Tochigi | Tochigi | oui | Graphie en hiragana. |
-| JP | 前橋 | prefix | letters | Maebashi | Gunma | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
-| JP | 高崎 | prefix | letters | Takasaki | Gunma | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 前橋 | prefix | letters | Maebashi | Gunma | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
+| JP | 高崎 | prefix | letters | Takasaki | Gunma | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 群馬 | prefix | letters | Gunma | Gunma | oui |  |
 | JP | 大宮 | prefix | letters | Omiya | Saitama | oui |  |
-| JP | 川口 | prefix | letters | Kawaguchi | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
-| JP | 川越 | prefix | letters | Kawagoe | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 川口 | prefix | letters | Kawaguchi | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
+| JP | 川越 | prefix | letters | Kawagoe | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 所沢 | prefix | letters | Tokorozawa | Saitama | oui |  |
 | JP | 熊谷 | prefix | letters | Kumagaya | Saitama | oui |  |
 | JP | 春日部 | prefix | letters | Kasukabe | Saitama | oui | La ville de Soka aura sa propre indication de lieu 草加 à partir de novembre 2027 environ. |
-| JP | 越谷 | prefix | letters | Koshigaya | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
+| JP | 越谷 | prefix | letters | Koshigaya | Saitama | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
 | JP | 千葉 | prefix | letters | Chiba | Chiba | oui |  |
-| JP | 成田 | prefix | letters | Narita | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
-| JP | 市川 | prefix | letters | Ichikawa | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 船橋 | prefix | letters | Funabashi | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 成田 | prefix | letters | Narita | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
+| JP | 市川 | prefix | letters | Ichikawa | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 船橋 | prefix | letters | Funabashi | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 習志野 | prefix | letters | Narashino | Chiba | oui |  |
 | JP | 袖ケ浦 | prefix | letters | Sodegaura | Chiba | oui | S'écrit aussi 袖ヶ浦. |
-| JP | 市原 | prefix | letters | Ichihara | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 松戸 | prefix | letters | Matsudo | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 市原 | prefix | letters | Ichihara | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 松戸 | prefix | letters | Matsudo | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 野田 | prefix | letters | Noda | Chiba | oui |  |
-| JP | 柏 | prefix | letters | Kashiwa | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 柏 | prefix | letters | Kashiwa | Chiba | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 品川 | prefix | letters | Shinagawa | Tokyo | oui |  |
-| JP | 世田谷 | prefix | letters | Setagaya | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
+| JP | 世田谷 | prefix | letters | Setagaya | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
 | JP | 練馬 | prefix | letters | Nerima | Tokyo | oui |  |
-| JP | 杉並 | prefix | letters | Suginami | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
-| JP | 板橋 | prefix | letters | Itabashi | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 杉並 | prefix | letters | Suginami | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
+| JP | 板橋 | prefix | letters | Itabashi | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 足立 | prefix | letters | Adachi | Tokyo | oui |  |
-| JP | 江東 | prefix | letters | Koto | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 葛飾 | prefix | letters | Katsushika | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 江戸川 | prefix | letters | Edogawa | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 07.05.2025. |
+| JP | 江東 | prefix | letters | Koto | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 葛飾 | prefix | letters | Katsushika | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 江戸川 | prefix | letters | Edogawa | Tokyo | oui | Nom de lieu local (numéro Gotochi), introduit le 7 mai 2025. |
 | JP | 八王子 | prefix | letters | Hachioji | Tokyo | oui |  |
 | JP | 多摩 | prefix | letters | Tama | Tokyo | oui |  |
 | JP | 横浜 | prefix | letters | Yokohama | Kanagawa | oui |  |
@@ -7179,59 +7179,59 @@ Sources : [YE](../../sources/YE.md)
 | JP | 湘南 | prefix | letters | Shonan | Kanagawa | oui |  |
 | JP | 相模 | prefix | letters | Sagami | Kanagawa | oui |  |
 | JP | 山梨 | prefix | letters | Yamanashi | Yamanashi | oui |  |
-| JP | 富士山 | prefix | letters | Fujisan | Yamanashi/Shizuoka | oui | Nom de lieu local (numéro Gotochi), introduit le 04.11.2008. S'applique dans deux préfectures (bureaux de Numazu et de Yamanashi). |
+| JP | 富士山 | prefix | letters | Fujisan | Yamanashi/Shizuoka | oui | Nom de lieu local (numéro Gotochi), introduit le 4 novembre 2008. S'applique dans deux préfectures (bureaux de Numazu et de Yamanashi). |
 | JP | 新潟 | prefix | letters | Niigata | Niigata | oui |  |
 | JP | 長岡 | prefix | letters | Nagaoka | Niigata | oui |  |
-| JP | 上越 | prefix | letters | Joetsu | Niigata | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 上越 | prefix | letters | Joetsu | Niigata | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 富山 | prefix | letters | Toyama | Toyama | oui |  |
-| JP | 金沢 | prefix | letters | Kanazawa | Ishikawa | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 金沢 | prefix | letters | Kanazawa | Ishikawa | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 石川 | prefix | letters | Ishikawa | Ishikawa | oui |  |
 | JP | 長野 | prefix | letters | Nagano | Nagano | oui |  |
 | JP | 松本 | prefix | letters | Matsumoto | Nagano | oui |  |
-| JP | 諏訪 | prefix | letters | Suwa | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
-| JP | 南信州 | prefix | letters | Minami-Shinshu | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 07.05.2025. |
-| JP | 安曇野 | prefix | letters | Azumino | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 07.05.2025. |
+| JP | 諏訪 | prefix | letters | Suwa | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
+| JP | 南信州 | prefix | letters | Minami-Shinshu | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 7 mai 2025. |
+| JP | 安曇野 | prefix | letters | Azumino | Nagano | oui | Nom de lieu local (numéro Gotochi), introduit le 7 mai 2025. |
 | JP | 福井 | prefix | letters | Fukui | Fukui | oui |  |
 | JP | 岐阜 | prefix | letters | Gifu | Gifu | oui |  |
 | JP | 飛騨 | prefix | letters | Hida | Gifu | oui |  |
 | JP | 静岡 | prefix | letters | Shizuoka | Shizuoka | oui |  |
 | JP | 浜松 | prefix | letters | Hamamatsu | Shizuoka | oui |  |
 | JP | 沼津 | prefix | letters | Numazu | Shizuoka | oui |  |
-| JP | 伊豆 | prefix | letters | Izu | Shizuoka | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 伊豆 | prefix | letters | Izu | Shizuoka | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 名古屋 | prefix | letters | Nagoya | Aichi | oui |  |
 | JP | 豊橋 | prefix | letters | Toyohashi | Aichi | oui |  |
-| JP | 岡崎 | prefix | letters | Okazaki | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 岡崎 | prefix | letters | Okazaki | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 三河 | prefix | letters | Mikawa | Aichi | oui |  |
-| JP | 豊田 | prefix | letters | Toyota | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
-| JP | 一宮 | prefix | letters | Ichinomiya | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 豊田 | prefix | letters | Toyota | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
+| JP | 一宮 | prefix | letters | Ichinomiya | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 尾張小牧 | prefix | letters | Owari-Komaki | Aichi | oui | Bureau de Komaki. |
-| JP | 春日井 | prefix | letters | Kasugai | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 17.11.2014. |
+| JP | 春日井 | prefix | letters | Kasugai | Aichi | oui | Nom de lieu local (numéro Gotochi), introduit le 17 novembre 2014. |
 | JP | 三重 | prefix | letters | Mie | Mie | oui |  |
-| JP | 四日市 | prefix | letters | Yokkaichi | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 伊勢志摩 | prefix | letters | Ise-Shima | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
-| JP | 鈴鹿 | prefix | letters | Suzuka | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 四日市 | prefix | letters | Yokkaichi | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 伊勢志摩 | prefix | letters | Ise-Shima | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
+| JP | 鈴鹿 | prefix | letters | Suzuka | Mie | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 滋賀 | prefix | letters | Shiga | Shiga | oui |  |
 | JP | 京都 | prefix | letters | Kyoto | Kyoto | oui |  |
 | JP | 大阪 | prefix | letters | Osaka | Osaka | oui |  |
 | JP | なにわ | prefix | letters | Naniwa | Osaka | oui | Graphie en hiragana ; ville d'Osaka. |
-| JP | 堺 | prefix | letters | Sakai | Osaka | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 堺 | prefix | letters | Sakai | Osaka | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 和泉 | prefix | letters | Izumi | Osaka | oui |  |
 | JP | 神戸 | prefix | letters | Kobe | Hyogo | oui |  |
 | JP | 姫路 | prefix | letters | Himeji | Hyogo | oui |  |
 | JP | 奈良 | prefix | letters | Nara | Nara | oui |  |
-| JP | 飛鳥 | prefix | letters | Asuka | Nara | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 飛鳥 | prefix | letters | Asuka | Nara | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 和歌山 | prefix | letters | Wakayama | Wakayama | oui |  |
 | JP | 鳥取 | prefix | letters | Tottori | Tottori | oui |  |
 | JP | 島根 | prefix | letters | Shimane | Shimane | oui |  |
-| JP | 出雲 | prefix | letters | Izumo | Shimane | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 出雲 | prefix | letters | Izumo | Shimane | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 岡山 | prefix | letters | Okayama | Okayama | oui |  |
-| JP | 倉敷 | prefix | letters | Kurashiki | Okayama | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 倉敷 | prefix | letters | Kurashiki | Okayama | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 広島 | prefix | letters | Hiroshima | Hiroshima | oui |  |
 | JP | 福山 | prefix | letters | Fukuyama | Hiroshima | oui |  |
-| JP | 下関 | prefix | letters | Shimonoseki | Yamaguchi | oui | Nom de lieu local (numéro Gotochi), introduit le 10.10.2006. |
+| JP | 下関 | prefix | letters | Shimonoseki | Yamaguchi | oui | Nom de lieu local (numéro Gotochi), introduit le 10 octobre 2006. |
 | JP | 山口 | prefix | letters | Yamaguchi | Yamaguchi | oui |  |
 | JP | 徳島 | prefix | letters | Tokushima | Tokushima | oui |  |
-| JP | 高松 | prefix | letters | Takamatsu | Kagawa | oui | Nom de lieu local (numéro Gotochi), introduit le 11.05.2020. |
+| JP | 高松 | prefix | letters | Takamatsu | Kagawa | oui | Nom de lieu local (numéro Gotochi), introduit le 11 mai 2020. |
 | JP | 香川 | prefix | letters | Kagawa | Kagawa | oui |  |
 | JP | 愛媛 | prefix | letters | Ehime | Ehime | oui |  |
 | JP | 高知 | prefix | letters | Kochi | Kochi | oui |  |
@@ -7285,7 +7285,7 @@ Sources : [YE](../../sources/YE.md)
 | JP | 奈 | prefix | letters | Nara | Nara | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 奈良. |
 | JP | 和 | prefix | letters | Wakayama | Wakayama | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 和歌山. |
 | JP | 鳥 | prefix | letters | Tottori | Tottori | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 鳥取. |
-| JP | 嶋 | prefix | letters | Shimane | Shimane | non | Historique, jusqu'au 14.10.1963 : variante de 島, puis 島根. |
+| JP | 嶋 | prefix | letters | Shimane | Shimane | non | Historique, jusqu'au 14 octobre 1963 : variante de 島, puis 島根. |
 | JP | 岡 | prefix | letters | Okayama | Okayama | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 岡山. |
 | JP | 広 | prefix | letters | Hiroshima | Hiroshima | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 広島. |
 | JP | 山 | prefix | letters | Yamaguchi | Yamaguchi | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 山口. |
@@ -7298,364 +7298,364 @@ Sources : [YE](../../sources/YE.md)
 | JP | 鹿 | prefix | letters | Kagoshima | Kagoshima | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 鹿児島. |
 | JP | 沖 | prefix | letters | Okinawa | Okinawa | non | Historique : forme abrégée à un caractère, nouvelles attributions jusqu'en 1987 ; encore présente sur des véhicules anciens. Aujourd'hui 沖縄. |
 | JP | 東 | prefix | letters | Tokyo | Tokyo | non | Historique, 1961–1962 : uniquement microvoitures (kei) et motos. |
-| JP | 茨城 | prefix | letters | Ibaraki | Ibaraki | non | Historique, 01/1975–05/1978 : uniquement véhicules kei de plus de 360 et jusqu'à 550 cm³. |
-| JP | 埼玉 | prefix | letters | Saitama | Saitama | non | Historique, 01/1975–03/1975 : uniquement véhicules kei de plus de 360 et jusqu'à 550 cm³. |
+| JP | 茨城 | prefix | letters | Ibaraki | Ibaraki | non | Historique, janvier 1975–mai 1978 : uniquement véhicules kei de plus de 360 et jusqu'à 550 cm³. |
+| JP | 埼玉 | prefix | letters | Saitama | Saitama | non | Historique, janvier 1975–mars 1975 : uniquement véhicules kei de plus de 360 et jusqu'à 550 cm³. |
 | JP | 沖繩 | prefix | letters | Okinawa | Okinawa | non | Historique, 1972–1987 : ancienne forme de caractère sur les véhicules kei, aujourd'hui 沖縄. |
-| KG | 01 | prefix | numbers | Bishkek | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 02 | prefix | numbers | Osh | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 03 | prefix | numbers | Batken Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 04 | prefix | numbers | Jalal-Abad Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 05 | prefix | numbers | Naryn Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 06 | prefix | numbers | Osh Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 07 | prefix | numbers | Talas Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 08 | prefix | numbers | Chüy Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | 09 | prefix | numbers | Issyk-Kul Region | Kirgisistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
-| KG | A | prefix | letters | Batken Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | B | prefix | letters | Bishkek | Kirgisistan | non | Historique : 1994–2016, deuxième attribution après épuisement de E selon Wikipédia en allemand ; Wikipédia en russe cite B et E. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | E | prefix | letters | Bishkek | Kirgisistan | non | Historique : 1994–2016. Wikipédia en anglais : périphérie de la ville. Wikipédia en allemand : première série, suivie de B. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | C | prefix | letters | Chüy Region | Kirgisistan | non | Historique : 1994–2016, deuxième attribution après S. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | S | prefix | letters | Chüy Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | D | prefix | letters | Jalal-Abad Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | N | prefix | letters | Naryn Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | H | prefix | letters | Naryn Region | Kirgisistan | non | Historique : 1994–2016, ancien code antérieur à N. Uniquement Wikipédia en russe. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | I | prefix | letters | Issyk-Kul Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | O | prefix | letters | Osh Region | Kirgisistan | non | Historique : 1994–2016. Avant la séparation de la ville et de la région d'Och, également utilisé pour la ville ; à partir de 2000 environ, la ville d'Och a utilisé Z. Wikipédia en anglais attribue O à la ville et Z à la région ; Wikipédia en allemand et en russe font l'inverse. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | Z | prefix | letters | Osh | Kirgisistan | non | Historique : 2000–2016 environ, ville d'Och. Voir la note sous O. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | T | prefix | letters | Talas Region | Kirgisistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
-| KG | БИ | suffix | letters | Bishkek | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : à partir de 1991. Wikipédia en allemand : avant 1991, suivi de ФИ. Ordre contradictoire. |
-| KG | ФИ | suffix | letters | Bishkek | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Les sources se contredisent sur son ordre par rapport à БИ. Selon les deux, ФИ s'applique aussi à la région de Tchouï. |
-| KG | ФИ | suffix | letters | Chüy Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : jusqu'en 1991. Wikipédia en allemand : à partir de 1991. Cité en même temps pour Bichkek. |
-| KG | ЧС | suffix | letters | Chüy Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : à partir de 1991. Wikipédia en allemand : avant 1991. |
-| KG | ЖА | suffix | letters | Jalal-Abad Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| KG | ИК | suffix | letters | Issyk-Kul Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| KG | НР | suffix | letters | Naryn Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| KG | ОШ | suffix | letters | Osh Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; s'appliquait aussi à la ville d'Och. Wikipédia en russe cite aussi ОШ pour l'oblast de Batken, créé plus tard. |
-| KG | ТФ | suffix | letters | Talas Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| KG | ТЯ | suffix | letters | Tian Shan Region | Kirgisistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, oblast dissous du Tian Shan, plus tard Naryn. Uniquement Wikipédia en anglais. |
-| KH | ប.មានជ័យ | prefix | letters | Banteay Meanchey | Kambodscha | oui | Nom khmer en haut de la plaque, abrégé ; nom administratif បន្ទាយមានជ័យ. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | BANTEAY MEANCHEY | suffix | letters | Banteay Meanchey | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | បាត់ដំបង | prefix | letters | Battambang | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | BATTAMBANG | suffix | letters | Battambang | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កំពង់ចាម | prefix | letters | Kampong Cham | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KAMPONG CHAM | suffix | letters | Kampong Cham | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កំពង់ឆ្នាំង | prefix | letters | Kampong Chhnang | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KAMPONG CHHNANG | suffix | letters | Kampong Chhnang | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កំពង់ស្ពឺ | prefix | letters | Kampong Speu | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KAMPONG SPEU | suffix | letters | Kampong Speu | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កំពង់ធំ | prefix | letters | Kampong Thom | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KAMPONG THOM | suffix | letters | Kampong Thom | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កំពត | prefix | letters | Kampot | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KAMPOT | suffix | letters | Kampot | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កណ្ដាល | prefix | letters | Kandal | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. La photo d'une plaque de moto confirme les deux graphies. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KANDAL | suffix | letters | Kandal | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កែប | prefix | letters | Kep | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KEP | suffix | letters | Kep | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | កោះកុង | prefix | letters | Koh Kong | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KOH KONG | suffix | letters | Koh Kong | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ក្រចេះ | prefix | letters | Kratié | Kambodscha | oui | Nom khmer en haut de la plaque ; nom anglais en bas, sans accent. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | KRATIE | suffix | letters | Kratié | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | មណ្ឌលគិរី | prefix | letters | Mondulkiri | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | MONDULKIRI | suffix | letters | Mondulkiri | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ឧ.មានជ័យ | prefix | letters | Oddar Meanchey | Kambodscha | oui | Nom khmer en haut de la plaque, abrégé ; nom administratif ឧត្តរមានជ័យ. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | ODDAR MEANCHEY | suffix | letters | Oddar Meanchey | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ប៉ែលិន | prefix | letters | Pailin | Kambodscha | oui | Nom khmer en haut de la plaque dans cette graphie ; nom administratif souvent ប៉ៃលិន. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PAILIN | suffix | letters | Pailin | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ភ្នំពេញ | prefix | letters | Phnom Penh | Kambodscha | oui | Capitale. Nom khmer en haut de la plaque, nom anglais en bas. Confirmé par des photos. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PHNOM PENH | suffix | letters | Phnom Penh | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ព្រះវិហារ | prefix | letters | Preah Vihear | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. La zone frontalière autour du temple de Preah Vihear fait l'objet d'un différend entre le Cambodge et la Thaïlande ; la province elle-même est administrée par le Cambodge. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PREAH VIHEAR | suffix | letters | Preah Vihear | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ព្រះសីហនុ | prefix | letters | Preah Sihanouk | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Également appelée Sihanoukville. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PREAH SIHANOUK | suffix | letters | Preah Sihanouk | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ព្រៃវែង | prefix | letters | Prey Veng | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PREY VENG | suffix | letters | Prey Veng | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ពោធិ៍សាត់ | prefix | letters | Pursat | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | PURSAT | suffix | letters | Pursat | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | រតនគិរី | prefix | letters | Ratanakiri | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | RATANAKIRI | suffix | letters | Ratanakiri | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | សៀមរាប | prefix | letters | Siem Reap | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. La photo d'une plaque de voiture particulière confirme les deux graphies. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | SIEM REAP | suffix | letters | Siem Reap | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ស្ទឹងត្រែង | prefix | letters | Stung Treng | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | STUNG TRENG | suffix | letters | Stung Treng | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ស្វាយរៀង | prefix | letters | Svay Rieng | Kambodscha | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | SVAY RIENG | suffix | letters | Svay Rieng | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | តាកែវ | prefix | letters | Takéo | Kambodscha | oui | Nom khmer en haut de la plaque ; nom anglais en bas, sans accent. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | TAKEO | suffix | letters | Takéo | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ត្បូងឃ្មុំ | prefix | letters | Tboung Khmum | Kambodscha | oui | Province depuis sa séparation de Kampong Cham en 2013. Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
-| KH | TBOUNG KHMUM | suffix | letters | Tboung Khmum | Kambodscha | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
-| KH | ភព | suffix | letters | Phnom Penh | Kambodscha | non | Abréviation historique de Phnom Penh sur les plaques de 1994–2004, après le numéro ; le chiffre suivant désignait la catégorie du véhicule. Les plaques plus anciennes pouvaient rester valables. |
-| KP | 평양 | prefix | letters | Pyongyang | Nordkorea | oui | Capitale. |
-| KP | 평남 | prefix | letters | Pyongan-namdo | Nordkorea | oui | Pyongan du Sud. |
-| KP | 평북 | prefix | letters | Pyongan-bukto | Nordkorea | oui | Pyongan du Nord. |
-| KP | 자강 | prefix | letters | Chagang-do | Nordkorea | oui |  |
-| KP | 황남 | prefix | letters | Hwanghae-namdo | Nordkorea | oui | Hwanghae du Sud. |
-| KP | 황북 | prefix | letters | Hwanghae-bukto | Nordkorea | oui | Hwanghae du Nord. |
-| KP | 강원 | prefix | letters | Kangwon-do | Nordkorea | oui | Partie nord de la province divisée de Kangwon. |
-| KP | 함남 | prefix | letters | Hamgyong-namdo | Nordkorea | oui | Hamgyong du Sud. |
-| KP | 함북 | prefix | letters | Hamgyong-bukto | Nordkorea | oui | Hamgyong du Nord. |
-| KP | 량강 | prefix | letters | Ryanggang-do | Nordkorea | oui |  |
-| KP | 라선 | prefix | letters | Rason | Nordkorea | oui | Ville spéciale, appelée Rajin-Sonbong jusqu'en 2000. |
-| KP | 남포 | prefix | letters | Nampo | Nordkorea | oui | Ville spéciale. |
-| KP | 개성 | prefix | letters | Kaesong | Nordkorea | oui | Ville spéciale. |
-| KP | 경기 | prefix | letters | Kyonggi-do | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 충남 | prefix | letters | Chungchong-namdo | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 충북 | prefix | letters | Chungchong-bukto | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 경남 | prefix | letters | Kyongsang-namdo | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
-| KP | 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | non | Plaque spéciale de la zone touristique, caractères blancs sur fond vert ; tourisme suspendu. |
-| KR | 서울 | prefix | letters | Seoul | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 부산 | prefix | letters | Busan | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 대구 | prefix | letters | Daegu | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 인천 | prefix | letters | Incheon | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 광주 | prefix | letters | Gwangju | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 01.07.2026 ; l'avis officiel relatif aux plaques conserve 광주. |
-| KR | 대전 | prefix | letters | Daejeon | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 울산 | prefix | letters | Ulsan | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 세종 | prefix | letters | Sejong | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Depuis le 01.07.2012. Également sur les plaques de moto, sans nom de district. |
-| KR | 경기 | prefix | letters | Gyeonggi-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 강원 | prefix | letters | Gangwon | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Gangwon depuis 2023. |
-| KR | 충북 | prefix | letters | Chungcheongbuk-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 충남 | prefix | letters | Chungcheongnam-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 전북 | prefix | letters | Jeonbuk | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Jeonbuk depuis 2024. |
-| KR | 전남 | prefix | letters | Jeollanam-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 01.07.2026 ; l'avis officiel relatif aux plaques conserve 전남. |
-| KR | 경북 | prefix | letters | Gyeongsangbuk-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 경남 | prefix | letters | Gyeongsangnam-do | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 제주 | prefix | letters | Jeju | Südkorea | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| KR | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 강서 | prefix | letters | Gangseo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 관악 | prefix | letters | Gwanak-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 광진 | prefix | letters | Gwangjin-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 구로 | prefix | letters | Guro-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 금천 | prefix | letters | Geumcheon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 노원 | prefix | letters | Nowon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 도봉 | prefix | letters | Dobong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 동대문 | prefix | letters | Dongdaemun-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 동작 | prefix | letters | Dongjak-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 마포 | prefix | letters | Mapo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 서대문 | prefix | letters | Seodaemun-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 서초 | prefix | letters | Seocho-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 성동 | prefix | letters | Seongdong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 성북 | prefix | letters | Seongbuk-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 송파 | prefix | letters | Songpa-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 양천 | prefix | letters | Yangcheon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 영등포 | prefix | letters | Yeongdeungpo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 용산 | prefix | letters | Yongsan-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 은평 | prefix | letters | Eunpyeong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 종로 | prefix | letters | Jongno-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 중 | prefix | letters | Jung-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 서울 중랑 | prefix | letters | Jungnang-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 강서 | prefix | letters | Gangseo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 금정 | prefix | letters | Geumjeong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 기장 | prefix | letters | Gijang-gun | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 남 | prefix | letters | Nam-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 동 | prefix | letters | Dong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 동래 | prefix | letters | Dongnae-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 부산진 | prefix | letters | Busanjin-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 북 | prefix | letters | Buk-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 사상 | prefix | letters | Sasang-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 사하 | prefix | letters | Saha-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 서 | prefix | letters | Seo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 수영 | prefix | letters | Suyeong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 연제 | prefix | letters | Yeonje-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 영도 | prefix | letters | Yeongdo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 중 | prefix | letters | Jung-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 부산 해운대 | prefix | letters | Haeundae-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 군위 | prefix | letters | Gunwi-gun | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. Rattaché à Daegu depuis le 01.07.2023. |
-| KR | 대구 남 | prefix | letters | Nam-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 달서 | prefix | letters | Dalseo-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 달성 | prefix | letters | Dalseong-gun | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 동 | prefix | letters | Dong-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 북 | prefix | letters | Buk-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 서 | prefix | letters | Seo-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 수성 | prefix | letters | Suseong-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대구 중 | prefix | letters | Jung-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 강화 | prefix | letters | Ganghwa-gun | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 검단 | prefix | letters | Geomdan-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 계양 | prefix | letters | Gyeyang-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 남동 | prefix | letters | Namdong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 미추홀 | prefix | letters | Michuhol-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 부평 | prefix | letters | Bupyeong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 서해 | prefix | letters | Seohae-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 옹진 | prefix | letters | Ongjin-gun | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 연수 | prefix | letters | Yeonsu-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 영종 | prefix | letters | Yeongjong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 제물포 | prefix | letters | Jemulpo-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 광주 광산 | prefix | letters | Gwangsan-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 광주 남 | prefix | letters | Nam-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 광주 동 | prefix | letters | Dong-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 광주 북 | prefix | letters | Buk-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 광주 서 | prefix | letters | Seo-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대전 대덕 | prefix | letters | Daedeok-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대전 동 | prefix | letters | Dong-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대전 서 | prefix | letters | Seo-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대전 유성 | prefix | letters | Yuseong-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 대전 중 | prefix | letters | Jung-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 울산 남 | prefix | letters | Nam-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 울산 동 | prefix | letters | Dong-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 울산 북 | prefix | letters | Buk-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 울산 울주 | prefix | letters | Ulju-gun | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 울산 중 | prefix | letters | Jung-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 수원 | prefix | letters | Suwon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 고양 | prefix | letters | Goyang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 용인 | prefix | letters | Yongin-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 화성 | prefix | letters | Hwaseong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 성남 | prefix | letters | Seongnam-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 의정부 | prefix | letters | Uijeongbu-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 안양 | prefix | letters | Anyang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 부천 | prefix | letters | Bucheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 광명 | prefix | letters | Gwangmyeong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 평택 | prefix | letters | Pyeongtaek-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 동두천 | prefix | letters | Dongducheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 안산 | prefix | letters | Ansan-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 과천 | prefix | letters | Gwacheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 구리 | prefix | letters | Guri-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 남양주 | prefix | letters | Namyangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 오산 | prefix | letters | Osan-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 시흥 | prefix | letters | Siheung-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 군포 | prefix | letters | Gunpo-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 의왕 | prefix | letters | Uiwang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 하남 | prefix | letters | Hanam-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 파주 | prefix | letters | Paju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 이천 | prefix | letters | Icheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 안성 | prefix | letters | Anseong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 김포 | prefix | letters | Gimpo-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 광주 | prefix | letters | Gwangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 양주 | prefix | letters | Yangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 포천 | prefix | letters | Pocheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 여주 | prefix | letters | Yeoju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 연천 | prefix | letters | Yeoncheon-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 가평 | prefix | letters | Gapyeong-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경기 양평 | prefix | letters | Yangpyeong-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 제천 | prefix | letters | Jecheon-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 청주 | prefix | letters | Cheongju-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 충주 | prefix | letters | Chungju-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 괴산 | prefix | letters | Goesan-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 단양 | prefix | letters | Danyang-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 보은 | prefix | letters | Boeun-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 영동 | prefix | letters | Yeongdong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 옥천 | prefix | letters | Okcheon-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 음성 | prefix | letters | Eumseong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 증평 | prefix | letters | Jeungpyeong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충북 진천 | prefix | letters | Jincheon-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 계룡 | prefix | letters | Gyeryong-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 공주 | prefix | letters | Gongju-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 논산 | prefix | letters | Nonsan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 당진 | prefix | letters | Dangjin-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 보령 | prefix | letters | Boryeong-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 서산 | prefix | letters | Seosan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 아산 | prefix | letters | Asan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 천안 | prefix | letters | Cheonan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 금산 | prefix | letters | Geumsan-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 부여 | prefix | letters | Buyeo-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 서천 | prefix | letters | Seocheon-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 예산 | prefix | letters | Yesan-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 청양 | prefix | letters | Cheongyang-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 태안 | prefix | letters | Taean-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 충남 홍성 | prefix | letters | Hongseong-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 전주 | prefix | letters | Jeonju-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 정읍 | prefix | letters | Jeongeup-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 군산 | prefix | letters | Gunsan-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 김제 | prefix | letters | Gimje-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 남원 | prefix | letters | Namwon-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 익산 | prefix | letters | Iksan-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 고창 | prefix | letters | Gochang-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 무주 | prefix | letters | Muju-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 부안 | prefix | letters | Buan-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 순창 | prefix | letters | Sunchang-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 완주 | prefix | letters | Wanju-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 임실 | prefix | letters | Imsil-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 장수 | prefix | letters | Jangsu-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전북 진안 | prefix | letters | Jinan-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 목포 | prefix | letters | Mokpo-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 여수 | prefix | letters | Yeosu-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 순천 | prefix | letters | Suncheon-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 나주 | prefix | letters | Naju-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 광양 | prefix | letters | Gwangyang-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 담양 | prefix | letters | Damyang-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 곡성 | prefix | letters | Gokseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 구례 | prefix | letters | Gurye-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 고흥 | prefix | letters | Goheung-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 보성 | prefix | letters | Boseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 화순 | prefix | letters | Hwasun-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 장흥 | prefix | letters | Jangheung-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 강진 | prefix | letters | Gangjin-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 해남 | prefix | letters | Haenam-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 영암 | prefix | letters | Yeongam-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 무안 | prefix | letters | Muan-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 함평 | prefix | letters | Hampyeong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 영광 | prefix | letters | Yeonggwang-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 장성 | prefix | letters | Jangseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 완도 | prefix | letters | Wando-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 진도 | prefix | letters | Jindo-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 전남 신안 | prefix | letters | Sinan-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 포항 | prefix | letters | Pohang-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 경주 | prefix | letters | Gyeongju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 김천 | prefix | letters | Gimcheon-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 안동 | prefix | letters | Andong-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 구미 | prefix | letters | Gumi-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 영주 | prefix | letters | Yeongju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 영천 | prefix | letters | Yeongcheon-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 상주 | prefix | letters | Sangju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 문경 | prefix | letters | Mungyeong-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 경산 | prefix | letters | Gyeongsan-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 의성 | prefix | letters | Uiseong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 청송 | prefix | letters | Cheongsong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 영양 | prefix | letters | Yeongyang-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 영덕 | prefix | letters | Yeongdeok-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 청도 | prefix | letters | Cheongdo-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 고령 | prefix | letters | Goryeong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 성주 | prefix | letters | Seongju-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 칠곡 | prefix | letters | Chilgok-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 예천 | prefix | letters | Yecheon-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 봉화 | prefix | letters | Bonghwa-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 울진 | prefix | letters | Uljin-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경북 울릉 | prefix | letters | Ulleung-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 창원 | prefix | letters | Changwon-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 거제 | prefix | letters | Geoje-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 김해 | prefix | letters | Gimhae-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 밀양 | prefix | letters | Miryang-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 사천 | prefix | letters | Sacheon-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 양산 | prefix | letters | Yangsan-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 진주 | prefix | letters | Jinju-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 통영 | prefix | letters | Tongyeong-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 거창 | prefix | letters | Geochang-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 고성 | prefix | letters | Goseong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 남해 | prefix | letters | Namhae-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 산청 | prefix | letters | Sancheong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 의령 | prefix | letters | Uiryeong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 창녕 | prefix | letters | Changnyeong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 하동 | prefix | letters | Hadong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 함안 | prefix | letters | Haman-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 함양 | prefix | letters | Hamyang-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 경남 합천 | prefix | letters | Hapcheon-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 강릉 | prefix | letters | Gangneung-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 동해 | prefix | letters | Donghae-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 삼척 | prefix | letters | Samcheok-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 속초 | prefix | letters | Sokcho-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 원주 | prefix | letters | Wonju-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 춘천 | prefix | letters | Chuncheon-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 태백 | prefix | letters | Taebaek-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 고성 | prefix | letters | Goseong-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 양구 | prefix | letters | Yanggu-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 양양 | prefix | letters | Yangyang-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 영월 | prefix | letters | Yeongwol-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 인제 | prefix | letters | Inje-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 정선 | prefix | letters | Jeongseon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 철원 | prefix | letters | Cheorwon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 평창 | prefix | letters | Pyeongchang-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 홍천 | prefix | letters | Hongcheon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 화천 | prefix | letters | Hwacheon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 강원 횡성 | prefix | letters | Hoengseong-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 제주 제주 | prefix | letters | Jeju-si | Jeju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 제주 서귀포 | prefix | letters | Seogwipo-si | Jeju | non | Motos uniquement. En voie de retrait : depuis le 20.03.2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
-| KR | 인천 중 | prefix | letters | Jung-gu | Incheon | non | Plaque de moto historique. District jusqu'au 30.06.2026. |
-| KR | 인천 동 | prefix | letters | Dong-gu | Incheon | non | Plaque de moto historique. District jusqu'au 30.06.2026. |
-| KR | 인천 서 | prefix | letters | Seo-gu | Incheon | non | Plaque de moto historique. S'appelle Seohae-gu (서해) depuis le 01.07.2026. |
-| KR | 인천 남 | prefix | letters | Nam-gu | Incheon | non | Plaque de moto historique. S'appelle Michuhol-gu (미추홀) depuis le 01.07.2018. |
+| KG | 01 | prefix | numbers | Bishkek | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 02 | prefix | numbers | Osh | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 03 | prefix | numbers | Batken Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 04 | prefix | numbers | Jalal-Abad Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 05 | prefix | numbers | Naryn Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 06 | prefix | numbers | Osh Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 07 | prefix | numbers | Talas Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 08 | prefix | numbers | Chüy Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | 09 | prefix | numbers | Issyk-Kul Region | Kirghizistan | oui | Dans le champ de gauche depuis le 1er juin 2016. Sur les plaques de 2016–2025, le code figure au-dessus du drapeau et de KG ; depuis fin 2025, le drapeau et KG sont censés figurer au-dessus du code. La photo d'une plaque de 2016–2025 confirme la position à gauche. |
+| KG | A | prefix | letters | Batken Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | B | prefix | letters | Bishkek | Kirghizistan | non | Historique : 1994–2016, deuxième attribution après épuisement de E selon Wikipédia en allemand ; Wikipédia en russe cite B et E. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | E | prefix | letters | Bishkek | Kirghizistan | non | Historique : 1994–2016. Wikipédia en anglais : périphérie de la ville. Wikipédia en allemand : première série, suivie de B. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | C | prefix | letters | Chüy Region | Kirghizistan | non | Historique : 1994–2016, deuxième attribution après S. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | S | prefix | letters | Chüy Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | D | prefix | letters | Jalal-Abad Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | N | prefix | letters | Naryn Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | H | prefix | letters | Naryn Region | Kirghizistan | non | Historique : 1994–2016, ancien code antérieur à N. Uniquement Wikipédia en russe. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | I | prefix | letters | Issyk-Kul Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | O | prefix | letters | Osh Region | Kirghizistan | non | Historique : 1994–2016. Avant la séparation de la ville et de la région d'Och, également utilisé pour la ville ; à partir de 2000 environ, la ville d'Och a utilisé Z. Wikipédia en anglais attribue O à la ville et Z à la région ; Wikipédia en allemand et en russe font l'inverse. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | Z | prefix | letters | Osh | Kirghizistan | non | Historique : 2000–2016 environ, ville d'Och. Voir la note sous O. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | T | prefix | letters | Talas Region | Kirghizistan | non | Historique : 1994–2016. Première lettre. F ne s'appliquait qu'aux non-résidents et n'est pas un code régional. |
+| KG | БИ | suffix | letters | Bishkek | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : à partir de 1991. Wikipédia en allemand : avant 1991, suivi de ФИ. Ordre contradictoire. |
+| KG | ФИ | suffix | letters | Bishkek | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Les sources se contredisent sur son ordre par rapport à БИ. Selon les deux, ФИ s'applique aussi à la région de Tchouï. |
+| KG | ФИ | suffix | letters | Chüy Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : jusqu'en 1991. Wikipédia en allemand : à partir de 1991. Cité en même temps pour Bichkek. |
+| KG | ЧС | suffix | letters | Chüy Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Wikipédia en russe : à partir de 1991. Wikipédia en allemand : avant 1991. |
+| KG | ЖА | suffix | letters | Jalal-Abad Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| KG | ИК | suffix | letters | Issyk-Kul Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| KG | НР | suffix | letters | Naryn Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| KG | ОШ | suffix | letters | Osh Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; s'appliquait aussi à la ville d'Och. Wikipédia en russe cite aussi ОШ pour l'oblast de Batken, créé plus tard. |
+| KG | ТФ | suffix | letters | Talas Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| KG | ТЯ | suffix | letters | Tian Shan Region | Kirghizistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, oblast dissous du Tian Shan, plus tard Naryn. Uniquement Wikipédia en anglais. |
+| KH | ប.មានជ័យ | prefix | letters | Banteay Meanchey | Cambodge | oui | Nom khmer en haut de la plaque, abrégé ; nom administratif បន្ទាយមានជ័យ. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | BANTEAY MEANCHEY | suffix | letters | Banteay Meanchey | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | បាត់ដំបង | prefix | letters | Battambang | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | BATTAMBANG | suffix | letters | Battambang | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កំពង់ចាម | prefix | letters | Kampong Cham | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KAMPONG CHAM | suffix | letters | Kampong Cham | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កំពង់ឆ្នាំង | prefix | letters | Kampong Chhnang | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KAMPONG CHHNANG | suffix | letters | Kampong Chhnang | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កំពង់ស្ពឺ | prefix | letters | Kampong Speu | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KAMPONG SPEU | suffix | letters | Kampong Speu | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កំពង់ធំ | prefix | letters | Kampong Thom | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KAMPONG THOM | suffix | letters | Kampong Thom | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កំពត | prefix | letters | Kampot | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KAMPOT | suffix | letters | Kampot | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កណ្ដាល | prefix | letters | Kandal | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. La photo d'une plaque de moto confirme les deux graphies. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KANDAL | suffix | letters | Kandal | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កែប | prefix | letters | Kep | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KEP | suffix | letters | Kep | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | កោះកុង | prefix | letters | Koh Kong | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KOH KONG | suffix | letters | Koh Kong | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ក្រចេះ | prefix | letters | Kratié | Cambodge | oui | Nom khmer en haut de la plaque ; nom anglais en bas, sans accent. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | KRATIE | suffix | letters | Kratié | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | មណ្ឌលគិរី | prefix | letters | Mondulkiri | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | MONDULKIRI | suffix | letters | Mondulkiri | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ឧ.មានជ័យ | prefix | letters | Oddar Meanchey | Cambodge | oui | Nom khmer en haut de la plaque, abrégé ; nom administratif ឧត្តរមានជ័យ. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | ODDAR MEANCHEY | suffix | letters | Oddar Meanchey | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ប៉ែលិន | prefix | letters | Pailin | Cambodge | oui | Nom khmer en haut de la plaque dans cette graphie ; nom administratif souvent ប៉ៃលិន. Nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PAILIN | suffix | letters | Pailin | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ភ្នំពេញ | prefix | letters | Phnom Penh | Cambodge | oui | Capitale. Nom khmer en haut de la plaque, nom anglais en bas. Confirmé par des photos. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PHNOM PENH | suffix | letters | Phnom Penh | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ព្រះវិហារ | prefix | letters | Preah Vihear | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. La zone frontalière autour du temple de Preah Vihear fait l'objet d'un différend entre le Cambodge et la Thaïlande ; la province elle-même est administrée par le Cambodge. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PREAH VIHEAR | suffix | letters | Preah Vihear | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ព្រះសីហនុ | prefix | letters | Preah Sihanouk | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Également appelée Sihanoukville. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PREAH SIHANOUK | suffix | letters | Preah Sihanouk | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ព្រៃវែង | prefix | letters | Prey Veng | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PREY VENG | suffix | letters | Prey Veng | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ពោធិ៍សាត់ | prefix | letters | Pursat | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | PURSAT | suffix | letters | Pursat | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | រតនគិរី | prefix | letters | Ratanakiri | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | RATANAKIRI | suffix | letters | Ratanakiri | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | សៀមរាប | prefix | letters | Siem Reap | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. La photo d'une plaque de voiture particulière confirme les deux graphies. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | SIEM REAP | suffix | letters | Siem Reap | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ស្ទឹងត្រែង | prefix | letters | Stung Treng | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | STUNG TRENG | suffix | letters | Stung Treng | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ស្វាយរៀង | prefix | letters | Svay Rieng | Cambodge | oui | Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | SVAY RIENG | suffix | letters | Svay Rieng | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | តាកែវ | prefix | letters | Takéo | Cambodge | oui | Nom khmer en haut de la plaque ; nom anglais en bas, sans accent. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | TAKEO | suffix | letters | Takéo | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ត្បូងឃ្មុំ | prefix | letters | Tboung Khmum | Cambodge | oui | Province depuis sa séparation de Kampong Cham en 2013. Nom khmer en haut de la plaque, nom anglais en bas. Position prefix, car les valeurs autorisées ne comportent pas de valeur distincte pour « en haut » ; le nom figure sur la ligne du haut. |
+| KH | TBOUNG KHMUM | suffix | letters | Tboung Khmum | Cambodge | oui | Nom anglais de la province en majuscules sur la ligne du bas. Position suffix, par analogie avec les noms placés sous le numéro. |
+| KH | ភព | suffix | letters | Phnom Penh | Cambodge | non | Abréviation historique de Phnom Penh sur les plaques de 1994–2004, après le numéro ; le chiffre suivant désignait la catégorie du véhicule. Les plaques plus anciennes pouvaient rester valables. |
+| KP | 평양 | prefix | letters | Pyongyang | Corée du Nord | oui | Capitale. |
+| KP | 평남 | prefix | letters | Pyongan-namdo | Corée du Nord | oui | Pyongan du Sud. |
+| KP | 평북 | prefix | letters | Pyongan-bukto | Corée du Nord | oui | Pyongan du Nord. |
+| KP | 자강 | prefix | letters | Chagang-do | Corée du Nord | oui |  |
+| KP | 황남 | prefix | letters | Hwanghae-namdo | Corée du Nord | oui | Hwanghae du Sud. |
+| KP | 황북 | prefix | letters | Hwanghae-bukto | Corée du Nord | oui | Hwanghae du Nord. |
+| KP | 강원 | prefix | letters | Kangwon-do | Corée du Nord | oui | Partie nord de la province divisée de Kangwon. |
+| KP | 함남 | prefix | letters | Hamgyong-namdo | Corée du Nord | oui | Hamgyong du Sud. |
+| KP | 함북 | prefix | letters | Hamgyong-bukto | Corée du Nord | oui | Hamgyong du Nord. |
+| KP | 량강 | prefix | letters | Ryanggang-do | Corée du Nord | oui |  |
+| KP | 라선 | prefix | letters | Rason | Corée du Nord | oui | Ville spéciale, appelée Rajin-Sonbong jusqu'en 2000. |
+| KP | 남포 | prefix | letters | Nampo | Corée du Nord | oui | Ville spéciale. |
+| KP | 개성 | prefix | letters | Kaesong | Corée du Nord | oui | Ville spéciale. |
+| KP | 경기 | prefix | letters | Kyonggi-do | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 충남 | prefix | letters | Chungchong-namdo | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 충북 | prefix | letters | Chungchong-bukto | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 경남 | prefix | letters | Kyongsang-namdo | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 경북 | prefix | letters | Kyongsang-bukto | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 전남 | prefix | letters | Jolla-namdo | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 전북 | prefix | letters | Jolla-bukto | Corée du Nord (revendication territoriale) | non | Province revendiquée par la Corée du Nord ; au regard du droit international, elle fait partie de la République de Corée. Code seulement prescrit, attribution non attestée. |
+| KP | 금강산 | prefix | letters | Kumgangsan (région touristique) | Kangwon-do | non | Plaque spéciale de la zone touristique, caractères blancs sur fond vert ; tourisme suspendu. |
+| KR | 서울 | prefix | letters | Seoul | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 부산 | prefix | letters | Busan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 대구 | prefix | letters | Daegu | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 인천 | prefix | letters | Incheon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 광주 | prefix | letters | Gwangju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 광주. |
+| KR | 대전 | prefix | letters | Daejeon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 울산 | prefix | letters | Ulsan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 세종 | prefix | letters | Sejong | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Depuis le 1er juillet 2012. Également sur les plaques de moto, sans nom de district. |
+| KR | 경기 | prefix | letters | Gyeonggi-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 강원 | prefix | letters | Gangwon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Gangwon depuis 2023. |
+| KR | 충북 | prefix | letters | Chungcheongbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 충남 | prefix | letters | Chungcheongnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 전북 | prefix | letters | Jeonbuk | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Jeonbuk depuis 2024. |
+| KR | 전남 | prefix | letters | Jeollanam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 전남. |
+| KR | 경북 | prefix | letters | Gyeongsangbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 경남 | prefix | letters | Gyeongsangnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 제주 | prefix | letters | Jeju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| KR | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 강서 | prefix | letters | Gangseo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 관악 | prefix | letters | Gwanak-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 광진 | prefix | letters | Gwangjin-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 구로 | prefix | letters | Guro-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 금천 | prefix | letters | Geumcheon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 노원 | prefix | letters | Nowon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 도봉 | prefix | letters | Dobong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 동대문 | prefix | letters | Dongdaemun-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 동작 | prefix | letters | Dongjak-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 마포 | prefix | letters | Mapo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 서대문 | prefix | letters | Seodaemun-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 서초 | prefix | letters | Seocho-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 성동 | prefix | letters | Seongdong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 성북 | prefix | letters | Seongbuk-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 송파 | prefix | letters | Songpa-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 양천 | prefix | letters | Yangcheon-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 영등포 | prefix | letters | Yeongdeungpo-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 용산 | prefix | letters | Yongsan-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 은평 | prefix | letters | Eunpyeong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 종로 | prefix | letters | Jongno-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 중 | prefix | letters | Jung-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 서울 중랑 | prefix | letters | Jungnang-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 강서 | prefix | letters | Gangseo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 금정 | prefix | letters | Geumjeong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 기장 | prefix | letters | Gijang-gun | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 남 | prefix | letters | Nam-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 동 | prefix | letters | Dong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 동래 | prefix | letters | Dongnae-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 부산진 | prefix | letters | Busanjin-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 북 | prefix | letters | Buk-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 사상 | prefix | letters | Sasang-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 사하 | prefix | letters | Saha-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 서 | prefix | letters | Seo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 수영 | prefix | letters | Suyeong-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 연제 | prefix | letters | Yeonje-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 영도 | prefix | letters | Yeongdo-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 중 | prefix | letters | Jung-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 부산 해운대 | prefix | letters | Haeundae-gu | Busan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 군위 | prefix | letters | Gunwi-gun | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. Rattaché à Daegu depuis le 1er juillet 2023. |
+| KR | 대구 남 | prefix | letters | Nam-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 달서 | prefix | letters | Dalseo-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 달성 | prefix | letters | Dalseong-gun | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 동 | prefix | letters | Dong-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 북 | prefix | letters | Buk-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 서 | prefix | letters | Seo-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 수성 | prefix | letters | Suseong-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대구 중 | prefix | letters | Jung-gu | Daegu | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 강화 | prefix | letters | Ganghwa-gun | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 검단 | prefix | letters | Geomdan-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 계양 | prefix | letters | Gyeyang-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 남동 | prefix | letters | Namdong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 미추홀 | prefix | letters | Michuhol-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 부평 | prefix | letters | Bupyeong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 서해 | prefix | letters | Seohae-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 옹진 | prefix | letters | Ongjin-gun | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 연수 | prefix | letters | Yeonsu-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 영종 | prefix | letters | Yeongjong-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 제물포 | prefix | letters | Jemulpo-gu | Incheon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 광주 광산 | prefix | letters | Gwangsan-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 광주 남 | prefix | letters | Nam-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 광주 동 | prefix | letters | Dong-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 광주 북 | prefix | letters | Buk-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 광주 서 | prefix | letters | Seo-gu | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대전 대덕 | prefix | letters | Daedeok-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대전 동 | prefix | letters | Dong-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대전 서 | prefix | letters | Seo-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대전 유성 | prefix | letters | Yuseong-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 대전 중 | prefix | letters | Jung-gu | Daejeon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 울산 남 | prefix | letters | Nam-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 울산 동 | prefix | letters | Dong-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 울산 북 | prefix | letters | Buk-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 울산 울주 | prefix | letters | Ulju-gun | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 울산 중 | prefix | letters | Jung-gu | Ulsan | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 수원 | prefix | letters | Suwon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 고양 | prefix | letters | Goyang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 용인 | prefix | letters | Yongin-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 화성 | prefix | letters | Hwaseong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 성남 | prefix | letters | Seongnam-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 의정부 | prefix | letters | Uijeongbu-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 안양 | prefix | letters | Anyang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 부천 | prefix | letters | Bucheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 광명 | prefix | letters | Gwangmyeong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 평택 | prefix | letters | Pyeongtaek-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 동두천 | prefix | letters | Dongducheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 안산 | prefix | letters | Ansan-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 과천 | prefix | letters | Gwacheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 구리 | prefix | letters | Guri-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 남양주 | prefix | letters | Namyangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 오산 | prefix | letters | Osan-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 시흥 | prefix | letters | Siheung-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 군포 | prefix | letters | Gunpo-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 의왕 | prefix | letters | Uiwang-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 하남 | prefix | letters | Hanam-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 파주 | prefix | letters | Paju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 이천 | prefix | letters | Icheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 안성 | prefix | letters | Anseong-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 김포 | prefix | letters | Gimpo-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 광주 | prefix | letters | Gwangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 양주 | prefix | letters | Yangju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 포천 | prefix | letters | Pocheon-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 여주 | prefix | letters | Yeoju-si | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 연천 | prefix | letters | Yeoncheon-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 가평 | prefix | letters | Gapyeong-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경기 양평 | prefix | letters | Yangpyeong-gun | Gyeonggi-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 제천 | prefix | letters | Jecheon-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 청주 | prefix | letters | Cheongju-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 충주 | prefix | letters | Chungju-si | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 괴산 | prefix | letters | Goesan-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 단양 | prefix | letters | Danyang-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 보은 | prefix | letters | Boeun-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 영동 | prefix | letters | Yeongdong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 옥천 | prefix | letters | Okcheon-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 음성 | prefix | letters | Eumseong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 증평 | prefix | letters | Jeungpyeong-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충북 진천 | prefix | letters | Jincheon-gun | Chungcheongbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 계룡 | prefix | letters | Gyeryong-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 공주 | prefix | letters | Gongju-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 논산 | prefix | letters | Nonsan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 당진 | prefix | letters | Dangjin-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 보령 | prefix | letters | Boryeong-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 서산 | prefix | letters | Seosan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 아산 | prefix | letters | Asan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 천안 | prefix | letters | Cheonan-si | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 금산 | prefix | letters | Geumsan-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 부여 | prefix | letters | Buyeo-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 서천 | prefix | letters | Seocheon-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 예산 | prefix | letters | Yesan-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 청양 | prefix | letters | Cheongyang-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 태안 | prefix | letters | Taean-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 충남 홍성 | prefix | letters | Hongseong-gun | Chungcheongnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 전주 | prefix | letters | Jeonju-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 정읍 | prefix | letters | Jeongeup-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 군산 | prefix | letters | Gunsan-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 김제 | prefix | letters | Gimje-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 남원 | prefix | letters | Namwon-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 익산 | prefix | letters | Iksan-si | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 고창 | prefix | letters | Gochang-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 무주 | prefix | letters | Muju-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 부안 | prefix | letters | Buan-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 순창 | prefix | letters | Sunchang-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 완주 | prefix | letters | Wanju-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 임실 | prefix | letters | Imsil-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 장수 | prefix | letters | Jangsu-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전북 진안 | prefix | letters | Jinan-gun | Jeonbuk | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 목포 | prefix | letters | Mokpo-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 여수 | prefix | letters | Yeosu-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 순천 | prefix | letters | Suncheon-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 나주 | prefix | letters | Naju-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 광양 | prefix | letters | Gwangyang-si | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 담양 | prefix | letters | Damyang-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 곡성 | prefix | letters | Gokseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 구례 | prefix | letters | Gurye-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 고흥 | prefix | letters | Goheung-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 보성 | prefix | letters | Boseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 화순 | prefix | letters | Hwasun-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 장흥 | prefix | letters | Jangheung-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 강진 | prefix | letters | Gangjin-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 해남 | prefix | letters | Haenam-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 영암 | prefix | letters | Yeongam-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 무안 | prefix | letters | Muan-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 함평 | prefix | letters | Hampyeong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 영광 | prefix | letters | Yeonggwang-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 장성 | prefix | letters | Jangseong-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 완도 | prefix | letters | Wando-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 진도 | prefix | letters | Jindo-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 전남 신안 | prefix | letters | Sinan-gun | Jeonnam-Gwangju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 포항 | prefix | letters | Pohang-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 경주 | prefix | letters | Gyeongju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 김천 | prefix | letters | Gimcheon-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 안동 | prefix | letters | Andong-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 구미 | prefix | letters | Gumi-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 영주 | prefix | letters | Yeongju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 영천 | prefix | letters | Yeongcheon-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 상주 | prefix | letters | Sangju-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 문경 | prefix | letters | Mungyeong-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 경산 | prefix | letters | Gyeongsan-si | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 의성 | prefix | letters | Uiseong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 청송 | prefix | letters | Cheongsong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 영양 | prefix | letters | Yeongyang-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 영덕 | prefix | letters | Yeongdeok-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 청도 | prefix | letters | Cheongdo-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 고령 | prefix | letters | Goryeong-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 성주 | prefix | letters | Seongju-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 칠곡 | prefix | letters | Chilgok-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 예천 | prefix | letters | Yecheon-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 봉화 | prefix | letters | Bonghwa-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 울진 | prefix | letters | Uljin-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경북 울릉 | prefix | letters | Ulleung-gun | Gyeongsangbuk-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 창원 | prefix | letters | Changwon-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 거제 | prefix | letters | Geoje-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 김해 | prefix | letters | Gimhae-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 밀양 | prefix | letters | Miryang-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 사천 | prefix | letters | Sacheon-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 양산 | prefix | letters | Yangsan-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 진주 | prefix | letters | Jinju-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 통영 | prefix | letters | Tongyeong-si | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 거창 | prefix | letters | Geochang-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 고성 | prefix | letters | Goseong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 남해 | prefix | letters | Namhae-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 산청 | prefix | letters | Sancheong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 의령 | prefix | letters | Uiryeong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 창녕 | prefix | letters | Changnyeong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 하동 | prefix | letters | Hadong-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 함안 | prefix | letters | Haman-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 함양 | prefix | letters | Hamyang-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 경남 합천 | prefix | letters | Hapcheon-gun | Gyeongsangnam-do | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 강릉 | prefix | letters | Gangneung-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 동해 | prefix | letters | Donghae-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 삼척 | prefix | letters | Samcheok-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 속초 | prefix | letters | Sokcho-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 원주 | prefix | letters | Wonju-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 춘천 | prefix | letters | Chuncheon-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 태백 | prefix | letters | Taebaek-si | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 고성 | prefix | letters | Goseong-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 양구 | prefix | letters | Yanggu-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 양양 | prefix | letters | Yangyang-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 영월 | prefix | letters | Yeongwol-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 인제 | prefix | letters | Inje-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 정선 | prefix | letters | Jeongseon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 철원 | prefix | letters | Cheorwon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 평창 | prefix | letters | Pyeongchang-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 홍천 | prefix | letters | Hongcheon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 화천 | prefix | letters | Hwacheon-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 강원 횡성 | prefix | letters | Hoengseong-gun | Gangwon | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 제주 제주 | prefix | letters | Jeju-si | Jeju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 제주 서귀포 | prefix | letters | Seogwipo-si | Jeju | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
+| KR | 인천 중 | prefix | letters | Jung-gu | Incheon | non | Plaque de moto historique. District jusqu'au 30 juin 2026. |
+| KR | 인천 동 | prefix | letters | Dong-gu | Incheon | non | Plaque de moto historique. District jusqu'au 30 juin 2026. |
+| KR | 인천 서 | prefix | letters | Seo-gu | Incheon | non | Plaque de moto historique. S'appelle Seohae-gu (서해) depuis le 1er juillet 2026. |
+| KR | 인천 남 | prefix | letters | Nam-gu | Incheon | non | Plaque de moto historique. S'appelle Michuhol-gu (미추홀) depuis le 1er juillet 2018. |
 | KR | 인천 북 | prefix | letters | Buk-gu | Incheon | non | Plaque de moto historique. Scindé en Bupyeong-gu et Gyeyang-gu en 1995. |
-| KR | 경북 군위 | prefix | letters | Gunwi-gun | Gyeongsangbuk-do | non | Plaque de moto historique. Rattaché à Daegu depuis le 01.07.2023. |
+| KR | 경북 군위 | prefix | letters | Gunwi-gun | Gyeongsangbuk-do | non | Plaque de moto historique. Rattaché à Daegu depuis le 1er juillet 2023. |
 | KR | 충북 청원 | prefix | letters | Cheongwon-gun | Chungcheongbuk-do | non | Plaque de moto historique. Intégré à Cheongju en 2014. |
 | KR | 충남 연기 | prefix | letters | Yeongi-gun | Chungcheongnam-do | non | Plaque de moto historique. Intégré à Sejong en 2012. |
 | KR | 경남 마산 | prefix | letters | Masan-si | Gyeongsangnam-do | non | Plaque de moto historique. Intégré à Changwon en 2010. |
@@ -7693,169 +7693,169 @@ Sources : [YE](../../sources/YE.md)
 | KR | 충남 대덕 | prefix | letters | Daedeok-gun | Chungcheongnam-do | non | Plaque de moto historique. Rattaché à Daejeon depuis 1989. |
 | KR | 충남 대전 | prefix | letters | Daejeon-si | Chungcheongnam-do | non | Plaque de moto historique. Daejeon est une ville indépendante depuis 1989. |
 | KR | 전남 광주 | prefix | letters | Gwangju-si | Jeollanam-do | non | Plaque de moto historique. Gwangju est une ville indépendante depuis 1986. |
-| KW | العاصمة | prefix | letters | Al Asimah | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Gouvernorat de la capitale. |
-| KW | حولي | prefix | letters | Hawalli | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Une photo d'une série 1995–2007 montre حولي. |
-| KW | الأحمدي | prefix | letters | Al Ahmadi | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat en haut de la plaque. |
-| KW | الفروانية | prefix | letters | Al Farwaniyah | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
-| KW | الجهراء | prefix | letters | Al Jahra | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Le guide ROADPOL écrit الجهرة ; la graphie usuelle du gouvernorat est الجهراء. |
-| KW | مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Kuwait | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
-| KZ | 01 | suffix | numbers | Astana | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine, capitale. |
-| KZ | 02 | suffix | numbers | Almaty | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine. |
-| KZ | 03 | suffix | numbers | Akmola Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 04 | suffix | numbers | Aktobe Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 05 | suffix | numbers | Almaty Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast ; centre administratif à Konaev depuis 2022. |
-| KZ | 06 | suffix | numbers | Atyrau Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 07 | suffix | numbers | West Kazakhstan Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 08 | suffix | numbers | Zhambyl Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 09 | suffix | numbers | Karaganda Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 10 | suffix | numbers | Kostanay Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 11 | suffix | numbers | Kyzylorda Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 12 | suffix | numbers | Mangystau Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 13 | suffix | numbers | Turkistan Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast ; Kazakhstan-Méridional jusqu'en 2018, le code 13 a été conservé. |
-| KZ | 14 | suffix | numbers | Pavlodar Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
-| KZ | 17 | suffix | numbers | Shymkent | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine depuis 2018. |
-| KZ | 18 | suffix | numbers | Abai Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 09.07.2026. Le code 18 a servi pendant un temps, en 2020–2022, à l'immatriculation temporaire de véhicules provenant de l'UEEA ; cet usage a pris fin et n'est pas géographique. |
-| KZ | 19 | suffix | numbers | Zhetysu Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 09.07.2026. |
-| KZ | 20 | suffix | numbers | Ulytau Region | Kasachstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 09.07.2026. |
-| KZ | Z | prefix | letters | Astana | Kasachstan | non | Historique : première lettre en 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | A | prefix | letters | Almaty | Kasachstan | non | Historique : première lettre en 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | C | prefix | letters | Akmola Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | D | prefix | letters | Aktobe Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | B | prefix | letters | Almaty Region | Kasachstan | non | Historique : 1993–2012. 24pdd.kz indique également B comme ancienne lettre pour l'oblast de Zhetysu, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | E | prefix | letters | Atyrau Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | L | prefix | letters | West Kazakhstan Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | H | prefix | letters | Zhambyl Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | M | prefix | letters | Karaganda Region | Kasachstan | non | Historique : 1993–2012. 24pdd.kz indique également M pour l'oblast d'Ulytau, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | P | prefix | letters | Kostanay Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | N | prefix | letters | Kyzylorda Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | R | prefix | letters | Mangystau Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | X | prefix | letters | South Kazakhstan Region | Kasachstan | non | Historique : 1993–2012 ; ensuite Turkistan et Shymkent. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | S | prefix | letters | Pavlodar Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | T | prefix | letters | North Kazakhstan Region | Kasachstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | F | prefix | letters | East Kazakhstan Region | Kasachstan | non | Historique : 1993–2012. 24pdd.kz indique également F pour l'oblast d'Abai, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | K | prefix | letters | Zhezkazgan Region | Kasachstan | non | Historique : 1993–1997 ; ensuite Karaganda, aujourd'hui en partie Ulytau. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | O | prefix | letters | Kokshetau Region | Kasachstan | non | Historique : 1993–1997 ; ensuite Akmola et Kazakhstan-Septentrional. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | W | prefix | letters | Torgay Region | Kasachstan | non | Historique : 1993–1997 ; ensuite Kostanay et Akmola. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | U | prefix | letters | Semipalatinsk Region | Kasachstan | non | Historique : 1993–1997 ; ensuite Kazakhstan-Oriental, aujourd'hui en partie Abai. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | V | prefix | letters | Taldykorgan Region | Kasachstan | non | Historique : 1993–1997 ; ensuite région d'Almaty, aujourd'hui en partie Zhetysu. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
-| KZ | АК | suffix | letters | Akmola Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; également Astana/Tselinograd. |
-| KZ | ЦЛ | suffix | letters | Akmola Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; également Astana/Tselinograd. |
-| KZ | АТ | suffix | letters | Almaty | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique, ville d'Alma-Ata. |
-| KZ | АП | suffix | letters | Almaty Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | АЮ | suffix | letters | Aktobe Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ГТ | suffix | letters | Atyrau Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ША | suffix | letters | Atyrau Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | УТ | suffix | letters | West Kazakhstan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ДЖ | suffix | letters | Zhambyl Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | КГ | suffix | letters | Karaganda Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | НЖ | suffix | letters | Kostanay Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | КЗ | suffix | letters | Kyzylorda Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | МШ | suffix | letters | Mangystau Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ЧМ | suffix | letters | South Kazakhstan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; plus tard Turkistan et Shymkent. |
-| KZ | ПА | suffix | letters | Pavlodar Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | СК | suffix | letters | North Kazakhstan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ВА | suffix | letters | East Kazakhstan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ВК | suffix | letters | East Kazakhstan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ДК | suffix | letters | Zhezkazgan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue ДК à l'actuel oblast d'Ulytau. |
-| KZ | СП | suffix | letters | Semipalatinsk Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue СП à l'actuel oblast d'Abai. |
-| KZ | ТК | suffix | letters | Taldykorgan Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue ТК à l'actuel oblast de Zhetysu. |
-| KZ | КТ | suffix | letters | Kokshetau Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | ТГ | suffix | letters | Torgay Region | Kasachstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
-| KZ | 623 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 745 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 776 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 791 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 797 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 801 | embedded | numbers | Astana | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 603 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 703 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 704 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 705 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 706 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 707 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 708 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 709 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 710 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 711 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 712 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 713 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 714 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 715 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 716 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 762 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 763 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 764 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 765 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 766 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 767 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 768 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 769 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 777 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 779 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 780 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 781 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 782 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 783 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 784 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 786 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 808 | embedded | numbers | Almaty | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 621 | embedded | numbers | Akmola Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 605 | embedded | numbers | Aktobe Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 617 | embedded | numbers | Aktobe Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 774 | embedded | numbers | Aktobe Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 794 | embedded | numbers | Aktobe Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 805 | embedded | numbers | Aktobe Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 604 | embedded | numbers | Almaty Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 717 | embedded | numbers | Almaty Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 718 | embedded | numbers | Almaty Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 719 | embedded | numbers | Almaty Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 770 | embedded | numbers | Almaty Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 607 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 720 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 721 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 722 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 723 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 724 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 725 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 726 | embedded | numbers | Atyrau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 620 | embedded | numbers | West Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 730 | embedded | numbers | West Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 731 | embedded | numbers | West Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 732 | embedded | numbers | West Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 608 | embedded | numbers | Zhambyl Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 610 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 740 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 741 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 742 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 743 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 744 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 795 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 804 | embedded | numbers | Karaganda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 613 | embedded | numbers | Kostanay Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 806 | embedded | numbers | Kostanay Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 611 | embedded | numbers | Kyzylorda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 792 | embedded | numbers | Kyzylorda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 802 | embedded | numbers | Kyzylorda Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 614 | embedded | numbers | Mangystau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 750 | embedded | numbers | Mangystau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 798 | embedded | numbers | Mangystau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 622 | embedded | numbers | South Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 757 | embedded | numbers | South Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 615 | embedded | numbers | Pavlodar Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 752 | embedded | numbers | Pavlodar Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 793 | embedded | numbers | Pavlodar Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 616 | embedded | numbers | North Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 617 | embedded | numbers | North Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. Contradiction : le même code figure aussi dans le tableau pour Aktobe Region. |
-| KZ | 606 | embedded | numbers | East Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 778 | embedded | numbers | East Kazakhstan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 609 | embedded | numbers | Zhezkazgan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 612 | embedded | numbers | Kokshetau Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 619 | embedded | numbers | Torgay Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 618 | embedded | numbers | Taldykorgan Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
-| KZ | 605 | embedded | numbers | Abai Region | Kasachstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. Contradiction : le même code figure aussi dans le tableau pour Aktobe Region. Le tableau de 2026 attribue 605 à l'oblast d'Abai ; en 1993–1997, le territoire appartenait à Semipalatinsk, puis au Kazakhstan-Oriental. 605 figure également pour Aktobe. |
-| LA | ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | oui | Nom de la préfecture de la capitale en écriture laotienne sur la ligne supérieure. Utilisé depuis le 1.3.2024 pour les nouvelles immatriculations à la place de ກຳແພງນະຄອນ. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
+| KW | العاصمة | prefix | letters | Al Asimah | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Gouvernorat de la capitale. |
+| KW | حولي | prefix | letters | Hawalli | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Une photo d'une série 1995–2007 montre حولي. |
+| KW | الأحمدي | prefix | letters | Al Ahmadi | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat en haut de la plaque. |
+| KW | الفروانية | prefix | letters | Al Farwaniyah | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
+| KW | الجهراء | prefix | letters | Al Jahra | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. Le guide ROADPOL écrit الجهرة ; la graphie usuelle du gouvernorat est الجهراء. |
+| KW | مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Koweït | non | Historique, de décembre 1996 à février 2007 : nom du gouvernorat sur la plaque. |
+| KZ | 01 | suffix | numbers | Astana | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine, capitale. |
+| KZ | 02 | suffix | numbers | Almaty | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine. |
+| KZ | 03 | suffix | numbers | Akmola Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 04 | suffix | numbers | Aktobe Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 05 | suffix | numbers | Almaty Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast ; centre administratif à Konaev depuis 2022. |
+| KZ | 06 | suffix | numbers | Atyrau Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 07 | suffix | numbers | West Kazakhstan Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 08 | suffix | numbers | Zhambyl Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 09 | suffix | numbers | Karaganda Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 10 | suffix | numbers | Kostanay Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 11 | suffix | numbers | Kyzylorda Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 12 | suffix | numbers | Mangystau Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 13 | suffix | numbers | Turkistan Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast ; Kazakhstan-Méridional jusqu'en 2018, le code 13 a été conservé. |
+| KZ | 14 | suffix | numbers | Pavlodar Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 15 | suffix | numbers | North Kazakhstan Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 16 | suffix | numbers | East Kazakhstan Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast. |
+| KZ | 17 | suffix | numbers | Shymkent | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Ville d'importance républicaine depuis 2018. |
+| KZ | 18 | suffix | numbers | Abai Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 9 juillet 2026. Le code 18 a servi pendant un temps, en 2020–2022, à l'immatriculation temporaire de véhicules provenant de l'UEEA ; cet usage a pris fin et n'est pas géographique. |
+| KZ | 19 | suffix | numbers | Zhetysu Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 9 juillet 2026. |
+| KZ | 20 | suffix | numbers | Ulytau Region | Kazakhstan | oui | Depuis fin 2012. Format sur une ligne : à droite dans le champ séparé ; format sur deux lignes : en bas à gauche sous le drapeau et KZ. Oblast, créé en 2022. Figure officiellement dans la liste des codes de l'arrêté n° 484 du 9 juillet 2026. |
+| KZ | Z | prefix | letters | Astana | Kazakhstan | non | Historique : première lettre en 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | A | prefix | letters | Almaty | Kazakhstan | non | Historique : première lettre en 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | C | prefix | letters | Akmola Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | D | prefix | letters | Aktobe Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | B | prefix | letters | Almaty Region | Kazakhstan | non | Historique : 1993–2012. 24pdd.kz indique également B comme ancienne lettre pour l'oblast de Zhetysu, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | E | prefix | letters | Atyrau Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | L | prefix | letters | West Kazakhstan Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | H | prefix | letters | Zhambyl Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | M | prefix | letters | Karaganda Region | Kazakhstan | non | Historique : 1993–2012. 24pdd.kz indique également M pour l'oblast d'Ulytau, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | P | prefix | letters | Kostanay Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | N | prefix | letters | Kyzylorda Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | R | prefix | letters | Mangystau Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | X | prefix | letters | South Kazakhstan Region | Kazakhstan | non | Historique : 1993–2012 ; ensuite Turkistan et Shymkent. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | S | prefix | letters | Pavlodar Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | T | prefix | letters | North Kazakhstan Region | Kazakhstan | non | Historique : 1993–2012. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | F | prefix | letters | East Kazakhstan Region | Kazakhstan | non | Historique : 1993–2012. 24pdd.kz indique également F pour l'oblast d'Abai, créé en 2022. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | K | prefix | letters | Zhezkazgan Region | Kazakhstan | non | Historique : 1993–1997 ; ensuite Karaganda, aujourd'hui en partie Ulytau. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | O | prefix | letters | Kokshetau Region | Kazakhstan | non | Historique : 1993–1997 ; ensuite Akmola et Kazakhstan-Septentrional. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | W | prefix | letters | Torgay Region | Kazakhstan | non | Historique : 1993–1997 ; ensuite Kostanay et Akmola. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | U | prefix | letters | Semipalatinsk Region | Kazakhstan | non | Historique : 1993–1997 ; ensuite Kazakhstan-Oriental, aujourd'hui en partie Abai. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | V | prefix | letters | Taldykorgan Region | Kazakhstan | non | Historique : 1993–1997 ; ensuite région d'Almaty, aujourd'hui en partie Zhetysu. N'est plus attribué. L'attribution de la série alphabétique a pris fin avec le changement de 2012 ; les anciennes plaques sont restées valables. |
+| KZ | АК | suffix | letters | Akmola Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; également Astana/Tselinograd. |
+| KZ | ЦЛ | suffix | letters | Akmola Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; également Astana/Tselinograd. |
+| KZ | АТ | suffix | letters | Almaty | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique, ville d'Alma-Ata. |
+| KZ | АП | suffix | letters | Almaty Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | АЮ | suffix | letters | Aktobe Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ГТ | suffix | letters | Atyrau Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ША | suffix | letters | Atyrau Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | УТ | suffix | letters | West Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ДЖ | suffix | letters | Zhambyl Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | КГ | suffix | letters | Karaganda Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | НЖ | suffix | letters | Kostanay Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | КЗ | suffix | letters | Kyzylorda Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | МШ | suffix | letters | Mangystau Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ЧМ | suffix | letters | South Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; plus tard Turkistan et Shymkent. |
+| KZ | ПА | suffix | letters | Pavlodar Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | СК | suffix | letters | North Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ВА | suffix | letters | East Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ВК | suffix | letters | East Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ДК | suffix | letters | Zhezkazgan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue ДК à l'actuel oblast d'Ulytau. |
+| KZ | СП | suffix | letters | Semipalatinsk Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue СП à l'actuel oblast d'Abai. |
+| KZ | ТК | suffix | letters | Taldykorgan Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique ; Wikipédia en russe attribue ТК à l'actuel oblast de Zhetysu. |
+| KZ | КТ | suffix | letters | Kokshetau Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | ТГ | suffix | letters | Torgay Region | Kazakhstan | non | Historique jusqu'en 1993, code cyrillique à la fin de la plaque. Soviétique. |
+| KZ | 623 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 745 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 776 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 791 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 797 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 801 | embedded | numbers | Astana | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 603 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 703 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 704 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 705 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 706 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 707 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 708 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 709 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 710 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 711 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 712 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 713 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 714 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 715 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 716 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 762 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 763 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 764 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 765 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 766 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 767 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 768 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 769 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 777 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 779 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 780 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 781 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 782 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 783 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 784 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 786 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 808 | embedded | numbers | Almaty | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 621 | embedded | numbers | Akmola Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 605 | embedded | numbers | Aktobe Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 617 | embedded | numbers | Aktobe Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 774 | embedded | numbers | Aktobe Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 794 | embedded | numbers | Aktobe Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 805 | embedded | numbers | Aktobe Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 604 | embedded | numbers | Almaty Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 717 | embedded | numbers | Almaty Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 718 | embedded | numbers | Almaty Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 719 | embedded | numbers | Almaty Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 770 | embedded | numbers | Almaty Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 607 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 720 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 721 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 722 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 723 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 724 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 725 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 726 | embedded | numbers | Atyrau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 620 | embedded | numbers | West Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 730 | embedded | numbers | West Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 731 | embedded | numbers | West Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 732 | embedded | numbers | West Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 608 | embedded | numbers | Zhambyl Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 610 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 740 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 741 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 742 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 743 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 744 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 795 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 804 | embedded | numbers | Karaganda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 613 | embedded | numbers | Kostanay Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 806 | embedded | numbers | Kostanay Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 611 | embedded | numbers | Kyzylorda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 792 | embedded | numbers | Kyzylorda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 802 | embedded | numbers | Kyzylorda Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 614 | embedded | numbers | Mangystau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 750 | embedded | numbers | Mangystau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 798 | embedded | numbers | Mangystau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 622 | embedded | numbers | South Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 757 | embedded | numbers | South Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 615 | embedded | numbers | Pavlodar Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 752 | embedded | numbers | Pavlodar Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 793 | embedded | numbers | Pavlodar Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 616 | embedded | numbers | North Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 617 | embedded | numbers | North Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. Contradiction : le même code figure aussi dans le tableau pour Aktobe Region. |
+| KZ | 606 | embedded | numbers | East Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 778 | embedded | numbers | East Kazakhstan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 609 | embedded | numbers | Zhezkazgan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 612 | embedded | numbers | Kokshetau Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 619 | embedded | numbers | Torgay Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 618 | embedded | numbers | Taldykorgan Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. |
+| KZ | 605 | embedded | numbers | Abai Region | Kazakhstan | non | Historique jusqu'en 2012 : code régional à trois chiffres sur les plaques jaunes des séries H et P (coentreprises, étrangers, exportation). Uniquement Wikipédia en russe. Contradiction : le même code figure aussi dans le tableau pour Aktobe Region. Le tableau de 2026 attribue 605 à l'oblast d'Abai ; en 1993–1997, le territoire appartenait à Semipalatinsk, puis au Kazakhstan-Oriental. 605 figure également pour Aktobe. |
+| LA | ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | oui | Nom de la préfecture de la capitale en écriture laotienne sur la ligne supérieure. Utilisé depuis le 1er mars 2024 pour les nouvelles immatriculations à la place de ກຳແພງນະຄອນ. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
 | LA | ຜົ້ງສາລີ | prefix | letters | Phongsaly | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
 | LA | ຫຼວງນ້ຳທາ | prefix | letters | Luang Namtha | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure, graphie d'après la lecture de photos de plaques. Une autre source de transcription écrit ຫຼວງນໍ້າທາ. Position prefix. |
 | LA | ອຸດົມໄຊ | prefix | letters | Oudomxay | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
@@ -7873,7 +7873,7 @@ Sources : [YE](../../sources/YE.md)
 | LA | ຈຳປາສັກ | prefix | letters | Champasak | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
 | LA | ອັດຕະປື | prefix | letters | Attapeu | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas d'option propre pour « haut ». |
 | LA | ໄຊສົມບູນ | prefix | letters | Xaisomboun | Laos | oui | Province depuis son rétablissement en 2013. Nom en écriture laotienne sur la ligne supérieure. Position prefix. |
-| LA | ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | non | Historique, pour la capitale jusqu'au 1.3.2024. Les anciennes plaques pouvaient continuer à être utilisées jusqu'à l'expiration de l'immatriculation ; ensuite, c'est ນະຄອນຫຼວງວຽງຈັນ qui s'applique. Confirmé par des photos. |
+| LA | ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | non | Historique, pour la capitale jusqu'au 1er mars 2024. Les anciennes plaques pouvaient continuer à être utilisées jusqu'à l'expiration de l'immatriculation ; ensuite, c'est ນະຄອນຫຼວງວຽງຈັນ qui s'applique. Confirmé par des photos. |
 | LB | B | prefix | letters | Beirut | Beirut | oui | Bureau d'immatriculation de Beyrouth. La lettre arabe ب figure en outre sur la plaque. |
 | LB | Y | prefix | letters | Aley | Mount Lebanon | oui | Bureau d'immatriculation d'Aley. Wikipédia et globallicenseplates citent Y. La liste 2026 de matriculasdelmundo et le guide ROADPOL de 2023 ne citent pas Y. Aucune lettre arabe n'est indiquée pour Y dans les sources consultées. |
 | LB | G | prefix | letters | Jounieh | Mount Lebanon | oui | Bureau d'immatriculation de Jounieh. La lettre arabe ج figure en outre sur la plaque. |
@@ -7893,415 +7893,415 @@ Sources : [YE](../../sources/YE.md)
 | LK | UP | prefix | letters | Uva Province | Sri Lanka | non | Deux lettres à gauche sous l'emblème national, système introduit en 2000. Plus utilisées pour les nouvelles immatriculations : une source indique leur suppression pour les immatriculations postérieures au 1er janvier 2023, le Sunday Observer cite la Gazette du 5 octobre 2023 et leur abolition complète à compter du 1er janvier 2025. Les plaques existantes restent valables. Wikipédia en anglais et Wikipédia en allemand présentent encore les abréviations comme le système actuel. |
 | LK | WP | prefix | letters | Western Province | Sri Lanka | non | Deux lettres à gauche sous l'emblème national, système introduit en 2000. Plus utilisées pour les nouvelles immatriculations : une source indique leur suppression pour les immatriculations postérieures au 1er janvier 2023, le Sunday Observer cite la Gazette du 5 octobre 2023 et leur abolition complète à compter du 1er janvier 2025. Les plaques existantes restent valables. Wikipédia en anglais et Wikipédia en allemand présentent encore les abréviations comme le système actuel. |
 | LK | NE | prefix | letters | North Eastern Province | Sri Lanka | non | Historique. La province du Nord-Est a existé de 1988 jusqu'à sa division le 1er janvier 2007. L'abréviation est citée par un répertoire de plaques et un décodeur ; les articles sur les plaques de Wikipédia en anglais et en allemand ne la mentionnent pas. La même page de répertoire donne SB au lieu de SG pour Sabaragamuwa et omet NP ; sa fiabilité est donc limitée. |
-| MM | AYY | prefix | letters | Ayeyarwady | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | BGO | prefix | letters | Bago | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | CHN | prefix | letters | Chin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | KYH | prefix | letters | Kayah | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | KCN | prefix | letters | Kachin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | KYN | prefix | letters | Kayin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | MGY | prefix | letters | Magway | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | MDY | prefix | letters | Mandalay | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | MON | prefix | letters | Mon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | NPW | prefix | letters | Naypyidaw | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | RKE | prefix | letters | Rakhine | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | SGG | prefix | letters | Sagaing | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | SHN | prefix | letters | Shan | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | TNI | prefix | letters | Tanintharyi | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | YGN | prefix | letters | Yangon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
-| MM | KCN-1 | prefix | alphanumeric | Kawnglanghpu | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခေါင်လန်ဖူး. |
-| MM | KCN-2 | prefix | alphanumeric | Sumprabum | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆွမ်ပရာဘွမ်. |
-| MM | KCN-3 | prefix | alphanumeric | Nogmung | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နောင်မွန်း. |
-| MM | KCN-4 | prefix | alphanumeric | Putao | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပူတာအို. |
-| MM | KCN-5 | prefix | alphanumeric | Machanbaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မချမ်းဘော. |
-| MM | KCN-6 | prefix | alphanumeric | Bhamo | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗန်းမော်. |
-| MM | KCN-7 | prefix | alphanumeric | Mansi | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မံစီ. |
-| MM | KCN-8 | prefix | alphanumeric | Momauk | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးမောက်. |
-| MM | KCN-9 | prefix | alphanumeric | Shwegu | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေကူ. |
-| MM | KCN-10 | prefix | alphanumeric | Hpakant | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖားကန့်. |
-| MM | KCN-11 | prefix | alphanumeric | Mogaung | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးကောင်း. |
-| MM | KCN-12 | prefix | alphanumeric | Mohnyin | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးညှင်း. |
-| MM | KCN-13 | prefix | alphanumeric | Chipwi | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချီဖွေ. |
-| MM | KCN-14 | prefix | alphanumeric | Hsawlaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆော့လော်. |
-| MM | KCN-15 | prefix | alphanumeric | Tanai | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တနိုင်း. |
-| MM | KCN-16 | prefix | alphanumeric | Myitkyina | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြစ်ကြီးနား. |
-| MM | KCN-17 | prefix | alphanumeric | Waingmaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝိုင်းမော်. |
-| MM | KCN-18 | prefix | alphanumeric | Injangyang | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်ဂျန်းယန်. |
-| MM | KYH-1 | prefix | alphanumeric | Hpasawng | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖားဆောင်း. |
-| MM | KYH-2 | prefix | alphanumeric | Bawlakhe | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘောလခဲ့. Forme dans la liste : ဘောလခဲ့ ; nom administratif : ဘောလခဲ. |
-| MM | KYH-3 | prefix | alphanumeric | Mese | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မယ်စဲ. |
-| MM | KYH-4 | prefix | alphanumeric | Demoso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒီးမော့ဆို. |
-| MM | KYH-5 | prefix | alphanumeric | Hpruso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖရူဆို. |
-| MM | KYH-6 | prefix | alphanumeric | Shadaw | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရှားတော. |
-| MM | KYH-7 | prefix | alphanumeric | Loikaw | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လွိုင်ကော်. |
-| MM | KYN-1 | prefix | alphanumeric | Kawkareik | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကော့ကရိတ်. |
-| MM | KYN-2 | prefix | alphanumeric | Kyainseikgyi | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြာအင်းဆိပ်ကြီး. |
-| MM | KYN-3 | prefix | alphanumeric | Hpapun | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖာပွန်. |
-| MM | KYN-4 | prefix | alphanumeric | Hpa-An | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘားအံ. |
-| MM | KYN-5 | prefix | alphanumeric | Hlaingbwe | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှိုင်းဘွဲ့. |
-| MM | KYN-6 | prefix | alphanumeric | Thandaunggyi | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သံတောင်ကြီး. |
-| MM | KYN-7 | prefix | alphanumeric | Myawaddy | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြဝတီ. |
-| MM | CHN-1 | prefix | alphanumeric | Tedim | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တီးတိန်. |
-| MM | CHN-2 | prefix | alphanumeric | Tonzang | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တွန်းဇန်. |
-| MM | CHN-3 | prefix | alphanumeric | Falam | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖလမ်း. |
-| MM | CHN-4 | prefix | alphanumeric | Kanpetlet | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကန်ပက်လက်. |
-| MM | CHN-5 | prefix | alphanumeric | Paletwa | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပလက်ဝ. |
-| MM | CHN-6 | prefix | alphanumeric | Matupi | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မတူပီ. |
-| MM | CHN-7 | prefix | alphanumeric | Mindat | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းတပ်. |
-| MM | CHN-8 | prefix | alphanumeric | Thantlang | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထန်တလန်. |
-| MM | CHN-9 | prefix | alphanumeric | Hakha | Chin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟားခါး. |
-| MM | SGG-1 | prefix | alphanumeric | Kale | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကလေး. |
-| MM | SGG-2 | prefix | alphanumeric | Kalewa | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကလေးဝ. |
-| MM | SGG-3 | prefix | alphanumeric | Mingin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းကင်း. |
-| MM | SGG-4 | prefix | alphanumeric | Katha | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကသာ. |
-| MM | SGG-5 | prefix | alphanumeric | Kawlin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကောလင်း. |
-| MM | SGG-6 | prefix | alphanumeric | Tigyaing | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထီးချိုင့်. |
-| MM | SGG-7 | prefix | alphanumeric | Pinlebu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပင်လည်ဘူး. |
-| MM | SGG-8 | prefix | alphanumeric | Banmauk | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗန်းမောက်. |
-| MM | SGG-9 | prefix | alphanumeric | Wuntho | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝန်းသို. |
-| MM | SGG-10 | prefix | alphanumeric | Indaw | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်းတော်. |
-| MM | SGG-11 | prefix | alphanumeric | Kanbalu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကန့်ဘလူ. |
-| MM | SGG-12 | prefix | alphanumeric | Kyunhla | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျွန်းလှ. |
-| MM | SGG-13 | prefix | alphanumeric | Taze | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တန့်ဆည်. |
-| MM | SGG-14 | prefix | alphanumeric | Ye-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေဦး. |
-| MM | SGG-15 | prefix | alphanumeric | Hkamti | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခန္တီး. |
-| MM | SGG-16 | prefix | alphanumeric | Nanyun | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နန်းယွန်း. |
-| MM | SGG-17 | prefix | alphanumeric | Lahe | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လဟယ်. |
-| MM | SGG-18 | prefix | alphanumeric | Leshi | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လေရှီး. |
-| MM | SGG-19 | prefix | alphanumeric | Homalin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟုမ္မလင်း. |
-| MM | SGG-20 | prefix | alphanumeric | Sagaing | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စစ်ကိုင်း. |
-| MM | SGG-21 | prefix | alphanumeric | Myinmu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြင်းမူ. |
-| MM | SGG-22 | prefix | alphanumeric | Myaung | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြောင်. |
-| MM | SGG-23 | prefix | alphanumeric | Tamu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တမူး. |
-| MM | SGG-24 | prefix | alphanumeric | Paungbyin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖောင်းပြင်. |
-| MM | SGG-25 | prefix | alphanumeric | Mawlaik | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မော်လိုက်. |
-| MM | SGG-26 | prefix | alphanumeric | Chaung-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချောင်းဦး. |
-| MM | SGG-27 | prefix | alphanumeric | Budalin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘုတလင်. |
-| MM | SGG-28 | prefix | alphanumeric | Monywa | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မုံရွာ. |
-| MM | SGG-29 | prefix | alphanumeric | Ayadaw | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အရာတော်. |
-| MM | SGG-30 | prefix | alphanumeric | Kani | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကနီ. |
-| MM | SGG-31 | prefix | alphanumeric | Salingyi | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆားလင်းကြီး. |
-| MM | SGG-32 | prefix | alphanumeric | Pale | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုလဲ. |
-| MM | SGG-33 | prefix | alphanumeric | Yinmabin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ယင်းမာပင်. |
-| MM | SGG-34 | prefix | alphanumeric | Khin-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခင်ဦး. |
-| MM | SGG-35 | prefix | alphanumeric | Tabayin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒီပဲယင်း. |
-| MM | SGG-36 | prefix | alphanumeric | Shwebo | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေဘို. |
-| MM | SGG-37 | prefix | alphanumeric | Wetlet | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝက်လက်. |
-| MM | TNI-1 | prefix | alphanumeric | Kawthaung | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကော့သောင်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-2 | prefix | alphanumeric | Bokpyin | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘုတ်ပြင်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-3 | prefix | alphanumeric | Dawei | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထားဝယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-4 | prefix | alphanumeric | Yebyu | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေဖြူ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-5 | prefix | alphanumeric | Launglon | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လောင်းလုံး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-6 | prefix | alphanumeric | Thayetchaung | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သရက်ချောင်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-7 | prefix | alphanumeric | Kyunsu | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျွန်းစု. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-8 | prefix | alphanumeric | Tanintharyi | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တနင်္သာရီ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-9 | prefix | alphanumeric | Palaw | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုလော. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | TNI-10 | prefix | alphanumeric | Myeik | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြိတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | BGO-1 | prefix | alphanumeric | Kyaukkyi | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်ကြီး. |
-| MM | BGO-2 | prefix | alphanumeric | Taungoo | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်ငူ. |
-| MM | BGO-3 | prefix | alphanumeric | Htantabin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထန်းတပင်. |
-| MM | BGO-4 | prefix | alphanumeric | Pyu | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖြူး. |
-| MM | BGO-5 | prefix | alphanumeric | Yedashe | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေတာရှည်. |
-| MM | BGO-6 | prefix | alphanumeric | Oktwin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အုတ်တွင်း. |
-| MM | BGO-7 | prefix | alphanumeric | Kawa | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကဝ. |
-| MM | BGO-8 | prefix | alphanumeric | Kyauktaga | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်တံခါး. |
-| MM | BGO-9 | prefix | alphanumeric | Nyaunglebin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ညောင်လေးပင်. |
-| MM | BGO-10 | prefix | alphanumeric | Daik-U | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒိုက်ဦး. |
-| MM | BGO-11 | prefix | alphanumeric | Bago | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပဲခူး. |
-| MM | BGO-12 | prefix | alphanumeric | Shwegyin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေကျင်. |
-| MM | BGO-13 | prefix | alphanumeric | Waw | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝေါ. |
-| MM | BGO-14 | prefix | alphanumeric | Thanatpin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သနပ်ပင်. |
-| MM | BGO-15 | prefix | alphanumeric | Paukkhaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပေါက်ခေါင်း. |
-| MM | BGO-16 | prefix | alphanumeric | Paungde | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပေါင်းတည်. |
-| MM | BGO-17 | prefix | alphanumeric | Padaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်းတောင်း. |
-| MM | BGO-18 | prefix | alphanumeric | Pyay | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပြည်. |
-| MM | BGO-19 | prefix | alphanumeric | Shwedaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေတောင်. |
-| MM | BGO-20 | prefix | alphanumeric | Thegon | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သဲကုန်း. |
-| MM | BGO-21 | prefix | alphanumeric | Gyobingauk | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြို့ပင်ကောက်. |
-| MM | BGO-22 | prefix | alphanumeric | Zigon | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဇီးကုန်း. |
-| MM | BGO-23 | prefix | alphanumeric | Nattalin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နတ်တလင်း. |
-| MM | BGO-24 | prefix | alphanumeric | Monyo | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးညို. |
-| MM | BGO-25 | prefix | alphanumeric | Minhla | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းလှ. |
-| MM | BGO-26 | prefix | alphanumeric | Letpadan | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လက်ပံတန်း. |
-| MM | BGO-27 | prefix | alphanumeric | Thayarwady | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သာယာဝတီ. |
-| MM | BGO-28 | prefix | alphanumeric | Okpho | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အုတ်ဖို. |
-| MM | MGY-1 | prefix | alphanumeric | Gangaw | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဂန့်ဂေါ. |
-| MM | MGY-2 | prefix | alphanumeric | Saw | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆော. |
-| MM | MGY-3 | prefix | alphanumeric | Tilin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထီးလင်း. |
-| MM | MGY-4 | prefix | alphanumeric | Seikphyu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆိပ်ဖြူ. |
-| MM | MGY-5 | prefix | alphanumeric | Pakokku | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပခုက္ကူ. |
-| MM | MGY-6 | prefix | alphanumeric | Pauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပေါက်. |
-| MM | MGY-7 | prefix | alphanumeric | Myaing | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြိုင်. |
-| MM | MGY-8 | prefix | alphanumeric | Yesagyo | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေစကြို. |
-| MM | MGY-9 | prefix | alphanumeric | Chauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချောက်. |
-| MM | MGY-10 | prefix | alphanumeric | Taungdwingyi | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်တွင်းကြီး. |
-| MM | MGY-11 | prefix | alphanumeric | Natmauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နတ်မောက်. |
-| MM | MGY-12 | prefix | alphanumeric | Magway | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မကွေး. |
-| MM | MGY-13 | prefix | alphanumeric | Myothit | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြို့သစ်. |
-| MM | MGY-14 | prefix | alphanumeric | Yenangyaung | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေနံချောင်း. |
-| MM | MGY-15 | prefix | alphanumeric | Ngape | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ငဖဲ. |
-| MM | MGY-16 | prefix | alphanumeric | Salin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စလင်း. Les deux listes indiquent le numéro d'ordre 16, mais impriment le code sous la forme MGY-15 ; l'entrée suivante est MGY-17. La forme retenue est MGY-16. |
-| MM | MGY-17 | prefix | alphanumeric | Sidoktaya | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စေတုတ္ထရာ. |
-| MM | MGY-18 | prefix | alphanumeric | Pwintbyu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပွင့်ဖြူ. |
-| MM | MGY-19 | prefix | alphanumeric | Minbu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းဘူး. |
-| MM | MGY-20 | prefix | alphanumeric | Kamma | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကံမ. |
-| MM | MGY-21 | prefix | alphanumeric | Sinbaungwe | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆင်ပေါင်ဝဲ. |
-| MM | MGY-22 | prefix | alphanumeric | Mindon | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းတုန်း. |
-| MM | MGY-23 | prefix | alphanumeric | Minhla | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းလှ. |
-| MM | MGY-24 | prefix | alphanumeric | Thayet | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သရက်. |
-| MM | MGY-25 | prefix | alphanumeric | Aunglan | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အောင်လံ. |
-| MM | MDY-1 | prefix | alphanumeric | Kyaukse | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်ဆည်. |
-| MM | MDY-2 | prefix | alphanumeric | Sintgaing | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စဉ့်ကိုင်. |
-| MM | MDY-3 | prefix | alphanumeric | Tada-U | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တံတားဦး. |
-| MM | MDY-4 | prefix | alphanumeric | Myittha | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြစ်သား. |
-| MM | MDY-5 | prefix | alphanumeric | Kyaukpadaung | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်ပန်းတောင်း. |
-| MM | MDY-6 | prefix | alphanumeric | Nyaung-U | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ညောင်ဦး. |
-| MM | MDY-7 | prefix | alphanumeric | Singu | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စဉ့်ကူး. |
-| MM | MDY-8 | prefix | alphanumeric | Pyinoolwin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပြင်ဦးလွင်. |
-| MM | MDY-9 | prefix | alphanumeric | Mogok | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးကုတ်. |
-| MM | MDY-10 | prefix | alphanumeric | Madaya | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မတ္တရာ. |
-| MM | MDY-11 | prefix | alphanumeric | Thabeikkyin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သပိတ်ကျင်း. |
-| MM | MDY-12 | prefix | alphanumeric | Chanmyathazi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချမ်းမြသာစည်. |
-| MM | MDY-13 | prefix | alphanumeric | Chanayethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချမ်းအေးသာဇံ. Forme dans la liste : ချမ်းအေးသာဇံ ; nom administratif également ချမ်းအေးသာစံ. |
-| MM | MDY-14 | prefix | alphanumeric | Pyigyidagun | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပြည်ကြီးတံခွန်. |
-| MM | MDY-15 | prefix | alphanumeric | Mahaaungmyay | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မဟာအောင်မြေ. |
-| MM | MDY-16 | prefix | alphanumeric | Aungmyethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အောင်မြေသာဇံ. Forme dans la liste : အောင်မြေသာဇံ ; nom administratif également အောင်မြေသာစံ. |
-| MM | MDY-17 | prefix | alphanumeric | Patheingyi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုသိမ်ကြီး. |
-| MM | MDY-18 | prefix | alphanumeric | Amarapura | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အမရပူရ. |
-| MM | MDY-19 | prefix | alphanumeric | Mahlaing | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မလှိုင်. |
-| MM | MDY-20 | prefix | alphanumeric | Meiktila | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိတ္ထီလာ. |
-| MM | MDY-21 | prefix | alphanumeric | Wundwin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝမ်းတွင်း. |
-| MM | MDY-22 | prefix | alphanumeric | Thazi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သာစည်. |
-| MM | MDY-23 | prefix | alphanumeric | Ngazun | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ငါန်းဇွန်. |
-| MM | MDY-24 | prefix | alphanumeric | Taungtha | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်သာ. |
-| MM | MDY-25 | prefix | alphanumeric | Natogyi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နွားထိုးကြီး. |
-| MM | MDY-26 | prefix | alphanumeric | Myingyan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြင်းခြံ. |
-| MM | MDY-27 | prefix | alphanumeric | Pyawbwe | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပျော်ဘွယ်. |
-| MM | MDY-28 | prefix | alphanumeric | Yamethin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရမည်းသင်း. |
-| MM | MON-1 | prefix | alphanumeric | Kyaikmaraw | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျိုက်မရော. |
-| MM | MON-2 | prefix | alphanumeric | Chaungzon | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချောင်းဆုံ. |
-| MM | MON-3 | prefix | alphanumeric | Mudon | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မုဒုံ. |
-| MM | MON-4 | prefix | alphanumeric | Mawlamyine | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မော်လမြိုင်. |
-| MM | MON-5 | prefix | alphanumeric | Ye | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေး. |
-| MM | MON-6 | prefix | alphanumeric | Thanbyuzayat | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သံဖြူဇရပ်. |
-| MM | MON-7 | prefix | alphanumeric | Kyaikto | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျိုက်ထို. |
-| MM | MON-8 | prefix | alphanumeric | Paung | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပေါင်. |
-| MM | MON-9 | prefix | alphanumeric | Bilin | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘီးလင်း. |
-| MM | MON-10 | prefix | alphanumeric | Thaton | Mon State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သထုံ. |
-| MM | RKE-1 | prefix | alphanumeric | Kyaukpyu | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်ဖြူ. |
-| MM | RKE-2 | prefix | alphanumeric | Manaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မာန်အောင်. |
-| MM | RKE-3 | prefix | alphanumeric | Ramree | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရမ်းဗြဲ. |
-| MM | RKE-4 | prefix | alphanumeric | Ann | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အမ်း. |
-| MM | RKE-5 | prefix | alphanumeric | Sittwe | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စစ်တွေ. |
-| MM | RKE-6 | prefix | alphanumeric | Pauktaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပေါက်တော. |
-| MM | RKE-7 | prefix | alphanumeric | Ponnagyun | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုဏ္ဏားကျွန်း. |
-| MM | RKE-8 | prefix | alphanumeric | Rathedaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရသေ့တောင်. |
-| MM | RKE-9 | prefix | alphanumeric | Buthidaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘူးသီးတောင်. |
-| MM | RKE-10 | prefix | alphanumeric | Maungdaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မောင်တော. |
-| MM | RKE-11 | prefix | alphanumeric | Kyauktaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်တော်. |
-| MM | RKE-12 | prefix | alphanumeric | Minbya | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းပြား. |
-| MM | RKE-13 | prefix | alphanumeric | Myebon | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြေပုံ. |
-| MM | RKE-14 | prefix | alphanumeric | Mrauk-U | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြောက်ဦး. |
-| MM | RKE-15 | prefix | alphanumeric | Gwa | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဂွ. |
-| MM | RKE-16 | prefix | alphanumeric | Toungup | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်ကုတ်. |
-| MM | RKE-17 | prefix | alphanumeric | Thandwe | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သံတွဲ. |
-| MM | YGN-1 | prefix | alphanumeric | Taikkyi | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တိုက်ကြီး. |
-| MM | YGN-2 | prefix | alphanumeric | Htantabin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ထန်းတပင်. |
-| MM | YGN-3 | prefix | alphanumeric | Mingaladon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်္ဂလာဒုံ. |
-| MM | YGN-4 | prefix | alphanumeric | Hmawbi | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မှော်ဘီ. |
-| MM | YGN-5 | prefix | alphanumeric | Shwepyithar | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေပြည်သာ. |
-| MM | YGN-6 | prefix | alphanumeric | Hlaingthaya | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှိုင်သာယာ. Wikipédia mentionne la division du 27.1.2020 ; City Population répertorie East Hlaingtharya et West Hlaingtharya. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon donnent toujours le nom non divisé. Aucun code de plaque distinct pour East et West n'est attesté. |
-| MM | YGN-7 | prefix | alphanumeric | Hlegu | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှည်းကူး. |
-| MM | YGN-8 | prefix | alphanumeric | Insein | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်းစိန်. |
-| MM | YGN-9 | prefix | alphanumeric | Tamwe | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တာမွေ. |
-| MM | YGN-10 | prefix | alphanumeric | South Okkalapa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်ဥက္ကလာပ. |
-| MM | YGN-11 | prefix | alphanumeric | Dagon Seikkan Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(ဆိပ်ကမ်း). |
-| MM | YGN-12 | prefix | alphanumeric | South Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(တောင်ပိုင်း). |
-| MM | YGN-13 | prefix | alphanumeric | North Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(မြောက်ပိုင်း). |
-| MM | YGN-14 | prefix | alphanumeric | East Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(အရှေ့ပိုင်း). |
-| MM | YGN-15 | prefix | alphanumeric | Dawbon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒေါပုံ. |
-| MM | YGN-16 | prefix | alphanumeric | Pazundaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုဇွန်တောင်. |
-| MM | YGN-17 | prefix | alphanumeric | Botahtaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗိုလ်တထောင်. |
-| MM | YGN-18 | prefix | alphanumeric | Mingala Taungnyunt | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်္ဂလာတောင်ညွှန့်. Forme dans la liste : မင်္ဂလာတောင်ညွှန့်. |
-| MM | YGN-19 | prefix | alphanumeric | North Okkalapa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြောက်ဥက္ကလာပ. |
-| MM | YGN-20 | prefix | alphanumeric | Yankin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရန်ကင်း. |
-| MM | YGN-21 | prefix | alphanumeric | Thaketa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သာကေတ. |
-| MM | YGN-22 | prefix | alphanumeric | Thingangyun | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သင်္ဃန်းကျွန်း. |
-| MM | YGN-23 | prefix | alphanumeric | Cocokyun | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကိုကိုးကျွန်း. |
-| MM | YGN-24 | prefix | alphanumeric | Kawhmu | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကော့မှူး. |
-| MM | YGN-25 | prefix | alphanumeric | Kyauktan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်တန်း. |
-| MM | YGN-26 | prefix | alphanumeric | Kungyangon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွမ်းခြံကုန်း. |
-| MM | YGN-27 | prefix | alphanumeric | Kayan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခရမ်း. |
-| MM | YGN-28 | prefix | alphanumeric | Seikgyi Kanaungto | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆိပ်ကြီး/ ခနောင်တို. |
-| MM | YGN-29 | prefix | alphanumeric | Twantay | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တွံတေး. |
-| MM | YGN-30 | prefix | alphanumeric | Dala | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒလ. |
-| MM | YGN-31 | prefix | alphanumeric | Thanlyin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သန်လျင်. |
-| MM | YGN-32 | prefix | alphanumeric | Thongwa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သုံးခွ. |
-| MM | YGN-33 | prefix | alphanumeric | Kamayut | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကမာရွတ်. |
-| MM | YGN-34 | prefix | alphanumeric | Kyauktada | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်တံတား. |
-| MM | YGN-35 | prefix | alphanumeric | Kyimyindaing | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြည့်မြင်တိုင်. |
-| MM | YGN-36 | prefix | alphanumeric | Sanchaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စမ်းချောင်း. |
-| MM | YGN-37 | prefix | alphanumeric | Seikkan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆိပ်ကမ်း. Wikipédia mentionne sa dissolution en février 2020 et son partage entre Botataung et Lanmadaw. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon répertorient toujours ဆိပ်ကမ်း. Aucune attestation spécifique n'indique si YGN-37 est encore attribué. |
-| MM | YGN-38 | prefix | alphanumeric | Dagon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံ. |
-| MM | YGN-39 | prefix | alphanumeric | Pabedan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်းဘဲတန်း. |
-| MM | YGN-40 | prefix | alphanumeric | Bahan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗဟန်း. |
-| MM | YGN-41 | prefix | alphanumeric | Mayangon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မရမ်းကုန်း. |
-| MM | YGN-42 | prefix | alphanumeric | Latha | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လသာ. |
-| MM | YGN-43 | prefix | alphanumeric | Lanmadaw | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လမ်းမတော်. |
-| MM | YGN-44 | prefix | alphanumeric | Hlaing | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှိုင်. |
-| MM | YGN-45 | prefix | alphanumeric | Ahlon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အလုံ. |
-| MM | SHN-1 | prefix | alphanumeric | Kyaukme | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်မဲ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-2 | prefix | alphanumeric | Namtu | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ္မတူ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-3 | prefix | alphanumeric | Namhsan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ့်ဆန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-4 | prefix | alphanumeric | SHN-4 | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခင်ချို. City Population répertorie dans le district de Kyaukme le township de Nawnghkio sous le nom နောင်ချို. Aucune source n'assimile ခင်ချို à Nawnghkio. C'est pourquoi region_name reprend le code. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-5 | prefix | alphanumeric | Mantong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မန်တုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-6 | prefix | alphanumeric | Hsipaw | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သီပေါ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-7 | prefix | alphanumeric | Kengtung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-8 | prefix | alphanumeric | Mongkhet | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းခတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-9 | prefix | alphanumeric | Mongyang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းယန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-10 | prefix | alphanumeric | Mongla | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းလား. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-11 | prefix | alphanumeric | Mongping | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းပျဉ်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-12 | prefix | alphanumeric | Tachileik | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တာချီလိတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-13 | prefix | alphanumeric | Monghpyak | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းဖြတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-14 | prefix | alphanumeric | Mongyawng | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းယောင်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-15 | prefix | alphanumeric | Kalaw | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကလော. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-16 | prefix | alphanumeric | Hsihseng | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆီဆိုင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-17 | prefix | alphanumeric | Nyaungshwe | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ညောင်ရွှေ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-18 | prefix | alphanumeric | Taunggyi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တောင်ကြီး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-19 | prefix | alphanumeric | Pindaya | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပင်းတယ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-20 | prefix | alphanumeric | Pinlaung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပင်လောင်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-21 | prefix | alphanumeric | Pekon | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖယ်ခုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-22 | prefix | alphanumeric | Ywangan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွာငံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-23 | prefix | alphanumeric | Lawksawk | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရပ်စောက်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-24 | prefix | alphanumeric | Hopong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟိုပုံး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-25 | prefix | alphanumeric | Kutkai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွတ်ခိုင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-26 | prefix | alphanumeric | Namhkan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ့်ခမ်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-27 | prefix | alphanumeric | Muse | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မူဆယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-28 | prefix | alphanumeric | Mabein | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မဘိမ်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-29 | prefix | alphanumeric | Mongmit | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးမိတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-30 | prefix | alphanumeric | Namphan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နားဖန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-31 | prefix | alphanumeric | Pangsang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်ဆန်း(ပန်ခမ်း). Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-32 | prefix | alphanumeric | Matman | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မက်မန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-33 | prefix | alphanumeric | Monghsat | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းဆတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-34 | prefix | alphanumeric | Mongton | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-35 | prefix | alphanumeric | Kunlong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွမ်လုံ. Forme dans la liste : ကွမ်လုံ ; nom administratif : ကွမ်းလုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-36 | prefix | alphanumeric | Tangyan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တန့်ယန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-37 | prefix | alphanumeric | Mongyai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းရယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-38 | prefix | alphanumeric | Lashio | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လားရှိုး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-39 | prefix | alphanumeric | Hsenwi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သိန္နီ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-40 | prefix | alphanumeric | Mongnai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးနဲ့. Forme dans la liste : မိုးနဲ့ ; nom administratif : မိုးနဲ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-41 | prefix | alphanumeric | Mongpan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းပန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-42 | prefix | alphanumeric | Mawkmai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မောက်မယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-43 | prefix | alphanumeric | Langkho | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လင်းခေး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-44 | prefix | alphanumeric | Konkyan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကုန်းကြမ်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-45 | prefix | alphanumeric | Laukkaing | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လောက်ကိုင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-46 | prefix | alphanumeric | Kyethi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျေးသီး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-47 | prefix | alphanumeric | Kunhing | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွန်ဟိန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-48 | prefix | alphanumeric | Nansang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ့်စန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-49 | prefix | alphanumeric | Mongkung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းကိုင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-50 | prefix | alphanumeric | Monghsu | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းရှူး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-51 | prefix | alphanumeric | Laihka | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လဲချား. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-52 | prefix | alphanumeric | Loilem | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လွိုင်လင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-53 | prefix | alphanumeric | Pangwaun | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်ဝိုင်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-54 | prefix | alphanumeric | Mongmao | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းမော. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | SHN-55 | prefix | alphanumeric | Hopang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟိုပန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| MM | AYY-1 | prefix | alphanumeric | Kangyidaunt | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကန်ကြီးထောင့်. |
-| MM | AYY-2 | prefix | alphanumeric | Kyaunggon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောင်းကုန်း. |
-| MM | AYY-3 | prefix | alphanumeric | Kyonpyaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျုံပျော်. |
-| MM | AYY-4 | prefix | alphanumeric | Ngapudaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ငပုတော. |
-| MM | AYY-5 | prefix | alphanumeric | Pathein | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုသိမ်. |
-| MM | AYY-6 | prefix | alphanumeric | Yegyi | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေကြည်. |
-| MM | AYY-7 | prefix | alphanumeric | Thabaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သာပေါင်း. |
-| MM | AYY-8 | prefix | alphanumeric | Kyaiklat | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျိုက်လတ်. |
-| MM | AYY-9 | prefix | alphanumeric | Dedaye | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒေးဒရဲ. |
-| MM | AYY-10 | prefix | alphanumeric | Pyapon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖျာပုံ. |
-| MM | AYY-11 | prefix | alphanumeric | Bogale | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘိုကလေး. |
-| MM | AYY-12 | prefix | alphanumeric | Nyaungdon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ညောင်တုန်း. |
-| MM | AYY-13 | prefix | alphanumeric | Danubyu | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဓနုဖြူ. |
-| MM | AYY-14 | prefix | alphanumeric | Pantanaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်းတနော်. |
-| MM | AYY-15 | prefix | alphanumeric | Maubin | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မအူပင်. |
-| MM | AYY-16 | prefix | alphanumeric | Myaungmya | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြောင်းမြ. |
-| MM | AYY-17 | prefix | alphanumeric | Wakema | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝါးခယ်မ. |
-| MM | AYY-18 | prefix | alphanumeric | Einme | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အိမ်မဲ. |
-| MM | AYY-19 | prefix | alphanumeric | Mawlamyinegyun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မော်လမြိုင်ကျွန်း. |
-| MM | AYY-20 | prefix | alphanumeric | Labutta | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လပ္ပတ္တာ. Forme dans la liste : လပ္ပတ္တာ ; la seconde liste écrit လပ်ပတ်တာ ; nom administratif : လပွတ္တာ. |
-| MM | AYY-21 | prefix | alphanumeric | Kyangin | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြံခင်း. |
-| MM | AYY-22 | prefix | alphanumeric | Zalun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဇလွန်. |
-| MM | AYY-23 | prefix | alphanumeric | Myanaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြန်အောင်. Les deux listes indiquent le numéro d'ordre 23, mais impriment le code sous la forme AYY32 ; les codes voisins sont AYY-22 et AYY-24. La forme retenue est AYY-23. |
-| MM | AYY-24 | prefix | alphanumeric | Lemyethna | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လေးမျက်နှာ. |
-| MM | AYY-25 | prefix | alphanumeric | Hinthada | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟင်္သာတ. |
-| MM | AYY-26 | prefix | alphanumeric | Ingapu | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်္ဂပူ. |
-| MM | NPW-1 | prefix | alphanumeric | Zabuthiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဇမ္ဗူသီရိ. |
-| MM | NPW-2 | prefix | alphanumeric | Detkhinathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒက္ခိဏသီရိ. |
-| MM | NPW-3 | prefix | alphanumeric | Pyinmana | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပျဉ်းမနား. |
-| MM | NPW-4 | prefix | alphanumeric | Lewe | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လယ်ဝေး. |
-| MM | NPW-5 | prefix | alphanumeric | Zeyarthiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဇေယျာသီရိ. |
-| MM | NPW-6 | prefix | alphanumeric | Tatkon | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တပ်ကုန်း. |
-| MM | NPW-7 | prefix | alphanumeric | Pobbathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုဗ္ဗသီရိ. |
-| MM | NPW-8 | prefix | alphanumeric | Ottarathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဥတ္တရသီရိ. |
-| MN | УБ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| MN | УН | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| MN | УА | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| MN | УЕ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| MN | УК | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| MM | AYY | prefix | letters | Ayeyarwady | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | BGO | prefix | letters | Bago | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | CHN | prefix | letters | Chin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | KYH | prefix | letters | Kayah | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | KCN | prefix | letters | Kachin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | KYN | prefix | letters | Kayin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | MGY | prefix | letters | Magway | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | MDY | prefix | letters | Mandalay | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | MON | prefix | letters | Mon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | NPW | prefix | letters | Naypyidaw | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | RKE | prefix | letters | Rakhine | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | SGG | prefix | letters | Sagaing | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | SHN | prefix | letters | Shan | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | TNI | prefix | letters | Tanintharyi | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | YGN | prefix | letters | Yangon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1er juillet 2021. |
+| MM | KCN-1 | prefix | alphanumeric | Kawnglanghpu | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ခေါင်လန်ဖူး. |
+| MM | KCN-2 | prefix | alphanumeric | Sumprabum | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆွမ်ပရာဘွမ်. |
+| MM | KCN-3 | prefix | alphanumeric | Nogmung | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နောင်မွန်း. |
+| MM | KCN-4 | prefix | alphanumeric | Putao | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပူတာအို. |
+| MM | KCN-5 | prefix | alphanumeric | Machanbaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မချမ်းဘော. |
+| MM | KCN-6 | prefix | alphanumeric | Bhamo | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဗန်းမော်. |
+| MM | KCN-7 | prefix | alphanumeric | Mansi | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မံစီ. |
+| MM | KCN-8 | prefix | alphanumeric | Momauk | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးမောက်. |
+| MM | KCN-9 | prefix | alphanumeric | Shwegu | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွှေကူ. |
+| MM | KCN-10 | prefix | alphanumeric | Hpakant | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖားကန့်. |
+| MM | KCN-11 | prefix | alphanumeric | Mogaung | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးကောင်း. |
+| MM | KCN-12 | prefix | alphanumeric | Mohnyin | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးညှင်း. |
+| MM | KCN-13 | prefix | alphanumeric | Chipwi | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချီဖွေ. |
+| MM | KCN-14 | prefix | alphanumeric | Hsawlaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆော့လော်. |
+| MM | KCN-15 | prefix | alphanumeric | Tanai | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တနိုင်း. |
+| MM | KCN-16 | prefix | alphanumeric | Myitkyina | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြစ်ကြီးနား. |
+| MM | KCN-17 | prefix | alphanumeric | Waingmaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝိုင်းမော်. |
+| MM | KCN-18 | prefix | alphanumeric | Injangyang | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အင်ဂျန်းယန်. |
+| MM | KYH-1 | prefix | alphanumeric | Hpasawng | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖားဆောင်း. |
+| MM | KYH-2 | prefix | alphanumeric | Bawlakhe | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘောလခဲ့. Forme dans la liste : ဘောလခဲ့ ; nom administratif : ဘောလခဲ. |
+| MM | KYH-3 | prefix | alphanumeric | Mese | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မယ်စဲ. |
+| MM | KYH-4 | prefix | alphanumeric | Demoso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒီးမော့ဆို. |
+| MM | KYH-5 | prefix | alphanumeric | Hpruso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖရူဆို. |
+| MM | KYH-6 | prefix | alphanumeric | Shadaw | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရှားတော. |
+| MM | KYH-7 | prefix | alphanumeric | Loikaw | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လွိုင်ကော်. |
+| MM | KYN-1 | prefix | alphanumeric | Kawkareik | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကော့ကရိတ်. |
+| MM | KYN-2 | prefix | alphanumeric | Kyainseikgyi | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကြာအင်းဆိပ်ကြီး. |
+| MM | KYN-3 | prefix | alphanumeric | Hpapun | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖာပွန်. |
+| MM | KYN-4 | prefix | alphanumeric | Hpa-An | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘားအံ. |
+| MM | KYN-5 | prefix | alphanumeric | Hlaingbwe | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လှိုင်းဘွဲ့. |
+| MM | KYN-6 | prefix | alphanumeric | Thandaunggyi | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သံတောင်ကြီး. |
+| MM | KYN-7 | prefix | alphanumeric | Myawaddy | Kayin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြဝတီ. |
+| MM | CHN-1 | prefix | alphanumeric | Tedim | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တီးတိန်. |
+| MM | CHN-2 | prefix | alphanumeric | Tonzang | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တွန်းဇန်. |
+| MM | CHN-3 | prefix | alphanumeric | Falam | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖလမ်း. |
+| MM | CHN-4 | prefix | alphanumeric | Kanpetlet | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကန်ပက်လက်. |
+| MM | CHN-5 | prefix | alphanumeric | Paletwa | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပလက်ဝ. |
+| MM | CHN-6 | prefix | alphanumeric | Matupi | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မတူပီ. |
+| MM | CHN-7 | prefix | alphanumeric | Mindat | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းတပ်. |
+| MM | CHN-8 | prefix | alphanumeric | Thantlang | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထန်တလန်. |
+| MM | CHN-9 | prefix | alphanumeric | Hakha | Chin State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဟားခါး. |
+| MM | SGG-1 | prefix | alphanumeric | Kale | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကလေး. |
+| MM | SGG-2 | prefix | alphanumeric | Kalewa | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကလေးဝ. |
+| MM | SGG-3 | prefix | alphanumeric | Mingin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းကင်း. |
+| MM | SGG-4 | prefix | alphanumeric | Katha | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကသာ. |
+| MM | SGG-5 | prefix | alphanumeric | Kawlin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကောလင်း. |
+| MM | SGG-6 | prefix | alphanumeric | Tigyaing | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထီးချိုင့်. |
+| MM | SGG-7 | prefix | alphanumeric | Pinlebu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပင်လည်ဘူး. |
+| MM | SGG-8 | prefix | alphanumeric | Banmauk | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဗန်းမောက်. |
+| MM | SGG-9 | prefix | alphanumeric | Wuntho | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝန်းသို. |
+| MM | SGG-10 | prefix | alphanumeric | Indaw | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အင်းတော်. |
+| MM | SGG-11 | prefix | alphanumeric | Kanbalu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကန့်ဘလူ. |
+| MM | SGG-12 | prefix | alphanumeric | Kyunhla | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျွန်းလှ. |
+| MM | SGG-13 | prefix | alphanumeric | Taze | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တန့်ဆည်. |
+| MM | SGG-14 | prefix | alphanumeric | Ye-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေဦး. |
+| MM | SGG-15 | prefix | alphanumeric | Hkamti | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ခန္တီး. |
+| MM | SGG-16 | prefix | alphanumeric | Nanyun | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နန်းယွန်း. |
+| MM | SGG-17 | prefix | alphanumeric | Lahe | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လဟယ်. |
+| MM | SGG-18 | prefix | alphanumeric | Leshi | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လေရှီး. |
+| MM | SGG-19 | prefix | alphanumeric | Homalin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဟုမ္မလင်း. |
+| MM | SGG-20 | prefix | alphanumeric | Sagaing | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စစ်ကိုင်း. |
+| MM | SGG-21 | prefix | alphanumeric | Myinmu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြင်းမူ. |
+| MM | SGG-22 | prefix | alphanumeric | Myaung | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြောင်. |
+| MM | SGG-23 | prefix | alphanumeric | Tamu | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တမူး. |
+| MM | SGG-24 | prefix | alphanumeric | Paungbyin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖောင်းပြင်. |
+| MM | SGG-25 | prefix | alphanumeric | Mawlaik | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မော်လိုက်. |
+| MM | SGG-26 | prefix | alphanumeric | Chaung-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချောင်းဦး. |
+| MM | SGG-27 | prefix | alphanumeric | Budalin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘုတလင်. |
+| MM | SGG-28 | prefix | alphanumeric | Monywa | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မုံရွာ. |
+| MM | SGG-29 | prefix | alphanumeric | Ayadaw | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အရာတော်. |
+| MM | SGG-30 | prefix | alphanumeric | Kani | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကနီ. |
+| MM | SGG-31 | prefix | alphanumeric | Salingyi | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆားလင်းကြီး. |
+| MM | SGG-32 | prefix | alphanumeric | Pale | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုလဲ. |
+| MM | SGG-33 | prefix | alphanumeric | Yinmabin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ယင်းမာပင်. |
+| MM | SGG-34 | prefix | alphanumeric | Khin-U | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ခင်ဦး. |
+| MM | SGG-35 | prefix | alphanumeric | Tabayin | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒီပဲယင်း. |
+| MM | SGG-36 | prefix | alphanumeric | Shwebo | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွှေဘို. |
+| MM | SGG-37 | prefix | alphanumeric | Wetlet | Sagaing Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝက်လက်. |
+| MM | TNI-1 | prefix | alphanumeric | Kawthaung | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကော့သောင်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-2 | prefix | alphanumeric | Bokpyin | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘုတ်ပြင်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-3 | prefix | alphanumeric | Dawei | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထားဝယ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-4 | prefix | alphanumeric | Yebyu | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေဖြူ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-5 | prefix | alphanumeric | Launglon | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လောင်းလုံး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-6 | prefix | alphanumeric | Thayetchaung | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သရက်ချောင်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-7 | prefix | alphanumeric | Kyunsu | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျွန်းစု. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-8 | prefix | alphanumeric | Tanintharyi | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တနင်္သာရီ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-9 | prefix | alphanumeric | Palaw | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုလော. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | TNI-10 | prefix | alphanumeric | Myeik | Tanintharyi Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြိတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | BGO-1 | prefix | alphanumeric | Kyaukkyi | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်ကြီး. |
+| MM | BGO-2 | prefix | alphanumeric | Taungoo | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်ငူ. |
+| MM | BGO-3 | prefix | alphanumeric | Htantabin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထန်းတပင်. |
+| MM | BGO-4 | prefix | alphanumeric | Pyu | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖြူး. |
+| MM | BGO-5 | prefix | alphanumeric | Yedashe | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေတာရှည်. |
+| MM | BGO-6 | prefix | alphanumeric | Oktwin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အုတ်တွင်း. |
+| MM | BGO-7 | prefix | alphanumeric | Kawa | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကဝ. |
+| MM | BGO-8 | prefix | alphanumeric | Kyauktaga | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်တံခါး. |
+| MM | BGO-9 | prefix | alphanumeric | Nyaunglebin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ညောင်လေးပင်. |
+| MM | BGO-10 | prefix | alphanumeric | Daik-U | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒိုက်ဦး. |
+| MM | BGO-11 | prefix | alphanumeric | Bago | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပဲခူး. |
+| MM | BGO-12 | prefix | alphanumeric | Shwegyin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွှေကျင်. |
+| MM | BGO-13 | prefix | alphanumeric | Waw | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝေါ. |
+| MM | BGO-14 | prefix | alphanumeric | Thanatpin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သနပ်ပင်. |
+| MM | BGO-15 | prefix | alphanumeric | Paukkhaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပေါက်ခေါင်း. |
+| MM | BGO-16 | prefix | alphanumeric | Paungde | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပေါင်းတည်. |
+| MM | BGO-17 | prefix | alphanumeric | Padaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပန်းတောင်း. |
+| MM | BGO-18 | prefix | alphanumeric | Pyay | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပြည်. |
+| MM | BGO-19 | prefix | alphanumeric | Shwedaung | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွှေတောင်. |
+| MM | BGO-20 | prefix | alphanumeric | Thegon | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သဲကုန်း. |
+| MM | BGO-21 | prefix | alphanumeric | Gyobingauk | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကြို့ပင်ကောက်. |
+| MM | BGO-22 | prefix | alphanumeric | Zigon | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဇီးကုန်း. |
+| MM | BGO-23 | prefix | alphanumeric | Nattalin | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နတ်တလင်း. |
+| MM | BGO-24 | prefix | alphanumeric | Monyo | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးညို. |
+| MM | BGO-25 | prefix | alphanumeric | Minhla | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းလှ. |
+| MM | BGO-26 | prefix | alphanumeric | Letpadan | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လက်ပံတန်း. |
+| MM | BGO-27 | prefix | alphanumeric | Thayarwady | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သာယာဝတီ. |
+| MM | BGO-28 | prefix | alphanumeric | Okpho | Bago Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အုတ်ဖို. |
+| MM | MGY-1 | prefix | alphanumeric | Gangaw | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဂန့်ဂေါ. |
+| MM | MGY-2 | prefix | alphanumeric | Saw | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆော. |
+| MM | MGY-3 | prefix | alphanumeric | Tilin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထီးလင်း. |
+| MM | MGY-4 | prefix | alphanumeric | Seikphyu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆိပ်ဖြူ. |
+| MM | MGY-5 | prefix | alphanumeric | Pakokku | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပခုက္ကူ. |
+| MM | MGY-6 | prefix | alphanumeric | Pauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပေါက်. |
+| MM | MGY-7 | prefix | alphanumeric | Myaing | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြိုင်. |
+| MM | MGY-8 | prefix | alphanumeric | Yesagyo | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေစကြို. |
+| MM | MGY-9 | prefix | alphanumeric | Chauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချောက်. |
+| MM | MGY-10 | prefix | alphanumeric | Taungdwingyi | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်တွင်းကြီး. |
+| MM | MGY-11 | prefix | alphanumeric | Natmauk | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နတ်မောက်. |
+| MM | MGY-12 | prefix | alphanumeric | Magway | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မကွေး. |
+| MM | MGY-13 | prefix | alphanumeric | Myothit | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြို့သစ်. |
+| MM | MGY-14 | prefix | alphanumeric | Yenangyaung | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေနံချောင်း. |
+| MM | MGY-15 | prefix | alphanumeric | Ngape | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ငဖဲ. |
+| MM | MGY-16 | prefix | alphanumeric | Salin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စလင်း. Les deux listes indiquent le numéro d'ordre 16, mais impriment le code sous la forme MGY-15 ; l'entrée suivante est MGY-17. La forme retenue est MGY-16. |
+| MM | MGY-17 | prefix | alphanumeric | Sidoktaya | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စေတုတ္ထရာ. |
+| MM | MGY-18 | prefix | alphanumeric | Pwintbyu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပွင့်ဖြူ. |
+| MM | MGY-19 | prefix | alphanumeric | Minbu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းဘူး. |
+| MM | MGY-20 | prefix | alphanumeric | Kamma | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကံမ. |
+| MM | MGY-21 | prefix | alphanumeric | Sinbaungwe | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆင်ပေါင်ဝဲ. |
+| MM | MGY-22 | prefix | alphanumeric | Mindon | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းတုန်း. |
+| MM | MGY-23 | prefix | alphanumeric | Minhla | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းလှ. |
+| MM | MGY-24 | prefix | alphanumeric | Thayet | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သရက်. |
+| MM | MGY-25 | prefix | alphanumeric | Aunglan | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အောင်လံ. |
+| MM | MDY-1 | prefix | alphanumeric | Kyaukse | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်ဆည်. |
+| MM | MDY-2 | prefix | alphanumeric | Sintgaing | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စဉ့်ကိုင်. |
+| MM | MDY-3 | prefix | alphanumeric | Tada-U | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တံတားဦး. |
+| MM | MDY-4 | prefix | alphanumeric | Myittha | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြစ်သား. |
+| MM | MDY-5 | prefix | alphanumeric | Kyaukpadaung | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်ပန်းတောင်း. |
+| MM | MDY-6 | prefix | alphanumeric | Nyaung-U | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ညောင်ဦး. |
+| MM | MDY-7 | prefix | alphanumeric | Singu | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စဉ့်ကူး. |
+| MM | MDY-8 | prefix | alphanumeric | Pyinoolwin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပြင်ဦးလွင်. |
+| MM | MDY-9 | prefix | alphanumeric | Mogok | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးကုတ်. |
+| MM | MDY-10 | prefix | alphanumeric | Madaya | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မတ္တရာ. |
+| MM | MDY-11 | prefix | alphanumeric | Thabeikkyin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သပိတ်ကျင်း. |
+| MM | MDY-12 | prefix | alphanumeric | Chanmyathazi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချမ်းမြသာစည်. |
+| MM | MDY-13 | prefix | alphanumeric | Chanayethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချမ်းအေးသာဇံ. Forme dans la liste : ချမ်းအေးသာဇံ ; nom administratif également ချမ်းအေးသာစံ. |
+| MM | MDY-14 | prefix | alphanumeric | Pyigyidagun | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပြည်ကြီးတံခွန်. |
+| MM | MDY-15 | prefix | alphanumeric | Mahaaungmyay | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မဟာအောင်မြေ. |
+| MM | MDY-16 | prefix | alphanumeric | Aungmyethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အောင်မြေသာဇံ. Forme dans la liste : အောင်မြေသာဇံ ; nom administratif également အောင်မြေသာစံ. |
+| MM | MDY-17 | prefix | alphanumeric | Patheingyi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုသိမ်ကြီး. |
+| MM | MDY-18 | prefix | alphanumeric | Amarapura | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အမရပူရ. |
+| MM | MDY-19 | prefix | alphanumeric | Mahlaing | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မလှိုင်. |
+| MM | MDY-20 | prefix | alphanumeric | Meiktila | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိတ္ထီလာ. |
+| MM | MDY-21 | prefix | alphanumeric | Wundwin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝမ်းတွင်း. |
+| MM | MDY-22 | prefix | alphanumeric | Thazi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သာစည်. |
+| MM | MDY-23 | prefix | alphanumeric | Ngazun | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ငါန်းဇွန်. |
+| MM | MDY-24 | prefix | alphanumeric | Taungtha | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်သာ. |
+| MM | MDY-25 | prefix | alphanumeric | Natogyi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နွားထိုးကြီး. |
+| MM | MDY-26 | prefix | alphanumeric | Myingyan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြင်းခြံ. |
+| MM | MDY-27 | prefix | alphanumeric | Pyawbwe | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပျော်ဘွယ်. |
+| MM | MDY-28 | prefix | alphanumeric | Yamethin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရမည်းသင်း. |
+| MM | MON-1 | prefix | alphanumeric | Kyaikmaraw | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျိုက်မရော. |
+| MM | MON-2 | prefix | alphanumeric | Chaungzon | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ချောင်းဆုံ. |
+| MM | MON-3 | prefix | alphanumeric | Mudon | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မုဒုံ. |
+| MM | MON-4 | prefix | alphanumeric | Mawlamyine | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မော်လမြိုင်. |
+| MM | MON-5 | prefix | alphanumeric | Ye | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေး. |
+| MM | MON-6 | prefix | alphanumeric | Thanbyuzayat | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သံဖြူဇရပ်. |
+| MM | MON-7 | prefix | alphanumeric | Kyaikto | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျိုက်ထို. |
+| MM | MON-8 | prefix | alphanumeric | Paung | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပေါင်. |
+| MM | MON-9 | prefix | alphanumeric | Bilin | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘီးလင်း. |
+| MM | MON-10 | prefix | alphanumeric | Thaton | Mon State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သထုံ. |
+| MM | RKE-1 | prefix | alphanumeric | Kyaukpyu | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်ဖြူ. |
+| MM | RKE-2 | prefix | alphanumeric | Manaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မာန်အောင်. |
+| MM | RKE-3 | prefix | alphanumeric | Ramree | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရမ်းဗြဲ. |
+| MM | RKE-4 | prefix | alphanumeric | Ann | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အမ်း. |
+| MM | RKE-5 | prefix | alphanumeric | Sittwe | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စစ်တွေ. |
+| MM | RKE-6 | prefix | alphanumeric | Pauktaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပေါက်တော. |
+| MM | RKE-7 | prefix | alphanumeric | Ponnagyun | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုဏ္ဏားကျွန်း. |
+| MM | RKE-8 | prefix | alphanumeric | Rathedaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရသေ့တောင်. |
+| MM | RKE-9 | prefix | alphanumeric | Buthidaung | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘူးသီးတောင်. |
+| MM | RKE-10 | prefix | alphanumeric | Maungdaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မောင်တော. |
+| MM | RKE-11 | prefix | alphanumeric | Kyauktaw | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်တော်. |
+| MM | RKE-12 | prefix | alphanumeric | Minbya | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်းပြား. |
+| MM | RKE-13 | prefix | alphanumeric | Myebon | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြေပုံ. |
+| MM | RKE-14 | prefix | alphanumeric | Mrauk-U | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြောက်ဦး. |
+| MM | RKE-15 | prefix | alphanumeric | Gwa | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဂွ. |
+| MM | RKE-16 | prefix | alphanumeric | Toungup | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်ကုတ်. |
+| MM | RKE-17 | prefix | alphanumeric | Thandwe | Rakhine State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သံတွဲ. |
+| MM | YGN-1 | prefix | alphanumeric | Taikkyi | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တိုက်ကြီး. |
+| MM | YGN-2 | prefix | alphanumeric | Htantabin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ထန်းတပင်. |
+| MM | YGN-3 | prefix | alphanumeric | Mingaladon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်္ဂလာဒုံ. |
+| MM | YGN-4 | prefix | alphanumeric | Hmawbi | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မှော်ဘီ. |
+| MM | YGN-5 | prefix | alphanumeric | Shwepyithar | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွှေပြည်သာ. |
+| MM | YGN-6 | prefix | alphanumeric | Hlaingthaya | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လှိုင်သာယာ. Wikipédia mentionne la division du 27 janvier 2020 ; City Population répertorie East Hlaingtharya et West Hlaingtharya. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon donnent toujours le nom non divisé. Aucun code de plaque distinct pour East et West n'est attesté. |
+| MM | YGN-7 | prefix | alphanumeric | Hlegu | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လှည်းကူး. |
+| MM | YGN-8 | prefix | alphanumeric | Insein | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အင်းစိန်. |
+| MM | YGN-9 | prefix | alphanumeric | Tamwe | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တာမွေ. |
+| MM | YGN-10 | prefix | alphanumeric | South Okkalapa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်ဥက္ကလာပ. |
+| MM | YGN-11 | prefix | alphanumeric | Dagon Seikkan Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(ဆိပ်ကမ်း). |
+| MM | YGN-12 | prefix | alphanumeric | South Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(တောင်ပိုင်း). |
+| MM | YGN-13 | prefix | alphanumeric | North Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(မြောက်ပိုင်း). |
+| MM | YGN-14 | prefix | alphanumeric | East Dagon Myothit | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒဂုံမြို့သစ်(အရှေ့ပိုင်း). |
+| MM | YGN-15 | prefix | alphanumeric | Dawbon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒေါပုံ. |
+| MM | YGN-16 | prefix | alphanumeric | Pazundaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုဇွန်တောင်. |
+| MM | YGN-17 | prefix | alphanumeric | Botahtaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဗိုလ်တထောင်. |
+| MM | YGN-18 | prefix | alphanumeric | Mingala Taungnyunt | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မင်္ဂလာတောင်ညွှန့်. Forme dans la liste : မင်္ဂလာတောင်ညွှန့်. |
+| MM | YGN-19 | prefix | alphanumeric | North Okkalapa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြောက်ဥက္ကလာပ. |
+| MM | YGN-20 | prefix | alphanumeric | Yankin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရန်ကင်း. |
+| MM | YGN-21 | prefix | alphanumeric | Thaketa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သာကေတ. |
+| MM | YGN-22 | prefix | alphanumeric | Thingangyun | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သင်္ဃန်းကျွန်း. |
+| MM | YGN-23 | prefix | alphanumeric | Cocokyun | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကိုကိုးကျွန်း. |
+| MM | YGN-24 | prefix | alphanumeric | Kawhmu | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကော့မှူး. |
+| MM | YGN-25 | prefix | alphanumeric | Kyauktan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်တန်း. |
+| MM | YGN-26 | prefix | alphanumeric | Kungyangon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကွမ်းခြံကုန်း. |
+| MM | YGN-27 | prefix | alphanumeric | Kayan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ခရမ်း. |
+| MM | YGN-28 | prefix | alphanumeric | Seikgyi Kanaungto | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆိပ်ကြီး/ ခနောင်တို. |
+| MM | YGN-29 | prefix | alphanumeric | Twantay | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တွံတေး. |
+| MM | YGN-30 | prefix | alphanumeric | Dala | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒလ. |
+| MM | YGN-31 | prefix | alphanumeric | Thanlyin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သန်လျင်. |
+| MM | YGN-32 | prefix | alphanumeric | Thongwa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သုံးခွ. |
+| MM | YGN-33 | prefix | alphanumeric | Kamayut | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကမာရွတ်. |
+| MM | YGN-34 | prefix | alphanumeric | Kyauktada | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်တံတား. |
+| MM | YGN-35 | prefix | alphanumeric | Kyimyindaing | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကြည့်မြင်တိုင်. |
+| MM | YGN-36 | prefix | alphanumeric | Sanchaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : စမ်းချောင်း. |
+| MM | YGN-37 | prefix | alphanumeric | Seikkan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆိပ်ကမ်း. Wikipédia mentionne sa dissolution en février 2020 et son partage entre Botataung et Lanmadaw. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon répertorient toujours ဆိပ်ကမ်း. Aucune attestation spécifique n'indique si YGN-37 est encore attribué. |
+| MM | YGN-38 | prefix | alphanumeric | Dagon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒဂုံ. |
+| MM | YGN-39 | prefix | alphanumeric | Pabedan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပန်းဘဲတန်း. |
+| MM | YGN-40 | prefix | alphanumeric | Bahan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဗဟန်း. |
+| MM | YGN-41 | prefix | alphanumeric | Mayangon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မရမ်းကုန်း. |
+| MM | YGN-42 | prefix | alphanumeric | Latha | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လသာ. |
+| MM | YGN-43 | prefix | alphanumeric | Lanmadaw | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လမ်းမတော်. |
+| MM | YGN-44 | prefix | alphanumeric | Hlaing | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လှိုင်. |
+| MM | YGN-45 | prefix | alphanumeric | Ahlon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အလုံ. |
+| MM | SHN-1 | prefix | alphanumeric | Kyaukme | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောက်မဲ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-2 | prefix | alphanumeric | Namtu | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နမ္မတူ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-3 | prefix | alphanumeric | Namhsan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နမ့်ဆန်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-4 | prefix | alphanumeric | SHN-4 | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ခင်ချို. City Population répertorie dans le district de Kyaukme le township de Nawnghkio sous le nom နောင်ချို. Aucune source n'assimile ခင်ချို à Nawnghkio. C'est pourquoi region_name reprend le code. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-5 | prefix | alphanumeric | Mantong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မန်တုံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-6 | prefix | alphanumeric | Hsipaw | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သီပေါ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-7 | prefix | alphanumeric | Kengtung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-8 | prefix | alphanumeric | Mongkhet | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းခတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-9 | prefix | alphanumeric | Mongyang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းယန်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-10 | prefix | alphanumeric | Mongla | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းလား. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-11 | prefix | alphanumeric | Mongping | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းပျဉ်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-12 | prefix | alphanumeric | Tachileik | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တာချီလိတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-13 | prefix | alphanumeric | Monghpyak | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းဖြတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-14 | prefix | alphanumeric | Mongyawng | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းယောင်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-15 | prefix | alphanumeric | Kalaw | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကလော. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-16 | prefix | alphanumeric | Hsihseng | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဆီဆိုင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-17 | prefix | alphanumeric | Nyaungshwe | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ညောင်ရွှေ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-18 | prefix | alphanumeric | Taunggyi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တောင်ကြီး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-19 | prefix | alphanumeric | Pindaya | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပင်းတယ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-20 | prefix | alphanumeric | Pinlaung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပင်လောင်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-21 | prefix | alphanumeric | Pekon | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖယ်ခုံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-22 | prefix | alphanumeric | Ywangan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရွာငံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-23 | prefix | alphanumeric | Lawksawk | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရပ်စောက်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-24 | prefix | alphanumeric | Hopong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဟိုပုံး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-25 | prefix | alphanumeric | Kutkai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကွတ်ခိုင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-26 | prefix | alphanumeric | Namhkan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နမ့်ခမ်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-27 | prefix | alphanumeric | Muse | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မူဆယ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-28 | prefix | alphanumeric | Mabein | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မဘိမ်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-29 | prefix | alphanumeric | Mongmit | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးမိတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-30 | prefix | alphanumeric | Namphan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နားဖန်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-31 | prefix | alphanumeric | Pangsang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပန်ဆန်း(ပန်ခမ်း). Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-32 | prefix | alphanumeric | Matman | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မက်မန်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-33 | prefix | alphanumeric | Monghsat | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းဆတ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-34 | prefix | alphanumeric | Mongton | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-35 | prefix | alphanumeric | Kunlong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကွမ်လုံ. Forme dans la liste : ကွမ်လုံ ; nom administratif : ကွမ်းလုံ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-36 | prefix | alphanumeric | Tangyan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တန့်ယန်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-37 | prefix | alphanumeric | Mongyai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းရယ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-38 | prefix | alphanumeric | Lashio | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လားရှိုး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-39 | prefix | alphanumeric | Hsenwi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သိန္နီ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-40 | prefix | alphanumeric | Mongnai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုးနဲ့. Forme dans la liste : မိုးနဲ့ ; nom administratif : မိုးနဲ. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-41 | prefix | alphanumeric | Mongpan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းပန်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-42 | prefix | alphanumeric | Mawkmai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မောက်မယ်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-43 | prefix | alphanumeric | Langkho | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လင်းခေး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-44 | prefix | alphanumeric | Konkyan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကုန်းကြမ်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-45 | prefix | alphanumeric | Laukkaing | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လောက်ကိုင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-46 | prefix | alphanumeric | Kyethi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျေးသီး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-47 | prefix | alphanumeric | Kunhing | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကွန်ဟိန်း. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-48 | prefix | alphanumeric | Nansang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : နမ့်စန်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-49 | prefix | alphanumeric | Mongkung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းကိုင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-50 | prefix | alphanumeric | Monghsu | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းရှူး. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-51 | prefix | alphanumeric | Laihka | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လဲချား. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-52 | prefix | alphanumeric | Loilem | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လွိုင်လင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-53 | prefix | alphanumeric | Pangwaun | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပန်ဝိုင်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-54 | prefix | alphanumeric | Mongmao | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မိုင်းမော. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | SHN-55 | prefix | alphanumeric | Hopang | Shan State | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဟိုပန်. Pour Shan et Tanintharyi, seule la liste du 1er juillet 2021 est disponible. |
+| MM | AYY-1 | prefix | alphanumeric | Kangyidaunt | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကန်ကြီးထောင့်. |
+| MM | AYY-2 | prefix | alphanumeric | Kyaunggon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျောင်းကုန်း. |
+| MM | AYY-3 | prefix | alphanumeric | Kyonpyaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျုံပျော်. |
+| MM | AYY-4 | prefix | alphanumeric | Ngapudaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ငပုတော. |
+| MM | AYY-5 | prefix | alphanumeric | Pathein | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုသိမ်. |
+| MM | AYY-6 | prefix | alphanumeric | Yegyi | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ရေကြည်. |
+| MM | AYY-7 | prefix | alphanumeric | Thabaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : သာပေါင်း. |
+| MM | AYY-8 | prefix | alphanumeric | Kyaiklat | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကျိုက်လတ်. |
+| MM | AYY-9 | prefix | alphanumeric | Dedaye | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒေးဒရဲ. |
+| MM | AYY-10 | prefix | alphanumeric | Pyapon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဖျာပုံ. |
+| MM | AYY-11 | prefix | alphanumeric | Bogale | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဘိုကလေး. |
+| MM | AYY-12 | prefix | alphanumeric | Nyaungdon | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ညောင်တုန်း. |
+| MM | AYY-13 | prefix | alphanumeric | Danubyu | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဓနုဖြူ. |
+| MM | AYY-14 | prefix | alphanumeric | Pantanaw | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပန်းတနော်. |
+| MM | AYY-15 | prefix | alphanumeric | Maubin | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မအူပင်. |
+| MM | AYY-16 | prefix | alphanumeric | Myaungmya | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြောင်းမြ. |
+| MM | AYY-17 | prefix | alphanumeric | Wakema | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဝါးခယ်မ. |
+| MM | AYY-18 | prefix | alphanumeric | Einme | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အိမ်မဲ. |
+| MM | AYY-19 | prefix | alphanumeric | Mawlamyinegyun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မော်လမြိုင်ကျွန်း. |
+| MM | AYY-20 | prefix | alphanumeric | Labutta | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လပ္ပတ္တာ. Forme dans la liste : လပ္ပတ္တာ ; la seconde liste écrit လပ်ပတ်တာ ; nom administratif : လပွတ္တာ. |
+| MM | AYY-21 | prefix | alphanumeric | Kyangin | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ကြံခင်း. |
+| MM | AYY-22 | prefix | alphanumeric | Zalun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဇလွန်. |
+| MM | AYY-23 | prefix | alphanumeric | Myanaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : မြန်အောင်. Les deux listes indiquent le numéro d'ordre 23, mais impriment le code sous la forme AYY32 ; les codes voisins sont AYY-22 et AYY-24. La forme retenue est AYY-23. |
+| MM | AYY-24 | prefix | alphanumeric | Lemyethna | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လေးမျက်နှာ. |
+| MM | AYY-25 | prefix | alphanumeric | Hinthada | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဟင်္သာတ. |
+| MM | AYY-26 | prefix | alphanumeric | Ingapu | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : အင်္ဂပူ. |
+| MM | NPW-1 | prefix | alphanumeric | Zabuthiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဇမ္ဗူသီရိ. |
+| MM | NPW-2 | prefix | alphanumeric | Detkhinathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဒက္ခိဏသီရိ. |
+| MM | NPW-3 | prefix | alphanumeric | Pyinmana | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပျဉ်းမနား. |
+| MM | NPW-4 | prefix | alphanumeric | Lewe | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : လယ်ဝေး. |
+| MM | NPW-5 | prefix | alphanumeric | Zeyarthiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဇေယျာသီရိ. |
+| MM | NPW-6 | prefix | alphanumeric | Tatkon | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : တပ်ကုန်း. |
+| MM | NPW-7 | prefix | alphanumeric | Pobbathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ပုဗ္ဗသီရိ. |
+| MM | NPW-8 | prefix | alphanumeric | Ottarathiri | Naypyidaw Union Territory | oui | Code du township sur la ligne supérieure depuis le 1er juillet 2021. Nom birman dans la liste : ဥတ္တရသီရိ. |
+| MN | УБ | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| MN | УН | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| MN | УА | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| MN | УЕ | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| MN | УК | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
 | MN | БР | suffix | letters | Baganuur | Ulaanbaatar | oui | District périphérique de la capitale. |
 | MN | НА | suffix | letters | Nalaikh | Ulaanbaatar | oui | District périphérique de la capitale. |
-| MN | АР | suffix | letters | Arkhangai | Mongolei | oui |  |
-| MN | БН | suffix | letters | Bayankhongor | Mongolei | oui |  |
-| MN | БӨ | suffix | letters | Bayan-Ölgii | Mongolei | oui |  |
-| MN | БУ | suffix | letters | Bulgan | Mongolei | oui |  |
-| MN | ГА | suffix | letters | Govi-Altai | Mongolei | oui |  |
-| MN | ГС | suffix | letters | Govisümber | Mongolei | oui |  |
-| MN | ДА | suffix | letters | Darkhan-Uul | Mongolei | oui |  |
-| MN | ДГ | suffix | letters | Dornogovi | Mongolei | oui |  |
-| MN | ДО | suffix | letters | Dornod | Mongolei | oui |  |
-| MN | ДУ | suffix | letters | Dundgovi | Mongolei | oui |  |
-| MN | ЗА | suffix | letters | Zavkhan | Mongolei | oui |  |
-| MN | ОР | suffix | letters | Orkhon | Mongolei | oui |  |
-| MN | ӨВ | suffix | letters | Övörkhangai | Mongolei | oui |  |
-| MN | ӨМ | suffix | letters | Ömnögovi | Mongolei | oui |  |
-| MN | СЭ | suffix | letters | Selenge | Mongolei | oui | Sans la ville de Sükhbaatar. |
-| MN | СБ | suffix | letters | Sükhbaatar (Stadt) | Selenge | oui | Capitale provinciale de Selenge. |
-| MN | СҮ | suffix | letters | Sükhbaatar | Mongolei | oui | Province de Sükhbaatar. |
-| MN | ТӨ | suffix | letters | Töv | Mongolei | oui |  |
-| MN | УВ | suffix | letters | Uvs | Mongolei | oui |  |
-| MN | ХО | suffix | letters | Khovd | Mongolei | oui |  |
-| MN | ХӨ | suffix | letters | Khövsgöl | Mongolei | oui |  |
-| MN | ХЭ | suffix | letters | Khentii | Mongolei | oui |  |
-| MN | ГО | suffix | letters | Govi-Altai | Mongolei | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. Aujourd'hui ГА. |
-| MN | ЧО | suffix | letters | Choibalsan (Stadt) | Dornod | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
-| MN | ЭТ | suffix | letters | Erdenet (Stadt) | Orkhon | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
-| MO | M | prefix | letters | Macau | Macau | non | Historique : M désignait Macao (en portugais : Macau), d'abord seul, à partir des années 1960 au format M-00-00, puis avec une deuxième lettre de série (MA à MZ). Depuis 2021, les nouvelles séries commencent par AA. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
-| MO | T | prefix | letters | Taipa | Macau | non | Historique, jusque dans les années 1960 : préfixe propre aux véhicules de l'île de Taipa (alors Concelho das Ilhas). Intégré ensuite au système M, entre autres sous la forme M-1x-xx. À ne pas confondre avec le préfixe actuel T des véhicules importés temporairement. |
-| MV | A | prefix | letters | Malé | Malediven | oui | Première lettre en haut à gauche. Olav's Plates (photos de décembre 2004) et ROADPOL 2023 interprètent A comme Malé. Wikipédia en anglais et en allemand ainsi que Matriculas décrivent la même lettre comme un caractère de série et ne mentionnent aucun code régional. Deux photos de Commons prises dans la région de Malé montrent AB1A. La dernière lettre de la ligne supérieure et la lettre de la ligne inférieure correspondent respectivement à la série et à la catégorie de véhicule, et non à l'île. |
-| MY | A | prefix | letters | Perak | Malaysia | oui |  |
-| MY | B | prefix | letters | Selangor | Malaysia | oui | Les véhicules immatriculés à Kuala Lumpur avant 1974 portent également B. |
-| MY | C | prefix | letters | Pahang | Malaysia | oui | Depuis 1948 (auparavant P). |
-| MY | D | prefix | letters | Kelantan | Malaysia | oui |  |
-| MY | F | prefix | letters | Putrajaya | Malaysia | oui | Depuis 2016 ; de nouvelles séries sont attribuées chaque année. |
-| MY | J | prefix | letters | Johor | Malaysia | oui | Depuis juin 2026, format étendu avec une lettre à la fin (J 1 J). |
-| MY | K | prefix | letters | Kedah | Malaysia | oui |  |
-| MY | L | prefix | letters | Labuan | Malaysia | oui | Jusqu'en 1963 et de nouveau depuis le milieu des années 1990. |
-| MY | M | prefix | letters | Melaka | Malaysia | oui |  |
-| MY | N | prefix | letters | Negeri Sembilan | Malaysia | oui |  |
-| MY | P | prefix | letters | Pulau Pinang | Malaysia | oui | Penang. |
-| MY | R | prefix | letters | Perlis | Malaysia | oui |  |
-| MY | T | prefix | letters | Terengganu | Malaysia | oui |  |
-| MY | V | prefix | letters | Kuala Lumpur | Malaysia | oui | Depuis octobre 2016. |
+| MN | АР | suffix | letters | Arkhangai | Mongolie | oui |  |
+| MN | БН | suffix | letters | Bayankhongor | Mongolie | oui |  |
+| MN | БӨ | suffix | letters | Bayan-Ölgii | Mongolie | oui |  |
+| MN | БУ | suffix | letters | Bulgan | Mongolie | oui |  |
+| MN | ГА | suffix | letters | Govi-Altai | Mongolie | oui |  |
+| MN | ГС | suffix | letters | Govisümber | Mongolie | oui |  |
+| MN | ДА | suffix | letters | Darkhan-Uul | Mongolie | oui |  |
+| MN | ДГ | suffix | letters | Dornogovi | Mongolie | oui |  |
+| MN | ДО | suffix | letters | Dornod | Mongolie | oui |  |
+| MN | ДУ | suffix | letters | Dundgovi | Mongolie | oui |  |
+| MN | ЗА | suffix | letters | Zavkhan | Mongolie | oui |  |
+| MN | ОР | suffix | letters | Orkhon | Mongolie | oui |  |
+| MN | ӨВ | suffix | letters | Övörkhangai | Mongolie | oui |  |
+| MN | ӨМ | suffix | letters | Ömnögovi | Mongolie | oui |  |
+| MN | СЭ | suffix | letters | Selenge | Mongolie | oui | Sans la ville de Sükhbaatar. |
+| MN | СБ | suffix | letters | Sükhbaatar (ville) | Selenge | oui | Capitale provinciale de Selenge. |
+| MN | СҮ | suffix | letters | Sükhbaatar | Mongolie | oui | Province de Sükhbaatar. |
+| MN | ТӨ | suffix | letters | Töv | Mongolie | oui |  |
+| MN | УВ | suffix | letters | Uvs | Mongolie | oui |  |
+| MN | ХО | suffix | letters | Khovd | Mongolie | oui |  |
+| MN | ХӨ | suffix | letters | Khövsgöl | Mongolie | oui |  |
+| MN | ХЭ | suffix | letters | Khentii | Mongolie | oui |  |
+| MN | ГО | suffix | letters | Govi-Altai | Mongolie | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. Aujourd'hui ГА. |
+| MN | ЧО | suffix | letters | Choibalsan (ville) | Dornod | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
+| MN | ЭТ | suffix | letters | Erdenet (ville) | Orkhon | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
+| MO | M | prefix | letters | Macao | Macao | non | Historique : M désignait Macao (en portugais : Macau), d'abord seul, à partir des années 1960 au format M-00-00, puis avec une deuxième lettre de série (MA à MZ). Depuis 2021, les nouvelles séries commencent par AA. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
+| MO | T | prefix | letters | Taipa | Macao | non | Historique, jusque dans les années 1960 : préfixe propre aux véhicules de l'île de Taipa (alors Concelho das Ilhas). Intégré ensuite au système M, entre autres sous la forme M-1x-xx. À ne pas confondre avec le préfixe actuel T des véhicules importés temporairement. |
+| MV | A | prefix | letters | Malé | Maldives | oui | Première lettre en haut à gauche. Olav's Plates (photos de décembre 2004) et ROADPOL 2023 interprètent A comme Malé. Wikipédia en anglais et en allemand ainsi que Matriculas décrivent la même lettre comme un caractère de série et ne mentionnent aucun code régional. Deux photos de Commons prises dans la région de Malé montrent AB1A. La dernière lettre de la ligne supérieure et la lettre de la ligne inférieure correspondent respectivement à la série et à la catégorie de véhicule, et non à l'île. |
+| MY | A | prefix | letters | Perak | Malaisie | oui |  |
+| MY | B | prefix | letters | Selangor | Malaisie | oui | Les véhicules immatriculés à Kuala Lumpur avant 1974 portent également B. |
+| MY | C | prefix | letters | Pahang | Malaisie | oui | Depuis 1948 (auparavant P). |
+| MY | D | prefix | letters | Kelantan | Malaisie | oui |  |
+| MY | F | prefix | letters | Putrajaya | Malaisie | oui | Depuis 2016 ; de nouvelles séries sont attribuées chaque année. |
+| MY | J | prefix | letters | Johor | Malaisie | oui | Depuis juin 2026, format étendu avec une lettre à la fin (J 1 J). |
+| MY | K | prefix | letters | Kedah | Malaisie | oui |  |
+| MY | L | prefix | letters | Labuan | Malaisie | oui | Jusqu'en 1963 et de nouveau depuis le milieu des années 1990. |
+| MY | M | prefix | letters | Melaka | Malaisie | oui |  |
+| MY | N | prefix | letters | Negeri Sembilan | Malaisie | oui |  |
+| MY | P | prefix | letters | Pulau Pinang | Malaisie | oui | Penang. |
+| MY | R | prefix | letters | Perlis | Malaisie | oui |  |
+| MY | T | prefix | letters | Terengganu | Malaisie | oui |  |
+| MY | V | prefix | letters | Kuala Lumpur | Malaisie | oui | Depuis octobre 2016. |
 | MY | KV | prefix | letters | Langkawi | Kedah | oui | Archipel en zone franche ; format KV #### X. |
-| MY | W | prefix | letters | Kuala Lumpur | Malaysia | non | En voie de retrait : de 1974 à 2016, remplacé par V. |
-| MY | Putrajaya | prefix | letters | Putrajaya | Malaysia | non | Historique, de 1995 à 2016 : nom du territoire écrit en toutes lettres comme préfixe. |
+| MY | W | prefix | letters | Kuala Lumpur | Malaisie | non | En voie de retrait : de 1974 à 2016, remplacé par V. |
+| MY | Putrajaya | prefix | letters | Putrajaya | Malaisie | non | Historique, de 1995 à 2016 : nom du territoire écrit en toutes lettres comme préfixe. |
 | MY | QA | prefix | letters | Kuching | Sarawak | oui |  |
-| MY | QB | prefix | letters | Sri Aman und Betong | Sarawak | oui |  |
-| MY | QC | prefix | letters | Samarahan und Serian | Sarawak | oui |  |
+| MY | QB | prefix | letters | Sri Aman et Betong | Sarawak | oui |  |
+| MY | QC | prefix | letters | Samarahan et Serian | Sarawak | oui |  |
 | MY | QD | prefix | letters | Bintulu | Sarawak | oui | Depuis décembre 2023, successeur de QT. |
-| MY | QE | prefix | letters | Sibu und Mukah | Sarawak | oui | Depuis 2026, successeur de QS. |
+| MY | QE | prefix | letters | Sibu et Mukah | Sarawak | oui | Depuis 2026, successeur de QS. |
 | MY | QF | prefix | letters | Sarikei | Sarawak | oui | Depuis décembre 2026, successeur de QR. |
 | MY | QL | prefix | letters | Limbang | Sarawak | oui |  |
 | MY | QM | prefix | letters | Miri | Sarawak | oui |  |
 | MY | QP | prefix | letters | Kapit | Sarawak | oui |  |
 | MY | QK | prefix | letters | Kuching | Sarawak | non | Épuisé en 2004, successeur QA. |
 | MY | QR | prefix | letters | Sarikei | Sarawak | non | Épuisé en 2026, successeur QF. |
-| MY | QS | prefix | letters | Sibu und Mukah | Sarawak | non | Épuisé en 2026, successeur QE. |
+| MY | QS | prefix | letters | Sibu et Mukah | Sarawak | non | Épuisé en 2026, successeur QE. |
 | MY | QT | prefix | letters | Bintulu | Sarawak | non | Épuisé en 2023, successeur QD. |
 | MY | SB | prefix | letters | Beaufort | Sabah | oui |  |
 | MY | SJ | prefix | letters | West Coast (Kota Kinabalu) | Sabah | oui | Depuis juillet 2023, successeur de SY. |
@@ -8315,33 +8315,33 @@ Sources : [YE](../../sources/YE.md)
 | MY | SS | prefix | letters | Sandakan | Sabah | non | Épuisé en 2018. |
 | MY | ST | prefix | letters | Tawau | Sabah | non | Épuisé en 2018. |
 | MY | SY | prefix | letters | West Coast (Kota Kinabalu) | Sabah | non | Épuisé en 2023. |
-| MY | SL | prefix | letters | Labuan | Malaysia | non | Historique, d'environ 1980 au milieu des années 1990 (SLx #### S), remplacé par L. |
-| MY | HA | prefix | letters | Perak | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HB | prefix | letters | Selangor | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HC | prefix | letters | Pahang | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HD | prefix | letters | Kelantan | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HE | prefix | letters | Sabah | Malaysia | non | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). Remplacé par HS. |
-| MY | HJ | prefix | letters | Johor | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HK | prefix | letters | Kedah | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HL | prefix | letters | Labuan | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HM | prefix | letters | Melaka | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HN | prefix | letters | Negeri Sembilan | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HP | prefix | letters | Pulau Pinang | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HQ | prefix | letters | Sarawak | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HR | prefix | letters | Perlis | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HS | prefix | letters | Sabah | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HT | prefix | letters | Terengganu | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | HW | prefix | letters | Kuala Lumpur | Malaysia | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
-| MY | PK | prefix | letters | Perak | Malaysia | non | Historique. Avant 1948, puis A. |
-| MY | SL | prefix | letters | Selangor | Malaysia | non | Historique. Avant 1948, puis B. Attribué de nouveau plus tard pour Labuan. |
-| MY | NS | prefix | letters | Negeri Sembilan | Malaysia | non | Historique. Avant 1948, puis N. |
-| MY | P | prefix | letters | Pahang | Malaysia | non | Historique. Utilisé parallèlement à Penang avant 1948, puis C. |
-| MY | JB | prefix | letters | Johor | Malaysia | non | Historique. Avant 1948, puis J. |
-| MY | KN | prefix | letters | Kelantan | Malaysia | non | Historique. Avant 1948, puis D. |
+| MY | SL | prefix | letters | Labuan | Malaisie | non | Historique, d'environ 1980 au milieu des années 1990 (SLx #### S), remplacé par L. |
+| MY | HA | prefix | letters | Perak | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HB | prefix | letters | Selangor | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HC | prefix | letters | Pahang | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HD | prefix | letters | Kelantan | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HE | prefix | letters | Sabah | Malaisie | non | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). Remplacé par HS. |
+| MY | HJ | prefix | letters | Johor | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HK | prefix | letters | Kedah | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HL | prefix | letters | Labuan | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HM | prefix | letters | Melaka | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HN | prefix | letters | Negeri Sembilan | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HP | prefix | letters | Pulau Pinang | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HQ | prefix | letters | Sarawak | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HR | prefix | letters | Perlis | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HS | prefix | letters | Sabah | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HT | prefix | letters | Terengganu | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | HW | prefix | letters | Kuala Lumpur | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
+| MY | PK | prefix | letters | Perak | Malaisie | non | Historique. Avant 1948, puis A. |
+| MY | SL | prefix | letters | Selangor | Malaisie | non | Historique. Avant 1948, puis B. Attribué de nouveau plus tard pour Labuan. |
+| MY | NS | prefix | letters | Negeri Sembilan | Malaisie | non | Historique. Avant 1948, puis N. |
+| MY | P | prefix | letters | Pahang | Malaisie | non | Historique. Utilisé parallèlement à Penang avant 1948, puis C. |
+| MY | JB | prefix | letters | Johor | Malaisie | non | Historique. Avant 1948, puis J. |
+| MY | KN | prefix | letters | Kelantan | Malaisie | non | Historique. Avant 1948, puis D. |
 | MY | W | prefix | letters | Province Wellesley | Pulau Pinang | non | Historique. Partie continentale de Penang, jusqu'en 1957, puis P. |
-| MY | 1D | prefix | alphanumeric | Kuching und Samarahan | Sarawak | non | Historique. 1st Division. |
-| MY | 2D | prefix | alphanumeric | Sri Aman und Betong | Sarawak | non | Historique. 2nd Division. |
-| MY | 3D | prefix | alphanumeric | Sibu, Bintulu, Kapit und Sarikei | Sarawak | non | Historique. 3rd Division. |
+| MY | 1D | prefix | alphanumeric | Kuching et Samarahan | Sarawak | non | Historique. 1st Division. |
+| MY | 2D | prefix | alphanumeric | Sri Aman et Betong | Sarawak | non | Historique. 2nd Division. |
+| MY | 3D | prefix | alphanumeric | Sibu, Bintulu, Kapit et Sarikei | Sarawak | non | Historique. 3rd Division. |
 | MY | 4D | prefix | alphanumeric | Miri | Sarawak | non | Historique. 4th Division. |
 | MY | 5D | prefix | alphanumeric | Limbang | Sarawak | non | Historique. 5th Division. |
 | MY | 6D | prefix | alphanumeric | Sarikei | Sarawak | non | Historique. 6th Division, des années 1970 à 1991. |
@@ -8372,36 +8372,36 @@ Sources : [YE](../../sources/YE.md)
 | MY | ET | prefix | letters | Tawau | Sabah | non | Historique, des années 1960 environ aux années 1980 (E = East Malaysia). |
 | MY | ETA | prefix | letters | Tawau | Sabah | non | Historique, des années 1960 environ aux années 1980 (E = East Malaysia). Série suivante. |
 | MY | EU | prefix | letters | Keningau | Sabah | non | Historique, des années 1960 environ aux années 1980 (E = East Malaysia). |
-| NP | KOSHI | prefix | letters | Koshi | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | MADHESH | prefix | letters | Madhesh | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | BAGMATI | prefix | letters | Bagmati | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | GANDAKI | prefix | letters | Gandaki | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | LUMBINI | prefix | letters | Lumbini | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | KARNALI | prefix | letters | Karnali | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | SUDURPASHCHIM | prefix | letters | Sudurpashchim | Nepal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
-| NP | कोशी | prefix | letters | Koshi | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | मधेश | prefix | letters | Madhesh | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | बागमती | prefix | letters | Bagmati | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | गण्डकी | prefix | letters | Gandaki | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | लुम्बिनी | prefix | letters | Lumbini | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | कर्णाली | prefix | letters | Karnali | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
-| NP | सुदूर-पश्चिम | prefix | letters | Sudurpashchim | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. Wikipédia en allemand écrit सुदूर-पश्चिम avec un trait d'union, Matriculas सुदूरपश्चिम sans trait d'union ; les deux graphies sont enregistrées. |
-| NP | सुदूरपश्चिम | prefix | letters | Sudurpashchim | Nepal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. Wikipédia en allemand écrit सुदूर-पश्चिम avec un trait d'union, Matriculas सुदूरपश्चिम sans trait d'union ; les deux graphies sont enregistrées. |
-| NP | बा.प्र. | prefix | letters | Bagmati | Nepal | non | Abréviation de Bagmati Pradesh sur la plaque provinciale en devanagari, exemple बा.प्र.०१-०३. Seul Plate Atlas montre ce format. Le numéro de bureau qui suit ne constitue pas une entrée distincte, car aucune liste complète des bureaux n'a été trouvée. Non marquée comme nouvelle attribution en cours en raison de la restriction à l'écriture latine rapportée pour 2026. |
-| NP | मे | prefix | letters | Mechi | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine ME figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | को | prefix | letters | Kosi | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine KO figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | स | prefix | letters | Sagarmatha | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine SA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | ज | prefix | letters | Janakpur | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine JA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | बा | prefix | letters | Bagmati | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine BA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | ना | prefix | letters | Narayani | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine NA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | ग | prefix | letters | Gandaki | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine GA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | लु | prefix | letters | Lumbini | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine LU figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | ध | prefix | letters | Dhawalagiri | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine DH figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | रा | prefix | letters | Rapti | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine RA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | भे | prefix | letters | Bheri | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine BHE figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | क | prefix | letters | Karnali | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine KA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | से | prefix | letters | Seti | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine SE figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
-| NP | म | prefix | letters | Mahakali | Nepal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine MA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | KOSHI | prefix | letters | Koshi | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | MADHESH | prefix | letters | Madhesh | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | BAGMATI | prefix | letters | Bagmati | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | GANDAKI | prefix | letters | Gandaki | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | LUMBINI | prefix | letters | Lumbini | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | KARNALI | prefix | letters | Karnali | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | SUDURPASHCHIM | prefix | letters | Sudurpashchim | Népal | oui | Nom de la province en majuscules latines en haut de la plaque emboutie depuis juillet 2020. Attesté par Plate Atlas et Global License Plates ; Wikipédia en allemand mentionne l'inscription en anglais, Matriculas les sept noms de provinces. |
+| NP | कोशी | prefix | letters | Koshi | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | मधेश | prefix | letters | Madhesh | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | बागमती | prefix | letters | Bagmati | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | गण्डकी | prefix | letters | Gandaki | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | लुम्बिनी | prefix | letters | Lumbini | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | कर्णाली | prefix | letters | Karnali | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. |
+| NP | सुदूर-पश्चिम | prefix | letters | Sudurpashchim | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. Wikipédia en allemand écrit सुदूर-पश्चिम avec un trait d'union, Matriculas सुदूरपश्चिम sans trait d'union ; les deux graphies sont enregistrées. |
+| NP | सुदूरपश्चिम | prefix | letters | Sudurpashchim | Népal | non | Nom de la province en devanagari. Autorisé parallèlement à l'écriture latine depuis 2023 ou, selon Matriculas, depuis une règle de 2023. Pour 2026, Matriculas fait état d'une ordonnance provisoire de la Cour suprême selon laquelle seule l'écriture latine peut actuellement être utilisée. Par conséquent, non marqué comme nouvelle attribution en cours. Wikipédia en allemand écrit सुदूर-पश्चिम avec un trait d'union, Matriculas सुदूरपश्चिम sans trait d'union ; les deux graphies sont enregistrées. |
+| NP | बा.प्र. | prefix | letters | Bagmati | Népal | non | Abréviation de Bagmati Pradesh sur la plaque provinciale en devanagari, exemple बा.प्र.०१-०३. Seul Plate Atlas montre ce format. Le numéro de bureau qui suit ne constitue pas une entrée distincte, car aucune liste complète des bureaux n'a été trouvée. Non marquée comme nouvelle attribution en cours en raison de la restriction à l'écriture latine rapportée pour 2026. |
+| NP | मे | prefix | letters | Mechi | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine ME figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | को | prefix | letters | Kosi | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine KO figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | स | prefix | letters | Sagarmatha | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine SA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | ज | prefix | letters | Janakpur | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine JA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | बा | prefix | letters | Bagmati | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine BA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | ना | prefix | letters | Narayani | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine NA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | ग | prefix | letters | Gandaki | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine GA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | लु | prefix | letters | Lumbini | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine LU figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | ध | prefix | letters | Dhawalagiri | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine DH figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | रा | prefix | letters | Rapti | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine RA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | भे | prefix | letters | Bheri | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine BHE figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | क | prefix | letters | Karnali | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine KA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | से | prefix | letters | Seti | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine SE figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
+| NP | म | prefix | letters | Mahakali | Népal | non | Code de zone historique en devanagari, premier bloc des anciennes plaques. La translittération latine MA figure dans les ouvrages de référence ; les anciennes plaques portaient la forme en devanagari. Zones supprimées en 2015 ; plaques provinciales embouties à partir de juillet 2020. D'anciennes plaques peuvent encore être en circulation. |
 | OM | A | embedded | letters | Muscat | Oman | non | Historique, série de 1986 à 2001, anciennes plaques valables jusqu'à fin février 2002 : code de district au milieu. Muscat. |
 | OM | B | embedded | letters | Batinah | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Al Batinah, chef-lieu Suhar. |
 | OM | D | embedded | letters | Dhakhiliya | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ad Dakhiliyah, chef-lieu Nizwa. La liste de Wikipédia en anglais ne mentionne pas D ; Moens 1998 et Wikipédia en allemand le mentionnent. |
@@ -8410,83 +8410,83 @@ Sources : [YE](../../sources/YE.md)
 | OM | M | embedded | letters | Musandam | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Musandam, chef-lieu Khasab. |
 | OM | MCT | embedded | letters | Muscat Capital Town | Muscat | non | Historique, jusqu'en 2001 : code propre à la zone de la capitale, en plus de A pour Muscat. |
 | OM | SH | embedded | letters | Sharqiya | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ash Sharqiyah, chef-lieu Sur. |
-| PH | A | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2018, motos uniquement ; les voitures particulières de la région d'Ilocos utilisent I. |
-| PH | A | prefix | letters | Ilocos Region und Cordillera Administrative Region | Philippinen | non | Historique, 1981–2014, comme première lettre. |
-| PH | B | prefix | letters | Cagayan Valley | Philippinen | oui | Depuis 1981. |
-| PH | C | prefix | letters | Central Luzon | Philippinen | oui | 1981–2003 et de nouveau depuis 2016/2018. |
-| PH | D | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018 ; faisait auparavant partie de Southern Tagalog. |
-| PH | D | prefix | letters | Calabarzon und Mimaropa | Philippinen | non | Historique, 1981–1999 : Southern Tagalog non divisé. |
-| PH | E | prefix | letters | Bicol Region | Philippinen | oui | Depuis 1981. |
-| PH | F | prefix | letters | Western Visayas | Philippinen | oui | Depuis 1981. Negros Occidental reste sous F ; la Negros Island Region, rétablie en 2024, n'a pas de code propre. |
-| PH | G | prefix | letters | Central Visayas | Philippinen | oui | 1981–2004 et de nouveau depuis 2016/2018. Negros Oriental et Siquijor restent sous G. |
-| PH | H | prefix | letters | Eastern Visayas | Philippinen | oui | Depuis 1981. |
-| PH | I | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2016/2018, principalement des voitures particulières. |
-| PH | J | prefix | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | oui | Depuis 1981. Bangsamoro (BARMM) n'a pas de code propre et utilise J. |
-| PH | K | prefix | letters | Northern Mindanao | Philippinen | oui | Depuis 1981. |
-| PH | L | prefix | letters | Davao Region | Philippinen | oui | Depuis 2016/2018, Davao uniquement ; Caraga a Z. |
-| PH | L | prefix | letters | Davao Region und Caraga | Philippinen | non | Historique 1981–2014. |
-| PH | M | prefix | letters | Soccsksargen | Philippinen | oui | Depuis 1981. |
-| PH | N | prefix | letters | Metro Manila | Philippinen | oui | National Capital Region. 1981–1985, 2009–2010 et depuis 2016/2018. |
-| PH | O | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018, principalement des motos, les séries D ayant commencé à manquer. |
-| PH | P | prefix | letters | Metro Manila | Philippinen | oui | 1985–1991, 2010–2011 et depuis 2016/2018. |
-| PH | Q | prefix | letters | Metro Manila | Philippinen | oui | Depuis 2016/2018. Dans la série 1981, Q n'était pas une lettre régionale. |
-| PH | R | prefix | letters | Central Luzon | Philippinen | oui | Depuis 2003. |
-| PH | T | prefix | letters | Metro Manila | Philippinen | oui | 1991–1995, 2011–2012 et depuis 2016/2018. |
-| PH | U | prefix | letters | Metro Manila | Philippinen | oui | 1995–1997, 2012–2013 et depuis 2016/2018. |
-| PH | V | prefix | letters | Mimaropa | Philippinen | oui | Depuis 2016/2018. |
-| PH | V | prefix | letters | Calabarzon und Mimaropa | Philippinen | non | Historique 1999–2014. |
-| PH | W | prefix | letters | Central Luzon | Philippinen | oui | Actuellement Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R ; Wikipédia en anglais décrit la nouvelle attribution pour les motos à bande bleue. |
-| PH | W | prefix | letters | Metro Manila | Philippinen | non | Historique, 1997–2001 et 2013–2014. |
-| PH | X | prefix | letters | Metro Manila | Philippinen | oui | 2001–2005 et depuis 2016/2018. |
-| PH | Y | prefix | letters | Cordillera Administrative Region | Philippinen | oui | Depuis 2016/2018. |
-| PH | Y | prefix | letters | Central Visayas | Philippinen | non | Historique 2004–2014. |
-| PH | Z | prefix | letters | Caraga | Philippinen | oui | Depuis 2016/2018. |
-| PH | Z | prefix | letters | Metro Manila | Philippinen | non | Historique 2005–2009. |
-| PH | A | embedded | letters | Ilocos Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | B | embedded | letters | Cagayan Valley | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | C | embedded | letters | Central Luzon | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | D | embedded | letters | Calabarzon | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | E | embedded | letters | Bicol Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | F | embedded | letters | Western Visayas | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | G | embedded | letters | Central Visayas | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | H | embedded | letters | Eastern Visayas | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | I | embedded | letters | Ilocos Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | K | embedded | letters | Northern Mindanao | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | L | embedded | letters | Davao Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | M | embedded | letters | Soccsksargen | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | N | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales, exemple SNA ; première lettre S. |
-| PH | O | embedded | letters | Calabarzon | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | P | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | Q | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | R | embedded | letters | Central Luzon | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | T | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | U | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | V | embedded | letters | Mimaropa | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | W | embedded | letters | Central Luzon | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | X | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | Y | embedded | letters | Cordillera Administrative Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | Z | embedded | letters | Caraga | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| PH | NCR | suffix | letters | Metro Manila | Philippinen | non | Historique, série 2014 : code régional sous le numéro. Photos ZKY 932 et TGM 803. |
-| PH | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | non | Historique, série 2014 : inscription sous le numéro. Photo ABV 1463. |
-| PH | 01 | prefix | numbers | Ilocos Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 02 | prefix | numbers | Cagayan Valley | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 03 | prefix | numbers | Central Luzon | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 04 | prefix | numbers | Calabarzon und Mimaropa | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 05 | prefix | numbers | Bicol Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 06 | prefix | numbers | Western Visayas und Negros Occidental | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 07 | prefix | numbers | Central Visayas, Negros Oriental und Siquijor | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 08 | prefix | numbers | Eastern Visayas | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 09 | prefix | numbers | Zamboanga Peninsula | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 10 | prefix | numbers | Northern Mindanao | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 11 | prefix | numbers | Davao Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 12 | prefix | numbers | Soccsksargen | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 13 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 14 | prefix | numbers | Cordillera Administrative Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 15 | prefix | numbers | Caraga | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 17 | prefix | numbers | Bangsamoro | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 18 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV, en plus de 13 ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
-| PH | 1 | prefix | numbers | Manila | Philippinen | non | Historique, 1933–1960 : code territorial. Manille a supprimé le 1 à partir de 1942. |
+| PH | A | prefix | letters | Ilocos Region | Philippines | oui | Depuis 2018, motos uniquement ; les voitures particulières de la région d'Ilocos utilisent I. |
+| PH | A | prefix | letters | Ilocos Region et Cordillera Administrative Region | Philippines | non | Historique, 1981–2014, comme première lettre. |
+| PH | B | prefix | letters | Cagayan Valley | Philippines | oui | Depuis 1981. |
+| PH | C | prefix | letters | Central Luzon | Philippines | oui | 1981–2003 et de nouveau depuis 2016/2018. |
+| PH | D | prefix | letters | Calabarzon | Philippines | oui | Depuis 2016/2018 ; faisait auparavant partie de Southern Tagalog. |
+| PH | D | prefix | letters | Calabarzon et Mimaropa | Philippines | non | Historique, 1981–1999 : Southern Tagalog non divisé. |
+| PH | E | prefix | letters | Bicol Region | Philippines | oui | Depuis 1981. |
+| PH | F | prefix | letters | Western Visayas | Philippines | oui | Depuis 1981. Negros Occidental reste sous F ; la Negros Island Region, rétablie en 2024, n'a pas de code propre. |
+| PH | G | prefix | letters | Central Visayas | Philippines | oui | 1981–2004 et de nouveau depuis 2016/2018. Negros Oriental et Siquijor restent sous G. |
+| PH | H | prefix | letters | Eastern Visayas | Philippines | oui | Depuis 1981. |
+| PH | I | prefix | letters | Ilocos Region | Philippines | oui | Depuis 2016/2018, principalement des voitures particulières. |
+| PH | J | prefix | letters | Zamboanga Peninsula et Bangsamoro | Philippines | oui | Depuis 1981. Bangsamoro (BARMM) n'a pas de code propre et utilise J. |
+| PH | K | prefix | letters | Northern Mindanao | Philippines | oui | Depuis 1981. |
+| PH | L | prefix | letters | Davao Region | Philippines | oui | Depuis 2016/2018, Davao uniquement ; Caraga a Z. |
+| PH | L | prefix | letters | Davao Region et Caraga | Philippines | non | Historique 1981–2014. |
+| PH | M | prefix | letters | Soccsksargen | Philippines | oui | Depuis 1981. |
+| PH | N | prefix | letters | Metro Manila | Philippines | oui | National Capital Region. 1981–1985, 2009–2010 et depuis 2016/2018. |
+| PH | O | prefix | letters | Calabarzon | Philippines | oui | Depuis 2016/2018, principalement des motos, les séries D ayant commencé à manquer. |
+| PH | P | prefix | letters | Metro Manila | Philippines | oui | 1985–1991, 2010–2011 et depuis 2016/2018. |
+| PH | Q | prefix | letters | Metro Manila | Philippines | oui | Depuis 2016/2018. Dans la série 1981, Q n'était pas une lettre régionale. |
+| PH | R | prefix | letters | Central Luzon | Philippines | oui | Depuis 2003. |
+| PH | T | prefix | letters | Metro Manila | Philippines | oui | 1991–1995, 2011–2012 et depuis 2016/2018. |
+| PH | U | prefix | letters | Metro Manila | Philippines | oui | 1995–1997, 2012–2013 et depuis 2016/2018. |
+| PH | V | prefix | letters | Mimaropa | Philippines | oui | Depuis 2016/2018. |
+| PH | V | prefix | letters | Calabarzon et Mimaropa | Philippines | non | Historique 1999–2014. |
+| PH | W | prefix | letters | Central Luzon | Philippines | oui | Actuellement Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R ; Wikipédia en anglais décrit la nouvelle attribution pour les motos à bande bleue. |
+| PH | W | prefix | letters | Metro Manila | Philippines | non | Historique, 1997–2001 et 2013–2014. |
+| PH | X | prefix | letters | Metro Manila | Philippines | oui | 2001–2005 et depuis 2016/2018. |
+| PH | Y | prefix | letters | Cordillera Administrative Region | Philippines | oui | Depuis 2016/2018. |
+| PH | Y | prefix | letters | Central Visayas | Philippines | non | Historique 2004–2014. |
+| PH | Z | prefix | letters | Caraga | Philippines | oui | Depuis 2016/2018. |
+| PH | Z | prefix | letters | Metro Manila | Philippines | non | Historique 2005–2009. |
+| PH | A | embedded | letters | Ilocos Region | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | B | embedded | letters | Cagayan Valley | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | C | embedded | letters | Central Luzon | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | D | embedded | letters | Calabarzon | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | E | embedded | letters | Bicol Region | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | F | embedded | letters | Western Visayas | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | G | embedded | letters | Central Visayas | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | H | embedded | letters | Eastern Visayas | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | I | embedded | letters | Ilocos Region | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | J | embedded | letters | Zamboanga Peninsula et Bangsamoro | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | K | embedded | letters | Northern Mindanao | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | L | embedded | letters | Davao Region | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | M | embedded | letters | Soccsksargen | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | N | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales, exemple SNA ; première lettre S. |
+| PH | O | embedded | letters | Calabarzon | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | P | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | Q | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | R | embedded | letters | Central Luzon | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | T | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | U | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | V | embedded | letters | Mimaropa | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | W | embedded | letters | Central Luzon | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | X | embedded | letters | Metro Manila | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | Y | embedded | letters | Cordillera Administrative Region | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | Z | embedded | letters | Caraga | Philippines | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
+| PH | NCR | suffix | letters | Metro Manila | Philippines | non | Historique, série 2014 : code régional sous le numéro. Photos ZKY 932 et TGM 803. |
+| PH | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippines | non | Historique, série 2014 : inscription sous le numéro. Photo ABV 1463. |
+| PH | 01 | prefix | numbers | Ilocos Region | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 02 | prefix | numbers | Cagayan Valley | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 03 | prefix | numbers | Central Luzon | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 04 | prefix | numbers | Calabarzon et Mimaropa | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 05 | prefix | numbers | Bicol Region | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 06 | prefix | numbers | Western Visayas et Negros Occidental | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 07 | prefix | numbers | Central Visayas, Negros Oriental et Siquijor | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 08 | prefix | numbers | Eastern Visayas | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 09 | prefix | numbers | Zamboanga Peninsula | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 10 | prefix | numbers | Northern Mindanao | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 11 | prefix | numbers | Davao Region | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 12 | prefix | numbers | Soccsksargen | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 13 | prefix | numbers | Metro Manila | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 14 | prefix | numbers | Cordillera Administrative Region | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 15 | prefix | numbers | Caraga | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 17 | prefix | numbers | Bangsamoro | Philippines | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 18 | prefix | numbers | Metro Manila | Philippines | oui | Deux premiers chiffres du numéro de dossier MV, en plus de 13 ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| PH | 1 | prefix | numbers | Manila | Philippines | non | Historique, 1933–1960 : code territorial. Manille a supprimé le 1 à partir de 1942. |
 | PK | PUNJAB | prefix | letters | Punjab | Pakistan | oui | Nom de la province en haut de la plaque. Depuis août 2020, une série nationale est en vigueur ; la première lettre ne désigne plus la ville. Wikipédia et Global License Plates. |
 | PK | Sindh | prefix | letters | Sindh | Pakistan | oui | Wikipédia : « Sindh » figure en haut. ROADPOL 2023 place au contraire le nom sur le bord inférieur. Les lettres de série ne sont pas des codes de district. |
 | PK | Balochistan | prefix | letters | Balochistan | Pakistan | oui | Nom de la province en haut. En dessous figure le nom de la ville qui délivre la plaque. Wikipédia et ROADPOL 2023. |
@@ -8509,61 +8509,61 @@ Sources : [YE](../../sources/YE.md)
 | PK | L | prefix | letters | Lahore | Punjab | non | Historique, jusqu'en août 2020 : la première lettre de série désignait la ville d'immatriculation. Wikipédia et Global License Plates ne citent que ces exemples. Les plaques du Punjab antérieures à 2020 portent en outre l'année de délivrance. |
 | PK | M | prefix | letters | Multan | Punjab | non | Historique, jusqu'en août 2020 : la première lettre de série désignait la ville d'immatriculation. Wikipédia et Global License Plates ne citent que ces exemples. Les plaques du Punjab antérieures à 2020 portent en outre l'année de délivrance. |
 | PK | V | prefix | letters | Vehari | Punjab | non | Historique, jusqu'en août 2020 : la première lettre de série désignait la ville d'immatriculation. Wikipédia et Global License Plates ne citent que ces exemples. Les plaques du Punjab antérieures à 2020 portent en outre l'année de délivrance. |
-| PS | A | suffix | letters | Jenin | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | B | suffix | letters | Tulkarm | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | C | suffix | letters | Tubas | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | D | suffix | letters | Nablus | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | E | suffix | letters | Qalqilya | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | F | suffix | letters | Salfit | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | G | suffix | letters | Jericho | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | A | suffix | letters | Jenin | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | B | suffix | letters | Tulkarm | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | C | suffix | letters | Tubas | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | D | suffix | letters | Nablus | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | E | suffix | letters | Qalqilya | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | F | suffix | letters | Salfit | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | G | suffix | letters | Jericho | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
 | PS | H | suffix | letters | Ramallah | Ramallah and Al-Bireh | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. Wikipédia en arabe cite la direction de Ramallah et al-Bireh. |
-| PS | J | suffix | letters | Jerusalem | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. Le guide ROADPOL cite Jérusalem-Est. L'immatriculation palestinienne ne tranche pas la question du statut de Jérusalem. |
-| PS | K | suffix | letters | Bethlehem | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
-| PS | L | suffix | letters | Hebron | Palästina | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | J | suffix | letters | Jerusalem | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. Le guide ROADPOL cite Jérusalem-Est. L'immatriculation palestinienne ne tranche pas la question du statut de Jérusalem. |
+| PS | K | suffix | letters | Bethlehem | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
+| PS | L | suffix | letters | Hebron | Palestine | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. |
 | PS | M | suffix | letters | Dura | Hebron | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. Ville du gouvernorat d'Hébron, dotée de sa propre lettre, qui coexiste avec L. |
 | PS | N | suffix | letters | Yatta | Hebron | oui | Depuis juillet 2018, lettre finale des plaques privées en Cisjordanie. La Cisjordanie et la bande de Gaza sont des territoires contestés au regard du droit international. Ville du gouvernorat d'Hébron, dotée de sa propre lettre, qui coexiste avec L. |
-| PS | 3 | prefix | numbers | Gaza Strip | Palästina | oui | Depuis 2012, toutes les plaques de la bande de Gaza commencent par 3. Le même chiffre signalait déjà les nouvelles immatriculations dans la bande de Gaza en 1995–2012. La bande de Gaza est contestée au regard du droit international. |
-| PS | 1 | prefix | numbers | Gaza Strip | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Bande de Gaza, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 4 | prefix | numbers | Northern West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Nord de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 5 | prefix | numbers | Central West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Centre de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 6 | prefix | numbers | Central West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Centre de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 7 | prefix | numbers | Northern West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Nord de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 8 | prefix | numbers | Southern West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Sud de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | 9 | prefix | numbers | Southern West Bank | Palästina | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Sud de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
-| PS | א | prefix | letters | Jericho | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ב | prefix | letters | Bethlehem | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ח | prefix | letters | Hebron | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ט | prefix | letters | Tulkarm | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | נ | prefix | letters | Jenin | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ק | prefix | letters | Qalqilya | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ר | prefix | letters | Ramallah | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ש | prefix | letters | Nablus | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
-| PS | ד | prefix | letters | Deir al-Balah | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Wikipédia en arabe omet ד dans son tableau ; Wikipédia en anglais cite ד pour Deir al-Balah. Bande de Gaza. |
-| PS | ע | prefix | letters | Gaza | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Bande de Gaza. |
-| PS | פ | prefix | letters | Rafah | Palästina | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Bande de Gaza. |
-| PS | JM | prefix | letters | Jerusalem | Palästina | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Jérusalem sous le Mandat ; territoires situés aujourd'hui en partie en Israël et en partie dans les territoires palestiniens. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
-| PS | SM | prefix | letters | Shechem-Samaria | Palästina | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Sichem-Samarie sous le Mandat. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
-| PS | GZ | prefix | letters | Gaza | Palästina | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Gaza sous le Mandat. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
-| SA | جدة | prefix | letters | Jeddah | Saudi-Arabien | non | Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية. |
-| SA | الظهران | prefix | letters | Dhahran | Saudi-Arabien | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |
-| SG | PU | prefix | letters | Pulau Ubin | Singapur | oui | Obligatoire depuis le 01.02.2001 pour tous les véhicules de l'île de Pulau Ubin (plaque verte, caractères blancs). |
+| PS | 3 | prefix | numbers | Gaza Strip | Palestine | oui | Depuis 2012, toutes les plaques de la bande de Gaza commencent par 3. Le même chiffre signalait déjà les nouvelles immatriculations dans la bande de Gaza en 1995–2012. La bande de Gaza est contestée au regard du droit international. |
+| PS | 1 | prefix | numbers | Gaza Strip | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Bande de Gaza, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 4 | prefix | numbers | Northern West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Nord de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 5 | prefix | numbers | Central West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Centre de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 6 | prefix | numbers | Central West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Centre de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 7 | prefix | numbers | Northern West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Nord de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 8 | prefix | numbers | Southern West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Sud de la Cisjordanie, véhicules antérieurs à 1995. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | 9 | prefix | numbers | Southern West Bank | Palestine | non | Historique, 1994–2018 : premier chiffre du numéro à sept chiffres. Sud de la Cisjordanie, véhicules postérieurs à 1995, jusqu'en juillet 2018. matriculasdelmundo attribue 8 uniquement à Bethléem et 9 uniquement à Hébron, et cite en outre un chiffre 2. La Cisjordanie et la bande de Gaza sont contestées au regard du droit international. |
+| PS | א | prefix | letters | Jericho | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ב | prefix | letters | Bethlehem | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ח | prefix | letters | Hebron | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ט | prefix | letters | Tulkarm | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | נ | prefix | letters | Jenin | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ק | prefix | letters | Qalqilya | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ר | prefix | letters | Ramallah | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ש | prefix | letters | Nablus | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Cisjordanie. |
+| PS | ד | prefix | letters | Deir al-Balah | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Wikipédia en arabe omet ד dans son tableau ; Wikipédia en anglais cite ד pour Deir al-Balah. Bande de Gaza. |
+| PS | ע | prefix | letters | Gaza | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Bande de Gaza. |
+| PS | פ | prefix | letters | Rafah | Palestine | non | Historique, 1967–1994 : code territorial hébreu de l'administration civile israélienne, d'abord sur une plaque distincte, puis à gauche sur la plaque. Les codes ne correspondent pas dans tous les cas aux gouvernorats actuels. Délivrance par l'administration d'occupation ; les territoires sont contestés au regard du droit international. Bande de Gaza. |
+| PS | JM | prefix | letters | Jerusalem | Palestine | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Jérusalem sous le Mandat ; territoires situés aujourd'hui en partie en Israël et en partie dans les territoires palestiniens. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
+| PS | SM | prefix | letters | Shechem-Samaria | Palestine | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Sichem-Samarie sous le Mandat. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
+| PS | GZ | prefix | letters | Gaza | Palestine | non | Historique, Mandat britannique, de 1922 jusqu'au remplacement par l'identifiant national M. District de Gaza sous le Mandat. Les mêmes codes du Mandat figurent aussi dans le fichier consacré à Israël. |
+| SA | جدة | prefix | letters | Jeddah | Arabie saoudite | non | Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية. |
+| SA | الظهران | prefix | letters | Dhahran | Arabie saoudite | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |
+| SG | PU | prefix | letters | Pulau Ubin | Singapour | oui | Obligatoire depuis le 1er février 2001 pour tous les véhicules de l'île de Pulau Ubin (plaque verte, caractères blancs). |
 | SG | S | prefix | letters | Singapore | Straits Settlements | non | Historique : à l'origine, S désignait Singapour. Aujourd'hui, S désigne uniquement la classe du véhicule (véhicule privé). |
-| SY | حلب | prefix | letters | Aleppo | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | دمشق | prefix | letters | Damascus | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | درعا | prefix | letters | Daraa | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | دير الزور | prefix | letters | Deir ez-Zor | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | حماة | prefix | letters | Hama | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | الحسكة | prefix | letters | Al-Hasakah | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | حمص | prefix | letters | Homs | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | ادلب | prefix | letters | Idlib | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | اللاذقية | prefix | letters | Latakia | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | القنيطرة | prefix | letters | Quneitra | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. Le gouvernorat de Qouneitra est en grande partie sous contrôle israélien ; au regard du droit international, il appartient à la Syrie, et le plateau du Golan est annexé par Israël. |
-| SY | الرقة | prefix | letters | Raqqa | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | ريف دمشق | prefix | letters | Rif Dimashq | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | السويداء | prefix | letters | As-Suwayda | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | طرطوس | prefix | letters | Tartus | Syrien | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
-| SY | IDL | prefix | letters | Idlib | Syrien | non | Historique : code du Gouvernement de salut syrien à Idlib, à côté du nom arabe du gouvernorat. Le Gouvernement de salut a été intégré au gouvernement de transition le 10 décembre 2024. Aucune nouvelle attribution ultérieure de ces codes n'est attestée. |
-| SY | ALP | prefix | letters | Aleppo | Syrien | non | Historique : code du Gouvernement de salut syrien pour certaines parties du gouvernorat d'Alep. Le Gouvernement de salut a été intégré au gouvernement de transition le 10 décembre 2024. Aucune nouvelle attribution ultérieure de ces codes n'est attestée. |
+| SY | حلب | prefix | letters | Aleppo | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | دمشق | prefix | letters | Damascus | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | درعا | prefix | letters | Daraa | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | دير الزور | prefix | letters | Deir ez-Zor | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | حماة | prefix | letters | Hama | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | الحسكة | prefix | letters | Al-Hasakah | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | حمص | prefix | letters | Homs | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | ادلب | prefix | letters | Idlib | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | اللاذقية | prefix | letters | Latakia | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | القنيطرة | prefix | letters | Quneitra | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. Le gouvernorat de Qouneitra est en grande partie sous contrôle israélien ; au regard du droit international, il appartient à la Syrie, et le plateau du Golan est annexé par Israël. |
+| SY | الرقة | prefix | letters | Raqqa | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | ريف دمشق | prefix | letters | Rif Dimashq | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | السويداء | prefix | letters | As-Suwayda | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | طرطوس | prefix | letters | Tartus | Syrie | non | Historique, série de 1997 : nom du gouvernorat à gauche sur la plaque. Depuis le 1er octobre 2024, les nouvelles plaques nationales ne portent plus de nom de gouvernorat. Les plaques plus anciennes sont encore répandues. |
+| SY | IDL | prefix | letters | Idlib | Syrie | non | Historique : code du Gouvernement de salut syrien à Idlib, à côté du nom arabe du gouvernorat. Le Gouvernement de salut a été intégré au gouvernement de transition le 10 décembre 2024. Aucune nouvelle attribution ultérieure de ces codes n'est attestée. |
+| SY | ALP | prefix | letters | Aleppo | Syrie | non | Historique : code du Gouvernement de salut syrien pour certaines parties du gouvernorat d'Alep. Le Gouvernement de salut a été intégré au gouvernement de transition le 10 décembre 2024. Aucune nouvelle attribution ultérieure de ces codes n'est attestée. |
 | SY | AFR | prefix | letters | Afrin | Aleppo | non | Historique : code du Gouvernement intérimaire syrien dans les zones sous contrôle turc, à côté de عفرين. Le 30 janvier 2025, le Gouvernement intérimaire syrien s'est placé sous l'autorité du gouvernement de transition de Damas. Le territoire était sous occupation turque ; il relève de la Syrie au regard du droit international. Des plaques de ce système ont encore été observées en août 2026 ; aucune nouvelle attribution ultérieure n'est attestée. |
 | SY | AHT | prefix | letters | Akhtarin | Aleppo | non | Historique : code du Gouvernement intérimaire syrien dans les zones sous contrôle turc, à côté de اخترين. Le 30 janvier 2025, le Gouvernement intérimaire syrien s'est placé sous l'autorité du gouvernement de transition de Damas. Le territoire était sous occupation turque ; il relève de la Syrie au regard du droit international. Des plaques de ce système ont encore été observées en août 2026 ; aucune nouvelle attribution ultérieure n'est attestée. |
 | SY | BAB | prefix | letters | Al-Bab | Aleppo | non | Historique : code du Gouvernement intérimaire syrien dans les zones sous contrôle turc, à côté de الباب. Le 30 janvier 2025, le Gouvernement intérimaire syrien s'est placé sous l'autorité du gouvernement de transition de Damas. Le territoire était sous occupation turque ; il relève de la Syrie au regard du droit international. Des plaques de ce système ont encore été observées en août 2026 ; aucune nouvelle attribution ultérieure n'est attestée. |
@@ -8588,384 +8588,384 @@ Sources : [YE](../../sources/YE.md)
 | SY | TBQ | prefix | letters | Al-Tabqah | Raqqa | non | Historique : code de l'Administration autonome du Nord et de l'Est de la Syrie, à côté de الطبقة. Selon Wikipédia, le statut d'attribution est inconnu. L'autorité chargée des transports à Hassaké a suspendu la délivrance des plaques le 31 août 2026 ; fin septembre 2026, les bureaux étaient encore fermés. Le ministre des Transports a annoncé le passage à des plaques nationales uniformes. Fait partie de la Syrie au regard du droit international. |
 | SY | MNB | prefix | letters | Manbij | Aleppo | non | Historique : code de l'Administration autonome du Nord et de l'Est de la Syrie, à côté de منبج. Selon Wikipédia, le statut d'attribution est inconnu. L'autorité chargée des transports à Hassaké a suspendu la délivrance des plaques le 31 août 2026 ; fin septembre 2026, les bureaux étaient encore fermés. Le ministre des Transports a annoncé le passage à des plaques nationales uniformes. Fait partie de la Syrie au regard du droit international. |
 | SY | DRZ | prefix | letters | Deir ez-Zor | Deir ez-Zor | non | Historique : code de l'Administration autonome du Nord et de l'Est de la Syrie, à côté de دير الزور. Selon Wikipédia, le statut d'attribution est inconnu. L'autorité chargée des transports à Hassaké a suspendu la délivrance des plaques le 31 août 2026 ; fin septembre 2026, les bureaux étaient encore fermés. Le ministre des Transports a annoncé le passage à des plaques nationales uniformes. Fait partie de la Syrie au regard du droit international. |
-| SY | BS | embedded | letters | North and East Syria | Syrien | non | Identifiant régional Bakurê Sûriyê sur les plaques de l'Administration autonome, à côté de SYR. Auparavant, on trouvait à cet endroit R pour Rojava. Depuis la suspension à Hassaké le 31 août 2026, il n'est pas attesté que la délivrance se poursuive. |
+| SY | BS | embedded | letters | North and East Syria | Syrie | non | Identifiant régional Bakurê Sûriyê sur les plaques de l'Administration autonome, à côté de SYR. Auparavant, on trouvait à cet endroit R pour Rojava. Depuis la suspension à Hassaké le 31 août 2026, il n'est pas attesté que la délivrance se poursuive. |
 | SY | ܩ ܡ ܫ ܐ | embedded | letters | Qamishli | Al-Hasakah | non | Abréviation syriaque sur les plaques de l'Administration autonome pour le district de Qamichli. |
 | SY | ܚܣܝܟܐ | embedded | letters | Al-Hasakah | Al-Hasakah | non | Nom syriaque sur les plaques de l'Administration autonome pour le district de Hassaké. |
-| TH | กรุงเทพมหานคร | suffix | letters | Bangkok | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สมุทรปราการ | suffix | letters | Samut Prakan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นนทบุรี | suffix | letters | Nonthaburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ปทุมธานี | suffix | letters | Pathum Thani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พระนครศรีอยุธยา | suffix | letters | Phra Nakhon Si Ayutthaya | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อ่างทอง | suffix | letters | Ang Thong | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ลพบุรี | suffix | letters | Lop Buri | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สิงห์บุรี | suffix | letters | Sing Buri | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ชัยนาท | suffix | letters | Chai Nat | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สระบุรี | suffix | letters | Saraburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ชลบุรี | suffix | letters | Chon Buri | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ระยอง | suffix | letters | Rayong | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | จันทบุรี | suffix | letters | Chanthaburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ตราด | suffix | letters | Trat | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ฉะเชิงเทรา | suffix | letters | Chachoengsao | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ปราจีนบุรี | suffix | letters | Prachin Buri | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครนายก | suffix | letters | Nakhon Nayok | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สระแก้ว | suffix | letters | Sa Kaeo | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครราชสีมา | suffix | letters | Nakhon Ratchasima | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | บุรีรัมย์ | suffix | letters | Buri Ram | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สุรินทร์ | suffix | letters | Surin | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ศรีสะเกษ | suffix | letters | Si Sa Ket | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อุบลราชธานี | suffix | letters | Ubon Ratchathani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ยโสธร | suffix | letters | Yasothon | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ชัยภูมิ | suffix | letters | Chaiyaphum | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อำนาจเจริญ | suffix | letters | Amnat Charoen | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | บึงกาฬ | suffix | letters | Bueng Kan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Province depuis 2011. |
-| TH | หนองบัวลำภู | suffix | letters | Nong Bua Lam Phu | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ขอนแก่น | suffix | letters | Khon Kaen | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อุดรธานี | suffix | letters | Udon Thani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | เลย | suffix | letters | Loei | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | หนองคาย | suffix | letters | Nong Khai | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | มหาสารคาม | suffix | letters | Maha Sarakham | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ร้อยเอ็ด | suffix | letters | Roi Et | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | กาฬสินธุ์ | suffix | letters | Kalasin | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สกลนคร | suffix | letters | Sakon Nakhon | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครพนม | suffix | letters | Nakhon Phanom | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | มุกดาหาร | suffix | letters | Mukdahan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | เชียงใหม่ | suffix | letters | Chiang Mai | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ลำพูน | suffix | letters | Lamphun | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ลำปาง | suffix | letters | Lampang | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อุตรดิตถ์ | suffix | letters | Uttaradit | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | แพร่ | suffix | letters | Phrae | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | น่าน | suffix | letters | Nan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พะเยา | suffix | letters | Phayao | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | เชียงราย | suffix | letters | Chiang Rai | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | แม่ฮ่องสอน | suffix | letters | Mae Hong Son | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครสวรรค์ | suffix | letters | Nakhon Sawan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | อุทัยธานี | suffix | letters | Uthai Thani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | กำแพงเพชร | suffix | letters | Kamphaeng Phet | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ตาก | suffix | letters | Tak | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สุโขทัย | suffix | letters | Sukhothai | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พิษณุโลก | suffix | letters | Phitsanulok | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พิจิตร | suffix | letters | Phichit | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | เพชรบูรณ์ | suffix | letters | Phetchabun | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ราชบุรี | suffix | letters | Ratchaburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | กาญจนบุรี | suffix | letters | Kanchanaburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สุพรรณบุรี | suffix | letters | Suphan Buri | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครปฐม | suffix | letters | Nakhon Pathom | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สมุทรสาคร | suffix | letters | Samut Sakhon | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สมุทรสงคราม | suffix | letters | Samut Songkhram | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | เพชรบุรี | suffix | letters | Phetchaburi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ประจวบคีรีขันธ์ | suffix | letters | Prachuap Khiri Khan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | นครศรีธรรมราช | suffix | letters | Nakhon Si Thammarat | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | กระบี่ | suffix | letters | Krabi | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พังงา | suffix | letters | Phangnga | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ภูเก็ต | suffix | letters | Phuket | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สุราษฎร์ธานี | suffix | letters | Surat Thani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ระนอง | suffix | letters | Ranong | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ชุมพร | suffix | letters | Chumphon | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สงขลา | suffix | letters | Songkhla | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | สตูล | suffix | letters | Satun | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ตรัง | suffix | letters | Trang | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | พัทลุง | suffix | letters | Phatthalung | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ปัตตานี | suffix | letters | Pattani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| TH | ยะลา | suffix | letters | Yala | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Le district de Betong dispose en outre de sa propre plaque, เบตง. |
-| TH | นราธิวาส | suffix | letters | Narathiwat | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | กรุงเทพมหานคร | suffix | letters | Bangkok | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สมุทรปราการ | suffix | letters | Samut Prakan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นนทบุรี | suffix | letters | Nonthaburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ปทุมธานี | suffix | letters | Pathum Thani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พระนครศรีอยุธยา | suffix | letters | Phra Nakhon Si Ayutthaya | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อ่างทอง | suffix | letters | Ang Thong | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ลพบุรี | suffix | letters | Lop Buri | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สิงห์บุรี | suffix | letters | Sing Buri | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ชัยนาท | suffix | letters | Chai Nat | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สระบุรี | suffix | letters | Saraburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ชลบุรี | suffix | letters | Chon Buri | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ระยอง | suffix | letters | Rayong | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | จันทบุรี | suffix | letters | Chanthaburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ตราด | suffix | letters | Trat | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ฉะเชิงเทรา | suffix | letters | Chachoengsao | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ปราจีนบุรี | suffix | letters | Prachin Buri | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครนายก | suffix | letters | Nakhon Nayok | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สระแก้ว | suffix | letters | Sa Kaeo | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครราชสีมา | suffix | letters | Nakhon Ratchasima | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | บุรีรัมย์ | suffix | letters | Buri Ram | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สุรินทร์ | suffix | letters | Surin | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ศรีสะเกษ | suffix | letters | Si Sa Ket | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อุบลราชธานี | suffix | letters | Ubon Ratchathani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ยโสธร | suffix | letters | Yasothon | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ชัยภูมิ | suffix | letters | Chaiyaphum | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อำนาจเจริญ | suffix | letters | Amnat Charoen | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | บึงกาฬ | suffix | letters | Bueng Kan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Province depuis 2011. |
+| TH | หนองบัวลำภู | suffix | letters | Nong Bua Lam Phu | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ขอนแก่น | suffix | letters | Khon Kaen | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อุดรธานี | suffix | letters | Udon Thani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | เลย | suffix | letters | Loei | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | หนองคาย | suffix | letters | Nong Khai | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | มหาสารคาม | suffix | letters | Maha Sarakham | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ร้อยเอ็ด | suffix | letters | Roi Et | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | กาฬสินธุ์ | suffix | letters | Kalasin | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สกลนคร | suffix | letters | Sakon Nakhon | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครพนม | suffix | letters | Nakhon Phanom | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | มุกดาหาร | suffix | letters | Mukdahan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | เชียงใหม่ | suffix | letters | Chiang Mai | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ลำพูน | suffix | letters | Lamphun | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ลำปาง | suffix | letters | Lampang | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อุตรดิตถ์ | suffix | letters | Uttaradit | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | แพร่ | suffix | letters | Phrae | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | น่าน | suffix | letters | Nan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พะเยา | suffix | letters | Phayao | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | เชียงราย | suffix | letters | Chiang Rai | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | แม่ฮ่องสอน | suffix | letters | Mae Hong Son | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครสวรรค์ | suffix | letters | Nakhon Sawan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | อุทัยธานี | suffix | letters | Uthai Thani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | กำแพงเพชร | suffix | letters | Kamphaeng Phet | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ตาก | suffix | letters | Tak | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สุโขทัย | suffix | letters | Sukhothai | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พิษณุโลก | suffix | letters | Phitsanulok | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พิจิตร | suffix | letters | Phichit | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | เพชรบูรณ์ | suffix | letters | Phetchabun | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ราชบุรี | suffix | letters | Ratchaburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | กาญจนบุรี | suffix | letters | Kanchanaburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สุพรรณบุรี | suffix | letters | Suphan Buri | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครปฐม | suffix | letters | Nakhon Pathom | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สมุทรสาคร | suffix | letters | Samut Sakhon | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สมุทรสงคราม | suffix | letters | Samut Songkhram | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | เพชรบุรี | suffix | letters | Phetchaburi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ประจวบคีรีขันธ์ | suffix | letters | Prachuap Khiri Khan | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | นครศรีธรรมราช | suffix | letters | Nakhon Si Thammarat | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | กระบี่ | suffix | letters | Krabi | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พังงา | suffix | letters | Phangnga | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ภูเก็ต | suffix | letters | Phuket | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สุราษฎร์ธานี | suffix | letters | Surat Thani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ระนอง | suffix | letters | Ranong | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ชุมพร | suffix | letters | Chumphon | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สงขลา | suffix | letters | Songkhla | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | สตูล | suffix | letters | Satun | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ตรัง | suffix | letters | Trang | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | พัทลุง | suffix | letters | Phatthalung | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ปัตตานี | suffix | letters | Pattani | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
+| TH | ยะลา | suffix | letters | Yala | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Le district de Betong dispose en outre de sa propre plaque, เบตง. |
+| TH | นราธิวาส | suffix | letters | Narathiwat | Thaïlande | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
 | TH | เบตง | suffix | letters | Betong | Yala | oui | Seul district doté de son propre bureau d'immatriculation ; translittération « Betong » au lieu du nom de la province. |
-| TH | 01 | embedded | numbers | Bangkok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 10 | embedded | numbers | Chai Nat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 11 | embedded | numbers | Sing Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 12 | embedded | numbers | Lop Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 13 | embedded | numbers | Ang Thong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 14 | embedded | numbers | Saraburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 15 | embedded | numbers | Phra Nakhon Si Ayutthaya | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 16 | embedded | numbers | Pathum Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 17 | embedded | numbers | Nonthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 18 | embedded | numbers | Samut Prakan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 20 | embedded | numbers | Nakhon Nayok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 21 | embedded | numbers | Prachin Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 22 | embedded | numbers | Chachoengsao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 23 | embedded | numbers | Chon Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 24 | embedded | numbers | Rayong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 25 | embedded | numbers | Chanthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 26 | embedded | numbers | Trat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 27 | embedded | numbers | Sa Kaeo | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 30 | embedded | numbers | Chaiyaphum | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 31 | embedded | numbers | Yasothon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 32 | embedded | numbers | Ubon Ratchathani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 33 | embedded | numbers | Si Sa Ket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 34 | embedded | numbers | Buri Ram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 35 | embedded | numbers | Nakhon Ratchasima | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 36 | embedded | numbers | Surin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 37 | embedded | numbers | Amnat Charoen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 38 | embedded | numbers | Bueng Kan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). Attesté comme code de plaque uniquement par matriculasdelmundo. |
-| TH | 401 | embedded | numbers | Nong Bua Lam Phu | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). À trois chiffres. |
-| TH | 40 | embedded | numbers | Nong Khai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 41 | embedded | numbers | Loei | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 42 | embedded | numbers | Udon Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 43 | embedded | numbers | Nakhon Phanom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 44 | embedded | numbers | Sakon Nakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 45 | embedded | numbers | Khon Kaen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 46 | embedded | numbers | Kalasin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 47 | embedded | numbers | Maha Sarakham | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 48 | embedded | numbers | Roi Et | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 49 | embedded | numbers | Mukdahan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 50 | embedded | numbers | Chiang Rai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 51 | embedded | numbers | Mae Hong Son | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 52 | embedded | numbers | Chiang Mai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 53 | embedded | numbers | Phayao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 54 | embedded | numbers | Nan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 55 | embedded | numbers | Lamphun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 56 | embedded | numbers | Lampang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 57 | embedded | numbers | Phrae | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 60 | embedded | numbers | Uttaradit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 61 | embedded | numbers | Sukhothai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 62 | embedded | numbers | Tak | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 63 | embedded | numbers | Phitsanulok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 64 | embedded | numbers | Kamphaeng Phet | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 65 | embedded | numbers | Phichit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 66 | embedded | numbers | Phetchabun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 67 | embedded | numbers | Nakhon Sawan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 68 | embedded | numbers | Uthai Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 70 | embedded | numbers | Suphan Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 71 | embedded | numbers | Kanchanaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 72 | embedded | numbers | Nakhon Pathom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 73 | embedded | numbers | Ratchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 74 | embedded | numbers | Samut Sakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 75 | embedded | numbers | Samut Songkhram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 76 | embedded | numbers | Phetchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 77 | embedded | numbers | Prachuap Khiri Khan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 80 | embedded | numbers | Chumphon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 81 | embedded | numbers | Ranong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 82 | embedded | numbers | Surat Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 83 | embedded | numbers | Phangnga | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 84 | embedded | numbers | Nakhon Si Thammarat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 85 | embedded | numbers | Krabi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 86 | embedded | numbers | Phuket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 90 | embedded | numbers | Phatthalung | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 91 | embedded | numbers | Trang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 92 | embedded | numbers | Songkhla | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 93 | embedded | numbers | Satun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 94 | embedded | numbers | Pattani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 95 | embedded | numbers | Yala | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | 96 | embedded | numbers | Narathiwat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
-| TH | ก.ท. | prefix | letters | Bangkok | Thailand | non | Historique, jusqu'en 1975 : abréviation de la province disposée verticalement à gauche (ก.ท. = Krung Thep). |
-| TH | กทม | suffix | letters | Bangkok | Thailand | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant กรุงเทพมหานคร. |
-| TH | ชม | suffix | letters | Chiang Mai | Thailand | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant เชียงใหม่. |
-| TJ | 01 | suffix | numbers | Dushanbe | Tadschikistan | non | Depuis 2010, en fin de plaque. Asia-Plus, 17.01.2023 : les combinaisons de lettres du code 01 à Douchanbé étaient épuisées et les nouvelles immatriculations ont reçu 10. Wikipédia en tadjik : 05 et 10 à partir de 2023. Wikipédia en anglais continue de répertorier 01 pour Douchanbé. |
-| TJ | 02 | suffix | numbers | Sughd Region | Tadschikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : dans les régions, l'attribution de 02, 03 et 04 se poursuivait. |
-| TJ | 03 | suffix | numbers | Khatlon Region | Tadschikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : l'attribution se poursuivait. |
-| TJ | 04 | suffix | numbers | Gorno-Badakhshan | Tadschikistan | oui | Depuis 2010, en fin de plaque. Province autonome du Haut-Badakhchan. Asia-Plus 2023 : l'attribution se poursuivait. |
-| TJ | 05 | suffix | numbers | Dushanbe | Tadschikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en tadjik et Asia-Plus 2023 : toujours en usage. |
-| TJ | 06 | suffix | numbers | Sughd Region | Tadschikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en anglais et en russe. La courte page en tadjik n'indique que 02 pour Sughd. |
-| TJ | 07 | suffix | numbers | Districts of Republican Subordination | Tadschikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
-| TJ | 08 | suffix | numbers | Districts of Republican Subordination | Tadschikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
-| TJ | 10 | suffix | numbers | Dushanbe | Tadschikistan | oui | Depuis janvier 2023 à la place de 01, car les combinaisons du code 01 étaient épuisées (Asia-Plus, Inspection d'État de la circulation). Wikipédia en russe et en tadjik. |
-| TJ | 20 | suffix | numbers | Sughd Region | Tadschikistan | non | Uniquement Wikipédia en russe et les catalogues fondés sur cette source. Les pages en anglais et en tadjik ainsi qu'Asia-Plus 2023 ne mentionnent pas 20. Il n'est pas confirmé qu'il soit actuellement attribué ; le code n'est donc pas répertorié comme actif. |
-| TJ | 01 | suffix | numbers | Dushanbe | Tadschikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. Le code 01 s'appliquait alors aussi aux districts de subordination républicaine. Même code numérique que dans la série introduite en 2010 ; entrée distincte, car 01 couvrait alors aussi les districts de subordination républicaine. |
-| TJ | 02 | suffix | numbers | Sughd Region | Tadschikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
-| TJ | 03 | suffix | numbers | Khatlon Region | Tadschikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
-| TJ | 04 | suffix | numbers | Gorno-Badakhshan | Tadschikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
-| TJ | ДБ | suffix | letters | Dushanbe | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. Wikipédia en russe indique ДБ pour les districts de subordination républicaine également. |
-| TJ | СБ | suffix | letters | Dushanbe | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique ; nom plus ancien : Stalinabad. Wikipédia en russe indique СБ pour les districts de subordination républicaine également. |
-| TJ | ЛБ | suffix | letters | Sughd Region | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, oblast de Leninabad. |
-| TJ | ХТ | suffix | letters | Khatlon Region | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, à partir de 1988. |
-| TJ | ГБ | suffix | letters | Gorno-Badakhshan | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. |
-| TJ | КЮ | suffix | letters | Kulob Region | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
-| TJ | ТД | suffix | letters | Kurgan-Tyube Region | Tadschikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. Wikipédia en anglais, en russe et en allemand : ТД. |
-| TL | OE | prefix | letters | Oe-Cusse Ambeno | Osttimor | oui | Délivrance de plaques authentiques à Oe-Cusse à partir du 19.10.2022. Code OE d'après une photo de plaque et Wikipédia en allemand ; voiture particulière OE·##·###, moto OE·####, avec TL en dessous. |
-| TL | DF | prefix | letters | Timor Timur | Indonesien | non | Historique, 1976–1999 : code provincial indonésien pendant l'occupation. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
+| TH | 01 | embedded | numbers | Bangkok | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 10 | embedded | numbers | Chai Nat | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 11 | embedded | numbers | Sing Buri | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 12 | embedded | numbers | Lop Buri | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 13 | embedded | numbers | Ang Thong | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 14 | embedded | numbers | Saraburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 15 | embedded | numbers | Phra Nakhon Si Ayutthaya | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 16 | embedded | numbers | Pathum Thani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 17 | embedded | numbers | Nonthaburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 18 | embedded | numbers | Samut Prakan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 20 | embedded | numbers | Nakhon Nayok | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 21 | embedded | numbers | Prachin Buri | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 22 | embedded | numbers | Chachoengsao | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 23 | embedded | numbers | Chon Buri | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 24 | embedded | numbers | Rayong | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 25 | embedded | numbers | Chanthaburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 26 | embedded | numbers | Trat | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 27 | embedded | numbers | Sa Kaeo | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 30 | embedded | numbers | Chaiyaphum | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 31 | embedded | numbers | Yasothon | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 32 | embedded | numbers | Ubon Ratchathani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 33 | embedded | numbers | Si Sa Ket | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 34 | embedded | numbers | Buri Ram | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 35 | embedded | numbers | Nakhon Ratchasima | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 36 | embedded | numbers | Surin | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 37 | embedded | numbers | Amnat Charoen | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 38 | embedded | numbers | Bueng Kan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). Attesté comme code de plaque uniquement par matriculasdelmundo. |
+| TH | 401 | embedded | numbers | Nong Bua Lam Phu | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). À trois chiffres. |
+| TH | 40 | embedded | numbers | Nong Khai | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 41 | embedded | numbers | Loei | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 42 | embedded | numbers | Udon Thani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 43 | embedded | numbers | Nakhon Phanom | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 44 | embedded | numbers | Sakon Nakhon | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 45 | embedded | numbers | Khon Kaen | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 46 | embedded | numbers | Kalasin | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 47 | embedded | numbers | Maha Sarakham | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 48 | embedded | numbers | Roi Et | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 49 | embedded | numbers | Mukdahan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 50 | embedded | numbers | Chiang Rai | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 51 | embedded | numbers | Mae Hong Son | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 52 | embedded | numbers | Chiang Mai | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 53 | embedded | numbers | Phayao | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 54 | embedded | numbers | Nan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 55 | embedded | numbers | Lamphun | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 56 | embedded | numbers | Lampang | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 57 | embedded | numbers | Phrae | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 60 | embedded | numbers | Uttaradit | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 61 | embedded | numbers | Sukhothai | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 62 | embedded | numbers | Tak | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 63 | embedded | numbers | Phitsanulok | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 64 | embedded | numbers | Kamphaeng Phet | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 65 | embedded | numbers | Phichit | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 66 | embedded | numbers | Phetchabun | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 67 | embedded | numbers | Nakhon Sawan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 68 | embedded | numbers | Uthai Thani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 70 | embedded | numbers | Suphan Buri | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 71 | embedded | numbers | Kanchanaburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 72 | embedded | numbers | Nakhon Pathom | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 73 | embedded | numbers | Ratchaburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 74 | embedded | numbers | Samut Sakhon | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 75 | embedded | numbers | Samut Songkhram | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 76 | embedded | numbers | Phetchaburi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 77 | embedded | numbers | Prachuap Khiri Khan | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 80 | embedded | numbers | Chumphon | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 81 | embedded | numbers | Ranong | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 82 | embedded | numbers | Surat Thani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 83 | embedded | numbers | Phangnga | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 84 | embedded | numbers | Nakhon Si Thammarat | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 85 | embedded | numbers | Krabi | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 86 | embedded | numbers | Phuket | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 90 | embedded | numbers | Phatthalung | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 91 | embedded | numbers | Trang | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 92 | embedded | numbers | Songkhla | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 93 | embedded | numbers | Satun | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 94 | embedded | numbers | Pattani | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 95 | embedded | numbers | Yala | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | 96 | embedded | numbers | Narathiwat | Thaïlande | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| TH | ก.ท. | prefix | letters | Bangkok | Thaïlande | non | Historique, jusqu'en 1975 : abréviation de la province disposée verticalement à gauche (ก.ท. = Krung Thep). |
+| TH | กทม | suffix | letters | Bangkok | Thaïlande | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant กรุงเทพมหานคร. |
+| TH | ชม | suffix | letters | Chiang Mai | Thaïlande | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant เชียงใหม่. |
+| TJ | 01 | suffix | numbers | Dushanbe | Tadjikistan | non | Depuis 2010, en fin de plaque. Asia-Plus, 17 janvier 2023 : les combinaisons de lettres du code 01 à Douchanbé étaient épuisées et les nouvelles immatriculations ont reçu 10. Wikipédia en tadjik : 05 et 10 à partir de 2023. Wikipédia en anglais continue de répertorier 01 pour Douchanbé. |
+| TJ | 02 | suffix | numbers | Sughd Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : dans les régions, l'attribution de 02, 03 et 04 se poursuivait. |
+| TJ | 03 | suffix | numbers | Khatlon Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : l'attribution se poursuivait. |
+| TJ | 04 | suffix | numbers | Gorno-Badakhshan | Tadjikistan | oui | Depuis 2010, en fin de plaque. Province autonome du Haut-Badakhchan. Asia-Plus 2023 : l'attribution se poursuivait. |
+| TJ | 05 | suffix | numbers | Dushanbe | Tadjikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en tadjik et Asia-Plus 2023 : toujours en usage. |
+| TJ | 06 | suffix | numbers | Sughd Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en anglais et en russe. La courte page en tadjik n'indique que 02 pour Sughd. |
+| TJ | 07 | suffix | numbers | Districts of Republican Subordination | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
+| TJ | 08 | suffix | numbers | Districts of Republican Subordination | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
+| TJ | 10 | suffix | numbers | Dushanbe | Tadjikistan | oui | Depuis janvier 2023 à la place de 01, car les combinaisons du code 01 étaient épuisées (Asia-Plus, Inspection d'État de la circulation). Wikipédia en russe et en tadjik. |
+| TJ | 20 | suffix | numbers | Sughd Region | Tadjikistan | non | Uniquement Wikipédia en russe et les catalogues fondés sur cette source. Les pages en anglais et en tadjik ainsi qu'Asia-Plus 2023 ne mentionnent pas 20. Il n'est pas confirmé qu'il soit actuellement attribué ; le code n'est donc pas répertorié comme actif. |
+| TJ | 01 | suffix | numbers | Dushanbe | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. Le code 01 s'appliquait alors aussi aux districts de subordination républicaine. Même code numérique que dans la série introduite en 2010 ; entrée distincte, car 01 couvrait alors aussi les districts de subordination républicaine. |
+| TJ | 02 | suffix | numbers | Sughd Region | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
+| TJ | 03 | suffix | numbers | Khatlon Region | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
+| TJ | 04 | suffix | numbers | Gorno-Badakhshan | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
+| TJ | ДБ | suffix | letters | Dushanbe | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. Wikipédia en russe indique ДБ pour les districts de subordination républicaine également. |
+| TJ | СБ | suffix | letters | Dushanbe | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique ; nom plus ancien : Stalinabad. Wikipédia en russe indique СБ pour les districts de subordination républicaine également. |
+| TJ | ЛБ | suffix | letters | Sughd Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, oblast de Leninabad. |
+| TJ | ХТ | suffix | letters | Khatlon Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, à partir de 1988. |
+| TJ | ГБ | suffix | letters | Gorno-Badakhshan | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. |
+| TJ | КЮ | suffix | letters | Kulob Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
+| TJ | ТД | suffix | letters | Kurgan-Tyube Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. Wikipédia en anglais, en russe et en allemand : ТД. |
+| TL | OE | prefix | letters | Oe-Cusse Ambeno | Timor oriental | oui | Délivrance de plaques authentiques à Oe-Cusse à partir du 19 octobre 2022. Code OE d'après une photo de plaque et Wikipédia en allemand ; voiture particulière OE·##·###, moto OE·####, avec TL en dessous. |
+| TL | DF | prefix | letters | Timor Timur | Indonésie | non | Historique, 1976–1999 : code provincial indonésien pendant l'occupation. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
 | TL | T | prefix | letters | Timor | Portugal | non | Historique, jusqu'en 1975 : plaque coloniale du Timor portugais, format T-##-##. |
 | TL | TP | prefix | letters | Timor Português | Portugal | non | Historique, jusqu'en 1975 : identifiant colonial alternatif utilisé parallèlement à T. |
-| TM | AG | suffix | letters | Ashgabat | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Ville. |
-| TM | AH | suffix | letters | Ahal Region | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
-| TM | AK | suffix | letters | Arkadag | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Ville à statut spécial depuis 2023. L'article de Wikipédia en anglais consacré à Arkadag indique l'immatriculation AK ; l'article de Wikipédia en russe sur les plaques d'immatriculation également. L'article de Wikipédia en allemand sur les plaques d'immatriculation ne mentionne pas AK. |
-| TM | BN | suffix | letters | Balkan Region | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. Ce n'est pas BL ; BL était le code soviétique à partir de 1991. |
-| TM | DZ | suffix | letters | Dashoguz Region | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
-| TM | LB | suffix | letters | Lebap Region | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
-| TM | MR | suffix | letters | Mary Region | Turkmenistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
-| TM | АШ | suffix | letters | Ashgabat | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; s'appliquait aussi à ce qui est devenu plus tard Ahal. |
-| TM | АШ | suffix | letters | Ahal Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; même code qu'Achgabat. |
-| TM | МХ | suffix | letters | Mary Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| TM | НТ | suffix | letters | Balkan Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
-| TM | БЛ | suffix | letters | Balkan Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, à partir de 1991. Wikipédia en russe et en allemand. Wikipédia en anglais indique НТ et un code ТР pour l'ensemble de la RSS ; ТР n'est pas inclus comme code régional. |
-| TM | ТЗ | suffix | letters | Dashoguz Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
-| TM | ЧР | suffix | letters | Lebap Region | Turkmenistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, Tchardjou. |
-| TW | 北 | prefix | letters | Taihoku | Taiwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Taihoku (臺北州). Taïwan est placée sous l'administration de la République de Chine ; la République populaire de Chine revendique ce territoire. |
-| TW | 新 | prefix | letters | Shinchiku | Taiwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Shinchiku (新竹州). |
-| TW | 中 | prefix | letters | Taichu | Taiwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Taichū (臺中州). |
-| TW | 南 | prefix | letters | Tainan | Taiwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Tainan (臺南州). |
-| TW | 高 | prefix | letters | Takao | Taiwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Takao (高雄州). |
-| TW | 花 | prefix | letters | Karenko | Taiwan | non | Historique 1921–1946, période coloniale japonaise : district administratif de Karenkō (花蓮港廳). |
-| TW | 東 | prefix | letters | Taito | Taiwan | non | Historique 1921–1946, période coloniale japonaise : district administratif de Taitō (臺東廳). |
-| TW | 澎 | prefix | letters | Hoko | Taiwan | non | Historique : district administratif de Hōko (澎湖廳), créé en 1926 ; relevait auparavant de la compétence de Takao. |
-| TW | 臺 | suffix | letters | Taiwan | Taiwan | non | Historique, de juin 1946 environ à avril 1947 : format transitoire 國…臺 avec le caractère provincial 臺 à la fin (國臺字臨時號牌). À partir de 1947, le caractère final a été supprimé. |
-| TW | 14 | prefix | numbers | Fujian | Taiwan | non | Historique, 1949–1975 : code provincial de la République de Chine pour le Fujian, utilisé à Taïwan pour Kinmen et Lienchiang (Matsu). Lienchiang a continué d'attribuer ce code jusqu'à la création de son propre bureau d'immatriculation. |
-| TW | 15 | prefix | numbers | Taiwan | Taiwan | non | Historique, 1949–1975 : code provincial de la province de Taïwan dans le système de numérotation de la République de Chine. |
-| TW | 70 | prefix | numbers | Taipeh | Taiwan | non | Historique, de 1969/1970 environ à 1975 : code propre à la ville de Taipei après son élévation, en 1967, au rang de municipalité relevant directement du gouvernement. |
-| TW | 省 | prefix | letters | Taiwan | Taiwan | non | Historique, 1975–1978 : plaques de la province de Taïwan, avec une ligne de série allant de 省一 à 省卅二. |
-| TW | 市 | prefix | letters | Taipeh | Taiwan | non | Historique, 1975–1978 : plaques de la ville de Taipei, avec une ligne de série allant de 市一 à 市十一. |
-| TW | 金 | prefix | letters | Kinmen | Taiwan | non | Historique, 1975–1978 : plaques du comté de Kinmen. |
-| TW | 台北市 | prefix | letters | Taipeh | Taiwan | non | Historique, 1984–1995 comme en-tête du bureau d'immatriculation de la ville de Taipei ; 1992–2006 de nouveau comme en-tête de la ville de Taipei sur la série de 1992. Sans indication de lieu depuis le 1er janvier 2007. La graphie sur la plaque était 台北市. |
-| TW | 高雄市 | prefix | letters | Kaohsiung | Taiwan | non | Historique, 1984–1995 comme en-tête du bureau d'immatriculation de Kaohsiung ; 1992–2006 comme en-tête de la ville de Kaohsiung. Sans indication de lieu depuis le 1er janvier 2007. |
-| TW | 台北所 | prefix | letters | Taipeh-Stelle | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Taipei pour le comté de Taipei ainsi que Yilan et Hualien. |
-| TW | 新竹所 | prefix | letters | Hsinchu-Stelle | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Hsinchu pour Taoyuan, Hsinchu et Miaoli. |
-| TW | 台中所 | prefix | letters | Taichung-Stelle | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Taichung pour Taichung, Changhua et Nantou. |
-| TW | 嘉義所 | prefix | letters | Chiayi-Stelle | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Chiayi pour Yunlin, Chiayi et Tainan. |
-| TW | 高雄所 | prefix | letters | Kaohsiung-Stelle | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Kaohsiung pour le comté de Kaohsiung ainsi que Pingtung, Taitung et Penghu. |
-| TW | 金門所 | prefix | letters | Kinmen | Taiwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Kinmen. Kinmen se trouve au large des côtes du Fujian et est administré par la République de Chine. |
-| TW | 台灣省 | prefix | letters | Taiwan | Taiwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête de la province de Taïwan. Depuis le 1er janvier 2007, les nouvelles plaques ne portent plus d'indication territoriale. Les plaques plus anciennes peuvent encore afficher l'inscription. |
-| TW | 金門縣 | prefix | letters | Kinmen | Taiwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête du comté de Kinmen. |
-| TW | 連江縣 | prefix | letters | Lienchiang | Taiwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête du comté de Lienchiang (Matsu). À Lienchiang, les plaques de la série 1984–1995 ne portaient pas d'en-tête. |
-| UZ | 01 | prefix | numbers | Tashkent | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 01–09. |
-| UZ | 02 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 03 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 04 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 05 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 06 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 07 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 08 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 09 | prefix | numbers | Tashkent | Usbekistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 10 | prefix | numbers | Tashkent Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 10–19. |
-| UZ | 11 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 12 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 13 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 14 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 15 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 16 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 17 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 18 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 19 | prefix | numbers | Tashkent Region | Usbekistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 20 | prefix | numbers | Sirdaryo Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 20–24. |
-| UZ | 21 | prefix | numbers | Sirdaryo Region | Usbekistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 22 | prefix | numbers | Sirdaryo Region | Usbekistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 23 | prefix | numbers | Sirdaryo Region | Usbekistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 24 | prefix | numbers | Sirdaryo Region | Usbekistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 25 | prefix | numbers | Jizzakh Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 25–29. |
-| UZ | 26 | prefix | numbers | Jizzakh Region | Usbekistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 27 | prefix | numbers | Jizzakh Region | Usbekistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 28 | prefix | numbers | Jizzakh Region | Usbekistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 29 | prefix | numbers | Jizzakh Region | Usbekistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 30 | prefix | numbers | Samarkand Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 30–39. |
-| UZ | 31 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 32 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 33 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 34 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 35 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 36 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 37 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 38 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 39 | prefix | numbers | Samarkand Region | Usbekistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 40 | prefix | numbers | Fergana Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 40–49. |
-| UZ | 41 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 42 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 43 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 44 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 45 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 46 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 47 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 48 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 49 | prefix | numbers | Fergana Region | Usbekistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 50 | prefix | numbers | Namangan Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 50–59. |
-| UZ | 51 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 52 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 53 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 54 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 55 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 56 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 57 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 58 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 59 | prefix | numbers | Namangan Region | Usbekistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 60 | prefix | numbers | Andijan Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 60–69. |
-| UZ | 61 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 62 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 63 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 64 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 65 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 66 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 67 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 68 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 69 | prefix | numbers | Andijan Region | Usbekistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 70 | prefix | numbers | Kashkadarya Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 70–74. |
-| UZ | 71 | prefix | numbers | Kashkadarya Region | Usbekistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 72 | prefix | numbers | Kashkadarya Region | Usbekistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 73 | prefix | numbers | Kashkadarya Region | Usbekistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 74 | prefix | numbers | Kashkadarya Region | Usbekistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 75 | prefix | numbers | Surkhandarya Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 75–79. |
-| UZ | 76 | prefix | numbers | Surkhandarya Region | Usbekistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 77 | prefix | numbers | Surkhandarya Region | Usbekistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 78 | prefix | numbers | Surkhandarya Region | Usbekistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 79 | prefix | numbers | Surkhandarya Region | Usbekistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 80 | prefix | numbers | Bukhara Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 80–84. |
-| UZ | 81 | prefix | numbers | Bukhara Region | Usbekistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 82 | prefix | numbers | Bukhara Region | Usbekistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 83 | prefix | numbers | Bukhara Region | Usbekistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 84 | prefix | numbers | Bukhara Region | Usbekistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 85 | prefix | numbers | Navoiy Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 85–89. |
-| UZ | 86 | prefix | numbers | Navoiy Region | Usbekistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 87 | prefix | numbers | Navoiy Region | Usbekistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 88 | prefix | numbers | Navoiy Region | Usbekistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 89 | prefix | numbers | Navoiy Region | Usbekistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 90 | prefix | numbers | Khorezm Region | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 90–94. |
-| UZ | 91 | prefix | numbers | Khorezm Region | Usbekistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 92 | prefix | numbers | Khorezm Region | Usbekistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 93 | prefix | numbers | Khorezm Region | Usbekistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 94 | prefix | numbers | Khorezm Region | Usbekistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 95 | prefix | numbers | Karakalpakstan | Usbekistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 95–99. |
-| UZ | 96 | prefix | numbers | Karakalpakstan | Usbekistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 97 | prefix | numbers | Karakalpakstan | Usbekistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 98 | prefix | numbers | Karakalpakstan | Usbekistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 99 | prefix | numbers | Karakalpakstan | Usbekistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 08.09.2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
-| UZ | 10 | prefix | numbers | Tashkent | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 30 | prefix | numbers | Tashkent | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 11 | prefix | numbers | Tashkent Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 12 | prefix | numbers | Sirdaryo Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 13 | prefix | numbers | Jizzakh Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 14 | prefix | numbers | Samarkand Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 15 | prefix | numbers | Fergana Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 16 | prefix | numbers | Namangan Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 17 | prefix | numbers | Andijan Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 18 | prefix | numbers | Kashkadarya Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 19 | prefix | numbers | Surkhandarya Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 20 | prefix | numbers | Bukhara Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 21 | prefix | numbers | Navoiy Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 22 | prefix | numbers | Khorezm Region | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | 23 | prefix | numbers | Karakalpakstan | Usbekistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
-| UZ | ТН | suffix | letters | Tashkent | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique, ville. |
-| UZ | ТЯ | suffix | letters | Tashkent | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique, deuxième série de la ville. Uniquement Wikipédia en allemand ; Wikipédia en russe n'indique que ТН pour Tachkent. |
-| UZ | ТШ | suffix | letters | Tashkent Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | СИ | suffix | letters | Sirdaryo Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | ДД | suffix | letters | Jizzakh Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | СН | suffix | letters | Samarkand Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | ФЕ | suffix | letters | Fergana Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | НА | suffix | letters | Namangan Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | АН | suffix | letters | Andijan Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | КФ | suffix | letters | Kashkadarya Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | СД | suffix | letters | Surkhandarya Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | БХ | suffix | letters | Bukhara Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | НВ | suffix | letters | Navoiy Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | ХЗ | suffix | letters | Khorezm Region | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
-| UZ | КП | suffix | letters | Karakalpakstan | Usbekistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| TM | AG | suffix | letters | Ashgabat | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Ville. |
+| TM | AH | suffix | letters | Ahal Region | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
+| TM | AK | suffix | letters | Arkadag | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Ville à statut spécial depuis 2023. L'article de Wikipédia en anglais consacré à Arkadag indique l'immatriculation AK ; l'article de Wikipédia en russe sur les plaques d'immatriculation également. L'article de Wikipédia en allemand sur les plaques d'immatriculation ne mentionne pas AK. |
+| TM | BN | suffix | letters | Balkan Region | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. Ce n'est pas BL ; BL était le code soviétique à partir de 1991. |
+| TM | DZ | suffix | letters | Dashoguz Region | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
+| TM | LB | suffix | letters | Lebap Region | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
+| TM | MR | suffix | letters | Mary Region | Turkménistan | oui | Depuis 1994, à la fin de la combinaison des voitures particulières. Les motos portent les lettres régionales au début. Welayat. |
+| TM | АШ | suffix | letters | Ashgabat | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; s'appliquait aussi à ce qui est devenu plus tard Ahal. |
+| TM | АШ | suffix | letters | Ahal Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique ; même code qu'Achgabat. |
+| TM | МХ | suffix | letters | Mary Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| TM | НТ | suffix | letters | Balkan Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
+| TM | БЛ | suffix | letters | Balkan Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, à partir de 1991. Wikipédia en russe et en allemand. Wikipédia en anglais indique НТ et un code ТР pour l'ensemble de la RSS ; ТР n'est pas inclus comme code régional. |
+| TM | ТЗ | suffix | letters | Dashoguz Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique. |
+| TM | ЧР | suffix | letters | Lebap Region | Turkménistan | non | Historique jusqu'en 1994, code cyrillique à la fin de la plaque. Soviétique, Tchardjou. |
+| TW | 北 | prefix | letters | Taihoku | Taïwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Taihoku (臺北州). Taïwan est placée sous l'administration de la République de Chine ; la République populaire de Chine revendique ce territoire. |
+| TW | 新 | prefix | letters | Shinchiku | Taïwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Shinchiku (新竹州). |
+| TW | 中 | prefix | letters | Taichu | Taïwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Taichū (臺中州). |
+| TW | 南 | prefix | letters | Tainan | Taïwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Tainan (臺南州). |
+| TW | 高 | prefix | letters | Takao | Taïwan | non | Historique, 1921–1946, période coloniale japonaise : préfecture de Takao (高雄州). |
+| TW | 花 | prefix | letters | Karenko | Taïwan | non | Historique 1921–1946, période coloniale japonaise : district administratif de Karenkō (花蓮港廳). |
+| TW | 東 | prefix | letters | Taito | Taïwan | non | Historique 1921–1946, période coloniale japonaise : district administratif de Taitō (臺東廳). |
+| TW | 澎 | prefix | letters | Hoko | Taïwan | non | Historique : district administratif de Hōko (澎湖廳), créé en 1926 ; relevait auparavant de la compétence de Takao. |
+| TW | 臺 | suffix | letters | Taïwan | Taïwan | non | Historique, de juin 1946 environ à avril 1947 : format transitoire 國…臺 avec le caractère provincial 臺 à la fin (國臺字臨時號牌). À partir de 1947, le caractère final a été supprimé. |
+| TW | 14 | prefix | numbers | Fujian | Taïwan | non | Historique, 1949–1975 : code provincial de la République de Chine pour le Fujian, utilisé à Taïwan pour Kinmen et Lienchiang (Matsu). Lienchiang a continué d'attribuer ce code jusqu'à la création de son propre bureau d'immatriculation. |
+| TW | 15 | prefix | numbers | Taïwan | Taïwan | non | Historique, 1949–1975 : code provincial de la province de Taïwan dans le système de numérotation de la République de Chine. |
+| TW | 70 | prefix | numbers | Taipei | Taïwan | non | Historique, de 1969/1970 environ à 1975 : code propre à la ville de Taipei après son élévation, en 1967, au rang de municipalité relevant directement du gouvernement. |
+| TW | 省 | prefix | letters | Taïwan | Taïwan | non | Historique, 1975–1978 : plaques de la province de Taïwan, avec une ligne de série allant de 省一 à 省卅二. |
+| TW | 市 | prefix | letters | Taipei | Taïwan | non | Historique, 1975–1978 : plaques de la ville de Taipei, avec une ligne de série allant de 市一 à 市十一. |
+| TW | 金 | prefix | letters | Kinmen | Taïwan | non | Historique, 1975–1978 : plaques du comté de Kinmen. |
+| TW | 台北市 | prefix | letters | Taipei | Taïwan | non | Historique, 1984–1995 comme en-tête du bureau d'immatriculation de la ville de Taipei ; 1992–2006 de nouveau comme en-tête de la ville de Taipei sur la série de 1992. Sans indication de lieu depuis le 1er janvier 2007. La graphie sur la plaque était 台北市. |
+| TW | 高雄市 | prefix | letters | Kaohsiung | Taïwan | non | Historique, 1984–1995 comme en-tête du bureau d'immatriculation de Kaohsiung ; 1992–2006 comme en-tête de la ville de Kaohsiung. Sans indication de lieu depuis le 1er janvier 2007. |
+| TW | 台北所 | prefix | letters | Bureau de Taipei | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Taipei pour le comté de Taipei ainsi que Yilan et Hualien. |
+| TW | 新竹所 | prefix | letters | Bureau de Hsinchu | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Hsinchu pour Taoyuan, Hsinchu et Miaoli. |
+| TW | 台中所 | prefix | letters | Bureau de Taichung | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Taichung pour Taichung, Changhua et Nantou. |
+| TW | 嘉義所 | prefix | letters | Bureau de Chiayi | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Chiayi pour Yunlin, Chiayi et Tainan. |
+| TW | 高雄所 | prefix | letters | Bureau de Kaohsiung | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Kaohsiung pour le comté de Kaohsiung ainsi que Pingtung, Taitung et Penghu. |
+| TW | 金門所 | prefix | letters | Kinmen | Taïwan | non | Historique, 1984–1995 : en-tête du bureau d'immatriculation de Kinmen. Kinmen se trouve au large des côtes du Fujian et est administré par la République de Chine. |
+| TW | 台灣省 | prefix | letters | Taïwan | Taïwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête de la province de Taïwan. Depuis le 1er janvier 2007, les nouvelles plaques ne portent plus d'indication territoriale. Les plaques plus anciennes peuvent encore afficher l'inscription. |
+| TW | 金門縣 | prefix | letters | Kinmen | Taïwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête du comté de Kinmen. |
+| TW | 連江縣 | prefix | letters | Lienchiang | Taïwan | non | Historique, de 1992 au 31 décembre 2006 : en-tête du comté de Lienchiang (Matsu). À Lienchiang, les plaques de la série 1984–1995 ne portaient pas d'en-tête. |
+| UZ | 01 | prefix | numbers | Tashkent | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 01–09. |
+| UZ | 02 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 03 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 04 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 05 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 06 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 07 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 08 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 09 | prefix | numbers | Tashkent | Ouzbékistan | non | Rattaché à la plage 01–09 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 01 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 10 | prefix | numbers | Tashkent Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 10–19. |
+| UZ | 11 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 12 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 13 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 14 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 15 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 16 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 17 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 18 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 19 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Rattaché à la plage 10–19 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 10 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 20 | prefix | numbers | Sirdaryo Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 20–24. |
+| UZ | 21 | prefix | numbers | Sirdaryo Region | Ouzbékistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 22 | prefix | numbers | Sirdaryo Region | Ouzbékistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 23 | prefix | numbers | Sirdaryo Region | Ouzbékistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 24 | prefix | numbers | Sirdaryo Region | Ouzbékistan | non | Rattaché à la plage 20–24 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 20 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 25 | prefix | numbers | Jizzakh Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 25–29. |
+| UZ | 26 | prefix | numbers | Jizzakh Region | Ouzbékistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 27 | prefix | numbers | Jizzakh Region | Ouzbékistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 28 | prefix | numbers | Jizzakh Region | Ouzbékistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 29 | prefix | numbers | Jizzakh Region | Ouzbékistan | non | Rattaché à la plage 25–29 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 25 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 30 | prefix | numbers | Samarkand Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 30–39. |
+| UZ | 31 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 32 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 33 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 34 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 35 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 36 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 37 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 38 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 39 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Rattaché à la plage 30–39 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 30 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 40 | prefix | numbers | Fergana Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 40–49. |
+| UZ | 41 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 42 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 43 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 44 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 45 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 46 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 47 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 48 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 49 | prefix | numbers | Fergana Region | Ouzbékistan | non | Rattaché à la plage 40–49 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 40 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 50 | prefix | numbers | Namangan Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 50–59. |
+| UZ | 51 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 52 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 53 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 54 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 55 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 56 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 57 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 58 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 59 | prefix | numbers | Namangan Region | Ouzbékistan | non | Rattaché à la plage 50–59 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 50 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 60 | prefix | numbers | Andijan Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 60–69. |
+| UZ | 61 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 62 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 63 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 64 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 65 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 66 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 67 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 68 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 69 | prefix | numbers | Andijan Region | Ouzbékistan | non | Rattaché à la plage 60–69 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 60 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 70 | prefix | numbers | Kashkadarya Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 70–74. |
+| UZ | 71 | prefix | numbers | Kashkadarya Region | Ouzbékistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 72 | prefix | numbers | Kashkadarya Region | Ouzbékistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 73 | prefix | numbers | Kashkadarya Region | Ouzbékistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 74 | prefix | numbers | Kashkadarya Region | Ouzbékistan | non | Rattaché à la plage 70–74 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 70 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 75 | prefix | numbers | Surkhandarya Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 75–79. |
+| UZ | 76 | prefix | numbers | Surkhandarya Region | Ouzbékistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 77 | prefix | numbers | Surkhandarya Region | Ouzbékistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 78 | prefix | numbers | Surkhandarya Region | Ouzbékistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 79 | prefix | numbers | Surkhandarya Region | Ouzbékistan | non | Rattaché à la plage 75–79 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 75 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 80 | prefix | numbers | Bukhara Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 80–84. |
+| UZ | 81 | prefix | numbers | Bukhara Region | Ouzbékistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 82 | prefix | numbers | Bukhara Region | Ouzbékistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 83 | prefix | numbers | Bukhara Region | Ouzbékistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 84 | prefix | numbers | Bukhara Region | Ouzbékistan | non | Rattaché à la plage 80–84 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 80 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 85 | prefix | numbers | Navoiy Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 85–89. |
+| UZ | 86 | prefix | numbers | Navoiy Region | Ouzbékistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 87 | prefix | numbers | Navoiy Region | Ouzbékistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 88 | prefix | numbers | Navoiy Region | Ouzbékistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 89 | prefix | numbers | Navoiy Region | Ouzbékistan | non | Rattaché à la plage 85–89 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 85 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 90 | prefix | numbers | Khorezm Region | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 90–94. |
+| UZ | 91 | prefix | numbers | Khorezm Region | Ouzbékistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 92 | prefix | numbers | Khorezm Region | Ouzbékistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 93 | prefix | numbers | Khorezm Region | Ouzbékistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 94 | prefix | numbers | Khorezm Region | Ouzbékistan | non | Rattaché à la plage 90–94 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 90 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 95 | prefix | numbers | Karakalpakstan | Ouzbékistan | oui | Depuis 2008, à gauche dans le champ séparé. Selon goldenpages.uz (état en mai 2026), ce code est en cours d'attribution. Plage 95–99. |
+| UZ | 96 | prefix | numbers | Karakalpakstan | Ouzbékistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 97 | prefix | numbers | Karakalpakstan | Ouzbékistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 98 | prefix | numbers | Karakalpakstan | Ouzbékistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 99 | prefix | numbers | Karakalpakstan | Ouzbékistan | non | Rattaché à la plage 95–99 depuis 2008. goldenpages.uz (état en mai 2026) n'indique que 95 comme attribué. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent (Spot.uz, 8 septembre 2025 ; portail de la justice adliya.uz). Aucune attribution de ce code n'est attestée. |
+| UZ | 10 | prefix | numbers | Tashkent | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 30 | prefix | numbers | Tashkent | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 11 | prefix | numbers | Tashkent Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 12 | prefix | numbers | Sirdaryo Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 13 | prefix | numbers | Jizzakh Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 14 | prefix | numbers | Samarkand Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 15 | prefix | numbers | Fergana Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 16 | prefix | numbers | Namangan Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 17 | prefix | numbers | Andijan Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 18 | prefix | numbers | Kashkadarya Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 19 | prefix | numbers | Surkhandarya Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 20 | prefix | numbers | Bukhara Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 21 | prefix | numbers | Navoiy Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 22 | prefix | numbers | Khorezm Region | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | 23 | prefix | numbers | Karakalpakstan | Ouzbékistan | non | Historique, 1998–2008, chiffres bleu clair à gauche. Depuis 2008, le même code numérique peut désigner une autre région ; voir l'entrée actuelle. |
+| UZ | ТН | suffix | letters | Tashkent | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique, ville. |
+| UZ | ТЯ | suffix | letters | Tashkent | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique, deuxième série de la ville. Uniquement Wikipédia en allemand ; Wikipédia en russe n'indique que ТН pour Tachkent. |
+| UZ | ТШ | suffix | letters | Tashkent Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | СИ | suffix | letters | Sirdaryo Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | ДД | suffix | letters | Jizzakh Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | СН | suffix | letters | Samarkand Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | ФЕ | suffix | letters | Fergana Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | НА | suffix | letters | Namangan Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | АН | suffix | letters | Andijan Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | КФ | suffix | letters | Kashkadarya Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | СД | suffix | letters | Surkhandarya Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | БХ | suffix | letters | Bukhara Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | НВ | suffix | letters | Navoiy Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | ХЗ | suffix | letters | Khorezm Region | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
+| UZ | КП | suffix | letters | Karakalpakstan | Ouzbékistan | non | Historique jusqu'en 1998, code cyrillique à la fin de la plaque. Soviétique. |
 | VN | 11 | prefix | numbers | Cao Bằng | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 12 | prefix | numbers | Lạng Sơn | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 14 | prefix | numbers | Quảng Ninh | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 15 | prefix | numbers | Hải Phòng | Vietnam | oui | Code provincial au début de l'identifiant. Utilisé en parallèle de 16 et 34 depuis la fusion de 2025. |
 | VN | 16 | prefix | numbers | Hải Phòng | Vietnam | oui | Code provincial au début de l'identifiant. Utilisé en parallèle de 15 et 34 depuis la fusion de 2025. |
-| VN | 17 | prefix | numbers | Hưng Yên | Vietnam | oui | Code de Hưng Yên depuis le 1.7.2025 (auparavant Thái Bình). Attribué après 89. |
-| VN | 18 | prefix | numbers | Ninh Bình | Vietnam | oui | Code de Ninh Bình depuis le 1.7.2025 (auparavant Nam Định). Attribué après 35. |
+| VN | 17 | prefix | numbers | Hưng Yên | Vietnam | oui | Code de Hưng Yên depuis le 1er juillet 2025 (auparavant Thái Bình). Attribué après 89. |
+| VN | 18 | prefix | numbers | Ninh Bình | Vietnam | oui | Code de Ninh Bình depuis le 1er juillet 2025 (auparavant Nam Định). Attribué après 35. |
 | VN | 19 | prefix | numbers | Phú Thọ | Vietnam | oui | Code provincial au début de l'identifiant. 19 est attribué en premier, puis 28 et 88. |
 | VN | 20 | prefix | numbers | Thái Nguyên | Vietnam | oui | Code provincial au début de l'identifiant. 20 est attribué en premier, puis 97. |
-| VN | 21 | prefix | numbers | Lào Cai | Vietnam | oui | Code de Lào Cai depuis le 1.7.2025 (auparavant Yên Bái). Attribué après 24. |
+| VN | 21 | prefix | numbers | Lào Cai | Vietnam | oui | Code de Lào Cai depuis le 1er juillet 2025 (auparavant Yên Bái). Attribué après 24. |
 | VN | 22 | prefix | numbers | Tuyên Quang | Vietnam | oui | Code provincial au début de l'identifiant. 22 est attribué en premier, puis 23. |
-| VN | 23 | prefix | numbers | Tuyên Quang | Vietnam | oui | Code de Tuyên Quang depuis le 1.7.2025 (auparavant Hà Giang). Attribué après 22. |
+| VN | 23 | prefix | numbers | Tuyên Quang | Vietnam | oui | Code de Tuyên Quang depuis le 1er juillet 2025 (auparavant Hà Giang). Attribué après 22. |
 | VN | 24 | prefix | numbers | Lào Cai | Vietnam | oui | Code provincial au début de l'identifiant. 24 est attribué en premier, puis 21. |
 | VN | 25 | prefix | numbers | Lai Châu | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 26 | prefix | numbers | Sơn La | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 27 | prefix | numbers | Điện Biên | Vietnam | oui | Code provincial au début de l'identifiant. |
-| VN | 28 | prefix | numbers | Phú Thọ | Vietnam | oui | Code de Phú Thọ depuis le 1.7.2025 (auparavant Hòa Bình). Attribué après 19. |
+| VN | 28 | prefix | numbers | Phú Thọ | Vietnam | oui | Code de Phú Thọ depuis le 1er juillet 2025 (auparavant Hòa Bình). Attribué après 19. |
 | VN | 29 | prefix | numbers | Hà Nội | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 30 | prefix | numbers | Hà Nội | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 31 | prefix | numbers | Hà Nội | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 32 | prefix | numbers | Hà Nội | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 33 | prefix | numbers | Hà Nội | Vietnam | oui | Code de Hà Nội depuis le rattachement de Hà Tây en 2008. |
-| VN | 34 | prefix | numbers | Hải Phòng | Vietnam | oui | Code de Hải Phòng depuis le 1.7.2025 (auparavant Hải Dương). |
+| VN | 34 | prefix | numbers | Hải Phòng | Vietnam | oui | Code de Hải Phòng depuis le 1er juillet 2025 (auparavant Hải Dương). |
 | VN | 35 | prefix | numbers | Ninh Bình | Vietnam | oui | Code provincial au début de l'identifiant. 35 est attribué en premier, puis 18 et 90. |
 | VN | 36 | prefix | numbers | Thanh Hóa | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 37 | prefix | numbers | Nghệ An | Vietnam | oui | Code provincial au début de l'identifiant. |
@@ -8975,7 +8975,7 @@ Sources : [YE](../../sources/YE.md)
 | VN | 41 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 43 | prefix | numbers | Đà Nẵng | Vietnam | oui | Code provincial au début de l'identifiant. 43 est attribué en premier, puis 92. |
 | VN | 47 | prefix | numbers | Đắk Lắk | Vietnam | oui | Code provincial au début de l'identifiant. 47 est attribué en premier, puis 78. |
-| VN | 48 | prefix | numbers | Lâm Đồng | Vietnam | oui | Code de Lâm Đồng depuis le 1.7.2025 (auparavant Đắk Nông). Attribué après 49. |
+| VN | 48 | prefix | numbers | Lâm Đồng | Vietnam | oui | Code de Lâm Đồng depuis le 1er juillet 2025 (auparavant Đắk Nông). Attribué après 49. |
 | VN | 49 | prefix | numbers | Lâm Đồng | Vietnam | oui | Code provincial au début de l'identifiant. 49 est attribué en premier, puis 48 et 86. |
 | VN | 50 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 51 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code provincial au début de l'identifiant. |
@@ -8988,103 +8988,103 @@ Sources : [YE](../../sources/YE.md)
 | VN | 58 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 59 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code provincial au début de l'identifiant. |
 | VN | 60 | prefix | numbers | Đồng Nai | Vietnam | oui | Code provincial au début de l'identifiant. |
-| VN | 61 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code de Hồ Chí Minh depuis le 1.7.2025 (auparavant Bình Dương). |
-| VN | 62 | prefix | numbers | Tây Ninh | Vietnam | oui | Code de Tây Ninh depuis le 1.7.2025 (auparavant Long An). Attribué après 70. |
-| VN | 63 | prefix | numbers | Đồng Tháp | Vietnam | oui | Code de Đồng Tháp depuis le 1.7.2025 (auparavant Tiền Giang). Attribué après 66. |
+| VN | 61 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code de Hồ Chí Minh depuis le 1er juillet 2025 (auparavant Bình Dương). |
+| VN | 62 | prefix | numbers | Tây Ninh | Vietnam | oui | Code de Tây Ninh depuis le 1er juillet 2025 (auparavant Long An). Attribué après 70. |
+| VN | 63 | prefix | numbers | Đồng Tháp | Vietnam | oui | Code de Đồng Tháp depuis le 1er juillet 2025 (auparavant Tiền Giang). Attribué après 66. |
 | VN | 64 | prefix | numbers | Vĩnh Long | Vietnam | oui | Code provincial au début de l'identifiant. 64 est attribué en premier, puis 71 et 84. |
 | VN | 65 | prefix | numbers | Cần Thơ | Vietnam | oui | Code provincial au début de l'identifiant. 65 est attribué en premier, puis 83 et 95. |
 | VN | 66 | prefix | numbers | Đồng Tháp | Vietnam | oui | Code provincial au début de l'identifiant. 66 est attribué en premier, puis 63. |
 | VN | 67 | prefix | numbers | An Giang | Vietnam | oui | Code provincial au début de l'identifiant. An Giang attribue d'abord le 68, puis le 67. |
-| VN | 68 | prefix | numbers | An Giang | Vietnam | oui | Code d'An Giang depuis le 1.7.2025 (auparavant Kiên Giang). An Giang attribue le 68 en premier. |
+| VN | 68 | prefix | numbers | An Giang | Vietnam | oui | Code d'An Giang depuis le 1er juillet 2025 (auparavant Kiên Giang). An Giang attribue le 68 en premier. |
 | VN | 69 | prefix | numbers | Cà Mau | Vietnam | oui | Code provincial au début de l'identifiant. 69 est attribué en premier, puis 94. |
 | VN | 70 | prefix | numbers | Tây Ninh | Vietnam | oui | Code provincial au début de l'identifiant. 70 est attribué en premier, puis 62. |
-| VN | 71 | prefix | numbers | Vĩnh Long | Vietnam | oui | Code de Vĩnh Long depuis le 1.7.2025 (auparavant Bến Tre). Attribué après 64. |
-| VN | 72 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code de Hồ Chí Minh depuis le 1.7.2025 (auparavant Bà Rịa-Vũng Tàu). |
-| VN | 73 | prefix | numbers | Quảng Trị | Vietnam | oui | Code de Quảng Trị depuis le 1.7.2025 (auparavant Quảng Bình). Attribué après 74. |
+| VN | 71 | prefix | numbers | Vĩnh Long | Vietnam | oui | Code de Vĩnh Long depuis le 1er juillet 2025 (auparavant Bến Tre). Attribué après 64. |
+| VN | 72 | prefix | numbers | Hồ Chí Minh | Vietnam | oui | Code de Hồ Chí Minh depuis le 1er juillet 2025 (auparavant Bà Rịa-Vũng Tàu). |
+| VN | 73 | prefix | numbers | Quảng Trị | Vietnam | oui | Code de Quảng Trị depuis le 1er juillet 2025 (auparavant Quảng Bình). Attribué après 74. |
 | VN | 74 | prefix | numbers | Quảng Trị | Vietnam | oui | Code provincial au début de l'identifiant. 74 est attribué en premier, puis 73. |
-| VN | 75 | prefix | numbers | Huế | Vietnam | oui | Code de la ville de Huế. Le communiqué gouvernemental du 9.7.2025 indique encore Thừa Thiên Huế ; la reproduction ultérieure de Thông tư 51/2025/TT-BCA indique TP Huế. |
+| VN | 75 | prefix | numbers | Huế | Vietnam | oui | Code de la ville de Huế. Le communiqué gouvernemental du 9 juillet 2025 indique encore Thừa Thiên Huế ; la reproduction ultérieure de Thông tư 51/2025/TT-BCA indique TP Huế. |
 | VN | 76 | prefix | numbers | Quảng Ngãi | Vietnam | oui | Code provincial au début de l'identifiant. 76 est attribué en premier, puis 82. |
-| VN | 77 | prefix | numbers | Gia Lai | Vietnam | oui | Code de Gia Lai depuis le 1.7.2025 (auparavant Bình Định). Attribué après 81. |
-| VN | 78 | prefix | numbers | Đắk Lắk | Vietnam | oui | Code de Đắk Lắk depuis le 1.7.2025 (auparavant Phú Yên). Attribué après 47. |
+| VN | 77 | prefix | numbers | Gia Lai | Vietnam | oui | Code de Gia Lai depuis le 1er juillet 2025 (auparavant Bình Định). Attribué après 81. |
+| VN | 78 | prefix | numbers | Đắk Lắk | Vietnam | oui | Code de Đắk Lắk depuis le 1er juillet 2025 (auparavant Phú Yên). Attribué après 47. |
 | VN | 79 | prefix | numbers | Khánh Hòa | Vietnam | oui | Code provincial au début de l'identifiant. 79 est attribué en premier, puis 85. |
 | VN | 81 | prefix | numbers | Gia Lai | Vietnam | oui | Code provincial au début de l'identifiant. 81 est attribué en premier, puis 77. |
-| VN | 82 | prefix | numbers | Quảng Ngãi | Vietnam | oui | Code de Quảng Ngãi depuis le 1.7.2025 (auparavant Kon Tum). Attribué après 76. |
-| VN | 83 | prefix | numbers | Cần Thơ | Vietnam | oui | Code de Cần Thơ depuis le 1.7.2025 (auparavant Sóc Trăng). Attribué après 65. |
-| VN | 84 | prefix | numbers | Vĩnh Long | Vietnam | oui | Code de Vĩnh Long depuis le 1.7.2025 (auparavant Trà Vinh). Attribué après 64. |
-| VN | 85 | prefix | numbers | Khánh Hòa | Vietnam | oui | Code de Khánh Hòa depuis le 1.7.2025 (auparavant Ninh Thuận). Attribué après 79. |
-| VN | 86 | prefix | numbers | Lâm Đồng | Vietnam | oui | Code de Lâm Đồng depuis le 1.7.2025 (auparavant Bình Thuận). Attribué après 49. |
-| VN | 88 | prefix | numbers | Phú Thọ | Vietnam | oui | Code de Phú Thọ depuis le 1.7.2025 (auparavant Vĩnh Phúc). Attribué après 19. |
+| VN | 82 | prefix | numbers | Quảng Ngãi | Vietnam | oui | Code de Quảng Ngãi depuis le 1er juillet 2025 (auparavant Kon Tum). Attribué après 76. |
+| VN | 83 | prefix | numbers | Cần Thơ | Vietnam | oui | Code de Cần Thơ depuis le 1er juillet 2025 (auparavant Sóc Trăng). Attribué après 65. |
+| VN | 84 | prefix | numbers | Vĩnh Long | Vietnam | oui | Code de Vĩnh Long depuis le 1er juillet 2025 (auparavant Trà Vinh). Attribué après 64. |
+| VN | 85 | prefix | numbers | Khánh Hòa | Vietnam | oui | Code de Khánh Hòa depuis le 1er juillet 2025 (auparavant Ninh Thuận). Attribué après 79. |
+| VN | 86 | prefix | numbers | Lâm Đồng | Vietnam | oui | Code de Lâm Đồng depuis le 1er juillet 2025 (auparavant Bình Thuận). Attribué après 49. |
+| VN | 88 | prefix | numbers | Phú Thọ | Vietnam | oui | Code de Phú Thọ depuis le 1er juillet 2025 (auparavant Vĩnh Phúc). Attribué après 19. |
 | VN | 89 | prefix | numbers | Hưng Yên | Vietnam | oui | Code provincial au début de l'identifiant. 89 est attribué en premier, puis 17. |
-| VN | 90 | prefix | numbers | Ninh Bình | Vietnam | oui | Code de Ninh Bình depuis le 1.7.2025 (auparavant Hà Nam). Attribué après 35. |
-| VN | 92 | prefix | numbers | Đà Nẵng | Vietnam | oui | Code de Đà Nẵng depuis le 1.7.2025 (auparavant Quảng Nam). Attribué après 43. |
-| VN | 93 | prefix | numbers | Đồng Nai | Vietnam | oui | Code de Đồng Nai depuis le 1.7.2025 (auparavant Bình Phước). |
-| VN | 94 | prefix | numbers | Cà Mau | Vietnam | oui | Code de Cà Mau depuis le 1.7.2025 (auparavant Bạc Liêu). Attribué après 69. |
-| VN | 95 | prefix | numbers | Cần Thơ | Vietnam | oui | Code de Cần Thơ depuis le 1.7.2025 (auparavant Hậu Giang). Attribué après 65. |
-| VN | 97 | prefix | numbers | Thái Nguyên | Vietnam | oui | Code de Thái Nguyên depuis le 1.7.2025 (auparavant Bắc Kạn). Attribué après 20. |
-| VN | 98 | prefix | numbers | Bắc Ninh | Vietnam | oui | Code de Bắc Ninh depuis le 1.7.2025 (auparavant Bắc Giang). Attribué après 99. |
+| VN | 90 | prefix | numbers | Ninh Bình | Vietnam | oui | Code de Ninh Bình depuis le 1er juillet 2025 (auparavant Hà Nam). Attribué après 35. |
+| VN | 92 | prefix | numbers | Đà Nẵng | Vietnam | oui | Code de Đà Nẵng depuis le 1er juillet 2025 (auparavant Quảng Nam). Attribué après 43. |
+| VN | 93 | prefix | numbers | Đồng Nai | Vietnam | oui | Code de Đồng Nai depuis le 1er juillet 2025 (auparavant Bình Phước). |
+| VN | 94 | prefix | numbers | Cà Mau | Vietnam | oui | Code de Cà Mau depuis le 1er juillet 2025 (auparavant Bạc Liêu). Attribué après 69. |
+| VN | 95 | prefix | numbers | Cần Thơ | Vietnam | oui | Code de Cần Thơ depuis le 1er juillet 2025 (auparavant Hậu Giang). Attribué après 65. |
+| VN | 97 | prefix | numbers | Thái Nguyên | Vietnam | oui | Code de Thái Nguyên depuis le 1er juillet 2025 (auparavant Bắc Kạn). Attribué après 20. |
+| VN | 98 | prefix | numbers | Bắc Ninh | Vietnam | oui | Code de Bắc Ninh depuis le 1er juillet 2025 (auparavant Bắc Giang). Attribué après 99. |
 | VN | 99 | prefix | numbers | Bắc Ninh | Vietnam | oui | Code provincial au début de l'identifiant. 99 est attribué en premier, puis 98. |
 | VN | 13 | prefix | numbers | Hà Bắc | Vietnam | non | Historique jusqu'en 1997 : province de Hà Bắc. N'est plus attribué depuis la scission en Bắc Ninh et Bắc Giang. |
-| VN | 17 | prefix | numbers | Thái Bình | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Thái Bình. Depuis le 1.7.2025, code attribué à Hưng Yên. |
-| VN | 18 | prefix | numbers | Nam Định | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Nam Định. Depuis le 1.7.2025, code attribué à Ninh Bình. |
-| VN | 21 | prefix | numbers | Yên Bái | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Yên Bái. Depuis le 1.7.2025, code attribué à Lào Cai. |
-| VN | 23 | prefix | numbers | Hà Giang | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Hà Giang. Depuis le 1.7.2025, code attribué à Tuyên Quang. |
-| VN | 28 | prefix | numbers | Hòa Bình | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Hòa Bình. Depuis le 1.7.2025, code attribué à Phú Thọ. |
+| VN | 17 | prefix | numbers | Thái Bình | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Thái Bình. Depuis le 1er juillet 2025, code attribué à Hưng Yên. |
+| VN | 18 | prefix | numbers | Nam Định | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Nam Định. Depuis le 1er juillet 2025, code attribué à Ninh Bình. |
+| VN | 21 | prefix | numbers | Yên Bái | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Yên Bái. Depuis le 1er juillet 2025, code attribué à Lào Cai. |
+| VN | 23 | prefix | numbers | Hà Giang | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Hà Giang. Depuis le 1er juillet 2025, code attribué à Tuyên Quang. |
+| VN | 28 | prefix | numbers | Hòa Bình | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Hòa Bình. Depuis le 1er juillet 2025, code attribué à Phú Thọ. |
 | VN | 33 | prefix | numbers | Hà Tây | Vietnam | non | Historique jusqu'en 2008 : province de Hà Tây. Code de Hà Nội depuis le rattachement. |
-| VN | 34 | prefix | numbers | Hải Dương | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Hải Dương. Depuis le 1.7.2025, code attribué à Hải Phòng. |
-| VN | 48 | prefix | numbers | Đắk Nông | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Đắk Nông. Depuis le 1.7.2025, code attribué à Lâm Đồng. |
-| VN | 61 | prefix | numbers | Bình Dương | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bình Dương. Depuis le 1.7.2025, code attribué à Hồ Chí Minh. |
-| VN | 62 | prefix | numbers | Long An | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Long An. Depuis le 1.7.2025, code attribué à Tây Ninh. |
-| VN | 63 | prefix | numbers | Tiền Giang | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Tiền Giang. Depuis le 1.7.2025, code attribué à Đồng Tháp. |
-| VN | 68 | prefix | numbers | Kiên Giang | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Kiên Giang. Depuis le 1.7.2025, code attribué à An Giang. |
-| VN | 71 | prefix | numbers | Bến Tre | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bến Tre. Depuis le 1.7.2025, code attribué à Vĩnh Long. |
-| VN | 72 | prefix | numbers | Bà Rịa-Vũng Tàu | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bà Rịa-Vũng Tàu. Depuis le 1.7.2025, code attribué à Hồ Chí Minh. |
-| VN | 73 | prefix | numbers | Quảng Bình | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Quảng Bình. Depuis le 1.7.2025, code attribué à Quảng Trị. |
-| VN | 75 | prefix | numbers | Thừa Thiên Huế | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Thừa Thiên Huế. Code de la ville de Huế depuis le 1.7.2025. |
-| VN | 77 | prefix | numbers | Bình Định | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bình Định. Depuis le 1.7.2025, code attribué à Gia Lai. |
-| VN | 78 | prefix | numbers | Phú Yên | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Phú Yên. Depuis le 1.7.2025, code attribué à Đắk Lắk. |
-| VN | 82 | prefix | numbers | Kon Tum | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Kon Tum. Depuis le 1.7.2025, code attribué à Quảng Ngãi. |
-| VN | 83 | prefix | numbers | Sóc Trăng | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Sóc Trăng. Depuis le 1.7.2025, code attribué à Cần Thơ. |
-| VN | 84 | prefix | numbers | Trà Vinh | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Trà Vinh. Depuis le 1.7.2025, code attribué à Vĩnh Long. |
-| VN | 85 | prefix | numbers | Ninh Thuận | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Ninh Thuận. Depuis le 1.7.2025, code attribué à Khánh Hòa. |
-| VN | 86 | prefix | numbers | Bình Thuận | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bình Thuận. Depuis le 1.7.2025, code attribué à Lâm Đồng. |
-| VN | 88 | prefix | numbers | Vĩnh Phúc | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Vĩnh Phúc. Depuis le 1.7.2025, code attribué à Phú Thọ. |
-| VN | 90 | prefix | numbers | Hà Nam | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Hà Nam. Depuis le 1.7.2025, code attribué à Ninh Bình. |
-| VN | 92 | prefix | numbers | Quảng Nam | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Quảng Nam. Depuis le 1.7.2025, code attribué à Đà Nẵng. |
-| VN | 93 | prefix | numbers | Bình Phước | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bình Phước. Depuis le 1.7.2025, code attribué à Đồng Nai. |
-| VN | 94 | prefix | numbers | Bạc Liêu | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bạc Liêu. Depuis le 1.7.2025, code attribué à Cà Mau. |
-| VN | 95 | prefix | numbers | Hậu Giang | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Hậu Giang. Depuis le 1.7.2025, code attribué à Cần Thơ. |
-| VN | 97 | prefix | numbers | Bắc Kạn | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bắc Kạn. Depuis le 1.7.2025, code attribué à Thái Nguyên. |
-| VN | 98 | prefix | numbers | Bắc Giang | Vietnam | non | Historique jusqu'au 30.6.2025 : province de Bắc Giang. Depuis le 1.7.2025, code attribué à Bắc Ninh. |
-| YE | ١ | prefix | numbers | Sanaa City | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 1. Capitale. Format national, toujours attribué dans les territoires qui utilisent ce système. |
-| YE | ٢ | prefix | numbers | Sanaa Governorate | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 2. Gouvernorat de Sanaa. Olav confirme que 2 correspond au gouvernorat de Sana'a. |
-| YE | ٣ | prefix | numbers | Aden | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 3. Code numérique. Depuis 2021, Aden délivre ses propres plaques portant عدن/Aden ; le code numérique n'y est pratiquement plus utilisé. Fait partie de la République du Yémen au regard du droit international ; les plaques sont délivrées par l'administration dominée par le Conseil de transition du Sud. |
-| YE | ٤ | prefix | numbers | Taiz | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 4. Code numérique. La police de la circulation de Taëz délivre de facto des plaques transitoires portant تعز au lieu du code numérique national. |
-| YE | ٥ | prefix | numbers | Hadhramaut | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 5. Code numérique. L'Hadramaout délivre ses propres plaques portant حضرموت et la lettre H. |
-| YE | ٦ | prefix | numbers | Al Hudaydah | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 6. Format national. |
-| YE | ٧ | prefix | numbers | Ibb | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 7. Format national. |
-| YE | ٨ | prefix | numbers | Hajjah | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 8. Format national. |
-| YE | ٩ | prefix | numbers | Dhamar | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 9. Format national. |
-| YE | ١٠ | prefix | numbers | Saada | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 10. Format national. |
-| YE | ١١ | prefix | numbers | Abyan | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 11. Format national, dans la mesure où il y est encore délivré. |
-| YE | ١٢ | prefix | numbers | Lahij | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 12. Format national, dans la mesure où il y est encore délivré. |
-| YE | ١٣ | prefix | numbers | Al Bayda | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 13. Format national. |
-| YE | ١٤ | prefix | numbers | Al Mahwit | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 14. Format national. |
-| YE | ١٥ | prefix | numbers | Shabwah | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 15. Code numérique. Plaques distinctes portant شبوة et la lettre W depuis février 2020. |
-| YE | ١٦ | prefix | numbers | Marib | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 16. Code numérique. Plaques distinctes portant مأرب et la lettre M depuis 2019. |
-| YE | ١٧ | prefix | numbers | Al Mahrah | Jemen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 17. Code numérique. Plaques distinctes portant المهرة et la lettre M. |
-| YE | ١٨ | prefix | numbers | Al Jawf | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 18. Format national. |
-| YE | ١٩ | prefix | numbers | Amran | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 19. Format national. |
-| YE | ٢٠ | prefix | numbers | Dhale | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 20. Format national. |
-| YE | ٢١ | prefix | numbers | Raymah | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 21. Format national. |
-| YE | ٢٢ | prefix | numbers | Socotra | Jemen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 22. Socotra. Format national, dans la mesure où il y est encore délivré. |
-| YE | عدن | prefix | letters | Aden | Jemen | oui | Sur les plaques d'Aden depuis 2021, avec le mot anglais Aden. Remplace le code numérique 3. Délivré par l'administration d'Aden placée sous l'autorité du Conseil de transition du Sud ; République du Yémen au regard du droit international. |
-| YE | Aden | prefix | letters | Aden | Jemen | oui | Nom anglais sur les plaques d'Aden depuis 2021. |
-| YE | تعز | embedded | letters | Taiz | Jemen | oui | Sur les plaques transitoires de la police de la circulation de Taëz, à côté de مؤقت. Format délivré de facto, et non nouvelle plaque nationale. |
-| YE | حضرموت | embedded | letters | Hadhramaut | Jemen | oui | Nom du gouvernorat sur les plaques propres à l'Hadramaout. |
-| YE | H | prefix | letters | Hadhramaut | Jemen | oui | Lettre sur la bande gauche des plaques de l'Hadramaout. La couleur de la bande indique la catégorie du véhicule. |
-| YE | شبوة | embedded | letters | Shabwah | Jemen | oui | Sur les plaques propres à Chabwa depuis février 2020. |
-| YE | W | prefix | letters | Shabwah | Jemen | oui | Lettre sur la bande gauche des plaques de Chabwa depuis février 2020. |
-| YE | مأرب | embedded | letters | Marib | Jemen | oui | Sur les plaques propres à Marib depuis 2019. |
-| YE | M | prefix | letters | Marib | Jemen | oui | Lettre sur la bande gauche des plaques de Marib. La même lettre M figure aussi sur les plaques d'al-Mahra ; le nom du gouvernorat permet de les distinguer. |
-| YE | المهرة | embedded | letters | Al Mahrah | Jemen | oui | Nom du gouvernorat sur les plaques propres à al-Mahra. |
-| YE | M | prefix | letters | Al Mahrah | Jemen | oui | Lettre sur la bande gauche des plaques de Mahra. La même lettre M figure aussi sur les plaques de Marib ; le nom du gouvernorat permet de les distinguer. |
+| VN | 34 | prefix | numbers | Hải Dương | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Hải Dương. Depuis le 1er juillet 2025, code attribué à Hải Phòng. |
+| VN | 48 | prefix | numbers | Đắk Nông | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Đắk Nông. Depuis le 1er juillet 2025, code attribué à Lâm Đồng. |
+| VN | 61 | prefix | numbers | Bình Dương | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bình Dương. Depuis le 1er juillet 2025, code attribué à Hồ Chí Minh. |
+| VN | 62 | prefix | numbers | Long An | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Long An. Depuis le 1er juillet 2025, code attribué à Tây Ninh. |
+| VN | 63 | prefix | numbers | Tiền Giang | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Tiền Giang. Depuis le 1er juillet 2025, code attribué à Đồng Tháp. |
+| VN | 68 | prefix | numbers | Kiên Giang | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Kiên Giang. Depuis le 1er juillet 2025, code attribué à An Giang. |
+| VN | 71 | prefix | numbers | Bến Tre | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bến Tre. Depuis le 1er juillet 2025, code attribué à Vĩnh Long. |
+| VN | 72 | prefix | numbers | Bà Rịa-Vũng Tàu | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bà Rịa-Vũng Tàu. Depuis le 1er juillet 2025, code attribué à Hồ Chí Minh. |
+| VN | 73 | prefix | numbers | Quảng Bình | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Quảng Bình. Depuis le 1er juillet 2025, code attribué à Quảng Trị. |
+| VN | 75 | prefix | numbers | Thừa Thiên Huế | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Thừa Thiên Huế. Code de la ville de Huế depuis le 1er juillet 2025. |
+| VN | 77 | prefix | numbers | Bình Định | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bình Định. Depuis le 1er juillet 2025, code attribué à Gia Lai. |
+| VN | 78 | prefix | numbers | Phú Yên | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Phú Yên. Depuis le 1er juillet 2025, code attribué à Đắk Lắk. |
+| VN | 82 | prefix | numbers | Kon Tum | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Kon Tum. Depuis le 1er juillet 2025, code attribué à Quảng Ngãi. |
+| VN | 83 | prefix | numbers | Sóc Trăng | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Sóc Trăng. Depuis le 1er juillet 2025, code attribué à Cần Thơ. |
+| VN | 84 | prefix | numbers | Trà Vinh | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Trà Vinh. Depuis le 1er juillet 2025, code attribué à Vĩnh Long. |
+| VN | 85 | prefix | numbers | Ninh Thuận | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Ninh Thuận. Depuis le 1er juillet 2025, code attribué à Khánh Hòa. |
+| VN | 86 | prefix | numbers | Bình Thuận | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bình Thuận. Depuis le 1er juillet 2025, code attribué à Lâm Đồng. |
+| VN | 88 | prefix | numbers | Vĩnh Phúc | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Vĩnh Phúc. Depuis le 1er juillet 2025, code attribué à Phú Thọ. |
+| VN | 90 | prefix | numbers | Hà Nam | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Hà Nam. Depuis le 1er juillet 2025, code attribué à Ninh Bình. |
+| VN | 92 | prefix | numbers | Quảng Nam | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Quảng Nam. Depuis le 1er juillet 2025, code attribué à Đà Nẵng. |
+| VN | 93 | prefix | numbers | Bình Phước | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bình Phước. Depuis le 1er juillet 2025, code attribué à Đồng Nai. |
+| VN | 94 | prefix | numbers | Bạc Liêu | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bạc Liêu. Depuis le 1er juillet 2025, code attribué à Cà Mau. |
+| VN | 95 | prefix | numbers | Hậu Giang | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Hậu Giang. Depuis le 1er juillet 2025, code attribué à Cần Thơ. |
+| VN | 97 | prefix | numbers | Bắc Kạn | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bắc Kạn. Depuis le 1er juillet 2025, code attribué à Thái Nguyên. |
+| VN | 98 | prefix | numbers | Bắc Giang | Vietnam | non | Historique jusqu'au 30 juin 2025 : province de Bắc Giang. Depuis le 1er juillet 2025, code attribué à Bắc Ninh. |
+| YE | ١ | prefix | numbers | Sanaa City | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 1. Capitale. Format national, toujours attribué dans les territoires qui utilisent ce système. |
+| YE | ٢ | prefix | numbers | Sanaa Governorate | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 2. Gouvernorat de Sanaa. Olav confirme que 2 correspond au gouvernorat de Sana'a. |
+| YE | ٣ | prefix | numbers | Aden | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 3. Code numérique. Depuis 2021, Aden délivre ses propres plaques portant عدن/Aden ; le code numérique n'y est pratiquement plus utilisé. Fait partie de la République du Yémen au regard du droit international ; les plaques sont délivrées par l'administration dominée par le Conseil de transition du Sud. |
+| YE | ٤ | prefix | numbers | Taiz | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 4. Code numérique. La police de la circulation de Taëz délivre de facto des plaques transitoires portant تعز au lieu du code numérique national. |
+| YE | ٥ | prefix | numbers | Hadhramaut | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 5. Code numérique. L'Hadramaout délivre ses propres plaques portant حضرموت et la lettre H. |
+| YE | ٦ | prefix | numbers | Al Hudaydah | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 6. Format national. |
+| YE | ٧ | prefix | numbers | Ibb | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 7. Format national. |
+| YE | ٨ | prefix | numbers | Hajjah | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 8. Format national. |
+| YE | ٩ | prefix | numbers | Dhamar | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 9. Format national. |
+| YE | ١٠ | prefix | numbers | Saada | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 10. Format national. |
+| YE | ١١ | prefix | numbers | Abyan | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 11. Format national, dans la mesure où il y est encore délivré. |
+| YE | ١٢ | prefix | numbers | Lahij | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 12. Format national, dans la mesure où il y est encore délivré. |
+| YE | ١٣ | prefix | numbers | Al Bayda | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 13. Format national. |
+| YE | ١٤ | prefix | numbers | Al Mahwit | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 14. Format national. |
+| YE | ١٥ | prefix | numbers | Shabwah | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 15. Code numérique. Plaques distinctes portant شبوة et la lettre W depuis février 2020. |
+| YE | ١٦ | prefix | numbers | Marib | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 16. Code numérique. Plaques distinctes portant مأرب et la lettre M depuis 2019. |
+| YE | ١٧ | prefix | numbers | Al Mahrah | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 17. Code numérique. Plaques distinctes portant المهرة et la lettre M. |
+| YE | ١٨ | prefix | numbers | Al Jawf | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 18. Format national. |
+| YE | ١٩ | prefix | numbers | Amran | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 19. Format national. |
+| YE | ٢٠ | prefix | numbers | Dhale | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 20. Format national. |
+| YE | ٢١ | prefix | numbers | Raymah | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 21. Format national. |
+| YE | ٢٢ | prefix | numbers | Socotra | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 22. Socotra. Format national, dans la mesure où il y est encore délivré. |
+| YE | عدن | prefix | letters | Aden | Yémen | oui | Sur les plaques d'Aden depuis 2021, avec le mot anglais Aden. Remplace le code numérique 3. Délivré par l'administration d'Aden placée sous l'autorité du Conseil de transition du Sud ; République du Yémen au regard du droit international. |
+| YE | Aden | prefix | letters | Aden | Yémen | oui | Nom anglais sur les plaques d'Aden depuis 2021. |
+| YE | تعز | embedded | letters | Taiz | Yémen | oui | Sur les plaques transitoires de la police de la circulation de Taëz, à côté de مؤقت. Format délivré de facto, et non nouvelle plaque nationale. |
+| YE | حضرموت | embedded | letters | Hadhramaut | Yémen | oui | Nom du gouvernorat sur les plaques propres à l'Hadramaout. |
+| YE | H | prefix | letters | Hadhramaut | Yémen | oui | Lettre sur la bande gauche des plaques de l'Hadramaout. La couleur de la bande indique la catégorie du véhicule. |
+| YE | شبوة | embedded | letters | Shabwah | Yémen | oui | Sur les plaques propres à Chabwa depuis février 2020. |
+| YE | W | prefix | letters | Shabwah | Yémen | oui | Lettre sur la bande gauche des plaques de Chabwa depuis février 2020. |
+| YE | مأرب | embedded | letters | Marib | Yémen | oui | Sur les plaques propres à Marib depuis 2019. |
+| YE | M | prefix | letters | Marib | Yémen | oui | Lettre sur la bande gauche des plaques de Marib. La même lettre M figure aussi sur les plaques d'al-Mahra ; le nom du gouvernorat permet de les distinguer. |
+| YE | المهرة | embedded | letters | Al Mahrah | Yémen | oui | Nom du gouvernorat sur les plaques propres à al-Mahra. |
+| YE | M | prefix | letters | Al Mahrah | Yémen | oui | Lettre sur la bande gauche des plaques de Mahra. La même lettre M figure aussi sur les plaques de Marib ; le nom du gouvernorat permet de les distinguer. |

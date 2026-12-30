@@ -28,7 +28,7 @@
 
 ## Sources
 
-# Sources BZ (retrieved 30.12.2026)
+# Sources BZ (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize
 - https://globallicenseplates.com/en/countries/belize/region-codes/

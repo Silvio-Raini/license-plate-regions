@@ -28,6 +28,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Bonaire | Niederlande | yes | Passenger car plates begin with B; the other prefixes (AB, BF, D, H, MF, TX, V, Z) indicate the vehicle type. |
-| E | prefix | letters | Sint Eustatius | Niederlande | yes | Passenger car plates begin with E. |
-| S | prefix | letters | Saba | Niederlande | yes | Passenger car plates begin with S; R or D indicates the vehicle type. |
+| B | prefix | letters | Bonaire | Netherlands | yes | Passenger car plates begin with B; the other prefixes (AB, BF, D, H, MF, TX, V, Z) indicate the vehicle type. |
+| E | prefix | letters | Sint Eustatius | Netherlands | yes | Passenger car plates begin with E. |
+| S | prefix | letters | Saba | Netherlands | yes | Passenger car plates begin with S; R or D indicates the vehicle type. |

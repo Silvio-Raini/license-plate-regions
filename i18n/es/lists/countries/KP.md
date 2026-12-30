@@ -39,24 +39,24 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 평양 | prefix | letters | Pyongyang | Nordkorea | sí | Capital. |
-| 평남 | prefix | letters | Pyongan-namdo | Nordkorea | sí | Pyongan del Sur. |
-| 평북 | prefix | letters | Pyongan-bukto | Nordkorea | sí | Pyongan del Norte. |
-| 자강 | prefix | letters | Chagang-do | Nordkorea | sí |  |
-| 황남 | prefix | letters | Hwanghae-namdo | Nordkorea | sí | Hwanghae del Sur. |
-| 황북 | prefix | letters | Hwanghae-bukto | Nordkorea | sí | Hwanghae del Norte. |
-| 강원 | prefix | letters | Kangwon-do | Nordkorea | sí | Parte norte de la provincia dividida de Kangwon. |
-| 함남 | prefix | letters | Hamgyong-namdo | Nordkorea | sí | Hamgyong del Sur. |
-| 함북 | prefix | letters | Hamgyong-bukto | Nordkorea | sí | Hamgyong del Norte. |
-| 량강 | prefix | letters | Ryanggang-do | Nordkorea | sí |  |
-| 라선 | prefix | letters | Rason | Nordkorea | sí | Ciudad especial, llamada Rajin-Sonbong hasta 2000. |
-| 남포 | prefix | letters | Nampo | Nordkorea | sí | Ciudad especial. |
-| 개성 | prefix | letters | Kaesong | Nordkorea | sí | Ciudad especial. |
-| 경기 | prefix | letters | Kyonggi-do | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 충남 | prefix | letters | Chungchong-namdo | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 충북 | prefix | letters | Chungchong-bukto | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 경남 | prefix | letters | Kyongsang-namdo | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
-| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Placa especial de la zona turística, caracteres blancos sobre fondo verde; turismo suspendido. |
+| 평양 | prefix | letters | Pyongyang | Corea del Norte | sí | Capital. |
+| 평남 | prefix | letters | Pyongan-namdo | Corea del Norte | sí | Pyongan del Sur. |
+| 평북 | prefix | letters | Pyongan-bukto | Corea del Norte | sí | Pyongan del Norte. |
+| 자강 | prefix | letters | Chagang-do | Corea del Norte | sí |  |
+| 황남 | prefix | letters | Hwanghae-namdo | Corea del Norte | sí | Hwanghae del Sur. |
+| 황북 | prefix | letters | Hwanghae-bukto | Corea del Norte | sí | Hwanghae del Norte. |
+| 강원 | prefix | letters | Kangwon-do | Corea del Norte | sí | Parte norte de la provincia dividida de Kangwon. |
+| 함남 | prefix | letters | Hamgyong-namdo | Corea del Norte | sí | Hamgyong del Sur. |
+| 함북 | prefix | letters | Hamgyong-bukto | Corea del Norte | sí | Hamgyong del Norte. |
+| 량강 | prefix | letters | Ryanggang-do | Corea del Norte | sí |  |
+| 라선 | prefix | letters | Rason | Corea del Norte | sí | Ciudad especial, llamada Rajin-Sonbong hasta 2000. |
+| 남포 | prefix | letters | Nampo | Corea del Norte | sí | Ciudad especial. |
+| 개성 | prefix | letters | Kaesong | Corea del Norte | sí | Ciudad especial. |
+| 경기 | prefix | letters | Kyonggi-do | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 충남 | prefix | letters | Chungchong-namdo | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 충북 | prefix | letters | Chungchong-bukto | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 경남 | prefix | letters | Kyongsang-namdo | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 경북 | prefix | letters | Kyongsang-bukto | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 전남 | prefix | letters | Jolla-namdo | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 전북 | prefix | letters | Jolla-bukto | Corea del Norte (reivindicación territorial) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código solo prescrito; asignación no documentada. |
+| 금강산 | prefix | letters | Kumgangsan (región turística) | Kangwon-do | no | Placa especial de la zona turística, caracteres blancos sobre fondo verde; turismo suspendido. |

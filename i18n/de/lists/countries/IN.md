@@ -1,7 +1,7 @@
 # Indien (IN)
 
 - Kontinent: Asien
-- Einträge: 1793 (1349 aktiv, 444 nicht aktiv)
+- Einträge: 1.793 (1.349 aktiv, 444 nicht aktiv)
 - Daten: [`IN.json`](../../data/countries/IN.json)
 - Hinweise: [`IN.md`](../../notes/IN.md)
 - Quellen: [`IN.md`](../../sources/IN.md)

@@ -253,7 +253,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, dip
 | TY | prefix | letters | Chania | Kriti | yes | As of about 2014/15, assigned to motorcycles. |
 | XI | prefix | letters | Chios | Voreio Aigaio | yes |  |
 | XO | prefix | letters | Chios | Voreio Aigaio | yes | As of about 2014/15, assigned to motorcycles. Also two-letter system 1972–1984 (format XX-0000), office no. 7, numbers 1000–3999. |
-| AO | prefix | letters | Agio Oros | Griechenland | yes | Autonomous Monastic Republic of Athos, format AO 000 00: the last two digits indicate the holder (01–20 one of the 20 monasteries, 21 Holy Community and authorities). |
+| AO | prefix | letters | Agio Oros | Greece | yes | Autonomous Monastic Republic of Athos, format AO 000 00: the last two digits indicate the holder (01–20 one of the 20 monasteries, 21 Holy Community and authorities). |
 | BA | prefix | letters | Athina | Attiki | no | Historical: two-letter system 1972–1984 (format XX-0000), office no. 1. |
 | BB | prefix | letters | Athina | Attiki | no | Historical: two-letter system 1972–1984 (format XX-0000), office no. 1. |
 | BE | prefix | letters | Athina | Attiki | no | Historical: two-letter system 1972–1984 (format XX-0000), office no. 1. |
@@ -452,11 +452,11 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, dip
 | Α | embedded | letters | Athina | Attiki | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. Also used in 1954–1956 as the initial letter in the format L-NNNN. |
 | Β | embedded | letters | Volos | Thessalia | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Δ | embedded | letters | Drama | Anatoliki Makedonia kai Thraki | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
-| Ηπ | embedded | letters | Ipeiros | Griechenland | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
+| Ηπ | embedded | letters | Ipeiros | Greece | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Θ | embedded | letters | Thessaloniki | Kentriki Makedonia | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. Also used in 1954–1956 as the initial letter in the format L-NNNN. |
 | Θρ | embedded | letters | Thraki | Anatoliki Makedonia kai Thraki | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Κ | embedded | letters | Kozani | Dytiki Makedonia | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
-| Κρ | embedded | letters | Kriti | Griechenland | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
+| Κρ | embedded | letters | Kriti | Greece | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Λ | embedded | letters | Lamia | Sterea Ellada | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Λρ | embedded | letters | Larisa | Thessalia | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |
 | Μ | embedded | letters | Mytilini | Voreio Aigaio | no | Historical 1956–1972: district letter (Greek script) in the upper bar above a plain number. |

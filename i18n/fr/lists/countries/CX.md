@@ -29,7 +29,7 @@
 
 ## Sources
 
-# Sources CX (consultées le 30.12.2026)
+# Sources CX (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
 - https://matriculasdelmundo.com/navidad.html
@@ -43,6 +43,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Depuis 2003, préfixe de la série générale CI•1234. En haut CHRISTMAS ISLAND, en bas INDIAN OCEAN AUSTRALIA. |
-| XI | prefix | letters | Christmas Island | Weihnachtsinsel | non | Historique. Série de 1958 au format XI-999 ; certaines plaques portaient en plus CHRISTMAS ISLAND. dna.nl mentionne XI sans date. |
-| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Nom du territoire en haut des plaques de la série de 1972 (chiffres uniquement) et de la série en cours depuis 2003. position prefix, car le schéma ne prévoit pas de bande supérieure. |
+| CI | prefix | letters | Christmas Island | Île Christmas | oui | Depuis 2003, préfixe de la série générale CI•1234. En haut CHRISTMAS ISLAND, en bas INDIAN OCEAN AUSTRALIA. |
+| XI | prefix | letters | Christmas Island | Île Christmas | non | Historique. Série de 1958 au format XI-999 ; certaines plaques portaient en plus CHRISTMAS ISLAND. dna.nl mentionne XI sans date. |
+| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Île Christmas | oui | Nom du territoire en haut des plaques de la série de 1972 (chiffres uniquement) et de la série en cours depuis 2003. position prefix, car le schéma ne prévoit pas de bande supérieure. |

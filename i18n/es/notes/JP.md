@@ -6,7 +6,7 @@
 
 **Casos especiales:**
 - 富士山 se aplica en Shizuoka y Yamanashi (un solo objeto).
-- 草加 (Soka, Saitama) se aprobó el 18.12.2026 y se expedirá a partir de noviembre de 2027 aproximadamente. Aún no figura en el JSON.
+- 草加 (Soka, Saitama) se aprobó el 18 de diciembre de 2026 y se expedirá a partir de noviembre de 2027 aproximadamente. Aún no figura en el JSON.
 - Se están estudiando otros números Gotochi para mayo de 2029 aproximadamente.
 
 **Lagunas:**

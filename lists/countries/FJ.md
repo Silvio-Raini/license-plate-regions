@@ -33,5 +33,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | yes | Taxi zone prefix since 23 April 2019. First issue: ND0001 to ND0050. Blue plates of the Western Division. |
-| LK | prefix | letters | Lautoka | Fidschi | yes | Taxi zone prefix since 23 April 2019. First issue: LK0001 to LK0050. Blue plates of the Western Division. |
+| ND | prefix | letters | Nadi | Fiji | yes | Taxi zone prefix since 23 April 2019. First issue: ND0001 to ND0050. Blue plates of the Western Division. |
+| LK | prefix | letters | Lautoka | Fiji | yes | Taxi zone prefix since 23 April 2019. First issue: LK0001 to LK0050. Blue plates of the Western Division. |

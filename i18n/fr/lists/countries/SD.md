@@ -50,8 +50,8 @@ Plaques bilingues depuis 2009. À gauche figurent un chiffre et le code de l'Ét
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| KH | embedded | letters | Khartoum | Sudan | oui | Depuis 2009. Code d'État latin dans le champ de gauche, sous le خ arabe. Il est précédé d'un chiffre dont les sources n'expliquent pas la signification. |
-| خ | embedded | letters | Khartoum | Sudan | oui | Depuis 2009. Code d'État arabe dans le champ de gauche, au-dessus du KH latin. Des plaques plus anciennes, entièrement en arabe, portaient elles aussi خ pour Khartoum. |
-| G | embedded | letters | Al Jazirah | Sudan | oui | Depuis 2009. Code d'État latin pour Al Jazirah, attesté par worldlicenseplates et Plate Atlas. Ces sources ne reproduisent pas la lettre arabe correspondante comme inscription de plaque. |
-| RS | embedded | letters | Red Sea | Sudan | oui | Depuis 2009. Code d'État latin pour l'État de la mer Rouge. Sur une plaque photographiée, ب ح figure au-dessus en arabe. |
-| ب ح | embedded | letters | Red Sea | Sudan | oui | Depuis 2009. Code d'État arabe au-dessus du RS latin, avec un espace entre les lettres sur la plaque. |
+| KH | embedded | letters | Khartoum | Soudan | oui | Depuis 2009. Code d'État latin dans le champ de gauche, sous le خ arabe. Il est précédé d'un chiffre dont les sources n'expliquent pas la signification. |
+| خ | embedded | letters | Khartoum | Soudan | oui | Depuis 2009. Code d'État arabe dans le champ de gauche, au-dessus du KH latin. Des plaques plus anciennes, entièrement en arabe, portaient elles aussi خ pour Khartoum. |
+| G | embedded | letters | Al Jazirah | Soudan | oui | Depuis 2009. Code d'État latin pour Al Jazirah, attesté par worldlicenseplates et Plate Atlas. Ces sources ne reproduisent pas la lettre arabe correspondante comme inscription de plaque. |
+| RS | embedded | letters | Red Sea | Soudan | oui | Depuis 2009. Code d'État latin pour l'État de la mer Rouge. Sur une plaque photographiée, ب ح figure au-dessus en arabe. |
+| ب ح | embedded | letters | Red Sea | Soudan | oui | Depuis 2009. Code d'État arabe au-dessus du RS latin, avec un espace entre les lettres sur la plaque. |

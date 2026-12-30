@@ -53,5 +53,5 @@ Wikipédia en arabe indique qu'à partir de 1955 les plaques portaient le nom de
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| جدة | prefix | letters | Jeddah | Saudi-Arabien | non | Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية. |
-| الظهران | prefix | letters | Dhahran | Saudi-Arabien | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |
+| جدة | prefix | letters | Jeddah | Arabie saoudite | non | Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية. |
+| الظهران | prefix | letters | Dhahran | Arabie saoudite | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |

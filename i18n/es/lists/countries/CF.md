@@ -47,28 +47,28 @@ No se encontró ningún código de placa para las prefecturas de Mambéré, Lim-
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BB | suffix | letters | Bamingui-Bangoran | Zentralafrikanische Republik | sí | Dos últimas letras. Desde la serie de 1984 y en el formato CEMAC desde 2006. |
-| BG | suffix | letters | Bangui | Zentralafrikanische Republik | sí | Desde 1992, solo la capital. rendszam.guru: 1984–1992, código compartido por Bangui y Ombella-M'Poko. |
-| BK | suffix | letters | Basse-Kotto | Zentralafrikanische Republik | sí | Desde 1984. |
-| HB | suffix | letters | Haut-Mbomou | Zentralafrikanische Republik | sí | Código actual en las listas de Wikipedia. Algunas listas de coleccionistas más antiguas indican HM. |
-| HK | suffix | letters | Haute-Kotto | Zentralafrikanische Republik | sí | Desde 1984. |
-| KG | suffix | letters | Kémo | Zentralafrikanische Republik | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica KG solo hasta 1992 y después KE; esta discrepancia no se ha adoptado. |
-| LB | suffix | letters | Lobaye | Zentralafrikanische Republik | sí | Desde 1984. |
-| MB | suffix | letters | Mbomou | Zentralafrikanische Republik | sí | Desde 1984. |
-| MK | suffix | letters | Mambéré-Kadéï | Zentralafrikanische Republik | sí | Código actual. Antes del cambio de nombre de 1992, la prefectura se llamaba Haute-Sangha y usaba el código HS. |
-| MP | suffix | letters | Ombella-M'Poko | Zentralafrikanische Republik | sí | Según rendszam.guru, código propio solo desde 1992; anteriormente BG. |
-| NG | suffix | letters | Nana-Grébizi | Zentralafrikanische Republik | sí | Código actual. Anteriormente Gribingui économique, con KB. |
-| SE | suffix | letters | Sangha-Mbaéré | Zentralafrikanische Republik | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica SE solo hasta 1992 y después SM; esta discrepancia no se ha adoptado. kingkong todavía denomina Sangha Économique a SE. |
-| UA | suffix | letters | Ouham | Zentralafrikanische Republik | sí | Código actual. Algunas listas más antiguas indican AC. |
-| UK | suffix | letters | Ouaka | Zentralafrikanische Republik | sí | Desde 1984. |
-| UP | suffix | letters | Ouham-Pendé | Zentralafrikanische Republik | sí | Código actual. Algunas listas más antiguas indican OP. |
-| VK | suffix | letters | Vakaga | Zentralafrikanische Republik | sí | Desde 1984. |
-| AC | suffix | letters | Ouham | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: código anterior a 2006, ya no se asigna. rendszam.guru ya recoge UA para 1984. |
-| HM | suffix | letters | Haut-Mbomou | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge HB para 1984. |
-| HS | suffix | letters | Haute-Sangha | Zentralafrikanische Republik | no | Histórico, hasta el cambio de nombre a Mambéré-Kadéï. kingkong, OpenVan y rendszam.guru. |
-| KB | suffix | letters | Gribingui économique | Zentralafrikanische Republik | no | Histórico, hasta el cambio de nombre a Nana-Grébizi. kingkong, OpenVan y rendszam.guru. |
-| NM | suffix | letters | Nana-Mambéré | Zentralafrikanische Republik | no | OpenVan: código anterior a 2006, ya no se asigna. Las listas de códigos actuales de Wikipedia no contienen NM. rendszam.guru y globalplatecollector siguen recogiendo NM como vigente. |
-| OP | suffix | letters | Ouham-Pendé | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge UP para 1984. |
+| BB | suffix | letters | Bamingui-Bangoran | República Centroafricana | sí | Dos últimas letras. Desde la serie de 1984 y en el formato CEMAC desde 2006. |
+| BG | suffix | letters | Bangui | República Centroafricana | sí | Desde 1992, solo la capital. rendszam.guru: 1984–1992, código compartido por Bangui y Ombella-M'Poko. |
+| BK | suffix | letters | Basse-Kotto | República Centroafricana | sí | Desde 1984. |
+| HB | suffix | letters | Haut-Mbomou | República Centroafricana | sí | Código actual en las listas de Wikipedia. Algunas listas de coleccionistas más antiguas indican HM. |
+| HK | suffix | letters | Haute-Kotto | República Centroafricana | sí | Desde 1984. |
+| KG | suffix | letters | Kémo | República Centroafricana | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica KG solo hasta 1992 y después KE; esta discrepancia no se ha adoptado. |
+| LB | suffix | letters | Lobaye | República Centroafricana | sí | Desde 1984. |
+| MB | suffix | letters | Mbomou | República Centroafricana | sí | Desde 1984. |
+| MK | suffix | letters | Mambéré-Kadéï | República Centroafricana | sí | Código actual. Antes del cambio de nombre de 1992, la prefectura se llamaba Haute-Sangha y usaba el código HS. |
+| MP | suffix | letters | Ombella-M'Poko | República Centroafricana | sí | Según rendszam.guru, código propio solo desde 1992; anteriormente BG. |
+| NG | suffix | letters | Nana-Grébizi | República Centroafricana | sí | Código actual. Anteriormente Gribingui économique, con KB. |
+| SE | suffix | letters | Sangha-Mbaéré | República Centroafricana | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica SE solo hasta 1992 y después SM; esta discrepancia no se ha adoptado. kingkong todavía denomina Sangha Économique a SE. |
+| UA | suffix | letters | Ouham | República Centroafricana | sí | Código actual. Algunas listas más antiguas indican AC. |
+| UK | suffix | letters | Ouaka | República Centroafricana | sí | Desde 1984. |
+| UP | suffix | letters | Ouham-Pendé | República Centroafricana | sí | Código actual. Algunas listas más antiguas indican OP. |
+| VK | suffix | letters | Vakaga | República Centroafricana | sí | Desde 1984. |
+| AC | suffix | letters | Ouham | República Centroafricana | no | Histórico. kingkong y OpenVan: código anterior a 2006, ya no se asigna. rendszam.guru ya recoge UA para 1984. |
+| HM | suffix | letters | Haut-Mbomou | República Centroafricana | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge HB para 1984. |
+| HS | suffix | letters | Haute-Sangha | República Centroafricana | no | Histórico, hasta el cambio de nombre a Mambéré-Kadéï. kingkong, OpenVan y rendszam.guru. |
+| KB | suffix | letters | Gribingui économique | República Centroafricana | no | Histórico, hasta el cambio de nombre a Nana-Grébizi. kingkong, OpenVan y rendszam.guru. |
+| NM | suffix | letters | Nana-Mambéré | República Centroafricana | no | OpenVan: código anterior a 2006, ya no se asigna. Las listas de códigos actuales de Wikipedia no contienen NM. rendszam.guru y globalplatecollector siguen recogiendo NM como vigente. |
+| OP | suffix | letters | Ouham-Pendé | República Centroafricana | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge UP para 1984. |
 | 5 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito, 5 o 6, indicaba Oubangui-Chari. Se desconoce la subdivisión más detallada. |
 | 6 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. Segundo dígito inicial conocido para Oubangui-Chari. |
 | OC | prefix | letters | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. No se conoce una asignación más detallada a localidades. |

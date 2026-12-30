@@ -1,4 +1,4 @@
 [
-  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de ND0001 a ND0050. Placas azules de la Western Division."},
-  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de LK0001 a LK0050. Placas azules de la Western Division."}
+  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fiyi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de ND0001 a ND0050. Placas azules de la Western Division."},
+  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fiyi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de LK0001 a LK0050. Placas azules de la Western Division."}
 ]

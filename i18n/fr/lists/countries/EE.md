@@ -38,35 +38,35 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Tallinn | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| B | prefix | letters | Tartu linn | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| E | prefix | letters | Narva linn | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| H | prefix | letters | Harju maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| J | prefix | letters | Järva maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| L | prefix | letters | Lääne maakond | Estland | non | Historique : lettre régionale 1929–1940/41. Y compris Hiiumaa et Vormsi. |
-| N | prefix | letters | Petseri maakond | Estland | non | Historique : lettre régionale 1929–1940/41. Territoire appartenant aujourd'hui en grande partie à la Russie. |
-| O | prefix | letters | Võru maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| P | prefix | letters | Pärnu maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| R | prefix | letters | Valga maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| S | prefix | letters | Saare maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| T | prefix | letters | Tartu maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| U | prefix | letters | Viru maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
-| V | prefix | letters | Viljandi maakond | Estland | non | Historique : lettre régionale 1929–1940/41. |
+| A | prefix | letters | Tallinn | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| B | prefix | letters | Tartu linn | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| E | prefix | letters | Narva linn | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| H | prefix | letters | Harju maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| J | prefix | letters | Järva maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| L | prefix | letters | Lääne maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. Y compris Hiiumaa et Vormsi. |
+| N | prefix | letters | Petseri maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. Territoire appartenant aujourd'hui en grande partie à la Russie. |
+| O | prefix | letters | Võru maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| P | prefix | letters | Pärnu maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| R | prefix | letters | Valga maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| S | prefix | letters | Saare maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| T | prefix | letters | Tartu maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| U | prefix | letters | Viru maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
+| V | prefix | letters | Viljandi maakond | Estonie | non | Historique : lettre régionale 1929–1940/41. |
 | A | embedded | letters | Tallinn | Harju maakond | non | Historique : première lettre du bloc de lettres (123 ABC), 1992–2007. À partir de 1996 environ, également série générale des autres bureaux d'immatriculation. |
 | B | embedded | letters | Tallinn | Harju maakond | non | Historique : première lettre du bloc de lettres (123 ABC), de 2007 au début de 2019. Série générale (principalement Tallinn), pas pour Tartu (T) ni Harju (M). |
-| D | embedded | letters | Viljandi maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. De janvier à août 2019, série générale (Tallinn et les autres bureaux). |
-| F | embedded | letters | Pärnu maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| G | embedded | letters | Valga maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| H | embedded | letters | Hiiu maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| I | embedded | letters | Ida-Viru maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. Hors ville de Narva. |
-| J | embedded | letters | Jõgeva maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| K | embedded | letters | Saare maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. K d'après Kuressaare. |
-| L | embedded | letters | Rapla maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| M | embedded | letters | Harju maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 2019. Hors ville de Tallinn. |
+| D | embedded | letters | Viljandi maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. De janvier à août 2019, série générale (Tallinn et les autres bureaux). |
+| F | embedded | letters | Pärnu maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| G | embedded | letters | Valga maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| H | embedded | letters | Hiiu maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| I | embedded | letters | Ida-Viru maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. Hors ville de Narva. |
+| J | embedded | letters | Jõgeva maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| K | embedded | letters | Saare maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. K d'après Kuressaare. |
+| L | embedded | letters | Rapla maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| M | embedded | letters | Harju maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 2019. Hors ville de Tallinn. |
 | N | embedded | letters | Narva | Ida-Viru maakond | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| O | embedded | letters | Põlva maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
-| P | embedded | letters | Järva maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. P d'après Paide. |
-| R | embedded | letters | Lääne-Viru maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. R d'après Rakvere. |
-| S | embedded | letters | Lääne maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. S d'après Haapsalu. |
-| T | embedded | letters | Tartu maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 2019. |
-| V | embedded | letters | Võru maakond | Estland | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| O | embedded | letters | Põlva maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |
+| P | embedded | letters | Järva maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. P d'après Paide. |
+| R | embedded | letters | Lääne-Viru maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. R d'après Rakvere. |
+| S | embedded | letters | Lääne maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. S d'après Haapsalu. |
+| T | embedded | letters | Tartu maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 2019. |
+| V | embedded | letters | Võru maakond | Estonie | non | Historique : première lettre du bloc de lettres (123 ABC), de 1992 à 1996 environ. |

@@ -33,5 +33,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 973 | blue_band_right | numbers | Guyane | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
-| 973 | suffix | numbers | Guyane | Frankreich | no | Del 12 de julio de 1950 al 13 de octubre de 2009 al final del número, por ejemplo 1 A 973. Última serie ordinaria según Francoplaque: 542 AQG 973. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |
+| 973 | blue_band_right | numbers | Guyane | Francia | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
+| 973 | suffix | numbers | Guyane | Francia | no | Del 12 de julio de 1950 al 13 de octubre de 2009 al final del número, por ejemplo 1 A 973. Última serie ordinaria según Francoplaque: 542 AQG 973. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |

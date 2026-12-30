@@ -32,4 +32,4 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | embedded | letters | Santo Domingo | Dominikanische Republik | no | Histórico 1996–2003, formato LA-B123: la segunda letra indica Santo Domingo según Plate Planet. Falta una lista completa de las Collecturías. |
+| B | embedded | letters | Santo Domingo | República Dominicana | no | Histórico 1996–2003, formato LA-B123: la segunda letra indica Santo Domingo según Plate Planet. Falta una lista completa de las Collecturías. |

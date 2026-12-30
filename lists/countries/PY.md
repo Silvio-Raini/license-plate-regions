@@ -10,7 +10,7 @@
 
 # Paraguay (PY)
 
-**Current:** National system ABC 123 since 2.10.2000, Mercosur ABCD 123 since 1.7.2019. Neither system has a regional code. Series A and B of the years 2000–2019 were assigned mainly in Asunción and other initial letters in the interior of the country, with no fixed rule by department. They are therefore not recorded as regional codes.
+**Current:** National system ABC 123 since 2 October 2000, Mercosur ABCD 123 since 1 July 2019. Neither system has a regional code. Series A and B of the years 2000–2019 were assigned mainly in Asunción and other initial letters in the interior of the country, with no fixed rule by department. They are therefore not recorded as regional codes.
 
 **Historical codes recorded:** 19 department letters of the municipal plates of the interior of the country, format A 123456, about 1982–2000. Asunción used only digits and the name of the municipality, with no letter. The letters O and P do not occur in the lists adopted.
 

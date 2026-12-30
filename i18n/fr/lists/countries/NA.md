@@ -29,7 +29,7 @@
 
 ## Sources
 
-# Sources NA (consultées le 30.12.2026)
+# Sources NA (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
@@ -93,38 +93,38 @@
 | W | suffix | letters | Windhoek | Khomas | oui | Bureau d'immatriculation actuel de la capitale. |
 | WB | suffix | letters | Walvis Bay | Erongo | oui | Bureau d'immatriculation actuel. |
 | AD | suffix | letters | Arandis | Erongo | non | Historique : abréviation d'abord approuvée et introduite pour Arandis, puis changée en A à la suite d'une demande. |
-| SA | prefix | letters | Karasburg | Südwestafrika | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui KA. NamWheels mentionne en outre Warmbad. |
-| SB | prefix | letters | Bethanie | Südwestafrika | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui B. |
-| SBA | prefix | letters | Ovamboland | Südwestafrika | non | Historique 1968–1990. Code régional ; NamWheels l'attribue à Oshakati/Ovamboland. |
-| SC | prefix | letters | Oranjemund | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OR. |
-| SCA | prefix | letters | Okavango | Südwestafrika | non | Historique 1968–1990. Code régional pour Okavango. |
-| SDA | prefix | letters | Kaokoveld | Südwestafrika | non | Historique 1968–1990. NamWheels mentionne Sesfontein/Kaokoveld. |
-| SE | prefix | letters | Otavi | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OV. |
-| SEA | prefix | letters | Otjinene | Südwestafrika | non | Historique 1968–1990. NamWheels : Eastern Hereroland. Aujourd'hui ON. |
-| SEB | prefix | letters | Okakarara | Südwestafrika | non | Historique 1968–1990. NamWheels : Western Hereroland. Aujourd'hui OK. |
-| SF | prefix | letters | Grootfontein | Südwestafrika | non | Historique 1968–1990. Aujourd'hui G. |
-| SFA | prefix | letters | Damaraland | Südwestafrika | non | Historique 1968–1990. Code régional. |
-| SH | prefix | letters | Okahandja | Südwestafrika | non | Historique, 1968–1990 comme préfixe. Aujourd'hui OH. Ne pas confondre avec l'actuel suffixe SH d'Oshakati. |
-| SJ | prefix | letters | Outjo | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OJ. |
-| SK | prefix | letters | Keetmanshoop | Südwestafrika | non | Historique 1968–1990. Aujourd'hui K. |
-| SL | prefix | letters | Lüderitz | Südwestafrika | non | Historique 1968–1990. Aujourd'hui L. |
-| SM | prefix | letters | Maltahöhe | Südwestafrika | non | Historique 1968–1990. Aujourd'hui MA. |
-| SN | prefix | letters | Mariental | Südwestafrika | non | Historique 1968–1990. Aujourd'hui M. |
-| SNA | prefix | letters | Aranos | Südwestafrika | non | Historique. Attesté uniquement sur NamWheels, pas dans la liste de Wikipédia. |
-| SO | prefix | letters | Otjiwarongo | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OT. |
-| SP | prefix | letters | Karibib | Südwestafrika | non | Historique 1968–1990. Aujourd'hui KR. |
-| SR | prefix | letters | Rehoboth | Südwestafrika | non | Historique 1968–1990. Aujourd'hui R. |
-| SS | prefix | letters | Swakopmund | Südwestafrika | non | Historique 1968–1990. Aujourd'hui S. |
-| ST | prefix | letters | Tsumeb | Südwestafrika | non | Historique 1968–1990. Aujourd'hui T. |
-| SU | prefix | letters | Usakos | Südwestafrika | non | Historique 1968–1990. Aujourd'hui U. |
-| SV | prefix | letters | Walvis Bay | Südwestafrika | non | Historique 1968–1990. Aujourd'hui WB. |
-| SW | prefix | letters | Windhoek | Südwestafrika | non | Historique 1968–1990. Aujourd'hui W. |
-| SX | prefix | letters | Gobabis | Südwestafrika | non | Historique 1968–1990. Aujourd'hui GO. |
-| SY | prefix | letters | Omaruru | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OM. |
-| ECZ | prefix | letters | Caprivi Strip | Südwestafrika | non | Historique. Caprivi, aujourd'hui région de Zambezi avec le code KM. |
-| W | prefix | letters | Windhoek | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. Préfixe sans lettre désignant le pays. |
-| L | prefix | letters | Lüderitz | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
-| R | prefix | letters | Rehoboth | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
-| Sd | prefix | letters | Swakopmund | Südwestafrika | non | Historique jusqu'en 1968. Wikipédia écrit Sd ; la graphie exacte sur la plaque n'a pas été recoupée par ailleurs. |
-| T | prefix | letters | Tsumeb | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
-| Wb | prefix | letters | Walvis Bay | Südwestafrika | non | Historique jusqu'en 1968. Walvis Bay a longtemps été administrée comme partie intégrante du Sud-Ouest africain. |
+| SA | prefix | letters | Karasburg | Sud-Ouest africain | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui KA. NamWheels mentionne en outre Warmbad. |
+| SB | prefix | letters | Bethanie | Sud-Ouest africain | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui B. |
+| SBA | prefix | letters | Ovamboland | Sud-Ouest africain | non | Historique 1968–1990. Code régional ; NamWheels l'attribue à Oshakati/Ovamboland. |
+| SC | prefix | letters | Oranjemund | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OR. |
+| SCA | prefix | letters | Okavango | Sud-Ouest africain | non | Historique 1968–1990. Code régional pour Okavango. |
+| SDA | prefix | letters | Kaokoveld | Sud-Ouest africain | non | Historique 1968–1990. NamWheels mentionne Sesfontein/Kaokoveld. |
+| SE | prefix | letters | Otavi | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OV. |
+| SEA | prefix | letters | Otjinene | Sud-Ouest africain | non | Historique 1968–1990. NamWheels : Eastern Hereroland. Aujourd'hui ON. |
+| SEB | prefix | letters | Okakarara | Sud-Ouest africain | non | Historique 1968–1990. NamWheels : Western Hereroland. Aujourd'hui OK. |
+| SF | prefix | letters | Grootfontein | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui G. |
+| SFA | prefix | letters | Damaraland | Sud-Ouest africain | non | Historique 1968–1990. Code régional. |
+| SH | prefix | letters | Okahandja | Sud-Ouest africain | non | Historique, 1968–1990 comme préfixe. Aujourd'hui OH. Ne pas confondre avec l'actuel suffixe SH d'Oshakati. |
+| SJ | prefix | letters | Outjo | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OJ. |
+| SK | prefix | letters | Keetmanshoop | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui K. |
+| SL | prefix | letters | Lüderitz | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui L. |
+| SM | prefix | letters | Maltahöhe | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui MA. |
+| SN | prefix | letters | Mariental | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui M. |
+| SNA | prefix | letters | Aranos | Sud-Ouest africain | non | Historique. Attesté uniquement sur NamWheels, pas dans la liste de Wikipédia. |
+| SO | prefix | letters | Otjiwarongo | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OT. |
+| SP | prefix | letters | Karibib | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui KR. |
+| SR | prefix | letters | Rehoboth | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui R. |
+| SS | prefix | letters | Swakopmund | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui S. |
+| ST | prefix | letters | Tsumeb | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui T. |
+| SU | prefix | letters | Usakos | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui U. |
+| SV | prefix | letters | Walvis Bay | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui WB. |
+| SW | prefix | letters | Windhoek | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui W. |
+| SX | prefix | letters | Gobabis | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui GO. |
+| SY | prefix | letters | Omaruru | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OM. |
+| ECZ | prefix | letters | Caprivi Strip | Sud-Ouest africain | non | Historique. Caprivi, aujourd'hui région de Zambezi avec le code KM. |
+| W | prefix | letters | Windhoek | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. Préfixe sans lettre désignant le pays. |
+| L | prefix | letters | Lüderitz | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. |
+| R | prefix | letters | Rehoboth | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. |
+| Sd | prefix | letters | Swakopmund | Sud-Ouest africain | non | Historique jusqu'en 1968. Wikipédia écrit Sd ; la graphie exacte sur la plaque n'a pas été recoupée par ailleurs. |
+| T | prefix | letters | Tsumeb | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. |
+| Wb | prefix | letters | Walvis Bay | Sud-Ouest africain | non | Historique jusqu'en 1968. Walvis Bay a longtemps été administrée comme partie intégrante du Sud-Ouest africain. |

@@ -48,19 +48,19 @@ Solo Wikipedia en italiano menciona los códigos de dos letras `JO`, `LA`, `NB`,
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| CE | prefix | letters | Central Equatoria | Südsudan | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD. Desde el 13 de diciembre de 2017 ya solo se reconoce la serie nacional. Central Equatoria omitía a menudo el prefijo SS. |
-| EE | prefix | letters | Eastern Equatoria | Südsudan | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD a partir del 13 de diciembre de 2017. Eastern Equatoria omitía a menudo el prefijo SS. |
-| SSJS | prefix | letters | Jonglei | Südsudan | no | Histórico. Serie de Jonglei con SS y JS, mencionada en la anulación de noviembre de 2017. Una noticia de 2011 menciona el formato SSJSxxxA. |
-| UNS | prefix | letters | Upper Nile | Südsudan | no | Histórico. Serie UNS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona UN para 2010–2015. |
-| NBGS | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Histórico. Serie NBGS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona NB para 2010–2015. |
-| WS | prefix | letters | Südsudan | Südsudan | no | Histórico. Serie WS, mencionada en la anulación de noviembre de 2017. Las noticias consultadas sobre la anulación no indican el estado. Sin vincular, porque Warrap y Western Equatoria tienen otros códigos en otras listas. |
-| SSLS | prefix | letters | Lakes | Südsudan | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como formato para Lakes, junto con SS y el código estatal LS. Las noticias sobre la anulación no indican expresamente si la serie se expidió de esa forma hasta 2017. |
-| SSCES | prefix | letters | Central Equatoria | Südsudan | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como el formato anunciado SSCES. Las fuentes posteriores muestran mayoritariamente CE para Central Equatoria. |
-| JO | prefix | letters | Jonglei | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. Otras fuentes mencionan SSJS para Jonglei. |
-| LA | prefix | letters | Lakes | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. En 2008, en cambio, se anunció SSLS. |
-| NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona NBGS. |
-| UN | prefix | letters | Upper Nile | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona UNS. |
-| US | prefix | letters | Unity | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| WA | prefix | letters | Warrap | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| WB | prefix | letters | Western Bahr el Ghazal | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| WE | prefix | letters | Western Equatoria | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| CE | prefix | letters | Central Equatoria | Sudán del Sur | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD. Desde el 13 de diciembre de 2017 ya solo se reconoce la serie nacional. Central Equatoria omitía a menudo el prefijo SS. |
+| EE | prefix | letters | Eastern Equatoria | Sudán del Sur | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD a partir del 13 de diciembre de 2017. Eastern Equatoria omitía a menudo el prefijo SS. |
+| SSJS | prefix | letters | Jonglei | Sudán del Sur | no | Histórico. Serie de Jonglei con SS y JS, mencionada en la anulación de noviembre de 2017. Una noticia de 2011 menciona el formato SSJSxxxA. |
+| UNS | prefix | letters | Upper Nile | Sudán del Sur | no | Histórico. Serie UNS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona UN para 2010–2015. |
+| NBGS | prefix | letters | Northern Bahr el Ghazal | Sudán del Sur | no | Histórico. Serie NBGS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona NB para 2010–2015. |
+| WS | prefix | letters | Sudán del Sur | Sudán del Sur | no | Histórico. Serie WS, mencionada en la anulación de noviembre de 2017. Las noticias consultadas sobre la anulación no indican el estado. Sin vincular, porque Warrap y Western Equatoria tienen otros códigos en otras listas. |
+| SSLS | prefix | letters | Lakes | Sudán del Sur | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como formato para Lakes, junto con SS y el código estatal LS. Las noticias sobre la anulación no indican expresamente si la serie se expidió de esa forma hasta 2017. |
+| SSCES | prefix | letters | Central Equatoria | Sudán del Sur | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como el formato anunciado SSCES. Las fuentes posteriores muestran mayoritariamente CE para Central Equatoria. |
+| JO | prefix | letters | Jonglei | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. Otras fuentes mencionan SSJS para Jonglei. |
+| LA | prefix | letters | Lakes | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. En 2008, en cambio, se anunció SSLS. |
+| NB | prefix | letters | Northern Bahr el Ghazal | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona NBGS. |
+| UN | prefix | letters | Upper Nile | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona UNS. |
+| US | prefix | letters | Unity | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| WA | prefix | letters | Warrap | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| WB | prefix | letters | Western Bahr el Ghazal | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| WE | prefix | letters | Western Equatoria | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |

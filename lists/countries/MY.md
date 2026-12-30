@@ -14,7 +14,7 @@
 Peninsula: state letter + series letters + number. Sarawak: `Q` + division letter. Sabah: `S` + division letter. Since May 2014, “borderless registration” has been in effect: vehicles can be registered with any state code regardless of the place of residence.
 
 ## Dataset
-- Current codes of the Peninsula, Sarawak, Sabah and Labuan (being assigned as of 25.12.2026, according to jpj.my); exhausted series marked `is_active: false`.
+- Current codes of the Peninsula, Sarawak, Sabah and Labuan (being assigned as of 25 December 2026, according to jpj.my); exhausted series marked `is_active: false`.
 - Taxi prefixes `H…`.
 - Historical: codes before 1948, Sarawak until 1991, Sabah before about 1980.
 - Identical characters occur more than once (e.g. `SL`, `P`, `K`, `B`, `S`, `W`), each time with a different region or period.
@@ -62,17 +62,17 @@ Peninsula: state letter + series letters + number. Sarawak: `Q` + division lette
 | W | prefix | letters | Kuala Lumpur | Malaysia | no | Being phased out: 1974 to 2016, replaced by V. |
 | Putrajaya | prefix | letters | Putrajaya | Malaysia | no | Historical, 1995 to 2016: territory name written out in full as a prefix. |
 | QA | prefix | letters | Kuching | Sarawak | yes |  |
-| QB | prefix | letters | Sri Aman und Betong | Sarawak | yes |  |
-| QC | prefix | letters | Samarahan und Serian | Sarawak | yes |  |
+| QB | prefix | letters | Sri Aman and Betong | Sarawak | yes |  |
+| QC | prefix | letters | Samarahan and Serian | Sarawak | yes |  |
 | QD | prefix | letters | Bintulu | Sarawak | yes | Since December 2023, successor to QT. |
-| QE | prefix | letters | Sibu und Mukah | Sarawak | yes | Since 2026, successor to QS. |
+| QE | prefix | letters | Sibu and Mukah | Sarawak | yes | Since 2026, successor to QS. |
 | QF | prefix | letters | Sarikei | Sarawak | yes | Since December 2026, successor to QR. |
 | QL | prefix | letters | Limbang | Sarawak | yes |  |
 | QM | prefix | letters | Miri | Sarawak | yes |  |
 | QP | prefix | letters | Kapit | Sarawak | yes |  |
 | QK | prefix | letters | Kuching | Sarawak | no | Exhausted in 2004, successor QA. |
 | QR | prefix | letters | Sarikei | Sarawak | no | Exhausted in 2026, successor QF. |
-| QS | prefix | letters | Sibu und Mukah | Sarawak | no | Exhausted in 2026, successor QE. |
+| QS | prefix | letters | Sibu and Mukah | Sarawak | no | Exhausted in 2026, successor QE. |
 | QT | prefix | letters | Bintulu | Sarawak | no | Exhausted in 2023, successor QD. |
 | SB | prefix | letters | Beaufort | Sabah | yes |  |
 | SJ | prefix | letters | West Coast (Kota Kinabalu) | Sabah | yes | Since July 2023, successor to SY. |
@@ -110,9 +110,9 @@ Peninsula: state letter + series letters + number. Sarawak: `Q` + division lette
 | JB | prefix | letters | Johor | Malaysia | no | Historical. Before 1948, then J. |
 | KN | prefix | letters | Kelantan | Malaysia | no | Historical. Before 1948, then D. |
 | W | prefix | letters | Province Wellesley | Pulau Pinang | no | Historical. Mainland part of Penang, until 1957, then P. |
-| 1D | prefix | alphanumeric | Kuching und Samarahan | Sarawak | no | Historical. 1st Division. |
-| 2D | prefix | alphanumeric | Sri Aman und Betong | Sarawak | no | Historical. 2nd Division. |
-| 3D | prefix | alphanumeric | Sibu, Bintulu, Kapit und Sarikei | Sarawak | no | Historical. 3rd Division. |
+| 1D | prefix | alphanumeric | Kuching and Samarahan | Sarawak | no | Historical. 1st Division. |
+| 2D | prefix | alphanumeric | Sri Aman and Betong | Sarawak | no | Historical. 2nd Division. |
+| 3D | prefix | alphanumeric | Sibu, Bintulu, Kapit and Sarikei | Sarawak | no | Historical. 3rd Division. |
 | 4D | prefix | alphanumeric | Miri | Sarawak | no | Historical. 4th Division. |
 | 5D | prefix | alphanumeric | Limbang | Sarawak | no | Historical. 5th Division. |
 | 6D | prefix | alphanumeric | Sarikei | Sarawak | no | Historical. 6th Division, from the 1970s until 1991. |

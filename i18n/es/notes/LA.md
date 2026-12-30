@@ -5,7 +5,7 @@ Desde 2001, el nombre de la provincia o prefectura figura en escritura laosiana 
 
 ## Conjunto de datos
 - 18 nombres activos, `position: prefix` (línea superior; los valores permitidos no incluyen una opción propia para «arriba»).
-- 1 nombre histórico: ກຳແພງນະຄອນ para la capital, hasta el 1.3.2024. Desde entonces se asigna ນະຄອນຫຼວງວຽງຈັນ. Las placas antiguas siguieron siendo válidas hasta el vencimiento de la matriculación.
+- 1 nombre histórico: ກຳແພງນະຄອນ para la capital, hasta el 1 de marzo de 2024. Desde entonces se asigna ນະຄອນຫຼວງວຽງຈັນ. Las placas antiguas siguieron siendo válidas hasta el vencimiento de la matriculación.
 - `parent_region` es "Laos".
 - La provincia de Vientiane figura como ວຽງຈັນ en la placa y debe distinguirse de la capital.
 

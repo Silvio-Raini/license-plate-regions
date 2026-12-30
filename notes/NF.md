@@ -1,6 +1,6 @@
 # Norfolk Island (NF)
 
-**Current:** Purely numeric serial number, black on yellow. `N·I` or `N.I` appears at the top. Photos of `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (23.12.2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series in use since 1960.
+**Current:** Purely numeric serial number, black on yellow. `N·I` or `N.I` appears at the top. Photos of `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (23 December 2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series in use since 1960.
 
 **Dataset:** 2 records. `NI` is active, `N/I` historical.
 

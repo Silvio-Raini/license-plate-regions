@@ -27,4 +27,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| VI | prefix | letters | British Virgin Islands | Vereinigtes Königreich | no | Historical, used as a prefix only in 1995–1996. Identifies the territory, not a subregion. |
+| VI | prefix | letters | British Virgin Islands | United Kingdom | no | Historical, used as a prefix only in 1995–1996. Identifies the territory, not a subregion. |

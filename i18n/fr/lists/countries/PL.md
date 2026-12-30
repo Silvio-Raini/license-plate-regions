@@ -1,7 +1,7 @@
 # Pologne (PL)
 
 - Continent : Europe
-- Entrées : 1094 (703 actives, 391 inactives)
+- Entrées : 1 094 (703 actives, 391 inactives)
 - Données : [`PL.json`](../../data/countries/PL.json)
 - Notes : [`PL.md`](../../notes/PL.md)
 - Sources : [`PL.md`](../../sources/PL.md)
@@ -12,7 +12,7 @@
 
 **Actuel :** Les deux ou trois premiers caractères désignent la voïvodie (1re lettre) et le powiat ou la ville à statut de powiat. La base juridique est l'annexe 13 du règlement Dz.U. 2024 poz. 1709, avec les modifications 2025 poz. 939 et 2026 poz. 891. Les plaques de format réduit ne portent que la lettre de la voïvodie ; les plaques individuelles et temporaires portent une lettre suivie d'un chiffre (0–9).
 
-**Contenu :** Lettres des voïvodies, codes lettre-chiffre, tous les codes des powiats (380 powiats), STY, NOG, DB (retirés) et les codes du système 1976–2000 (`Polen` comme région parente).
+**Contenu :** Lettres des voïvodies, codes lettre-chiffre, tous les codes des powiats (380 powiats), STY, NOG, DB (retirés) et les codes du système 1976–2000 (`Pologne` comme région de rattachement).
 
 **À propos de la règle pour `is_active` :** Sont actifs la lettre principale avec le premier code d'un powiat, ainsi que d'autres codes pour lesquels wptr.pl indique une attribution. Les autres codes alloués dans le règlement (surtout ceux comportant la deuxième lettre de voïvodie) figurent en réserve avec la valeur `false`. Il s'agit d'une interprétation de l'auteur. LVB, ICZ, JNT, MGN, MKA et MOS sont actifs et ont été créés sur wptr.pl, mais aucune plaque n'a encore été enregistrée pour eux.
 
@@ -29,7 +29,7 @@
 
 ## Sources
 
-# Sources PL (consultées le 30.12.2026)
+# Sources PL (consultées le 30 décembre 2026)
 
 - Règlement Dz.U. 2024 poz. 1709, annexe 13 (officiel) : https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Modification 2025 poz. 939 : https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf
@@ -45,259 +45,259 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| D | prefix | letters | województwo dolnośląskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| D0 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D1 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D2 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D3 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D4 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D5 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D6 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D7 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D8 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| D9 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V | prefix | letters | województwo dolnośląskie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| V0 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V1 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V2 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V3 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V4 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V5 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V6 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V7 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V8 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| V9 | prefix | alphanumeric | województwo dolnośląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C | prefix | letters | województwo kujawsko-pomorskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L | prefix | letters | województwo lubelskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| L0 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L1 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L2 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L3 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L4 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L5 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L6 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L7 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L8 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| L9 | prefix | alphanumeric | województwo lubelskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F | prefix | letters | województwo lubuskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| F0 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F1 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F2 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F3 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F4 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F5 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F6 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F7 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F8 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| F9 | prefix | alphanumeric | województwo lubuskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E | prefix | letters | województwo łódzkie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| E0 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E1 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E2 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E3 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E4 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E5 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E6 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E7 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E8 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| E9 | prefix | alphanumeric | województwo łódzkie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K | prefix | letters | województwo małopolskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| K0 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K1 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K2 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K3 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K4 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K5 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K6 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K7 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K8 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| K9 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J | prefix | letters | województwo małopolskie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| J0 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J1 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J2 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J3 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J4 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J5 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J6 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J7 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J8 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| J9 | prefix | alphanumeric | województwo małopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W | prefix | letters | województwo mazowieckie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| W0 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W1 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W2 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W3 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W4 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W5 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W6 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W7 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W8 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| W9 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A | prefix | letters | województwo mazowieckie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| A0 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A1 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A2 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A3 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A4 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A5 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A6 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A7 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A8 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| A9 | prefix | alphanumeric | województwo mazowieckie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O | prefix | letters | województwo opolskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| O0 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O1 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O2 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O3 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O4 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O5 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O6 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O7 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O8 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| O9 | prefix | alphanumeric | województwo opolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R | prefix | letters | województwo podkarpackie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| R0 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R1 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R2 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R3 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R4 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R5 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R6 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R7 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R8 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| R9 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y | prefix | letters | województwo podkarpackie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| Y0 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y1 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y2 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y3 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y4 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y5 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y6 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y7 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y8 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Y9 | prefix | alphanumeric | województwo podkarpackie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B | prefix | letters | województwo podlaskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| B0 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B1 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B2 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B3 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B4 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B5 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B6 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B7 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B8 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| B9 | prefix | alphanumeric | województwo podlaskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G | prefix | letters | województwo pomorskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| G0 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G1 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G2 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G3 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G4 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G5 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G6 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G7 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G8 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| G9 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X | prefix | letters | województwo pomorskie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| X0 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X1 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X2 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X3 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X4 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X5 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X6 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X7 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X8 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| X9 | prefix | alphanumeric | województwo pomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S | prefix | letters | województwo śląskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| S0 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S1 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S2 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S3 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S4 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S5 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S6 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S7 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S8 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| S9 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I | prefix | letters | województwo śląskie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| I0 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I1 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I2 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I3 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I4 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I5 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I6 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I7 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I8 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| I9 | prefix | alphanumeric | województwo śląskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T | prefix | letters | województwo świętokrzyskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| T0 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T1 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T2 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T3 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T4 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T5 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T6 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T7 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T8 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| T9 | prefix | alphanumeric | województwo świętokrzyskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N | prefix | letters | województwo warmińsko-mazurskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P | prefix | letters | województwo wielkopolskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| P0 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P1 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P2 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P3 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P4 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P5 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P6 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P7 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P8 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| P9 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M | prefix | letters | województwo wielkopolskie | Polen | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
-| M0 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M1 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M2 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M3 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M4 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M5 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M6 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M7 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M8 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| M9 | prefix | alphanumeric | województwo wielkopolskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z | prefix | letters | województwo zachodniopomorskie | Polen | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
-| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
-| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D | prefix | letters | województwo dolnośląskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| D0 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D1 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D2 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D3 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D4 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D5 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D6 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D7 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D8 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| D9 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V | prefix | letters | województwo dolnośląskie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| V0 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V1 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V2 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V3 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V4 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V5 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V6 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V7 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V8 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| V9 | prefix | alphanumeric | województwo dolnośląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C | prefix | letters | województwo kujawsko-pomorskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L | prefix | letters | województwo lubelskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| L0 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L1 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L2 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L3 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L4 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L5 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L6 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L7 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L8 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| L9 | prefix | alphanumeric | województwo lubelskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F | prefix | letters | województwo lubuskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| F0 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F1 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F2 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F3 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F4 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F5 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F6 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F7 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F8 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| F9 | prefix | alphanumeric | województwo lubuskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E | prefix | letters | województwo łódzkie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| E0 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E1 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E2 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E3 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E4 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E5 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E6 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E7 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E8 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| E9 | prefix | alphanumeric | województwo łódzkie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K | prefix | letters | województwo małopolskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| K0 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K1 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K2 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K3 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K4 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K5 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K6 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K7 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K8 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| K9 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J | prefix | letters | województwo małopolskie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| J0 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J1 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J2 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J3 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J4 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J5 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J6 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J7 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J8 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| J9 | prefix | alphanumeric | województwo małopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W | prefix | letters | województwo mazowieckie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| W0 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W1 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W2 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W3 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W4 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W5 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W6 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W7 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W8 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| W9 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A | prefix | letters | województwo mazowieckie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| A0 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A1 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A2 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A3 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A4 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A5 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A6 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A7 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A8 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| A9 | prefix | alphanumeric | województwo mazowieckie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O | prefix | letters | województwo opolskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| O0 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O1 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O2 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O3 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O4 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O5 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O6 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O7 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O8 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| O9 | prefix | alphanumeric | województwo opolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R | prefix | letters | województwo podkarpackie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| R0 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R1 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R2 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R3 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R4 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R5 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R6 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R7 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R8 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| R9 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y | prefix | letters | województwo podkarpackie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| Y0 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y1 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y2 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y3 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y4 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y5 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y6 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y7 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y8 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Y9 | prefix | alphanumeric | województwo podkarpackie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B | prefix | letters | województwo podlaskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| B0 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B1 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B2 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B3 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B4 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B5 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B6 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B7 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B8 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| B9 | prefix | alphanumeric | województwo podlaskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G | prefix | letters | województwo pomorskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| G0 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G1 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G2 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G3 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G4 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G5 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G6 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G7 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G8 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| G9 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X | prefix | letters | województwo pomorskie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| X0 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X1 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X2 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X3 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X4 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X5 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X6 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X7 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X8 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| X9 | prefix | alphanumeric | województwo pomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S | prefix | letters | województwo śląskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| S0 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S1 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S2 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S3 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S4 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S5 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S6 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S7 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S8 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| S9 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I | prefix | letters | województwo śląskie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| I0 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I1 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I2 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I3 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I4 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I5 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I6 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I7 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I8 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| I9 | prefix | alphanumeric | województwo śląskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T | prefix | letters | województwo świętokrzyskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| T0 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T1 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T2 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T3 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T4 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T5 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T6 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T7 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T8 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| T9 | prefix | alphanumeric | województwo świętokrzyskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N | prefix | letters | województwo warmińsko-mazurskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P | prefix | letters | województwo wielkopolskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| P0 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P1 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P2 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P3 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P4 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P5 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P6 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P7 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P8 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| P9 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M | prefix | letters | województwo wielkopolskie | Pologne | oui | Deuxième lettre de voïvodie ; entre autres sur les plaques de format réduit |
+| M0 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M1 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M2 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M3 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M4 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M5 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M6 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M7 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M8 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| M9 | prefix | alphanumeric | województwo wielkopolskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z | prefix | letters | województwo zachodniopomorskie | Pologne | oui | Lettre de voïvodie (première lettre de chaque plaque) ; seule sur les plaques de format réduit |
+| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
+| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Pologne | oui | Identifiant de voïvodie sur les plaques personnalisées et les plaques temporaires |
 | DJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | oui |  |
 | VJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | non | Réserve avec la deuxième lettre de voïvodie V selon le règlement ; aucune attribution enregistrée à ce jour |
 | DL | prefix | letters | Legnica | województwo dolnośląskie | oui |  |
@@ -990,152 +990,152 @@
 | STY | prefix | letters | powiat tyski | województwo śląskie | non | Historique, jusqu'en 2001 ; successeur : powiat bieruńsko-lędziński (SBL) |
 | NOG | prefix | letters | powiat olecko-gołdapski | województwo warmińsko-mazurskie | non | Historique, 1999–2001 ; powiat divisé en olecki (NOE) et gołdapski (NGO) |
 | DB | prefix | letters | powiat wałbrzyski | województwo dolnośląskie | non | Historique, 2003–2012, lorsque Wałbrzych faisait partie du powiat ; DB correspond aujourd'hui à la ville de Wałbrzych |
-| BP | prefix | letters | województwo bialskopodlaskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BA | prefix | letters | województwo bialskopodlaskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BK | prefix | letters | województwo białostockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BT | prefix | letters | województwo białostockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BI | prefix | letters | województwo białostockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BB | prefix | letters | województwo bielskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BL | prefix | letters | województwo bielskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BO | prefix | letters | województwo bielskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BY | prefix | letters | województwo bydgoskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BG | prefix | letters | województwo bydgoskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BD | prefix | letters | województwo bydgoskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| BC | prefix | letters | województwo bydgoskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CH | prefix | letters | województwo chełmskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CM | prefix | letters | województwo chełmskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CU | prefix | letters | województwo chełmskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CI | prefix | letters | województwo ciechanowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CN | prefix | letters | województwo ciechanowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CA | prefix | letters | województwo ciechanowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CZ | prefix | letters | województwo częstochowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| CE | prefix | letters | województwo częstochowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| EL | prefix | letters | województwo elbląskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| EG | prefix | letters | województwo elbląskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GD | prefix | letters | województwo gdańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GK | prefix | letters | województwo gdańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GA | prefix | letters | województwo gdańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GN | prefix | letters | województwo gdańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GO | prefix | letters | województwo gorzowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| GW | prefix | letters | województwo gorzowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| JG | prefix | letters | województwo jeleniogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| JE | prefix | letters | województwo jeleniogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| JA | prefix | letters | województwo jeleniogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KL | prefix | letters | województwo kaliskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KZ | prefix | letters | województwo kaliskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KP | prefix | letters | województwo kaliskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KA | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KT | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KB | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KC | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KD | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KX | prefix | letters | województwo katowickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KI | prefix | letters | województwo kieleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KE | prefix | letters | województwo kieleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KJ | prefix | letters | województwo kieleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KN | prefix | letters | województwo konińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KM | prefix | letters | województwo konińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KO | prefix | letters | województwo koszalińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KG | prefix | letters | województwo koszalińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KR | prefix | letters | województwo krakowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KK | prefix | letters | województwo krakowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KW | prefix | letters | województwo krakowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KV | prefix | letters | województwo krakowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KS | prefix | letters | województwo krośnieńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KU | prefix | letters | województwo krośnieńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| KH | prefix | letters | województwo krośnieńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LG | prefix | letters | województwo legnickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LC | prefix | letters | województwo legnickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LI | prefix | letters | województwo legnickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LE | prefix | letters | województwo leszczyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LS | prefix | letters | województwo leszczyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LN | prefix | letters | województwo leszczyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LU | prefix | letters | województwo lubelskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LL | prefix | letters | województwo lubelskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LB | prefix | letters | województwo lubelskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LO | prefix | letters | województwo łomżyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LM | prefix | letters | województwo łomżyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LA | prefix | letters | województwo łomżyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LD | prefix | letters | województwo łódzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LZ | prefix | letters | województwo łódzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LF | prefix | letters | województwo łódzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| LW | prefix | letters | województwo łódzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| NS | prefix | letters | województwo nowosądeckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| NO | prefix | letters | województwo nowosądeckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| NA | prefix | letters | województwo nowosądeckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OL | prefix | letters | województwo olsztyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ON | prefix | letters | województwo olsztyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OT | prefix | letters | województwo olsztyńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OP | prefix | letters | województwo opolskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OE | prefix | letters | województwo opolskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OD | prefix | letters | województwo opolskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OS | prefix | letters | województwo ostrołęckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| OK | prefix | letters | województwo ostrołęckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PI | prefix | letters | województwo pilskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PA | prefix | letters | województwo pilskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PY | prefix | letters | województwo pilskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PT | prefix | letters | województwo piotrkowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PK | prefix | letters | województwo piotrkowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PU | prefix | letters | województwo piotrkowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PL | prefix | letters | województwo płockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PC | prefix | letters | województwo płockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PB | prefix | letters | województwo płockie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PO | prefix | letters | województwo poznańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PN | prefix | letters | województwo poznańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PZ | prefix | letters | województwo poznańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PW | prefix | letters | województwo poznańskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PR | prefix | letters | województwo przemyskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| PM | prefix | letters | województwo przemyskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RA | prefix | letters | województwo radomskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RO | prefix | letters | województwo radomskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RD | prefix | letters | województwo radomskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RZ | prefix | letters | województwo rzeszowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RE | prefix | letters | województwo rzeszowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| RW | prefix | letters | województwo rzeszowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SE | prefix | letters | województwo siedleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SD | prefix | letters | województwo siedleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ST | prefix | letters | województwo siedleckie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SI | prefix | letters | województwo sieradzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SA | prefix | letters | województwo sieradzkie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SK | prefix | letters | województwo skierniewickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SN | prefix | letters | województwo skierniewickie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SL | prefix | letters | województwo słupskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SP | prefix | letters | województwo słupskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SG | prefix | letters | województwo słupskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SU | prefix | letters | województwo suwalskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SW | prefix | letters | województwo suwalskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SZ | prefix | letters | województwo szczecińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SC | prefix | letters | województwo szczecińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| SM | prefix | letters | województwo szczecińskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TG | prefix | letters | województwo tarnobrzeskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TB | prefix | letters | województwo tarnobrzeskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TA | prefix | letters | województwo tarnowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TN | prefix | letters | województwo tarnowskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TO | prefix | letters | województwo toruńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TU | prefix | letters | województwo toruńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| TY | prefix | letters | województwo toruńskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WB | prefix | letters | województwo wałbrzyskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WY | prefix | letters | województwo wałbrzyskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WH | prefix | letters | województwo wałbrzyskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WA | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WS | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WI | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WU | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WG | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WF | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WX | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WZ | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WT | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WP | prefix | letters | województwo warszawskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WL | prefix | letters | województwo włocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WK | prefix | letters | województwo włocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WE | prefix | letters | województwo włocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WR | prefix | letters | województwo wrocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WO | prefix | letters | województwo wrocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WC | prefix | letters | województwo wrocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| WW | prefix | letters | województwo wrocławskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ZA | prefix | letters | województwo zamojskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ZM | prefix | letters | województwo zamojskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ZG | prefix | letters | województwo zielonogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ZE | prefix | letters | województwo zielonogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
-| ZN | prefix | letters | województwo zielonogórskie | Polen | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BP | prefix | letters | województwo bialskopodlaskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BA | prefix | letters | województwo bialskopodlaskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BK | prefix | letters | województwo białostockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BT | prefix | letters | województwo białostockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BI | prefix | letters | województwo białostockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BB | prefix | letters | województwo bielskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BL | prefix | letters | województwo bielskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BO | prefix | letters | województwo bielskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BY | prefix | letters | województwo bydgoskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BG | prefix | letters | województwo bydgoskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BD | prefix | letters | województwo bydgoskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| BC | prefix | letters | województwo bydgoskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CH | prefix | letters | województwo chełmskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CM | prefix | letters | województwo chełmskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CU | prefix | letters | województwo chełmskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CI | prefix | letters | województwo ciechanowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CN | prefix | letters | województwo ciechanowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CA | prefix | letters | województwo ciechanowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CZ | prefix | letters | województwo częstochowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| CE | prefix | letters | województwo częstochowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| EL | prefix | letters | województwo elbląskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| EG | prefix | letters | województwo elbląskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GD | prefix | letters | województwo gdańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GK | prefix | letters | województwo gdańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GA | prefix | letters | województwo gdańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GN | prefix | letters | województwo gdańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GO | prefix | letters | województwo gorzowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| GW | prefix | letters | województwo gorzowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| JG | prefix | letters | województwo jeleniogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| JE | prefix | letters | województwo jeleniogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| JA | prefix | letters | województwo jeleniogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KL | prefix | letters | województwo kaliskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KZ | prefix | letters | województwo kaliskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KP | prefix | letters | województwo kaliskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KA | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KT | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KB | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KC | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KD | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KX | prefix | letters | województwo katowickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KI | prefix | letters | województwo kieleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KE | prefix | letters | województwo kieleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KJ | prefix | letters | województwo kieleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KN | prefix | letters | województwo konińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KM | prefix | letters | województwo konińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KO | prefix | letters | województwo koszalińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KG | prefix | letters | województwo koszalińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KR | prefix | letters | województwo krakowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KK | prefix | letters | województwo krakowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KW | prefix | letters | województwo krakowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KV | prefix | letters | województwo krakowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KS | prefix | letters | województwo krośnieńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KU | prefix | letters | województwo krośnieńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| KH | prefix | letters | województwo krośnieńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LG | prefix | letters | województwo legnickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LC | prefix | letters | województwo legnickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LI | prefix | letters | województwo legnickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LE | prefix | letters | województwo leszczyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LS | prefix | letters | województwo leszczyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LN | prefix | letters | województwo leszczyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LU | prefix | letters | województwo lubelskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LL | prefix | letters | województwo lubelskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LB | prefix | letters | województwo lubelskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LO | prefix | letters | województwo łomżyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LM | prefix | letters | województwo łomżyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LA | prefix | letters | województwo łomżyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LD | prefix | letters | województwo łódzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LZ | prefix | letters | województwo łódzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LF | prefix | letters | województwo łódzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| LW | prefix | letters | województwo łódzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| NS | prefix | letters | województwo nowosądeckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| NO | prefix | letters | województwo nowosądeckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| NA | prefix | letters | województwo nowosądeckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OL | prefix | letters | województwo olsztyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ON | prefix | letters | województwo olsztyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OT | prefix | letters | województwo olsztyńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OP | prefix | letters | województwo opolskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OE | prefix | letters | województwo opolskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OD | prefix | letters | województwo opolskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OS | prefix | letters | województwo ostrołęckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| OK | prefix | letters | województwo ostrołęckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PI | prefix | letters | województwo pilskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PA | prefix | letters | województwo pilskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PY | prefix | letters | województwo pilskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PT | prefix | letters | województwo piotrkowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PK | prefix | letters | województwo piotrkowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PU | prefix | letters | województwo piotrkowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PL | prefix | letters | województwo płockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PC | prefix | letters | województwo płockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PB | prefix | letters | województwo płockie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PO | prefix | letters | województwo poznańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PN | prefix | letters | województwo poznańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PZ | prefix | letters | województwo poznańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PW | prefix | letters | województwo poznańskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PR | prefix | letters | województwo przemyskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| PM | prefix | letters | województwo przemyskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RA | prefix | letters | województwo radomskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RO | prefix | letters | województwo radomskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RD | prefix | letters | województwo radomskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RZ | prefix | letters | województwo rzeszowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RE | prefix | letters | województwo rzeszowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| RW | prefix | letters | województwo rzeszowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SE | prefix | letters | województwo siedleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SD | prefix | letters | województwo siedleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ST | prefix | letters | województwo siedleckie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SI | prefix | letters | województwo sieradzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SA | prefix | letters | województwo sieradzkie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SK | prefix | letters | województwo skierniewickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SN | prefix | letters | województwo skierniewickie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SL | prefix | letters | województwo słupskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SP | prefix | letters | województwo słupskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SG | prefix | letters | województwo słupskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SU | prefix | letters | województwo suwalskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SW | prefix | letters | województwo suwalskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SZ | prefix | letters | województwo szczecińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SC | prefix | letters | województwo szczecińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| SM | prefix | letters | województwo szczecińskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TG | prefix | letters | województwo tarnobrzeskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TB | prefix | letters | województwo tarnobrzeskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TA | prefix | letters | województwo tarnowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TN | prefix | letters | województwo tarnowskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TO | prefix | letters | województwo toruńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TU | prefix | letters | województwo toruńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| TY | prefix | letters | województwo toruńskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WB | prefix | letters | województwo wałbrzyskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WY | prefix | letters | województwo wałbrzyskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WH | prefix | letters | województwo wałbrzyskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WA | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WS | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WI | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WU | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WG | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WF | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WX | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WZ | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WT | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WP | prefix | letters | województwo warszawskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WL | prefix | letters | województwo włocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WK | prefix | letters | województwo włocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WE | prefix | letters | województwo włocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WR | prefix | letters | województwo wrocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WO | prefix | letters | województwo wrocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WC | prefix | letters | województwo wrocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| WW | prefix | letters | województwo wrocławskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ZA | prefix | letters | województwo zamojskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ZM | prefix | letters | województwo zamojskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ZG | prefix | letters | województwo zielonogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ZE | prefix | letters | województwo zielonogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |
+| ZN | prefix | letters | województwo zielonogórskie | Pologne | non | Historique 1976–2000 (plaque noire, toujours valable) : les deux premières des trois lettres |

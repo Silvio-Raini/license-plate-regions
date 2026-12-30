@@ -1,4 +1,4 @@
-# Sources MK (Macédoine du Nord), consultées le 30.12.2026
+# Sources MK (Macédoine du Nord), consultées le 30 décembre 2026
 
 ## Sources officielles
 - https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf

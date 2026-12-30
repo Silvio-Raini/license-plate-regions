@@ -1,9 +1,9 @@
-# Fuentes DE (consultadas el 30.12.2026)
+# Fuentes DE (consultadas el 30 de diciembre de 2026)
 
 ## Oficial
 
-- KBA, «Kfz-Kennzeichen und auslaufende Kennzeichen in Deutschland», datos del 16.04.2026: https://www.kba.de/SharedDocs/Downloads/DE/Presse/kfz_kennzeichenliste_faltblatt.pdf?__blob=publicationFile&v=24
-- KBA, vista general de la A a la Z, datos del 05.12.2026 (solo se pudo consultar la sección A): https://www.kba.de/DE/Service/Kennzeichen/kennzeichen_node.html
+- KBA, «Kfz-Kennzeichen und auslaufende Kennzeichen in Deutschland», datos del 16 de abril de 2026: https://www.kba.de/SharedDocs/Downloads/DE/Presse/kfz_kennzeichenliste_faltblatt.pdf?__blob=publicationFile&v=24
+- KBA, vista general de la A a la Z, datos del 5 de diciembre de 2026 (solo se pudo consultar la sección A): https://www.kba.de/DE/Service/Kennzeichen/kennzeichen_node.html
 - Bundesanzeiger, DT y LE (extracto de búsqueda): https://www.bundesanzeiger.de/pub/publication/f3Kk9pI19sEw8ShV1dx/content/f3Kk9pI19sEw8ShV1dx/BAnz%20AT%2004.05.2026%20B3.pdf
 - Rhein-Neckar-Kreis, SNH: https://www.rhein-neckar-kreis.de/altkennzeichen-snh-ist-zurueck
 - Landkreis München, MU: https://www.landkreis-muenchen.de/artikel/start-fuer-mu-neues-kfz-kennzeichen-ab-januar/

@@ -1,13 +1,13 @@
 # Camboya (KH)
 
 ## Sistema actual
-Desde el 1.4.2004, las placas llevan el nombre de la provincia dos veces: en jemer en la línea superior y en inglés, en mayúsculas, en la línea inferior. Entre ambas figuran la clase de vehículo (primer dígito), una o dos letras latinas de serie y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
+Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos veces: en jemer en la línea superior y en inglés, en mayúsculas, en la línea inferior. Entre ambas figuran la clase de vehículo (primer dígito), una o dos letras latinas de serie y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
 
 ## Conjunto de datos
 - 25 nombres en jemer, `position: prefix` (línea superior; los valores permitidos no incluyen uno específico para «arriba»).
 - 25 nombres en inglés, `position: suffix` (línea inferior).
 - 1 abreviatura histórica: ភព para Phnom Penh, placas de 1994–2004.
-- `parent_region` es «Kambodscha».
+- `parent_region` es «Camboya».
 
 ## Grafías en la placa
 - Banteay Meanchey: ប.មានជ័យ (abreviado).

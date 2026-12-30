@@ -1,7 +1,7 @@
 # Indonesien (ID)
 
 - Kontinent: Asien
-- Einträge: 1377 (1373 aktiv, 4 nicht aktiv)
+- Einträge: 1.377 (1.373 aktiv, 4 nicht aktiv)
 - Daten: [`ID.json`](../../data/countries/ID.json)
 - Hinweise: [`ID.md`](../../notes/ID.md)
 - Quellen: [`ID.md`](../../sources/ID.md)

@@ -1,6 +1,6 @@
 # Hungría (HU)
 
-**Actual:** Formato AA AA-123 desde el 1.7.2022; antes, a partir de 1990, ABC-123. Ninguno de los dos tiene significado regional. También en 1945–1990 las letras designaban el tipo de vehículo o el titular, y no la región. Por ello, todos los registros son históricos.
+**Actual:** Formato AA AA-123 desde el 1 de julio de 2022; antes, a partir de 1990, ABC-123. Ninguno de los dos tiene significado regional. También en 1945–1990 las letras designaban el tipo de vehículo o el titular, y no la región. Por ello, todos los registros son históricos.
 
 **Códigos regionales históricos**
 - 1910–1921: letras de distrito para la Gran Hungría; en Budapest, el número romano del distrito urbano (I–X).

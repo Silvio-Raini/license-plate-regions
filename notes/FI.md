@@ -1,6 +1,6 @@
 # Finland (FI)
 
-**Current:** ABC-123 with no regional link (since 1.10.1989). Only Åland has its own plates (file AX).
+**Current:** ABC-123 with no regional link (since 1 October 1989). Only Åland has its own plates (file AX).
 
 **Historical (all `is_active: false`):** Provincial letter as the first letter, 1922–1989. From 1971/72 it indicated only the region of first registration.
 

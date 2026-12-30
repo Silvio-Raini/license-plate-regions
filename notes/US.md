@@ -48,7 +48,7 @@ Arizona: county codes 1922–1944 and county names 1936–1938; Arkansas 1957–
 
 ## Part 2: Nebraska to Wyoming
 
-Data as of 30 December 2026. 26 043 records, of which 729 are active and 25 314 historical.
+Data as of 30 December 2026. 26,043 records, of which 729 are active and 25,314 historical.
 
 States without a record of their own in the JSON file have neither current nor historically documented county codes on standard plates. This applies to North Dakota, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Vermont, Virginia, West Virginia and Wisconsin. West Virginia encodes the expiration month, not the county. Wisconsin formerly encoded weight classes.
 

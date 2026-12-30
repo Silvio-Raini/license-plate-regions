@@ -7,7 +7,7 @@ Immatriculation assurée par le Department of Land Transport. Voitures particuli
 - 77 noms de provinces (76 provinces et Bangkok) plus Betong (district situé à Yala), `position: suffix` (sous le numéro ; les quatre valeurs autorisées ne prévoient pas « en dessous »).
 - 77 codes numériques pour les bus/camions, `position: embedded`. Betong n'a pas de code numérique.
 - 3 abréviations historiques attestées.
-- `parent_region` vaut « Thailand » (aucun niveau administratif au-dessus de la province) ; pour Betong, c'est la province de Yala.
+- `parent_region` vaut « Thaïlande » (aucun niveau administratif au-dessus de la province) ; pour Betong, c'est la province de Yala.
 
 ## Cas particuliers
 - Les lettres de série désignent la catégorie du véhicule et non la région ; elles ne sont pas enregistrées.

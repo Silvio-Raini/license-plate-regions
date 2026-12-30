@@ -4,7 +4,7 @@
 
 **Casos especiales:**
 - Las letras identifican a Åland en su conjunto (en parte, junto con el tipo de vehículo). No hay subregiones.
-- El distintivo de nacionalidad «AX» (internacional desde el 13.9.2025) no figura en la placa.
+- El distintivo de nacionalidad «AX» (internacional desde el 13 de septiembre de 2025) no figura en la placa.
 - Las placas personalizadas tienen 2–7 caracteres elegidos libremente y no están registradas.
 
 **Lagunas:** Las series más antiguas (ÅL en negro sobre blanco) están incluidas en el código `ÅL`.

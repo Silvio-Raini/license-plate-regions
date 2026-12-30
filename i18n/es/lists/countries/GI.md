@@ -28,4 +28,4 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| G | prefix | letters | Gibraltar | Gibraltar | sí | Identifica a todo Gibraltar; formato G 1234 A desde 10/2001, también placas personalizadas con G. Además, hay placas personalizadas sin G. |
+| G | prefix | letters | Gibraltar | Gibraltar | sí | Identifica a todo Gibraltar; formato G 1234 A desde octubre de 2001, también placas personalizadas con G. Además, hay placas personalizadas sin G. |

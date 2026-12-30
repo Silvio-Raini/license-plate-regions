@@ -39,26 +39,26 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Región de Tarapacá | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Tarapacá englobait aussi l'actuelle région d'Arica y Parinacota ; les sources citent les deux régions actuelles. |
-| B | prefix | letters | Región de Antofagasta | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| C | prefix | letters | Región de Atacama y Región de Coquimbo | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |
-| D | prefix | letters | Región de Valparaíso | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| E | prefix | letters | Región de Valparaíso | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| F | prefix | letters | Región de Valparaíso | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| G | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| H | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| I | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| J | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| K | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| L | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| N | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| O | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| P | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| R | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| S | prefix | letters | Región del Libertador General Bernardo O'Higgins | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| T | prefix | letters | Región del Maule | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| U | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
-| V | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
-| X | prefix | letters | Región de La Araucanía | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| Y | prefix | letters | Región de Los Lagos | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Los Lagos englobait aussi l'actuelle région de Los Ríos ; les sources citent les deux régions actuelles. |
-| Z | prefix | letters | Región de Aysén del General Carlos Ibáñez del Campo y Región de Magallanes | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |
+| A | prefix | letters | Región de Tarapacá | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Tarapacá englobait aussi l'actuelle région d'Arica y Parinacota ; les sources citent les deux régions actuelles. |
+| B | prefix | letters | Región de Antofagasta | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| C | prefix | letters | Región de Atacama y Región de Coquimbo | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |
+| D | prefix | letters | Región de Valparaíso | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| E | prefix | letters | Región de Valparaíso | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| F | prefix | letters | Región de Valparaíso | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| G | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| H | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| I | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| J | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| K | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| L | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| N | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| O | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| P | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| R | prefix | letters | Región Metropolitana de Santiago | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| S | prefix | letters | Región del Libertador General Bernardo O'Higgins | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| T | prefix | letters | Región del Maule | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| U | prefix | letters | Región del Bío Bío | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
+| V | prefix | letters | Región del Bío Bío | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
+| X | prefix | letters | Región de La Araucanía | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. |
+| Y | prefix | letters | Región de Los Lagos | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Los Lagos englobait aussi l'actuelle région de Los Ríos ; les sources citent les deux régions actuelles. |
+| Z | prefix | letters | Región de Aysén del General Carlos Ibáñez del Campo y Región de Magallanes | Chili | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |

@@ -30,7 +30,7 @@
 
 ## Sources
 
-# Sources CC (consultées le 30.12.2026)
+# Sources CC (consultées le 30 décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
@@ -44,6 +44,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | oui | Depuis le 1er juillet 1992, préfixe de la série générale pour voitures particulières, au format C•123, avec COCOS (KEELING) ISLANDS en bas. Les plaques de moto ne portent que des chiffres et le nom du territoire. |
-| CO | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | oui | Série générale du 30 novembre 1969 au 11 février 1977, au format CO-12. plates.gaja.hu : des combinaisons de la série de 1969 peuvent faire l'objet de nouvelles attributions en tant qu'Old series au format CO-999. |
-| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | oui | Nom du territoire en bas des plaques depuis 1992, y compris sur les plaques de moto sans préfixe C. position prefix, car le schéma ne prévoit pas de bande inférieure. |
+| C | prefix | letters | Cocos (Keeling) Islands | Îles Cocos | oui | Depuis le 1er juillet 1992, préfixe de la série générale pour voitures particulières, au format C•123, avec COCOS (KEELING) ISLANDS en bas. Les plaques de moto ne portent que des chiffres et le nom du territoire. |
+| CO | prefix | letters | Cocos (Keeling) Islands | Îles Cocos | oui | Série générale du 30 novembre 1969 au 11 février 1977, au format CO-12. plates.gaja.hu : des combinaisons de la série de 1969 peuvent faire l'objet de nouvelles attributions en tant qu'Old series au format CO-999. |
+| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Îles Cocos | oui | Nom du territoire en bas des plaques depuis 1992, y compris sur les plaques de moto sans préfixe C. position prefix, car le schéma ne prévoit pas de bande inférieure. |

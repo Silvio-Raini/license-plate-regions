@@ -34,6 +34,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| R | embedded | letters | Rodrigues | Mauritius | oui | Depuis la série 1992, R figure entre le numéro et le code du mois, p. ex. 26 R MY 16. Parmi les véhicules importés, les motos portent aussi RZ. Le R peut figurer par erreur après le code du mois et reste valable. Sources : rendszam.guru, plateatlas, globallicenseplates. |
-| RZ | embedded | letters | Rodrigues | Mauritius | oui | Rodrigues, motos importées : RZ avant la lettre de l'année. Source : rendszam.guru. |
-| ROD | prefix | letters | Rodrigues | Mauritius | non | Série spéciale historique ROD plus numéro, de l'époque coloniale jusqu'au changement de système. Rouverte en 2013 pour les numéros de l'ancienne série non encore attribués, désormais uniquement comme série payante. Source : rendszam.guru. |
+| R | embedded | letters | Rodrigues | Maurice | oui | Depuis la série 1992, R figure entre le numéro et le code du mois, p. ex. 26 R MY 16. Parmi les véhicules importés, les motos portent aussi RZ. Le R peut figurer par erreur après le code du mois et reste valable. Sources : rendszam.guru, plateatlas, globallicenseplates. |
+| RZ | embedded | letters | Rodrigues | Maurice | oui | Rodrigues, motos importées : RZ avant la lettre de l'année. Source : rendszam.guru. |
+| ROD | prefix | letters | Rodrigues | Maurice | non | Série spéciale historique ROD plus numéro, de l'époque coloniale jusqu'au changement de système. Rouverte en 2013 pour les numéros de l'ancienne série non encore attribués, désormais uniquement comme série payante. Source : rendszam.guru. |

@@ -28,4 +28,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| G | prefix | letters | Gibraltar | Gibraltar | yes | Denotes the whole of Gibraltar; format G 1234 A since 10/2001, also personalized plates with G. In addition, there are personalized plates without G. |
+| G | prefix | letters | Gibraltar | Gibraltar | yes | Denotes the whole of Gibraltar; format G 1234 A since October 2001, also personalized plates with G. In addition, there are personalized plates without G. |

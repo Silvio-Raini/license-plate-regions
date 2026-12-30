@@ -3,7 +3,7 @@
 471 entrées : 441 actives, 30 historiques.
 
 ## Grande-Bretagne (433 codes actuels + 4 historiques)
-- Format depuis 09/2001 : `AB12 CDE`. Les deux premières lettres indiquent la région et le district d'immatriculation (`prefix`), le nombre indique la période et le reste est aléatoire.
+- Format depuis septembre 2001 : `AB12 CDE`. Les deux premières lettres indiquent la région et le district d'immatriculation (`prefix`), le nombre indique la période et le reste est aléatoire.
 - L'affectation suit la notice INF104 de la DVLA (section 05). `region_name` = lieu selon la DVLA, `parent_region` = région de la lettre initiale (K n'a pas de nom).
 - Les bureaux de la DVLA ont été fermés en 2013 ; les codes continuent de servir d'indication régionale.
 - Non attribués et donc non inclus : FO, FU, NF, MN (réservé à Isle of Man). I, Q et Z n'apparaissent jamais dans les codes.
@@ -14,7 +14,7 @@
 
 ## Irlande du Nord (34 codes)
 - Format `ABZ 1234` : les lettres 2 et 3 indiquent le comté ou la ville (`embedded`), la première est une lettre de série. Formes plus anciennes : `XZ 1234` et `1234 XZ`.
-- Actif = série actuellement attribuée : IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (Wikipédia, état en 11/2026). Toutes les autres sont closes. Les plaques peuvent toujours être transférées.
+- Actif = série actuellement attribuée : IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (Wikipédia, état en novembre 2026). Toutes les autres sont closes. Les plaques peuvent toujours être transférées.
 - TZ, UZ, WZ : répertoriés sous Belfast. La réaffectation intervenue en 2025 selon Wikipédia (Downpatrick, Ballymena, Armagh) n'est pas attestée officiellement.
 - Aucune liste officielle des codes NI n'a été trouvée. Attestés par Wikipédia et oldclassiccar.co.uk (IG et VI : Wikipédia et d'autres sites spécialisés).
 

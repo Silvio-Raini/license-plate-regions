@@ -43,27 +43,27 @@ For 1960–1982, rendszam.guru additionally lists 15 Léfini, 16 Mossaka, 17 N'K
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | suffix | numbers | Nkayi | Bouenza | yes | Since the 1982 allocation. City code. The 1959 decree allocated 1 to the Préfecture de l'Alima-Léfini. |
-| 2 | suffix | numbers | Lékoumou | Republik Kongo | yes | Since 1982. In 1959, 2 stood for the Préfecture de la Bouenza-Louessé. |
+| 2 | suffix | numbers | Lékoumou | Republic of the Congo | yes | Since 1982. In 1959, 2 stood for the Préfecture de la Bouenza-Louessé. |
 | 3 | suffix | numbers | Ouesso | Sangha | yes | Since 1982. City code. In 1959, 3 stood for the Préfecture du Djoué. |
-| 4 | suffix | numbers | Brazzaville | Republik Kongo | yes | Since at least 1982. In 1959, Commune de Brazzaville. |
-| 5 | suffix | numbers | Kouilou | Republik Kongo | yes | Since at least 1959. |
-| 6 | suffix | numbers | Pointe-Noire | Republik Kongo | yes | Since at least 1959. globallicenseplates shows plate 663 AK 6 from the years 1960–1982, with the final digit 6 for Pointe-Noire. |
-| 7 | suffix | numbers | Likouala | Republik Kongo | yes | Since at least 1959. |
-| 8 | suffix | numbers | Cuvette | Republik Kongo | yes | Since 1982. In 1959, 8 stood for the Préfecture de la Likouala-Mossaka. Cuvette-Ouest, split off in 1995, has no code of its own in the current lists. |
-| 9 | suffix | numbers | Niari | Republik Kongo | yes | Since at least 1959. Wikipedia uses the spelling Nyari. |
+| 4 | suffix | numbers | Brazzaville | Republic of the Congo | yes | Since at least 1982. In 1959, Commune de Brazzaville. |
+| 5 | suffix | numbers | Kouilou | Republic of the Congo | yes | Since at least 1959. |
+| 6 | suffix | numbers | Pointe-Noire | Republic of the Congo | yes | Since at least 1959. globallicenseplates shows plate 663 AK 6 from the years 1960–1982, with the final digit 6 for Pointe-Noire. |
+| 7 | suffix | numbers | Likouala | Republic of the Congo | yes | Since at least 1959. |
+| 8 | suffix | numbers | Cuvette | Republic of the Congo | yes | Since 1982. In 1959, 8 stood for the Préfecture de la Likouala-Mossaka. Cuvette-Ouest, split off in 1995, has no code of its own in the current lists. |
+| 9 | suffix | numbers | Niari | Republic of the Congo | yes | Since at least 1959. Wikipedia uses the spelling Nyari. |
 | 10 | suffix | numbers | Dolisie | Niari | yes | City code. Formerly Loubomo; renamed in 1991. In 1959, Commune de Dolisie. |
-| 11 | suffix | numbers | Bouenza | Republik Kongo | yes | Since 1982. In 1959, 11 stood for the Préfecture du Niari-Bouenza. |
-| 12 | suffix | numbers | Pool | Republik Kongo | yes | Since 1982. In 1959, 12 stood for the Préfecture de la Nyanga-Louessé and 13 for Pool. |
-| 13 | suffix | numbers | Sangha | Republik Kongo | yes | Since 1982. In 1959, 13 stood for Pool and 14 for Sangha. Wikipedia uses the spelling Sanga. |
-| 14 | suffix | numbers | Plateaux | Republik Kongo | yes | Since 1982. In 1959, 14 stood for Sangha. Wikipedia uses the spelling Plateau. Plateaux was reduced in size in 2024; no new code is known. |
-| 1 | suffix | numbers | Préfecture de l'Alima-Léfini | Republik Kongo | no | Historical, Decree No. 261-59 of 29 December 1959, Article 4. |
-| 2 | suffix | numbers | Préfecture de la Bouenza-Louessé | Republik Kongo | no | Historical, 1959 decree. |
-| 3 | suffix | numbers | Préfecture du Djoué | Republik Kongo | no | Historical, 1959 decree. |
-| 8 | suffix | numbers | Préfecture de la Likouala-Mossaka | Republik Kongo | no | Historical, 1959 decree. |
-| 11 | suffix | numbers | Préfecture du Niari-Bouenza | Republik Kongo | no | Historical, 1959 decree. |
-| 12 | suffix | numbers | Préfecture de la Nyanga-Louessé | Republik Kongo | no | Historical, 1959 decree. |
-| 13 | suffix | numbers | Préfecture du Pool | Republik Kongo | no | Historical, 1959 decree. The number later changed to 12. |
-| 14 | suffix | numbers | Préfecture de la Sangha | Republik Kongo | no | Historical, 1959 decree. The number later changed to 13. |
+| 11 | suffix | numbers | Bouenza | Republic of the Congo | yes | Since 1982. In 1959, 11 stood for the Préfecture du Niari-Bouenza. |
+| 12 | suffix | numbers | Pool | Republic of the Congo | yes | Since 1982. In 1959, 12 stood for the Préfecture de la Nyanga-Louessé and 13 for Pool. |
+| 13 | suffix | numbers | Sangha | Republic of the Congo | yes | Since 1982. In 1959, 13 stood for Pool and 14 for Sangha. Wikipedia uses the spelling Sanga. |
+| 14 | suffix | numbers | Plateaux | Republic of the Congo | yes | Since 1982. In 1959, 14 stood for Sangha. Wikipedia uses the spelling Plateau. Plateaux was reduced in size in 2024; no new code is known. |
+| 1 | suffix | numbers | Préfecture de l'Alima-Léfini | Republic of the Congo | no | Historical, Decree No. 261-59 of 29 December 1959, Article 4. |
+| 2 | suffix | numbers | Préfecture de la Bouenza-Louessé | Republic of the Congo | no | Historical, 1959 decree. |
+| 3 | suffix | numbers | Préfecture du Djoué | Republic of the Congo | no | Historical, 1959 decree. |
+| 8 | suffix | numbers | Préfecture de la Likouala-Mossaka | Republic of the Congo | no | Historical, 1959 decree. |
+| 11 | suffix | numbers | Préfecture du Niari-Bouenza | Republic of the Congo | no | Historical, 1959 decree. |
+| 12 | suffix | numbers | Préfecture de la Nyanga-Louessé | Republic of the Congo | no | Historical, 1959 decree. |
+| 13 | suffix | numbers | Préfecture du Pool | Republic of the Congo | no | Historical, 1959 decree. The number later changed to 12. |
+| 14 | suffix | numbers | Préfecture de la Sangha | Republic of the Congo | no | Historical, 1959 decree. The number later changed to 13. |
 | 3 | prefix | numbers | Moyen-Congo | Afrique-Équatoriale française | no | Historical, AEF series around 1950. The first digit denoted Middle Congo. The further subdivision is unknown. |
 | BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Historical, AEF series of the 1920s. Known only as a Middle Congo code, with no more precise allocation to a place. |
 | BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Historical, AEF series of the 1920s. No more precise allocation to a place. |

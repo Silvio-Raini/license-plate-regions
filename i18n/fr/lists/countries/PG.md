@@ -40,24 +40,24 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | National Capital District | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Port Moresby. Première lettre de la série depuis environ 1993. |
-| C | prefix | letters | Central Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| D | prefix | letters | Western Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Western (Fly) Province. |
-| E | prefix | letters | Eastern Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| F | prefix | letters | Milne Bay Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| G | prefix | letters | Gulf Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| H | prefix | letters | Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Highlands Province » et n'attribue la lettre à aucune province actuelle en particulier. D'autres sources secondaires assimilent H à Western Highlands. Enga n'a pas de lettre propre dans les listes consultées. |
-| I | prefix | letters | Chimbu Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Chimbu/Simbu Province. |
-| J | prefix | letters | Manus Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Manus Island. |
-| JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Préfixe à trois lettres, et pas seulement la première lettre. |
-| K | prefix | letters | West New Britain Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| L | prefix | letters | Morobe Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Morobe. |
-| M | prefix | letters | Madang Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Madang. |
-| N | prefix | letters | New Ireland Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| O | prefix | letters | Oro Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| R | prefix | letters | East New Britain Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| S | prefix | letters | Southern Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| T | prefix | letters | Hela Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis la création de la province ; Wikipédia répertorie T parmi les lettres provinciales. |
-| U | prefix | letters | Autonomous Region of Bougainville | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Bouganville ». |
-| V | prefix | letters | West Sepik Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : West Sepik/Sandaun. Nom ISO West Sepik, anciennement Sandaun. |
-| W | prefix | letters | Wewak Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Wewak Province ». Wewak est la capitale d'East Sepik. D'autres sources secondaires assimilent W à East Sepik. Le nom officiel de la province est East Sepik. |
+| B | prefix | letters | National Capital District | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Port Moresby. Première lettre de la série depuis environ 1993. |
+| C | prefix | letters | Central Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| D | prefix | letters | Western Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Western (Fly) Province. |
+| E | prefix | letters | Eastern Highlands Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| F | prefix | letters | Milne Bay Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| G | prefix | letters | Gulf Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| H | prefix | letters | Highlands Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Highlands Province » et n'attribue la lettre à aucune province actuelle en particulier. D'autres sources secondaires assimilent H à Western Highlands. Enga n'a pas de lettre propre dans les listes consultées. |
+| I | prefix | letters | Chimbu Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Chimbu/Simbu Province. |
+| J | prefix | letters | Manus Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Manus Island. |
+| JWK | prefix | letters | Jiwaka Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Préfixe à trois lettres, et pas seulement la première lettre. |
+| K | prefix | letters | West New Britain Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| L | prefix | letters | Morobe Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Morobe. |
+| M | prefix | letters | Madang Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Madang. |
+| N | prefix | letters | New Ireland Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| O | prefix | letters | Oro Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| R | prefix | letters | East New Britain Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| S | prefix | letters | Southern Highlands Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| T | prefix | letters | Hela Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis la création de la province ; Wikipédia répertorie T parmi les lettres provinciales. |
+| U | prefix | letters | Autonomous Region of Bougainville | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Bouganville ». |
+| V | prefix | letters | West Sepik Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : West Sepik/Sandaun. Nom ISO West Sepik, anciennement Sandaun. |
+| W | prefix | letters | Wewak Province | Papouasie-Nouvelle-Guinée | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Wewak Province ». Wewak est la capitale d'East Sepik. D'autres sources secondaires assimilent W à East Sepik. Le nom officiel de la province est East Sepik. |

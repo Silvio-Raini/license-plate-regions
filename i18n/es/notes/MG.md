@@ -6,4 +6,4 @@
 
 **No registrado:** Ejército (`Z`, `T` con bandera), placas administrativas rojas, diplomáticos. Las placas transitorias `WW` más letra de provincia y las placas de concesionario `W` más letra de provincia usan las mismas seis letras y no se recogen de nuevo. `C` identificaba la dependencia de las Comoras y figura bajo KM; Mayotte está registrada bajo FR. `MA` era la serie de la administración colonial, no un código de provincia; en ella, la provincia se reconocía por el color de la placa.
 
-**Lagunas:** La serie de los años 1920 (`Nummer M-Ziffer`) se describe sin lista de códigos. Queda sin aclarar si las letras de provincia se usaban antes de la serie de alrededor de 1950. La fuente no indica la zona exacta de asignación de `H` y `R`.
+**Lagunas:** La serie de los años 1920 (`número M-dígito`) se describe sin lista de códigos. Queda sin aclarar si las letras de provincia se usaban antes de la serie de alrededor de 1950. La fuente no indica la zona exacta de asignación de `H` y `R`.

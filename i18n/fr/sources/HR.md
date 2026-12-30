@@ -1,4 +1,4 @@
-# Sources HR (Croatie), consultées le 30.12.2026
+# Sources HR (Croatie), consultées le 30 décembre 2026
 
 ## Sources officielles
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html

@@ -50,57 +50,57 @@ Depuis la série de 1992 (à l'échelle nationale à partir de 1994, norme GA 36
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 京A | prefix | letters | Peking | China | oui | Série pour Pékin ; notamment les bus et une partie des véhicules de l'administration. |
-| 京B | prefix | letters | Peking | China | oui | Série pour Pékin ; voitures particulières, principalement des taxis, et motos des banlieues. |
-| 京C | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京E | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京F | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京G | prefix | letters | Peking | China | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
-| 京H | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京J | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京K | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京L | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京M | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京N | prefix | letters | Peking | China | oui | Série pour Pékin. |
-| 京P | prefix | letters | Peking | China | oui | Série pour Pékin ; au départ, véhicules des Jeux olympiques de 2008. |
-| 京Q | prefix | letters | Peking | China | oui | Série pour Pékin, zone urbaine. |
-| 京Y | prefix | letters | Peking | China | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
-| 津A | prefix | letters | Tianjin | China | oui | Série pour Tianjin ; notamment les bus. |
-| 津B | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津C | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津D | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津E | prefix | letters | Tianjin | China | oui | Série pour Tianjin ; taxis. |
-| 津F | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津G | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津H | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津J | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津K | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津L | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津M | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津N | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津Q | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 津R | prefix | letters | Tianjin | China | oui | Série pour Tianjin. |
-| 沪A | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪B | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪C | prefix | letters | Shanghai | China | oui | Banlieues ; les voitures particulières ne sont pas autorisées à circuler dans la zone urbaine située à l'intérieur du périphérique extérieur. |
-| 沪D | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪E | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪F | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪G | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪H | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪J | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪K | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪L | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪M | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
-| 沪N | prefix | letters | Shanghai | China | oui | Zone urbaine de Shanghai. |
+| 京A | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; notamment les bus et une partie des véhicules de l'administration. |
+| 京B | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; voitures particulières, principalement des taxis, et motos des banlieues. |
+| 京C | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京E | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京F | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京G | prefix | letters | Pékin | Chine | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
+| 京H | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京J | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京K | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京L | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京M | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京N | prefix | letters | Pékin | Chine | oui | Série pour Pékin. |
+| 京P | prefix | letters | Pékin | Chine | oui | Série pour Pékin ; au départ, véhicules des Jeux olympiques de 2008. |
+| 京Q | prefix | letters | Pékin | Chine | oui | Série pour Pékin, zone urbaine. |
+| 京Y | prefix | letters | Pékin | Chine | non | Autrefois banlieues ; l'attribution de nouvelles plaques de cette série a cessé. |
+| 津A | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin ; notamment les bus. |
+| 津B | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津C | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津D | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津E | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin ; taxis. |
+| 津F | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津G | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津H | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津J | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津K | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津L | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津M | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津N | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津Q | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 津R | prefix | letters | Tianjin | Chine | oui | Série pour Tianjin. |
+| 沪A | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪B | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪C | prefix | letters | Shanghai | Chine | oui | Banlieues ; les voitures particulières ne sont pas autorisées à circuler dans la zone urbaine située à l'intérieur du périphérique extérieur. |
+| 沪D | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪E | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪F | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪G | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪H | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪J | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪K | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪L | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪M | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
+| 沪N | prefix | letters | Shanghai | Chine | oui | Zone urbaine de Shanghai. |
 | 沪R | prefix | letters | Chongming | Shanghai | oui | Chongming, Changxing et Hengsha ; les véhicules ne sont pas autorisés à quitter les trois îles. La page de la ville de Chongming et Wikipédia en anglais mentionnent ce code ; l'article de Wikipédia en chinois sur les plaques civiles et dataonmap ne le répertorient pas dans la liste de Shanghai. Quelques témoignages indiquent que la série est en voie de retrait. |
-| 沪C·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. Depuis 1987, R en première position du numéro d'ordre. |
-| 沪D·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
-| 沪E·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
-| 渝A | prefix | letters | Chongqing | China | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, districts du centre-ville. |
-| 渝B | prefix | letters | Chongqing | China | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, autres districts urbains. |
-| 渝C | prefix | letters | Yongchuan und Hechuan | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
-| 渝D | prefix | letters | Chongqing | China | oui | Série complémentaire du centre-ville ; peut être choisie dans toute la ville depuis 2017. |
+| 沪C·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. Depuis 1987, R en première position du numéro d'ordre. |
+| 沪D·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
+| 沪E·R | prefix | letters | Chongming, Changxing et Hengsha | Shanghai | oui | Série de motos des trois îles ; circulation interdite en dehors des îles. |
+| 渝A | prefix | letters | Chongqing | Chine | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, districts du centre-ville. |
+| 渝B | prefix | letters | Chongqing | Chine | oui | Libre choix dans toute la ville depuis le 18 mai 2017 ; auparavant, autres districts urbains. |
+| 渝C | prefix | letters | Yongchuan et Hechuan | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
+| 渝D | prefix | letters | Chongqing | Chine | oui | Série complémentaire du centre-ville ; peut être choisie dans toute la ville depuis 2017. |
 | 渝F | prefix | letters | Wanzhou | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
 | 渝G | prefix | letters | Fuling | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
 | 渝H | prefix | letters | Qianjiang | Chongqing | non | Autrefois zone distincte ; selon Wikipédia en chinois, n'est plus attribué depuis 2018 environ. |
@@ -128,18 +128,18 @@ Depuis la série de 1992 (à l'échelle nationale à partir de 1994, norme GA 36
 | 晋K | prefix | letters | Jinzhong | Shanxi | oui |  |
 | 晋L | prefix | letters | Linfen | Shanxi | oui |  |
 | 晋M | prefix | letters | Yuncheng | Shanxi | oui |  |
-| 蒙A | prefix | letters | Hohhot | Innere Mongolei | oui |  |
-| 蒙B | prefix | letters | Baotou | Innere Mongolei | oui |  |
-| 蒙C | prefix | letters | Wuhai | Innere Mongolei | oui |  |
-| 蒙D | prefix | letters | Chifeng | Innere Mongolei | oui |  |
-| 蒙E | prefix | letters | Hulunbuir | Innere Mongolei | oui |  |
-| 蒙F | prefix | letters | Hinggan | Innere Mongolei | oui |  |
-| 蒙G | prefix | letters | Tongliao | Innere Mongolei | oui |  |
-| 蒙H | prefix | letters | Xilin Gol | Innere Mongolei | oui |  |
-| 蒙J | prefix | letters | Ulanqab | Innere Mongolei | oui |  |
-| 蒙K | prefix | letters | Ordos | Innere Mongolei | oui |  |
-| 蒙L | prefix | letters | Bayannur | Innere Mongolei | oui |  |
-| 蒙M | prefix | letters | Alxa | Innere Mongolei | oui |  |
+| 蒙A | prefix | letters | Hohhot | Mongolie-Intérieure | oui |  |
+| 蒙B | prefix | letters | Baotou | Mongolie-Intérieure | oui |  |
+| 蒙C | prefix | letters | Wuhai | Mongolie-Intérieure | oui |  |
+| 蒙D | prefix | letters | Chifeng | Mongolie-Intérieure | oui |  |
+| 蒙E | prefix | letters | Hulunbuir | Mongolie-Intérieure | oui |  |
+| 蒙F | prefix | letters | Hinggan | Mongolie-Intérieure | oui |  |
+| 蒙G | prefix | letters | Tongliao | Mongolie-Intérieure | oui |  |
+| 蒙H | prefix | letters | Xilin Gol | Mongolie-Intérieure | oui |  |
+| 蒙J | prefix | letters | Ulanqab | Mongolie-Intérieure | oui |  |
+| 蒙K | prefix | letters | Ordos | Mongolie-Intérieure | oui |  |
+| 蒙L | prefix | letters | Bayannur | Mongolie-Intérieure | oui |  |
+| 蒙M | prefix | letters | Alxa | Mongolie-Intérieure | oui |  |
 | 辽A | prefix | letters | Shenyang | Liaoning | oui |  |
 | 辽B | prefix | letters | Dalian | Liaoning | oui |  |
 | 辽C | prefix | letters | Anshan | Liaoning | oui |  |
@@ -356,8 +356,8 @@ Depuis la série de 1992 (à l'échelle nationale à partir de 1994, norme GA 36
 | 桂R | prefix | letters | Guigang | Guangxi | oui |  |
 | 琼A | prefix | letters | Haikou | Hainan | oui |  |
 | 琼B | prefix | letters | Sanya | Hainan | oui |  |
-| 琼C | prefix | letters | Nord-Hainan | Hainan | oui | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
-| 琼D | prefix | letters | Süd-Hainan | Hainan | oui | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
+| 琼C | prefix | letters | Nord de Hainan | Hainan | oui | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
+| 琼D | prefix | letters | Sud de Hainan | Hainan | oui | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
 | 琼E | prefix | letters | Yangpu | Hainan | oui | Zone économique de Yangpu. |
 | 琼F | prefix | letters | Danzhou | Hainan | oui | Depuis le 1er juillet 2016, après l'élévation de Danzhou au rang de ville-préfecture. |
 | 川A | prefix | letters | Chengdu | Sichuan | oui |  |
@@ -476,124 +476,124 @@ Depuis la série de 1992 (à l'échelle nationale à partir de 1994, norme GA 36
 | 新Q | prefix | letters | Kashgar | Xinjiang | oui | Sans Kargilik ; également Tumxuk et Caohu. |
 | 新R | prefix | letters | Hotan | Xinjiang | oui | Également Kargilik. La page de la ville de Kunyu, l'article de Wikipédia en chinois sur les plaques civiles et dataonmap rattachent Kunyu à 新R ; Wikipédia en anglais indique 新S, voir Lacunes. |
 | 琼C·XS | prefix | letters | Sansha | Hainan | oui | Plage de numéros propre à Sansha au sein de la série 琼C. Sansha se trouve en mer de Chine méridionale ; la revendication territoriale de la République populaire de Chine est contestée au niveau international. |
-| 港 | suffix | letters | Hongkong | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Hong Kong. Hong Kong est une région administrative spéciale de la République populaire de Chine. |
-| 澳 | suffix | letters | Macau | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Macao. Macao est une région administrative spéciale de la République populaire de Chine. |
-| 北京 | prefix | letters | Peking | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 天津 | prefix | letters | Tianjin | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 河北 | prefix | letters | Hebei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 山西 | prefix | letters | Shanxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 内蒙古 | prefix | letters | Innere Mongolei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 辽宁 | prefix | letters | Liaoning | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 吉林 | prefix | letters | Jilin | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 黑龙江 | prefix | letters | Heilongjiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 上海 | prefix | letters | Shanghai | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 江苏 | prefix | letters | Jiangsu | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 浙江 | prefix | letters | Zhejiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 安徽 | prefix | letters | Anhui | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 福建 | prefix | letters | Fujian | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 江西 | prefix | letters | Jiangxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 山东 | prefix | letters | Shandong | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 河南 | prefix | letters | Henan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 湖北 | prefix | letters | Hubei | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 湖南 | prefix | letters | Hunan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 广东 | prefix | letters | Guangdong | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 广西 | prefix | letters | Guangxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 海南 | prefix | letters | Hainan | China | non | Historique, après la création de la province en 1988 et jusqu'en 1994, sur les plaques de la série de 1986. Auparavant, Hainan faisait partie du Guangdong. |
-| 四川 | prefix | letters | Sichuan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 贵州 | prefix | letters | Guizhou | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 云南 | prefix | letters | Yunnan | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 西藏 | prefix | letters | Tibet | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 陕西 | prefix | letters | Shaanxi | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 甘肃 | prefix | letters | Gansu | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 青海 | prefix | letters | Qinghai | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 宁夏 | prefix | letters | Ningxia | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
-| 新疆 | prefix | letters | Xinjiang | China | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 港 | suffix | letters | Hong Kong | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Hong Kong. Hong Kong est une région administrative spéciale de la République populaire de Chine. |
+| 澳 | suffix | letters | Macao | Guangdong | oui | Caractère final de la plaque additionnelle continentale 粤Z pour les véhicules de Macao. Macao est une région administrative spéciale de la République populaire de Chine. |
+| 北京 | prefix | letters | Pékin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 天津 | prefix | letters | Tianjin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 河北 | prefix | letters | Hebei | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 山西 | prefix | letters | Shanxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 内蒙古 | prefix | letters | Mongolie-Intérieure | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 辽宁 | prefix | letters | Liaoning | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 吉林 | prefix | letters | Jilin | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 黑龙江 | prefix | letters | Heilongjiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 上海 | prefix | letters | Shanghai | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 江苏 | prefix | letters | Jiangsu | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 浙江 | prefix | letters | Zhejiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 安徽 | prefix | letters | Anhui | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 福建 | prefix | letters | Fujian | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 江西 | prefix | letters | Jiangxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 山东 | prefix | letters | Shandong | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 河南 | prefix | letters | Henan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 湖北 | prefix | letters | Hubei | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 湖南 | prefix | letters | Hunan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 广东 | prefix | letters | Guangdong | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 广西 | prefix | letters | Guangxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 海南 | prefix | letters | Hainan | Chine | non | Historique, après la création de la province en 1988 et jusqu'en 1994, sur les plaques de la série de 1986. Auparavant, Hainan faisait partie du Guangdong. |
+| 四川 | prefix | letters | Sichuan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 贵州 | prefix | letters | Guizhou | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 云南 | prefix | letters | Yunnan | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 西藏 | prefix | letters | Tibet | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 陕西 | prefix | letters | Shaanxi | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 甘肃 | prefix | letters | Gansu | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 青海 | prefix | letters | Qinghai | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 宁夏 | prefix | letters | Ningxia | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
+| 新疆 | prefix | letters | Xinjiang | Chine | non | Historique, de 1986 jusqu'au changement de système engagé en juillet 1994 : nom complet de la province sur la ligne supérieure, suivi d'un code de bureau à deux chiffres. |
 | 广东02 | prefix | alphanumeric | Shenzhen | Guangdong | non | Historique : série de 1986 pour les véhicules de Hong Kong, attribuée à Shenzhen ; utilisée jusqu'en 2001, puis remplacée par 粤Z·…港. |
 | 广东03 | prefix | alphanumeric | Zhuhai | Guangdong | non | Historique : série de 1986 pour les véhicules de Macao, attribuée à Zhuhai ; utilisée jusqu'en 2001, puis remplacée par 粤Z·…澳. |
-| 01 | prefix | numbers | Peking | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 31 | prefix | numbers | Peking | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 61 | prefix | numbers | Peking | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 02 | prefix | numbers | Hebei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 32 | prefix | numbers | Hebei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 62 | prefix | numbers | Hebei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 03 | prefix | numbers | Innere Mongolei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 33 | prefix | numbers | Innere Mongolei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 63 | prefix | numbers | Innere Mongolei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 04 | prefix | numbers | Shanxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 34 | prefix | numbers | Shanxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 64 | prefix | numbers | Shanxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 05 | prefix | numbers | Liaoning | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 35 | prefix | numbers | Liaoning | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 65 | prefix | numbers | Liaoning | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 06 | prefix | numbers | Jilin | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 36 | prefix | numbers | Jilin | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 66 | prefix | numbers | Jilin | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 07 | prefix | numbers | Heilongjiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 37 | prefix | numbers | Heilongjiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 67 | prefix | numbers | Heilongjiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 08 | prefix | numbers | Shanghai | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 38 | prefix | numbers | Shanghai | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 68 | prefix | numbers | Shanghai | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 09 | prefix | numbers | Jiangsu | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 39 | prefix | numbers | Jiangsu | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 69 | prefix | numbers | Jiangsu | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 10 | prefix | numbers | Zhejiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 40 | prefix | numbers | Zhejiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 70 | prefix | numbers | Zhejiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 11 | prefix | numbers | Anhui | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 41 | prefix | numbers | Anhui | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 71 | prefix | numbers | Anhui | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 12 | prefix | numbers | Jiangxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 42 | prefix | numbers | Jiangxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 72 | prefix | numbers | Jiangxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 13 | prefix | numbers | Fujian | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 43 | prefix | numbers | Fujian | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 73 | prefix | numbers | Fujian | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 14 | prefix | numbers | Shandong | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 44 | prefix | numbers | Shandong | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 74 | prefix | numbers | Shandong | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 15 | prefix | numbers | Guangdong | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 45 | prefix | numbers | Guangdong | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 75 | prefix | numbers | Guangdong | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 16 | prefix | numbers | Guangxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 46 | prefix | numbers | Guangxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 76 | prefix | numbers | Guangxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 17 | prefix | numbers | Hubei | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 47 | prefix | numbers | Hubei | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 77 | prefix | numbers | Hubei | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 18 | prefix | numbers | Hunan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 48 | prefix | numbers | Hunan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 78 | prefix | numbers | Hunan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 19 | prefix | numbers | Henan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 49 | prefix | numbers | Henan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 79 | prefix | numbers | Henan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 20 | prefix | numbers | Sichuan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 50 | prefix | numbers | Sichuan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 80 | prefix | numbers | Sichuan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 21 | prefix | numbers | Yunnan | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 51 | prefix | numbers | Yunnan | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 81 | prefix | numbers | Yunnan | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 22 | prefix | numbers | Guizhou | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 52 | prefix | numbers | Guizhou | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 82 | prefix | numbers | Guizhou | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 23 | prefix | numbers | Tibet | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 53 | prefix | numbers | Tibet | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 83 | prefix | numbers | Tibet | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 24 | prefix | numbers | Shaanxi | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 54 | prefix | numbers | Shaanxi | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 84 | prefix | numbers | Shaanxi | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 25 | prefix | numbers | Gansu | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 55 | prefix | numbers | Gansu | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 85 | prefix | numbers | Gansu | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 26 | prefix | numbers | Qinghai | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 56 | prefix | numbers | Qinghai | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 86 | prefix | numbers | Qinghai | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 27 | prefix | numbers | Xinjiang | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 57 | prefix | numbers | Xinjiang | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 87 | prefix | numbers | Xinjiang | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 28 | prefix | numbers | Ningxia | China | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
-| 58 | prefix | numbers | Ningxia | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 88 | prefix | numbers | Ningxia | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
-| 29 | prefix | numbers | Tianjin | China | non | Historique, de 1967, lorsque Tianjin est redevenue une municipalité relevant directement du gouvernement central, jusqu'en 1986. |
-| 59 | prefix | numbers | Tianjin | China | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
-| 89 | prefix | numbers | Tianjin | China | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 01 | prefix | numbers | Pékin | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 31 | prefix | numbers | Pékin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 61 | prefix | numbers | Pékin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 02 | prefix | numbers | Hebei | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 32 | prefix | numbers | Hebei | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 62 | prefix | numbers | Hebei | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 03 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 33 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 63 | prefix | numbers | Mongolie-Intérieure | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 04 | prefix | numbers | Shanxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 34 | prefix | numbers | Shanxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 64 | prefix | numbers | Shanxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 05 | prefix | numbers | Liaoning | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 35 | prefix | numbers | Liaoning | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 65 | prefix | numbers | Liaoning | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 06 | prefix | numbers | Jilin | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 36 | prefix | numbers | Jilin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 66 | prefix | numbers | Jilin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 07 | prefix | numbers | Heilongjiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 37 | prefix | numbers | Heilongjiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 67 | prefix | numbers | Heilongjiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 08 | prefix | numbers | Shanghai | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 38 | prefix | numbers | Shanghai | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 68 | prefix | numbers | Shanghai | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 09 | prefix | numbers | Jiangsu | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 39 | prefix | numbers | Jiangsu | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 69 | prefix | numbers | Jiangsu | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 10 | prefix | numbers | Zhejiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 40 | prefix | numbers | Zhejiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 70 | prefix | numbers | Zhejiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 11 | prefix | numbers | Anhui | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 41 | prefix | numbers | Anhui | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 71 | prefix | numbers | Anhui | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 12 | prefix | numbers | Jiangxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 42 | prefix | numbers | Jiangxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 72 | prefix | numbers | Jiangxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 13 | prefix | numbers | Fujian | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 43 | prefix | numbers | Fujian | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 73 | prefix | numbers | Fujian | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 14 | prefix | numbers | Shandong | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 44 | prefix | numbers | Shandong | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 74 | prefix | numbers | Shandong | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 15 | prefix | numbers | Guangdong | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 45 | prefix | numbers | Guangdong | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 75 | prefix | numbers | Guangdong | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 16 | prefix | numbers | Guangxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 46 | prefix | numbers | Guangxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 76 | prefix | numbers | Guangxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 17 | prefix | numbers | Hubei | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 47 | prefix | numbers | Hubei | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 77 | prefix | numbers | Hubei | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 18 | prefix | numbers | Hunan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 48 | prefix | numbers | Hunan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 78 | prefix | numbers | Hunan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 19 | prefix | numbers | Henan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 49 | prefix | numbers | Henan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 79 | prefix | numbers | Henan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 20 | prefix | numbers | Sichuan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 50 | prefix | numbers | Sichuan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 80 | prefix | numbers | Sichuan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 21 | prefix | numbers | Yunnan | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 51 | prefix | numbers | Yunnan | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 81 | prefix | numbers | Yunnan | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 22 | prefix | numbers | Guizhou | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 52 | prefix | numbers | Guizhou | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 82 | prefix | numbers | Guizhou | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 23 | prefix | numbers | Tibet | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 53 | prefix | numbers | Tibet | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 83 | prefix | numbers | Tibet | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 24 | prefix | numbers | Shaanxi | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 54 | prefix | numbers | Shaanxi | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 84 | prefix | numbers | Shaanxi | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 25 | prefix | numbers | Gansu | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 55 | prefix | numbers | Gansu | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 85 | prefix | numbers | Gansu | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 26 | prefix | numbers | Qinghai | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 56 | prefix | numbers | Qinghai | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 86 | prefix | numbers | Qinghai | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 27 | prefix | numbers | Xinjiang | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 57 | prefix | numbers | Xinjiang | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 87 | prefix | numbers | Xinjiang | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 28 | prefix | numbers | Ningxia | Chine | non | Historique, de 1960 à 1986 : code de province à deux chiffres au début du numéro à sept chiffres. |
+| 58 | prefix | numbers | Ningxia | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 88 | prefix | numbers | Ningxia | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |
+| 29 | prefix | numbers | Tianjin | Chine | non | Historique, de 1967, lorsque Tianjin est redevenue une municipalité relevant directement du gouvernement central, jusqu'en 1986. |
+| 59 | prefix | numbers | Tianjin | Chine | non | Historique, à partir du 8 avril 1975 : code additionnel, code de base plus 30. |
+| 89 | prefix | numbers | Tianjin | Chine | non | Historique, à partir de 1983 : second code additionnel, code de base plus 60. Toutes les provinces n'ont pas effectivement épuisé cette série. |

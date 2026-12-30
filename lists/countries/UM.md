@@ -52,7 +52,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Historical. On plates from the 1960s, on the left, set vertically, together with ISLAND on the right. Around 1970 and in 1973, at the top above the number. Wikipedia: issue ended in the 1970s. The Marshall Islands claim Wake Island; ISO remains UM. |
-| WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Full name below the number, documented on the 1960 plate with P-302. Historical. |
-| MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Below the number on bicycle plates from the 1970s. Wikipedia: issued for passenger cars, bicycles and mopeds in the 1970s, ending in the 1980s. |
-| MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Above the number, documented on a plate from the 1970s with the number 10. At the top of the plate, recorded here as a prefix. |
+| WAKE | prefix | letters | Wake Island | United States | no | Historical. On plates from the 1960s, on the left, set vertically, together with ISLAND on the right. Around 1970 and in 1973, at the top above the number. Wikipedia: issue ended in the 1970s. The Marshall Islands claim Wake Island; ISO remains UM. |
+| WAKE ISLAND | suffix | letters | Wake Island | United States | no | Full name below the number, documented on the 1960 plate with P-302. Historical. |
+| MIDWAY | suffix | letters | Midway Atoll | United States | no | Below the number on bicycle plates from the 1970s. Wikipedia: issued for passenger cars, bicycles and mopeds in the 1970s, ending in the 1980s. |
+| MIDWAY ISLAND | prefix | letters | Midway Atoll | United States | no | Above the number, documented on a plate from the 1970s with the number 10. At the top of the plate, recorded here as a prefix. |

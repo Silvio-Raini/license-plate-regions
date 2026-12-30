@@ -1,7 +1,7 @@
 # Brasilien (BR)
 
 - Kontinent: Südamerika
-- Einträge: 20055 (837 aktiv, 19218 nicht aktiv)
+- Einträge: 20.055 (837 aktiv, 19.218 nicht aktiv)
 - Daten: [`BR.json`](../../data/countries/BR.json)
 - Hinweise: [`BR.md`](../../notes/BR.md)
 - Quellen: [`BR.md`](../../sources/BR.md)

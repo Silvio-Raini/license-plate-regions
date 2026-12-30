@@ -19,10 +19,10 @@
 
 ## Cas particuliers
 
-- SNH : de nouveau actif depuis le 01.10.2026 (encore en voie de retrait dans la liste du KBA du 16.04.2026).
-- VIB : ajout de l'arrondissement de Mühldorf a.Inn (attribution attestée depuis le 02.01.2019, absent de la liste du KBA).
-- MU (arrondissement de Munich, depuis le 19.01.2026) et MUC (ville de Munich) sont de nouveaux codes.
-- BU, SPR, NRÜ : retour annoncé pour 2027 dans la Region Hannover ; encore `is_active: false`.
+- SNH : de nouveau actif depuis le 1er octobre 2026 (encore en voie de retrait dans la liste du KBA du 16 avril 2026).
+- VIB : ajout de l'arrondissement de Mühldorf a.Inn (attribution attestée depuis le 2 janvier 2019, absent de la liste du KBA).
+- MU (arrondissement de Munich, depuis le 19 janvier 2026) et MUC (ville de Munich) sont de nouveaux codes.
+- BU, SPR, NRÜ : retour annoncé pour 2027 dans la région de Hanovre ; encore `is_active: false`.
 
 ## Exclus
 
@@ -33,5 +33,5 @@
 
 ## Lacunes
 
-- La liste la plus récente du KBA (état au 05.12.2026) n'a pas pu être consultée. C'est le texte de l'édition du 16.04.2026 qui a été utilisé ; seule la section A a été comparée à la version du 05.12.2026 (identique).
+- La liste la plus récente du KBA (état au 5 décembre 2026) n'a pas pu être consultée. C'est le texte de l'édition du 16 avril 2026 qui a été utilisé ; seule la section A a été comparée à la version du 5 décembre 2026 (identique).
 - Les données relatives à la réintroduction et à la suppression, ainsi que les mentions « Dérivé du nom », proviennent uniquement de Wikipédia.

@@ -28,6 +28,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Bonaire | Niederlande | oui | Les plaques des voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) indiquent le type de véhicule. |
-| E | prefix | letters | Sint Eustatius | Niederlande | oui | Les plaques des voitures particulières commencent par E. |
-| S | prefix | letters | Saba | Niederlande | oui | Les plaques des voitures particulières commencent par S ; R ou D indique le type de véhicule. |
+| B | prefix | letters | Bonaire | Pays-Bas | oui | Les plaques des voitures particulières commencent par B ; les autres préfixes (AB, BF, D, H, MF, TX, V, Z) indiquent le type de véhicule. |
+| E | prefix | letters | Sint Eustatius | Pays-Bas | oui | Les plaques des voitures particulières commencent par E. |
+| S | prefix | letters | Saba | Pays-Bas | oui | Les plaques des voitures particulières commencent par S ; R ou D indique le type de véhicule. |

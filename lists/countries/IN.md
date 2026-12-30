@@ -1,7 +1,7 @@
 # India (IN)
 
 - Continent: Asia
-- Records: 1793 (1349 active, 444 inactive)
+- Records: 1,793 (1,349 active, 444 inactive)
 - Data: [`IN.json`](../../data/countries/IN.json)
 - Notes: [`IN.md`](../../notes/IN.md)
 - Sources: [`IN.md`](../../sources/IN.md)
@@ -13,7 +13,7 @@
 ## Current system
 Since 1 July 1989: two letters for the state or union territory, then the number of the Regional Transport Office, series letters and a four-digit number. Example on the plate: `MH 12 AB 1234`. Delhi writes the office number without a leading zero (`DL 1`). Andhra Pradesh has assigned `AP 39` statewide since 2019 and additionally `AP 40` since 2023.
 
-`code` is the character string on the plate, with a space between the letters and the office number. For the state codes, `parent_region` is “Indien”; for the office codes, it is the state or union territory.
+`code` is the character string on the plate, with a space between the letters and the office number. For the state codes, `parent_region` is “India”; for the office codes, it is the state or union territory.
 
 ## Dataset
 - Current and former two-letter codes of the states and union territories.
@@ -64,75 +64,75 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AA | prefix | letters | Andhra Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| AB | prefix | letters | Andhra Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| AD | prefix | letters | Andhra State | Indien | no | Historical two-letter code before 1 July 1989. |
-| AI | prefix | letters | Andhra Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| AJ | prefix | letters | Ajmer State | Indien | no | Historical two-letter code before 1 July 1989. |
-| AN | prefix | letters | Andaman and Nicobar Islands | Indien | yes | State code since 1 July 1989. |
-| AP | prefix | letters | Andhra Pradesh | Indien | yes | State code since 1 July 1989. |
-| AR | prefix | letters | Arunachal Pradesh | Indien | yes | State code since 1 July 1989. Arunachal Pradesh is administered by India; China claims the territory. |
-| AS | prefix | letters | Assam | Indien | yes | State code since 1 July 1989. |
-| AT | prefix | letters | Andhra Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| BE | prefix | letters | Bihar | Indien | no | Historical two-letter code before 1 July 1989. |
-| BH | prefix | letters | Bihar | Indien | no | Historical two-letter code before 1 July 1989. |
-| BI | prefix | letters | Bihar | Indien | no | Historical two-letter code before 1 July 1989. |
-| BL | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. Bombay City; exception to the rule of a uniform initial letter. |
-| BM | prefix | letters | Bombay Province / Bombay State | Indien | no | Historical two-letter code before 1 July 1989. Bombay City. |
-| BP | prefix | letters | Bihar | Indien | no | Historical two-letter code before 1 July 1989. |
-| BR | prefix | letters | Bihar | Indien | yes | State code since 1 July 1989. |
-| BY | prefix | letters | Bombay Province / Bombay State | Indien | no | Historical two-letter code before 1 July 1989. Rest of the state, excluding Bombay City. |
-| CA | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| CG | prefix | letters | Chhattisgarh | Indien | yes | State code since 2000, after the division of Madhya Pradesh. |
-| CG | prefix | letters | Coorg State | Indien | no | Historical pre-1989 province code for Coorg. Since 2000, CG has been the code for Chhattisgarh. |
-| CH | prefix | letters | Chandigarh | Indien | yes | Code of the union territory since 1 July 1989. |
-| CK | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| CM | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| CN | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| CP | prefix | letters | Central Provinces | Indien | no | Historical two-letter code before 1 July 1989. Later remained in use in Madhya Pradesh as well. |
-| CR | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| CT | prefix | letters | Karnataka | Indien | no | Historical two-letter code before 1 July 1989. |
-| DA | prefix | letters | Delhi | Indien | no | Historical two-letter code before 1 July 1989. |
-| DB | prefix | letters | Delhi | Indien | no | Historical two-letter code before 1 July 1989. |
-| DD | prefix | letters | Dadra and Nagar Haveli and Daman and Diu | Indien | yes | Code of the merged union territory since 26 January 2020; previously Daman and Diu. |
-| DD | prefix | letters | Delhi | Indien | no | Discontinued. |
-| DE | prefix | letters | Delhi | Indien | no | Historical two-letter code before 1 July 1989. |
-| DH | prefix | letters | Delhi | Indien | no | Historical two-letter code before 1 July 1989. |
-| DI | prefix | letters | Delhi | Indien | no | Historical two-letter code before 1 July 1989. |
-| DL | prefix | letters | Delhi | Indien | yes | Code of the National Capital Territory since 1 July 1989. The office number is written without a leading zero. |
-| DM | prefix | letters | Daman and Diu | Indien | no | Discontinued. |
-| DN | prefix | letters | Dadra and Nagar Haveli | Indien | no | Historical, 1 July 1989 to 25 January 2020; replaced by DD after the merger. |
-| DN | prefix | letters | Delhi | Indien | no | Discontinued. |
-| GA | prefix | letters | Goa | Indien | yes | State code since 1 July 1989. |
-| GA | prefix | letters | Gujarat | Indien | no | Historical pre-1989 code of Gujarat. Today GA is the code for Goa. |
-| GB | prefix | letters | Gujarat | Indien | no | Historical two-letter code before 1 July 1989. |
-| GC | prefix | letters | Gujarat | Indien | no | Historical two-letter code before 1 July 1989. |
-| GD | prefix | letters | Goa, Daman and Diu | Indien | no | Historical two-letter code before 1 July 1989. |
-| GJ | prefix | letters | Gujarat | Indien | yes | State code since 1 July 1989. |
-| GR | prefix | letters | Gujarat | Indien | no | Historical two-letter code before 1 July 1989. |
-| HD | prefix | letters | Hyderabad State | Indien | no | Historical two-letter code before 1 July 1989. |
-| HN | prefix | letters | Haryana | Indien | no | Historical two-letter code before 1 July 1989. |
-| HP | prefix | letters | Himachal Pradesh | Indien | yes | State code since 1 July 1989. |
-| HR | prefix | letters | Haryana | Indien | yes | State code since 1 July 1989. |
-| HT | prefix | letters | Hyderabad State | Indien | no | Historical two-letter code before 1 July 1989. |
-| HY | prefix | letters | Hyderabad State | Indien | no | Historical two-letter code before 1 July 1989. |
-| JH | prefix | letters | Jharkhand | Indien | yes | State code since 2001. |
-| JK | prefix | letters | Jammu and Kashmir | Indien | yes | Jammu and Kashmir is administered by India as a union territory; Pakistan and China claim parts of the territory. |
-| KA | prefix | letters | Karnataka | Indien | yes | State code since 1 July 1989. |
-| KB | prefix | letters | Kerala | Indien | no | Historical two-letter code before 1 July 1989. |
+| AA | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| AB | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| AD | prefix | letters | Andhra State | India | no | Historical two-letter code before 1 July 1989. |
+| AI | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| AJ | prefix | letters | Ajmer State | India | no | Historical two-letter code before 1 July 1989. |
+| AN | prefix | letters | Andaman and Nicobar Islands | India | yes | State code since 1 July 1989. |
+| AP | prefix | letters | Andhra Pradesh | India | yes | State code since 1 July 1989. |
+| AR | prefix | letters | Arunachal Pradesh | India | yes | State code since 1 July 1989. Arunachal Pradesh is administered by India; China claims the territory. |
+| AS | prefix | letters | Assam | India | yes | State code since 1 July 1989. |
+| AT | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| BE | prefix | letters | Bihar | India | no | Historical two-letter code before 1 July 1989. |
+| BH | prefix | letters | Bihar | India | no | Historical two-letter code before 1 July 1989. |
+| BI | prefix | letters | Bihar | India | no | Historical two-letter code before 1 July 1989. |
+| BL | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. Bombay City; exception to the rule of a uniform initial letter. |
+| BM | prefix | letters | Bombay Province / Bombay State | India | no | Historical two-letter code before 1 July 1989. Bombay City. |
+| BP | prefix | letters | Bihar | India | no | Historical two-letter code before 1 July 1989. |
+| BR | prefix | letters | Bihar | India | yes | State code since 1 July 1989. |
+| BY | prefix | letters | Bombay Province / Bombay State | India | no | Historical two-letter code before 1 July 1989. Rest of the state, excluding Bombay City. |
+| CA | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| CG | prefix | letters | Chhattisgarh | India | yes | State code since 2000, after the division of Madhya Pradesh. |
+| CG | prefix | letters | Coorg State | India | no | Historical pre-1989 province code for Coorg. Since 2000, CG has been the code for Chhattisgarh. |
+| CH | prefix | letters | Chandigarh | India | yes | Code of the union territory since 1 July 1989. |
+| CK | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| CM | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| CN | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| CP | prefix | letters | Central Provinces | India | no | Historical two-letter code before 1 July 1989. Later remained in use in Madhya Pradesh as well. |
+| CR | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| CT | prefix | letters | Karnataka | India | no | Historical two-letter code before 1 July 1989. |
+| DA | prefix | letters | Delhi | India | no | Historical two-letter code before 1 July 1989. |
+| DB | prefix | letters | Delhi | India | no | Historical two-letter code before 1 July 1989. |
+| DD | prefix | letters | Dadra and Nagar Haveli and Daman and Diu | India | yes | Code of the merged union territory since 26 January 2020; previously Daman and Diu. |
+| DD | prefix | letters | Delhi | India | no | Discontinued. |
+| DE | prefix | letters | Delhi | India | no | Historical two-letter code before 1 July 1989. |
+| DH | prefix | letters | Delhi | India | no | Historical two-letter code before 1 July 1989. |
+| DI | prefix | letters | Delhi | India | no | Historical two-letter code before 1 July 1989. |
+| DL | prefix | letters | Delhi | India | yes | Code of the National Capital Territory since 1 July 1989. The office number is written without a leading zero. |
+| DM | prefix | letters | Daman and Diu | India | no | Discontinued. |
+| DN | prefix | letters | Dadra and Nagar Haveli | India | no | Historical, 1 July 1989 to 25 January 2020; replaced by DD after the merger. |
+| DN | prefix | letters | Delhi | India | no | Discontinued. |
+| GA | prefix | letters | Goa | India | yes | State code since 1 July 1989. |
+| GA | prefix | letters | Gujarat | India | no | Historical pre-1989 code of Gujarat. Today GA is the code for Goa. |
+| GB | prefix | letters | Gujarat | India | no | Historical two-letter code before 1 July 1989. |
+| GC | prefix | letters | Gujarat | India | no | Historical two-letter code before 1 July 1989. |
+| GD | prefix | letters | Goa, Daman and Diu | India | no | Historical two-letter code before 1 July 1989. |
+| GJ | prefix | letters | Gujarat | India | yes | State code since 1 July 1989. |
+| GR | prefix | letters | Gujarat | India | no | Historical two-letter code before 1 July 1989. |
+| HD | prefix | letters | Hyderabad State | India | no | Historical two-letter code before 1 July 1989. |
+| HN | prefix | letters | Haryana | India | no | Historical two-letter code before 1 July 1989. |
+| HP | prefix | letters | Himachal Pradesh | India | yes | State code since 1 July 1989. |
+| HR | prefix | letters | Haryana | India | yes | State code since 1 July 1989. |
+| HT | prefix | letters | Hyderabad State | India | no | Historical two-letter code before 1 July 1989. |
+| HY | prefix | letters | Hyderabad State | India | no | Historical two-letter code before 1 July 1989. |
+| JH | prefix | letters | Jharkhand | India | yes | State code since 2001. |
+| JK | prefix | letters | Jammu and Kashmir | India | yes | Jammu and Kashmir is administered by India as a union territory; Pakistan and China claim parts of the territory. |
+| KA | prefix | letters | Karnataka | India | yes | State code since 1 July 1989. |
+| KB | prefix | letters | Kerala | India | no | Historical two-letter code before 1 July 1989. |
 | KBE | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KBF | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KBR | prefix | letters | Thrissur | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KBT | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KBV | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| KC | prefix | letters | Kerala | Indien | no | Historical two-letter code before 1 July 1989. |
+| KC | prefix | letters | Kerala | India | no | Historical two-letter code before 1 July 1989. |
 | KCE | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KCF | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KCT | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KCV | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| KD | prefix | letters | Kerala | Indien | no | Historical two-letter code before 1 July 1989. |
+| KD | prefix | letters | Kerala | India | no | Historical two-letter code before 1 July 1989. |
 | KDE | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| KE | prefix | letters | Kerala | Indien | no | Historical two-letter code before 1 July 1989. |
+| KE | prefix | letters | Kerala | India | no | Historical two-letter code before 1 July 1989. |
 | KED | prefix | letters | Kozhikode | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KEE | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KEF | prefix | letters | Ernakulam | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
@@ -144,8 +144,8 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | KET | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KEV | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KEZ | prefix | letters | Kozhikode | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| KH | prefix | letters | Kutch State | Indien | no | Historical two-letter code before 1 July 1989. |
-| KL | prefix | letters | Kerala | Indien | yes | State code since 1 July 1989. |
+| KH | prefix | letters | Kutch State | India | no | Historical two-letter code before 1 July 1989. |
+| KL | prefix | letters | Kerala | India | yes | State code since 1 July 1989. |
 | KLA | prefix | letters | Alappuzha | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KLB | prefix | letters | Pathanamthitta | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KLC | prefix | letters | Kannur | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
@@ -170,7 +170,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | KLW | prefix | letters | Wayanad | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KLY | prefix | letters | Alappuzha | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KLZ | prefix | letters | Kozhikode | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| KR | prefix | letters | Kerala | Indien | no | Historical two-letter code before 1 July 1989. |
+| KR | prefix | letters | Kerala | India | no | Historical two-letter code before 1 July 1989. |
 | KRA | prefix | letters | Alappuzha | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KRB | prefix | letters | Pathanamthitta | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KRC | prefix | letters | Kannur | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
@@ -191,43 +191,43 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | KRV | prefix | letters | Thiruvananthapuram | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KRY | prefix | letters | Alappuzha | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
 | KRZ | prefix | letters | Kozhikode | Kerala | no | Historical pre-1989 three-letter code of Kerala; the third letter denoted the district. |
-| LA | prefix | letters | Ladakh | Indien | yes | Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
-| LD | prefix | letters | Lakshadweep | Indien | yes | Code of the union territory since 1 July 1989. |
-| MA | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MB | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| MD | prefix | letters | Madras State | Indien | no | Historical two-letter code before 1 July 1989. |
-| ME | prefix | letters | Mysore State | Indien | no | Historical two-letter code before 1 July 1989. |
-| MF | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MG | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MH | prefix | letters | Maharashtra | Indien | yes | State code since 1 July 1989. |
-| MI | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| MJ | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MK | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| ML | prefix | letters | Meghalaya | Indien | yes | State code since 1 July 1989. |
-| MM | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MN | prefix | letters | Manipur | Indien | yes | State code since 1 July 1989. |
-| MO | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| MP | prefix | letters | Madhya Pradesh | Indien | yes | State code since 1 July 1989. |
-| MR | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MS | prefix | letters | Madras State | Indien | no | Historical two-letter code before 1 July 1989. |
-| MT | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MU | prefix | letters | Madhya Bharat / Madhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| MV | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MW | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MX | prefix | letters | Maharashtra | Indien | no | Historical two-letter code before 1 July 1989. |
-| MY | prefix | letters | Mysore State | Indien | no | Historical two-letter code before 1 July 1989. |
-| MZ | prefix | letters | Maharashtra | Indien | no | Historical pre-1989 code of Maharashtra. Today MZ is the code for Mizoram. |
-| MZ | prefix | letters | Mizoram | Indien | yes | State code since 1 July 1989. |
-| NL | prefix | letters | Nagaland | Indien | yes | State code since 1 July 1989. |
-| OD | prefix | letters | Odisha | Indien | yes | State code since 1 September 2012, replaces OR. |
-| OR | prefix | letters | Orissa | Indien | no | Historical, 1 July 1989 to 30 August 2012; the state name and code became Odisha/OD. |
-| PB | prefix | letters | Punjab | Indien | yes | State code since 1 July 1989. |
-| PC | prefix | letters | Punjab | Indien | no | Historical two-letter code before 1 July 1989. |
-| PJ | prefix | letters | Punjab | Indien | no | Historical two-letter code before 1 July 1989. |
-| PN | prefix | letters | Punjab | Indien | no | Historical two-letter code before 1 July 1989. |
-| PU | prefix | letters | Punjab | Indien | no | Historical two-letter code before 1 July 1989. |
-| PY | prefix | letters | Puducherry | Indien | yes | Code of the union territory since 1 July 1989. |
-| RJ | prefix | letters | Rajasthan | Indien | yes | State code since 1 July 1989. |
+| LA | prefix | letters | Ladakh | India | yes | Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
+| LD | prefix | letters | Lakshadweep | India | yes | Code of the union territory since 1 July 1989. |
+| MA | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MB | prefix | letters | Madhya Bharat / Madhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| MD | prefix | letters | Madras State | India | no | Historical two-letter code before 1 July 1989. |
+| ME | prefix | letters | Mysore State | India | no | Historical two-letter code before 1 July 1989. |
+| MF | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MG | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MH | prefix | letters | Maharashtra | India | yes | State code since 1 July 1989. |
+| MI | prefix | letters | Madhya Bharat / Madhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| MJ | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MK | prefix | letters | Madhya Bharat / Madhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| ML | prefix | letters | Meghalaya | India | yes | State code since 1 July 1989. |
+| MM | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MN | prefix | letters | Manipur | India | yes | State code since 1 July 1989. |
+| MO | prefix | letters | Madhya Bharat / Madhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| MP | prefix | letters | Madhya Pradesh | India | yes | State code since 1 July 1989. |
+| MR | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MS | prefix | letters | Madras State | India | no | Historical two-letter code before 1 July 1989. |
+| MT | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MU | prefix | letters | Madhya Bharat / Madhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| MV | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MW | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MX | prefix | letters | Maharashtra | India | no | Historical two-letter code before 1 July 1989. |
+| MY | prefix | letters | Mysore State | India | no | Historical two-letter code before 1 July 1989. |
+| MZ | prefix | letters | Maharashtra | India | no | Historical pre-1989 code of Maharashtra. Today MZ is the code for Mizoram. |
+| MZ | prefix | letters | Mizoram | India | yes | State code since 1 July 1989. |
+| NL | prefix | letters | Nagaland | India | yes | State code since 1 July 1989. |
+| OD | prefix | letters | Odisha | India | yes | State code since 1 September 2012, replaces OR. |
+| OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 30 August 2012; the state name and code became Odisha/OD. |
+| PB | prefix | letters | Punjab | India | yes | State code since 1 July 1989. |
+| PC | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
+| PJ | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
+| PN | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
+| PU | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
+| PY | prefix | letters | Puducherry | India | yes | Code of the union territory since 1 July 1989. |
+| RJ | prefix | letters | Rajasthan | India | yes | State code since 1 July 1989. |
 | RJA | prefix | letters | Alwar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Alwar (now RJ 02). |
 | RJB | prefix | letters | Banswara | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Banswara (now RJ 03). |
 | RJB | prefix | letters | Sikar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Sikar (now RJ 23). |
@@ -254,7 +254,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | RJX | prefix | letters | Tonk | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Tonk (now RJ 26). |
 | RJY | prefix | letters | Udaipur | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Udaipur (now RJ 27). |
 | RJZ | prefix | letters | Ajmer | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Ajmer (now RJ 01). |
-| RN | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before 1 July 1989. |
+| RN | prefix | letters | Rajasthan | India | no | Historical two-letter code before 1 July 1989. |
 | RNA | prefix | letters | Alwar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Alwar (now RJ 02). |
 | RNB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
 | RNC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Sri Ganganagar (now RJ 13). |
@@ -280,7 +280,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | RNX | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
 | RNY | prefix | letters | Udaipur | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Udaipur (now RJ 27). |
 | RNZ | prefix | letters | Ajmer | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Ajmer (now RJ 01). |
-| RP | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before 1 July 1989. |
+| RP | prefix | letters | Rajasthan | India | no | Historical two-letter code before 1 July 1989. |
 | RPA | prefix | letters | Pali | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Pali (now RJ 22). |
 | RPB | prefix | letters | Banswara | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Banswara (now RJ 03). |
 | RPC | prefix | letters | Pali | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Pali (now RJ 22). |
@@ -298,7 +298,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | RPO | prefix | letters | Udaipur | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Udaipur (now RJ 27). |
 | RPP | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
 | RPZ | prefix | letters | Ajmer | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Ajmer (now RJ 01). |
-| RR | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before 1 July 1989. |
+| RR | prefix | letters | Rajasthan | India | no | Historical two-letter code before 1 July 1989. |
 | RRA | prefix | letters | Alwar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Alwar (now RJ 02). |
 | RRB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
 | RRB | prefix | letters | Sikar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Sikar (now RJ 23). |
@@ -321,7 +321,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | RRW | prefix | letters | Sirohi | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Sirohi (now RJ 24). |
 | RRY | prefix | letters | Udaipur | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Udaipur (now RJ 27). |
 | RRZ | prefix | letters | Ajmer | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Ajmer (now RJ 01). |
-| RS | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before 1 July 1989. |
+| RS | prefix | letters | Rajasthan | India | no | Historical two-letter code before 1 July 1989. |
 | RSA | prefix | letters | Alwar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Alwar (now RJ 02). |
 | RSB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
 | RSB | prefix | letters | Sikar | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Sikar (now RJ 23). |
@@ -347,36 +347,36 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | RSX | prefix | letters | Tonk | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Tonk (now RJ 26). |
 | RSY | prefix | letters | Udaipur | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Udaipur (now RJ 27). |
 | RSZ | prefix | letters | Ajmer | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Ajmer (now RJ 01). |
-| SK | prefix | letters | Sikkim | Indien | yes | State code since 1 July 1989. |
-| SS | prefix | letters | Saurashtra State | Indien | no | Historical two-letter code before 1 July 1989. |
-| TA | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before 1 July 1989. |
-| TC | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before 1 July 1989. |
-| TC | prefix | letters | Travancore / Travancore-Cochin | Indien | no | Historical code until 1956. TC also appears as a historical code of Tamil Nadu. |
-| TD | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before 1 July 1989. |
-| TG | prefix | letters | Telangana | Indien | yes | State code since 12 March 2024; previously assigned briefly in 2014 and replaced by TS. |
-| TL | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before 1 July 1989. |
-| TM | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before 1 July 1989. |
-| TN | prefix | letters | Tamil Nadu | Indien | yes | State code since 1 July 1989. |
+| SK | prefix | letters | Sikkim | India | yes | State code since 1 July 1989. |
+| SS | prefix | letters | Saurashtra State | India | no | Historical two-letter code before 1 July 1989. |
+| TA | prefix | letters | Tamil Nadu | India | no | Historical two-letter code before 1 July 1989. |
+| TC | prefix | letters | Tamil Nadu | India | no | Historical two-letter code before 1 July 1989. |
+| TC | prefix | letters | Travancore / Travancore-Cochin | India | no | Historical code until 1956. TC also appears as a historical code of Tamil Nadu. |
+| TD | prefix | letters | Tamil Nadu | India | no | Historical two-letter code before 1 July 1989. |
+| TG | prefix | letters | Telangana | India | yes | State code since 12 March 2024; previously assigned briefly in 2014 and replaced by TS. |
+| TL | prefix | letters | Tamil Nadu | India | no | Historical two-letter code before 1 July 1989. |
+| TM | prefix | letters | Tamil Nadu | India | no | Historical two-letter code before 1 July 1989. |
+| TN | prefix | letters | Tamil Nadu | India | yes | State code since 1 July 1989. |
 | TPG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical pre-1989 three-letter code, assigned to Jaipur (South) (now RJ 14). |
-| TR | prefix | letters | Tripura | Indien | yes | State code since 1 July 1989. |
-| TS | prefix | letters | Tamil Nadu | Indien | no | Historical pre-1989 code of Tamil Nadu. From 2014 to 2024, TS was the code for Telangana. |
-| TS | prefix | letters | Telangana | Indien | no | Historical, 18 June 2014 to 14 March 2024; new registrations carry TG again. The office numbers stayed the same. |
-| UA | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical pre-1989 code of the United Provinces or Uttar Pradesh. From 2000 to 2007, UA was the code for Uttaranchal. |
-| UA | prefix | letters | Uttaranchal | Indien | no | Historical, 22 November 2000 to 31 October 2007; replaced by UK after the renaming. |
-| UG | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| UH | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| UK | prefix | letters | Uttarakhand | Indien | yes | State code since 1 November 2007, replaces UA. |
-| UP | prefix | letters | Uttar Pradesh | Indien | yes | State code since 1 July 1989. |
-| UR | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| US | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| UT | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| VP | prefix | letters | Vindhya Pradesh | Indien | no | Historical two-letter code before 1 July 1989. |
-| WB | prefix | letters | West Bengal | Indien | yes | State code since 1 July 1989. |
-| WG | prefix | letters | West Bengal | Indien | no | Historical two-letter code before 1 July 1989. |
-| WM | prefix | letters | West Bengal | Indien | no | Historical two-letter code before 1 July 1989. |
-| WN | prefix | letters | West Bengal | Indien | no | Historical two-letter code before 1 July 1989. |
-| WR | prefix | letters | West Bengal | Indien | no | Historical two-letter code before 1 July 1989. |
-| ZR | prefix | letters | Mizoram | Indien | no | Historical two-letter code before 1 July 1989. |
+| TR | prefix | letters | Tripura | India | yes | State code since 1 July 1989. |
+| TS | prefix | letters | Tamil Nadu | India | no | Historical pre-1989 code of Tamil Nadu. From 2014 to 2024, TS was the code for Telangana. |
+| TS | prefix | letters | Telangana | India | no | Historical, 18 June 2014 to 14 March 2024; new registrations carry TG again. The office numbers stayed the same. |
+| UA | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical pre-1989 code of the United Provinces or Uttar Pradesh. From 2000 to 2007, UA was the code for Uttaranchal. |
+| UA | prefix | letters | Uttaranchal | India | no | Historical, 22 November 2000 to 31 October 2007; replaced by UK after the renaming. |
+| UG | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| UH | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| UK | prefix | letters | Uttarakhand | India | yes | State code since 1 November 2007, replaces UA. |
+| UP | prefix | letters | Uttar Pradesh | India | yes | State code since 1 July 1989. |
+| UR | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| US | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| UT | prefix | letters | United Provinces / Uttar Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| VP | prefix | letters | Vindhya Pradesh | India | no | Historical two-letter code before 1 July 1989. |
+| WB | prefix | letters | West Bengal | India | yes | State code since 1 July 1989. |
+| WG | prefix | letters | West Bengal | India | no | Historical two-letter code before 1 July 1989. |
+| WM | prefix | letters | West Bengal | India | no | Historical two-letter code before 1 July 1989. |
+| WN | prefix | letters | West Bengal | India | no | Historical two-letter code before 1 July 1989. |
+| WR | prefix | letters | West Bengal | India | no | Historical two-letter code before 1 July 1989. |
+| ZR | prefix | letters | Mizoram | India | no | Historical two-letter code before 1 July 1989. |
 | AN 01 | prefix | alphanumeric | Port Blair | Andaman and Nicobar Islands | yes | Regional Transport Office Port Blair (Sri Vijaya Puram), South Andaman. The English Wikipedia list of RTO districts does not include Andaman; documented by the Hindi Wikipedia and Coverfox. |
 | AN 02 | prefix | alphanumeric | Car Nicobar | Andaman and Nicobar Islands | yes | Nicobar district. Listed in directories (Coverfox, vehiclesdb); the Hindi Wikipedia mentions only AN 01. |
 | AP 01 | prefix | alphanumeric | Adilabad | Andhra Pradesh | no | Historical in undivided Andhra Pradesh until 2014; the area is now in Telangana. |
@@ -1010,8 +1010,8 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | KL 84 | prefix | alphanumeric | Kondotty, Malappuram District | Kerala | yes |  |
 | KL 85 | prefix | alphanumeric | Ramanattukara-Feroke, Kozhikode District | Kerala | yes |  |
 | KL 86 | prefix | alphanumeric | Payyannur, Kannur District | Kerala | yes |  |
-| LA 01 | prefix | alphanumeric | Kargil, Padum und Dras | Ladakh | yes | Previously JK 07 for Kargil. Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
-| LA 02 | prefix | alphanumeric | Leh, Nyoma, Diskit und Khalatse | Ladakh | yes | Previously JK 10 for Leh. Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
+| LA 01 | prefix | alphanumeric | Kargil, Padum and Dras | Ladakh | yes | Previously JK 07 for Kargil. Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
+| LA 02 | prefix | alphanumeric | Leh, Nyoma, Diskit and Khalatse | Ladakh | yes | Previously JK 10 for Leh. Ladakh is administered by India as a union territory; Pakistan and China claim parts of the territory. |
 | LD 01 | prefix | alphanumeric | Kavaratti | Lakshadweep | yes |  |
 | LD 02 | prefix | alphanumeric | Agatti | Lakshadweep | yes |  |
 | LD 03 | prefix | alphanumeric | Amini | Lakshadweep | yes |  |

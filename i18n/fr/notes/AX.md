@@ -4,7 +4,7 @@
 
 **Cas particuliers :**
 - Les lettres désignent Åland dans son ensemble (dans certains cas avec le type de véhicule). Il n'existe pas de sous-régions.
-- Le signe distinctif national « AX » (international depuis le 13.9.2025) ne figure pas sur la plaque.
+- Le signe distinctif national « AX » (international depuis le 13 septembre 2025) ne figure pas sur la plaque.
 - Les plaques personnalisées comportent 2–7 caractères librement choisis et ne sont pas enregistrées.
 
 **Lacunes :** Les séries plus anciennes (ÅL en noir sur blanc) sont comprises dans le code `ÅL`.

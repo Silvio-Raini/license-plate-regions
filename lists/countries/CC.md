@@ -30,7 +30,7 @@
 
 ## Sources
 
-# Sources CC (retrieved 30.12.2026)
+# Sources CC (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
@@ -44,6 +44,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Since 1 July 1992, prefix of the general passenger car series, format C•123, with COCOS (KEELING) ISLANDS at the bottom. Motorcycle plates bear only digits and the territory name. |
-| CO | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | General series from 30 November 1969 to 11 February 1977, format CO-12. plates.gaja.hu: combinations from the 1969 series can be newly issued as Old series in the format CO-999. |
-| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Territory name at the bottom of plates since 1992, including motorcycle plates without the prefix C. position prefix, because the schema has no bottom band. |
+| C | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | Since 1 July 1992, prefix of the general passenger car series, format C•123, with COCOS (KEELING) ISLANDS at the bottom. Motorcycle plates bear only digits and the territory name. |
+| CO | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | General series from 30 November 1969 to 11 February 1977, format CO-12. plates.gaja.hu: combinations from the 1969 series can be newly issued as Old series in the format CO-999. |
+| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | Territory name at the bottom of plates since 1992, including motorcycle plates without the prefix C. position prefix, because the schema has no bottom band. |

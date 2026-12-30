@@ -34,13 +34,13 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Graphie de Wikipédia. |
-| Nord | suffix | letters | Nord | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| Nord-Est | suffix | letters | Nord-Est | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| Artibonite | suffix | letters | Artibonite | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Exemple : les plaques délivrées à Saint-Marc portaient Artibonite. |
-| Centre | suffix | letters | Centre | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| Ouest | suffix | letters | Ouest | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Photo de 2007 : Plateshack écrit « Quest ». |
-| Sud-Est | suffix | letters | Sud-Est | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| Sud | suffix | letters | Sud | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
-| Grand Anse | suffix | letters | Grand Anse | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Wikipédia écrit Grand Anse ; OpenVan, Grand'Anse. |
-| Nippes | suffix | letters | Nippes | Haiti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. OpenVan répertorie Nippes ; la DGI a commencé à délivrer des plaques à Miragoâne en 2008. Wikipédia ne cite pas Nippes dans la liste des noms. |
+| Nord-Ouest | suffix | letters | Nord-Ouest | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Graphie de Wikipédia. |
+| Nord | suffix | letters | Nord | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| Nord-Est | suffix | letters | Nord-Est | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| Artibonite | suffix | letters | Artibonite | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Exemple : les plaques délivrées à Saint-Marc portaient Artibonite. |
+| Centre | suffix | letters | Centre | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| Ouest | suffix | letters | Ouest | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Photo de 2007 : Plateshack écrit « Quest ». |
+| Sud-Est | suffix | letters | Sud-Est | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| Sud | suffix | letters | Sud | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. |
+| Grand Anse | suffix | letters | Grand Anse | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. Wikipédia écrit Grand Anse ; OpenVan, Grand'Anse. |
+| Nippes | suffix | letters | Nippes | Haïti | non | Historique, série 2006–2013, délivrée à partir de 2007 : nom du département en bas, sur une bande noire. OpenVan répertorie Nippes ; la DGI a commencé à délivrer des plaques à Miragoâne en 2008. Wikipédia ne cite pas Nippes dans la liste des noms. |

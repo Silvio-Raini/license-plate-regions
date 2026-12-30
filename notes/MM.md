@@ -1,7 +1,7 @@
 # Myanmar (MM)
 
 ## Current system
-Registration is handled by the Road Transport Administration Department. Since 1.7.2021, the top line has shown a three-letter regional code, a hyphen and the township number, for example YGN-38. The serial number and vehicle designation follow below. Latin regional codes have been in use since September 2013; from 2013 to 2021 without a township number. There are 15 regional codes: seven regions, seven states and Naypyidaw.
+Registration is handled by the Road Transport Administration Department. Since 1 July 2021, the top line has shown a three-letter regional code, a hyphen and the township number, for example YGN-38. The serial number and vehicle designation follow below. Latin regional codes have been in use since September 2013; from 2013 to 2021 without a township number. There are 15 regional codes: seven regions, seven states and Naypyidaw.
 
 ## Dataset
 - 15 regional codes, `position: prefix`, `code_type: letters`.
@@ -22,7 +22,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 
 ## Gaps
 - 1999–2013: plates in Burmese script. OpenVan says the region name appeared on the plate. No complete list of the plate characters used at the time could be found.
-- The township list of 1.7.2021 is titled as a proposal. The Wikipedia examples and the list of 12.2.2023 agree for the remaining regions. The 2023 list omits Shan and Tanintharyi; for these, only the 2021 list is available.
+- The township list of 1 July 2021 is titled as a proposal. The Wikipedia examples and the list of 12 February 2023 agree for the remaining regions. The 2023 list omits Shan and Tanintharyi; for these, only the 2021 list is available.
 - YGN-6 Hlaingthaya: divided into East and West since 2020. The plate lists and the Yangon government website give the undivided name. Separate plate codes are lacking.
 - YGN-37 Seikkan: Wikipedia mentions its dissolution in 2020. The plate lists and the Yangon government website still give the name.
 - Some township names in the plate list differ from the administrative spelling; the differences are given in `notes`.

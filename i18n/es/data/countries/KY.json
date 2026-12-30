@@ -1,3 +1,3 @@
 [
-  {"country_code": "KY", "code": "CI", "position": "prefix", "code_type": "letters", "region_name": "Cayman Islands", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Serie anterior CI 1234. Las placas particulares actuales son numéricas; CI no es un código de distrito."}
+  {"country_code": "KY", "code": "CI", "position": "prefix", "code_type": "letters", "region_name": "Cayman Islands", "parent_region": "Reino Unido", "is_active": false, "notes": "Serie anterior CI 1234. Las placas particulares actuales son numéricas; CI no es un código de distrito."}
 ]

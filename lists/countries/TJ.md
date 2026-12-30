@@ -38,24 +38,24 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | suffix | numbers | Dushanbe | Tadschikistan | no | At the end of the plate since 2010. Asia-Plus, 17.01.2023: the letter combinations for 01 in Dushanbe had been exhausted, and new registrations received 10. Tajik Wikipedia: 05 and 10 from 2023. English Wikipedia continues to list 01 as Dushanbe. |
-| 02 | suffix | numbers | Sughd Region | Tadschikistan | yes | At the end of the plate since 2010. Asia-Plus 2023: in the regions, 02, 03 and 04 continued to be issued. |
-| 03 | suffix | numbers | Khatlon Region | Tadschikistan | yes | At the end of the plate since 2010. Asia-Plus 2023: continued to be issued. |
-| 04 | suffix | numbers | Gorno-Badakhshan | Tadschikistan | yes | At the end of the plate since 2010. Gorno-Badakhshan Autonomous Province. Asia-Plus 2023: continued to be issued. |
-| 05 | suffix | numbers | Dushanbe | Tadschikistan | yes | At the end of the plate since 2010. Tajik Wikipedia and Asia-Plus 2023: still in use. |
-| 06 | suffix | numbers | Sughd Region | Tadschikistan | yes | At the end of the plate since 2010. English and Russian Wikipedia. The short Tajik page gives only 02 for Sughd. |
-| 07 | suffix | numbers | Districts of Republican Subordination | Tadschikistan | yes | At the end of the plate since 2010. The sources retrieved do not divide 07 and 08 between west and east. |
-| 08 | suffix | numbers | Districts of Republican Subordination | Tadschikistan | yes | At the end of the plate since 2010. The sources retrieved do not divide 07 and 08 between west and east. |
-| 10 | suffix | numbers | Dushanbe | Tadschikistan | yes | Since January 2023 in place of 01, because the combinations for 01 had been exhausted (Asia-Plus, State Traffic Inspectorate). Russian and Tajik Wikipedia. |
-| 20 | suffix | numbers | Sughd Region | Tadschikistan | no | Only Russian Wikipedia and catalogues based on it. English and Tajik pages and Asia-Plus 2023 do not mention 20. It has not been confirmed that it is currently being issued, so it is not listed as active. |
-| 01 | suffix | numbers | Dushanbe | Tadschikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. At the time, code 01 also applied to the Districts of Republican Subordination. Same numeric code as in the series introduced in 2010; separate record because 01 then also covered the Districts of Republican Subordination. |
-| 02 | suffix | numbers | Sughd Region | Tadschikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
-| 03 | suffix | numbers | Khatlon Region | Tadschikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
-| 04 | suffix | numbers | Gorno-Badakhshan | Tadschikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
-| ДБ | suffix | letters | Dushanbe | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet. Russian Wikipedia gives ДБ for the Districts of Republican Subordination as well. |
-| СБ | suffix | letters | Dushanbe | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet; earlier name Stalinabad. Russian Wikipedia gives СБ for the Districts of Republican Subordination as well. |
-| ЛБ | suffix | letters | Sughd Region | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, Leninabad Oblast. |
-| ХТ | suffix | letters | Khatlon Region | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, from 1988. |
-| ГБ | suffix | letters | Gorno-Badakhshan | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet. |
-| КЮ | suffix | letters | Kulob Region | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, until 1988. |
-| ТД | suffix | letters | Kurgan-Tyube Region | Tadschikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, until 1988. English, Russian and German Wikipedia: ТД. |
+| 01 | suffix | numbers | Dushanbe | Tajikistan | no | At the end of the plate since 2010. Asia-Plus, 17 January 2023: the letter combinations for 01 in Dushanbe had been exhausted, and new registrations received 10. Tajik Wikipedia: 05 and 10 from 2023. English Wikipedia continues to list 01 as Dushanbe. |
+| 02 | suffix | numbers | Sughd Region | Tajikistan | yes | At the end of the plate since 2010. Asia-Plus 2023: in the regions, 02, 03 and 04 continued to be issued. |
+| 03 | suffix | numbers | Khatlon Region | Tajikistan | yes | At the end of the plate since 2010. Asia-Plus 2023: continued to be issued. |
+| 04 | suffix | numbers | Gorno-Badakhshan | Tajikistan | yes | At the end of the plate since 2010. Gorno-Badakhshan Autonomous Province. Asia-Plus 2023: continued to be issued. |
+| 05 | suffix | numbers | Dushanbe | Tajikistan | yes | At the end of the plate since 2010. Tajik Wikipedia and Asia-Plus 2023: still in use. |
+| 06 | suffix | numbers | Sughd Region | Tajikistan | yes | At the end of the plate since 2010. English and Russian Wikipedia. The short Tajik page gives only 02 for Sughd. |
+| 07 | suffix | numbers | Districts of Republican Subordination | Tajikistan | yes | At the end of the plate since 2010. The sources retrieved do not divide 07 and 08 between west and east. |
+| 08 | suffix | numbers | Districts of Republican Subordination | Tajikistan | yes | At the end of the plate since 2010. The sources retrieved do not divide 07 and 08 between west and east. |
+| 10 | suffix | numbers | Dushanbe | Tajikistan | yes | Since January 2023 in place of 01, because the combinations for 01 had been exhausted (Asia-Plus, State Traffic Inspectorate). Russian and Tajik Wikipedia. |
+| 20 | suffix | numbers | Sughd Region | Tajikistan | no | Only Russian Wikipedia and catalogues based on it. English and Tajik pages and Asia-Plus 2023 do not mention 20. It has not been confirmed that it is currently being issued, so it is not listed as active. |
+| 01 | suffix | numbers | Dushanbe | Tajikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. At the time, code 01 also applied to the Districts of Republican Subordination. Same numeric code as in the series introduced in 2010; separate record because 01 then also covered the Districts of Republican Subordination. |
+| 02 | suffix | numbers | Sughd Region | Tajikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
+| 03 | suffix | numbers | Khatlon Region | Tajikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
+| 04 | suffix | numbers | Gorno-Badakhshan | Tajikistan | no | Historical: 1996–2010 in the right-hand panel, with РТ below. |
+| ДБ | suffix | letters | Dushanbe | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet. Russian Wikipedia gives ДБ for the Districts of Republican Subordination as well. |
+| СБ | suffix | letters | Dushanbe | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet; earlier name Stalinabad. Russian Wikipedia gives СБ for the Districts of Republican Subordination as well. |
+| ЛБ | suffix | letters | Sughd Region | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, Leninabad Oblast. |
+| ХТ | suffix | letters | Khatlon Region | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, from 1988. |
+| ГБ | suffix | letters | Gorno-Badakhshan | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet. |
+| КЮ | suffix | letters | Kulob Region | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, until 1988. |
+| ТД | suffix | letters | Kurgan-Tyube Region | Tajikistan | no | Historical until 1996, Cyrillic code at the end of the plate. Soviet, until 1988. English, Russian and German Wikipedia: ТД. |

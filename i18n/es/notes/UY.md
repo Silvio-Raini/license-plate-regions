@@ -1,8 +1,8 @@
 # Uruguay (UY)
 
-**Actual:** Formato ABC 1234 (motocicletas ABC 123), con diseño Mercosur desde 2015. La primera letra corresponde al departamento (A–S, sin Ñ) y se sigue asignando. En Maldonado, desde el 4.1.2019 la segunda letra identifica el municipio (BA–BH); el nombre figura además en una franja debajo de la placa.
+**Actual:** Formato ABC 1234 (motocicletas ABC 123), con diseño Mercosur desde 2015. La primera letra corresponde al departamento (A–S, sin Ñ) y se sigue asignando. En Maldonado, desde el 4 de enero de 2019 la segunda letra identifica el municipio (BA–BH); el nombre figura además en una franja debajo de la placa.
 
-**Códigos históricos registrados:** En Maldonado, desde 1992 hasta el 3.1.2019, el primer dígito después de B indicaba el municipio (1–8). Las mismas letras departamentales ya figuraban en muchas placas anteriores a la serie nacional. Según worldlicenseplates, Montevideo (S) y Paysandú (I) no recibieron su letra hasta la serie introducida en 2000.
+**Códigos históricos registrados:** En Maldonado, desde 1992 hasta el 3 de enero de 2019, el primer dígito después de B indicaba el municipio (1–8). Las mismas letras departamentales ya figuraban en muchas placas anteriores a la serie nacional. Según worldlicenseplates, Montevideo (S) y Paysandú (I) no recibieron su letra hasta la serie introducida en 2000.
 
 **Letras de Maldonado:** Se han adoptado BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. Así las enumeran Wikipedia en inglés, Wikipedia en portugués y matriculasdelmundo. Una foto en Wikimedia Commons muestra BGA en una placa descrita como de Piriápolis. En cambio, tres noticias locales del cambio de año 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indican B5-BFA, B6-BGA, B7-BHA y B8-BIA. La página de Maldonado Noticias en la que se basa Wikipedia no estaba disponible en el momento de la consulta; el extracto del buscador indica de B5-BEA a B8-BHA.
 

@@ -3,7 +3,7 @@
 **Sistema:** `A123BC 77`. El código regional figura a la derecha, en el campo separado (`suffix`). `parent_region` es el distrito federal. Los nombres están transliterados del ruso.
 
 **Derecho internacional**
-- 82 (Crimea), 92 (Sebastopol), 80/180 (Donetsk), 81/181 (Luhansk), 84/184 (Jersón), 85/185 (Zaporiyia) y 188 (Járkiv) corresponden a territorio del Estado ucraniano. Figuran en el archivo con su nombre ucraniano y `parent_region` «Ukraine».
+- 82 (Crimea), 92 (Sebastopol), 80/180 (Donetsk), 81/181 (Luhansk), 84/184 (Jersón), 85/185 (Zaporiyia) y 188 (Járkiv) corresponden a territorio del Estado ucraniano. Figuran en el archivo con su nombre ucraniano y `parent_region` «Ucrania».
 - Fundamento: Asamblea General de la ONU 68/262 (Crimea, Sebastopol) y ES-11/4 (Donetsk, Luhansk, Jersón, Zaporiyia).
 
 **Particularidades**

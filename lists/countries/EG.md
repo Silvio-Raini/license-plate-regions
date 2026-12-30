@@ -44,28 +44,28 @@ Cairo and Giza have no fixed identifying letter. Cairo can be recognized by the 
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| س | suffix | letters | Alexandria | Ägypten | yes | Since 2008. First letter of the letter group; the remaining letters are variable. Latin equivalent given by the traffic authority: S. |
-| ق | suffix | letters | Qalyubia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: K. |
-| ر | suffix | letters | Sharqia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: R. |
-| م | suffix | letters | Monufia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: M. |
-| ب | suffix | letters | Beheira | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: B. |
-| د | suffix | letters | Dakahlia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: D. |
-| ع | suffix | letters | Gharbia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: E. An older account from 2009 instead gives غ; the later sources are authoritative. |
-| ل | suffix | letters | Kafr El Sheikh | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: L. An older account from 2009 instead gives ك; the later sources are authoritative. |
-| ف | suffix | letters | Faiyum | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: F. |
-| و | suffix | letters | Beni Suef | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: W. |
-| ن | suffix | letters | Minya | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: N. |
-| ى | suffix | letters | Asyut | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: Y. Sources also write the letter as ي. |
-| هـ | suffix | letters | Sohag | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: H. |
-| ص أ | suffix | letters | Qena | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C A. |
-| ص ق | suffix | letters | Luxor | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C K. |
-| ص و | suffix | letters | Aswan | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C W. |
-| ط د | suffix | letters | Damietta | Ägypten | yes | Since 2008. First letter ط for the canal and border group, second letter for the governorate. Latin equivalent: T D. |
-| ط ع | suffix | letters | Port Said | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T E. |
-| ط ص | suffix | letters | Ismailia | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T C. |
-| ط س | suffix | letters | Suez | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T S. |
-| ط ر | suffix | letters | Red Sea | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T R. |
-| ط أ | suffix | letters | North Sinai | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T A. |
-| ط ج | suffix | letters | South Sinai | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T G. |
-| ج هـ | suffix | letters | Matrouh | Ägypten | yes | Since 2008. First letter ج, second letter for the governorate. Latin equivalent: G H. |
-| ج ب | suffix | letters | New Valley | Ägypten | yes | Since 2008. First letter ج, second letter for the governorate. Latin equivalent: G B. |
+| س | suffix | letters | Alexandria | Egypt | yes | Since 2008. First letter of the letter group; the remaining letters are variable. Latin equivalent given by the traffic authority: S. |
+| ق | suffix | letters | Qalyubia | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: K. |
+| ر | suffix | letters | Sharqia | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: R. |
+| م | suffix | letters | Monufia | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: M. |
+| ب | suffix | letters | Beheira | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: B. |
+| د | suffix | letters | Dakahlia | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: D. |
+| ع | suffix | letters | Gharbia | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: E. An older account from 2009 instead gives غ; the later sources are authoritative. |
+| ل | suffix | letters | Kafr El Sheikh | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: L. An older account from 2009 instead gives ك; the later sources are authoritative. |
+| ف | suffix | letters | Faiyum | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: F. |
+| و | suffix | letters | Beni Suef | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: W. |
+| ن | suffix | letters | Minya | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: N. |
+| ى | suffix | letters | Asyut | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: Y. Sources also write the letter as ي. |
+| هـ | suffix | letters | Sohag | Egypt | yes | Since 2008. First letter of the letter group. Latin equivalent: H. |
+| ص أ | suffix | letters | Qena | Egypt | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C A. |
+| ص ق | suffix | letters | Luxor | Egypt | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C K. |
+| ص و | suffix | letters | Aswan | Egypt | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C W. |
+| ط د | suffix | letters | Damietta | Egypt | yes | Since 2008. First letter ط for the canal and border group, second letter for the governorate. Latin equivalent: T D. |
+| ط ع | suffix | letters | Port Said | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T E. |
+| ط ص | suffix | letters | Ismailia | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T C. |
+| ط س | suffix | letters | Suez | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T S. |
+| ط ر | suffix | letters | Red Sea | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T R. |
+| ط أ | suffix | letters | North Sinai | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T A. |
+| ط ج | suffix | letters | South Sinai | Egypt | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T G. |
+| ج هـ | suffix | letters | Matrouh | Egypt | yes | Since 2008. First letter ج, second letter for the governorate. Latin equivalent: G H. |
+| ج ب | suffix | letters | New Valley | Egypt | yes | Since 2008. First letter ج, second letter for the governorate. Latin equivalent: G B. |

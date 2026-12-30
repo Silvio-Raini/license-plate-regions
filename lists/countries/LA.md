@@ -15,7 +15,7 @@ Since 2001, the name of the province or prefecture has appeared in Lao script on
 
 ## Dataset
 - 18 active names, `position: prefix` (top line; the permitted values have no separate option for “top”).
-- 1 historical name: ກຳແພງນະຄອນ for the capital, until 1.3.2024. Since then ນະຄອນຫຼວງວຽງຈັນ has been assigned. Old plates remained valid until the registration expired.
+- 1 historical name: ກຳແພງນະຄອນ for the capital, until 1 March 2024. Since then ນະຄອນຫຼວງວຽງຈັນ has been assigned. Old plates remained valid until the registration expired.
 - `parent_region` is "Laos".
 - Vientiane Province is shown as ວຽງຈັນ on the plate and should be distinguished from the capital.
 
@@ -54,7 +54,7 @@ Since 2001, the name of the province or prefecture has appeared in Lao script on
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | yes | Name of the capital prefecture in Lao script on the top line. Used for new registrations since 1.3.2024 instead of ກຳແພງນະຄອນ. Position prefix, because the permitted values have no separate option for “top”. |
+| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | yes | Name of the capital prefecture in Lao script on the top line. Used for new registrations since 1 March 2024 instead of ກຳແພງນະຄອນ. Position prefix, because the permitted values have no separate option for “top”. |
 | ຜົ້ງສາລີ | prefix | letters | Phongsaly | Laos | yes | Province name in Lao script on the top line. Position prefix, because the permitted values have no separate option for “top”. |
 | ຫຼວງນ້ຳທາ | prefix | letters | Luang Namtha | Laos | yes | Province name in Lao script on the top line, spelling as read from photos of plates. Another transcription source writes ຫຼວງນໍ້າທາ. Position prefix. |
 | ອຸດົມໄຊ | prefix | letters | Oudomxay | Laos | yes | Province name in Lao script on the top line. Position prefix, because the permitted values have no separate option for “top”. |
@@ -72,4 +72,4 @@ Since 2001, the name of the province or prefecture has appeared in Lao script on
 | ຈຳປາສັກ | prefix | letters | Champasak | Laos | yes | Province name in Lao script on the top line. Position prefix, because the permitted values have no separate option for “top”. |
 | ອັດຕະປື | prefix | letters | Attapeu | Laos | yes | Province name in Lao script on the top line. Position prefix, because the permitted values have no separate option for “top”. |
 | ໄຊສົມບູນ | prefix | letters | Xaisomboun | Laos | yes | A province since its re-establishment in 2013. Name in Lao script on the top line. Position prefix. |
-| ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | no | Historical, for the capital until 1.3.2024. Old plates were allowed to remain in use until the registration expired; thereafter ນະຄອນຫຼວງວຽງຈັນ applies. Confirmed in photos. |
+| ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | no | Historical, for the capital until 1 March 2024. Old plates were allowed to remain in use until the registration expired; thereafter ນະຄອນຫຼວງວຽງຈັນ applies. Confirmed in photos. |

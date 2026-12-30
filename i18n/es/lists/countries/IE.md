@@ -125,10 +125,10 @@
 | WH | embedded | letters | County Westmeath | Leinster | sí | Sistema actual (p. ej. 261-WH-123); la placa lleva «An Iarmhí». |
 | WW | embedded | letters | County Wicklow | Leinster | sí | Sistema actual (p. ej. 261-WW-123); la placa lleva «Cill Mhantáin». |
 | WX | embedded | letters | County Wexford | Leinster | sí | Sistema actual (p. ej. 261-WX-123); la placa lleva «Loch Garman». |
-| LK | embedded | letters | County Limerick | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31.12.2013. |
-| TN | embedded | letters | County Tipperary North Riding | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31.12.2013. |
-| TS | embedded | letters | County Tipperary South Riding | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31.12.2013. |
-| WD | embedded | letters | County Waterford | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31.12.2013. |
+| LK | embedded | letters | County Limerick | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31 de diciembre de 2013. |
+| TN | embedded | letters | County Tipperary North Riding | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31 de diciembre de 2013. |
+| TS | embedded | letters | County Tipperary South Riding | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31 de diciembre de 2013. |
+| WD | embedded | letters | County Waterford | Munster | sí | En proceso de retirada (sistema 1987–2013): desde 2014 solo se asigna al matricular vehículos importados con primera matriculación hasta el 31 de diciembre de 2013. |
 | IC | embedded | letters | County Carlow | Leinster | no | Histórico (sistema anterior a 1987, 1903–1986). |
 | ID | embedded | letters | County Cavan | Ulster | no | Histórico (sistema anterior a 1987, 1904–1986). |
 | IE | embedded | letters | County Clare | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |

@@ -27,9 +27,9 @@
 
 ## Sources
 
-# Sources CH (consultées le 30.12.2026)
+# Sources CH (consultées le 30 décembre 2026)
 
-- VZV, art. 84 (Fedlex, officiel, état au 1.1.2026) : https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de?version=20260101
+- VZV, art. 84 (Fedlex, officiel, état au 1er janvier 2026) : https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de?version=20260101
 - https://www.regbl.admin.ch/webdoc/eCH-0206-2-0/index_cantonAbbreviationType.html
 - https://de.wikipedia.org/wiki/Kontrollschild_(Schweiz)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Switzerland
@@ -38,29 +38,29 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ZH | prefix | letters | Zürich | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| BE | prefix | letters | Bern / Berne | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| LU | prefix | letters | Luzern | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| UR | prefix | letters | Uri | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| SZ | prefix | letters | Schwyz | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| OW | prefix | letters | Obwalden | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| NW | prefix | letters | Nidwalden | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| GL | prefix | letters | Glarus | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| ZG | prefix | letters | Zug | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| FR | prefix | letters | Fribourg / Freiburg | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Freiburg. |
-| SO | prefix | letters | Solothurn | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| BS | prefix | letters | Basel-Stadt | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| BL | prefix | letters | Basel-Landschaft | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| SH | prefix | letters | Schaffhausen | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| AR | prefix | letters | Appenzell Ausserrhoden | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| AI | prefix | letters | Appenzell Innerrhoden | Schweiz | oui | Code cantonal (art. 84 VZV). Fréquent sur les voitures de location. |
-| SG | prefix | letters | St. Gallen | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| GR | prefix | letters | Graubünden / Grischun / Grigioni | Schweiz | oui | Code cantonal (art. 84 VZV). Les numéros 90001–94999 sont réservés à Samnaun (zone franche douanière). |
-| AG | prefix | letters | Aargau | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| TG | prefix | letters | Thurgau | Schweiz | oui | Code cantonal (art. 84 VZV). |
-| TI | prefix | letters | Ticino | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Tessin. |
-| VD | prefix | letters | Vaud | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Waadt. Fréquent sur les voitures de location. |
-| VS | prefix | letters | Valais / Wallis | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Wallis. |
-| NE | prefix | letters | Neuchâtel | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Neuenburg. |
-| GE | prefix | letters | Genève | Schweiz | oui | Code cantonal (art. 84 VZV). En allemand : Genf. |
-| JU | prefix | letters | Jura | Schweiz | oui | Code cantonal (art. 84 VZV). Canton depuis 1979. |
+| ZH | prefix | letters | Zurich | Suisse | oui | Code cantonal (art. 84 VZV). |
+| BE | prefix | letters | Berne | Suisse | oui | Code cantonal (art. 84 VZV). |
+| LU | prefix | letters | Lucerne | Suisse | oui | Code cantonal (art. 84 VZV). |
+| UR | prefix | letters | Uri | Suisse | oui | Code cantonal (art. 84 VZV). |
+| SZ | prefix | letters | Schwytz | Suisse | oui | Code cantonal (art. 84 VZV). |
+| OW | prefix | letters | Obwald | Suisse | oui | Code cantonal (art. 84 VZV). |
+| NW | prefix | letters | Nidwald | Suisse | oui | Code cantonal (art. 84 VZV). |
+| GL | prefix | letters | Glaris | Suisse | oui | Code cantonal (art. 84 VZV). |
+| ZG | prefix | letters | Zoug | Suisse | oui | Code cantonal (art. 84 VZV). |
+| FR | prefix | letters | Fribourg | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Freiburg. |
+| SO | prefix | letters | Soleure | Suisse | oui | Code cantonal (art. 84 VZV). |
+| BS | prefix | letters | Bâle-Ville | Suisse | oui | Code cantonal (art. 84 VZV). |
+| BL | prefix | letters | Bâle-Campagne | Suisse | oui | Code cantonal (art. 84 VZV). |
+| SH | prefix | letters | Schaffhouse | Suisse | oui | Code cantonal (art. 84 VZV). |
+| AR | prefix | letters | Appenzell Rhodes-Extérieures | Suisse | oui | Code cantonal (art. 84 VZV). |
+| AI | prefix | letters | Appenzell Rhodes-Intérieures | Suisse | oui | Code cantonal (art. 84 VZV). Fréquent sur les voitures de location. |
+| SG | prefix | letters | Saint-Gall | Suisse | oui | Code cantonal (art. 84 VZV). |
+| GR | prefix | letters | Grisons | Suisse | oui | Code cantonal (art. 84 VZV). Les numéros 90001–94999 sont réservés à Samnaun (zone franche douanière). |
+| AG | prefix | letters | Argovie | Suisse | oui | Code cantonal (art. 84 VZV). |
+| TG | prefix | letters | Thurgovie | Suisse | oui | Code cantonal (art. 84 VZV). |
+| TI | prefix | letters | Tessin | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Tessin. |
+| VD | prefix | letters | Vaud | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Waadt. Fréquent sur les voitures de location. |
+| VS | prefix | letters | Valais | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Wallis. |
+| NE | prefix | letters | Neuchâtel | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Neuenburg. |
+| GE | prefix | letters | Genève | Suisse | oui | Code cantonal (art. 84 VZV). En allemand : Genf. |
+| JU | prefix | letters | Jura | Suisse | oui | Code cantonal (art. 84 VZV). Canton depuis 1979. |

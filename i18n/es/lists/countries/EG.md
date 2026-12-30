@@ -44,28 +44,28 @@ El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce p
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| س | suffix | letters | Alexandria | Ägypten | sí | Desde 2008. Primera letra del grupo de letras; las demás letras son libres. Equivalente latino de la autoridad de tráfico: S. |
-| ق | suffix | letters | Qalyubia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: K. |
-| ر | suffix | letters | Sharqia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: R. |
-| م | suffix | letters | Monufia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: M. |
-| ب | suffix | letters | Beheira | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: B. |
-| د | suffix | letters | Dakahlia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: D. |
-| ع | suffix | letters | Gharbia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: E. Una descripción más antigua, de 2009, indica en cambio غ; prevalecen las fuentes posteriores. |
-| ل | suffix | letters | Kafr El Sheikh | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: L. Una descripción más antigua, de 2009, indica en cambio ك; prevalecen las fuentes posteriores. |
-| ف | suffix | letters | Faiyum | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: F. |
-| و | suffix | letters | Beni Suef | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: W. |
-| ن | suffix | letters | Minya | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: N. |
-| ى | suffix | letters | Asyut | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: Y. Hay fuentes que también escriben la letra como ي. |
-| هـ | suffix | letters | Sohag | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: H. |
-| ص أ | suffix | letters | Qena | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C A. |
-| ص ق | suffix | letters | Luxor | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C K. |
-| ص و | suffix | letters | Aswan | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C W. |
-| ط د | suffix | letters | Damietta | Ägypten | sí | Desde 2008. Primera letra ط para el grupo del canal y de las fronteras, segunda letra para la gobernación. Equivalente latino: T D. |
-| ط ع | suffix | letters | Port Said | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T E. |
-| ط ص | suffix | letters | Ismailia | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T C. |
-| ط س | suffix | letters | Suez | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T S. |
-| ط ر | suffix | letters | Red Sea | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
-| ط أ | suffix | letters | North Sinai | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
-| ط ج | suffix | letters | South Sinai | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
-| ج هـ | suffix | letters | Matrouh | Ägypten | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G H. |
-| ج ب | suffix | letters | New Valley | Ägypten | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |
+| س | suffix | letters | Alexandria | Egipto | sí | Desde 2008. Primera letra del grupo de letras; las demás letras son libres. Equivalente latino de la autoridad de tráfico: S. |
+| ق | suffix | letters | Qalyubia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: K. |
+| ر | suffix | letters | Sharqia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: R. |
+| م | suffix | letters | Monufia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: M. |
+| ب | suffix | letters | Beheira | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: B. |
+| د | suffix | letters | Dakahlia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: D. |
+| ع | suffix | letters | Gharbia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: E. Una descripción más antigua, de 2009, indica en cambio غ; prevalecen las fuentes posteriores. |
+| ل | suffix | letters | Kafr El Sheikh | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: L. Una descripción más antigua, de 2009, indica en cambio ك; prevalecen las fuentes posteriores. |
+| ف | suffix | letters | Faiyum | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: F. |
+| و | suffix | letters | Beni Suef | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: W. |
+| ن | suffix | letters | Minya | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: N. |
+| ى | suffix | letters | Asyut | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: Y. Hay fuentes que también escriben la letra como ي. |
+| هـ | suffix | letters | Sohag | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: H. |
+| ص أ | suffix | letters | Qena | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C A. |
+| ص ق | suffix | letters | Luxor | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C K. |
+| ص و | suffix | letters | Aswan | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C W. |
+| ط د | suffix | letters | Damietta | Egipto | sí | Desde 2008. Primera letra ط para el grupo del canal y de las fronteras, segunda letra para la gobernación. Equivalente latino: T D. |
+| ط ع | suffix | letters | Port Said | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T E. |
+| ط ص | suffix | letters | Ismailia | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T C. |
+| ط س | suffix | letters | Suez | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T S. |
+| ط ر | suffix | letters | Red Sea | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
+| ط أ | suffix | letters | North Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
+| ط ج | suffix | letters | South Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
+| ج هـ | suffix | letters | Matrouh | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G H. |
+| ج ب | suffix | letters | New Valley | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |

@@ -26,7 +26,7 @@
 
 ## Sources
 
-# Sources HR (Croatia), retrieved 30.12.2026
+# Sources HR (Croatia), retrieved 30 December 2026
 
 ## Official sources
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html

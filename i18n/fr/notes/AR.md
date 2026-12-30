@@ -1,8 +1,8 @@
 # Argentine (AR)
 
-**Actuel :** ABC 123 dans tout le pays depuis 1995, Mercosur AB 123 CD depuis avril 2016. Aucun code régional pour les nouvelles immatriculations. Mendoza a effectué le changement dès le 1.12.1994, le reste du pays le 1.1.1995.
+**Actuel :** ABC 123 dans tout le pays depuis 1995, Mercosur AB 123 CD depuis avril 2016. Aucun code régional pour les nouvelles immatriculations. Mendoza a effectué le changement dès le 1er décembre 1994, le reste du pays le 1er janvier 1995.
 
-**Codes historiques enregistrés :** 24 lettres de province ou de district du système RNPA. La Capital Federal a commencé le 1.6.1964 et les provinces ont suivi progressivement jusqu'en 1969. Durant la période 1991–2010, les mêmes lettres figuraient à gauche sur les plaques de moto, au-dessus du sigle RNPA. Les lettres I et O n'ont pas été attribuées.
+**Codes historiques enregistrés :** 24 lettres de province ou de district du système RNPA. La Capital Federal a commencé le 1er juin 1964 et les provinces ont suivi progressivement jusqu'en 1969. Durant la période 1991–2010, les mêmes lettres figuraient à gauche sur les plaques de moto, au-dessus du sigle RNPA. Les lettres I et O n'ont pas été attribuées.
 
 **V :** Tierra del Fuego, Antártida e Islas del Atlántico Sur. Territorio Nacional jusqu'en 1990, puis province. La lettre est restée V.
 

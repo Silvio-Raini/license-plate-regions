@@ -193,6 +193,6 @@ Les codes marocains `63`, `68`, `69`, `70`, `71` et `89` ainsi que les anciens c
 | 4\|7 | suffix | alphanumeric | Larache | Zone 7 | non | Historique, de 1983 au 1er février 2000. Le numéro de ville avant la barre, la zone après. |
 | 5\|7 | suffix | alphanumeric | Al Hoceima | Zone 7 | non | Historique, de 1983 au 1er février 2000. Le numéro de ville avant la barre, la zone après. |
 | 45\|2 | suffix | alphanumeric | Casablanca | Zone 2 | non | Historique, de 1983 au 1er février 2000. Le numéro de ville avant la barre, la zone après. Attesté par une photo de collectionneur ; le numéro de ville se situe en dehors de la série 1 et 11–19. |
-| I | prefix | letters | Ifni | Marokko | non | Historique, de 1951 à 1961 : code de province espagnol pour Ifni. En 1969, Ifni a été rattaché au Maroc. |
-| IF | prefix | letters | Ifni | Marokko | non | Historique, de 1961 à 1969 : code de province espagnol pour Ifni, successeur de I. Supprimé le 30 juin 1969. |
-| ME | prefix | letters | Spanisch-Marokko | Marokko | non | Historique, de 1929 à 1956 : code espagnol du protectorat du Maroc espagnol. Supprimé le 7 avril 1956. |
+| I | prefix | letters | Ifni | Maroc | non | Historique, de 1951 à 1961 : code de province espagnol pour Ifni. En 1969, Ifni a été rattaché au Maroc. |
+| IF | prefix | letters | Ifni | Maroc | non | Historique, de 1961 à 1969 : code de province espagnol pour Ifni, successeur de I. Supprimé le 30 juin 1969. |
+| ME | prefix | letters | Maroc espagnol | Maroc | non | Historique, de 1929 à 1956 : code espagnol du protectorat du Maroc espagnol. Supprimé le 7 avril 1956. |

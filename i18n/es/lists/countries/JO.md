@@ -40,5 +40,5 @@ Desde 2007, el número situado antes del guion indica la clase de vehículo. ROA
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AQ | prefix | letters | Aqaba Special Economic Zone | Jordanien | sí | Desde la decisión del Consejo de Ministros de julio de 2025, identificador de los vehículos de la Zona Económica Especial de Áqaba, con el texto سلطة العقبة. Se aplica a los vehículos de la autoridad, no a los vehículos particulares de la gobernación de Áqaba. |
-| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanien | no | Histórico, desde 2007: código numérico 6 para vehículos de la Zona Económica Especial de Áqaba. Sustituido por AQ en 2025; los códigos numéricos del 1 al 9 quedaron disponibles para placas particulares. |
+| AQ | prefix | letters | Aqaba Special Economic Zone | Jordania | sí | Desde la decisión del Consejo de Ministros de julio de 2025, identificador de los vehículos de la Zona Económica Especial de Áqaba, con el texto سلطة العقبة. Se aplica a los vehículos de la autoridad, no a los vehículos particulares de la gobernación de Áqaba. |
+| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordania | no | Histórico, desde 2007: código numérico 6 para vehículos de la Zona Económica Especial de Áqaba. Sustituido por AQ en 2025; los códigos numéricos del 1 al 9 quedaron disponibles para placas particulares. |

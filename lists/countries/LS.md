@@ -26,7 +26,7 @@
 
 ## Sources
 
-# Sources LS (retrieved 30.12.2026)
+# Sources LS (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lesotho
 - https://globallicenseplates.com/en/countries/lesotho/

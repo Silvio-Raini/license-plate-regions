@@ -1,7 +1,7 @@
 # Indonésie (ID)
 
 - Continent : Asie
-- Entrées : 1377 (1373 actives, 4 inactives)
+- Entrées : 1 377 (1 373 actives, 4 inactives)
 - Données : [`ID.json`](../../data/countries/ID.json)
 - Notes : [`ID.md`](../../notes/ID.md)
 - Sources : [`ID.md`](../../sources/ID.md)
@@ -28,7 +28,7 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 - Exemples coloniaux CH, SB et SOK ; SB est aujourd'hui le code des becak de Surabaya, et l'ancienne signification n'est pas attestée sous forme de liste complète.
 
 ## Lacunes
-- Aucune liste officielle complète des lettres de série. detik (25.04.2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
+- Aucune liste officielle complète des lettres de série. detik (25 avril 2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
 - Contradictoires au sein même du tableau de Wikipédia et donc omis : AG K et AG O, DR D, KT J et KT S.
 - PG : Mamberamo Tengah et Yalimo sans lettre (`-*`). PS : Asmat et Mappi sans lettre.
 - Les anciennes lettres PA des districts détachés en 2024 ne figurent plus dans le tableau PA actuel et n'ont pas été reconstituées.
@@ -52,22 +52,22 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| BL | prefix | letters | Aceh | Indonesien | oui | Code provincial selon le Perpol 7/2021 et les tableaux de Wikipédia. |
+| BL | prefix | letters | Aceh | Indonésie | oui | Code provincial selon le Perpol 7/2021 et les tableaux de Wikipédia. |
 | BB | prefix | letters | Sumatera Utara bagian Barat | Sumatera Utara | oui | Partie occidentale, ancienne résidence de Tapanuli. |
 | BK | prefix | letters | Sumatera Utara bagian Timur | Sumatera Utara | oui | Partie orientale, y compris Medan. |
-| BA | prefix | letters | Sumatera Barat | Indonesien | oui | Code provincial. |
-| BM | prefix | letters | Riau | Indonesien | oui | Code provincial. |
-| BP | prefix | letters | Kepulauan Riau | Indonesien | oui | Code provincial. Historiquement, BP désignait Belitung. |
-| BH | prefix | letters | Jambi | Indonesien | oui | Code provincial. |
-| BG | prefix | letters | Sumatera Selatan | Indonesien | oui | Code provincial. |
-| BD | prefix | letters | Bengkulu | Indonesien | oui | Code provincial. |
-| BE | prefix | letters | Lampung | Indonesien | oui | Code provincial. |
-| BN | prefix | letters | Kepulauan Bangka Belitung | Indonesien | oui | Code provincial. |
-| A | prefix | letters | Banten | Indonesien | oui | Sans la partie orientale du Kabupaten Tangerang, qui relève de B. |
-| B | prefix | letters | DKI Jakarta und Umland | Indonesien | oui | Jakarta, Kepulauan Seribu, Depok, Bekasi, ainsi que Kota Tangerang, Tangerang Selatan et la partie orientale du Kabupaten Tangerang. |
+| BA | prefix | letters | Sumatera Barat | Indonésie | oui | Code provincial. |
+| BM | prefix | letters | Riau | Indonésie | oui | Code provincial. |
+| BP | prefix | letters | Kepulauan Riau | Indonésie | oui | Code provincial. Historiquement, BP désignait Belitung. |
+| BH | prefix | letters | Jambi | Indonésie | oui | Code provincial. |
+| BG | prefix | letters | Sumatera Selatan | Indonésie | oui | Code provincial. |
+| BD | prefix | letters | Bengkulu | Indonésie | oui | Code provincial. |
+| BE | prefix | letters | Lampung | Indonésie | oui | Code provincial. |
+| BN | prefix | letters | Kepulauan Bangka Belitung | Indonésie | oui | Code provincial. |
+| A | prefix | letters | Banten | Indonésie | oui | Sans la partie orientale du Kabupaten Tangerang, qui relève de B. |
+| B | prefix | letters | DKI Jakarta et ses environs | Indonésie | oui | Jakarta, Kepulauan Seribu, Depok, Bekasi, ainsi que Kota Tangerang, Tangerang Selatan et la partie orientale du Kabupaten Tangerang. |
 | D | prefix | letters | Jawa Barat, Priangan Tengah | Jawa Barat | oui | Bandung, Cimahi, Kabupaten Bandung et Bandung Barat. |
 | E | prefix | letters | Jawa Barat, Cirebon | Jawa Barat | oui | Cirebon, Indramayu, Majalengka et Kuningan. |
-| F | prefix | letters | Jawa Barat, Bogor und Priangan Barat | Jawa Barat | oui | Bogor, Sukabumi et Cianjur. |
+| F | prefix | letters | Jawa Barat, Bogor et Priangan Barat | Jawa Barat | oui | Bogor, Sukabumi et Cianjur. |
 | T | prefix | letters | Jawa Barat, Karawang | Jawa Barat | oui | Purwakarta, Karawang et Subang. |
 | Z | prefix | letters | Jawa Barat, Priangan Timur | Jawa Barat | oui | Garut, Tasikmalaya, Ciamis, Pangandaran, Banjar et Sumedang. |
 | G | prefix | letters | Jawa Tengah, Pekalongan | Jawa Tengah | oui | La lettre de district se trouve à la fin de la série. |
@@ -76,43 +76,43 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 | R | prefix | letters | Jawa Tengah, Banyumas | Jawa Tengah | oui | Banyumas, Cilacap, Purbalingga et Banjarnegara. La lettre de district se trouve à la fin de la série. |
 | AA | prefix | letters | Jawa Tengah, Kedu | Jawa Tengah | oui | Magelang, Purworejo, Kebumen, Temanggung et Wonosobo. La lettre de district se trouve à la fin de la série. |
 | AD | prefix | letters | Jawa Tengah, Surakarta | Jawa Tengah | oui | Surakarta, Sukoharjo, Klaten, Boyolali, Sragen, Karanganyar et Wonogiri. La lettre de district se trouve à la fin de la série. |
-| AB | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Code provincial. |
+| AB | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Code provincial. |
 | L | prefix | letters | Kota Surabaya | Jawa Timur | oui | Uniquement la ville de Surabaya. |
 | M | prefix | letters | Pulau Madura | Jawa Timur | oui | Pamekasan, Bangkalan, Sampang et Sumenep. |
 | N | prefix | letters | Jawa Timur, Malang | Jawa Timur | oui | Malang, Probolinggo, Pasuruan, Lumajang et Batu. |
 | P | prefix | letters | Jawa Timur, Besuki | Jawa Timur | oui | Bondowoso, Situbondo, Jember et Banyuwangi. |
 | S | prefix | letters | Jawa Timur, Bojonegoro | Jawa Timur | oui | Bojonegoro, Tuban, Lamongan, Mojokerto et Jombang. Le Perpol 7/2021 mentionne encore Mojokerto et Jombang sous W. |
-| W | prefix | letters | Jawa Timur, Gresik und Sidoarjo | Jawa Timur | oui | Tableaux des plaques actuels : Gresik et Sidoarjo. Le Perpol 7/2021 mentionne en outre Mojokerto et Jombang. |
+| W | prefix | letters | Jawa Timur, Gresik et Sidoarjo | Jawa Timur | oui | Tableaux des plaques actuels : Gresik et Sidoarjo. Le Perpol 7/2021 mentionne en outre Mojokerto et Jombang. |
 | AE | prefix | letters | Jawa Timur, Madiun | Jawa Timur | oui | Madiun, Ngawi, Magetan, Ponorogo et Pacitan. |
 | AG | prefix | letters | Jawa Timur, Kediri | Jawa Timur | oui | Kediri, Blitar, Tulungagung, Nganjuk et Trenggalek. |
-| DK | prefix | letters | Bali | Indonesien | oui | Code provincial. |
+| DK | prefix | letters | Bali | Indonésie | oui | Code provincial. |
 | DR | prefix | letters | Pulau Lombok | Nusa Tenggara Barat | oui | Lombok, y compris Mataram. |
 | EA | prefix | letters | Pulau Sumbawa | Nusa Tenggara Barat | oui | Sumbawa, Sumbawa Barat, Dompu et Bima. |
 | DH | prefix | letters | Pulau Timor | Nusa Tenggara Timur | oui | Timor, Rote, Sabu et Kupang. |
-| EB | prefix | letters | Flores, Alor und Lembata | Nusa Tenggara Timur | oui | Flores et les îles environnantes, y compris Alor et Lembata. |
+| EB | prefix | letters | Flores, Alor et Lembata | Nusa Tenggara Timur | oui | Flores et les îles environnantes, y compris Alor et Lembata. |
 | ED | prefix | letters | Pulau Sumba | Nusa Tenggara Timur | oui | Les quatre Kabupaten de Sumba. |
-| KB | prefix | letters | Kalimantan Barat | Indonesien | oui | Code provincial, successeur de BR. |
-| KH | prefix | letters | Kalimantan Tengah | Indonesien | oui | Code provincial. |
-| DA | prefix | letters | Kalimantan Selatan | Indonesien | oui | Code provincial. |
-| KT | prefix | letters | Kalimantan Timur | Indonesien | oui | Code provincial. Ibu Kota Nusantara n'a pas de code propre et se trouve dans le territoire KT. |
-| KU | prefix | letters | Kalimantan Utara | Indonesien | oui | Code provincial. |
-| DB | prefix | letters | Sulawesi Utara, Festland | Sulawesi Utara | oui | Partie principale de Sulawesi Utara. |
-| DL | prefix | letters | Sulawesi Utara, Inseln | Sulawesi Utara | oui | Sangihe, Talaud et Siau Tagulandang Biaro. Le Perpol 7/2021 mentionne encore l'ancienne division Sangihe Talaud. |
-| DN | prefix | letters | Sulawesi Tengah | Indonesien | oui | Code provincial. |
+| KB | prefix | letters | Kalimantan Barat | Indonésie | oui | Code provincial, successeur de BR. |
+| KH | prefix | letters | Kalimantan Tengah | Indonésie | oui | Code provincial. |
+| DA | prefix | letters | Kalimantan Selatan | Indonésie | oui | Code provincial. |
+| KT | prefix | letters | Kalimantan Timur | Indonésie | oui | Code provincial. Ibu Kota Nusantara n'a pas de code propre et se trouve dans le territoire KT. |
+| KU | prefix | letters | Kalimantan Utara | Indonésie | oui | Code provincial. |
+| DB | prefix | letters | Sulawesi Utara, partie principale | Sulawesi Utara | oui | Partie principale de Sulawesi Utara. |
+| DL | prefix | letters | Sulawesi Utara, îles | Sulawesi Utara | oui | Sangihe, Talaud et Siau Tagulandang Biaro. Le Perpol 7/2021 mentionne encore l'ancienne division Sangihe Talaud. |
+| DN | prefix | letters | Sulawesi Tengah | Indonésie | oui | Code provincial. |
 | DD | prefix | letters | Sulawesi Selatan bagian selatan | Sulawesi Selatan | oui | Makassar et le sud de la province. |
 | DW | prefix | letters | Sulawesi Selatan bagian tengah | Sulawesi Selatan | oui | Bone, Wajo, Soppeng et Sinjai. |
 | DP | prefix | letters | Sulawesi Selatan bagian utara | Sulawesi Selatan | oui | Nord de la province, y compris Parepare, Palopo et Toraja. |
-| DT | prefix | letters | Sulawesi Tenggara | Indonesien | oui | Code provincial. La lettre de district se trouve à la fin de la série. |
-| DM | prefix | letters | Gorontalo | Indonesien | oui | Code provincial. |
-| DC | prefix | letters | Sulawesi Barat | Indonesien | oui | Code provincial. |
-| DE | prefix | letters | Maluku | Indonesien | oui | Code provincial. |
-| DG | prefix | letters | Maluku Utara | Indonesien | oui | Code provincial. |
-| PA | prefix | letters | Papua | Indonesien | oui | Depuis les scissions de 2024, uniquement ce qui reste de la province de Papua. |
-| PB | prefix | letters | Papua Barat | Indonesien | oui | Depuis mai 2024, sans Papua Barat Daya. |
-| PG | prefix | letters | Papua Pegunungan | Indonesien | oui | Depuis le 24.10.2024, auparavant PA. |
-| PS | prefix | letters | Papua Selatan | Indonesien | oui | Depuis juillet 2024, auparavant PA. |
-| PT | prefix | letters | Papua Tengah | Indonesien | oui | Depuis août 2024, auparavant PA. |
-| PY | prefix | letters | Papua Barat Daya | Indonesien | oui | Depuis mai 2024, auparavant PB. |
+| DT | prefix | letters | Sulawesi Tenggara | Indonésie | oui | Code provincial. La lettre de district se trouve à la fin de la série. |
+| DM | prefix | letters | Gorontalo | Indonésie | oui | Code provincial. |
+| DC | prefix | letters | Sulawesi Barat | Indonésie | oui | Code provincial. |
+| DE | prefix | letters | Maluku | Indonésie | oui | Code provincial. |
+| DG | prefix | letters | Maluku Utara | Indonésie | oui | Code provincial. |
+| PA | prefix | letters | Papua | Indonésie | oui | Depuis les scissions de 2024, uniquement ce qui reste de la province de Papua. |
+| PB | prefix | letters | Papua Barat | Indonésie | oui | Depuis mai 2024, sans Papua Barat Daya. |
+| PG | prefix | letters | Papua Pegunungan | Indonésie | oui | Depuis le 24 octobre 2024, auparavant PA. |
+| PS | prefix | letters | Papua Selatan | Indonésie | oui | Depuis juillet 2024, auparavant PA. |
+| PT | prefix | letters | Papua Tengah | Indonésie | oui | Depuis août 2024, auparavant PA. |
+| PY | prefix | letters | Papua Barat Daya | Indonésie | oui | Depuis mai 2024, auparavant PB. |
 | A | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | B | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | C | embedded | letters | Kota Serang | Banten | oui | Caractère de série associé au préfixe A. Désigne le district et se trouve au début de la série qui suit le numéro. |
@@ -1420,12 +1420,12 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 | X | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | Y | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
 | Z | embedded | letters | Kota Banjar | Jawa Barat | oui | Caractère de série associé au préfixe Z. Désigne le district et se trouve au début de la série qui suit le numéro. |
-| BR | prefix | letters | Kalimantan Barat | Indonesien | non | Historique ; remplacé par KB. |
-| DF | prefix | letters | Timor Timur | Indonesien | non | Historique 1976–1999, pendant l'occupation indonésienne. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
-| DS | prefix | letters | Papua und Papua Barat | Indonesien | non | Historique : Papua jusqu'en juillet 2016 et Papua Barat jusqu'en mai 2013. |
+| BR | prefix | letters | Kalimantan Barat | Indonésie | non | Historique ; remplacé par KB. |
+| DF | prefix | letters | Timor Timur | Indonésie | non | Historique 1976–1999, pendant l'occupation indonésienne. L'annexion n'était pas reconnue internationalement ; le territoire est aujourd'hui le Timor-Leste. |
+| DS | prefix | letters | Papua et Papua Barat | Indonésie | non | Historique : Papua jusqu'en juillet 2016 et Papua Barat jusqu'en mai 2013. |
 | BP | prefix | letters | Belitung | Hindia Belanda | non | Historique : dans la liste de 1917, BP désigne Belitung. Aujourd'hui, BP correspond à Kepulauan Riau. |
 | SB | prefix | letters | Kota Surabaya | Jawa Timur | oui | Véhicules non motorisés, becak. Exemple SB 4728 AA. Délivrance par la ville, et non par le Korlantas. |
-| YB | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Véhicules non motorisés, becak. Exemple YB 0886 KTB. |
-| YK | prefix | letters | Daerah Istimewa Yogyakarta | Indonesien | oui | Véhicules non motorisés, calèche. Exemple YK 0255 KTB. |
+| YB | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Véhicules non motorisés, becak. Exemple YB 0886 KTB. |
+| YK | prefix | letters | Daerah Istimewa Yogyakarta | Indonésie | oui | Véhicules non motorisés, calèche. Exemple YK 0255 KTB. |
 | KS | prefix | letters | Kota Surakarta | Jawa Tengah | oui | Véhicules non motorisés, becak. Exemple KS 001. |
 | BS | suffix | letters | Kota Banjarmasin | Kalimantan Selatan | oui | Véhicules non motorisés, becak. Figure uniquement à la fin, exemple DA 100 BS. |

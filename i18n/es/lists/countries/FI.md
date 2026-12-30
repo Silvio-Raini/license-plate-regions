@@ -10,7 +10,7 @@
 
 # Finlandia (FI)
 
-**Actual:** ABC-123 sin vinculación regional (desde el 1.10.1989). Solo Åland tiene placas propias (archivo AX).
+**Actual:** ABC-123 sin vinculación regional (desde el 1 de octubre de 1989). Solo Åland tiene placas propias (archivo AX).
 
 **Histórico (todos con `is_active: false`):** Letra provincial como primera letra, 1922–1989. A partir de 1971/72 solo indicaba la región de la primera matriculación.
 
@@ -38,26 +38,26 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Helsingin kaupunki | Finnland | no | Histórico: letra provincial 1915–1989. Primera letra identificativa de la ciudad de Helsinki. |
-| B | prefix | letters | Helsingin kaupunki | Finnland | no | Histórico: letra provincial aprox. 1952–1989. |
-| C | prefix | letters | Helsingin kaupunki | Finnland | no | Histórico: letra provincial a principios de los años 1960. Poco frecuente (series CA, CB, CE); CC/CD estaban reservadas a los diplomáticos. |
-| E | prefix | letters | Turun ja Porin lääni | Finnland | no | Histórico: letra provincial aprox. 1954–1989. |
-| F | prefix | letters | Turun ja Porin lääni | Finnland | no | Histórico: letra provincial 1960–1961. Poco frecuente. |
-| G | prefix | letters | Kymen lääni | Finnland | no | Histórico: letra provincial 1961–1989. |
-| H | prefix | letters | Hämeen lääni | Finnland | no | Histórico: letra provincial 1922–1989. |
-| I | prefix | letters | Hämeen lääni | Finnland | no | Histórico: letra provincial aprox. 1955–1989. |
-| K | prefix | letters | Kuopion lääni | Finnland | no | Histórico: letra provincial 1922–1989. |
-| L | prefix | letters | Lapin lääni | Finnland | no | Histórico: letra provincial 1938–1989. |
-| M | prefix | letters | Mikkelin lääni | Finnland | no | Histórico: letra provincial 1922–1989. Se utiliza desde 1988 para vehículos de museo (sin vinculación regional). |
-| N | prefix | letters | Hämeen lääni | Finnland | no | Histórico: letra provincial solo durante unas pocas semanas hacia 1960/61. Después se utilizó para placas cortas sin vinculación regional. |
-| O | prefix | letters | Oulun lääni | Finnland | no | Histórico: letra provincial 1922–1989. |
-| R | prefix | letters | Kymen lääni | Finnland | no | Histórico: letra provincial 1949–1989. |
-| S | prefix | letters | Pohjois-Karjalan lääni | Finnland | no | Histórico: letra provincial 1960–1989. Anteriormente (1952–1960), segunda letra asignada a Kuopion lääni. |
-| T | prefix | letters | Turun ja Porin lääni | Finnland | no | Histórico: letra provincial 1922–1989. |
-| U | prefix | letters | Uudenmaan lääni | Finnland | no | Histórico: letra provincial 1922–1989. |
-| V | prefix | letters | Vaasan lääni | Finnland | no | Histórico: letra provincial aprox. 1945–1989. Anteriormente (de los años 1930 a los años 1940), Viipurin lääni. |
-| VA | prefix | letters | Vaasan lääni | Finnland | no | Histórico: letra provincial de 1922 hasta aprox. 1945. |
-| VI | prefix | letters | Viipurin lääni | Finnland | no | Histórico: letra provincial 1922–1929. También escrito «Vi»; la mayor parte del territorio se cedió en 1944. |
-| X | prefix | letters | Keski-Suomen lääni | Finnland | no | Histórico: letra provincial 1960–1989. Anteriormente (1959–1960), durante poco tiempo Vaasan lääni. |
-| Y | prefix | letters | Vaasan lääni | Finnland | no | Histórico: letra provincial aprox. 1955–1989. |
-| Z | prefix | letters | Uudenmaan lääni | Finnland | no | Histórico: letra provincial aprox. 1958–1989. |
+| A | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial 1915–1989. Primera letra identificativa de la ciudad de Helsinki. |
+| B | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial aprox. 1952–1989. |
+| C | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial a principios de los años 1960. Poco frecuente (series CA, CB, CE); CC/CD estaban reservadas a los diplomáticos. |
+| E | prefix | letters | Turun ja Porin lääni | Finlandia | no | Histórico: letra provincial aprox. 1954–1989. |
+| F | prefix | letters | Turun ja Porin lääni | Finlandia | no | Histórico: letra provincial 1960–1961. Poco frecuente. |
+| G | prefix | letters | Kymen lääni | Finlandia | no | Histórico: letra provincial 1961–1989. |
+| H | prefix | letters | Hämeen lääni | Finlandia | no | Histórico: letra provincial 1922–1989. |
+| I | prefix | letters | Hämeen lääni | Finlandia | no | Histórico: letra provincial aprox. 1955–1989. |
+| K | prefix | letters | Kuopion lääni | Finlandia | no | Histórico: letra provincial 1922–1989. |
+| L | prefix | letters | Lapin lääni | Finlandia | no | Histórico: letra provincial 1938–1989. |
+| M | prefix | letters | Mikkelin lääni | Finlandia | no | Histórico: letra provincial 1922–1989. Se utiliza desde 1988 para vehículos de museo (sin vinculación regional). |
+| N | prefix | letters | Hämeen lääni | Finlandia | no | Histórico: letra provincial solo durante unas pocas semanas hacia 1960/61. Después se utilizó para placas cortas sin vinculación regional. |
+| O | prefix | letters | Oulun lääni | Finlandia | no | Histórico: letra provincial 1922–1989. |
+| R | prefix | letters | Kymen lääni | Finlandia | no | Histórico: letra provincial 1949–1989. |
+| S | prefix | letters | Pohjois-Karjalan lääni | Finlandia | no | Histórico: letra provincial 1960–1989. Anteriormente (1952–1960), segunda letra asignada a Kuopion lääni. |
+| T | prefix | letters | Turun ja Porin lääni | Finlandia | no | Histórico: letra provincial 1922–1989. |
+| U | prefix | letters | Uudenmaan lääni | Finlandia | no | Histórico: letra provincial 1922–1989. |
+| V | prefix | letters | Vaasan lääni | Finlandia | no | Histórico: letra provincial aprox. 1945–1989. Anteriormente (de los años 1930 a los años 1940), Viipurin lääni. |
+| VA | prefix | letters | Vaasan lääni | Finlandia | no | Histórico: letra provincial de 1922 hasta aprox. 1945. |
+| VI | prefix | letters | Viipurin lääni | Finlandia | no | Histórico: letra provincial 1922–1929. También escrito «Vi»; la mayor parte del territorio se cedió en 1944. |
+| X | prefix | letters | Keski-Suomen lääni | Finlandia | no | Histórico: letra provincial 1960–1989. Anteriormente (1959–1960), durante poco tiempo Vaasan lääni. |
+| Y | prefix | letters | Vaasan lääni | Finlandia | no | Histórico: letra provincial aprox. 1955–1989. |
+| Z | prefix | letters | Uudenmaan lääni | Finlandia | no | Histórico: letra provincial aprox. 1958–1989. |

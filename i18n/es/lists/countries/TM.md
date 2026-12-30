@@ -35,17 +35,17 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AG | suffix | letters | Ashgabat | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Ciudad. |
-| AH | suffix | letters | Ahal Region | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
-| AK | suffix | letters | Arkadag | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Ciudad con estatus especial desde 2023. El artículo de la Wikipedia en inglés sobre Arkadag indica la matriculación AK; el artículo de la Wikipedia en ruso sobre placas de matrícula, también. El artículo de la Wikipedia en alemán sobre placas de matrícula no recoge AK. |
-| BN | suffix | letters | Balkan Region | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. No es BL; BL fue el código soviético a partir de 1991. |
-| DZ | suffix | letters | Dashoguz Region | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
-| LB | suffix | letters | Lebap Region | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
-| MR | suffix | letters | Mary Region | Turkmenistan | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
-| АШ | suffix | letters | Ashgabat | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético; se aplicaba también a lo que más tarde sería Ahal. |
-| АШ | suffix | letters | Ahal Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético; mismo código que Asjabad. |
-| МХ | suffix | letters | Mary Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. De época soviética. |
-| НТ | suffix | letters | Balkan Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, hasta 1988. |
-| БЛ | suffix | letters | Balkan Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, a partir de 1991. Wikipedia en ruso y en alemán. La Wikipedia en inglés indica НТ y un código ТР para toda la RSS; ТР no se ha incluido como código regional. |
-| ТЗ | suffix | letters | Dashoguz Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. De época soviética. |
-| ЧР | suffix | letters | Lebap Region | Turkmenistan | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, Chardzhou. |
+| AG | suffix | letters | Ashgabat | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Ciudad. |
+| AH | suffix | letters | Ahal Region | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
+| AK | suffix | letters | Arkadag | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Ciudad con estatus especial desde 2023. El artículo de la Wikipedia en inglés sobre Arkadag indica la matriculación AK; el artículo de la Wikipedia en ruso sobre placas de matrícula, también. El artículo de la Wikipedia en alemán sobre placas de matrícula no recoge AK. |
+| BN | suffix | letters | Balkan Region | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. No es BL; BL fue el código soviético a partir de 1991. |
+| DZ | suffix | letters | Dashoguz Region | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
+| LB | suffix | letters | Lebap Region | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
+| MR | suffix | letters | Mary Region | Turkmenistán | sí | Desde 1994, al final de la combinación de los turismos. Las motocicletas llevan las letras regionales al principio. Welayat. |
+| АШ | suffix | letters | Ashgabat | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético; se aplicaba también a lo que más tarde sería Ahal. |
+| АШ | suffix | letters | Ahal Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético; mismo código que Asjabad. |
+| МХ | suffix | letters | Mary Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. De época soviética. |
+| НТ | suffix | letters | Balkan Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, hasta 1988. |
+| БЛ | suffix | letters | Balkan Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, a partir de 1991. Wikipedia en ruso y en alemán. La Wikipedia en inglés indica НТ y un código ТР para toda la RSS; ТР no se ha incluido como código regional. |
+| ТЗ | suffix | letters | Dashoguz Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. De época soviética. |
+| ЧР | suffix | letters | Lebap Region | Turkmenistán | no | Histórico hasta 1994, código cirílico al final de la placa. Soviético, Chardzhou. |

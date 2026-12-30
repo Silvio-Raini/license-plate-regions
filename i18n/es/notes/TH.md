@@ -7,7 +7,7 @@ La matriculación corre a cargo del Department of Land Transport. Turismos: letr
 - 77 nombres de provincias (76 provincias y Bangkok) más Betong (distrito situado en Yala), `position: suffix` (debajo del número; los cuatro valores permitidos no contemplan «debajo»).
 - 77 códigos numéricos para autobuses/camiones, `position: embedded`. Betong no tiene código numérico.
 - 3 abreviaturas históricas documentadas.
-- `parent_region` es «Thailand» (no hay ningún nivel administrativo por encima de la provincia); en el caso de Betong, es la provincia de Yala.
+- `parent_region` es «Tailandia» (no hay ningún nivel administrativo por encima de la provincia); en el caso de Betong, es la provincia de Yala.
 
 ## Casos especiales
 - Las letras de serie indican la clase de vehículo, no la región, y no están registradas.

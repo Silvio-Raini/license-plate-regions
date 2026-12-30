@@ -10,9 +10,9 @@
 
 # Argentina (AR)
 
-**Current:** ABC 123 nationwide since 1995, Mercosur AB 123 CD since April 2016. No regional codes on new registrations. Mendoza switched over as early as 1.12.1994, the rest of the country on 1.1.1995.
+**Current:** ABC 123 nationwide since 1995, Mercosur AB 123 CD since April 2016. No regional codes on new registrations. Mendoza switched over as early as 1 December 1994, the rest of the country on 1 January 1995.
 
-**Historical codes recorded:** 24 provincial or district letters of the RNPA system. Capital Federal started on 1.6.1964, and the provinces followed by 1969. In 1991–2010 the same letters appeared on the left of motorcycle plates above the acronym RNPA. The letters I and O were not assigned.
+**Historical codes recorded:** 24 provincial or district letters of the RNPA system. Capital Federal started on 1 June 1964, and the provinces followed by 1969. In 1991–2010 the same letters appeared on the left of motorcycle plates above the acronym RNPA. The letters I and O were not assigned.
 
 **V:** Tierra del Fuego, Antártida e Islas del Atlántico Sur. A Territorio Nacional until 1990, then a province. The letter remained V.
 
@@ -47,27 +47,27 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Salta | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| B | prefix | letters | Buenos Aires | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. From one million onwards, the millions digit was placed below the letter (B1, B2). |
-| C | prefix | letters | Ciudad Autónoma de Buenos Aires | Argentinien | no | Historical 1964–1994 (passenger cars), at the time Capital Federal. On motorcycle plates in 1991–2010, on the left above RNPA. From one million onwards, the millions digit was placed below the letter (C1). |
-| D | prefix | letters | San Luis | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| E | prefix | letters | Entre Ríos | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| F | prefix | letters | La Rioja | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| G | prefix | letters | Santiago del Estero | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| H | prefix | letters | Chaco | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| J | prefix | letters | San Juan | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| K | prefix | letters | Catamarca | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| L | prefix | letters | La Pampa | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| M | prefix | letters | Mendoza | Argentinien | no | Historical from 1964 to 30.11.1994 (passenger cars); Mendoza switched to the system without provincial letters as early as 1.12.1994. On motorcycle plates in 1991–2010, on the left above RNPA. |
-| N | prefix | letters | Misiones | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| P | prefix | letters | Formosa | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| Q | prefix | letters | Neuquén | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| R | prefix | letters | Río Negro | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| S | prefix | letters | Santa Fe | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| T | prefix | letters | Tucumán | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| U | prefix | letters | Chubut | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| V | prefix | letters | Tierra del Fuego, Antártida e Islas del Atlántico Sur | Argentinien | no | Historical 1964–1994 (passenger cars). A Territorio Nacional of the same name until it became a province in 1990. On motorcycle plates in 1991–2010, on the left above RNPA. |
-| W | prefix | letters | Corrientes | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| X | prefix | letters | Córdoba | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| Y | prefix | letters | Jujuy | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
-| Z | prefix | letters | Santa Cruz | Argentinien | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| A | prefix | letters | Salta | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| B | prefix | letters | Buenos Aires | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. From one million onwards, the millions digit was placed below the letter (B1, B2). |
+| C | prefix | letters | Ciudad Autónoma de Buenos Aires | Argentina | no | Historical 1964–1994 (passenger cars), at the time Capital Federal. On motorcycle plates in 1991–2010, on the left above RNPA. From one million onwards, the millions digit was placed below the letter (C1). |
+| D | prefix | letters | San Luis | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| E | prefix | letters | Entre Ríos | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| F | prefix | letters | La Rioja | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| G | prefix | letters | Santiago del Estero | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| H | prefix | letters | Chaco | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| J | prefix | letters | San Juan | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| K | prefix | letters | Catamarca | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| L | prefix | letters | La Pampa | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| M | prefix | letters | Mendoza | Argentina | no | Historical from 1964 to 30 November 1994 (passenger cars); Mendoza switched to the system without provincial letters as early as 1 December 1994. On motorcycle plates in 1991–2010, on the left above RNPA. |
+| N | prefix | letters | Misiones | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| P | prefix | letters | Formosa | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| Q | prefix | letters | Neuquén | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| R | prefix | letters | Río Negro | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| S | prefix | letters | Santa Fe | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| T | prefix | letters | Tucumán | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| U | prefix | letters | Chubut | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| V | prefix | letters | Tierra del Fuego, Antártida e Islas del Atlántico Sur | Argentina | no | Historical 1964–1994 (passenger cars). A Territorio Nacional of the same name until it became a province in 1990. On motorcycle plates in 1991–2010, on the left above RNPA. |
+| W | prefix | letters | Corrientes | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| X | prefix | letters | Córdoba | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| Y | prefix | letters | Jujuy | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |
+| Z | prefix | letters | Santa Cruz | Argentina | no | Historical 1964–1994 (passenger cars). On motorcycle plates in 1991–2010, on the left above RNPA. |

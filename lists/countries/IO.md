@@ -47,7 +47,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| BIOT | prefix | letters | British Indian Ocean Territory | Vereinigtes Königreich | no | On police and customs plates, photographed as BIOT 2, BIOT 3, BIOT 5 and BIOT 8. The police photo is dated 21 October 2008. A triangular plate shows B.I.O.T. below DIEGO GARCIA. Ongoing new issue not officially documented. No British regional system. The Chagos treaty with Mauritius of 22 May 2025 is not in force. ISO remains IO. |
+| BIOT | prefix | letters | British Indian Ocean Territory | United Kingdom | no | On police and customs plates, photographed as BIOT 2, BIOT 3, BIOT 5 and BIOT 8. The police photo is dated 21 October 2008. A triangular plate shows B.I.O.T. below DIEGO GARCIA. Ongoing new issue not officially documented. No British regional system. The Chagos treaty with Mauritius of 22 May 2025 is not in force. ISO remains IO. |
 | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | On contractor plates, format DG- followed by digits. Documented by DG-93307 and DG-94516; the second photo is labelled 2006 in the gallery. Ongoing issue not documented. |
 | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name above the number, on two lines DIEGO and GARCIA above 10. Francoplaque lists the plate under “before 1984”. At the top of the plate, recorded here as a prefix. |
 | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name below the number. 1970s bicycle plate with 7670. Plate NGC-1 with DIEGO GARCIA '05 below. Ongoing issue not documented. |

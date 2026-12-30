@@ -115,4 +115,4 @@ Historique :
 | LB | prefix | letters | Benghazi | Cyrenaica | non | Historique, des années 1950 environ à la fin des années 1960 : abréviation en caractères latins de Libya-Benghazi. Attesté par des photos de collectionneurs de la série allant du milieu des années 1950 à la fin des années 1960. |
 | T | prefix | letters | Tripoli | Tripolitania | non | Historique, administration italienne : worldlicenseplates indique T pour Tripoli sur les plaques de la série 1937–1943. Wikipédia en anglais mentionne en outre T pour les plaques des troupes coloniales. |
 | TRIPOLI | prefix | letters | Tripoli | Tripolitania | non | Historique, jusqu'en 1935 : code colonial sur les plaques italiennes des colonies, selon Wikipédia en anglais. |
-| CNA | prefix | letters | Cyrenaica | Libyen | non | Historique, jusqu'en 1935 : code colonial de la Cyrénaïque sur les plaques italiennes, selon Wikipédia en anglais. |
+| CNA | prefix | letters | Cyrenaica | Libye | non | Historique, jusqu'en 1935 : code colonial de la Cyrénaïque sur les plaques italiennes, selon Wikipédia en anglais. |

@@ -33,7 +33,7 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
+| TC | prefix | letters | Turks and Caicos Islands | Royaume-Uni | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
 | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : cactus. |
 | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : plage ; la plaque d'exemple 19532 indique le nom de l'île. |
 | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : champs verts. |

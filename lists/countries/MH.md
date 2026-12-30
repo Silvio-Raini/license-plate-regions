@@ -29,4 +29,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | yes | Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numeric. For other atolls, the source does not say whether every current plate bears this inscription. |
+| MAJURO ATOLL | suffix | letters | Majuro | Marshall Islands | yes | Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numeric. For other atolls, the source does not say whether every current plate bears this inscription. |

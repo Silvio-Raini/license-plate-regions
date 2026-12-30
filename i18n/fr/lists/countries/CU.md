@@ -38,22 +38,22 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ciego de Ávila | Kuba | non | Historique 1978–2013, première lettre. |
-| B | prefix | letters | La Habana | Kuba | non | Historique, première lettre de l'ancienne province de La Habana jusqu'en 2011 ; ensuite Mayabeque. Wikipédia en portugais attribue également B à Artemisa ; Wikipédia en anglais et Wikipédia en allemand laissent la question d'Artemisa ouverte. 1974–1978 : véhicules privés BA–BZ, lettre au milieu. |
-| C | prefix | letters | Camagüey | Kuba | non | Historique 1978–2013, première lettre. |
-| F | prefix | letters | Cienfuegos | Kuba | non | Historique 1978–2013, première lettre. |
-| G | prefix | letters | Granma | Kuba | non | Historique 1978–2013, première lettre. |
-| H | prefix | letters | Ciudad de La Habana | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules d'État HA–HZ. À partir de 1978, H désigne Ciudad de La Habana ; l'ancienne province de La Habana utilisait B. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| I | prefix | letters | Isla de la Juventud | Kuba | non | Historique 1978–2013, première lettre. Commune spéciale. |
-| M | prefix | letters | Matanzas | Kuba | non | Historique 1978–2013, première lettre. En 1974–1978, M désignait les véhicules d'État de Matanzas (MA–MZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
-| N | prefix | letters | Guantánamo | Kuba | non | Historique 1978–2013, première lettre. |
-| O | prefix | letters | Holguín | Kuba | non | Historique 1978–2013, première lettre. |
-| P | prefix | letters | Pinar del Río | Kuba | non | Historique 1978–2013, première lettre. En 1974–1978, P désignait les véhicules d'État de Pinar del Río (PA–PZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
-| S | prefix | letters | Sancti Spíritus | Kuba | non | Historique 1978–2013, première lettre. |
-| T | prefix | letters | Las Tunas | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés TA–TZ. Oriente englobait les futures provinces orientales. À partir de 1978, T désigne Las Tunas. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| U | prefix | letters | Santiago de Cuba | Kuba | non | Historique 1978–2013, première lettre. |
-| V | prefix | letters | Villa Clara | Kuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés VA–VZ. Las Villas correspond à la future province de Villa Clara et à des provinces voisines. À partir de 1978, V désigne Villa Clara. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
-| R | embedded | letters | Pinar del Río | Kuba | non | Historique 1974–1978 : véhicules privés RA–RZ. |
-| Z | embedded | letters | Matanzas | Kuba | non | Historique 1974–1978 : véhicules privés ZA–ZZ. |
-| L | embedded | letters | Las Villas | Kuba | non | Historique 1974–1978 : véhicules d'État LA–LZ. |
-| Y | embedded | letters | Camagüey | Kuba | non | Historique 1974–1978 : véhicules privés YA–YZ. |
+| A | prefix | letters | Ciego de Ávila | Cuba | non | Historique 1978–2013, première lettre. |
+| B | prefix | letters | La Habana | Cuba | non | Historique, première lettre de l'ancienne province de La Habana jusqu'en 2011 ; ensuite Mayabeque. Wikipédia en portugais attribue également B à Artemisa ; Wikipédia en anglais et Wikipédia en allemand laissent la question d'Artemisa ouverte. 1974–1978 : véhicules privés BA–BZ, lettre au milieu. |
+| C | prefix | letters | Camagüey | Cuba | non | Historique 1978–2013, première lettre. |
+| F | prefix | letters | Cienfuegos | Cuba | non | Historique 1978–2013, première lettre. |
+| G | prefix | letters | Granma | Cuba | non | Historique 1978–2013, première lettre. |
+| H | prefix | letters | Ciudad de La Habana | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules d'État HA–HZ. À partir de 1978, H désigne Ciudad de La Habana ; l'ancienne province de La Habana utilisait B. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| I | prefix | letters | Isla de la Juventud | Cuba | non | Historique 1978–2013, première lettre. Commune spéciale. |
+| M | prefix | letters | Matanzas | Cuba | non | Historique 1978–2013, première lettre. En 1974–1978, M désignait les véhicules d'État de Matanzas (MA–MZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
+| N | prefix | letters | Guantánamo | Cuba | non | Historique 1978–2013, première lettre. |
+| O | prefix | letters | Holguín | Cuba | non | Historique 1978–2013, première lettre. |
+| P | prefix | letters | Pinar del Río | Cuba | non | Historique 1978–2013, première lettre. En 1974–1978, P désignait les véhicules d'État de Pinar del Río (PA–PZ) ; dans le format 12 AB 34, la lettre se trouvait au milieu. |
+| S | prefix | letters | Sancti Spíritus | Cuba | non | Historique 1978–2013, première lettre. |
+| T | prefix | letters | Las Tunas | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés TA–TZ. Oriente englobait les futures provinces orientales. À partir de 1978, T désigne Las Tunas. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| U | prefix | letters | Santiago de Cuba | Cuba | non | Historique 1978–2013, première lettre. |
+| V | prefix | letters | Villa Clara | Cuba | non | Historique 1978–2013, première lettre. Historique 1974–1978 : véhicules privés VA–VZ. Las Villas correspond à la future province de Villa Clara et à des provinces voisines. À partir de 1978, V désigne Villa Clara. Dans le format 1974–1978, la lettre de province se trouvait au milieu. |
+| R | embedded | letters | Pinar del Río | Cuba | non | Historique 1974–1978 : véhicules privés RA–RZ. |
+| Z | embedded | letters | Matanzas | Cuba | non | Historique 1974–1978 : véhicules privés ZA–ZZ. |
+| L | embedded | letters | Las Villas | Cuba | non | Historique 1974–1978 : véhicules d'État LA–LZ. |
+| Y | embedded | letters | Camagüey | Cuba | non | Historique 1974–1978 : véhicules privés YA–YZ. |

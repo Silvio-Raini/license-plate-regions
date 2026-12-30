@@ -1,4 +1,4 @@
-# Sources PL (retrieved 30.12.2026)
+# Sources PL (retrieved 30 December 2026)
 
 - Regulation Dz.U. 2024 poz. 1709, Annex 13 (official): https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Amendment 2025 poz. 939: https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf

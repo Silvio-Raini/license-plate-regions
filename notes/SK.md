@@ -1,6 +1,6 @@
 # Slovakia (SK)
 
-**Current:** District-independent series (AA-001AA) since 1.1.2023. New plates no longer have any regional link.
+**Current:** District-independent series (AA-001AA) since 1 January 2023. New plates no longer have any regional link.
 
 **All records are therefore `is_active: false`:** The district codes under Regulation 9/2009 remain valid on existing vehicles. According to §41e, remaining stocks of old plates may still be issued; it is impossible to document which districts this actually applies to.
 

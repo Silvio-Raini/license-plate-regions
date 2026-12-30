@@ -1,4 +1,4 @@
-# Sources RS (Serbie), consultées le 30.12.2026
+# Sources RS (Serbie), consultées le 30 décembre 2026
 
 ## Sources officielles
 - https://reg.pravno-informacioni-sistem.rs/api/Attachment/prilozi/438541/prilog1.html

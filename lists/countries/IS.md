@@ -35,30 +35,30 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Akureyrarkaupstaður og Eyjafjarðarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| B | prefix | letters | Barðastrandarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| D | prefix | letters | Dalasýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| E | prefix | letters | Akraneskaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| F | prefix | letters | Siglufjarðarkaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| G | prefix | letters | Hafnarfjarðarkaupstaður og Gullbringu- og Kjósarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| H | prefix | letters | Húnavatnssýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Í | prefix | letters | Ísafjarðarkaupstaður og Ísafjarðarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| J | prefix | letters | Keflavíkurflugvöllur | Island | no | Historical 1938–1988, now found only on older and classic vehicles. For Icelandic employees at the airport. |
-| JO | prefix | letters | Keflavíkurflugvöllur | Island | no | Historical 1938–1988, now found only on older and classic vehicles. For foreign employees at the airport. |
-| K | prefix | letters | Sauðárkrókskaupstaður og Skagafjarðarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| L | prefix | letters | Rangárvallasýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| M | prefix | letters | Mýra- og Borgarfjarðarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| N | prefix | letters | Neskaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Ó | prefix | letters | Ólafsfjarðarkaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| P | prefix | letters | Snæfells- og Hnappadalssýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| R | prefix | letters | Reykjavík | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| S | prefix | letters | Seyðisfjarðarkaupstaður og Norður-Múlasýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| T | prefix | letters | Strandasýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| U | prefix | letters | Suður-Múlasýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| V | prefix | letters | Vestmannaeyjakaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| X | prefix | letters | Árnessýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Y | prefix | letters | Kópavogur | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Z | prefix | letters | Skaftafellssýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Þ | prefix | letters | Þingeyjarsýsla | Island | no | Historical 1938–1988, now found only on older and classic vehicles. |
-| Ö | prefix | letters | Keflavíkurkaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. Also shown as Ø on plates. |
-| Ø | prefix | letters | Keflavíkurkaupstaður | Island | no | Historical 1938–1988, now found only on older and classic vehicles. Spelling variant of Ö (Keflavík). |
+| A | prefix | letters | Akureyrarkaupstaður og Eyjafjarðarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| B | prefix | letters | Barðastrandarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| D | prefix | letters | Dalasýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| E | prefix | letters | Akraneskaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| F | prefix | letters | Siglufjarðarkaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| G | prefix | letters | Hafnarfjarðarkaupstaður og Gullbringu- og Kjósarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| H | prefix | letters | Húnavatnssýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Í | prefix | letters | Ísafjarðarkaupstaður og Ísafjarðarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| J | prefix | letters | Keflavíkurflugvöllur | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. For Icelandic employees at the airport. |
+| JO | prefix | letters | Keflavíkurflugvöllur | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. For foreign employees at the airport. |
+| K | prefix | letters | Sauðárkrókskaupstaður og Skagafjarðarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| L | prefix | letters | Rangárvallasýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| M | prefix | letters | Mýra- og Borgarfjarðarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| N | prefix | letters | Neskaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Ó | prefix | letters | Ólafsfjarðarkaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| P | prefix | letters | Snæfells- og Hnappadalssýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| R | prefix | letters | Reykjavík | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| S | prefix | letters | Seyðisfjarðarkaupstaður og Norður-Múlasýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| T | prefix | letters | Strandasýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| U | prefix | letters | Suður-Múlasýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| V | prefix | letters | Vestmannaeyjakaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| X | prefix | letters | Árnessýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Y | prefix | letters | Kópavogur | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Z | prefix | letters | Skaftafellssýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Þ | prefix | letters | Þingeyjarsýsla | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. |
+| Ö | prefix | letters | Keflavíkurkaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. Also shown as Ø on plates. |
+| Ø | prefix | letters | Keflavíkurkaupstaður | Iceland | no | Historical 1938–1988, now found only on older and classic vehicles. Spelling variant of Ö (Keflavík). |

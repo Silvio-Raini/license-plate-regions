@@ -1,6 +1,6 @@
 # Île Norfolk (NF)
 
-**Actuel :** Numéro d'ordre purement numérique, noir sur fond jaune. En haut figure `N·I` ou `N.I`. Les photos de `2·661`, `3•203` et `1•935` montrent l'inscription. matriculasdelmundo (23.12.2026) et plates.gaja.hu confirment `N.I` / `N·I` sur la série en cours depuis 1960.
+**Actuel :** Numéro d'ordre purement numérique, noir sur fond jaune. En haut figure `N·I` ou `N.I`. Les photos de `2·661`, `3•203` et `1•935` montrent l'inscription. matriculasdelmundo (23 décembre 2026) et plates.gaja.hu confirment `N.I` / `N·I` sur la série en cours depuis 1960.
 
 **Jeu de données :** 2 entrées. `NI` est actif, `N/I` historique.
 

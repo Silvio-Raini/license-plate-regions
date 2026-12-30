@@ -45,4 +45,4 @@ A0, A1, B0, B1, B2, C0, C1, C2 and the class letters in the bottom line designat
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Malé | Malediven | yes | First letter, top left. Olav's Plates (photos from December 2004) and ROADPOL 2023 read A as Malé. English and German Wikipedia as well as Matriculas describe the same letter as a series character and mention no regional code. Two Commons photos from the Malé area show AB1A. The last letter of the top line and the letter of the bottom line are the series and the vehicle class respectively, not the island. |
+| A | prefix | letters | Malé | Maldives | yes | First letter, top left. Olav's Plates (photos from December 2004) and ROADPOL 2023 read A as Malé. English and German Wikipedia as well as Matriculas describe the same letter as a series character and mention no regional code. Two Commons photos from the Malé area show AB1A. The last letter of the top line and the letter of the bottom line are the series and the vehicle class respectively, not the island. |

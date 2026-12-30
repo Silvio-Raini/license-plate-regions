@@ -4,7 +4,7 @@
 Península: letra del estado + letras de serie + número. Sarawak: `Q` + letra de la división. Sabah: `S` + letra de la división. Desde mayo de 2014 rige la «borderless registration»: los vehículos pueden matricularse con el código de cualquier estado, independientemente del lugar de residencia.
 
 ## Conjunto de datos
-- Códigos actuales de la península, Sarawak, Sabah y Labuan (en curso de asignación a 25.12.2026, según jpj.my); series agotadas marcadas como `is_active: false`.
+- Códigos actuales de la península, Sarawak, Sabah y Labuan (en curso de asignación a 25 de diciembre de 2026, según jpj.my); series agotadas marcadas como `is_active: false`.
 - Prefijos de taxi `H…`.
 - Histórico: códigos anteriores a 1948, Sarawak hasta 1991, Sabah antes de aproximadamente 1980.
 - Hay caracteres idénticos que aparecen varias veces (por ejemplo, `SL`, `P`, `K`, `B`, `S`, `W`), cada vez con otra región u otra época.

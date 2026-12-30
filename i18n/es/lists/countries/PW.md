@@ -34,19 +34,19 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AS | prefix | letters | Aimeliik | Palau | sí | Placas privadas: el número empieza por AS, que corresponde a Aimeliik State. Wikipedia en alemán. |
-| ASGV | embedded | letters | Aimeliik | Palau | sí | Placas gubernamentales de Aimeliik: ASGV significa Aimeliik State Government. Wikipedia en inglés y en alemán. |
-| K79 | prefix | alphanumeric | Ngiwal | Palau | sí | Todos los números empiezan por K79. Ejemplo de Wikipedia en inglés: K79-123. |
-| 2K | prefix | alphanumeric | Koror | Palau | sí | Wikipedia en alemán: la serie más reciente de Koror empieza por 2K. |
-| K | embedded | letters | Koror | Palau | sí | Compendio en español: un dígito, la letra K y cuatro dígitos. Contradice el dato de 2K; ambas formas están registradas. |
-| A | prefix | letters | Angaur | Palau | sí | Wikipedia en alemán: el número empieza por A, que corresponde a Angaur. |
-| NIS | prefix | letters | Ngeremlengui | Palau | sí | Solo el compendio en español: NIS y tres dígitos. Allí se escribe Ngaremlengui. |
-| KAYANGEL STATE | prefix | letters | Kayangel | Palau | sí | Compendio en español: encabezado KAYANGEL STATE desde 2005. |
-| STATE OF KOROR | prefix | letters | Koror | Palau | sí | Recopilación en español: encabezado STATE OF KOROR. |
-| STATE OF MELEKEOK | prefix | letters | Melekeok | Palau | sí | Recopilación en español: encabezado STATE OF MELEKEOK. |
-| State of Ngaraard | prefix | letters | Ngaraard | Palau | sí | Compendio en español: línea superior State of Ngaraard. |
-| Angaur State | prefix | letters | Angaur | Palau | sí | Wikipedia en alemán: franja superior Angaur State. |
-| State of Peleliu | prefix | letters | Peleliu | Palau | sí | Wikipedia en alemán: encabezado State of Peleliu. |
-| Ngeremlengui State | prefix | letters | Ngeremlengui | Palau | sí | Wikipedia en inglés: encabezado Ngeremlengui State. |
-| AIRAI | prefix | letters | Airai | Palau | no | Compendio en español: hasta 1986, AIRAI figuraba arriba. Allí no se cita el encabezado de la placa actual de Airai. |
-| Republic of Palau | prefix | letters | Republic of Palau | Palau | no | Wikipedia en inglés: placas nacionales de los años 1990 con Charm of Micronesia. Después, los estados volvieron a expedir las placas. |
+| AS | prefix | letters | Aimeliik | Palaos | sí | Placas privadas: el número empieza por AS, que corresponde a Aimeliik State. Wikipedia en alemán. |
+| ASGV | embedded | letters | Aimeliik | Palaos | sí | Placas gubernamentales de Aimeliik: ASGV significa Aimeliik State Government. Wikipedia en inglés y en alemán. |
+| K79 | prefix | alphanumeric | Ngiwal | Palaos | sí | Todos los números empiezan por K79. Ejemplo de Wikipedia en inglés: K79-123. |
+| 2K | prefix | alphanumeric | Koror | Palaos | sí | Wikipedia en alemán: la serie más reciente de Koror empieza por 2K. |
+| K | embedded | letters | Koror | Palaos | sí | Compendio en español: un dígito, la letra K y cuatro dígitos. Contradice el dato de 2K; ambas formas están registradas. |
+| A | prefix | letters | Angaur | Palaos | sí | Wikipedia en alemán: el número empieza por A, que corresponde a Angaur. |
+| NIS | prefix | letters | Ngeremlengui | Palaos | sí | Solo el compendio en español: NIS y tres dígitos. Allí se escribe Ngaremlengui. |
+| KAYANGEL STATE | prefix | letters | Kayangel | Palaos | sí | Compendio en español: encabezado KAYANGEL STATE desde 2005. |
+| STATE OF KOROR | prefix | letters | Koror | Palaos | sí | Recopilación en español: encabezado STATE OF KOROR. |
+| STATE OF MELEKEOK | prefix | letters | Melekeok | Palaos | sí | Recopilación en español: encabezado STATE OF MELEKEOK. |
+| State of Ngaraard | prefix | letters | Ngaraard | Palaos | sí | Compendio en español: línea superior State of Ngaraard. |
+| Angaur State | prefix | letters | Angaur | Palaos | sí | Wikipedia en alemán: franja superior Angaur State. |
+| State of Peleliu | prefix | letters | Peleliu | Palaos | sí | Wikipedia en alemán: encabezado State of Peleliu. |
+| Ngeremlengui State | prefix | letters | Ngeremlengui | Palaos | sí | Wikipedia en inglés: encabezado Ngeremlengui State. |
+| AIRAI | prefix | letters | Airai | Palaos | no | Compendio en español: hasta 1986, AIRAI figuraba arriba. Allí no se cita el encabezado de la placa actual de Airai. |
+| Republic of Palau | prefix | letters | Republic of Palau | Palaos | no | Wikipedia en inglés: placas nacionales de los años 1990 con Charm of Micronesia. Después, los estados volvieron a expedir las placas. |

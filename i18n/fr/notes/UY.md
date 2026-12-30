@@ -1,8 +1,8 @@
 # Uruguay (UY)
 
-**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4.1.2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
+**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4 janvier 2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
 
-**Codes historiques enregistrés :** À Maldonado, de 1992 au 3.1.2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
+**Codes historiques enregistrés :** À Maldonado, de 1992 au 3 janvier 2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
 
 **Lettres de Maldonado :** Les attributions retenues sont BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. C'est ainsi que les répertorient Wikipédia en anglais, Wikipédia en portugais et matriculasdelmundo. Une photo sur Wikimedia Commons montre BGA sur une plaque décrite comme celle de Piriápolis. En revanche, trois articles de presse locaux parus au tournant de l'année 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indiquent B5-BFA, B6-BGA, B7-BHA et B8-BIA. La page de Maldonado Noticias sur laquelle s'appuie Wikipédia était inaccessible lors de la consultation ; l'extrait affiché par le moteur de recherche indique B5-BEA à B8-BHA.
 

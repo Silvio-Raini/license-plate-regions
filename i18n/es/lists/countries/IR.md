@@ -1,7 +1,7 @@
 # Irán (IR)
 
 - Continente: Asia
-- Registros: 1316 (889 activos, 427 inactivos)
+- Registros: 1.316 (889 activos, 427 inactivos)
 - Datos: [`IR.json`](../../data/countries/IR.json)
 - Notas: [`IR.md`](../../notes/IR.md)
 - Fuentes: [`IR.md`](../../sources/IR.md)
@@ -46,87 +46,87 @@
 | ۱۳ | suffix | numbers | Isfahan | Isfahan Province | no | Dígitos occidentales: 13. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۱۴ | suffix | numbers | Ahvaz | Khuzestan | no | Dígitos occidentales: 14. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۱۵ | suffix | numbers | Tabriz | East Azerbaijan | no | Dígitos occidentales: 15. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۱۶ | suffix | numbers | Qom | Iran | no | Dígitos occidentales: 16. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Único código de provincia de Qom; numeración concluida según Wikipedia en persa. |
+| ۱۶ | suffix | numbers | Qom | Irán | no | Dígitos occidentales: 16. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Único código de provincia de Qom; numeración concluida según Wikipedia en persa. |
 | ۱۷ | suffix | numbers | Urmia | West Azerbaijan | no | Dígitos occidentales: 17. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۱۸ | suffix | numbers | Hamadan | Hamadan Province | sí | Dígitos occidentales: 18. En el recuadro de la derecha, con ایران encima. |
 | ۱۹ | suffix | numbers | Kermanshah | Kermanshah Province | no | Dígitos occidentales: 19. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۲۰ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 20. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۲۱ | suffix | numbers | Tehran Province and Alborz | Iran | no | Dígitos occidentales: 21. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
+| ۲۱ | suffix | numbers | Tehran Province and Alborz | Irán | no | Dígitos occidentales: 21. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
 | ۲۲ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 22. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۲۳ | suffix | numbers | Isfahan | Iran | sí | Dígitos occidentales: 23. En el recuadro de la derecha, con ایران encima. |
-| ۲۴ | suffix | numbers | Khuzestan | Iran | no | Dígitos occidentales: 24. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۲۵ | suffix | numbers | East Azerbaijan | Iran | sí | Dígitos occidentales: 25. En el recuadro de la derecha, con ایران encima. |
-| ۲۶ | suffix | numbers | North Khorasan | Iran | sí | Dígitos occidentales: 26. En el recuadro de la derecha, con ایران encima. |
-| ۲۷ | suffix | numbers | West Azerbaijan | Iran | sí | Dígitos occidentales: 27. En el recuadro de la derecha, con ایران encima. |
-| ۲۸ | suffix | numbers | Hamadan | Iran | sí | Dígitos occidentales: 28. En el recuadro de la derecha, con ایران encima. |
-| ۲۹ | suffix | numbers | Kermanshah | Iran | sí | Dígitos occidentales: 29. En el recuadro de la derecha, con ایران encima. |
-| ۳۰ | suffix | numbers | Tehran Province and Alborz | Iran | sí | Dígitos occidentales: 30. En el recuadro de la derecha, con ایران encima. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
+| ۲۳ | suffix | numbers | Isfahan | Irán | sí | Dígitos occidentales: 23. En el recuadro de la derecha, con ایران encima. |
+| ۲۴ | suffix | numbers | Khuzestan | Irán | no | Dígitos occidentales: 24. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
+| ۲۵ | suffix | numbers | East Azerbaijan | Irán | sí | Dígitos occidentales: 25. En el recuadro de la derecha, con ایران encima. |
+| ۲۶ | suffix | numbers | North Khorasan | Irán | sí | Dígitos occidentales: 26. En el recuadro de la derecha, con ایران encima. |
+| ۲۷ | suffix | numbers | West Azerbaijan | Irán | sí | Dígitos occidentales: 27. En el recuadro de la derecha, con ایران encima. |
+| ۲۸ | suffix | numbers | Hamadan | Irán | sí | Dígitos occidentales: 28. En el recuadro de la derecha, con ایران encima. |
+| ۲۹ | suffix | numbers | Kermanshah | Irán | sí | Dígitos occidentales: 29. En el recuadro de la derecha, con ایران encima. |
+| ۳۰ | suffix | numbers | Tehran Province and Alborz | Irán | sí | Dígitos occidentales: 30. En el recuadro de la derecha, con ایران encima. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
 | ۳۱ | suffix | numbers | Khorramabad | Lorestan | sí | Dígitos occidentales: 31. En el recuadro de la derecha, con ایران encima. |
-| ۳۲ | suffix | numbers | Khorasan provinces | Iran | no | Dígitos occidentales: 32. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Tras la división de Jorasán en 2004, siguió utilizándose en varias provincias de Jorasán. Wikipedia en inglés recoge las letras de condado bajo Jorasán Razaví; Jorasán Septentrional y Jorasán Meridional conservaron algunas letras bajo 32. |
+| ۳۲ | suffix | numbers | Khorasan provinces | Irán | no | Dígitos occidentales: 32. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Tras la división de Jorasán en 2004, siguió utilizándose en varias provincias de Jorasán. Wikipedia en inglés recoge las letras de condado bajo Jorasán Razaví; Jorasán Septentrional y Jorasán Meridional conservaron algunas letras bajo 32. |
 | ۳۳ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 33. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۳۴ | suffix | numbers | Khuzestan | Iran | sí | Dígitos occidentales: 34. En el recuadro de la derecha, con ایران encima. |
-| ۳۵ | suffix | numbers | East Azerbaijan | Iran | sí | Dígitos occidentales: 35. En el recuadro de la derecha, con ایران encima. |
-| ۳۶ | suffix | numbers | Razavi Khorasan | Iran | no | Dígitos occidentales: 36. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۳۷ | suffix | numbers | West Azerbaijan | Iran | sí | Dígitos occidentales: 37. En el recuadro de la derecha, con ایران encima. |
-| ۳۸ | suffix | numbers | Tehran Province and Alborz | Iran | no | Dígitos occidentales: 38. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
-| ۳۹ | suffix | numbers | Kermanshah | Iran | sí | Dígitos occidentales: 39. En el recuadro de la derecha, con ایران encima. Wikipedia en persa asigna ۳۹ a la provincia de Kermanshah. Wikipedia en inglés recoge 39 como aún no asignado. La tabla de condados de Kermanshah de Wikipedia en persa no menciona ۳۹. |
+| ۳۴ | suffix | numbers | Khuzestan | Irán | sí | Dígitos occidentales: 34. En el recuadro de la derecha, con ایران encima. |
+| ۳۵ | suffix | numbers | East Azerbaijan | Irán | sí | Dígitos occidentales: 35. En el recuadro de la derecha, con ایران encima. |
+| ۳۶ | suffix | numbers | Razavi Khorasan | Irán | no | Dígitos occidentales: 36. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
+| ۳۷ | suffix | numbers | West Azerbaijan | Irán | sí | Dígitos occidentales: 37. En el recuadro de la derecha, con ایران encima. |
+| ۳۸ | suffix | numbers | Tehran Province and Alborz | Irán | no | Dígitos occidentales: 38. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
+| ۳۹ | suffix | numbers | Kermanshah | Irán | sí | Dígitos occidentales: 39. En el recuadro de la derecha, con ایران encima. Wikipedia en persa asigna ۳۹ a la provincia de Kermanshah. Wikipedia en inglés recoge 39 como aún no asignado. La tabla de condados de Kermanshah de Wikipedia en persa no menciona ۳۹. |
 | ۴۰ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 40. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۴۱ | suffix | numbers | Lorestan | Iran | sí | Dígitos occidentales: 41. En el recuadro de la derecha, con ایران encima. |
-| ۴۲ | suffix | numbers | Khorasan provinces | Iran | sí | Dígitos occidentales: 42. En el recuadro de la derecha, con ایران encima. Tras la división de Jorasán en 2004, siguió utilizándose en varias provincias de Jorasán. Wikipedia en inglés recoge las letras de condado bajo Jorasán Razaví; Jorasán Septentrional y Jorasán Meridional conservaron algunas letras bajo 32. |
-| ۴۳ | suffix | numbers | Isfahan | Iran | sí | Dígitos occidentales: 43. En el recuadro de la derecha, con ایران encima. |
+| ۴۱ | suffix | numbers | Lorestan | Irán | sí | Dígitos occidentales: 41. En el recuadro de la derecha, con ایران encima. |
+| ۴۲ | suffix | numbers | Khorasan provinces | Irán | sí | Dígitos occidentales: 42. En el recuadro de la derecha, con ایران encima. Tras la división de Jorasán en 2004, siguió utilizándose en varias provincias de Jorasán. Wikipedia en inglés recoge las letras de condado bajo Jorasán Razaví; Jorasán Septentrional y Jorasán Meridional conservaron algunas letras bajo 32. |
+| ۴۳ | suffix | numbers | Isfahan | Irán | sí | Dígitos occidentales: 43. En el recuadro de la derecha, con ایران encima. |
 | ۴۴ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 44. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۴۵ | suffix | numbers | Kerman | Kerman Province | sí | Dígitos occidentales: 45. En el recuadro de la derecha, con ایران encima. |
 | ۴۶ | suffix | numbers | Rasht | Gilan | sí | Dígitos occidentales: 46. En el recuadro de la derecha, con ایران encima. |
 | ۴۷ | suffix | numbers | Arak | Markazi | sí | Dígitos occidentales: 47. En el recuadro de la derecha, con ایران encima. |
 | ۴۸ | suffix | numbers | Bushehr | Bushehr Province | sí | Dígitos occidentales: 48. En el recuadro de la derecha, con ایران encima. |
-| ۴۹ | suffix | numbers | Kohgiluyeh and Boyer-Ahmad | Iran | sí | Dígitos occidentales: 49. En el recuadro de la derecha, con ایران encima. |
+| ۴۹ | suffix | numbers | Kohgiluyeh and Boyer-Ahmad | Irán | sí | Dígitos occidentales: 49. En el recuadro de la derecha, con ایران encima. |
 | ۵۰ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 50. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۵۱ | suffix | numbers | Sanandaj | Kurdistan | sí | Dígitos occidentales: 51. En el recuadro de la derecha, con ایران encima. |
-| ۵۲ | suffix | numbers | South Khorasan | Iran | sí | Dígitos occidentales: 52. En el recuadro de la derecha, con ایران encima. |
-| ۵۳ | suffix | numbers | Isfahan | Iran | no | Dígitos occidentales: 53. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
+| ۵۲ | suffix | numbers | South Khorasan | Irán | sí | Dígitos occidentales: 52. En el recuadro de la derecha, con ایران encima. |
+| ۵۳ | suffix | numbers | Isfahan | Irán | no | Dígitos occidentales: 53. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۵۴ | suffix | numbers | Yazd | Yazd Province | sí | Dígitos occidentales: 54. En el recuadro de la derecha, con ایران encima. |
 | ۵۵ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 55. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۵۶ | suffix | numbers | Gilan | Iran | sí | Dígitos occidentales: 56. En el recuadro de la derecha, con ایران encima. |
-| ۵۷ | suffix | numbers | Markazi | Iran | sí | Dígitos occidentales: 57. En el recuadro de la derecha, con ایران encima. |
-| ۵۸ | suffix | numbers | Bushehr | Iran | sí | Dígitos occidentales: 58. En el recuadro de la derecha, con ایران encima. |
+| ۵۶ | suffix | numbers | Gilan | Irán | sí | Dígitos occidentales: 56. En el recuadro de la derecha, con ایران encima. |
+| ۵۷ | suffix | numbers | Markazi | Irán | sí | Dígitos occidentales: 57. En el recuadro de la derecha, con ایران encima. |
+| ۵۸ | suffix | numbers | Bushehr | Irán | sí | Dígitos occidentales: 58. En el recuadro de la derecha, con ایران encima. |
 | ۵۹ | suffix | numbers | Gorgan | Golestan | sí | Dígitos occidentales: 59. En el recuadro de la derecha, con ایران encima. |
 | ۶۰ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 60. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۶۱ | suffix | numbers | Kurdistan | Iran | sí | Dígitos occidentales: 61. En el recuadro de la derecha, con ایران encima. |
+| ۶۱ | suffix | numbers | Kurdistan | Irán | sí | Dígitos occidentales: 61. En el recuadro de la derecha, con ایران encima. |
 | ۶۲ | suffix | numbers | Sari | Mazandaran | sí | Dígitos occidentales: 62. En el recuadro de la derecha, con ایران encima. |
 | ۶۳ | suffix | numbers | Shiraz | Fars | no | Dígitos occidentales: 63. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۶۴ | suffix | numbers | Yazd | Iran | sí | Dígitos occidentales: 64. En el recuadro de la derecha, con ایران encima. |
-| ۶۵ | suffix | numbers | Kerman | Iran | sí | Dígitos occidentales: 65. En el recuadro de la derecha, con ایران encima. |
+| ۶۴ | suffix | numbers | Yazd | Irán | sí | Dígitos occidentales: 64. En el recuadro de la derecha, con ایران encima. |
+| ۶۵ | suffix | numbers | Kerman | Irán | sí | Dígitos occidentales: 65. En el recuadro de la derecha, con ایران encima. |
 | ۶۶ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 66. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۶۷ | suffix | numbers | Isfahan | Iran | sí | Dígitos occidentales: 67. En el recuadro de la derecha, con ایران encima. |
+| ۶۷ | suffix | numbers | Isfahan | Irán | sí | Dígitos occidentales: 67. En el recuadro de la derecha, con ایران encima. |
 | ۶۸ | suffix | numbers | Karaj | Alborz | no | Dígitos occidentales: 68. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. Ciudad de Karaj; Wikipedia en inglés: Karaj y condados asociados bajo Teherán/Alborz. |
-| ۶۹ | suffix | numbers | Golestan | Iran | sí | Dígitos occidentales: 69. En el recuadro de la derecha, con ایران encima. |
+| ۶۹ | suffix | numbers | Golestan | Irán | sí | Dígitos occidentales: 69. En el recuadro de la derecha, con ایران encima. |
 | ۷۰ | suffix | numbers | Tehran | Tehran Province | sí | Dígitos occidentales: 70. En el recuadro de la derecha, con ایران encima. Wikipedia en persa asigna ۷۰ a la ciudad de Teherán y menciona las letras ب ج د س. Wikipedia en inglés recoge 70 como aún no asignado. El índice de provincias de Wikipedia en persa no incluye ۷۰ bajo Teherán. |
 | ۷۱ | suffix | numbers | Shahrekord | Chaharmahal and Bakhtiari | sí | Dígitos occidentales: 71. En el recuadro de la derecha, con ایران encima. |
-| ۷۲ | suffix | numbers | Mazandaran | Iran | sí | Dígitos occidentales: 72. En el recuadro de la derecha, con ایران encima. |
-| ۷۳ | suffix | numbers | Fars | Iran | sí | Dígitos occidentales: 73. En el recuadro de la derecha, con ایران encima. |
-| ۷۴ | suffix | numbers | Razavi Khorasan | Iran | no | Dígitos occidentales: 74. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۷۵ | suffix | numbers | Kerman | Iran | sí | Dígitos occidentales: 75. En el recuadro de la derecha, con ایران encima. |
-| ۷۶ | suffix | numbers | Gilan | Iran | sí | Dígitos occidentales: 76. En el recuadro de la derecha, con ایران encima. |
+| ۷۲ | suffix | numbers | Mazandaran | Irán | sí | Dígitos occidentales: 72. En el recuadro de la derecha, con ایران encima. |
+| ۷۳ | suffix | numbers | Fars | Irán | sí | Dígitos occidentales: 73. En el recuadro de la derecha, con ایران encima. |
+| ۷۴ | suffix | numbers | Razavi Khorasan | Irán | no | Dígitos occidentales: 74. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
+| ۷۵ | suffix | numbers | Kerman | Irán | sí | Dígitos occidentales: 75. En el recuadro de la derecha, con ایران encima. |
+| ۷۶ | suffix | numbers | Gilan | Irán | sí | Dígitos occidentales: 76. En el recuadro de la derecha, con ایران encima. |
 | ۷۷ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 77. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۷۸ | suffix | numbers | Tehran Province and Alborz | Iran | sí | Dígitos occidentales: 78. En el recuadro de la derecha, con ایران encima. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
+| ۷۸ | suffix | numbers | Tehran Province and Alborz | Irán | sí | Dígitos occidentales: 78. En el recuadro de la derecha, con ایران encima. Código compartido por las provincias de Teherán (sin la ciudad) y Alborz, ya que Alborz se separó en 2010. |
 | ۷۹ | suffix | numbers | Qazvin | Qazvin Province | sí | Dígitos occidentales: 79. En el recuadro de la derecha, con ایران encima. |
-| ۸۱ | suffix | numbers | Chaharmahal and Bakhtiari | Iran | sí | Dígitos occidentales: 81. En el recuadro de la derecha, con ایران encima. |
-| ۸۲ | suffix | numbers | Mazandaran | Iran | sí | Dígitos occidentales: 82. En el recuadro de la derecha, con ایران encima. |
-| ۸۳ | suffix | numbers | Fars | Iran | sí | Dígitos occidentales: 83. En el recuadro de la derecha, con ایران encima. |
+| ۸۱ | suffix | numbers | Chaharmahal and Bakhtiari | Irán | sí | Dígitos occidentales: 81. En el recuadro de la derecha, con ایران encima. |
+| ۸۲ | suffix | numbers | Mazandaran | Irán | sí | Dígitos occidentales: 82. En el recuadro de la derecha, con ایران encima. |
+| ۸۳ | suffix | numbers | Fars | Irán | sí | Dígitos occidentales: 83. En el recuadro de la derecha, con ایران encima. |
 | ۸۴ | suffix | numbers | Bandar Abbas | Hormozgan | sí | Dígitos occidentales: 84. En el recuadro de la derecha, con ایران encima. |
 | ۸۵ | suffix | numbers | Zahedan | Sistan and Baluchestan | sí | Dígitos occidentales: 85. En el recuadro de la derecha, con ایران encima. |
 | ۸۶ | suffix | numbers | Semnan | Semnan Province | sí | Dígitos occidentales: 86. En el recuadro de la derecha, con ایران encima. |
 | ۸۷ | suffix | numbers | Zanjan | Zanjan Province | sí | Dígitos occidentales: 87. En el recuadro de la derecha, con ایران encima. |
 | ۸۸ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 88. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۸۹ | suffix | numbers | Qazvin | Iran | sí | Dígitos occidentales: 89. En el recuadro de la derecha, con ایران encima. |
-| ۹۱ | suffix | numbers | Ardabil | Iran | sí | Dígitos occidentales: 91. En el recuadro de la derecha, con ایران encima. |
-| ۹۲ | suffix | numbers | Mazandaran | Iran | sí | Dígitos occidentales: 92. En el recuadro de la derecha, con ایران encima. |
-| ۹۳ | suffix | numbers | Fars | Iran | no | Dígitos occidentales: 93. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
-| ۹۴ | suffix | numbers | Hormozgan | Iran | sí | Dígitos occidentales: 94. En el recuadro de la derecha, con ایران encima. |
-| ۹۵ | suffix | numbers | Sistan and Baluchestan | Iran | sí | Dígitos occidentales: 95. En el recuadro de la derecha, con ایران encima. |
-| ۹۶ | suffix | numbers | Semnan | Iran | sí | Dígitos occidentales: 96. En el recuadro de la derecha, con ایران encima. |
-| ۹۷ | suffix | numbers | Zanjan | Iran | sí | Dígitos occidentales: 97. En el recuadro de la derecha, con ایران encima. |
-| ۹۸ | suffix | numbers | Ilam | Iran | sí | Dígitos occidentales: 98. En el recuadro de la derecha, con ایران encima. |
+| ۸۹ | suffix | numbers | Qazvin | Irán | sí | Dígitos occidentales: 89. En el recuadro de la derecha, con ایران encima. |
+| ۹۱ | suffix | numbers | Ardabil | Irán | sí | Dígitos occidentales: 91. En el recuadro de la derecha, con ایران encima. |
+| ۹۲ | suffix | numbers | Mazandaran | Irán | sí | Dígitos occidentales: 92. En el recuadro de la derecha, con ایران encima. |
+| ۹۳ | suffix | numbers | Fars | Irán | no | Dígitos occidentales: 93. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
+| ۹۴ | suffix | numbers | Hormozgan | Irán | sí | Dígitos occidentales: 94. En el recuadro de la derecha, con ایران encima. |
+| ۹۵ | suffix | numbers | Sistan and Baluchestan | Irán | sí | Dígitos occidentales: 95. En el recuadro de la derecha, con ایران encima. |
+| ۹۶ | suffix | numbers | Semnan | Irán | sí | Dígitos occidentales: 96. En el recuadro de la derecha, con ایران encima. |
+| ۹۷ | suffix | numbers | Zanjan | Irán | sí | Dígitos occidentales: 97. En el recuadro de la derecha, con ایران encima. |
+| ۹۸ | suffix | numbers | Ilam | Irán | sí | Dígitos occidentales: 98. En el recuadro de la derecha, con ایران encima. |
 | ۹۹ | suffix | numbers | Tehran | Tehran Province | no | Dígitos occidentales: 99. En el recuadro de la derecha, con ایران encima. Wikipedia en persa: numeración concluida. |
 | ۱۰ ب | embedded | alphanumeric | Tehran | Tehran Province | no | Placa particular. Código de provincia ۱۰ (10), letra de condado ب. Dígitos occidentales: 10 ب. Fuente de la asignación de letras: Wikipedia en inglés. A efectos de matriculación, la ciudad de Teherán se trata como una provincia independiente. |
 | ۱۰ ج | embedded | alphanumeric | Tehran | Tehran Province | no | Placa particular. Código de provincia ۱۰ (10), letra de condado ج. Dígitos occidentales: 10 ج. Fuente de la asignación de letras: Wikipedia en inglés. A efectos de matriculación, la ciudad de Teherán se trata como una provincia independiente. |
@@ -1117,222 +1117,222 @@
 | ۱۶۳ | prefix | numbers | Tehran | Tehran Province | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 163. Wikipedia en persa. |
 | ۱۶۴ | prefix | numbers | Tehran | Tehran Province | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 164. Wikipedia en persa. |
 | ۱۶۵ | prefix | numbers | Tehran | Tehran Province | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 165. Wikipedia en persa. |
-| ۴۴۲ | prefix | numbers | Ardabil | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 442. Wikipedia en persa. |
-| ۴۴۳ | prefix | numbers | Ardabil | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 443. Wikipedia en persa. |
-| ۴۴۴ | prefix | numbers | Ardabil | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 444. Wikipedia en persa. |
-| ۷۶۱ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 761. Wikipedia en persa. |
-| ۷۶۲ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 762. Wikipedia en persa. |
-| ۷۶۳ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 763. Wikipedia en persa. |
-| ۷۶۴ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 764. Wikipedia en persa. |
-| ۷۶۵ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 765. Wikipedia en persa. |
-| ۷۶۶ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 766. Wikipedia en persa. |
-| ۷۶۷ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 767. Wikipedia en persa. |
-| ۷۶۸ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 768. Wikipedia en persa. |
-| ۷۶۹ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 769. Wikipedia en persa. |
-| ۷۷۱ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 771. Wikipedia en persa. |
-| ۷۷۲ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 772. Wikipedia en persa. |
-| ۷۷۳ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 773. Wikipedia en persa. |
-| ۷۷۴ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 774. Wikipedia en persa. |
-| ۷۷۵ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 775. Wikipedia en persa. |
-| ۷۷۶ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 776. Wikipedia en persa. |
-| ۷۷۷ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 777. Wikipedia en persa. |
-| ۷۷۸ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 778. Wikipedia en persa. |
-| ۸۵۷ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 857. Wikipedia en persa. |
-| ۸۵۸ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 858. Wikipedia en persa. |
-| ۸۵۹ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 859. Wikipedia en persa. |
-| ۸۶۱ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 861. Wikipedia en persa. |
-| ۸۶۲ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 862. Wikipedia en persa. |
-| ۸۷۱ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 871. Wikipedia en persa. |
-| ۸۷۲ | prefix | numbers | Razavi Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 872. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۵۲۳ | prefix | numbers | Qazvin | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 523. Wikipedia en persa. |
-| ۵۲۴ | prefix | numbers | Qazvin | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 524. Wikipedia en persa. |
-| ۵۲۵ | prefix | numbers | Qazvin | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 525. Wikipedia en persa. |
-| ۵۲۶ | prefix | numbers | Qazvin | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 526. Wikipedia en persa. |
-| ۵۲۷ | prefix | numbers | Qazvin | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 527. Wikipedia en persa. |
-| ۶۱۸ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 618. Wikipedia en persa. |
-| ۶۱۹ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 619. Wikipedia en persa. |
-| ۶۲۱ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 621. Wikipedia en persa. |
-| ۶۲۲ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 622. Wikipedia en persa. |
-| ۶۲۳ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 623. Wikipedia en persa. |
-| ۶۲۴ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 624. Wikipedia en persa. |
-| ۶۲۵ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 625. Wikipedia en persa. |
-| ۶۲۶ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 626. Wikipedia en persa. |
-| ۶۲۷ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 627. Wikipedia en persa. |
-| ۶۲۸ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 628. Wikipedia en persa. |
-| ۶۲۹ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 629. Wikipedia en persa. |
-| ۶۳۱ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 631. Wikipedia en persa. |
-| ۶۳۲ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 632. Wikipedia en persa. |
-| ۶۳۳ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 633. Wikipedia en persa. |
-| ۶۳۴ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 634. Wikipedia en persa. |
-| ۶۳۵ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 635. Wikipedia en persa. |
-| ۶۳۶ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 636. Wikipedia en persa. |
-| ۸۶۳ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 863. Wikipedia en persa. |
-| ۸۶۴ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 864. Wikipedia en persa. |
-| ۸۶۵ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 865. Wikipedia en persa. |
-| ۸۶۶ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 866. Wikipedia en persa. |
-| ۸۶۷ | prefix | numbers | Isfahan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 867. Wikipedia en persa. |
-| ۶۱۱ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 611. Wikipedia en persa. |
-| ۶۱۲ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 612. Wikipedia en persa. |
-| ۶۱۳ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 613. Wikipedia en persa. |
-| ۶۱۴ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 614. Wikipedia en persa. |
-| ۶۱۵ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 615. Wikipedia en persa. |
-| ۶۱۶ | prefix | numbers | Qom | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 616. Wikipedia en persa. |
-| ۶۸۷ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 687. Wikipedia en persa. |
-| ۶۸۸ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 688. Wikipedia en persa. |
-| ۶۸۹ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 689. Wikipedia en persa. |
-| ۶۹۱ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 691. Wikipedia en persa. |
-| ۶۹۲ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 692. Wikipedia en persa. |
-| ۶۹۳ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 693. Wikipedia en persa. |
-| ۶۹۴ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 694. Wikipedia en persa. |
-| ۶۹۵ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 695. Wikipedia en persa. |
-| ۶۹۶ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 696. Wikipedia en persa. |
-| ۶۹۷ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 697. Wikipedia en persa. |
-| ۶۹۸ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 698. Wikipedia en persa. |
-| ۶۹۹ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 699. Wikipedia en persa. |
-| ۷۱۱ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 711. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۷۱۲ | prefix | numbers | Fars | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 712. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۴۶۱ | prefix | numbers | Kurdistan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 461. Wikipedia en persa. |
-| ۴۶۲ | prefix | numbers | Kurdistan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 462. Wikipedia en persa. |
-| ۴۶۳ | prefix | numbers | Kurdistan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 463. Wikipedia en persa. |
-| ۵۶۱ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 561. Wikipedia en persa. |
-| ۵۶۲ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 562. Wikipedia en persa. |
-| ۵۶۳ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 563. Wikipedia en persa. |
-| ۵۶۴ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 564. Wikipedia en persa. |
-| ۵۶۵ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 565. Wikipedia en persa. |
-| ۵۶۶ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 566. Wikipedia en persa. |
-| ۵۶۷ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 567. Wikipedia en persa. |
-| ۵۶۸ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 568. Wikipedia en persa. |
-| ۵۶۹ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 569. Wikipedia en persa. |
-| ۸۵۱ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 851. Wikipedia en persa. |
-| ۸۵۲ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 852. Wikipedia en persa. |
-| ۸۵۳ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 853. Wikipedia en persa. |
-| ۷۱۱ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 711. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۷۱۲ | prefix | numbers | Khuzestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 712. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۸۱۲ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 812. Wikipedia en persa. |
-| ۸۱۳ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 813. Wikipedia en persa. |
-| ۸۱۴ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 814. Wikipedia en persa. |
-| ۸۱۵ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 815. Wikipedia en persa. |
-| ۸۱۶ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 816. Wikipedia en persa. |
-| ۸۱۷ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 817. Wikipedia en persa. |
-| ۸۱۸ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 818. Wikipedia en persa. |
-| ۸۷۸ | prefix | numbers | Kerman | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 878. Wikipedia en persa. |
-| ۳۹۱ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 391. Wikipedia en persa. |
-| ۳۹۲ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 392. Wikipedia en persa. |
-| ۳۹۳ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 393. Wikipedia en persa. |
-| ۳۹۴ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 394. Wikipedia en persa. |
-| ۳۹۵ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 395. Wikipedia en persa. |
-| ۳۹۶ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 396. Wikipedia en persa. |
-| ۳۹۷ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 397. Wikipedia en persa. |
-| ۳۹۸ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 398. Wikipedia en persa. |
-| ۳۹۹ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 399. Wikipedia en persa. |
-| ۴۱۱ | prefix | numbers | East Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 411. Wikipedia en persa. |
-| ۵۱۴ | prefix | numbers | Kermanshah | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 514. Wikipedia en persa. |
-| ۵۱۵ | prefix | numbers | Kermanshah | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 515. Wikipedia en persa. |
-| ۵۱۶ | prefix | numbers | Kermanshah | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 516. Wikipedia en persa. |
-| ۵۱۷ | prefix | numbers | Kermanshah | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 517. Wikipedia en persa. |
-| ۵۱۸ | prefix | numbers | Kermanshah | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 518. Wikipedia en persa. |
-| ۳۷۱ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 371. Wikipedia en persa. |
-| ۳۷۲ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 372. Wikipedia en persa. |
-| ۳۷۳ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 373. Wikipedia en persa. |
-| ۳۷۴ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 374. Wikipedia en persa. |
-| ۳۷۵ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 375. Wikipedia en persa. |
-| ۳۷۶ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 376. Wikipedia en persa. |
-| ۳۷۷ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 377. Wikipedia en persa. |
-| ۳۷۸ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 378. Wikipedia en persa. |
-| ۳۷۹ | prefix | numbers | West Azerbaijan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 379. Wikipedia en persa. |
-| ۵۷۱ | prefix | numbers | Kohgiluyeh and Boyer-Ahmad | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 571. Wikipedia en persa. |
-| ۵۷۲ | prefix | numbers | Kohgiluyeh and Boyer-Ahmad | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 572. Wikipedia en persa. |
-| ۵۳۱ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 531. Wikipedia en persa. |
-| ۵۳۲ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 532. Wikipedia en persa. |
-| ۵۳۳ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 533. Wikipedia en persa. |
-| ۵۳۴ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 534. Wikipedia en persa. |
-| ۵۳۵ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 535. Wikipedia en persa. |
-| ۵۳۶ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 536. Wikipedia en persa. |
-| ۵۳۷ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 537. Wikipedia en persa. |
-| ۸۷۲ | prefix | numbers | Markazi | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 872. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
-| ۵۹۴ | prefix | numbers | Golestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 594. Wikipedia en persa. |
-| ۵۹۵ | prefix | numbers | Golestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 595. Wikipedia en persa. |
-| ۵۹۶ | prefix | numbers | Golestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 596. Wikipedia en persa. |
-| ۵۹۷ | prefix | numbers | Golestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 597. Wikipedia en persa. |
-| ۵۹۸ | prefix | numbers | Golestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 598. Wikipedia en persa. |
-| ۵۵۵ | prefix | numbers | Chaharmahal and Bakhtiari | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 555. Wikipedia en persa. |
-| ۵۵۶ | prefix | numbers | Chaharmahal and Bakhtiari | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 556. Wikipedia en persa. |
-| ۵۷۸ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 578. Wikipedia en persa. |
-| ۵۷۹ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 579. Wikipedia en persa. |
-| ۵۸۱ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 581. Wikipedia en persa. |
-| ۵۸۲ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 582. Wikipedia en persa. |
-| ۵۸۳ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 583. Wikipedia en persa. |
-| ۵۸۴ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 584. Wikipedia en persa. |
-| ۵۸۵ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 585. Wikipedia en persa. |
-| ۸۶۸ | prefix | numbers | Gilan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 868. Wikipedia en persa. |
-| ۷۹۱ | prefix | numbers | South Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 791. Wikipedia en persa. |
-| ۷۹۲ | prefix | numbers | South Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 792. Wikipedia en persa. |
-| ۵۳۸ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 538. Wikipedia en persa. |
-| ۵۳۹ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 539. Wikipedia en persa. |
-| ۵۴۱ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 541. Wikipedia en persa. |
-| ۵۴۲ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 542. Wikipedia en persa. |
-| ۵۴۳ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 543. Wikipedia en persa. |
-| ۵۴۴ | prefix | numbers | Lorestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 544. Wikipedia en persa. |
-| ۸۲۷ | prefix | numbers | Bushehr | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 827. Wikipedia en persa. |
-| ۸۲۸ | prefix | numbers | Bushehr | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 828. Wikipedia en persa. |
-| ۸۲۹ | prefix | numbers | Bushehr | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 829. Wikipedia en persa. |
-| ۸۳۱ | prefix | numbers | Bushehr | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 831. Wikipedia en persa. |
-| ۸۳۲ | prefix | numbers | Bushehr | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 832. Wikipedia en persa. |
-| ۵۸۶ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 586. Wikipedia en persa. |
-| ۵۸۷ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 587. Wikipedia en persa. |
-| ۵۸۸ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 588. Wikipedia en persa. |
-| ۵۸۹ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 589. Wikipedia en persa. |
-| ۵۹۱ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 591. Wikipedia en persa. |
-| ۵۹۲ | prefix | numbers | Mazandaran | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 592. Wikipedia en persa. |
-| ۷۷۹ | prefix | numbers | North Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 779. Wikipedia en persa. |
-| ۷۸۱ | prefix | numbers | North Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 781. Wikipedia en persa. |
-| ۷۸۲ | prefix | numbers | North Khorasan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 782. Wikipedia en persa. |
-| ۵۴۷ | prefix | numbers | Ilam | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 547. Wikipedia en persa. |
-| ۵۴۸ | prefix | numbers | Ilam | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 548. Wikipedia en persa. |
-| ۳۱۹ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 319. Wikipedia en persa. |
-| ۳۲۱ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 321. Wikipedia en persa. |
-| ۳۲۲ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 322. Wikipedia en persa. |
-| ۳۲۳ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 323. Wikipedia en persa. |
-| ۳۲۴ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 324. Wikipedia en persa. |
-| ۳۲۵ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 325. Wikipedia en persa. |
-| ۳۲۶ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 326. Wikipedia en persa. |
-| ۳۲۷ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 327. Wikipedia en persa. |
-| ۳۲۸ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 328. Wikipedia en persa. |
-| ۳۲۹ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 329. Wikipedia en persa. |
-| ۳۳۱ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 331. Wikipedia en persa. |
-| ۳۳۲ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 332. Wikipedia en persa. |
-| ۳۳۳ | prefix | numbers | Alborz and counties of Tehran Province | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 333. Wikipedia en persa. |
-| ۸۳۵ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 835. Wikipedia en persa. |
-| ۸۳۶ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 836. Wikipedia en persa. |
-| ۸۳۷ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 837. Wikipedia en persa. |
-| ۸۳۸ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 838. Wikipedia en persa. |
-| ۸۳۹ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 839. Wikipedia en persa. |
-| ۸۴۱ | prefix | numbers | Hormozgan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 841. Wikipedia en persa. |
-| ۴۷۹ | prefix | numbers | Zanjan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 479. Wikipedia en persa. |
-| ۴۸۱ | prefix | numbers | Zanjan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 481. Wikipedia en persa. |
-| ۴۸۲ | prefix | numbers | Zanjan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 482. Wikipedia en persa. |
-| ۴۸۳ | prefix | numbers | Zanjan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 483. Wikipedia en persa. |
-| ۴۹۸ | prefix | numbers | Hamadan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 498. Wikipedia en persa. |
-| ۴۹۹ | prefix | numbers | Hamadan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 499. Wikipedia en persa. |
-| ۵۱۱ | prefix | numbers | Hamadan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 511. Wikipedia en persa. |
-| ۵۱۲ | prefix | numbers | Hamadan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 512. Wikipedia en persa. |
-| ۵۱۳ | prefix | numbers | Hamadan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 513. Wikipedia en persa. |
-| ۷۵۱ | prefix | numbers | Semnan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 751. Wikipedia en persa. |
-| ۷۵۲ | prefix | numbers | Semnan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 752. Wikipedia en persa. |
-| ۷۵۳ | prefix | numbers | Semnan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 753. Wikipedia en persa. |
-| ۷۵۴ | prefix | numbers | Semnan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 754. Wikipedia en persa. |
-| ۶۳۷ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 637. Wikipedia en persa. |
-| ۶۳۸ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 638. Wikipedia en persa. |
-| ۶۳۹ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 639. Wikipedia en persa. |
-| ۶۴۱ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 641. Wikipedia en persa. |
-| ۶۴۲ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 642. Wikipedia en persa. |
-| ۶۴۳ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 643. Wikipedia en persa. |
-| ۶۴۴ | prefix | numbers | Yazd | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 644. Wikipedia en persa. |
-| ۸۱۹ | prefix | numbers | Sistan and Baluchestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 819. Wikipedia en persa. |
-| ۸۲۱ | prefix | numbers | Sistan and Baluchestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 821. Wikipedia en persa. |
-| ۸۲۲ | prefix | numbers | Sistan and Baluchestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 822. Wikipedia en persa. |
-| ۸۲۳ | prefix | numbers | Sistan and Baluchestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 823. Wikipedia en persa. |
-| ۸۲۴ | prefix | numbers | Sistan and Baluchestan | Iran | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 824. Wikipedia en persa. |
+| ۴۴۲ | prefix | numbers | Ardabil | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 442. Wikipedia en persa. |
+| ۴۴۳ | prefix | numbers | Ardabil | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 443. Wikipedia en persa. |
+| ۴۴۴ | prefix | numbers | Ardabil | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 444. Wikipedia en persa. |
+| ۷۶۱ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 761. Wikipedia en persa. |
+| ۷۶۲ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 762. Wikipedia en persa. |
+| ۷۶۳ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 763. Wikipedia en persa. |
+| ۷۶۴ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 764. Wikipedia en persa. |
+| ۷۶۵ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 765. Wikipedia en persa. |
+| ۷۶۶ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 766. Wikipedia en persa. |
+| ۷۶۷ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 767. Wikipedia en persa. |
+| ۷۶۸ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 768. Wikipedia en persa. |
+| ۷۶۹ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 769. Wikipedia en persa. |
+| ۷۷۱ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 771. Wikipedia en persa. |
+| ۷۷۲ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 772. Wikipedia en persa. |
+| ۷۷۳ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 773. Wikipedia en persa. |
+| ۷۷۴ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 774. Wikipedia en persa. |
+| ۷۷۵ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 775. Wikipedia en persa. |
+| ۷۷۶ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 776. Wikipedia en persa. |
+| ۷۷۷ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 777. Wikipedia en persa. |
+| ۷۷۸ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 778. Wikipedia en persa. |
+| ۸۵۷ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 857. Wikipedia en persa. |
+| ۸۵۸ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 858. Wikipedia en persa. |
+| ۸۵۹ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 859. Wikipedia en persa. |
+| ۸۶۱ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 861. Wikipedia en persa. |
+| ۸۶۲ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 862. Wikipedia en persa. |
+| ۸۷۱ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 871. Wikipedia en persa. |
+| ۸۷۲ | prefix | numbers | Razavi Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 872. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۵۲۳ | prefix | numbers | Qazvin | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 523. Wikipedia en persa. |
+| ۵۲۴ | prefix | numbers | Qazvin | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 524. Wikipedia en persa. |
+| ۵۲۵ | prefix | numbers | Qazvin | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 525. Wikipedia en persa. |
+| ۵۲۶ | prefix | numbers | Qazvin | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 526. Wikipedia en persa. |
+| ۵۲۷ | prefix | numbers | Qazvin | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 527. Wikipedia en persa. |
+| ۶۱۸ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 618. Wikipedia en persa. |
+| ۶۱۹ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 619. Wikipedia en persa. |
+| ۶۲۱ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 621. Wikipedia en persa. |
+| ۶۲۲ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 622. Wikipedia en persa. |
+| ۶۲۳ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 623. Wikipedia en persa. |
+| ۶۲۴ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 624. Wikipedia en persa. |
+| ۶۲۵ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 625. Wikipedia en persa. |
+| ۶۲۶ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 626. Wikipedia en persa. |
+| ۶۲۷ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 627. Wikipedia en persa. |
+| ۶۲۸ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 628. Wikipedia en persa. |
+| ۶۲۹ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 629. Wikipedia en persa. |
+| ۶۳۱ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 631. Wikipedia en persa. |
+| ۶۳۲ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 632. Wikipedia en persa. |
+| ۶۳۳ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 633. Wikipedia en persa. |
+| ۶۳۴ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 634. Wikipedia en persa. |
+| ۶۳۵ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 635. Wikipedia en persa. |
+| ۶۳۶ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 636. Wikipedia en persa. |
+| ۸۶۳ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 863. Wikipedia en persa. |
+| ۸۶۴ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 864. Wikipedia en persa. |
+| ۸۶۵ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 865. Wikipedia en persa. |
+| ۸۶۶ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 866. Wikipedia en persa. |
+| ۸۶۷ | prefix | numbers | Isfahan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 867. Wikipedia en persa. |
+| ۶۱۱ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 611. Wikipedia en persa. |
+| ۶۱۲ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 612. Wikipedia en persa. |
+| ۶۱۳ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 613. Wikipedia en persa. |
+| ۶۱۴ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 614. Wikipedia en persa. |
+| ۶۱۵ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 615. Wikipedia en persa. |
+| ۶۱۶ | prefix | numbers | Qom | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 616. Wikipedia en persa. |
+| ۶۸۷ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 687. Wikipedia en persa. |
+| ۶۸۸ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 688. Wikipedia en persa. |
+| ۶۸۹ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 689. Wikipedia en persa. |
+| ۶۹۱ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 691. Wikipedia en persa. |
+| ۶۹۲ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 692. Wikipedia en persa. |
+| ۶۹۳ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 693. Wikipedia en persa. |
+| ۶۹۴ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 694. Wikipedia en persa. |
+| ۶۹۵ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 695. Wikipedia en persa. |
+| ۶۹۶ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 696. Wikipedia en persa. |
+| ۶۹۷ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 697. Wikipedia en persa. |
+| ۶۹۸ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 698. Wikipedia en persa. |
+| ۶۹۹ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 699. Wikipedia en persa. |
+| ۷۱۱ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 711. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۷۱۲ | prefix | numbers | Fars | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 712. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۴۶۱ | prefix | numbers | Kurdistan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 461. Wikipedia en persa. |
+| ۴۶۲ | prefix | numbers | Kurdistan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 462. Wikipedia en persa. |
+| ۴۶۳ | prefix | numbers | Kurdistan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 463. Wikipedia en persa. |
+| ۵۶۱ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 561. Wikipedia en persa. |
+| ۵۶۲ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 562. Wikipedia en persa. |
+| ۵۶۳ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 563. Wikipedia en persa. |
+| ۵۶۴ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 564. Wikipedia en persa. |
+| ۵۶۵ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 565. Wikipedia en persa. |
+| ۵۶۶ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 566. Wikipedia en persa. |
+| ۵۶۷ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 567. Wikipedia en persa. |
+| ۵۶۸ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 568. Wikipedia en persa. |
+| ۵۶۹ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 569. Wikipedia en persa. |
+| ۸۵۱ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 851. Wikipedia en persa. |
+| ۸۵۲ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 852. Wikipedia en persa. |
+| ۸۵۳ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 853. Wikipedia en persa. |
+| ۷۱۱ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 711. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۷۱۲ | prefix | numbers | Khuzestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 712. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۸۱۲ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 812. Wikipedia en persa. |
+| ۸۱۳ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 813. Wikipedia en persa. |
+| ۸۱۴ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 814. Wikipedia en persa. |
+| ۸۱۵ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 815. Wikipedia en persa. |
+| ۸۱۶ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 816. Wikipedia en persa. |
+| ۸۱۷ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 817. Wikipedia en persa. |
+| ۸۱۸ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 818. Wikipedia en persa. |
+| ۸۷۸ | prefix | numbers | Kerman | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 878. Wikipedia en persa. |
+| ۳۹۱ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 391. Wikipedia en persa. |
+| ۳۹۲ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 392. Wikipedia en persa. |
+| ۳۹۳ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 393. Wikipedia en persa. |
+| ۳۹۴ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 394. Wikipedia en persa. |
+| ۳۹۵ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 395. Wikipedia en persa. |
+| ۳۹۶ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 396. Wikipedia en persa. |
+| ۳۹۷ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 397. Wikipedia en persa. |
+| ۳۹۸ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 398. Wikipedia en persa. |
+| ۳۹۹ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 399. Wikipedia en persa. |
+| ۴۱۱ | prefix | numbers | East Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 411. Wikipedia en persa. |
+| ۵۱۴ | prefix | numbers | Kermanshah | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 514. Wikipedia en persa. |
+| ۵۱۵ | prefix | numbers | Kermanshah | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 515. Wikipedia en persa. |
+| ۵۱۶ | prefix | numbers | Kermanshah | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 516. Wikipedia en persa. |
+| ۵۱۷ | prefix | numbers | Kermanshah | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 517. Wikipedia en persa. |
+| ۵۱۸ | prefix | numbers | Kermanshah | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 518. Wikipedia en persa. |
+| ۳۷۱ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 371. Wikipedia en persa. |
+| ۳۷۲ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 372. Wikipedia en persa. |
+| ۳۷۳ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 373. Wikipedia en persa. |
+| ۳۷۴ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 374. Wikipedia en persa. |
+| ۳۷۵ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 375. Wikipedia en persa. |
+| ۳۷۶ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 376. Wikipedia en persa. |
+| ۳۷۷ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 377. Wikipedia en persa. |
+| ۳۷۸ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 378. Wikipedia en persa. |
+| ۳۷۹ | prefix | numbers | West Azerbaijan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 379. Wikipedia en persa. |
+| ۵۷۱ | prefix | numbers | Kohgiluyeh and Boyer-Ahmad | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 571. Wikipedia en persa. |
+| ۵۷۲ | prefix | numbers | Kohgiluyeh and Boyer-Ahmad | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 572. Wikipedia en persa. |
+| ۵۳۱ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 531. Wikipedia en persa. |
+| ۵۳۲ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 532. Wikipedia en persa. |
+| ۵۳۳ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 533. Wikipedia en persa. |
+| ۵۳۴ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 534. Wikipedia en persa. |
+| ۵۳۵ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 535. Wikipedia en persa. |
+| ۵۳۶ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 536. Wikipedia en persa. |
+| ۵۳۷ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 537. Wikipedia en persa. |
+| ۸۷۲ | prefix | numbers | Markazi | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 872. Wikipedia en persa. El mismo código de motocicleta figura en la tabla bajo más de una provincia. |
+| ۵۹۴ | prefix | numbers | Golestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 594. Wikipedia en persa. |
+| ۵۹۵ | prefix | numbers | Golestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 595. Wikipedia en persa. |
+| ۵۹۶ | prefix | numbers | Golestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 596. Wikipedia en persa. |
+| ۵۹۷ | prefix | numbers | Golestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 597. Wikipedia en persa. |
+| ۵۹۸ | prefix | numbers | Golestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 598. Wikipedia en persa. |
+| ۵۵۵ | prefix | numbers | Chaharmahal and Bakhtiari | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 555. Wikipedia en persa. |
+| ۵۵۶ | prefix | numbers | Chaharmahal and Bakhtiari | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 556. Wikipedia en persa. |
+| ۵۷۸ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 578. Wikipedia en persa. |
+| ۵۷۹ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 579. Wikipedia en persa. |
+| ۵۸۱ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 581. Wikipedia en persa. |
+| ۵۸۲ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 582. Wikipedia en persa. |
+| ۵۸۳ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 583. Wikipedia en persa. |
+| ۵۸۴ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 584. Wikipedia en persa. |
+| ۵۸۵ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 585. Wikipedia en persa. |
+| ۸۶۸ | prefix | numbers | Gilan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 868. Wikipedia en persa. |
+| ۷۹۱ | prefix | numbers | South Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 791. Wikipedia en persa. |
+| ۷۹۲ | prefix | numbers | South Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 792. Wikipedia en persa. |
+| ۵۳۸ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 538. Wikipedia en persa. |
+| ۵۳۹ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 539. Wikipedia en persa. |
+| ۵۴۱ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 541. Wikipedia en persa. |
+| ۵۴۲ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 542. Wikipedia en persa. |
+| ۵۴۳ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 543. Wikipedia en persa. |
+| ۵۴۴ | prefix | numbers | Lorestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 544. Wikipedia en persa. |
+| ۸۲۷ | prefix | numbers | Bushehr | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 827. Wikipedia en persa. |
+| ۸۲۸ | prefix | numbers | Bushehr | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 828. Wikipedia en persa. |
+| ۸۲۹ | prefix | numbers | Bushehr | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 829. Wikipedia en persa. |
+| ۸۳۱ | prefix | numbers | Bushehr | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 831. Wikipedia en persa. |
+| ۸۳۲ | prefix | numbers | Bushehr | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 832. Wikipedia en persa. |
+| ۵۸۶ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 586. Wikipedia en persa. |
+| ۵۸۷ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 587. Wikipedia en persa. |
+| ۵۸۸ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 588. Wikipedia en persa. |
+| ۵۸۹ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 589. Wikipedia en persa. |
+| ۵۹۱ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 591. Wikipedia en persa. |
+| ۵۹۲ | prefix | numbers | Mazandaran | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 592. Wikipedia en persa. |
+| ۷۷۹ | prefix | numbers | North Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 779. Wikipedia en persa. |
+| ۷۸۱ | prefix | numbers | North Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 781. Wikipedia en persa. |
+| ۷۸۲ | prefix | numbers | North Khorasan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 782. Wikipedia en persa. |
+| ۵۴۷ | prefix | numbers | Ilam | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 547. Wikipedia en persa. |
+| ۵۴۸ | prefix | numbers | Ilam | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 548. Wikipedia en persa. |
+| ۳۱۹ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 319. Wikipedia en persa. |
+| ۳۲۱ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 321. Wikipedia en persa. |
+| ۳۲۲ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 322. Wikipedia en persa. |
+| ۳۲۳ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 323. Wikipedia en persa. |
+| ۳۲۴ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 324. Wikipedia en persa. |
+| ۳۲۵ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 325. Wikipedia en persa. |
+| ۳۲۶ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 326. Wikipedia en persa. |
+| ۳۲۷ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 327. Wikipedia en persa. |
+| ۳۲۸ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 328. Wikipedia en persa. |
+| ۳۲۹ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 329. Wikipedia en persa. |
+| ۳۳۱ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 331. Wikipedia en persa. |
+| ۳۳۲ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 332. Wikipedia en persa. |
+| ۳۳۳ | prefix | numbers | Alborz and counties of Tehran Province | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 333. Wikipedia en persa. |
+| ۸۳۵ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 835. Wikipedia en persa. |
+| ۸۳۶ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 836. Wikipedia en persa. |
+| ۸۳۷ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 837. Wikipedia en persa. |
+| ۸۳۸ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 838. Wikipedia en persa. |
+| ۸۳۹ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 839. Wikipedia en persa. |
+| ۸۴۱ | prefix | numbers | Hormozgan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 841. Wikipedia en persa. |
+| ۴۷۹ | prefix | numbers | Zanjan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 479. Wikipedia en persa. |
+| ۴۸۱ | prefix | numbers | Zanjan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 481. Wikipedia en persa. |
+| ۴۸۲ | prefix | numbers | Zanjan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 482. Wikipedia en persa. |
+| ۴۸۳ | prefix | numbers | Zanjan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 483. Wikipedia en persa. |
+| ۴۹۸ | prefix | numbers | Hamadan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 498. Wikipedia en persa. |
+| ۴۹۹ | prefix | numbers | Hamadan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 499. Wikipedia en persa. |
+| ۵۱۱ | prefix | numbers | Hamadan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 511. Wikipedia en persa. |
+| ۵۱۲ | prefix | numbers | Hamadan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 512. Wikipedia en persa. |
+| ۵۱۳ | prefix | numbers | Hamadan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 513. Wikipedia en persa. |
+| ۷۵۱ | prefix | numbers | Semnan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 751. Wikipedia en persa. |
+| ۷۵۲ | prefix | numbers | Semnan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 752. Wikipedia en persa. |
+| ۷۵۳ | prefix | numbers | Semnan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 753. Wikipedia en persa. |
+| ۷۵۴ | prefix | numbers | Semnan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 754. Wikipedia en persa. |
+| ۶۳۷ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 637. Wikipedia en persa. |
+| ۶۳۸ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 638. Wikipedia en persa. |
+| ۶۳۹ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 639. Wikipedia en persa. |
+| ۶۴۱ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 641. Wikipedia en persa. |
+| ۶۴۲ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 642. Wikipedia en persa. |
+| ۶۴۳ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 643. Wikipedia en persa. |
+| ۶۴۴ | prefix | numbers | Yazd | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 644. Wikipedia en persa. |
+| ۸۱۹ | prefix | numbers | Sistan and Baluchestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 819. Wikipedia en persa. |
+| ۸۲۱ | prefix | numbers | Sistan and Baluchestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 821. Wikipedia en persa. |
+| ۸۲۲ | prefix | numbers | Sistan and Baluchestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 822. Wikipedia en persa. |
+| ۸۲۳ | prefix | numbers | Sistan and Baluchestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 823. Wikipedia en persa. |
+| ۸۲۴ | prefix | numbers | Sistan and Baluchestan | Irán | sí | Placa de motocicleta, código de tres dígitos en la parte superior, sin el dígito 0. Dígitos occidentales: 824. Wikipedia en persa. |
 | ۵۵ | suffix | numbers | Aras Free Zone | East Azerbaijan | sí | Zona franca, tipo de placa propio desde 2017, no el código de provincia nacional. Uso: personal. Dígitos occidentales: 55. El código numérico entra en conflicto con códigos nacionales; los elementos distintivos son el nombre de la zona, el logotipo y el formato con un número de cinco dígitos. Wikipedia en persa: el código numérico aparece en el lado derecho de la placa, además del nombre y el logotipo de la zona. Wikipedia en persa. |
 | ۵۶ | suffix | numbers | Aras Free Zone | East Azerbaijan | sí | Zona franca, tipo de placa propio desde 2017, no el código de provincia nacional. Uso: público. Dígitos occidentales: 56. El código numérico entra en conflicto con códigos nacionales; los elementos distintivos son el nombre de la zona, el logotipo y el formato con un número de cinco dígitos. Wikipedia en persa: el código numérico aparece en el lado derecho de la placa, además del nombre y el logotipo de la zona. Wikipedia en persa. |
 | ۳۳ | suffix | numbers | Arvand Free Zone | Khuzestan | sí | Zona franca, tipo de placa propio desde 2017, no el código de provincia nacional. Uso: personal. Dígitos occidentales: 33. El código numérico entra en conflicto con códigos nacionales; los elementos distintivos son el nombre de la zona, el logotipo y el formato con un número de cinco dígitos. Wikipedia en persa: el código numérico aparece en el lado derecho de la placa, además del nombre y el logotipo de la zona. Wikipedia en persa. |

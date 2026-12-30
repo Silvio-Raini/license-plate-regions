@@ -14,7 +14,7 @@
 
 **Cas particuliers :**
 - Ulaanbaatar a cinq codes, Baganuur (БР) et Nalaikh (НА) ont les leurs ; la ville de Sükhbaatar (СБ) se distingue de la province (СҮ).
-- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25.07.2026) prévoit des plaques sans référence régionale ; les anciens numéros resteraient valables. Aucune entrée en vigueur n'est attestée. Le règlement d'immatriculation de septembre 2026 renvoie encore à la norme MNS 4410:2002.
+- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25 juillet 2026) prévoit des plaques sans référence régionale ; les anciens numéros resteraient valables. Aucune entrée en vigueur n'est attestée. Le règlement d'immatriculation de septembre 2026 renvoie encore à la norme MNS 4410:2002.
 - Un changement de politique concernant l'attribution à Ulaanbaatar est en cours en décembre 2026 ; il ne touche pas les codes eux-mêmes.
 
 **Lacunes / incertitudes :**
@@ -40,35 +40,35 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| УБ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| УН | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| УА | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| УЕ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
-| УК | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УБ | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УН | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УА | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УЕ | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УК | suffix | letters | Ulaanbaatar | Mongolie | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
 | БР | suffix | letters | Baganuur | Ulaanbaatar | oui | District périphérique de la capitale. |
 | НА | suffix | letters | Nalaikh | Ulaanbaatar | oui | District périphérique de la capitale. |
-| АР | suffix | letters | Arkhangai | Mongolei | oui |  |
-| БН | suffix | letters | Bayankhongor | Mongolei | oui |  |
-| БӨ | suffix | letters | Bayan-Ölgii | Mongolei | oui |  |
-| БУ | suffix | letters | Bulgan | Mongolei | oui |  |
-| ГА | suffix | letters | Govi-Altai | Mongolei | oui |  |
-| ГС | suffix | letters | Govisümber | Mongolei | oui |  |
-| ДА | suffix | letters | Darkhan-Uul | Mongolei | oui |  |
-| ДГ | suffix | letters | Dornogovi | Mongolei | oui |  |
-| ДО | suffix | letters | Dornod | Mongolei | oui |  |
-| ДУ | suffix | letters | Dundgovi | Mongolei | oui |  |
-| ЗА | suffix | letters | Zavkhan | Mongolei | oui |  |
-| ОР | suffix | letters | Orkhon | Mongolei | oui |  |
-| ӨВ | suffix | letters | Övörkhangai | Mongolei | oui |  |
-| ӨМ | suffix | letters | Ömnögovi | Mongolei | oui |  |
-| СЭ | suffix | letters | Selenge | Mongolei | oui | Sans la ville de Sükhbaatar. |
-| СБ | suffix | letters | Sükhbaatar (Stadt) | Selenge | oui | Capitale provinciale de Selenge. |
-| СҮ | suffix | letters | Sükhbaatar | Mongolei | oui | Province de Sükhbaatar. |
-| ТӨ | suffix | letters | Töv | Mongolei | oui |  |
-| УВ | suffix | letters | Uvs | Mongolei | oui |  |
-| ХО | suffix | letters | Khovd | Mongolei | oui |  |
-| ХӨ | suffix | letters | Khövsgöl | Mongolei | oui |  |
-| ХЭ | suffix | letters | Khentii | Mongolei | oui |  |
-| ГО | suffix | letters | Govi-Altai | Mongolei | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. Aujourd'hui ГА. |
-| ЧО | suffix | letters | Choibalsan (Stadt) | Dornod | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
-| ЭТ | suffix | letters | Erdenet (Stadt) | Orkhon | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
+| АР | suffix | letters | Arkhangai | Mongolie | oui |  |
+| БН | suffix | letters | Bayankhongor | Mongolie | oui |  |
+| БӨ | suffix | letters | Bayan-Ölgii | Mongolie | oui |  |
+| БУ | suffix | letters | Bulgan | Mongolie | oui |  |
+| ГА | suffix | letters | Govi-Altai | Mongolie | oui |  |
+| ГС | suffix | letters | Govisümber | Mongolie | oui |  |
+| ДА | suffix | letters | Darkhan-Uul | Mongolie | oui |  |
+| ДГ | suffix | letters | Dornogovi | Mongolie | oui |  |
+| ДО | suffix | letters | Dornod | Mongolie | oui |  |
+| ДУ | suffix | letters | Dundgovi | Mongolie | oui |  |
+| ЗА | suffix | letters | Zavkhan | Mongolie | oui |  |
+| ОР | suffix | letters | Orkhon | Mongolie | oui |  |
+| ӨВ | suffix | letters | Övörkhangai | Mongolie | oui |  |
+| ӨМ | suffix | letters | Ömnögovi | Mongolie | oui |  |
+| СЭ | suffix | letters | Selenge | Mongolie | oui | Sans la ville de Sükhbaatar. |
+| СБ | suffix | letters | Sükhbaatar (ville) | Selenge | oui | Capitale provinciale de Selenge. |
+| СҮ | suffix | letters | Sükhbaatar | Mongolie | oui | Province de Sükhbaatar. |
+| ТӨ | suffix | letters | Töv | Mongolie | oui |  |
+| УВ | suffix | letters | Uvs | Mongolie | oui |  |
+| ХО | suffix | letters | Khovd | Mongolie | oui |  |
+| ХӨ | suffix | letters | Khövsgöl | Mongolie | oui |  |
+| ХЭ | suffix | letters | Khentii | Mongolie | oui |  |
+| ГО | suffix | letters | Govi-Altai | Mongolie | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. Aujourd'hui ГА. |
+| ЧО | suffix | letters | Choibalsan (ville) | Dornod | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |
+| ЭТ | suffix | letters | Erdenet (ville) | Orkhon | non | Historique : absent des listes actuelles ; attesté uniquement par de.wikipedia. |

@@ -26,7 +26,7 @@
 
 ## Fuentes
 
-# Fuentes SZ (consultadas el 30.12.2026)
+# Fuentes SZ (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
@@ -40,9 +40,9 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| H | suffix | letters | Hhohho | Eswatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AH. Capital regional: Mbabane. |
-| L | suffix | letters | Lubombo | Eswatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Siteki. |
-| M | suffix | letters | Manzini | Eswatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AM. |
-| S | suffix | letters | Shiselweni | Eswatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Nhlangano. |
-| G | suffix | letters | Hhohho | Eswatini | no | Histórico. dna.nl: última letra para Hhohho, aproximadamente 1994–2010; capital regional: Pigg's Peak. |
-| N | suffix | letters | Manzini | Eswatini | no | Histórico. dna.nl: última letra para Manzini, aproximadamente 1996–2010. |
+| H | suffix | letters | Hhohho | Esuatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AH. Capital regional: Mbabane. |
+| L | suffix | letters | Lubombo | Esuatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Siteki. |
+| M | suffix | letters | Manzini | Esuatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AM. |
+| S | suffix | letters | Shiselweni | Esuatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Nhlangano. |
+| G | suffix | letters | Hhohho | Esuatini | no | Histórico. dna.nl: última letra para Hhohho, aproximadamente 1994–2010; capital regional: Pigg's Peak. |
+| N | suffix | letters | Manzini | Esuatini | no | Histórico. dna.nl: última letra para Manzini, aproximadamente 1996–2010. |

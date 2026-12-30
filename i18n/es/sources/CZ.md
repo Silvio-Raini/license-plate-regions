@@ -1,4 +1,4 @@
-# Fuentes CZ (consultadas el 30.12.2026)
+# Fuentes CZ (consultadas el 30 de diciembre de 2026)
 
 - Reglamento 343/2014 Sb., §26 y §28 (texto oficial): https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku

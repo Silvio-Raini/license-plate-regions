@@ -46,36 +46,36 @@ El formato nacional rige sobre todo en las zonas del norte bajo el Consejo Polí
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ١ | prefix | numbers | Sanaa City | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 1. Capital. Formato nacional que se sigue asignando en las zonas que usan este sistema. |
-| ٢ | prefix | numbers | Sanaa Governorate | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 2. Gobernación de Saná. Olav confirma que el 2 corresponde a la gobernación de Sana'a. |
-| ٣ | prefix | numbers | Aden | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 3. Código numérico. Desde 2021, Adén expide sus propias placas con عدن/Aden; allí el código numérico prácticamente ya no se utiliza. Forma parte de la República de Yemen según el derecho internacional; las placas las expide la administración dominada por el Consejo de Transición del Sur. |
-| ٤ | prefix | numbers | Taiz | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 4. Código numérico. La policía de tráfico de Taiz expide de facto placas transitorias con تعز en lugar del código numérico nacional. |
-| ٥ | prefix | numbers | Hadhramaut | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 5. Código numérico. Hadramaut expide sus propias placas con حضرموت y la letra H. |
-| ٦ | prefix | numbers | Al Hudaydah | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 6. Formato nacional. |
-| ٧ | prefix | numbers | Ibb | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 7. Formato nacional. |
-| ٨ | prefix | numbers | Hajjah | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 8. Formato nacional. |
-| ٩ | prefix | numbers | Dhamar | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 9. Formato nacional. |
-| ١٠ | prefix | numbers | Saada | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 10. Formato nacional. |
-| ١١ | prefix | numbers | Abyan | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 11. Formato nacional, en la medida en que todavía se expida allí. |
-| ١٢ | prefix | numbers | Lahij | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 12. Formato nacional, en la medida en que todavía se expida allí. |
-| ١٣ | prefix | numbers | Al Bayda | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 13. Formato nacional. |
-| ١٤ | prefix | numbers | Al Mahwit | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 14. Formato nacional. |
-| ١٥ | prefix | numbers | Shabwah | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 15. Código numérico. Placas propias con شبوة y la letra W desde febrero de 2020. |
-| ١٦ | prefix | numbers | Marib | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 16. Código numérico. Placas propias con مأرب y la letra M desde 2019. |
-| ١٧ | prefix | numbers | Al Mahrah | Jemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 17. Código numérico. Placas propias con المهرة y la letra M. |
-| ١٨ | prefix | numbers | Al Jawf | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 18. Formato nacional. |
-| ١٩ | prefix | numbers | Amran | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 19. Formato nacional. |
-| ٢٠ | prefix | numbers | Dhale | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 20. Formato nacional. |
-| ٢١ | prefix | numbers | Raymah | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 21. Formato nacional. |
-| ٢٢ | prefix | numbers | Socotra | Jemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 22. Socotra. Formato nacional, en la medida en que todavía se expida allí. |
-| عدن | prefix | letters | Aden | Jemen | sí | En las placas de Adén desde 2021, junto con la palabra inglesa Aden. Sustituye al código numérico 3. Expedido por la administración de Adén bajo el Consejo de Transición del Sur; República de Yemen según el derecho internacional. |
-| Aden | prefix | letters | Aden | Jemen | sí | Nombre en inglés en las placas de Adén desde 2021. |
-| تعز | embedded | letters | Taiz | Jemen | sí | En las placas transitorias de la policía de tráfico de Taiz, junto a مؤقت. Formato expedido de facto, no una nueva placa nacional. |
-| حضرموت | embedded | letters | Hadhramaut | Jemen | sí | Nombre de la gobernación en las placas propias de Hadramaut. |
-| H | prefix | letters | Hadhramaut | Jemen | sí | Letra en la franja izquierda de las placas de Hadramaut. El color de la franja indica la clase de vehículo. |
-| شبوة | embedded | letters | Shabwah | Jemen | sí | En las placas propias de Shabwa desde febrero de 2020. |
-| W | prefix | letters | Shabwah | Jemen | sí | Letra en la franja izquierda de las placas de Shabwa desde febrero de 2020. |
-| مأرب | embedded | letters | Marib | Jemen | sí | En las placas propias de Marib desde 2019. |
-| M | prefix | letters | Marib | Jemen | sí | Letra en la franja izquierda de las placas de Marib. La misma letra M aparece también en las placas de al-Mahra; se distinguen por el nombre de la gobernación. |
-| المهرة | embedded | letters | Al Mahrah | Jemen | sí | Nombre de la gobernación en las placas propias de al-Mahra. |
-| M | prefix | letters | Al Mahrah | Jemen | sí | Letra en la franja izquierda de las placas de Mahra. La misma letra M aparece también en las placas de Marib; se distinguen por el nombre de la gobernación. |
+| ١ | prefix | numbers | Sanaa City | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 1. Capital. Formato nacional que se sigue asignando en las zonas que usan este sistema. |
+| ٢ | prefix | numbers | Sanaa Governorate | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 2. Gobernación de Saná. Olav confirma que el 2 corresponde a la gobernación de Sana'a. |
+| ٣ | prefix | numbers | Aden | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 3. Código numérico. Desde 2021, Adén expide sus propias placas con عدن/Aden; allí el código numérico prácticamente ya no se utiliza. Forma parte de la República de Yemen según el derecho internacional; las placas las expide la administración dominada por el Consejo de Transición del Sur. |
+| ٤ | prefix | numbers | Taiz | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 4. Código numérico. La policía de tráfico de Taiz expide de facto placas transitorias con تعز en lugar del código numérico nacional. |
+| ٥ | prefix | numbers | Hadhramaut | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 5. Código numérico. Hadramaut expide sus propias placas con حضرموت y la letra H. |
+| ٦ | prefix | numbers | Al Hudaydah | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 6. Formato nacional. |
+| ٧ | prefix | numbers | Ibb | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 7. Formato nacional. |
+| ٨ | prefix | numbers | Hajjah | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 8. Formato nacional. |
+| ٩ | prefix | numbers | Dhamar | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 9. Formato nacional. |
+| ١٠ | prefix | numbers | Saada | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 10. Formato nacional. |
+| ١١ | prefix | numbers | Abyan | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 11. Formato nacional, en la medida en que todavía se expida allí. |
+| ١٢ | prefix | numbers | Lahij | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 12. Formato nacional, en la medida en que todavía se expida allí. |
+| ١٣ | prefix | numbers | Al Bayda | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 13. Formato nacional. |
+| ١٤ | prefix | numbers | Al Mahwit | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 14. Formato nacional. |
+| ١٥ | prefix | numbers | Shabwah | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 15. Código numérico. Placas propias con شبوة y la letra W desde febrero de 2020. |
+| ١٦ | prefix | numbers | Marib | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 16. Código numérico. Placas propias con مأرب y la letra M desde 2019. |
+| ١٧ | prefix | numbers | Al Mahrah | Yemen | no | Dígitos arábigos orientales en la placa; equivalente occidental: 17. Código numérico. Placas propias con المهرة y la letra M. |
+| ١٨ | prefix | numbers | Al Jawf | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 18. Formato nacional. |
+| ١٩ | prefix | numbers | Amran | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 19. Formato nacional. |
+| ٢٠ | prefix | numbers | Dhale | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 20. Formato nacional. |
+| ٢١ | prefix | numbers | Raymah | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 21. Formato nacional. |
+| ٢٢ | prefix | numbers | Socotra | Yemen | sí | Dígitos arábigos orientales en la placa; equivalente occidental: 22. Socotra. Formato nacional, en la medida en que todavía se expida allí. |
+| عدن | prefix | letters | Aden | Yemen | sí | En las placas de Adén desde 2021, junto con la palabra inglesa Aden. Sustituye al código numérico 3. Expedido por la administración de Adén bajo el Consejo de Transición del Sur; República de Yemen según el derecho internacional. |
+| Aden | prefix | letters | Aden | Yemen | sí | Nombre en inglés en las placas de Adén desde 2021. |
+| تعز | embedded | letters | Taiz | Yemen | sí | En las placas transitorias de la policía de tráfico de Taiz, junto a مؤقت. Formato expedido de facto, no una nueva placa nacional. |
+| حضرموت | embedded | letters | Hadhramaut | Yemen | sí | Nombre de la gobernación en las placas propias de Hadramaut. |
+| H | prefix | letters | Hadhramaut | Yemen | sí | Letra en la franja izquierda de las placas de Hadramaut. El color de la franja indica la clase de vehículo. |
+| شبوة | embedded | letters | Shabwah | Yemen | sí | En las placas propias de Shabwa desde febrero de 2020. |
+| W | prefix | letters | Shabwah | Yemen | sí | Letra en la franja izquierda de las placas de Shabwa desde febrero de 2020. |
+| مأرب | embedded | letters | Marib | Yemen | sí | En las placas propias de Marib desde 2019. |
+| M | prefix | letters | Marib | Yemen | sí | Letra en la franja izquierda de las placas de Marib. La misma letra M aparece también en las placas de al-Mahra; se distinguen por el nombre de la gobernación. |
+| المهرة | embedded | letters | Al Mahrah | Yemen | sí | Nombre de la gobernación en las placas propias de al-Mahra. |
+| M | prefix | letters | Al Mahrah | Yemen | sí | Letra en la franja izquierda de las placas de Mahra. La misma letra M aparece también en las placas de Marib; se distinguen por el nombre de la gobernación. |

@@ -35,7 +35,7 @@
 
 ## Sources
 
-# Sources BA (Bosnie-Herzégovine), consultées le 30.12.2026
+# Sources BA (Bosnie-Herzégovine), consultées le 30 décembre 2026
 
 ## Autres sources
 - https://plates.gaja.hu/bih/hb/codes.html

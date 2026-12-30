@@ -1,6 +1,6 @@
 # África
 
-- Registros: 2941 (1537 activos, 1404 inactivos)
+- Registros: 2.941 (1.537 activos, 1.404 inactivos)
 - Datos: [`africa.json`](../../data/continents/africa.json)
 
 ## Listas por país
@@ -648,7 +648,7 @@ Fuentes: [MA](../../sources/MA.md)
 
 **No registrado:** Ejército (`Z`, `T` con bandera), placas administrativas rojas, diplomáticos. Las placas transitorias `WW` más letra de provincia y las placas de concesionario `W` más letra de provincia usan las mismas seis letras y no se recogen de nuevo. `C` identificaba la dependencia de las Comoras y figura bajo KM; Mayotte está registrada bajo FR. `MA` era la serie de la administración colonial, no un código de provincia; en ella, la provincia se reconocía por el color de la placa.
 
-**Lagunas:** La serie de los años 1920 (`Nummer M-Ziffer`) se describe sin lista de códigos. Queda sin aclarar si las letras de provincia se usaban antes de la serie de alrededor de 1950. La fuente no indica la zona exacta de asignación de `H` y `R`.
+**Lagunas:** La serie de los años 1920 (`número M-dígito`) se describe sin lista de códigos. Queda sin aclarar si las letras de provincia se usaban antes de la serie de alrededor de 1950. La fuente no indica la zona exacta de asignación de `H` y `R`.
 
 Fuentes: [MG](../../sources/MG.md)
 
@@ -1227,7 +1227,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 
 ### Botsuana (BW)
 
-# Fuentes BW (consultadas el 30.12.2026)
+# Fuentes BW (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Botswana)
@@ -1549,7 +1549,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 
 ### Lesoto (LS)
 
-# Fuentes LS (consultadas el 30.12.2026)
+# Fuentes LS (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lesotho
 - https://globallicenseplates.com/en/countries/lesotho/
@@ -1663,7 +1663,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 
 ### Namibia (NA)
 
-# Fuentes NA (consultadas el 30.12.2026)
+# Fuentes NA (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
@@ -1897,7 +1897,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 
 ### Esuatini (SZ)
 
-# Fuentes SZ (consultadas el 30.12.2026)
+# Fuentes SZ (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
@@ -1991,7 +1991,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 
 ### Sudáfrica (ZA)
 
-# Fuentes ZA (consultadas el 30.12.2026)
+# Fuentes ZA (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
@@ -2144,178 +2144,178 @@ Fuentes: [ZW](../../sources/ZW.md)
 | BF | 30 | suffix | numbers | Zoundwéogo | Centre-Sud | sí | Código provincial. Statoids: usado en placas de matrícula. Serie desde 1995 aproximadamente, como prefijo; serie 2019, como sufijo. parent_region sigue la división regional anterior a la reforma de julio de 2025. |
 | BF | 1 | suffix | numbers | Ouagadougou | Burkina Faso | no | Histórico, Haute-Volta: a las letras HV les seguía un número de región o de ciudad. Matriculas del Mundo: 1 = Ouagadougou. |
 | BI | L | embedded | letters | Urundi | Burundi | no | Histórico. Desde finales de los años 1950 en el territorio en fideicomiso de Ruanda-Urundi: la letra L indicaba Urundi, la parte sur del territorio. Formato R/U L.9999. Fuente: rendszam.guru. |
-| BW | BPA | prefix | letters | Francistown | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPB | prefix | letters | Serowe | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPC | prefix | letters | Tuli Block | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPD | prefix | letters | Gaborone | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. En aquella época, también llamada Gaberones. |
-| BW | BPE | prefix | letters | Molepolole | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPF | prefix | letters | Lobatse | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Lobatsi. |
-| BW | BPG | prefix | letters | Kanye | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPH | prefix | letters | Tshabong | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Tsabong. |
-| BW | BPI | prefix | letters | Ghanzi | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPJ | prefix | letters | Maun | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPK | prefix | letters | Kasane | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BPL | prefix | letters | Mochudi | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
-| BW | BA | prefix | letters | Francistown | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BB | prefix | letters | Serowe | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BC | prefix | letters | Tuli Block | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BD | prefix | letters | Gaborone | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. A partir de 1984, una letra adicional como sufijo en Gaborone, por ejemplo BD 4762 D; en ese ejemplo, la D designa Gaborone. |
-| BW | BE | prefix | letters | Molepolole | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BF | prefix | letters | Lobatse | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BG | prefix | letters | Kanye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BH | prefix | letters | Tshabong | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BI | prefix | letters | Ghanzi | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BJ | prefix | letters | Maun | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BK | prefix | letters | Kasane | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BL | prefix | letters | Mochudi | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
-| BW | BM | prefix | letters | Mahalapye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BO | prefix | letters | Letlhakane | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BP | prefix | letters | Palapye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BR | prefix | letters | Tlokweng-Ramotswa | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BS | prefix | letters | Selebi Phikwe | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BT | prefix | letters | Tutume | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BW | BZ | prefix | letters | Gaborone | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. Segundo código de Gaborone, además de BD. |
-| CD | 01 | suffix | numbers | Kinshasa | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kinshasa. |
-| CD | 02 | suffix | numbers | Bas-Uele | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
-| CD | 03 | suffix | numbers | Équateur | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
-| CD | 04 | suffix | numbers | Haut-Lomami | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. Wikipedia, globallicenseplates, OpenVan y Plate Atlas: Haut-Lomami. rendszam.guru intercambia 04 y 05 y sitúa aquí Haut-Katanga. |
-| CD | 05 | suffix | numbers | Haut-Katanga | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. Wikipedia, globallicenseplates, OpenVan y Plate Atlas: Haut-Katanga. rendszam.guru intercambia 04 y 05 y sitúa aquí Haut-Lomami. |
-| CD | 06 | suffix | numbers | Haut-Uele | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
-| CD | 07 | suffix | numbers | Ituri | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
-| CD | 08 | suffix | numbers | Kasaï | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Occidental. |
-| CD | 09 | suffix | numbers | Kasaï-Oriental | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
-| CD | 10 | suffix | numbers | Kongo Central | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bas-Congo. |
-| CD | 11 | suffix | numbers | Kwango | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
-| CD | 12 | suffix | numbers | Kwilu | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
-| CD | 13 | suffix | numbers | Lomami | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
-| CD | 14 | suffix | numbers | Lualaba | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. |
-| CD | 15 | suffix | numbers | Kasaï-Central | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Occidental. |
-| CD | 16 | suffix | numbers | Mai-Ndombe | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
-| CD | 17 | suffix | numbers | Maniema | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Maniema. |
-| CD | 18 | suffix | numbers | Mongala | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
-| CD | 19 | suffix | numbers | Nord-Kivu | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Nord-Kivu. |
-| CD | 20 | suffix | numbers | Nord-Ubangi | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
-| CD | 21 | suffix | numbers | Sankuru | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
-| CD | 22 | suffix | numbers | Sud-Kivu | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Sud-Kivu. |
-| CD | 23 | suffix | numbers | Sud-Ubangi | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
-| CD | 24 | suffix | numbers | Tanganyika | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. |
-| CD | 25 | suffix | numbers | Tshopo | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
-| CD | 26 | suffix | numbers | Tshuapa | Demokratische Republik Kongo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
-| CD | BN | prefix | letters | Bandundu | Demokratische Republik Kongo | no | Histórico. 1980–2009. rendszam.guru escribe Bandudu. |
-| CD | BC | prefix | letters | Bas-Congo | Demokratische Republik Kongo | no | Histórico. 1997–2009. Sucesor de BZ. Hoy Kongo Central. |
-| CD | EQ | prefix | letters | Équateur | Demokratische Republik Kongo | no | Histórico. 1980 y 1997–2009. Wikipedia y rendszam.guru. El Decreto 0048 de 1996 indica EO. |
-| CD | KE | prefix | letters | Kasaï-Oriental | Demokratische Republik Kongo | no | Histórico. 1980–2009. |
-| CD | KN | prefix | letters | Kinshasa | Demokratische Republik Kongo | no | Histórico. 1980–2009. |
-| CD | KT | prefix | letters | Katanga | Demokratische Republik Kongo | no | Histórico. 1997–2009. Sucesor de SH. |
-| CD | KW | prefix | letters | Kasaï-Occidental | Demokratische Republik Kongo | no | Histórico. 1980–2009. |
-| CD | MN | prefix | letters | Maniema | Demokratische Republik Kongo | no | Histórico. A partir de 1988, tras la división de Kivu, hasta 2009. |
-| CD | NK | prefix | letters | Nord-Kivu | Demokratische Republik Kongo | no | Histórico. A partir de 1988, hasta 2009. |
-| CD | OR | prefix | letters | Orientale | Demokratische Republik Kongo | no | Histórico. 1997–2009. Sucesor de HZ. |
-| CD | SK | prefix | letters | Sud-Kivu | Demokratische Republik Kongo | no | Histórico. A partir de 1988, hasta 2009. |
-| CD | BZ | prefix | letters | Bas-Zaïre | Demokratische Republik Kongo | no | Histórico. Serie a partir de 1980 y Decreto 0048 del 22 de noviembre de 1996. Posteriormente BC. |
-| CD | EO | prefix | letters | Équateur | Demokratische Republik Kongo | no | Histórico. Solo el Decreto 0048 de 1996. Wikipedia, Wikipedia en alemán y rendszam.guru indican EQ para el mismo período. |
-| CD | HZ | prefix | letters | Haut-Zaïre | Demokratische Republik Kongo | no | Histórico. Serie a partir de 1980 y decreto de 1996. Posteriormente OR. |
-| CD | SH | prefix | letters | Shaba | Demokratische Republik Kongo | no | Histórico. Serie a partir de 1980 y decreto de 1996. Más tarde KT para Katanga. |
-| CD | KV | prefix | letters | Kivu | Demokratische Republik Kongo | no | Histórico, serie a partir de 1980. Sustituido en 1988 por MN, NK y SK. |
-| CD | C | prefix | letters | Province du Congo-Kasai | Demokratische Republik Kongo | no | Histórico, principios de los años 1920. Primera letra. |
-| CD | E | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
-| CD | K | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
-| CD | O | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
-| CD | B | prefix | letters | Province de Costermansville | Demokratische Republik Kongo | no | Histórico, tras la reforma administrativa de 1932. Primera letra. |
-| CD | C | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico, a partir de 1932 y en la serie de 1957. Primera letra. Europlate: C 23938, la C designaba Léopoldville. Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | E | prefix | letters | Province de Coquilhatville | Demokratische Republik Kongo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
-| CD | K | prefix | letters | Province d'Élisabethville | Demokratische Republik Kongo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
-| CD | L | prefix | letters | Province de Lusambo | Demokratische Republik Kongo | no | Histórico, tras la reforma de 1932. Primera letra. |
-| CD | O | prefix | letters | Province de Stanleyville | Demokratische Republik Kongo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
-| CD | B | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico, serie de 1957. Primera letra. |
-| CD | L | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico, serie de 1957. Primera letra. |
-| CD | B | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | D | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | E | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | F | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | G | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | H | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 8000–9999. |
-| CD | I | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | J | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | K | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | L | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | M | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | N | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | O | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | P | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 6000–9999. |
-| CD | R | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | S | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | F | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | G | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Worthpoint recoge una placa con G como District of Leopoldville. |
-| CD | H | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–7999. |
-| CD | J | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | K | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | L | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | N | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–3999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | N | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 4000–9999. |
-| CD | O | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | P | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–5999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. La descripción de un vendedor asigna P a Léopoldville, sin rango de números; esto contradice la tabla y no se ha adoptado. |
-| CD | Q | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | R | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | S | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | T | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–4999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Europlate afirma, sin rango de números, que T designaba Kasaï en uno de los tipos de placas expedidos en el Congo Belga. |
-| CD | T | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 5000–9999. Europlate indica T para Kasaï, sin dividir el rango de números. |
-| CD | U | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | V | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | W | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
-| CD | Z | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 1000–2099. |
-| CD | Z | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 2100–2399. |
-| CD | Z | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 2400–2699. |
-| CD | Z | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 2700–2849. |
-| CD | Z | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 2850–3349. |
-| CD | Z | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Histórico, 1958–1963, solo remolques. Números 3350–3499. |
-| CF | BB | suffix | letters | Bamingui-Bangoran | Zentralafrikanische Republik | sí | Dos últimas letras. Desde la serie de 1984 y en el formato CEMAC desde 2006. |
-| CF | BG | suffix | letters | Bangui | Zentralafrikanische Republik | sí | Desde 1992, solo la capital. rendszam.guru: 1984–1992, código compartido por Bangui y Ombella-M'Poko. |
-| CF | BK | suffix | letters | Basse-Kotto | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | HB | suffix | letters | Haut-Mbomou | Zentralafrikanische Republik | sí | Código actual en las listas de Wikipedia. Algunas listas de coleccionistas más antiguas indican HM. |
-| CF | HK | suffix | letters | Haute-Kotto | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | KG | suffix | letters | Kémo | Zentralafrikanische Republik | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica KG solo hasta 1992 y después KE; esta discrepancia no se ha adoptado. |
-| CF | LB | suffix | letters | Lobaye | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | MB | suffix | letters | Mbomou | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | MK | suffix | letters | Mambéré-Kadéï | Zentralafrikanische Republik | sí | Código actual. Antes del cambio de nombre de 1992, la prefectura se llamaba Haute-Sangha y usaba el código HS. |
-| CF | MP | suffix | letters | Ombella-M'Poko | Zentralafrikanische Republik | sí | Según rendszam.guru, código propio solo desde 1992; anteriormente BG. |
-| CF | NG | suffix | letters | Nana-Grébizi | Zentralafrikanische Republik | sí | Código actual. Anteriormente Gribingui économique, con KB. |
-| CF | SE | suffix | letters | Sangha-Mbaéré | Zentralafrikanische Republik | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica SE solo hasta 1992 y después SM; esta discrepancia no se ha adoptado. kingkong todavía denomina Sangha Économique a SE. |
-| CF | UA | suffix | letters | Ouham | Zentralafrikanische Republik | sí | Código actual. Algunas listas más antiguas indican AC. |
-| CF | UK | suffix | letters | Ouaka | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | UP | suffix | letters | Ouham-Pendé | Zentralafrikanische Republik | sí | Código actual. Algunas listas más antiguas indican OP. |
-| CF | VK | suffix | letters | Vakaga | Zentralafrikanische Republik | sí | Desde 1984. |
-| CF | AC | suffix | letters | Ouham | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: código anterior a 2006, ya no se asigna. rendszam.guru ya recoge UA para 1984. |
-| CF | HM | suffix | letters | Haut-Mbomou | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge HB para 1984. |
-| CF | HS | suffix | letters | Haute-Sangha | Zentralafrikanische Republik | no | Histórico, hasta el cambio de nombre a Mambéré-Kadéï. kingkong, OpenVan y rendszam.guru. |
-| CF | KB | suffix | letters | Gribingui économique | Zentralafrikanische Republik | no | Histórico, hasta el cambio de nombre a Nana-Grébizi. kingkong, OpenVan y rendszam.guru. |
-| CF | NM | suffix | letters | Nana-Mambéré | Zentralafrikanische Republik | no | OpenVan: código anterior a 2006, ya no se asigna. Las listas de códigos actuales de Wikipedia no contienen NM. rendszam.guru y globalplatecollector siguen recogiendo NM como vigente. |
-| CF | OP | suffix | letters | Ouham-Pendé | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge UP para 1984. |
+| BW | BPA | prefix | letters | Francistown | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPB | prefix | letters | Serowe | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPC | prefix | letters | Tuli Block | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPD | prefix | letters | Gaborone | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. En aquella época, también llamada Gaberones. |
+| BW | BPE | prefix | letters | Molepolole | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPF | prefix | letters | Lobatse | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Lobatsi. |
+| BW | BPG | prefix | letters | Kanye | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPH | prefix | letters | Tshabong | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Tsabong. |
+| BW | BPI | prefix | letters | Ghanzi | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPJ | prefix | letters | Maun | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPK | prefix | letters | Kasane | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BPL | prefix | letters | Mochudi | Botsuana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BW | BA | prefix | letters | Francistown | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BB | prefix | letters | Serowe | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BC | prefix | letters | Tuli Block | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BD | prefix | letters | Gaborone | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. A partir de 1984, una letra adicional como sufijo en Gaborone, por ejemplo BD 4762 D; en ese ejemplo, la D designa Gaborone. |
+| BW | BE | prefix | letters | Molepolole | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BF | prefix | letters | Lobatse | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BG | prefix | letters | Kanye | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BH | prefix | letters | Tshabong | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BI | prefix | letters | Ghanzi | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BJ | prefix | letters | Maun | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BK | prefix | letters | Kasane | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BL | prefix | letters | Mochudi | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BW | BM | prefix | letters | Mahalapye | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BO | prefix | letters | Letlhakane | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BP | prefix | letters | Palapye | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BR | prefix | letters | Tlokweng-Ramotswa | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BS | prefix | letters | Selebi Phikwe | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BT | prefix | letters | Tutume | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BW | BZ | prefix | letters | Gaborone | Botsuana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. Segundo código de Gaborone, además de BD. |
+| CD | 01 | suffix | numbers | Kinshasa | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kinshasa. |
+| CD | 02 | suffix | numbers | Bas-Uele | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
+| CD | 03 | suffix | numbers | Équateur | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
+| CD | 04 | suffix | numbers | Haut-Lomami | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. Wikipedia, globallicenseplates, OpenVan y Plate Atlas: Haut-Lomami. rendszam.guru intercambia 04 y 05 y sitúa aquí Haut-Katanga. |
+| CD | 05 | suffix | numbers | Haut-Katanga | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. Wikipedia, globallicenseplates, OpenVan y Plate Atlas: Haut-Katanga. rendszam.guru intercambia 04 y 05 y sitúa aquí Haut-Lomami. |
+| CD | 06 | suffix | numbers | Haut-Uele | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
+| CD | 07 | suffix | numbers | Ituri | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
+| CD | 08 | suffix | numbers | Kasaï | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Occidental. |
+| CD | 09 | suffix | numbers | Kasaï-Oriental | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
+| CD | 10 | suffix | numbers | Kongo Central | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bas-Congo. |
+| CD | 11 | suffix | numbers | Kwango | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
+| CD | 12 | suffix | numbers | Kwilu | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
+| CD | 13 | suffix | numbers | Lomami | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
+| CD | 14 | suffix | numbers | Lualaba | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. |
+| CD | 15 | suffix | numbers | Kasaï-Central | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Occidental. |
+| CD | 16 | suffix | numbers | Mai-Ndombe | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Bandundu. |
+| CD | 17 | suffix | numbers | Maniema | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Maniema. |
+| CD | 18 | suffix | numbers | Mongala | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
+| CD | 19 | suffix | numbers | Nord-Kivu | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Nord-Kivu. |
+| CD | 20 | suffix | numbers | Nord-Ubangi | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
+| CD | 21 | suffix | numbers | Sankuru | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Kasaï-Oriental. |
+| CD | 22 | suffix | numbers | Sud-Kivu | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Sud-Kivu. |
+| CD | 23 | suffix | numbers | Sud-Ubangi | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
+| CD | 24 | suffix | numbers | Tanganyika | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Katanga. |
+| CD | 25 | suffix | numbers | Tshopo | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Orientale. |
+| CD | 26 | suffix | numbers | Tshuapa | República Democrática del Congo | sí | En el campo derecho desde 2009; no es una franja azul. Antigua provincia: Équateur. |
+| CD | BN | prefix | letters | Bandundu | República Democrática del Congo | no | Histórico. 1980–2009. rendszam.guru escribe Bandudu. |
+| CD | BC | prefix | letters | Bas-Congo | República Democrática del Congo | no | Histórico. 1997–2009. Sucesor de BZ. Hoy Kongo Central. |
+| CD | EQ | prefix | letters | Équateur | República Democrática del Congo | no | Histórico. 1980 y 1997–2009. Wikipedia y rendszam.guru. El Decreto 0048 de 1996 indica EO. |
+| CD | KE | prefix | letters | Kasaï-Oriental | República Democrática del Congo | no | Histórico. 1980–2009. |
+| CD | KN | prefix | letters | Kinshasa | República Democrática del Congo | no | Histórico. 1980–2009. |
+| CD | KT | prefix | letters | Katanga | República Democrática del Congo | no | Histórico. 1997–2009. Sucesor de SH. |
+| CD | KW | prefix | letters | Kasaï-Occidental | República Democrática del Congo | no | Histórico. 1980–2009. |
+| CD | MN | prefix | letters | Maniema | República Democrática del Congo | no | Histórico. A partir de 1988, tras la división de Kivu, hasta 2009. |
+| CD | NK | prefix | letters | Nord-Kivu | República Democrática del Congo | no | Histórico. A partir de 1988, hasta 2009. |
+| CD | OR | prefix | letters | Orientale | República Democrática del Congo | no | Histórico. 1997–2009. Sucesor de HZ. |
+| CD | SK | prefix | letters | Sud-Kivu | República Democrática del Congo | no | Histórico. A partir de 1988, hasta 2009. |
+| CD | BZ | prefix | letters | Bas-Zaïre | República Democrática del Congo | no | Histórico. Serie a partir de 1980 y Decreto 0048 del 22 de noviembre de 1996. Posteriormente BC. |
+| CD | EO | prefix | letters | Équateur | República Democrática del Congo | no | Histórico. Solo el Decreto 0048 de 1996. Wikipedia, Wikipedia en alemán y rendszam.guru indican EQ para el mismo período. |
+| CD | HZ | prefix | letters | Haut-Zaïre | República Democrática del Congo | no | Histórico. Serie a partir de 1980 y decreto de 1996. Posteriormente OR. |
+| CD | SH | prefix | letters | Shaba | República Democrática del Congo | no | Histórico. Serie a partir de 1980 y decreto de 1996. Más tarde KT para Katanga. |
+| CD | KV | prefix | letters | Kivu | República Democrática del Congo | no | Histórico, serie a partir de 1980. Sustituido en 1988 por MN, NK y SK. |
+| CD | C | prefix | letters | Province du Congo-Kasai | República Democrática del Congo | no | Histórico, principios de los años 1920. Primera letra. |
+| CD | E | prefix | letters | Province de l'Équateur | República Democrática del Congo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
+| CD | K | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
+| CD | O | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico, a partir de los años 1920 y en la serie de 1957. Primera letra. |
+| CD | B | prefix | letters | Province de Costermansville | República Democrática del Congo | no | Histórico, tras la reforma administrativa de 1932. Primera letra. |
+| CD | C | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico, a partir de 1932 y en la serie de 1957. Primera letra. Europlate: C 23938, la C designaba Léopoldville. Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | E | prefix | letters | Province de Coquilhatville | República Democrática del Congo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
+| CD | K | prefix | letters | Province d'Élisabethville | República Democrática del Congo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
+| CD | L | prefix | letters | Province de Lusambo | República Democrática del Congo | no | Histórico, tras la reforma de 1932. Primera letra. |
+| CD | O | prefix | letters | Province de Stanleyville | República Democrática del Congo | no | Histórico, tras la reforma de 1932. La provincia lleva el nombre de su capital. |
+| CD | B | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico, serie de 1957. Primera letra. |
+| CD | L | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico, serie de 1957. Primera letra. |
+| CD | B | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | D | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | E | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Números 100–999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | F | prefix | letters | Province de l'Équateur | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | G | prefix | letters | Province de l'Équateur | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | H | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 8000–9999. |
+| CD | I | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | J | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | K | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | L | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | M | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | N | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | O | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | P | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Histórico 1958–1963, otros vehículos. Números 6000–9999. |
+| CD | R | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | S | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico, 1958–1963, motocicleta. Primera de las dos letras. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | F | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | G | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Worthpoint recoge una placa con G como District of Leopoldville. |
+| CD | H | prefix | letters | Province de l'Équateur | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–7999. |
+| CD | J | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | K | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | L | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | N | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–3999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | N | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 4000–9999. |
+| CD | O | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | P | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–5999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. La descripción de un vendedor asigna P a Léopoldville, sin rango de números; esto contradice la tabla y no se ha adoptado. |
+| CD | Q | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | R | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | S | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | T | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–4999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. Europlate afirma, sin rango de números, que T designaba Kasaï en uno de los tipos de placas expedidos en el Congo Belga. |
+| CD | T | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 5000–9999. Europlate indica T para Kasaï, sin dividir el rango de números. |
+| CD | U | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | V | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | W | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico 1958–1963, otros vehículos. Números 1000–9999. Las celdas vacías de la tabla de rendszam.guru se han interpretado como continuación de la celda combinada. |
+| CD | Z | prefix | letters | Province de Léopoldville | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 1000–2099. |
+| CD | Z | prefix | letters | Province de l'Équateur | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 2100–2399. |
+| CD | Z | prefix | letters | Province orientale | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 2400–2699. |
+| CD | Z | prefix | letters | Province de Kivu | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 2700–2849. |
+| CD | Z | prefix | letters | Province du Katanga | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 2850–3349. |
+| CD | Z | prefix | letters | Province du Kasaï | República Democrática del Congo | no | Histórico, 1958–1963, solo remolques. Números 3350–3499. |
+| CF | BB | suffix | letters | Bamingui-Bangoran | República Centroafricana | sí | Dos últimas letras. Desde la serie de 1984 y en el formato CEMAC desde 2006. |
+| CF | BG | suffix | letters | Bangui | República Centroafricana | sí | Desde 1992, solo la capital. rendszam.guru: 1984–1992, código compartido por Bangui y Ombella-M'Poko. |
+| CF | BK | suffix | letters | Basse-Kotto | República Centroafricana | sí | Desde 1984. |
+| CF | HB | suffix | letters | Haut-Mbomou | República Centroafricana | sí | Código actual en las listas de Wikipedia. Algunas listas de coleccionistas más antiguas indican HM. |
+| CF | HK | suffix | letters | Haute-Kotto | República Centroafricana | sí | Desde 1984. |
+| CF | KG | suffix | letters | Kémo | República Centroafricana | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica KG solo hasta 1992 y después KE; esta discrepancia no se ha adoptado. |
+| CF | LB | suffix | letters | Lobaye | República Centroafricana | sí | Desde 1984. |
+| CF | MB | suffix | letters | Mbomou | República Centroafricana | sí | Desde 1984. |
+| CF | MK | suffix | letters | Mambéré-Kadéï | República Centroafricana | sí | Código actual. Antes del cambio de nombre de 1992, la prefectura se llamaba Haute-Sangha y usaba el código HS. |
+| CF | MP | suffix | letters | Ombella-M'Poko | República Centroafricana | sí | Según rendszam.guru, código propio solo desde 1992; anteriormente BG. |
+| CF | NG | suffix | letters | Nana-Grébizi | República Centroafricana | sí | Código actual. Anteriormente Gribingui économique, con KB. |
+| CF | SE | suffix | letters | Sangha-Mbaéré | República Centroafricana | sí | Wikipedia, globallicenseplates y OpenVan. rendszam.guru indica SE solo hasta 1992 y después SM; esta discrepancia no se ha adoptado. kingkong todavía denomina Sangha Économique a SE. |
+| CF | UA | suffix | letters | Ouham | República Centroafricana | sí | Código actual. Algunas listas más antiguas indican AC. |
+| CF | UK | suffix | letters | Ouaka | República Centroafricana | sí | Desde 1984. |
+| CF | UP | suffix | letters | Ouham-Pendé | República Centroafricana | sí | Código actual. Algunas listas más antiguas indican OP. |
+| CF | VK | suffix | letters | Vakaga | República Centroafricana | sí | Desde 1984. |
+| CF | AC | suffix | letters | Ouham | República Centroafricana | no | Histórico. kingkong y OpenVan: código anterior a 2006, ya no se asigna. rendszam.guru ya recoge UA para 1984. |
+| CF | HM | suffix | letters | Haut-Mbomou | República Centroafricana | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge HB para 1984. |
+| CF | HS | suffix | letters | Haute-Sangha | República Centroafricana | no | Histórico, hasta el cambio de nombre a Mambéré-Kadéï. kingkong, OpenVan y rendszam.guru. |
+| CF | KB | suffix | letters | Gribingui économique | República Centroafricana | no | Histórico, hasta el cambio de nombre a Nana-Grébizi. kingkong, OpenVan y rendszam.guru. |
+| CF | NM | suffix | letters | Nana-Mambéré | República Centroafricana | no | OpenVan: código anterior a 2006, ya no se asigna. Las listas de códigos actuales de Wikipedia no contienen NM. rendszam.guru y globalplatecollector siguen recogiendo NM como vigente. |
+| CF | OP | suffix | letters | Ouham-Pendé | República Centroafricana | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya recoge UP para 1984. |
 | CF | 5 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito, 5 o 6, indicaba Oubangui-Chari. Se desconoce la subdivisión más detallada. |
 | CF | 6 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. Segundo dígito inicial conocido para Oubangui-Chari. |
 | CF | OC | prefix | letters | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. No se conoce una asignación más detallada a localidades. |
 | CG | 1 | suffix | numbers | Nkayi | Bouenza | sí | Desde la asignación de 1982. Código de ciudad. El decreto de 1959 asignaba el 1 a la Préfecture de l'Alima-Léfini. |
-| CG | 2 | suffix | numbers | Lékoumou | Republik Kongo | sí | Desde 1982. En 1959, el 2 correspondía a la Préfecture de la Bouenza-Louessé. |
+| CG | 2 | suffix | numbers | Lékoumou | República del Congo | sí | Desde 1982. En 1959, el 2 correspondía a la Préfecture de la Bouenza-Louessé. |
 | CG | 3 | suffix | numbers | Ouesso | Sangha | sí | Desde 1982. Código de ciudad. En 1959, el 3 correspondía a la Préfecture du Djoué. |
-| CG | 4 | suffix | numbers | Brazzaville | Republik Kongo | sí | Desde al menos 1982. En 1959, Commune de Brazzaville. |
-| CG | 5 | suffix | numbers | Kouilou | Republik Kongo | sí | Desde al menos 1959. |
-| CG | 6 | suffix | numbers | Pointe-Noire | Republik Kongo | sí | Desde al menos 1959. globallicenseplates muestra la placa 663 AK 6 de los años 1960–1982, con el dígito final 6 para Pointe-Noire. |
-| CG | 7 | suffix | numbers | Likouala | Republik Kongo | sí | Desde al menos 1959. |
-| CG | 8 | suffix | numbers | Cuvette | Republik Kongo | sí | Desde 1982. En 1959, el 8 correspondía a la Préfecture de la Likouala-Mossaka. Cuvette-Ouest, segregada en 1995, no tiene código propio en las listas actuales. |
-| CG | 9 | suffix | numbers | Niari | Republik Kongo | sí | Desde al menos 1959. Wikipedia escribe Nyari. |
+| CG | 4 | suffix | numbers | Brazzaville | República del Congo | sí | Desde al menos 1982. En 1959, Commune de Brazzaville. |
+| CG | 5 | suffix | numbers | Kouilou | República del Congo | sí | Desde al menos 1959. |
+| CG | 6 | suffix | numbers | Pointe-Noire | República del Congo | sí | Desde al menos 1959. globallicenseplates muestra la placa 663 AK 6 de los años 1960–1982, con el dígito final 6 para Pointe-Noire. |
+| CG | 7 | suffix | numbers | Likouala | República del Congo | sí | Desde al menos 1959. |
+| CG | 8 | suffix | numbers | Cuvette | República del Congo | sí | Desde 1982. En 1959, el 8 correspondía a la Préfecture de la Likouala-Mossaka. Cuvette-Ouest, segregada en 1995, no tiene código propio en las listas actuales. |
+| CG | 9 | suffix | numbers | Niari | República del Congo | sí | Desde al menos 1959. Wikipedia escribe Nyari. |
 | CG | 10 | suffix | numbers | Dolisie | Niari | sí | Código de ciudad. Anteriormente Loubomo; cambio de nombre en 1991. En 1959, Commune de Dolisie. |
-| CG | 11 | suffix | numbers | Bouenza | Republik Kongo | sí | Desde 1982. En 1959, el 11 correspondía a la Préfecture du Niari-Bouenza. |
-| CG | 12 | suffix | numbers | Pool | Republik Kongo | sí | Desde 1982. En 1959, el 12 correspondía a la Préfecture de la Nyanga-Louessé y el 13 a Pool. |
-| CG | 13 | suffix | numbers | Sangha | Republik Kongo | sí | Desde 1982. En 1959, el 13 correspondía a Pool y el 14 a Sangha. Wikipedia escribe Sanga. |
-| CG | 14 | suffix | numbers | Plateaux | Republik Kongo | sí | Desde 1982. En 1959, el 14 correspondía a Sangha. Wikipedia escribe Plateau. En 2024 se redujo el territorio de Plateaux; no se conoce ningún código nuevo. |
-| CG | 1 | suffix | numbers | Préfecture de l'Alima-Léfini | Republik Kongo | no | Histórico, Decreto n.º 261-59, de 29 de diciembre de 1959, artículo 4. |
-| CG | 2 | suffix | numbers | Préfecture de la Bouenza-Louessé | Republik Kongo | no | Histórico, decreto de 1959. |
-| CG | 3 | suffix | numbers | Préfecture du Djoué | Republik Kongo | no | Histórico, decreto de 1959. |
-| CG | 8 | suffix | numbers | Préfecture de la Likouala-Mossaka | Republik Kongo | no | Histórico, decreto de 1959. |
-| CG | 11 | suffix | numbers | Préfecture du Niari-Bouenza | Republik Kongo | no | Histórico, decreto de 1959. |
-| CG | 12 | suffix | numbers | Préfecture de la Nyanga-Louessé | Republik Kongo | no | Histórico, decreto de 1959. |
-| CG | 13 | suffix | numbers | Préfecture du Pool | Republik Kongo | no | Histórico, decreto de 1959. Posteriormente, el número pasó a ser el 12. |
-| CG | 14 | suffix | numbers | Préfecture de la Sangha | Republik Kongo | no | Histórico, decreto de 1959. Posteriormente, el número pasó a ser el 13. |
+| CG | 11 | suffix | numbers | Bouenza | República del Congo | sí | Desde 1982. En 1959, el 11 correspondía a la Préfecture du Niari-Bouenza. |
+| CG | 12 | suffix | numbers | Pool | República del Congo | sí | Desde 1982. En 1959, el 12 correspondía a la Préfecture de la Nyanga-Louessé y el 13 a Pool. |
+| CG | 13 | suffix | numbers | Sangha | República del Congo | sí | Desde 1982. En 1959, el 13 correspondía a Pool y el 14 a Sangha. Wikipedia escribe Sanga. |
+| CG | 14 | suffix | numbers | Plateaux | República del Congo | sí | Desde 1982. En 1959, el 14 correspondía a Sangha. Wikipedia escribe Plateau. En 2024 se redujo el territorio de Plateaux; no se conoce ningún código nuevo. |
+| CG | 1 | suffix | numbers | Préfecture de l'Alima-Léfini | República del Congo | no | Histórico, Decreto n.º 261-59, de 29 de diciembre de 1959, artículo 4. |
+| CG | 2 | suffix | numbers | Préfecture de la Bouenza-Louessé | República del Congo | no | Histórico, decreto de 1959. |
+| CG | 3 | suffix | numbers | Préfecture du Djoué | República del Congo | no | Histórico, decreto de 1959. |
+| CG | 8 | suffix | numbers | Préfecture de la Likouala-Mossaka | República del Congo | no | Histórico, decreto de 1959. |
+| CG | 11 | suffix | numbers | Préfecture du Niari-Bouenza | República del Congo | no | Histórico, decreto de 1959. |
+| CG | 12 | suffix | numbers | Préfecture de la Nyanga-Louessé | República del Congo | no | Histórico, decreto de 1959. |
+| CG | 13 | suffix | numbers | Préfecture du Pool | República del Congo | no | Histórico, decreto de 1959. Posteriormente, el número pasó a ser el 12. |
+| CG | 14 | suffix | numbers | Préfecture de la Sangha | República del Congo | no | Histórico, decreto de 1959. Posteriormente, el número pasó a ser el 13. |
 | CG | 3 | prefix | numbers | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito identificaba el Congo Medio. Se desconoce la subdivisión más detallada. |
 | CG | BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Conocido solo como código del Congo Medio, sin una adscripción geográfica más precisa. |
 | CG | BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Sin una adscripción geográfica más precisa. |
@@ -2330,23 +2330,23 @@ Fuentes: [ZW](../../sources/ZW.md)
 | CI | 08 | suffix | numbers | Bondoukou | Côte d'Ivoire | sí | Zona de matriculación. Desde el 1 de junio de 2023, a la derecha debajo de CI en las placas AA-123-AA. Anteriormente, sufijo de las placas azules a partir de 1992. Denominación anterior de la zona: Nord-Est. |
 | CI | 09 | suffix | numbers | San-Pédro | Côte d'Ivoire | sí | Zona de matriculación. Desde el 1 de junio de 2023, a la derecha debajo de CI en las placas AA-123-AA. Anteriormente, sufijo de las placas azules a partir de 1992. Grafía oficial en la tabla: SAN PEDRO. |
 | CI | 10 | suffix | numbers | Odienné | Côte d'Ivoire | sí | Zona de matriculación. Desde el 1 de junio de 2023, a la derecha debajo de CI en las placas AA-123-AA. Anteriormente, sufijo de las placas azules a partir de 1992. Denominación anterior de la zona: Nord-Ouest. |
-| CM | AD | prefix | letters | Région de l'Adamaoua | Kamerun | sí | Prefijo de las placas ordinarias desde 1985. Hasta 2008 la entidad se llamaba Province de l'Adamaoua. |
-| CM | CE | prefix | letters | Région du Centre | Kamerun | sí | Desde 1985. Hasta 2008, Province du Centre. |
-| CM | EN | prefix | letters | Région de l'Extrême-Nord | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Extrême-Nord. |
-| CM | ES | prefix | letters | Région de l'Est | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Est. |
-| CM | LT | prefix | letters | Région du Littoral | Kamerun | sí | Desde 1985. Hasta 2008, Province du Littoral. |
-| CM | NO | prefix | letters | Région du Nord | Kamerun | sí | Desde 1985. Hasta 2008, Province du Nord. |
-| CM | NW | prefix | letters | Région du Nord-Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Northwest Province. |
-| CM | OU | prefix | letters | Région de l'Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Ouest. |
-| CM | SU | prefix | letters | Région du Sud | Kamerun | sí | Desde 1985. Hasta 2008, Province du Sud. |
-| CM | SW | prefix | letters | Région du Sud-Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Southwest Province. |
-| CM | C | prefix | letters | Province du Centre-Sud | Kamerun | no | Histórico, para Centre-Sud hasta 1976; después sustituido por CS. Europlate indica C para la Central Region. |
-| CM | CS | prefix | letters | Province du Centre-Sud | Kamerun | no | Histórico, desde 1976 hasta la introducción de los códigos de dos letras en 1985. |
-| CM | E | prefix | letters | Province de l'Est | Kamerun | no | Histórico, sistema anterior a 1985. |
-| CM | L | prefix | letters | Province du Littoral | Kamerun | no | Histórico, sistema anterior a 1985. |
-| CM | N | prefix | letters | Province du Nord | Kamerun | no | Histórico, sistema anterior a 1985. Europlate confirma N para la región del Norte. |
-| CM | O | prefix | letters | Province de l'Ouest | Kamerun | no | Histórico, sistema anterior a 1985. |
-| CM | W | prefix | letters | North-West and South-West Province | Kamerun | no | Histórico hasta 1985. rendszam.guru: código común de los antiguos territorios británicos. kingkong asigna W solo a Sud-Ouest. Europlate: W = Western Region, Buea, placa W 2326 A de 1963. |
+| CM | AD | prefix | letters | Région de l'Adamaoua | Camerún | sí | Prefijo de las placas ordinarias desde 1985. Hasta 2008 la entidad se llamaba Province de l'Adamaoua. |
+| CM | CE | prefix | letters | Région du Centre | Camerún | sí | Desde 1985. Hasta 2008, Province du Centre. |
+| CM | EN | prefix | letters | Région de l'Extrême-Nord | Camerún | sí | Desde 1985. Hasta 2008, Province de l'Extrême-Nord. |
+| CM | ES | prefix | letters | Région de l'Est | Camerún | sí | Desde 1985. Hasta 2008, Province de l'Est. |
+| CM | LT | prefix | letters | Région du Littoral | Camerún | sí | Desde 1985. Hasta 2008, Province du Littoral. |
+| CM | NO | prefix | letters | Région du Nord | Camerún | sí | Desde 1985. Hasta 2008, Province du Nord. |
+| CM | NW | prefix | letters | Région du Nord-Ouest | Camerún | sí | Desde 1985. Hasta 2008, Northwest Province. |
+| CM | OU | prefix | letters | Région de l'Ouest | Camerún | sí | Desde 1985. Hasta 2008, Province de l'Ouest. |
+| CM | SU | prefix | letters | Région du Sud | Camerún | sí | Desde 1985. Hasta 2008, Province du Sud. |
+| CM | SW | prefix | letters | Région du Sud-Ouest | Camerún | sí | Desde 1985. Hasta 2008, Southwest Province. |
+| CM | C | prefix | letters | Province du Centre-Sud | Camerún | no | Histórico, para Centre-Sud hasta 1976; después sustituido por CS. Europlate indica C para la Central Region. |
+| CM | CS | prefix | letters | Province du Centre-Sud | Camerún | no | Histórico, desde 1976 hasta la introducción de los códigos de dos letras en 1985. |
+| CM | E | prefix | letters | Province de l'Est | Camerún | no | Histórico, sistema anterior a 1985. |
+| CM | L | prefix | letters | Province du Littoral | Camerún | no | Histórico, sistema anterior a 1985. |
+| CM | N | prefix | letters | Province du Nord | Camerún | no | Histórico, sistema anterior a 1985. Europlate confirma N para la región del Norte. |
+| CM | O | prefix | letters | Province de l'Ouest | Camerún | no | Histórico, sistema anterior a 1985. |
+| CM | W | prefix | letters | North-West and South-West Province | Camerún | no | Histórico hasta 1985. rendszam.guru: código común de los antiguos territorios británicos. kingkong asigna W solo a Sud-Ouest. Europlate: W = Western Region, Buea, placa W 2326 A de 1963. |
 | CV | BR | prefix | letters | Brava | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. Author and Book Info pone un signo de interrogación junto a este código; Wikipedia en inglés y Matriculas del Mundo lo recogen sin reservas. |
 | CV | BV | prefix | letters | Boa Vista | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |
 | CV | FG | prefix | letters | Fogo | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. |
@@ -2358,135 +2358,135 @@ Fuentes: [ZW](../../sources/ZW.md)
 | CV | SV | prefix | letters | São Vicente | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |
 | CV | CVB | prefix | letters | Ilhas de Barlavento | Cabo Verde | no | Histórico, hasta aproximadamente 1993: tercera letra B en el sistema portugués de ultramar CVx. Barlavento. |
 | CV | CVS | prefix | letters | Ilhas de Sotavento | Cabo Verde | no | Histórico, hasta aproximadamente 1993: tercera letra S en el sistema CVx. Sotavento. Ejemplo: CVS-7840. |
-| DZ | 01 | suffix | numbers | Adrar | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 02 | suffix | numbers | Chlef | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 03 | suffix | numbers | Laghouat | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 04 | suffix | numbers | Oum El Bouaghi | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 05 | suffix | numbers | Batna | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 06 | suffix | numbers | Béjaïa | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 07 | suffix | numbers | Biskra | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 08 | suffix | numbers | Béchar | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 09 | suffix | numbers | Blida | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 10 | suffix | numbers | Bouira | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 11 | suffix | numbers | Tamanrasset | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 12 | suffix | numbers | Tébessa | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 13 | suffix | numbers | Tlemcen | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 14 | suffix | numbers | Tiaret | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 15 | suffix | numbers | Tizi Ouzou | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 16 | suffix | numbers | Alger | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. En Alger, el número de serie tiene seis dígitos; en los demás casos, cinco. |
-| DZ | 17 | suffix | numbers | Djelfa | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 18 | suffix | numbers | Jijel | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 19 | suffix | numbers | Sétif | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 20 | suffix | numbers | Saïda | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 21 | suffix | numbers | Skikda | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 22 | suffix | numbers | Sidi Bel Abbès | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 23 | suffix | numbers | Annaba | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 24 | suffix | numbers | Guelma | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 25 | suffix | numbers | Constantine | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 26 | suffix | numbers | Médéa | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 27 | suffix | numbers | Mostaganem | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 28 | suffix | numbers | M'Sila | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 29 | suffix | numbers | Mascara | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 30 | suffix | numbers | Ouargla | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 31 | suffix | numbers | Oran | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 32 | suffix | numbers | El Bayadh | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 33 | suffix | numbers | Illizi | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 34 | suffix | numbers | Bordj Bou Arreridj | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 35 | suffix | numbers | Boumerdès | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 36 | suffix | numbers | El Tarf | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 37 | suffix | numbers | Tindouf | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 38 | suffix | numbers | Tissemsilt | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 39 | suffix | numbers | El Oued | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 40 | suffix | numbers | Khenchela | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 41 | suffix | numbers | Souk Ahras | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 42 | suffix | numbers | Tipaza | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 43 | suffix | numbers | Mila | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 44 | suffix | numbers | Aïn Defla | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 45 | suffix | numbers | Naâma | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 46 | suffix | numbers | Aïn Témouchent | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 47 | suffix | numbers | Ghardaïa | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 48 | suffix | numbers | Relizane | Algerien | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 49 | suffix | numbers | Timimoun | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 50 | suffix | numbers | Bordj Badji Mokhtar | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 51 | suffix | numbers | Ouled Djellal | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 52 | suffix | numbers | Béni Abbès | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 53 | suffix | numbers | In Salah | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 54 | suffix | numbers | In Guezzam | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 55 | suffix | numbers | Touggourt | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 56 | suffix | numbers | Djanet | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 57 | suffix | numbers | El M'Ghair | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 58 | suffix | numbers | El Meniaa | Algerien | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
-| DZ | 59 | suffix | numbers | Aflou | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 60 | suffix | numbers | Barika | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 61 | suffix | numbers | El Kantara | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 62 | suffix | numbers | Bir El Ater | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 63 | suffix | numbers | El Aricha | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 64 | suffix | numbers | Ksar Chellala | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 65 | suffix | numbers | Aïn Ouessara | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 66 | suffix | numbers | Messaad | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 67 | suffix | numbers | Ksar El Boukhari | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 68 | suffix | numbers | Bou Saâda | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 69 | suffix | numbers | El Abiodh Sidi Cheikh | Algerien | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
-| DZ | 91 | suffix | numbers | Alger | Algerien | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
-| DZ | 92 | suffix | numbers | Oran | Algerien | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
-| DZ | 93 | suffix | numbers | Constantine | Algerien | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
-| DZ | 94 | suffix | numbers | Territoires du Sud | Algerien | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
-| DZ | 9A | suffix | alphanumeric | Alger | Algerien | no | Histórico, de 1957 a 1963, sucesor del 91. |
-| DZ | 9B | suffix | alphanumeric | Batna | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9C | suffix | alphanumeric | Bône | Algerien | no | Histórico, de 1957 a 1963. Hoy Annaba. |
-| DZ | 9D | suffix | alphanumeric | Constantine | Algerien | no | Histórico, de 1957 a 1963, sucesor del 93. |
-| DZ | 9E | suffix | alphanumeric | Médéa | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9F | suffix | alphanumeric | Mostaganem | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9G | suffix | alphanumeric | Oran | Algerien | no | Histórico, de 1957 a 1963, sucesor del 92. |
-| DZ | 9H | suffix | alphanumeric | Orléansville | Algerien | no | Histórico, de 1957 a 1963. Más tarde El Asnam, hoy Chlef. |
-| DZ | 9J | suffix | alphanumeric | Sétif | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9K | suffix | alphanumeric | Tiaret | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9L | suffix | alphanumeric | Tizi-Ouzou | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9M | suffix | alphanumeric | Tlemcen | Algerien | no | Histórico, de 1957 a 1963. |
-| DZ | 9R | suffix | alphanumeric | Saïda | Algerien | no | Histórico, desde 1958/1960 hasta 1963. Según la fuente, la introducción se fecha en 1958 o en 1960. |
-| DZ | 9T | suffix | alphanumeric | Territoires du Sud | Algerien | no | Histórico, de 1957 a 1958, sucesor del 94. Sustituido en 1958 por 8A y 8B. |
-| DZ | 8A | suffix | alphanumeric | Oasis | Algerien | no | Histórico, desde 1958 hasta 1963. Département meridional, zona en torno a Laghouat. |
-| DZ | 8B | suffix | alphanumeric | Saoura | Algerien | no | Histórico, desde 1958 hasta 1963. Département meridional, zona en torno a Béchar. |
-| DZ | A | prefix | letters | Alger | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | B | prefix | letters | Batna | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | C | prefix | letters | Bône | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Bône se llama hoy Annaba. |
-| DZ | D | prefix | letters | Constantine | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | E | prefix | letters | Médéa | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | F | prefix | letters | Mostaganem | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | G | prefix | letters | Oasis | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Zona en torno a Laghouat. |
-| DZ | H | prefix | letters | Oran | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | J | prefix | letters | Orléansville | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Orléansville pasó a llamarse más tarde El Asnam y hoy se llama Chlef. |
-| DZ | K | prefix | letters | Saïda | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | L | prefix | letters | Saoura | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Zona en torno a Béchar. |
-| DZ | M | prefix | letters | Sétif | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | R | prefix | letters | Tiaret | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | S | prefix | letters | Tizi-Ouzou | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| DZ | T | prefix | letters | Tlemcen | Algerien | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
-| EG | س | suffix | letters | Alexandria | Ägypten | sí | Desde 2008. Primera letra del grupo de letras; las demás letras son libres. Equivalente latino de la autoridad de tráfico: S. |
-| EG | ق | suffix | letters | Qalyubia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: K. |
-| EG | ر | suffix | letters | Sharqia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: R. |
-| EG | م | suffix | letters | Monufia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: M. |
-| EG | ب | suffix | letters | Beheira | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: B. |
-| EG | د | suffix | letters | Dakahlia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: D. |
-| EG | ع | suffix | letters | Gharbia | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: E. Una descripción más antigua, de 2009, indica en cambio غ; prevalecen las fuentes posteriores. |
-| EG | ل | suffix | letters | Kafr El Sheikh | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: L. Una descripción más antigua, de 2009, indica en cambio ك; prevalecen las fuentes posteriores. |
-| EG | ف | suffix | letters | Faiyum | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: F. |
-| EG | و | suffix | letters | Beni Suef | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: W. |
-| EG | ن | suffix | letters | Minya | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: N. |
-| EG | ى | suffix | letters | Asyut | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: Y. Hay fuentes que también escriben la letra como ي. |
-| EG | هـ | suffix | letters | Sohag | Ägypten | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: H. |
-| EG | ص أ | suffix | letters | Qena | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C A. |
-| EG | ص ق | suffix | letters | Luxor | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C K. |
-| EG | ص و | suffix | letters | Aswan | Ägypten | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C W. |
-| EG | ط د | suffix | letters | Damietta | Ägypten | sí | Desde 2008. Primera letra ط para el grupo del canal y de las fronteras, segunda letra para la gobernación. Equivalente latino: T D. |
-| EG | ط ع | suffix | letters | Port Said | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T E. |
-| EG | ط ص | suffix | letters | Ismailia | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T C. |
-| EG | ط س | suffix | letters | Suez | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T S. |
-| EG | ط ر | suffix | letters | Red Sea | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
-| EG | ط أ | suffix | letters | North Sinai | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
-| EG | ط ج | suffix | letters | South Sinai | Ägypten | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
-| EG | ج هـ | suffix | letters | Matrouh | Ägypten | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G H. |
-| EG | ج ب | suffix | letters | New Valley | Ägypten | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |
+| DZ | 01 | suffix | numbers | Adrar | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 02 | suffix | numbers | Chlef | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 03 | suffix | numbers | Laghouat | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 04 | suffix | numbers | Oum El Bouaghi | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 05 | suffix | numbers | Batna | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 06 | suffix | numbers | Béjaïa | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 07 | suffix | numbers | Biskra | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 08 | suffix | numbers | Béchar | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 09 | suffix | numbers | Blida | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 10 | suffix | numbers | Bouira | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 11 | suffix | numbers | Tamanrasset | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 12 | suffix | numbers | Tébessa | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 13 | suffix | numbers | Tlemcen | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 14 | suffix | numbers | Tiaret | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 15 | suffix | numbers | Tizi Ouzou | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 16 | suffix | numbers | Alger | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. En Alger, el número de serie tiene seis dígitos; en los demás casos, cinco. |
+| DZ | 17 | suffix | numbers | Djelfa | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 18 | suffix | numbers | Jijel | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 19 | suffix | numbers | Sétif | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 20 | suffix | numbers | Saïda | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 21 | suffix | numbers | Skikda | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 22 | suffix | numbers | Sidi Bel Abbès | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 23 | suffix | numbers | Annaba | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 24 | suffix | numbers | Guelma | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 25 | suffix | numbers | Constantine | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 26 | suffix | numbers | Médéa | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 27 | suffix | numbers | Mostaganem | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 28 | suffix | numbers | M'Sila | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 29 | suffix | numbers | Mascara | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 30 | suffix | numbers | Ouargla | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 31 | suffix | numbers | Oran | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 32 | suffix | numbers | El Bayadh | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 33 | suffix | numbers | Illizi | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 34 | suffix | numbers | Bordj Bou Arreridj | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 35 | suffix | numbers | Boumerdès | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 36 | suffix | numbers | El Tarf | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 37 | suffix | numbers | Tindouf | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 38 | suffix | numbers | Tissemsilt | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 39 | suffix | numbers | El Oued | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 40 | suffix | numbers | Khenchela | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 41 | suffix | numbers | Souk Ahras | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 42 | suffix | numbers | Tipaza | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 43 | suffix | numbers | Mila | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 44 | suffix | numbers | Aïn Defla | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 45 | suffix | numbers | Naâma | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 46 | suffix | numbers | Aïn Témouchent | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 47 | suffix | numbers | Ghardaïa | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 48 | suffix | numbers | Relizane | Argelia | sí | Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 49 | suffix | numbers | Timimoun | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 50 | suffix | numbers | Bordj Badji Mokhtar | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 51 | suffix | numbers | Ouled Djellal | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 52 | suffix | numbers | Béni Abbès | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 53 | suffix | numbers | In Salah | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 54 | suffix | numbers | In Guezzam | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 55 | suffix | numbers | Touggourt | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 56 | suffix | numbers | Djanet | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 57 | suffix | numbers | El M'Ghair | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 58 | suffix | numbers | El Meniaa | Argelia | sí | Código propio desde enero de 2022; la wilaya se creó en diciembre de 2019. Número de wilaya al final de la placa, sistema vigente desde 1975. |
+| DZ | 59 | suffix | numbers | Aflou | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 60 | suffix | numbers | Barika | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 61 | suffix | numbers | El Kantara | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 62 | suffix | numbers | Bir El Ater | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 63 | suffix | numbers | El Aricha | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 64 | suffix | numbers | Ksar Chellala | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 65 | suffix | numbers | Aïn Ouessara | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 66 | suffix | numbers | Messaad | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 67 | suffix | numbers | Ksar El Boukhari | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 68 | suffix | numbers | Bou Saâda | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 69 | suffix | numbers | El Abiodh Sidi Cheikh | Argelia | no | Establecido en el Journal officiel n.º 50 del 15 de julio de 2026. La asignación comienza el 1 de enero de 2027; hasta entonces se aplica el código de la wilaya anterior. |
+| DZ | 91 | suffix | numbers | Alger | Argelia | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
+| DZ | 92 | suffix | numbers | Oran | Argelia | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
+| DZ | 93 | suffix | numbers | Constantine | Argelia | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
+| DZ | 94 | suffix | numbers | Territoires du Sud | Argelia | no | Histórico, de 1951 a 1957: sistema francés, código de département al final de la placa. A partir del 1 de junio de 1951, en lugar de AL. |
+| DZ | 9A | suffix | alphanumeric | Alger | Argelia | no | Histórico, de 1957 a 1963, sucesor del 91. |
+| DZ | 9B | suffix | alphanumeric | Batna | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9C | suffix | alphanumeric | Bône | Argelia | no | Histórico, de 1957 a 1963. Hoy Annaba. |
+| DZ | 9D | suffix | alphanumeric | Constantine | Argelia | no | Histórico, de 1957 a 1963, sucesor del 93. |
+| DZ | 9E | suffix | alphanumeric | Médéa | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9F | suffix | alphanumeric | Mostaganem | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9G | suffix | alphanumeric | Oran | Argelia | no | Histórico, de 1957 a 1963, sucesor del 92. |
+| DZ | 9H | suffix | alphanumeric | Orléansville | Argelia | no | Histórico, de 1957 a 1963. Más tarde El Asnam, hoy Chlef. |
+| DZ | 9J | suffix | alphanumeric | Sétif | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9K | suffix | alphanumeric | Tiaret | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9L | suffix | alphanumeric | Tizi-Ouzou | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9M | suffix | alphanumeric | Tlemcen | Argelia | no | Histórico, de 1957 a 1963. |
+| DZ | 9R | suffix | alphanumeric | Saïda | Argelia | no | Histórico, desde 1958/1960 hasta 1963. Según la fuente, la introducción se fecha en 1958 o en 1960. |
+| DZ | 9T | suffix | alphanumeric | Territoires du Sud | Argelia | no | Histórico, de 1957 a 1958, sucesor del 94. Sustituido en 1958 por 8A y 8B. |
+| DZ | 8A | suffix | alphanumeric | Oasis | Argelia | no | Histórico, desde 1958 hasta 1963. Département meridional, zona en torno a Laghouat. |
+| DZ | 8B | suffix | alphanumeric | Saoura | Argelia | no | Histórico, desde 1958 hasta 1963. Département meridional, zona en torno a Béchar. |
+| DZ | A | prefix | letters | Alger | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | B | prefix | letters | Batna | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | C | prefix | letters | Bône | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Bône se llama hoy Annaba. |
+| DZ | D | prefix | letters | Constantine | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | E | prefix | letters | Médéa | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | F | prefix | letters | Mostaganem | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | G | prefix | letters | Oasis | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Zona en torno a Laghouat. |
+| DZ | H | prefix | letters | Oran | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | J | prefix | letters | Orléansville | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Orléansville pasó a llamarse más tarde El Asnam y hoy se llama Chlef. |
+| DZ | K | prefix | letters | Saïda | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | L | prefix | letters | Saoura | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. Zona en torno a Béchar. |
+| DZ | M | prefix | letters | Sétif | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | R | prefix | letters | Tiaret | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | S | prefix | letters | Tizi-Ouzou | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| DZ | T | prefix | letters | Tlemcen | Argelia | no | Histórico, desde 1963 hasta el cambio a los números de wilaya (decreto del 23 de junio de 1975). Letra al principio de la placa. |
+| EG | س | suffix | letters | Alexandria | Egipto | sí | Desde 2008. Primera letra del grupo de letras; las demás letras son libres. Equivalente latino de la autoridad de tráfico: S. |
+| EG | ق | suffix | letters | Qalyubia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: K. |
+| EG | ر | suffix | letters | Sharqia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: R. |
+| EG | م | suffix | letters | Monufia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: M. |
+| EG | ب | suffix | letters | Beheira | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: B. |
+| EG | د | suffix | letters | Dakahlia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: D. |
+| EG | ع | suffix | letters | Gharbia | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: E. Una descripción más antigua, de 2009, indica en cambio غ; prevalecen las fuentes posteriores. |
+| EG | ل | suffix | letters | Kafr El Sheikh | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: L. Una descripción más antigua, de 2009, indica en cambio ك; prevalecen las fuentes posteriores. |
+| EG | ف | suffix | letters | Faiyum | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: F. |
+| EG | و | suffix | letters | Beni Suef | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: W. |
+| EG | ن | suffix | letters | Minya | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: N. |
+| EG | ى | suffix | letters | Asyut | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: Y. Hay fuentes que también escriben la letra como ي. |
+| EG | هـ | suffix | letters | Sohag | Egipto | sí | Desde 2008. Primera letra del grupo de letras. Equivalente latino: H. |
+| EG | ص أ | suffix | letters | Qena | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C A. |
+| EG | ص ق | suffix | letters | Luxor | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C K. |
+| EG | ص و | suffix | letters | Aswan | Egipto | sí | Desde 2008. Las dos primeras letras; la tercera es libre. Equivalente latino: C W. |
+| EG | ط د | suffix | letters | Damietta | Egipto | sí | Desde 2008. Primera letra ط para el grupo del canal y de las fronteras, segunda letra para la gobernación. Equivalente latino: T D. |
+| EG | ط ع | suffix | letters | Port Said | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T E. |
+| EG | ط ص | suffix | letters | Ismailia | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T C. |
+| EG | ط س | suffix | letters | Suez | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T S. |
+| EG | ط ر | suffix | letters | Red Sea | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
+| EG | ط أ | suffix | letters | North Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
+| EG | ط ج | suffix | letters | South Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
+| EG | ج هـ | suffix | letters | Matrouh | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G H. |
+| EG | ج ب | suffix | letters | New Valley | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |
 | EH | 63 | suffix | numbers | Es-Semara | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
 | EH | 68 | suffix | numbers | Laâyoune | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
 | EH | 69 | suffix | numbers | Boujdour | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
@@ -2495,56 +2495,56 @@ Fuentes: [ZW](../../sources/ZW.md)
 | EH | 89 | suffix | numbers | Lagouira | Dakhla-Oued Ed-Dahab | sí | Mencionado en Wikipedia en francés y en español, así como en listas secundarias. El código no figura en el anexo 9 del Reglamento 2711-10 de 2010, que termina en el 88. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
 | EH | 1\|8 | suffix | alphanumeric | Laâyoune | Zone 8 | no | Histórico, de 1983 a 2000, sistema marroquí: número de ciudad 1, zona 8. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
 | EH | 2\|8 | suffix | alphanumeric | Dakhla | Zone 8 | no | Histórico, de 1983 a 2000, sistema marroquí: número de ciudad 2, zona 8. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
-| EH | SH | prefix | letters | Sahara español | Westsahara | no | Histórico, de 1961 a 1976: código provincial español. Suprimido el 11 de mayo de 1976 como placa nacional española. |
-| EH | SHA | prefix | letters | Sahara español | Westsahara | no | Histórico, de 1951 a 1961: código español del Sáhara Español, sucesor de AOE y predecesor de SH. |
-| EH | AOE | prefix | letters | África Occidental Española | Westsahara | no | Histórico, hasta 1951: código español del África Occidental Española. Abarcaba también Ifni, no solo el posterior Sáhara Occidental. Sustituido después por I y SHA, respectivamente. Ifni figura en el archivo MA. |
+| EH | SH | prefix | letters | Sahara español | Sáhara Occidental | no | Histórico, de 1961 a 1976: código provincial español. Suprimido el 11 de mayo de 1976 como placa nacional española. |
+| EH | SHA | prefix | letters | Sahara español | Sáhara Occidental | no | Histórico, de 1951 a 1961: código español del Sáhara Español, sucesor de AOE y predecesor de SH. |
+| EH | AOE | prefix | letters | África Occidental Española | Sáhara Occidental | no | Histórico, hasta 1951: código español del África Occidental Española. Abarcaba también Ifni, no solo el posterior Sáhara Occidental. Sustituido después por I y SHA, respectivamente. Ifni figura en el archivo MA. |
 | ER | ERITREA | prefix | letters | Eritrea | Eritrea | no | Histórico. Colonia italiana, nombre escrito completo al principio de la placa. Wikipedia en inglés indica ERITREA y, más tarde, ER. rendszam.guru describe la grafía Eritrea para la colonia hasta 1936. Fuente: Wikipedia Eritrea y Etiopía; rendszam.guru, Colonia Eritrea. |
 | ER | ER | prefix | letters | Eritrea | Eritrea | no | Histórico. África Oriental Italiana 1936–1941, gobernación de Eritrea, formato con campo AOI. La misma abreviatura ER figura hoy en las placas como identificador nacional y no es un código regional. Fuente: rendszam.guru, tabla de códigos AOI; Wikipedia. |
 | ER | አሥ· | prefix | letters | Eritrea | Eritrea | no | Histórico. Código en ge'ez con un punto final. Introducido en 1942 bajo la administración militar británica y en uso, según rendszam.guru, hasta entrados los años 1980. A partir de 1952 Eritrea fue una región etíope; por eso el código figura bajo ER y no bajo ET. Fuente: rendszam.guru, administración militar británica y tablas de códigos etíopes. |
-| ER | አሥ | prefix | letters | Eritrea | Äthiopien | no | Histórico. La misma identificación de Eritrea, sin el punto final. La tabla del Derg indica que en la serie de 1983 falta el punto. No es el mismo código que አሥ·. Fuente: rendszam.guru, tabla de códigos del Derg. |
-| ET | AA | suffix | letters | Addis Ababa | Äthiopien | no | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አአ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Desde el 11 de junio de 2026, Adís Abeba expide nuevas placas nacionales ETH sin código regional. Por ello, ya no se considera que el código regional se asigne en las nuevas matriculaciones. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | AF | suffix | letters | Afar | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አፋ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | AM | suffix | letters | Amhara | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አማ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Amhara empezó con las placas ETH en varias zonas en septiembre de 2026. No está documentado a escala nacional si allí se siguen asignando códigos regionales. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | BG | suffix | letters | Benishangul-Gumuz | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ቤጉ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | DR | suffix | letters | Dire Dawa | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ድሬ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. rendszam.guru recoge DR. OpenVan.camp recoge DD; no se adoptó DD porque la tabla de códigos detallada indica DR. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | GM | suffix | letters | Gambela | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ጋም después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | HR | suffix | letters | Harari | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሐረ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | OR | suffix | letters | Oromia | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ኦሮ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | SD | suffix | letters | Sidama | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሲዳ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Estado regional desde el 18 de junio de 2020. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | SM | suffix | letters | Somali | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሶማ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | SP | suffix | letters | Southern Nations, Nationalities, and Peoples' Region | Äthiopien | no | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ጸሕ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. OpenVan.camp: la región se dividió en 2020–2023; según esa fuente, el código ya solo aparece en placas antiguas. Por ello no figura como activo. Los códigos de las regiones sucesoras no figuran en las listas consultadas. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | TG | suffix | letters | Tigray | Äthiopien | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ትግ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
-| ET | ሐረ | prefix | letters | Hararge | Äthiopien | no | Histórico. Imperio desde 1942, código derivado de Harar. Se mantuvo bajo el Derg, la PDRE y el gobierno de transición. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | መቀ | prefix | letters | Tigray | Äthiopien | no | Histórico. Imperio, código derivado de Mekelle. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ነቀ | prefix | letters | Welega | Äthiopien | no | Histórico. Imperio, código derivado de Nekemte. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | አም | prefix | letters | Gamu Gofa | Äthiopien | no | Histórico. Desde 1965, tras el traslado de la capital a Arba Minch. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | አሰ | prefix | letters | Arsi | Äthiopien | no | Histórico. Imperio, código derivado de Asela. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | አአ | prefix | letters | Shewa, später auch Addis Ababa | Äthiopien | no | Histórico. Imperio: Shewa, código derivado de Adís Abeba. Desde 1981 Adís Abeba constituyó una región propia y el código se mantuvo. Hasta 2002. No es el mismo código que el actual AA latino; aquí se trata de la grafía ge'ez de la serie anterior. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ይር | prefix | letters | Sidamo | Äthiopien | no | Histórico. Hasta 1978, código derivado de Yirgalem. Después, አዋ. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ደማ | prefix | letters | Gojjam | Äthiopien | no | Histórico. Imperio, código derivado de Debre Markos. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ደሴ | prefix | letters | Wello | Äthiopien | no | Histórico. Imperio, código derivado de Dessie. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ጎሬ | prefix | letters | Illubabor | Äthiopien | no | Histórico. Hasta 1978, código derivado de Gore. Después, መቱ. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ኀበ | prefix | letters | Bale | Äthiopien | no | Histórico. Desde 1960, tras su separación de Hararge. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ጎን | prefix | letters | Begemder, später Gonder | Äthiopien | no | Histórico. Imperio: Begemder, más tarde región de Gonder. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ጂማ | prefix | letters | Kaffa | Äthiopien | no | Histórico. Imperio, código derivado de Jimma. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ጨን | prefix | letters | Gamu Gofa | Äthiopien | no | Histórico. Hasta 1965, código derivado de Chencha. Después, አም. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | መቱ | prefix | letters | Illubabor | Äthiopien | no | Histórico. Desde 1978, código derivado de Metu. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | አዋ | prefix | letters | Sidamo | Äthiopien | no | Histórico. Desde 1978, código derivado de Awasa. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | ዓሰ | prefix | letters | Assab | Äthiopien | no | Histórico. Región propia desde 1981, separada de Eritrea. El código designaba la región etíope de Assab. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
-| ET | AA | prefix | letters | Addis Abeba | Äthiopien | no | Histórico. África Oriental Italiana 1936–1941, solo la capital. La fuente no especifica si su posición en la placa era de prefijo o de sufijo; figura como prefijo de la serie colonial. Fuente: rendszam.guru. |
-| ET | AM | prefix | letters | Governatorato di Amara | Äthiopien | no | Histórico. África Oriental Italiana 1936–1941. Fuente: rendszam.guru. |
-| ET | GS | prefix | letters | Governatorato di Galla e Sidama | Äthiopien | no | Histórico. África Oriental Italiana según rendszam.guru. La Wikipedia en inglés indica OS para Oromo e Sidama. Se ha incluido GS; OS se menciona como contradicción en las notas y no figura como segundo registro. Fuente: rendszam.guru. |
-| ET | HA | prefix | letters | Governatorato di Harar | Äthiopien | no | Histórico. África Oriental Italiana. Wikipedia escribe Harrar. Fuente: rendszam.guru. |
-| ET | SC | prefix | letters | Governatorato dello Scioa | Äthiopien | no | Histórico. África Oriental Italiana. Adís Abeba tenía su propio código, AA. Fuente: rendszam.guru. |
-| GA | G1 | embedded | alphanumeric | Estuaire | Gabun | no | Histórico hasta 2013, formato 1234 G1 A. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
-| GA | G2 | embedded | alphanumeric | Haut-Ogooué | Gabun | no | Histórico hasta 2013. |
-| GA | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabun | no | Histórico hasta 2013. |
-| GA | G4 | embedded | alphanumeric | Ngounié | Gabun | no | Histórico hasta 2013. |
-| GA | G5 | embedded | alphanumeric | Nyanga | Gabun | no | Histórico hasta 2013. |
-| GA | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabun | no | Histórico hasta 2013. |
-| GA | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabun | no | Histórico hasta 2013. |
-| GA | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabun | no | Histórico hasta 2013. |
-| GA | G9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico hasta 2013. |
+| ER | አሥ | prefix | letters | Eritrea | Etiopía | no | Histórico. La misma identificación de Eritrea, sin el punto final. La tabla del Derg indica que en la serie de 1983 falta el punto. No es el mismo código que አሥ·. Fuente: rendszam.guru, tabla de códigos del Derg. |
+| ET | AA | suffix | letters | Addis Ababa | Etiopía | no | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አአ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Desde el 11 de junio de 2026, Adís Abeba expide nuevas placas nacionales ETH sin código regional. Por ello, ya no se considera que el código regional se asigne en las nuevas matriculaciones. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | AF | suffix | letters | Afar | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አፋ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | AM | suffix | letters | Amhara | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez አማ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Amhara empezó con las placas ETH en varias zonas en septiembre de 2026. No está documentado a escala nacional si allí se siguen asignando códigos regionales. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | BG | suffix | letters | Benishangul-Gumuz | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ቤጉ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | DR | suffix | letters | Dire Dawa | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ድሬ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. rendszam.guru recoge DR. OpenVan.camp recoge DD; no se adoptó DD porque la tabla de códigos detallada indica DR. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | GM | suffix | letters | Gambela | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ጋም después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | HR | suffix | letters | Harari | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሐረ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | OR | suffix | letters | Oromia | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ኦሮ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | SD | suffix | letters | Sidama | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሲዳ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Estado regional desde el 18 de junio de 2020. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | SM | suffix | letters | Somali | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ሶማ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | SP | suffix | letters | Southern Nations, Nationalities, and Peoples' Region | Etiopía | no | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ጸሕ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. OpenVan.camp: la región se dividió en 2020–2023; según esa fuente, el código ya solo aparece en placas antiguas. Por ello no figura como activo. Los códigos de las regiones sucesoras no figuran en las listas consultadas. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | TG | suffix | letters | Tigray | Etiopía | sí | Serie desde 2002 hasta el cambio: código en caracteres latinos en el borde derecho, código en ge'ez ትግ después del dígito de categoría. Placas nacionales ETH desde el 11 de junio de 2026, primero en Adís Abeba; en diciembre de 2026, la implantación rondaba el 10 por ciento. Fuera de las oficinas que ya han hecho el cambio, todavía pueden expedirse placas regionales durante el período de transición. Fuente: rendszam.guru; transición: Capital Ethiopia, 13 de diciembre de 2026, y OpenVan.camp. |
+| ET | ሐረ | prefix | letters | Hararge | Etiopía | no | Histórico. Imperio desde 1942, código derivado de Harar. Se mantuvo bajo el Derg, la PDRE y el gobierno de transición. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | መቀ | prefix | letters | Tigray | Etiopía | no | Histórico. Imperio, código derivado de Mekelle. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ነቀ | prefix | letters | Welega | Etiopía | no | Histórico. Imperio, código derivado de Nekemte. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | አም | prefix | letters | Gamu Gofa | Etiopía | no | Histórico. Desde 1965, tras el traslado de la capital a Arba Minch. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | አሰ | prefix | letters | Arsi | Etiopía | no | Histórico. Imperio, código derivado de Asela. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | አአ | prefix | letters | Shewa, más tarde también Addis Ababa | Etiopía | no | Histórico. Imperio: Shewa, código derivado de Adís Abeba. Desde 1981 Adís Abeba constituyó una región propia y el código se mantuvo. Hasta 2002. No es el mismo código que el actual AA latino; aquí se trata de la grafía ge'ez de la serie anterior. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ይር | prefix | letters | Sidamo | Etiopía | no | Histórico. Hasta 1978, código derivado de Yirgalem. Después, አዋ. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ደማ | prefix | letters | Gojjam | Etiopía | no | Histórico. Imperio, código derivado de Debre Markos. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ደሴ | prefix | letters | Wello | Etiopía | no | Histórico. Imperio, código derivado de Dessie. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ጎሬ | prefix | letters | Illubabor | Etiopía | no | Histórico. Hasta 1978, código derivado de Gore. Después, መቱ. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ኀበ | prefix | letters | Bale | Etiopía | no | Histórico. Desde 1960, tras su separación de Hararge. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ጎን | prefix | letters | Begemder, más tarde Gonder | Etiopía | no | Histórico. Imperio: Begemder, más tarde región de Gonder. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ጂማ | prefix | letters | Kaffa | Etiopía | no | Histórico. Imperio, código derivado de Jimma. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ጨን | prefix | letters | Gamu Gofa | Etiopía | no | Histórico. Hasta 1965, código derivado de Chencha. Después, አም. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | መቱ | prefix | letters | Illubabor | Etiopía | no | Histórico. Desde 1978, código derivado de Metu. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | አዋ | prefix | letters | Sidamo | Etiopía | no | Histórico. Desde 1978, código derivado de Awasa. Hasta 2002. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | ዓሰ | prefix | letters | Assab | Etiopía | no | Histórico. Región propia desde 1981, separada de Eritrea. El código designaba la región etíope de Assab. Fuente: rendszam.guru. Época imperial: código al principio. Bajo el gobierno militar, el dígito de categoría iba delante, por lo que el código quedaba intercalado; aquí se indica la posición de prefijo de la época imperial. |
+| ET | AA | prefix | letters | Addis Abeba | Etiopía | no | Histórico. África Oriental Italiana 1936–1941, solo la capital. La fuente no especifica si su posición en la placa era de prefijo o de sufijo; figura como prefijo de la serie colonial. Fuente: rendszam.guru. |
+| ET | AM | prefix | letters | Governatorato di Amara | Etiopía | no | Histórico. África Oriental Italiana 1936–1941. Fuente: rendszam.guru. |
+| ET | GS | prefix | letters | Governatorato di Galla e Sidama | Etiopía | no | Histórico. África Oriental Italiana según rendszam.guru. La Wikipedia en inglés indica OS para Oromo e Sidama. Se ha incluido GS; OS se menciona como contradicción en las notas y no figura como segundo registro. Fuente: rendszam.guru. |
+| ET | HA | prefix | letters | Governatorato di Harar | Etiopía | no | Histórico. África Oriental Italiana. Wikipedia escribe Harrar. Fuente: rendszam.guru. |
+| ET | SC | prefix | letters | Governatorato dello Scioa | Etiopía | no | Histórico. África Oriental Italiana. Adís Abeba tenía su propio código, AA. Fuente: rendszam.guru. |
+| GA | G1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico hasta 2013, formato 1234 G1 A. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
+| GA | G2 | embedded | alphanumeric | Haut-Ogooué | Gabón | no | Histórico hasta 2013. |
+| GA | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabón | no | Histórico hasta 2013. |
+| GA | G4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico hasta 2013. |
+| GA | G5 | embedded | alphanumeric | Nyanga | Gabón | no | Histórico hasta 2013. |
+| GA | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabón | no | Histórico hasta 2013. |
+| GA | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabón | no | Histórico hasta 2013. |
+| GA | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabón | no | Histórico hasta 2013. |
+| GA | G9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico hasta 2013. |
 | GA | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Histórico, código de ciudad. kingkong y matriculasdelmundo, este último para 1972–1989. |
 | GA | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | no | Histórico, código de ciudad. Solo kingkong. |
 | GA | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | no | Histórico, código de ciudad. Solo kingkong. La fuente escribe Lambraéné. |
@@ -2552,13 +2552,13 @@ Fuentes: [ZW](../../sources/ZW.md)
 | GA | GP8 | embedded | alphanumeric | Port-Gentil | Ogooué-Maritime | no | Histórico, código de ciudad. Solo kingkong. |
 | GA | GB9 | embedded | alphanumeric | Bitam | Woleu-Ntem | no | Histórico, código de ciudad. kingkong y matriculasdelmundo. |
 | GA | GY9 | embedded | alphanumeric | Oyem | Woleu-Ntem | no | Histórico, código de ciudad. Solo kingkong. |
-| GA | L1 | embedded | alphanumeric | Estuaire | Gabun | no | Histórico 1962–1989. rendszam.guru recoge el componente territorial sin la G nacional. |
-| GA | D2 | embedded | alphanumeric | Haut-Ogooué | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| GA | R3 | embedded | alphanumeric | Moyen-Ogooué | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| GA | M4 | embedded | alphanumeric | Ngounié | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| GA | P8 | embedded | alphanumeric | Ogooué-Maritime | Gabun | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
-| GA | B9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico 1962–1989, parte norte en torno a Bitam. rendszam.guru. |
-| GA | Y9 | embedded | alphanumeric | Woleu-Ntem | Gabun | no | Histórico 1962–1989, parte sur en torno a Oyem. rendszam.guru. |
+| GA | L1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico 1962–1989. rendszam.guru recoge el componente territorial sin la G nacional. |
+| GA | D2 | embedded | alphanumeric | Haut-Ogooué | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| GA | R3 | embedded | alphanumeric | Moyen-Ogooué | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| GA | M4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| GA | P8 | embedded | alphanumeric | Ogooué-Maritime | Gabón | no | Histórico 1962–1989. rendszam.guru, componente territorial sin la G nacional. |
+| GA | B9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico 1962–1989, parte norte en torno a Bitam. rendszam.guru. |
+| GA | Y9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico 1962–1989, parte sur en torno a Oyem. rendszam.guru. |
 | GA | 1 | prefix | numbers | Gabon | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito identificaba el Gabón francés. El segundo y el tercer dígito establecían subdivisiones adicionales; se desconoce esa correspondencia. |
 | GH | AC | prefix | letters | Obuasi | Ashanti Region | sí | Prefijo desde enero de 2009, formato AB 1234-YY. Comunicado de la DVLA de enero de 2020: oficina de matriculación. Históricamente, antes de 2009: Greater Accra Region. Obuasi desde 2020. Greater Accra antes de 2009 y en las primeras listas de 2009. |
 | GH | AE | prefix | letters | Ashanti Region | Ghana | sí | Prefijo desde enero de 2009, formato AB 1234-YY. Históricamente, antes de 2009: Greater Accra Region. Actualmente Ashanti. Greater Accra antes de 2009. |
@@ -2675,31 +2675,31 @@ Fuentes: [ZW](../../sources/ZW.md)
 | GN | HG | prefix | letters | Haute-Guinée | Guinée | no | Histórico desde 1994 según Matriculas del Mundo. Wikipedia no menciona este código. |
 | GN | MG | prefix | letters | Moyenne-Guinée | Guinée | no | Histórico. Matriculas del Mundo: desde 1994 Moyenne Guinée. World License Plates: MG = Moyenne Guinée. |
 | GN | BO | prefix | letters | Boké | Guinée | no | World License Plates: BO = Boké. Allí no se indica periodo. No figura en la tabla de Wikipedia. |
-| GQ | AN | prefix | letters | Annobón | Äquatorialguinea | sí | Prefijo de las placas ordinarias desde el sistema de 1985. |
-| GQ | BN | prefix | letters | Bioko Norte | Äquatorialguinea | sí | Desde 1985. Anteriormente, la provincia se identificaba con el sufijo N detrás del prefijo regional B. |
-| GQ | BS | prefix | letters | Bioko Sur | Äquatorialguinea | sí | Desde 1985. Anteriormente, sufijo S detrás del prefijo B. |
-| GQ | CS | prefix | letters | Centro Sur | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, CS era un sufijo detrás de RM. |
-| GQ | KN | prefix | letters | Kié-Ntem | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, KN era un sufijo detrás de RM. |
-| GQ | LT | prefix | letters | Litoral | Äquatorialguinea | sí | Desde 1985. matriculasdelmundo escribe LC en un pie de foto; la tabla de códigos de la misma página y las demás fuentes indican LT. |
-| GQ | WN | prefix | letters | Wele-Nzas | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, WN era un sufijo detrás de RM. |
-| GQ | B | prefix | letters | Bioko | Äquatorialguinea | no | Histórico. Después de 1978, B sustituyó al prefijo MNB. En el sistema de 1980 le seguía un sufijo de provincia. |
-| GQ | RM | prefix | letters | Río Muni | Äquatorialguinea | no | Histórico. Provincia española desde 1961 y después prefijo regional hasta el cambio a prefijos de provincia. Desde 1980, con sufijo de provincia. |
-| GQ | MNB | prefix | letters | Región de Macías Nguema Bioko | Äquatorialguinea | no | Histórico desde 1969 para la antigua provincia de Fernando Poo. Sustituido por B después de 1978. |
-| GQ | MN | prefix | letters | Macías Nguema | Äquatorialguinea | no | Histórico. rendszam.guru recoge MN en placas de camiones de la serie de 1969, probablemente una forma abreviada de Macías Nguema. Es la única fuente. |
-| GQ | FP | prefix | letters | Fernando Poo | Äquatorialguinea | no | Histórico, provincia española. Prefijo a partir de la Orden del 20 de junio de 1961; anteriormente, TEG. Annobón pertenecía a esta provincia y no tenía código propio. |
-| GQ | TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Äquatorialguinea | no | Histórico, prefijo territorial desde 1929. Dividido en FP y RM en 1961. |
-| GQ | GE | prefix | letters | Guinea Ecuatorial | Äquatorialguinea | no | Histórico. rendszam.guru: código territorial desde 1926 hasta mediados de los años 1930, sustituido después por TEG. El actual GE de las placas CEMAC es solo un código de país no oficial. |
+| GQ | AN | prefix | letters | Annobón | Guinea Ecuatorial | sí | Prefijo de las placas ordinarias desde el sistema de 1985. |
+| GQ | BN | prefix | letters | Bioko Norte | Guinea Ecuatorial | sí | Desde 1985. Anteriormente, la provincia se identificaba con el sufijo N detrás del prefijo regional B. |
+| GQ | BS | prefix | letters | Bioko Sur | Guinea Ecuatorial | sí | Desde 1985. Anteriormente, sufijo S detrás del prefijo B. |
+| GQ | CS | prefix | letters | Centro Sur | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, CS era un sufijo detrás de RM. |
+| GQ | KN | prefix | letters | Kié-Ntem | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, KN era un sufijo detrás de RM. |
+| GQ | LT | prefix | letters | Litoral | Guinea Ecuatorial | sí | Desde 1985. matriculasdelmundo escribe LC en un pie de foto; la tabla de códigos de la misma página y las demás fuentes indican LT. |
+| GQ | WN | prefix | letters | Wele-Nzas | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, WN era un sufijo detrás de RM. |
+| GQ | B | prefix | letters | Bioko | Guinea Ecuatorial | no | Histórico. Después de 1978, B sustituyó al prefijo MNB. En el sistema de 1980 le seguía un sufijo de provincia. |
+| GQ | RM | prefix | letters | Río Muni | Guinea Ecuatorial | no | Histórico. Provincia española desde 1961 y después prefijo regional hasta el cambio a prefijos de provincia. Desde 1980, con sufijo de provincia. |
+| GQ | MNB | prefix | letters | Región de Macías Nguema Bioko | Guinea Ecuatorial | no | Histórico desde 1969 para la antigua provincia de Fernando Poo. Sustituido por B después de 1978. |
+| GQ | MN | prefix | letters | Macías Nguema | Guinea Ecuatorial | no | Histórico. rendszam.guru recoge MN en placas de camiones de la serie de 1969, probablemente una forma abreviada de Macías Nguema. Es la única fuente. |
+| GQ | FP | prefix | letters | Fernando Poo | Guinea Ecuatorial | no | Histórico, provincia española. Prefijo a partir de la Orden del 20 de junio de 1961; anteriormente, TEG. Annobón pertenecía a esta provincia y no tenía código propio. |
+| GQ | TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Guinea Ecuatorial | no | Histórico, prefijo territorial desde 1929. Dividido en FP y RM en 1961. |
+| GQ | GE | prefix | letters | Guinea Ecuatorial | Guinea Ecuatorial | no | Histórico. rendszam.guru: código territorial desde 1926 hasta mediados de los años 1930, sustituido después por TEG. El actual GE de las placas CEMAC es solo un código de país no oficial. |
 | GQ | N | suffix | letters | Bioko Norte | Bioko | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo B. |
 | GQ | S | suffix | letters | Bioko Sur | Bioko | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo B. |
 | GQ | CS | suffix | letters | Centro Sur | Río Muni | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo RM. Posteriormente se siguió usando como prefijo. |
 | GQ | KN | suffix | letters | Kié-Ntem | Río Muni | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo RM. Posteriormente se siguió usando como prefijo. |
 | GQ | L | suffix | letters | Litoral | Río Muni | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo RM. |
 | GQ | WN | suffix | letters | Wele-Nzas | Río Muni | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo RM. Posteriormente se siguió usando como prefijo. |
-| GW | CA | suffix | letters | Bissau | Guinea-Bissau | no | Histórico: Author and Book Info, Centro Autónomo Bissau. La Wikipedia en alemán dice que desde 1989 dos letras representan la región, pero no da ninguna lista. |
-| GW | E | suffix | letters | Leste | Guinea-Bissau | no | Histórico: una letra final E para el Este, con capital en Bafatá según la lista de coleccionista. Denominación administrativa portuguesa en la fuente: East. |
-| GW | N | suffix | letters | Norte | Guinea-Bissau | no | Histórico: letra final N para el Norte, con capital en Teixeira Pinto según la lista de coleccionista. |
-| GW | S | suffix | letters | Sul | Guinea-Bissau | no | Histórico: letra final S para el Sur, con capital en Bolama según la lista de coleccionista. |
-| IO | BIOT | prefix | letters | British Indian Ocean Territory | Vereinigtes Königreich | no | En placas de policía y de aduanas, fotografiado como BIOT 2, BIOT 3, BIOT 5 y BIOT 8. La foto policial es del 21 de octubre de 2008. Una placa triangular muestra B.I.O.T. debajo de DIEGO GARCIA. Nueva asignación en curso no documentada oficialmente. Sin sistema regional británico. El tratado de Chagos con Mauricio del 22 de mayo de 2025 no está en vigor. ISO sigue siendo IO. |
+| GW | CA | suffix | letters | Bissau | Guinea-Bisáu | no | Histórico: Author and Book Info, Centro Autónomo Bissau. La Wikipedia en alemán dice que desde 1989 dos letras representan la región, pero no da ninguna lista. |
+| GW | E | suffix | letters | Leste | Guinea-Bisáu | no | Histórico: una letra final E para el Este, con capital en Bafatá según la lista de coleccionista. Denominación administrativa portuguesa en la fuente: East. |
+| GW | N | suffix | letters | Norte | Guinea-Bisáu | no | Histórico: letra final N para el Norte, con capital en Teixeira Pinto según la lista de coleccionista. |
+| GW | S | suffix | letters | Sul | Guinea-Bisáu | no | Histórico: letra final S para el Sur, con capital en Bolama según la lista de coleccionista. |
+| IO | BIOT | prefix | letters | British Indian Ocean Territory | Reino Unido | no | En placas de policía y de aduanas, fotografiado como BIOT 2, BIOT 3, BIOT 5 y BIOT 8. La foto policial es del 21 de octubre de 2008. Una placa triangular muestra B.I.O.T. debajo de DIEGO GARCIA. Nueva asignación en curso no documentada oficialmente. Sin sistema regional británico. El tratado de Chagos con Mauricio del 22 de mayo de 2025 no está en vigor. ISO sigue siendo IO. |
 | IO | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | En placas de contratistas, formato DG- seguido de dígitos. Documentado por DG-93307 y DG-94516; la segunda foto lleva la indicación 2006 en la galería. Asignación en curso no documentada. |
 | IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Nombre del lugar encima del número, en dos líneas DIEGO y GARCIA encima de 10. Francoplaque clasifica la placa en «antes de 1984». En la parte superior de la placa, registrado aquí como prefijo. |
 | IO | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Nombre del lugar debajo del número. Placa de bicicleta de los años 1970 con 7670. Placa NGC-1 con DIEGO GARCIA '05 debajo. Asignación en curso no documentada. |
@@ -2754,7 +2754,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 | KE | KDB | embedded | letters | Kericho Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Excepción dentro de la serie KD. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KDE | embedded | letters | Kisii Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Excepción dentro de la serie KD. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KDL | embedded | letters | Kakamega Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Wikipedia: de 1962 a 1967. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
-| KE | KDK | embedded | letters | Kericho und Kisii | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Wikipedia y rendszam.guru: serie compartida por Kericho y Kisii. Wikipedia: Kericho hasta 1969. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
+| KE | KDK | embedded | letters | Kericho y Kisii | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Wikipedia y rendszam.guru: serie compartida por Kericho y Kisii. Wikipedia: Kericho hasta 1969. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KE | embedded | letters | Nanyuki Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. KE y una letra de serie. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KF | embedded | letters | Nairobi Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Desde 1955. La serie KFE se asignó a Nyeri. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KFE | embedded | letters | Nyeri Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Excepción dentro de la serie KF. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
@@ -2773,45 +2773,45 @@ Fuentes: [ZW](../../sources/ZW.md)
 | KE | KS | embedded | letters | Nakuru Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Desde 1977. Centralizado desde finales de 1979, con los números no utilizados sin vinculación a un distrito. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KT | embedded | letters | Mombasa Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Desde 1977. Centralizado desde mediados de 1981. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
 | KE | KU | embedded | letters | Kisumu Registration District | Kenia | no | Histórico, serie desde 1950, formato K más letra de zona más letra de serie más número. La K inicial es el identificador del país. Desde 1977. Centralizado desde septiembre de 1982. Regional hasta 1980, después centralizado y sin vinculación a una zona. Fuente: rendszam.guru, tabla de códigos de la serie; índice Kenya 1964 y 1980; Wikipedia. |
-| KM | 71 | suffix | numbers | Ndzuwani (Anjouan) | Komoren | sí | Desde la serie de alrededor de 1993. Los dos últimos dígitos corresponden al prefijo telefónico. Fuentes: rendszam.guru, kingkong, Comoresinfos 2012. |
-| KM | 72 | suffix | numbers | Mwali (Mohéli) | Komoren | sí | Desde la serie de alrededor de 1993. Fuentes: rendszam.guru, kingkong. |
-| KM | 73 | suffix | numbers | Ngazidja (Grande Comore) | Komoren | sí | Desde la serie de alrededor de 1993. En Grande Comore, a 999 Z 73 le siguió la serie 001 AA 73. Fuentes: rendszam.guru, Comoresinfos 2012. |
-| KM | MA | suffix | letters | Mwali (Mohéli) | Komoren | no | Serie local histórica, formato 123 W MA. rendszam.guru no cita ninguna fotografía. Mayotte está registrada bajo FR, no aquí. |
-| KM | ND | suffix | letters | Ndzuwani (Anjouan) | Komoren | no | Serie local histórica, formato 123 W ND. rendszam.guru no cita ninguna fotografía. |
-| KM | NG | suffix | letters | Ngazidja (Grande Comore) | Komoren | no | Serie local histórica, formato 123 W NG. rendszam.guru no cita ninguna fotografía. |
-| KM | MOC | suffix | letters | Mwali (Mohéli) | Komoren | no | Serie temporal de 1978. Fuente: rendszam.guru. |
-| KM | NDC | suffix | letters | Ndzuwani (Anjouan) | Komoren | no | Serie temporal de 1978. Fuente: rendszam.guru. |
-| KM | NGC | suffix | letters | Ngazidja (Grande Comore) | Komoren | no | Serie temporal de 1978. Fuente: rendszam.guru. |
-| KM | C | suffix | letters | Comores | Komoren | no | Época colonial: las Comoras eran una dependencia dentro de Madagascar; placas con el sufijo C. Se aplicaba también en Mayotte, hoy registrada bajo FR. Fuente: rendszam.guru, códigos de la colonia de Madagascar. |
-| LS | A | prefix | letters | Maseru | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Maseru. rendszam.guru: A para Maseru hasta 2013, después además M. Otras fuentes siguen recogiendo A. |
-| LS | LA | prefix | letters | Maseru | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Maseru. |
-| LS | BA | prefix | letters | Maseru | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Maseru. |
-| LS | B | prefix | letters | Butha-Buthe | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Butha-Buthe. |
-| LS | LB | prefix | letters | Butha-Buthe | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Butha-Buthe. |
-| LS | BB | prefix | letters | Butha-Buthe | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Butha-Buthe. |
-| LS | C | prefix | letters | Leribe | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Hlotse. |
-| LS | LC | prefix | letters | Leribe | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Hlotse. |
-| LS | BC | prefix | letters | Leribe | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Hlotse. |
-| LS | D | prefix | letters | Berea | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Teyateyaneng. |
-| LS | LD | prefix | letters | Berea | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Teyateyaneng. |
-| LS | BD | prefix | letters | Berea | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Teyateyaneng. |
-| LS | E | prefix | letters | Mafeteng | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Mafeteng. |
-| LS | LE | prefix | letters | Mafeteng | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mafeteng. |
-| LS | BE | prefix | letters | Mafeteng | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mafeteng. |
-| LS | F | prefix | letters | Mohale's Hoek | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Mohale's Hoek. |
-| LS | LF | prefix | letters | Mohale's Hoek | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mohale's Hoek. |
-| LS | BF | prefix | letters | Mohale's Hoek | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mohale's Hoek. |
-| LS | G | prefix | letters | Quthing | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Moyeni. |
-| LS | LG | prefix | letters | Quthing | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Moyeni. |
-| LS | BG | prefix | letters | Quthing | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Moyeni. |
-| LS | H | prefix | letters | Qacha's Nek | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Qacha's Nek. |
-| LS | LH | prefix | letters | Qacha's Nek | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Qacha's Nek. |
-| LS | BH | prefix | letters | Qacha's Nek | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Qacha's Nek. |
-| LS | J | prefix | letters | Mokhotlong | Lesotho | sí | Letra de distrito desde 1979. Cabecera: Mokhotlong. |
-| LS | LJ | prefix | letters | Mokhotlong | Lesotho | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mokhotlong. |
-| LS | BJ | prefix | letters | Mokhotlong | Lesotho | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mokhotlong. |
-| LS | K | prefix | letters | Thaba-Tseka | Lesotho | sí | Letra de distrito. El distrito de Thaba-Tseka se creó en 1980 y no figura en las series BA–BJ y LA–LJ. |
-| LS | M | prefix | letters | Maseru | Lesotho | sí | Según rendszam.guru, usado desde 2013 para el distrito de Maseru, después de que se agotara la serie A. No figura en las demás listas consultadas. |
+| KM | 71 | suffix | numbers | Ndzuwani (Anjouan) | Comoras | sí | Desde la serie de alrededor de 1993. Los dos últimos dígitos corresponden al prefijo telefónico. Fuentes: rendszam.guru, kingkong, Comoresinfos 2012. |
+| KM | 72 | suffix | numbers | Mwali (Mohéli) | Comoras | sí | Desde la serie de alrededor de 1993. Fuentes: rendszam.guru, kingkong. |
+| KM | 73 | suffix | numbers | Ngazidja (Grande Comore) | Comoras | sí | Desde la serie de alrededor de 1993. En Grande Comore, a 999 Z 73 le siguió la serie 001 AA 73. Fuentes: rendszam.guru, Comoresinfos 2012. |
+| KM | MA | suffix | letters | Mwali (Mohéli) | Comoras | no | Serie local histórica, formato 123 W MA. rendszam.guru no cita ninguna fotografía. Mayotte está registrada bajo FR, no aquí. |
+| KM | ND | suffix | letters | Ndzuwani (Anjouan) | Comoras | no | Serie local histórica, formato 123 W ND. rendszam.guru no cita ninguna fotografía. |
+| KM | NG | suffix | letters | Ngazidja (Grande Comore) | Comoras | no | Serie local histórica, formato 123 W NG. rendszam.guru no cita ninguna fotografía. |
+| KM | MOC | suffix | letters | Mwali (Mohéli) | Comoras | no | Serie temporal de 1978. Fuente: rendszam.guru. |
+| KM | NDC | suffix | letters | Ndzuwani (Anjouan) | Comoras | no | Serie temporal de 1978. Fuente: rendszam.guru. |
+| KM | NGC | suffix | letters | Ngazidja (Grande Comore) | Comoras | no | Serie temporal de 1978. Fuente: rendszam.guru. |
+| KM | C | suffix | letters | Comores | Comoras | no | Época colonial: las Comoras eran una dependencia dentro de Madagascar; placas con el sufijo C. Se aplicaba también en Mayotte, hoy registrada bajo FR. Fuente: rendszam.guru, códigos de la colonia de Madagascar. |
+| LS | A | prefix | letters | Maseru | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Maseru. rendszam.guru: A para Maseru hasta 2013, después además M. Otras fuentes siguen recogiendo A. |
+| LS | LA | prefix | letters | Maseru | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Maseru. |
+| LS | BA | prefix | letters | Maseru | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Maseru. |
+| LS | B | prefix | letters | Butha-Buthe | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Butha-Buthe. |
+| LS | LB | prefix | letters | Butha-Buthe | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Butha-Buthe. |
+| LS | BB | prefix | letters | Butha-Buthe | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Butha-Buthe. |
+| LS | C | prefix | letters | Leribe | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Hlotse. |
+| LS | LC | prefix | letters | Leribe | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Hlotse. |
+| LS | BC | prefix | letters | Leribe | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Hlotse. |
+| LS | D | prefix | letters | Berea | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Teyateyaneng. |
+| LS | LD | prefix | letters | Berea | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Teyateyaneng. |
+| LS | BD | prefix | letters | Berea | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Teyateyaneng. |
+| LS | E | prefix | letters | Mafeteng | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Mafeteng. |
+| LS | LE | prefix | letters | Mafeteng | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mafeteng. |
+| LS | BE | prefix | letters | Mafeteng | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mafeteng. |
+| LS | F | prefix | letters | Mohale's Hoek | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Mohale's Hoek. |
+| LS | LF | prefix | letters | Mohale's Hoek | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mohale's Hoek. |
+| LS | BF | prefix | letters | Mohale's Hoek | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mohale's Hoek. |
+| LS | G | prefix | letters | Quthing | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Moyeni. |
+| LS | LG | prefix | letters | Quthing | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Moyeni. |
+| LS | BG | prefix | letters | Quthing | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Moyeni. |
+| LS | H | prefix | letters | Qacha's Nek | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Qacha's Nek. |
+| LS | LH | prefix | letters | Qacha's Nek | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Qacha's Nek. |
+| LS | BH | prefix | letters | Qacha's Nek | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Qacha's Nek. |
+| LS | J | prefix | letters | Mokhotlong | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Mokhotlong. |
+| LS | LJ | prefix | letters | Mokhotlong | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mokhotlong. |
+| LS | BJ | prefix | letters | Mokhotlong | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mokhotlong. |
+| LS | K | prefix | letters | Thaba-Tseka | Lesoto | sí | Letra de distrito. El distrito de Thaba-Tseka se creó en 1980 y no figura en las series BA–BJ y LA–LJ. |
+| LS | M | prefix | letters | Maseru | Lesoto | sí | Según rendszam.guru, usado desde 2013 para el distrito de Maseru, después de que se agotara la serie A. No figura en las demás listas consultadas. |
 | LY | 1 | prefix | numbers | Sabha | Sabha | sí | Código de municipio al principio de la placa, serie en uso desde 2013. El mismo número de municipio ya estaba vigente en 1998–2012; en aquel entonces iba precedido además de un código de subdistrito. |
 | LY | 2 | prefix | numbers | Bayda | Jabal al Akhdar | sí | Código de municipio al principio de la placa, serie en uso desde 2013. El mismo número de municipio ya estaba vigente en 1998–2012; en aquel entonces iba precedido además de un código de subdistrito. |
 | LY | 3 | prefix | numbers | Misrata | Misrata | sí | Código de municipio al principio de la placa, serie en uso desde 2013. El mismo número de municipio ya estaba vigente en 1998–2012; en aquel entonces iba precedido además de un código de subdistrito. |
@@ -2878,7 +2878,7 @@ Fuentes: [ZW](../../sources/ZW.md)
 | LY | LB | prefix | letters | Benghazi | Cyrenaica | no | Histórico, desde aproximadamente los años 1950 hasta finales de los años 1960: abreviatura en caracteres latinos de Libya-Benghazi. Documentado por fotos de coleccionistas de la serie de mediados de los años 1950 a finales de los años 1960. |
 | LY | T | prefix | letters | Tripoli | Tripolitania | no | Histórico, administración italiana: worldlicenseplates indica T para Trípoli en placas de la serie 1937–1943. Wikipedia en inglés menciona además T para las placas de las tropas coloniales. |
 | LY | TRIPOLI | prefix | letters | Tripoli | Tripolitania | no | Histórico, hasta 1935: código colonial en las placas italianas de las colonias, según Wikipedia en inglés. |
-| LY | CNA | prefix | letters | Cyrenaica | Libyen | no | Histórico, hasta 1935: código colonial de Cirenaica en placas italianas, según Wikipedia en inglés. |
+| LY | CNA | prefix | letters | Cyrenaica | Libia | no | Histórico, hasta 1935: código colonial de Cirenaica en placas italianas, según Wikipedia en inglés. |
 | MA | 1 | suffix | numbers | Rabat | Rabat-Salé-Kénitra | sí | Desde 2000. Código de prefectura o provincia en el lado derecho de la placa. |
 | MA | 2 | suffix | numbers | Salé | Rabat-Salé-Kénitra | sí | Desde 2000. Código de prefectura o provincia en el lado derecho de la placa. |
 | MA | 3 | suffix | numbers | Salé Al Jadida | Rabat-Salé-Kénitra | no | Desde 2000. La prefectura fue suprimida en 2003; la serie ya no se asigna. Las placas más antiguas aún pueden mostrar el código. |
@@ -3019,15 +3019,15 @@ Fuentes: [ZW](../../sources/ZW.md)
 | MA | 4\|7 | suffix | alphanumeric | Larache | Zone 7 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. |
 | MA | 5\|7 | suffix | alphanumeric | Al Hoceima | Zone 7 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. |
 | MA | 45\|2 | suffix | alphanumeric | Casablanca | Zone 2 | no | Histórico, de 1983 al 1 de febrero de 2000. Antes de la barra, el número de ciudad; después, la zona. Documentado por una foto de coleccionista; el número de ciudad queda fuera de la serie 1 y 11–19. |
-| MA | I | prefix | letters | Ifni | Marokko | no | Histórico, de 1951 a 1961: código de provincia español para Ifni. En 1969 Ifni pasó a Marruecos. |
-| MA | IF | prefix | letters | Ifni | Marokko | no | Histórico, de 1961 a 1969: código de provincia español para Ifni, sucesor de I. Suprimido el 30 de junio de 1969. |
-| MA | ME | prefix | letters | Spanisch-Marokko | Marokko | no | Histórico, de 1929 a 1956: código español del protectorado del Marruecos español. Suprimido el 7 de abril de 1956. |
-| MG | A | embedded | letters | Faritanin' i Toamasina | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. También Nosy Boraha. Nombre colonial: Province de Tamatave. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
-| MG | D | embedded | letters | Faritanin' Antsiranana | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. También Nosy Be. Nombre colonial: Province de Diego-Suarez. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
-| MG | F | embedded | letters | Faritanin' i Fianarantsoa | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial sin cambios: Fianarantsoa. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
-| MG | M | embedded | letters | Faritanin' i Mahajanga | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial: Province de Majunga. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
-| MG | T | embedded | letters | Faritanin' Antananarivo | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial: Province de Tananarive. Única provincia con dos letras de serie después de la letra de provincia. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
-| MG | U | embedded | letters | Faritanin' i Toliara | Madagaskar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Desde 1967, cuando se dejaron de usar H y R. Nombre colonial: Province de Tuléar. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MA | I | prefix | letters | Ifni | Marruecos | no | Histórico, de 1951 a 1961: código de provincia español para Ifni. En 1969 Ifni pasó a Marruecos. |
+| MA | IF | prefix | letters | Ifni | Marruecos | no | Histórico, de 1961 a 1969: código de provincia español para Ifni, sucesor de I. Suprimido el 30 de junio de 1969. |
+| MA | ME | prefix | letters | Marruecos español | Marruecos | no | Histórico, de 1929 a 1956: código español del protectorado del Marruecos español. Suprimido el 7 de abril de 1956. |
+| MG | A | embedded | letters | Faritanin' i Toamasina | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. También Nosy Boraha. Nombre colonial: Province de Tamatave. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MG | D | embedded | letters | Faritanin' Antsiranana | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. También Nosy Be. Nombre colonial: Province de Diego-Suarez. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MG | F | embedded | letters | Faritanin' i Fianarantsoa | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial sin cambios: Fianarantsoa. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MG | M | embedded | letters | Faritanin' i Mahajanga | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial: Province de Majunga. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MG | T | embedded | letters | Faritanin' Antananarivo | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Nombre colonial: Province de Tananarive. Única provincia con dos letras de serie después de la letra de provincia. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
+| MG | U | embedded | letters | Faritanin' i Toliara | Madagascar | sí | Letra de provincia después del número de cuatro dígitos, formato 1234 X o 1234 XAB. Desde 1967, cuando se dejaron de usar H y R. Nombre colonial: Province de Tuléar. Las 22 regiones existentes desde 2004 no han sustituido las letras de las placas. Fuentes: Wikipedia (en/fr/de), rendszam.guru. |
 | MG | H | embedded | letters | Région de Fort-Dauphin | Faritanin' i Toliara | no | Histórico, hasta 1967, después U. Zona exacta de asignación desconocida según la fuente. Fuentes: rendszam.guru. |
 | MG | R | embedded | letters | Région de Morondava | Faritanin' i Toliara | no | Histórico, hasta 1967, después U. Zona exacta de asignación desconocida según la fuente. Fuentes: rendszam.guru. |
 | ML | BKO | suffix | letters | District de Bamako | Mali | sí | Sigla según el Arrêté 2023-5150, Journal officiel n.º 08 de 12 de abril de 2024. En la parte superior derecha de la placa. Expedición de las nuevas placas desde el 22 de septiembre de 2024. |
@@ -3087,55 +3087,55 @@ Fuentes: [ZW](../../sources/ZW.md)
 | ML | M6 | suffix | alphanumeric | Tombouctou | Mali | no | Histórico, de aproximadamente 1999 a 2024, sufijo después de la serie. Matriculas del Mundo; allí M6 figura como ejemplo de Tombouctou. |
 | ML | M7 | suffix | alphanumeric | Gao | Mali | no | Histórico, de aproximadamente 1999 a 2024, sufijo después de la serie. Matriculas del Mundo; allí M6 figura como ejemplo de Tombouctou. |
 | ML | M8 | suffix | alphanumeric | Kidal | Mali | no | Histórico, de aproximadamente 1999 a 2024, sufijo después de la serie. Matriculas del Mundo; allí M6 figura como ejemplo de Tombouctou. |
-| MR | 00 | suffix | numbers | Nouakchott | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. Ni la lista del decreto ni las fuentes sobre placas examinadas contienen códigos propios para las tres regiones actuales de Nouakchott. |
-| MR | 01 | suffix | numbers | Hodh Ech Chargui | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto escribe Hodh El Chargi; la Wikipedia en alemán, Hodh Ech Chargui. |
-| MR | 02 | suffix | numbers | Hodh El Gharbi | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 03 | suffix | numbers | Assaba | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 04 | suffix | numbers | Gorgol | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 05 | suffix | numbers | Brakna | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 06 | suffix | numbers | Trarza | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 07 | suffix | numbers | Adrar | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 08 | suffix | numbers | Dakhlet Nouadhibou | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto escribe Dakhlet-Nouadhibou. |
-| MR | 09 | suffix | numbers | Tagant | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 10 | suffix | numbers | Guidimaka | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto y la Wikipedia en alemán escriben Guidimaka. |
-| MR | 11 | suffix | numbers | Tiris Zemmour | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MR | 12 | suffix | numbers | Inchiri | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
-| MU | R | embedded | letters | Rodrigues | Mauritius | sí | Desde la serie de 1992, R va entre el número y el código de mes, p. ej. 26 R MY 16. Entre los vehículos importados, las motocicletas llevan también RZ. La R puede aparecer por error detrás del código de mes y sigue siendo válida. Fuentes: rendszam.guru, plateatlas, globallicenseplates. |
-| MU | RZ | embedded | letters | Rodrigues | Mauritius | sí | Rodrigues, motocicletas importadas: RZ antes de la letra del año. Fuente: rendszam.guru. |
-| MU | ROD | prefix | letters | Rodrigues | Mauritius | no | Serie especial histórica ROD más número, desde la época colonial hasta el cambio de sistema. Reabierta en 2013 para los números de la antigua serie aún no asignados, desde entonces solo como serie de pago. Fuente: rendszam.guru. |
-| MW | B | prefix | letters | Southern Region | Malawi | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
-| MW | CA | prefix | letters | Central Region | Malawi | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
-| MW | NA | prefix | letters | Northern Region | Malawi | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
-| MW | CP | prefix | letters | Chitipa | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | KA | prefix | letters | Karonga | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | RU | prefix | letters | Rumphi | Malawi | sí | Código de distrito según el Second Schedule. Rumpi hasta 1971. |
-| MW | MZ | prefix | letters | Mzimba | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | NB | prefix | letters | Nkhata Bay | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | LA | prefix | letters | Likoma | Malawi | sí | Distrito desde 1998, antes parte de Nkhata Bay. Second Schedule. |
-| MW | KU | prefix | letters | Kasungu | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | KK | prefix | letters | Nkhotakota | Malawi | sí | Código de distrito según el Second Schedule. Nombre antiguo: Kota Kota. |
-| MW | NS | prefix | letters | Ntchisi | Malawi | sí | Código de distrito según el Second Schedule. Nchisi hasta 1971. |
-| MW | DA | prefix | letters | Dowa | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | MC | prefix | letters | Mchinji | Malawi | sí | Código de distrito según el Second Schedule. Sucesor del antiguo Fort Manning colonial. |
-| MW | LL | prefix | letters | Lilongwe | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | SA | prefix | letters | Salima | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | DZ | prefix | letters | Dedza | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | NU | prefix | letters | Ntcheu | Malawi | sí | Código de distrito según el Second Schedule. Ncheu hasta 1971. |
-| MW | MH | prefix | letters | Mangochi | Malawi | sí | Código de distrito según el Second Schedule. Llamado Fort Johnson hasta su cambio de nombre en 1971. |
-| MW | MHG | prefix | letters | Machinga | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | ZA | prefix | letters | Zomba | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | MN | prefix | letters | Mwanza | Malawi | sí | Distrito desde 1971, segregado de Blantyre. Second Schedule. |
-| MW | BT | prefix | letters | Blantyre | Malawi | sí | Código de distrito según el Second Schedule y el formulario MVRA/01-2015. rendszam.guru no recoge BT y asigna Blantyre a la serie B*. |
-| MW | CZ | prefix | letters | Chiradzulu | Malawi | sí | Desde 1998, cuando se agotó la serie CR. Second Schedule. |
-| MW | MJ | prefix | letters | Mulanje | Malawi | sí | Código de distrito según el Second Schedule. Mlanje hasta 1971. |
-| MW | CK | prefix | letters | Chikhwawa | Malawi | sí | Código de distrito según el Second Schedule. |
-| MW | TO | prefix | letters | Thyolo | Malawi | sí | Código de distrito según el Second Schedule. Nombre colonial: Cholo, código CO. |
-| MW | NE | prefix | letters | Nsanje | Malawi | sí | Código de distrito según el Second Schedule. Sucesor de Port Herald. |
-| MW | PE | prefix | letters | Phalombe | Malawi | sí | Distrito desde 1998, formado a partir de Mulanje. Second Schedule. |
-| MW | BLK | prefix | letters | Balaka | Malawi | sí | Distrito desde 1998, formado a partir de Machinga. Second Schedule. |
-| MW | NN | prefix | letters | Neno | Malawi | sí | En el formulario MVRA/01-2015 y en rendszam.guru. Neno no figura en el Second Schedule consultado. Distrito desde 2003, formado a partir de Mwanza. |
-| MW | CR | prefix | letters | Chiradzulu district | Malawi | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
-| MW | FJ | prefix | letters | Fort Johnson district | Malawi | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
+| MR | 00 | suffix | numbers | Nouakchott | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. Ni la lista del decreto ni las fuentes sobre placas examinadas contienen códigos propios para las tres regiones actuales de Nouakchott. |
+| MR | 01 | suffix | numbers | Hodh Ech Chargui | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto escribe Hodh El Chargi; la Wikipedia en alemán, Hodh Ech Chargui. |
+| MR | 02 | suffix | numbers | Hodh El Gharbi | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 03 | suffix | numbers | Assaba | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 04 | suffix | numbers | Gorgol | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 05 | suffix | numbers | Brakna | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 06 | suffix | numbers | Trarza | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 07 | suffix | numbers | Adrar | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 08 | suffix | numbers | Dakhlet Nouadhibou | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto escribe Dakhlet-Nouadhibou. |
+| MR | 09 | suffix | numbers | Tagant | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 10 | suffix | numbers | Guidimaka | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. El decreto y la Wikipedia en alemán escriben Guidimaka. |
+| MR | 11 | suffix | numbers | Tiris Zemmour | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MR | 12 | suffix | numbers | Inchiri | Mauritania | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, anexo con los códigos 00 a 12. |
+| MU | R | embedded | letters | Rodrigues | Mauricio | sí | Desde la serie de 1992, R va entre el número y el código de mes, p. ej. 26 R MY 16. Entre los vehículos importados, las motocicletas llevan también RZ. La R puede aparecer por error detrás del código de mes y sigue siendo válida. Fuentes: rendszam.guru, plateatlas, globallicenseplates. |
+| MU | RZ | embedded | letters | Rodrigues | Mauricio | sí | Rodrigues, motocicletas importadas: RZ antes de la letra del año. Fuente: rendszam.guru. |
+| MU | ROD | prefix | letters | Rodrigues | Mauricio | no | Serie especial histórica ROD más número, desde la época colonial hasta el cambio de sistema. Reabierta en 2013 para los números de la antigua serie aún no asignados, desde entonces solo como serie de pago. Fuente: rendszam.guru. |
+| MW | B | prefix | letters | Southern Region | Malaui | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
+| MW | CA | prefix | letters | Central Region | Malaui | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
+| MW | NA | prefix | letters | Northern Region | Malaui | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
+| MW | CP | prefix | letters | Chitipa | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | KA | prefix | letters | Karonga | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | RU | prefix | letters | Rumphi | Malaui | sí | Código de distrito según el Second Schedule. Rumpi hasta 1971. |
+| MW | MZ | prefix | letters | Mzimba | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | NB | prefix | letters | Nkhata Bay | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | LA | prefix | letters | Likoma | Malaui | sí | Distrito desde 1998, antes parte de Nkhata Bay. Second Schedule. |
+| MW | KU | prefix | letters | Kasungu | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | KK | prefix | letters | Nkhotakota | Malaui | sí | Código de distrito según el Second Schedule. Nombre antiguo: Kota Kota. |
+| MW | NS | prefix | letters | Ntchisi | Malaui | sí | Código de distrito según el Second Schedule. Nchisi hasta 1971. |
+| MW | DA | prefix | letters | Dowa | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | MC | prefix | letters | Mchinji | Malaui | sí | Código de distrito según el Second Schedule. Sucesor del antiguo Fort Manning colonial. |
+| MW | LL | prefix | letters | Lilongwe | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | SA | prefix | letters | Salima | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | DZ | prefix | letters | Dedza | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | NU | prefix | letters | Ntcheu | Malaui | sí | Código de distrito según el Second Schedule. Ncheu hasta 1971. |
+| MW | MH | prefix | letters | Mangochi | Malaui | sí | Código de distrito según el Second Schedule. Llamado Fort Johnson hasta su cambio de nombre en 1971. |
+| MW | MHG | prefix | letters | Machinga | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | ZA | prefix | letters | Zomba | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | MN | prefix | letters | Mwanza | Malaui | sí | Distrito desde 1971, segregado de Blantyre. Second Schedule. |
+| MW | BT | prefix | letters | Blantyre | Malaui | sí | Código de distrito según el Second Schedule y el formulario MVRA/01-2015. rendszam.guru no recoge BT y asigna Blantyre a la serie B*. |
+| MW | CZ | prefix | letters | Chiradzulu | Malaui | sí | Desde 1998, cuando se agotó la serie CR. Second Schedule. |
+| MW | MJ | prefix | letters | Mulanje | Malaui | sí | Código de distrito según el Second Schedule. Mlanje hasta 1971. |
+| MW | CK | prefix | letters | Chikhwawa | Malaui | sí | Código de distrito según el Second Schedule. |
+| MW | TO | prefix | letters | Thyolo | Malaui | sí | Código de distrito según el Second Schedule. Nombre colonial: Cholo, código CO. |
+| MW | NE | prefix | letters | Nsanje | Malaui | sí | Código de distrito según el Second Schedule. Sucesor de Port Herald. |
+| MW | PE | prefix | letters | Phalombe | Malaui | sí | Distrito desde 1998, formado a partir de Mulanje. Second Schedule. |
+| MW | BLK | prefix | letters | Balaka | Malaui | sí | Distrito desde 1998, formado a partir de Machinga. Second Schedule. |
+| MW | NN | prefix | letters | Neno | Malaui | sí | En el formulario MVRA/01-2015 y en rendszam.guru. Neno no figura en el Second Schedule consultado. Distrito desde 2003, formado a partir de Mwanza. |
+| MW | CR | prefix | letters | Chiradzulu district | Malaui | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
+| MW | FJ | prefix | letters | Fort Johnson district | Malaui | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
 | MW | CE | prefix | letters | Chinteche district | Nyasaland | no | Histórico. Formado a partir de West Nyasa en 1943, rebautizado Nkhata Bay en 1958 con el nuevo código NB. Fuente: rendszam.guru. |
 | MW | CO | prefix | letters | Cholo district | Nyasaland | no | Histórico. Más tarde Thyolo, código TO. Fuente: rendszam.guru. |
 | MW | CS | prefix | letters | Central Shire district | Nyasaland | no | Histórico hasta 1943, luego absorbido por Blantyre. Fuente: rendszam.guru. |
@@ -3148,38 +3148,38 @@ Fuentes: [ZW](../../sources/ZW.md)
 | MW | SN | prefix | letters | South Nyasa district | Nyasaland | no | Histórico hasta 1943, luego Fort Johnson FJ. Fuente: rendszam.guru. |
 | MW | US | prefix | letters | Upper Shire district | Nyasaland | no | Histórico hasta 1943. Los distritos sucesores, Liwonde y Kasupe, recibieron códigos que la fuente desconoce. |
 | MW | WN | prefix | letters | West Nyasa district | Nyasaland | no | Histórico hasta 1943, luego Chinteche CE. Fuente: rendszam.guru. |
-| MZ | CA | suffix | letters | Província de Cabo Delgado | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | GZ | suffix | letters | Província de Gaza | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | IB | suffix | letters | Província de Inhambane | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | MC | suffix | letters | Município de Maputo | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | MP | suffix | letters | Província de Maputo | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | MN | suffix | letters | Província de Manica | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | NP | suffix | letters | Província de Nampula | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | NS | suffix | letters | Província de Niassa | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | SF | suffix | letters | Província de Sofala | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | TT | suffix | letters | Província de Tete | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | ZB | suffix | letters | Província de Zambézia | Mosambik | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
-| MZ | CM | suffix | letters | Município de Maputo | Mosambik | no | Solo en 2010 en las primeras placas negras, sustituido después por MC. Fuente: rendszam.guru. |
-| MZ | B | embedded | letters | Distrito de Manica e Sofala, später Província de Manica und Província de Sofala | Mosambik | no | Histórico. 1930–2010. 1930–1942, territorio de la Companhia de Moçambique, código derivado de Beira. Desde 1978, dos provincias con el mismo código. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
-| MZ | CD | prefix | letters | Distrito de Cabo Delgado, zeitweise Distrito de Niassa | Mosambik | no | Histórico. 1930–1957. En 1943–1954, CD se aplicaba al Distrito de Niassa fusionado. Porto Amélia tuvo PA durante un tiempo. Sustituido por P en 1957. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
-| MZ | G | embedded | letters | Distrito de Gaza, später Província de Gaza | Mosambik | no | Histórico. 1954–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
-| MZ | I | embedded | letters | Distrito de Inhambane, später Província de Inhambane | Mosambik | no | Histórico. 1957–2010. El código de 1930 era IM. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | IM | prefix | letters | Distrito de Inhambane | Mosambik | no | Histórico. 1930–1942 y de nuevo 1954–1957. No se usó en 1943–1954 porque el distrito fue absorbido por Sul do Save. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
-| MZ | L | embedded | letters | Distrito de Lourenço Marques bzw. Distrito/Província de Maputo, bis 2005 auch Município de Maputo | Mosambik | no | Histórico. 1957–1996. Sustituido por M en 1996. En 2000–2005, las placas de la capital pasaron a A, E, F o H. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | LM | prefix | letters | Distrito de Lourenço Marques, zeitweise Distrito de Sul do Save | Mosambik | no | Histórico. 1930–1957. En 1943–1954, LM se aplicaba a Sul do Save. Primer número conocido: LM-1. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
-| MZ | M | prefix | letters | Distrito de Moçambique | Mosambik | no | Histórico. 1930–1942 y de nuevo 1954–1957. No se usó en 1943–1954. No es el mismo código que la M posterior de Maputo. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930, código al principio. |
-| MZ | M | embedded | letters | Província de Maputo, bis 2005 auch Município de Maputo | Mosambik | no | Histórico. Código de una sola letra de la serie 1957–2010, introducido en 1996 tras agotarse la L. Desde 2005 aproximadamente, solo para la Província de Maputo. Debe distinguirse del código M de la serie 1930 por el periodo y la posición: aquí es la segunda letra, tras la M del país, formato M Mx. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | N | embedded | letters | Distrito de Moçambique bzw. Nampula, später Província de Nampula | Mosambik | no | Histórico. 1957–2010. Código derivado de Nampula. No es el mismo código que la N de Niassa de la serie 1930. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | N | prefix | letters | Distrito de Niassa | Mosambik | no | Histórico. 1954–1957, parte occidental del Distrito de Niassa dividido. Sustituido por V en 1957. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930/1954, código al principio. |
-| MZ | P | embedded | letters | Distrito de Cabo Delgado, später Província de Cabo Delgado | Mosambik | no | Histórico. 1957–2010. Código derivado de Porto Amélia. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | PA | prefix | letters | Porto Amélia | Mosambik | no | Histórico. 1930–1942. La fuente considera probable que se suprimiera con la reforma de 1942; falta una fecha de finalización exacta. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
-| MZ | Q | embedded | letters | Distrito de Quelimane, später Distrito/Província de Zambézia | Mosambik | no | Histórico. 1930–2010. Código derivado de Quelimane. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
-| MZ | T | embedded | letters | Distrito de Tete, später Província de Tete | Mosambik | no | Histórico. 1930–1942, de nuevo 1954–2010. No se usó en 1943–1954. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
-| MZ | V | embedded | letters | Distrito de Niassa, später Província de Niassa | Mosambik | no | Histórico. 1957–2010. Código derivado de Vila Cabral. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | A | embedded | letters | Município de Maputo | Mosambik | no | Histórico. 2000/2005–2010, conversión de las anteriores placas L y M de la capital. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | E | embedded | letters | Município de Maputo | Mosambik | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | F | embedded | letters | Município de Maputo | Mosambik | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
-| MZ | H | embedded | letters | Município de Maputo | Mosambik | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | CA | suffix | letters | Província de Cabo Delgado | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | GZ | suffix | letters | Província de Gaza | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | IB | suffix | letters | Província de Inhambane | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | MC | suffix | letters | Município de Maputo | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | MP | suffix | letters | Província de Maputo | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | MN | suffix | letters | Província de Manica | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | NP | suffix | letters | Província de Nampula | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | NS | suffix | letters | Província de Niassa | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | SF | suffix | letters | Província de Sofala | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | TT | suffix | letters | Província de Tete | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | ZB | suffix | letters | Província de Zambézia | Mozambique | sí | Desde la serie 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código provincial. |
+| MZ | CM | suffix | letters | Município de Maputo | Mozambique | no | Solo en 2010 en las primeras placas negras, sustituido después por MC. Fuente: rendszam.guru. |
+| MZ | B | embedded | letters | Distrito de Manica e Sofala, más tarde Província de Manica y Província de Sofala | Mozambique | no | Histórico. 1930–2010. 1930–1942, territorio de la Companhia de Moçambique, código derivado de Beira. Desde 1978, dos provincias con el mismo código. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
+| MZ | CD | prefix | letters | Distrito de Cabo Delgado, durante un tiempo Distrito de Niassa | Mozambique | no | Histórico. 1930–1957. En 1943–1954, CD se aplicaba al Distrito de Niassa fusionado. Porto Amélia tuvo PA durante un tiempo. Sustituido por P en 1957. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
+| MZ | G | embedded | letters | Distrito de Gaza, más tarde Província de Gaza | Mozambique | no | Histórico. 1954–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
+| MZ | I | embedded | letters | Distrito de Inhambane, más tarde Província de Inhambane | Mozambique | no | Histórico. 1957–2010. El código de 1930 era IM. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | IM | prefix | letters | Distrito de Inhambane | Mozambique | no | Histórico. 1930–1942 y de nuevo 1954–1957. No se usó en 1943–1954 porque el distrito fue absorbido por Sul do Save. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
+| MZ | L | embedded | letters | Distrito de Lourenço Marques o Distrito/Província de Maputo, hasta 2005 también Município de Maputo | Mozambique | no | Histórico. 1957–1996. Sustituido por M en 1996. En 2000–2005, las placas de la capital pasaron a A, E, F o H. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | LM | prefix | letters | Distrito de Lourenço Marques, durante un tiempo Distrito de Sul do Save | Mozambique | no | Histórico. 1930–1957. En 1943–1954, LM se aplicaba a Sul do Save. Primer número conocido: LM-1. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
+| MZ | M | prefix | letters | Distrito de Moçambique | Mozambique | no | Histórico. 1930–1942 y de nuevo 1954–1957. No se usó en 1943–1954. No es el mismo código que la M posterior de Maputo. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930, código al principio. |
+| MZ | M | embedded | letters | Província de Maputo, hasta 2005 también Município de Maputo | Mozambique | no | Histórico. Código de una sola letra de la serie 1957–2010, introducido en 1996 tras agotarse la L. Desde 2005 aproximadamente, solo para la Província de Maputo. Debe distinguirse del código M de la serie 1930 por el periodo y la posición: aquí es la segunda letra, tras la M del país, formato M Mx. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | N | embedded | letters | Distrito de Moçambique o Nampula, más tarde Província de Nampula | Mozambique | no | Histórico. 1957–2010. Código derivado de Nampula. No es el mismo código que la N de Niassa de la serie 1930. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | N | prefix | letters | Distrito de Niassa | Mozambique | no | Histórico. 1954–1957, parte occidental del Distrito de Niassa dividido. Sustituido por V en 1957. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930/1954, código al principio. |
+| MZ | P | embedded | letters | Distrito de Cabo Delgado, más tarde Província de Cabo Delgado | Mozambique | no | Histórico. 1957–2010. Código derivado de Porto Amélia. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | PA | prefix | letters | Porto Amélia | Mozambique | no | Histórico. 1930–1942. La fuente considera probable que se suprimiera con la reforma de 1942; falta una fecha de finalización exacta. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato XX-número. |
+| MZ | Q | embedded | letters | Distrito de Quelimane, más tarde Distrito/Província de Zambézia | Mozambique | no | Histórico. 1930–2010. Código derivado de Quelimane. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
+| MZ | T | embedded | letters | Distrito de Tete, más tarde Província de Tete | Mozambique | no | Histórico. 1930–1942, de nuevo 1954–2010. No se usó en 1943–1954. Fuente: rendszam.guru, códigos 1930, 1957, 1990. En 1930 el código iba al principio; desde 1957 era la segunda letra, tras la M del país. Aquí se indica la posición posterior, intercalada. |
+| MZ | V | embedded | letters | Distrito de Niassa, más tarde Província de Niassa | Mozambique | no | Histórico. 1957–2010. Código derivado de Vila Cabral. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | A | embedded | letters | Município de Maputo | Mozambique | no | Histórico. 2000/2005–2010, conversión de las anteriores placas L y M de la capital. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | E | embedded | letters | Município de Maputo | Mozambique | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | F | embedded | letters | Município de Maputo | Mozambique | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
+| MZ | H | embedded | letters | Município de Maputo | Mozambique | no | Histórico. 2000/2005–2010. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Formato M T x, código territorial en segunda posición. |
 | NA | A | suffix | letters | Arandis | Erongo | sí | Desde 2019. Aprobado inicialmente como AD, cambiado más tarde a A tras una solicitud. |
 | NA | AR | suffix | letters | Aranos | Hardap | sí | Oficina de matriculación actual. |
 | NA | B | suffix | letters | Bethanie | ǁKaras | sí | Oficina de matriculación actual. También se escribe Bethanien. |
@@ -3224,57 +3224,57 @@ Fuentes: [ZW](../../sources/ZW.md)
 | NA | W | suffix | letters | Windhoek | Khomas | sí | Oficina de matriculación actual de la capital. |
 | NA | WB | suffix | letters | Walvis Bay | Erongo | sí | Oficina de matriculación actual. |
 | NA | AD | suffix | letters | Arandis | Erongo | no | Histórico: abreviatura aprobada e introducida inicialmente para Arandis, cambiada más tarde a A tras una solicitud. |
-| NA | SA | prefix | letters | Karasburg | Südwestafrika | no | Histórico, 1968–1990, África del Sudoeste. Actualmente KA. NamWheels menciona además Warmbad. |
-| NA | SB | prefix | letters | Bethanie | Südwestafrika | no | Histórico, 1968–1990, África del Sudoeste. Actualmente B. |
-| NA | SBA | prefix | letters | Ovamboland | Südwestafrika | no | Histórico 1968–1990. Código regional; NamWheels lo asigna a Oshakati/Ovamboland. |
-| NA | SC | prefix | letters | Oranjemund | Südwestafrika | no | Histórico 1968–1990. Actualmente OR. |
-| NA | SCA | prefix | letters | Okavango | Südwestafrika | no | Histórico 1968–1990. Código regional para Okavango. |
-| NA | SDA | prefix | letters | Kaokoveld | Südwestafrika | no | Histórico 1968–1990. NamWheels menciona Sesfontein/Kaokoveld. |
-| NA | SE | prefix | letters | Otavi | Südwestafrika | no | Histórico 1968–1990. Actualmente OV. |
-| NA | SEA | prefix | letters | Otjinene | Südwestafrika | no | Histórico 1968–1990. NamWheels: Eastern Hereroland. Actualmente ON. |
-| NA | SEB | prefix | letters | Okakarara | Südwestafrika | no | Histórico 1968–1990. NamWheels: Western Hereroland. Actualmente OK. |
-| NA | SF | prefix | letters | Grootfontein | Südwestafrika | no | Histórico 1968–1990. Actualmente G. |
-| NA | SFA | prefix | letters | Damaraland | Südwestafrika | no | Histórico 1968–1990. Código regional. |
-| NA | SH | prefix | letters | Okahandja | Südwestafrika | no | Histórico, 1968–1990 como prefijo. Actualmente OH. No confundir con el actual sufijo SH de Oshakati. |
-| NA | SJ | prefix | letters | Outjo | Südwestafrika | no | Histórico 1968–1990. Actualmente OJ. |
-| NA | SK | prefix | letters | Keetmanshoop | Südwestafrika | no | Histórico 1968–1990. Actualmente K. |
-| NA | SL | prefix | letters | Lüderitz | Südwestafrika | no | Histórico 1968–1990. Actualmente L. |
-| NA | SM | prefix | letters | Maltahöhe | Südwestafrika | no | Histórico 1968–1990. Actualmente MA. |
-| NA | SN | prefix | letters | Mariental | Südwestafrika | no | Histórico 1968–1990. Actualmente M. |
-| NA | SNA | prefix | letters | Aranos | Südwestafrika | no | Histórico. Documentado solo en NamWheels, no en la lista de Wikipedia. |
-| NA | SO | prefix | letters | Otjiwarongo | Südwestafrika | no | Histórico 1968–1990. Actualmente OT. |
-| NA | SP | prefix | letters | Karibib | Südwestafrika | no | Histórico 1968–1990. Actualmente KR. |
-| NA | SR | prefix | letters | Rehoboth | Südwestafrika | no | Histórico 1968–1990. Actualmente R. |
-| NA | SS | prefix | letters | Swakopmund | Südwestafrika | no | Histórico 1968–1990. Actualmente S. |
-| NA | ST | prefix | letters | Tsumeb | Südwestafrika | no | Histórico 1968–1990. Actualmente T. |
-| NA | SU | prefix | letters | Usakos | Südwestafrika | no | Histórico 1968–1990. Actualmente U. |
-| NA | SV | prefix | letters | Walvis Bay | Südwestafrika | no | Histórico 1968–1990. Actualmente WB. |
-| NA | SW | prefix | letters | Windhoek | Südwestafrika | no | Histórico 1968–1990. Actualmente W. |
-| NA | SX | prefix | letters | Gobabis | Südwestafrika | no | Histórico 1968–1990. Actualmente GO. |
-| NA | SY | prefix | letters | Omaruru | Südwestafrika | no | Histórico 1968–1990. Actualmente OM. |
-| NA | ECZ | prefix | letters | Caprivi Strip | Südwestafrika | no | Histórico. Caprivi, hoy región de Zambezi con el código KM. |
-| NA | W | prefix | letters | Windhoek | Südwestafrika | no | Histórico hasta 1968, antes del sistema S. Prefijo sin letra de país. |
-| NA | L | prefix | letters | Lüderitz | Südwestafrika | no | Histórico hasta 1968, antes del sistema S. |
-| NA | R | prefix | letters | Rehoboth | Südwestafrika | no | Histórico hasta 1968, antes del sistema S. |
-| NA | Sd | prefix | letters | Swakopmund | Südwestafrika | no | Histórico hasta 1968. Wikipedia escribe Sd; la grafía exacta en la placa no se ha cotejado en ninguna otra fuente. |
-| NA | T | prefix | letters | Tsumeb | Südwestafrika | no | Histórico hasta 1968, antes del sistema S. |
-| NA | Wb | prefix | letters | Walvis Bay | Südwestafrika | no | Histórico hasta 1968. Walvis Bay fue administrada durante mucho tiempo como parte de África del Sudoeste. |
-| NE | 1 | prefix | numbers | Agadez | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 2 | prefix | numbers | Diffa | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 3 | prefix | numbers | Dosso | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 4 | prefix | numbers | Maradi | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 5 | prefix | numbers | Tahoua | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 6 | prefix | numbers | Tillabéri | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 7 | prefix | numbers | Zinder | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | 8 | prefix | numbers | Niamey | Niger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
-| NE | AZ | suffix | letters | Agadez | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 1. Las páginas de Wikipedia no describen este sistema. |
-| NE | DA | suffix | letters | Diffa | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 2. Las páginas de Wikipedia no describen este sistema. |
-| NE | DO | suffix | letters | Dosso | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 3. Las páginas de Wikipedia no describen este sistema. |
-| NE | MI | suffix | letters | Maradi | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 4. Las páginas de Wikipedia no describen este sistema. |
-| NE | TA | suffix | letters | Tahoua | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 5. Las páginas de Wikipedia no describen este sistema. |
-| NE | TI | suffix | letters | Tillabéri | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 6. Las páginas de Wikipedia no describen este sistema. |
-| NE | ZR | suffix | letters | Zinder | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 7. Las páginas de Wikipedia no describen este sistema. |
-| NE | NY | suffix | letters | Niamey | Niger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 8. Las páginas de Wikipedia no describen este sistema. |
+| NA | SA | prefix | letters | Karasburg | África del Sudoeste | no | Histórico, 1968–1990, África del Sudoeste. Actualmente KA. NamWheels menciona además Warmbad. |
+| NA | SB | prefix | letters | Bethanie | África del Sudoeste | no | Histórico, 1968–1990, África del Sudoeste. Actualmente B. |
+| NA | SBA | prefix | letters | Ovamboland | África del Sudoeste | no | Histórico 1968–1990. Código regional; NamWheels lo asigna a Oshakati/Ovamboland. |
+| NA | SC | prefix | letters | Oranjemund | África del Sudoeste | no | Histórico 1968–1990. Actualmente OR. |
+| NA | SCA | prefix | letters | Okavango | África del Sudoeste | no | Histórico 1968–1990. Código regional para Okavango. |
+| NA | SDA | prefix | letters | Kaokoveld | África del Sudoeste | no | Histórico 1968–1990. NamWheels menciona Sesfontein/Kaokoveld. |
+| NA | SE | prefix | letters | Otavi | África del Sudoeste | no | Histórico 1968–1990. Actualmente OV. |
+| NA | SEA | prefix | letters | Otjinene | África del Sudoeste | no | Histórico 1968–1990. NamWheels: Eastern Hereroland. Actualmente ON. |
+| NA | SEB | prefix | letters | Okakarara | África del Sudoeste | no | Histórico 1968–1990. NamWheels: Western Hereroland. Actualmente OK. |
+| NA | SF | prefix | letters | Grootfontein | África del Sudoeste | no | Histórico 1968–1990. Actualmente G. |
+| NA | SFA | prefix | letters | Damaraland | África del Sudoeste | no | Histórico 1968–1990. Código regional. |
+| NA | SH | prefix | letters | Okahandja | África del Sudoeste | no | Histórico, 1968–1990 como prefijo. Actualmente OH. No confundir con el actual sufijo SH de Oshakati. |
+| NA | SJ | prefix | letters | Outjo | África del Sudoeste | no | Histórico 1968–1990. Actualmente OJ. |
+| NA | SK | prefix | letters | Keetmanshoop | África del Sudoeste | no | Histórico 1968–1990. Actualmente K. |
+| NA | SL | prefix | letters | Lüderitz | África del Sudoeste | no | Histórico 1968–1990. Actualmente L. |
+| NA | SM | prefix | letters | Maltahöhe | África del Sudoeste | no | Histórico 1968–1990. Actualmente MA. |
+| NA | SN | prefix | letters | Mariental | África del Sudoeste | no | Histórico 1968–1990. Actualmente M. |
+| NA | SNA | prefix | letters | Aranos | África del Sudoeste | no | Histórico. Documentado solo en NamWheels, no en la lista de Wikipedia. |
+| NA | SO | prefix | letters | Otjiwarongo | África del Sudoeste | no | Histórico 1968–1990. Actualmente OT. |
+| NA | SP | prefix | letters | Karibib | África del Sudoeste | no | Histórico 1968–1990. Actualmente KR. |
+| NA | SR | prefix | letters | Rehoboth | África del Sudoeste | no | Histórico 1968–1990. Actualmente R. |
+| NA | SS | prefix | letters | Swakopmund | África del Sudoeste | no | Histórico 1968–1990. Actualmente S. |
+| NA | ST | prefix | letters | Tsumeb | África del Sudoeste | no | Histórico 1968–1990. Actualmente T. |
+| NA | SU | prefix | letters | Usakos | África del Sudoeste | no | Histórico 1968–1990. Actualmente U. |
+| NA | SV | prefix | letters | Walvis Bay | África del Sudoeste | no | Histórico 1968–1990. Actualmente WB. |
+| NA | SW | prefix | letters | Windhoek | África del Sudoeste | no | Histórico 1968–1990. Actualmente W. |
+| NA | SX | prefix | letters | Gobabis | África del Sudoeste | no | Histórico 1968–1990. Actualmente GO. |
+| NA | SY | prefix | letters | Omaruru | África del Sudoeste | no | Histórico 1968–1990. Actualmente OM. |
+| NA | ECZ | prefix | letters | Caprivi Strip | África del Sudoeste | no | Histórico. Caprivi, hoy región de Zambezi con el código KM. |
+| NA | W | prefix | letters | Windhoek | África del Sudoeste | no | Histórico hasta 1968, antes del sistema S. Prefijo sin letra de país. |
+| NA | L | prefix | letters | Lüderitz | África del Sudoeste | no | Histórico hasta 1968, antes del sistema S. |
+| NA | R | prefix | letters | Rehoboth | África del Sudoeste | no | Histórico hasta 1968, antes del sistema S. |
+| NA | Sd | prefix | letters | Swakopmund | África del Sudoeste | no | Histórico hasta 1968. Wikipedia escribe Sd; la grafía exacta en la placa no se ha cotejado en ninguna otra fuente. |
+| NA | T | prefix | letters | Tsumeb | África del Sudoeste | no | Histórico hasta 1968, antes del sistema S. |
+| NA | Wb | prefix | letters | Walvis Bay | África del Sudoeste | no | Histórico hasta 1968. Walvis Bay fue administrada durante mucho tiempo como parte de África del Sudoeste. |
+| NE | 1 | prefix | numbers | Agadez | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 2 | prefix | numbers | Diffa | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 3 | prefix | numbers | Dosso | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 4 | prefix | numbers | Maradi | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 5 | prefix | numbers | Tahoua | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 6 | prefix | numbers | Tillabéri | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 7 | prefix | numbers | Zinder | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | 8 | prefix | numbers | Niamey | Níger | sí | Dígito regional. Desde 2005, al principio en el formato 1A2345. Antes de 2005, el mismo dígito iba al final, por ejemplo 1234 AB 5 o AB 7074 RN8. La Wikipedia en inglés sigue presentando el sistema de dígitos como formato actual. |
+| NE | AZ | suffix | letters | Agadez | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 1. Las páginas de Wikipedia no describen este sistema. |
+| NE | DA | suffix | letters | Diffa | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 2. Las páginas de Wikipedia no describen este sistema. |
+| NE | DO | suffix | letters | Dosso | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 3. Las páginas de Wikipedia no describen este sistema. |
+| NE | MI | suffix | letters | Maradi | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 4. Las páginas de Wikipedia no describen este sistema. |
+| NE | TA | suffix | letters | Tahoua | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 5. Las páginas de Wikipedia no describen este sistema. |
+| NE | TI | suffix | letters | Tillabéri | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 6. Las páginas de Wikipedia no describen este sistema. |
+| NE | ZR | suffix | letters | Zinder | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 7. Las páginas de Wikipedia no describen este sistema. |
+| NE | NY | suffix | letters | Niamey | Níger | sí | Código de letras en el campo gris de la derecha desde julio de 2017, según Matriculas del Mundo. Corresponde al dígito 8. Las páginas de Wikipedia no describen este sistema. |
 | NG | EZA | prefix | letters | Aba North | Abia | sí | Prefijo desde 2011; de 1992 a 2011, el mismo código LGA figuraba al final. |
 | NG | ABA | prefix | letters | Aba South | Abia | sí | Prefijo desde 2011; de 1992 a 2011, el mismo código LGA figuraba al final. |
 | NG | ACH | prefix | letters | Arochukwu | Abia | sí | Prefijo desde 2011; de 1992 a 2011, el mismo código LGA figuraba al final. |
@@ -4113,8 +4113,8 @@ Fuentes: [ZW](../../sources/ZW.md)
 | NG | TSF | prefix | letters | Tsafe | Zamfara | sí | Prefijo desde 2011; de 1992 a 2011, el mismo código LGA figuraba al final. |
 | NG | ZRM | prefix | letters | Zurmi | Zamfara | sí | Prefijo desde 2011; de 1992 a 2011, el mismo código LGA figuraba al final. |
 | NG | STS | suffix | letters | Tsafe | Zamfara | no | Histórico. En 2010 figuraba bajo Sokoto para Tsafe; Tsafe se encuentra hoy en Zamfara. Las listas actuales indican TSF. |
-| RE | 974 | blue_band_right | numbers | La Réunion | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
-| RE | 974 | suffix | numbers | La Réunion | Frankreich | no | Al final del número desde julio de 1950 hasta el 13 de octubre de 2009. Francoplaque pone un signo de interrogación junto al mes de inicio. Última serie ordinaria: 388 BZK 974. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |
+| RE | 974 | blue_band_right | numbers | La Réunion | Francia | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
+| RE | 974 | suffix | numbers | La Réunion | Francia | no | Al final del número desde julio de 1950 hasta el 13 de octubre de 2009. Francoplaque pone un signo de interrogación junto al mes de inicio. Última serie ordinaria: 388 BZK 974. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |
 | RW | A | prefix | letters | Préfecture de la ville de Kigali et Préfecture de Kigali rural | Ruanda | no | Histórico, desde 1962 hasta la serie de 2007. En 1962, una única letra de prefectura; desde 1970/1979, la primera de dos letras (p. ej., AB Kigali, BB Gitarama). En 1995, la letra de prefectura figuraba como sufijo (R/R 99.99.T). En las motocicletas, la segunda letra era el código territorial. Desde 2007, serie nacional RAA sin región. Prefecturas suprimidas en 2006. |
 | RW | B | prefix | letters | Préfecture de Gitarama | Ruanda | no | Histórico, desde 1962 hasta la serie de 2007. En 1962, una única letra de prefectura; desde 1970/1979, la primera de dos letras (p. ej., AB Kigali, BB Gitarama). En 1995, la letra de prefectura figuraba como sufijo (R/R 99.99.T). En las motocicletas, la segunda letra era el código territorial. Desde 2007, serie nacional RAA sin región. Prefecturas suprimidas en 2006. |
 | RW | C | prefix | letters | Préfecture de Butare | Ruanda | no | Histórico, desde 1962 hasta la serie de 2007. En 1962, una única letra de prefectura; desde 1970/1979, la primera de dos letras (p. ej., AB Kigali, BB Gitarama). En 1995, la letra de prefectura figuraba como sufijo (R/R 99.99.T). En las motocicletas, la segunda letra era el código territorial. Desde 2007, serie nacional RAA sin región. Prefecturas suprimidas en 2006. |
@@ -4127,13 +4127,13 @@ Fuentes: [ZW](../../sources/ZW.md)
 | RW | J | prefix | letters | Préfecture de Kibungo | Ruanda | no | Histórico, desde 1962 hasta la serie de 2007. En 1962, una única letra de prefectura; desde 1970/1979, la primera de dos letras (p. ej., AB Kigali, BB Gitarama). En 1995, la letra de prefectura figuraba como sufijo (R/R 99.99.T). En las motocicletas, la segunda letra era el código territorial. Desde 2007, serie nacional RAA sin región. Prefecturas suprimidas en 2006. |
 | RW | K | prefix | letters | Préfecture de Umutara | Ruanda | no | Histórico, desde 1962 hasta la serie de 2007. En 1962, una única letra de prefectura; desde 1970/1979, la primera de dos letras (p. ej., AB Kigali, BB Gitarama). En 1995, la letra de prefectura figuraba como sufijo (R/R 99.99.T). En las motocicletas, la segunda letra era el código territorial. Desde 2007, serie nacional RAA sin región. Prefecturas suprimidas en 2006. K solo está documentado en rendszam.guru; kingkong y plate-planet indican las letras de la A a la J. |
 | RW | X | embedded | letters | Ruanda | Ruanda | no | Territorio en fideicomiso de Ruanda-Urundi, finales de los años 1950: X para Ruanda, la parte norte del territorio. Anteriormente, según la fuente, X se aplicaba a todo el territorio. Hoy figura bajo RW porque el código designaba la parte ruandesa del territorio. Fuente: rendszam.guru. |
-| SD | KH | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado en caracteres latinos en el campo izquierdo, debajo del خ árabe. Lo precede un dígito cuyo significado no explican las fuentes. |
-| SD | خ | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado en árabe en el campo izquierdo, encima del KH en caracteres latinos. En placas más antiguas escritas solo en árabe también figuraba خ para Jartum. |
-| SD | G | embedded | letters | Al Jazirah | Sudan | sí | Desde 2009. Código de estado en caracteres latinos para Al Jazirah, documentado por worldlicenseplates y Plate Atlas. Estas fuentes no reproducen la letra árabe correspondiente como inscripción de la placa. |
-| SD | RS | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado en caracteres latinos para el estado del Mar Rojo. En una placa fotografiada, encima figura ب ح en árabe. |
-| SD | ب ح | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado en árabe encima del RS en caracteres latinos, con un espacio entre las letras en la placa. |
-| SH | A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | sí | Prefijo de las placas ordinarias de Ascension, seguido de dígitos. La propia Saint Helena usa solo dígitos, sin letra de isla. |
-| SH | TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | sí | Prefijo desde 1969, también escrito T.D.C. Hasta tres dígitos. Una sola serie para toda la isla. |
+| SD | KH | embedded | letters | Khartoum | Sudán | sí | Desde 2009. Código de estado en caracteres latinos en el campo izquierdo, debajo del خ árabe. Lo precede un dígito cuyo significado no explican las fuentes. |
+| SD | خ | embedded | letters | Khartoum | Sudán | sí | Desde 2009. Código de estado en árabe en el campo izquierdo, encima del KH en caracteres latinos. En placas más antiguas escritas solo en árabe también figuraba خ para Jartum. |
+| SD | G | embedded | letters | Al Jazirah | Sudán | sí | Desde 2009. Código de estado en caracteres latinos para Al Jazirah, documentado por worldlicenseplates y Plate Atlas. Estas fuentes no reproducen la letra árabe correspondiente como inscripción de la placa. |
+| SD | RS | embedded | letters | Red Sea | Sudán | sí | Desde 2009. Código de estado en caracteres latinos para el estado del Mar Rojo. En una placa fotografiada, encima figura ب ح en árabe. |
+| SD | ب ح | embedded | letters | Red Sea | Sudán | sí | Desde 2009. Código de estado en árabe encima del RS en caracteres latinos, con un espacio entre las letras en la placa. |
+| SH | A | prefix | letters | Ascension Island | Santa Elena, Ascensión y Tristán de Acuña | sí | Prefijo de las placas ordinarias de Ascension, seguido de dígitos. La propia Saint Helena usa solo dígitos, sin letra de isla. |
+| SH | TDC | prefix | letters | Tristan da Cunha | Santa Elena, Ascensión y Tristán de Acuña | sí | Prefijo desde 1969, también escrito T.D.C. Hasta tres dígitos. Una sola serie para toda la isla. |
 | SL | SB | prefix | letters | Bo | Southern Province | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | SL | NB | prefix | letters | Bombali | Northern Province | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | SL | SN | prefix | letters | Bonthe | Southern Province | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
@@ -4148,8 +4148,8 @@ Fuentes: [ZW](../../sources/ZW.md)
 | SL | NT | prefix | letters | Tonkolili | Northern Province | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | SL | WR | prefix | letters | Western Rural | Western Area | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | SL | WU | prefix | letters | Western Urban | Western Area | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
-| SL | N | prefix | letters | Northern Province | Sierra Leone | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica N para la región norte. |
-| SL | F | prefix | letters | Western Province | Sierra Leone | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica F para Western Province, no W. |
+| SL | N | prefix | letters | Northern Province | Sierra Leona | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica N para la región norte. |
+| SL | F | prefix | letters | Western Province | Sierra Leona | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica F para Western Province, no W. |
 | SN | DK | suffix | letters | Dakar | Sénégal | sí | Código de región. Desde 2019, a la derecha, encima de los dígitos del département. En el periodo 1989–2019, el mismo código figuraba al principio de las placas azules. |
 | SN | DB | suffix | letters | Diourbel | Sénégal | sí | Código de región. Desde 2019, a la derecha, encima de los dígitos del département. En el periodo 1989–2019, el mismo código figuraba al principio de las placas azules. |
 | SN | FK | suffix | letters | Fatick | Sénégal | sí | Código de región. Desde 2019, a la derecha, encima de los dígitos del département. En el periodo 1989–2019, el mismo código figuraba al principio de las placas azules. |
@@ -4184,85 +4184,85 @@ Fuentes: [ZW](../../sources/ZW.md)
 | SO | SOM | prefix | letters | Somalia | Somalia | no | Histórico. Wikipedia: forma abreviada posterior a SOMALIA. África Oriental Italiana: gobernación de Somalia, que desde 1940 incluía la Somalilandia británica ocupada. El SOM actual de las placas federales es un identificador de país, no un código regional. Fuente: Wikipedia; rendszam.guru, tabla de códigos del AOI. |
 | SO | S | prefix | letters | Somaliland Protectorate | Somalia | no | Histórico. Protectorado británico y Estado de Somalilandia, que existió cinco días en 1960; formato S más un número. Identificaba todo el protectorado, no una región interna. Fuente: rendszam.guru, Somaliland Protectorate y State of Somaliland. |
 | SO | SO | prefix | letters | Somalia | Somalia | no | Histórico. Territorio en fideicomiso italiano 1950–1960; formato SO más un número. Identificador de país, no una región. Fuente: rendszam.guru, AFIS. |
-| SS | CE | prefix | letters | Central Equatoria | Südsudan | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD. Desde el 13 de diciembre de 2017 ya solo se reconoce la serie nacional. Central Equatoria omitía a menudo el prefijo SS. |
-| SS | EE | prefix | letters | Eastern Equatoria | Südsudan | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD a partir del 13 de diciembre de 2017. Eastern Equatoria omitía a menudo el prefijo SS. |
-| SS | SSJS | prefix | letters | Jonglei | Südsudan | no | Histórico. Serie de Jonglei con SS y JS, mencionada en la anulación de noviembre de 2017. Una noticia de 2011 menciona el formato SSJSxxxA. |
-| SS | UNS | prefix | letters | Upper Nile | Südsudan | no | Histórico. Serie UNS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona UN para 2010–2015. |
-| SS | NBGS | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Histórico. Serie NBGS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona NB para 2010–2015. |
-| SS | WS | prefix | letters | Südsudan | Südsudan | no | Histórico. Serie WS, mencionada en la anulación de noviembre de 2017. Las noticias consultadas sobre la anulación no indican el estado. Sin vincular, porque Warrap y Western Equatoria tienen otros códigos en otras listas. |
-| SS | SSLS | prefix | letters | Lakes | Südsudan | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como formato para Lakes, junto con SS y el código estatal LS. Las noticias sobre la anulación no indican expresamente si la serie se expidió de esa forma hasta 2017. |
-| SS | SSCES | prefix | letters | Central Equatoria | Südsudan | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como el formato anunciado SSCES. Las fuentes posteriores muestran mayoritariamente CE para Central Equatoria. |
-| SS | JO | prefix | letters | Jonglei | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. Otras fuentes mencionan SSJS para Jonglei. |
-| SS | LA | prefix | letters | Lakes | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. En 2008, en cambio, se anunció SSLS. |
-| SS | NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona NBGS. |
-| SS | UN | prefix | letters | Upper Nile | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona UNS. |
-| SS | US | prefix | letters | Unity | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| SS | WA | prefix | letters | Warrap | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| SS | WB | prefix | letters | Western Bahr el Ghazal | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| SS | WE | prefix | letters | Western Equatoria | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
-| SZ | H | suffix | letters | Hhohho | Eswatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AH. Capital regional: Mbabane. |
-| SZ | L | suffix | letters | Lubombo | Eswatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Siteki. |
-| SZ | M | suffix | letters | Manzini | Eswatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AM. |
-| SZ | S | suffix | letters | Shiselweni | Eswatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Nhlangano. |
-| SZ | G | suffix | letters | Hhohho | Eswatini | no | Histórico. dna.nl: última letra para Hhohho, aproximadamente 1994–2010; capital regional: Pigg's Peak. |
-| SZ | N | suffix | letters | Manzini | Eswatini | no | Histórico. dna.nl: última letra para Manzini, aproximadamente 1996–2010. |
-| TD | 01 | prefix | numbers | Province de Batha | Tschad | sí | Desde 2001. Hasta 2018 la unidad se llamaba Région de Batha. |
-| TD | 02 | prefix | numbers | Province de Borkou | Tschad | sí | Desde 2001. Hasta la división de 2008, el 02 correspondía a Borkou-Ennedi-Tibesti; Borkou conservó el código. |
-| TD | 03 | prefix | numbers | Province de Chari-Baguirmi | Tschad | sí | Desde 2001. |
-| TD | 04 | prefix | numbers | Province de Guéra | Tschad | sí | Desde 2001. |
-| TD | 05 | prefix | numbers | Province de Hadjer-Lamis | Tschad | sí | Desde 2001. Creada con el efímero nombre de Région de Goz-Attor y rebautizada en 2002. |
-| TD | 06 | prefix | numbers | Province de Kanem | Tschad | sí | Desde 2001. |
-| TD | 07 | prefix | numbers | Province de Lac | Tschad | sí | Desde 2001. |
-| TD | 08 | prefix | numbers | Province de Logone-Occidental | Tschad | sí | Desde 2001. |
-| TD | 09 | prefix | numbers | Province de Logone-Oriental | Tschad | sí | Desde 2001. |
-| TD | 10 | prefix | numbers | Province de Mandoul | Tschad | sí | Desde 2001. |
-| TD | 11 | prefix | numbers | Province de Mayo-Kebbi Est | Tschad | sí | Desde 2001. |
-| TD | 12 | prefix | numbers | Province de Mayo-Kebbi Ouest | Tschad | sí | Desde 2001. |
-| TD | 13 | prefix | numbers | Province de Moyen-Chari | Tschad | sí | Desde 2001. |
-| TD | 14 | prefix | numbers | Province de Ouaddaï | Tschad | sí | Desde 2001. |
-| TD | 15 | prefix | numbers | Province de Salamat | Tschad | sí | Desde 2001. |
-| TD | 16 | prefix | numbers | Province de Tandjilé | Tschad | sí | Desde 2001. |
-| TD | 17 | prefix | numbers | Province de Wadi Fira | Tschad | sí | Desde 2001. Sucesora de la antigua prefectura de Biltine. |
-| TD | 18 | prefix | numbers | Ville de N'Djaména | Tschad | sí | Desde 2001. Capital con estatus propio. |
-| TD | 19 | prefix | numbers | Province de Barh el Gazel | Tschad | sí | Desde 2008. Wikipedia escribe Bahr El Gazel. |
-| TD | 20 | prefix | numbers | Province de Ennedi-Ouest | Tschad | sí | Desde 2008, inicialmente para Ennedi. Tras la división de 2012, Ennedi-Ouest conservó el código 20 según rendszam.guru. Wikipedia y globallicenseplates siguen mencionando Ennedi. |
-| TD | 21 | prefix | numbers | Province de Sila | Tschad | sí | Desde 2008. |
-| TD | 22 | prefix | numbers | Province de Tibesti | Tschad | sí | Desde 2008. |
-| TD | 01 | suffix | numbers | Préfecture de Batha | Tschad | no | Histórico, serie a partir de 1960, formato 9999 A00. Solo rendszam.guru. La numeración difiere de la del sistema vigente desde 2001. |
-| TD | 02 | suffix | numbers | Préfecture de Biltine | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 03 | suffix | numbers | Préfecture de Borkou-Ennedi-Tibesti | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 04 | suffix | numbers | Préfecture de Chari-Baguirmi | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 05 | suffix | numbers | Préfecture de Guéra | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 06 | suffix | numbers | Préfecture de Kanem | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 07 | suffix | numbers | Préfecture de Logone-Occidental | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 08 | suffix | numbers | Préfecture de Mayo-Kébbi | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 09 | suffix | numbers | Préfecture de Moyen-Chari | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 10 | suffix | numbers | Préfecture de Ouaddaï | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 11 | suffix | numbers | Préfecture de Salamat | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 12 | suffix | numbers | Préfecture de Logone-Oriental | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 13 | suffix | numbers | Préfecture de Tandjilé | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | 14 | suffix | numbers | Préfecture de Lac | Tschad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
-| TD | TBA | prefix | letters | Préfecture de Batha | Tschad | no | Histórico 1983–2001. La T inicial corresponde a Tchad y BA a la prefectura. |
-| TD | TBET | prefix | letters | Préfecture de Borkou-Ennedi-Tibesti | Tschad | no | Histórico 1983–2001. La prefectura se subdividió posteriormente. |
-| TD | TBI | prefix | letters | Préfecture de Biltine | Tschad | no | Histórico 1983–2001. Posteriormente Wadi Fira. |
-| TD | TCB | prefix | letters | Préfecture de Chari-Baguirmi | Tschad | no | Histórico 1983–2001. globallicenseplates muestra TCB 0009 W. |
-| TD | TGR | prefix | letters | Préfecture de Guéra | Tschad | no | Histórico 1983–2001. |
-| TD | TKA | prefix | letters | Préfecture de Kanem | Tschad | no | Histórico 1983–2001. |
-| TD | TLC | prefix | letters | Préfecture de Lac | Tschad | no | Histórico 1983–2001. |
-| TD | TLO | prefix | letters | Préfecture de Logone-Occidental | Tschad | no | Histórico 1983–2001. |
-| TD | TLR | prefix | letters | Préfecture de Logone-Oriental | Tschad | no | Histórico 1983–2001. |
-| TD | TMC | prefix | letters | Préfecture de Moyen-Chari | Tschad | no | Histórico 1983–2001. |
-| TD | TMK | prefix | letters | Préfecture de Mayo-Kébbi | Tschad | no | Histórico 1983–2001. La prefectura se dividió posteriormente. |
-| TD | TOD | prefix | letters | Préfecture de Ouaddaï | Tschad | no | Histórico 1983–2001. |
-| TD | TSA | prefix | letters | Préfecture de Salamat | Tschad | no | Histórico 1983–2001. |
-| TD | TTA | prefix | letters | Préfecture de Tandjilé | Tschad | no | Histórico 1983–2001. |
+| SS | CE | prefix | letters | Central Equatoria | Sudán del Sur | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD. Desde el 13 de diciembre de 2017 ya solo se reconoce la serie nacional. Central Equatoria omitía a menudo el prefijo SS. |
+| SS | EE | prefix | letters | Eastern Equatoria | Sudán del Sur | no | Histórico, serie estatal desde 2005, inválida desde el cambio a SSD a partir del 13 de diciembre de 2017. Eastern Equatoria omitía a menudo el prefijo SS. |
+| SS | SSJS | prefix | letters | Jonglei | Sudán del Sur | no | Histórico. Serie de Jonglei con SS y JS, mencionada en la anulación de noviembre de 2017. Una noticia de 2011 menciona el formato SSJSxxxA. |
+| SS | UNS | prefix | letters | Upper Nile | Sudán del Sur | no | Histórico. Serie UNS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona UN para 2010–2015. |
+| SS | NBGS | prefix | letters | Northern Bahr el Ghazal | Sudán del Sur | no | Histórico. Serie NBGS, mencionada en la anulación de noviembre de 2017. Wikipedia en italiano, en cambio, menciona NB para 2010–2015. |
+| SS | WS | prefix | letters | Sudán del Sur | Sudán del Sur | no | Histórico. Serie WS, mencionada en la anulación de noviembre de 2017. Las noticias consultadas sobre la anulación no indican el estado. Sin vincular, porque Warrap y Western Equatoria tienen otros códigos en otras listas. |
+| SS | SSLS | prefix | letters | Lakes | Sudán del Sur | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como formato para Lakes, junto con SS y el código estatal LS. Las noticias sobre la anulación no indican expresamente si la serie se expidió de esa forma hasta 2017. |
+| SS | SSCES | prefix | letters | Central Equatoria | Sudán del Sur | no | Histórico. Mencionado en 2008 por el director de la policía de tránsito como el formato anunciado SSCES. Las fuentes posteriores muestran mayoritariamente CE para Central Equatoria. |
+| SS | JO | prefix | letters | Jonglei | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. Otras fuentes mencionan SSJS para Jonglei. |
+| SS | LA | prefix | letters | Lakes | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. En 2008, en cambio, se anunció SSLS. |
+| SS | NB | prefix | letters | Northern Bahr el Ghazal | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona NBGS. |
+| SS | UN | prefix | letters | Upper Nile | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La anulación de 2017 menciona UNS. |
+| SS | US | prefix | letters | Unity | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| SS | WA | prefix | letters | Warrap | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| SS | WB | prefix | letters | Western Bahr el Ghazal | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| SS | WE | prefix | letters | Western Equatoria | Sudán del Sur | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. No mencionado en las noticias de 2017 sobre la anulación. |
+| SZ | H | suffix | letters | Hhohho | Esuatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AH. Capital regional: Mbabane. |
+| SZ | L | suffix | letters | Lubombo | Esuatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Siteki. |
+| SZ | M | suffix | letters | Manzini | Esuatini | sí | Última letra del formato actual, vigente desde 2010; ejemplo: JSD 136 AM. |
+| SZ | S | suffix | letters | Shiselweni | Esuatini | sí | Última letra del formato actual, vigente desde 2010. Capital regional: Nhlangano. |
+| SZ | G | suffix | letters | Hhohho | Esuatini | no | Histórico. dna.nl: última letra para Hhohho, aproximadamente 1994–2010; capital regional: Pigg's Peak. |
+| SZ | N | suffix | letters | Manzini | Esuatini | no | Histórico. dna.nl: última letra para Manzini, aproximadamente 1996–2010. |
+| TD | 01 | prefix | numbers | Province de Batha | Chad | sí | Desde 2001. Hasta 2018 la unidad se llamaba Région de Batha. |
+| TD | 02 | prefix | numbers | Province de Borkou | Chad | sí | Desde 2001. Hasta la división de 2008, el 02 correspondía a Borkou-Ennedi-Tibesti; Borkou conservó el código. |
+| TD | 03 | prefix | numbers | Province de Chari-Baguirmi | Chad | sí | Desde 2001. |
+| TD | 04 | prefix | numbers | Province de Guéra | Chad | sí | Desde 2001. |
+| TD | 05 | prefix | numbers | Province de Hadjer-Lamis | Chad | sí | Desde 2001. Creada con el efímero nombre de Région de Goz-Attor y rebautizada en 2002. |
+| TD | 06 | prefix | numbers | Province de Kanem | Chad | sí | Desde 2001. |
+| TD | 07 | prefix | numbers | Province de Lac | Chad | sí | Desde 2001. |
+| TD | 08 | prefix | numbers | Province de Logone-Occidental | Chad | sí | Desde 2001. |
+| TD | 09 | prefix | numbers | Province de Logone-Oriental | Chad | sí | Desde 2001. |
+| TD | 10 | prefix | numbers | Province de Mandoul | Chad | sí | Desde 2001. |
+| TD | 11 | prefix | numbers | Province de Mayo-Kebbi Est | Chad | sí | Desde 2001. |
+| TD | 12 | prefix | numbers | Province de Mayo-Kebbi Ouest | Chad | sí | Desde 2001. |
+| TD | 13 | prefix | numbers | Province de Moyen-Chari | Chad | sí | Desde 2001. |
+| TD | 14 | prefix | numbers | Province de Ouaddaï | Chad | sí | Desde 2001. |
+| TD | 15 | prefix | numbers | Province de Salamat | Chad | sí | Desde 2001. |
+| TD | 16 | prefix | numbers | Province de Tandjilé | Chad | sí | Desde 2001. |
+| TD | 17 | prefix | numbers | Province de Wadi Fira | Chad | sí | Desde 2001. Sucesora de la antigua prefectura de Biltine. |
+| TD | 18 | prefix | numbers | Ville de N'Djaména | Chad | sí | Desde 2001. Capital con estatus propio. |
+| TD | 19 | prefix | numbers | Province de Barh el Gazel | Chad | sí | Desde 2008. Wikipedia escribe Bahr El Gazel. |
+| TD | 20 | prefix | numbers | Province de Ennedi-Ouest | Chad | sí | Desde 2008, inicialmente para Ennedi. Tras la división de 2012, Ennedi-Ouest conservó el código 20 según rendszam.guru. Wikipedia y globallicenseplates siguen mencionando Ennedi. |
+| TD | 21 | prefix | numbers | Province de Sila | Chad | sí | Desde 2008. |
+| TD | 22 | prefix | numbers | Province de Tibesti | Chad | sí | Desde 2008. |
+| TD | 01 | suffix | numbers | Préfecture de Batha | Chad | no | Histórico, serie a partir de 1960, formato 9999 A00. Solo rendszam.guru. La numeración difiere de la del sistema vigente desde 2001. |
+| TD | 02 | suffix | numbers | Préfecture de Biltine | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 03 | suffix | numbers | Préfecture de Borkou-Ennedi-Tibesti | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 04 | suffix | numbers | Préfecture de Chari-Baguirmi | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 05 | suffix | numbers | Préfecture de Guéra | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 06 | suffix | numbers | Préfecture de Kanem | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 07 | suffix | numbers | Préfecture de Logone-Occidental | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 08 | suffix | numbers | Préfecture de Mayo-Kébbi | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 09 | suffix | numbers | Préfecture de Moyen-Chari | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 10 | suffix | numbers | Préfecture de Ouaddaï | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 11 | suffix | numbers | Préfecture de Salamat | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 12 | suffix | numbers | Préfecture de Logone-Oriental | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 13 | suffix | numbers | Préfecture de Tandjilé | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | 14 | suffix | numbers | Préfecture de Lac | Chad | no | Histórico, serie a partir de 1960. Solo rendszam.guru. |
+| TD | TBA | prefix | letters | Préfecture de Batha | Chad | no | Histórico 1983–2001. La T inicial corresponde a Tchad y BA a la prefectura. |
+| TD | TBET | prefix | letters | Préfecture de Borkou-Ennedi-Tibesti | Chad | no | Histórico 1983–2001. La prefectura se subdividió posteriormente. |
+| TD | TBI | prefix | letters | Préfecture de Biltine | Chad | no | Histórico 1983–2001. Posteriormente Wadi Fira. |
+| TD | TCB | prefix | letters | Préfecture de Chari-Baguirmi | Chad | no | Histórico 1983–2001. globallicenseplates muestra TCB 0009 W. |
+| TD | TGR | prefix | letters | Préfecture de Guéra | Chad | no | Histórico 1983–2001. |
+| TD | TKA | prefix | letters | Préfecture de Kanem | Chad | no | Histórico 1983–2001. |
+| TD | TLC | prefix | letters | Préfecture de Lac | Chad | no | Histórico 1983–2001. |
+| TD | TLO | prefix | letters | Préfecture de Logone-Occidental | Chad | no | Histórico 1983–2001. |
+| TD | TLR | prefix | letters | Préfecture de Logone-Oriental | Chad | no | Histórico 1983–2001. |
+| TD | TMC | prefix | letters | Préfecture de Moyen-Chari | Chad | no | Histórico 1983–2001. |
+| TD | TMK | prefix | letters | Préfecture de Mayo-Kébbi | Chad | no | Histórico 1983–2001. La prefectura se dividió posteriormente. |
+| TD | TOD | prefix | letters | Préfecture de Ouaddaï | Chad | no | Histórico 1983–2001. |
+| TD | TSA | prefix | letters | Préfecture de Salamat | Chad | no | Histórico 1983–2001. |
+| TD | TTA | prefix | letters | Préfecture de Tandjilé | Chad | no | Histórico 1983–2001. |
 | TD | 8 | prefix | numbers | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF hacia 1950. El primer dígito identificaba a Chad. Se desconoce la subdivisión más detallada. |
 | TD | BT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Conocido solo como código chadiano, sin una adscripción geográfica más precisa. |
 | TD | LT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Sin una adscripción geográfica más precisa. |
 | TD | RT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Sin una adscripción geográfica más precisa. |
 | TD | T | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie de la AEF de los años 1920. Sin una adscripción geográfica más precisa. |
-| TZ | T | prefix | letters | Tanganyika | Tansania | sí | Activo desde la serie de 2007. La T inicial designa el territorio continental. El número y las letras de serie que siguen no designan una región. Las motocicletas llevan el código MC en lugar de la T. Fuente: rendszam.guru, Tanganyika; Wikipedia; OpenVan. |
-| TZ | Z | prefix | letters | Zanzibar | Tansania | sí | Activo desde 2008, formato Z más número más letras de serie; en 2025 se añadió una tercera letra de serie. Ya la serie vigente desde los años 1930 empezaba por Z, seguida de letras de serie, no de distritos. Fuente: rendszam.guru, Zanzibar; Wikipedia. |
+| TZ | T | prefix | letters | Tanganyika | Tanzania | sí | Activo desde la serie de 2007. La T inicial designa el territorio continental. El número y las letras de serie que siguen no designan una región. Las motocicletas llevan el código MC en lugar de la T. Fuente: rendszam.guru, Tanganyika; Wikipedia; OpenVan. |
+| TZ | Z | prefix | letters | Zanzibar | Tanzania | sí | Activo desde 2008, formato Z más número más letras de serie; en 2025 se añadió una tercera letra de serie. Ya la serie vigente desde los años 1930 empezaba por Z, seguida de letras de serie, no de distritos. Fuente: rendszam.guru, Zanzibar; Wikipedia. |
 | TZ | AR | prefix | letters | Arusha | Northern province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Arusha division. Después, Arusha Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | BK | prefix | letters | Bukoba | West Lake province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Bukoba division. Después, Kagera Region, llamada West Lake Region hasta 1984. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | BO | prefix | letters | Bagamoyo | Eastern province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. El territorio pasó a formar parte de Coast Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
@@ -4290,19 +4290,19 @@ Fuentes: [ZW](../../sources/ZW.md)
 | TZ | RG | prefix | letters | Rungwe | Iringa province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: Rungwe division; dejó de asignarse después de 1966. Saben 1947 y kingkong indican para Rungwe el código RW, no RG. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | RI | prefix | letters | Rufiji | Eastern province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | RW | prefix | letters | Rungwe | Iringa province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Saben 1947 y kingkong: RW Rungwe. rendszam.guru recoge RW como Rukwa desde 1971. Este registro corresponde a la adscripción más antigua. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
-| TZ | RW | prefix | letters | Rukwa | Tansania | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: desde 1971 para la recién creada Rukwa Region. kingkong sigue indicando Rungwe para RW. No es el mismo registro que RW Rungwe. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
+| TZ | RW | prefix | letters | Rukwa | Tanzania | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: desde 1971 para la recién creada Rukwa Region. kingkong sigue indicando Rungwe para RW. No es el mismo registro que RW Rungwe. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | SG | prefix | letters | Songea | Southern province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Songea division. Después, Ruvuma Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | SH | prefix | letters | Shinyanga | Lake province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | SI | prefix | letters | Singida | Central province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Singida division. Después, Singida Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | TA | prefix | letters | Tanga | Tanga province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Tanga division. Después, Tanga Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | TB | prefix | letters | Tabora | Western province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Hasta 1966, Tabora division. Después, Tabora Region. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | TD | prefix | letters | Dar es Salaam | Tanganyika | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: desde comienzos de los años 1970, Coast y Dar es Salaam, tras agotarse DS. kingkong: TD Dar-es-Salaam. La posterior serie TD de concesionarios es un código distinto. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
-| TZ | TZ | prefix | letters | Dar es Salaam und Pwani | Tansania | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: para Pwani y Dar es Salaam tras agotarse TD. kingkong interpreta TZ como Tanzania. La serie temporal TZ de 1982 correspondía a un uso distinto. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
+| TZ | TZ | prefix | letters | Dar es Salaam y Pwani | Tanzania | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. rendszam.guru: para Pwani y Dar es Salaam tras agotarse TD. kingkong interpreta TZ como Tanzania. La serie temporal TZ de 1982 correspondía a un uso distinto. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | UF | prefix | letters | Ufipa | Western province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | UJ | prefix | letters | Ujiji | Western province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | UL | prefix | letters | Ulanga | Eastern province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. No figura en la lista de Saben de 1947. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
 | TZ | US | prefix | letters | Usambara | Tanga province | no | Histórico, hasta la serie nacional de 2007. Formato: dos letras más número. Dejó de asignarse después de 1966. kingkong: Usambara-Lushoto. Fuente: rendszam.guru, tabla de códigos de Tanganyika; Saben 1947 cuando figura allí; kingkong. |
-| TZ | ZNZ | prefix | letters | Zanzibar | Tansania | no | Histórico, desde aproximadamente 1980 hasta 2008. rendszam.guru: ZNZ para la isla de Zanzíbar. Europlate: la serie estuvo en uso desde los años 1980 hasta 2008 y después fue sustituida. Fuente: rendszam.guru, Zanzibar; blog de Europlate 2013; Wikipedia. |
+| TZ | ZNZ | prefix | letters | Zanzibar | Tanzania | no | Histórico, desde aproximadamente 1980 hasta 2008. rendszam.guru: ZNZ para la isla de Zanzíbar. Europlate: la serie estuvo en uso desde los años 1980 hasta 2008 y después fue sustituida. Fuente: rendszam.guru, Zanzibar; blog de Europlate 2013; Wikipedia. |
 | TZ | PBA | prefix | letters | Pemba | Zanzibar | no | Histórico hasta 2008. Wikipedia: placas más antiguas de Pemba con PBA y cuatro dígitos. Europlate: con la serie de 2008 desapareció la identificación propia de Pemba. rendszam.guru indica PBA para Pemba. Fuente: Wikipedia; Europlate; rendszam.guru. |
 | UG | A | prefix | letters | Arua | Northern province | no | Histórico, sistema anterior a 1952, letra o par de letras al principio. West Nile district. rendszam.guru y Saben 1947. Las placas de concesionario de 1986 y 1994 terminaban en estos antiguos códigos territoriales; la serie actual para concesionarios no tiene código de distrito. |
 | UG | B | prefix | letters | Bubulu | Uganda | no | Histórico, sistema anterior a 1952, letra o par de letras al principio. Solo Saben 1947. rendszam.guru no recoge B en la lista anterior a 1952. Las placas de concesionario de 1986 y 1994 terminaban en estos antiguos códigos territoriales; la serie actual para concesionarios no tiene código de distrito. |
@@ -4343,20 +4343,20 @@ Fuentes: [ZW](../../sources/ZW.md)
 | UG | T | embedded | letters | Bukedi | Eastern | no | Histórico, de 1952 a 1978. La U inicial es el identificador del país y la segunda letra, el código territorial. Tororo. 1960: de UTA a UTZ, Tororo. rendszam.guru 1952 y 1963. Fuente: rendszam.guru, tablas de 1952, 1962, 1963 y 1967; Saben 1960/61. |
 | UG | J | embedded | letters | Masindi | Uganda | no | Histórico, datos de 1960/61. Saben: de UJA a UJZ, Masindi, antigua abreviatura MI. Las tablas de rendszam.guru de 1952, 1962 y 1963 no recogen ninguna J. No es la misma J que la de Sebei desde 1967 ni el prefijo J más antiguo de Jinja. |
 | UG | J | embedded | letters | Sebei | Eastern region | no | Histórico, tabla de 1967 a 1971, siguió en uso hasta 1978. rendszam.guru: J Sebei district. Saben 1960 vincula J a Masindi. De ahí los dos registros. |
-| YT | 976 | blue_band_right | numbers | Mayotte | Frankreich | sí | SIV desde el 15 de abril de 2009. El identifiant territorial es obligatorio y de libre elección. Francoplaque señala para su implantación: sin logotipo regional encima de 976. La placa sigue el sistema francés. La Unión de las Comoras reclama Mayotte; el archivo mantiene el código ISO YT. |
-| YT | 976 | suffix | numbers | Mayotte | Frankreich | no | Al final desde el 2 de enero de 1990 hasta el 13 de octubre de 2009, por ejemplo 11 A 976. Última serie ordinaria: 5560 AE 976. De 1990 a 2007, el código INSEE seguía siendo 985; en la placa figuraba 976. |
-| YT | MTE | suffix | letters | Mayotte | Frankreich | no | Al final desde el 27 de septiembre de 1976 hasta el 19 de diciembre de 1989, documentado de 1 A MTE a 71 AC MTE. Francoplaque menciona una secuencia anterior, de 1 MTE a 99 MTE, como pendiente de confirmación. |
-| ZA | EC | suffix | letters | Eastern Cape | Südafrika | sí | Código provincial al final. Formato estándar: tres letras, tres dígitos y después EC. |
-| ZA | FS | suffix | letters | Free State | Südafrika | sí | Código provincial al final. Antiguamente Orange Free State. |
-| ZA | GP | suffix | letters | Gauteng | Südafrika | sí | Código provincial al final. Desde alrededor de 2012, formato de dos letras, dos dígitos, dos letras y GP, porque la serie de tres caracteres se estaba agotando. |
-| ZA | L | suffix | letters | Limpopo | Südafrika | sí | Código provincial al final desde el 1 de agosto de 2003 para nuevas matriculaciones. Sucedió a N después de que Northern Province pasara a llamarse Limpopo en 2002/2003. |
-| ZA | MP | suffix | letters | Mpumalanga | Südafrika | sí | Código provincial al final. |
-| ZA | NC | suffix | letters | Northern Cape | Südafrika | sí | Código provincial al final. No debe confundirse con el prefijo histórico NC de Camperdown. |
-| ZA | NW | suffix | letters | North West | Südafrika | sí | Código provincial al final. No debe confundirse con el prefijo histórico NW de Weenen. |
-| ZA | ZN | suffix | letters | KwaZulu-Natal | Südafrika | sí | Código provincial de todas las placas nuevas desde el 1 de diciembre de 2023, con un formato como BB 00 CC ZN. Anteriormente, sobre todo en placas personalizadas. Los antiguos códigos locales dejaron de ser válidos el 1 de diciembre de 2025. |
-| ZA | WP | suffix | letters | Western Cape | Südafrika | sí | Código al final de las placas personalizadas. Las placas estándar siguen llevando prefijos locales, sin WP. |
-| ZA | N | suffix | letters | Northern Province | Südafrika | no | Histórico. Northern Province, posteriormente Limpopo. Sustituido por L para nuevas matriculaciones a partir del 1 de agosto de 2003. Los plazos de transición se aplazaron varias veces; a partir del 24 de noviembre de 2017, NaTIS dejó de expedir discos de licencia para los números con N. En noviembre de 2026, Plate Atlas todavía recoge N entre los códigos actuales. No debe confundirse con la primera letra de los antiguos códigos locales de Natal. |
-| ZA | T | suffix | letters | Transvaal | Südafrika | no | Histórico, alrededor de 1975–1994. Sistema común a toda la provincia, sin código local; formato: tres letras, tres dígitos y T. Se suprimieron los prefijos locales de la provincia. |
+| YT | 976 | blue_band_right | numbers | Mayotte | Francia | sí | SIV desde el 15 de abril de 2009. El identifiant territorial es obligatorio y de libre elección. Francoplaque señala para su implantación: sin logotipo regional encima de 976. La placa sigue el sistema francés. La Unión de las Comoras reclama Mayotte; el archivo mantiene el código ISO YT. |
+| YT | 976 | suffix | numbers | Mayotte | Francia | no | Al final desde el 2 de enero de 1990 hasta el 13 de octubre de 2009, por ejemplo 11 A 976. Última serie ordinaria: 5560 AE 976. De 1990 a 2007, el código INSEE seguía siendo 985; en la placa figuraba 976. |
+| YT | MTE | suffix | letters | Mayotte | Francia | no | Al final desde el 27 de septiembre de 1976 hasta el 19 de diciembre de 1989, documentado de 1 A MTE a 71 AC MTE. Francoplaque menciona una secuencia anterior, de 1 MTE a 99 MTE, como pendiente de confirmación. |
+| ZA | EC | suffix | letters | Eastern Cape | Sudáfrica | sí | Código provincial al final. Formato estándar: tres letras, tres dígitos y después EC. |
+| ZA | FS | suffix | letters | Free State | Sudáfrica | sí | Código provincial al final. Antiguamente Orange Free State. |
+| ZA | GP | suffix | letters | Gauteng | Sudáfrica | sí | Código provincial al final. Desde alrededor de 2012, formato de dos letras, dos dígitos, dos letras y GP, porque la serie de tres caracteres se estaba agotando. |
+| ZA | L | suffix | letters | Limpopo | Sudáfrica | sí | Código provincial al final desde el 1 de agosto de 2003 para nuevas matriculaciones. Sucedió a N después de que Northern Province pasara a llamarse Limpopo en 2002/2003. |
+| ZA | MP | suffix | letters | Mpumalanga | Sudáfrica | sí | Código provincial al final. |
+| ZA | NC | suffix | letters | Northern Cape | Sudáfrica | sí | Código provincial al final. No debe confundirse con el prefijo histórico NC de Camperdown. |
+| ZA | NW | suffix | letters | North West | Sudáfrica | sí | Código provincial al final. No debe confundirse con el prefijo histórico NW de Weenen. |
+| ZA | ZN | suffix | letters | KwaZulu-Natal | Sudáfrica | sí | Código provincial de todas las placas nuevas desde el 1 de diciembre de 2023, con un formato como BB 00 CC ZN. Anteriormente, sobre todo en placas personalizadas. Los antiguos códigos locales dejaron de ser válidos el 1 de diciembre de 2025. |
+| ZA | WP | suffix | letters | Western Cape | Sudáfrica | sí | Código al final de las placas personalizadas. Las placas estándar siguen llevando prefijos locales, sin WP. |
+| ZA | N | suffix | letters | Northern Province | Sudáfrica | no | Histórico. Northern Province, posteriormente Limpopo. Sustituido por L para nuevas matriculaciones a partir del 1 de agosto de 2003. Los plazos de transición se aplazaron varias veces; a partir del 24 de noviembre de 2017, NaTIS dejó de expedir discos de licencia para los números con N. En noviembre de 2026, Plate Atlas todavía recoge N entre los códigos actuales. No debe confundirse con la primera letra de los antiguos códigos locales de Natal. |
+| ZA | T | suffix | letters | Transvaal | Sudáfrica | no | Histórico, alrededor de 1975–1994. Sistema común a toda la provincia, sin código local; formato: tres letras, tres dígitos y T. Se suprimieron los prefijos locales de la provincia. |
 | ZA | CAA | prefix | letters | Cape Town | Western Cape | sí | Prefijo local actual en Western Cape. Desde el 13 de abril de 2019, tras agotarse la serie CA. Se sigue asignando; en 2025, la autoridad menciona la reutilización de números que han quedado libres. |
 | ZA | CAG | prefix | letters | George | Western Cape | sí | Prefijo local actual en Western Cape. Se usa para George desde finales de 2019, tras agotarse CAW. Anteriormente, código de Barkly West, Northern Cape. |
 | ZA | CAM | prefix | letters | Caledon | Western Cape | sí | Prefijo local actual en Western Cape. También Villiersdorp, Riviersonderend y Kleinmond. |
@@ -4925,10 +4925,10 @@ Fuentes: [ZW](../../sources/ZW.md)
 | ZM | O | embedded | letters | Luanshya | Copperbelt Province | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de AOA a AOZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | P | embedded | letters | Kasama/Mbala/Mporokoso/Luwingu/Kaputa | Northern Province | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de APA a APZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | Q | embedded | letters | Mpika/Isoka/Chinsali | Northern Province | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de AQA a AQZ. rendszam.guru: Muchinga Province desde 2012; Chama volvió a Eastern en 2021. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | R | embedded | letters | Eastern Province | Sambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ARA a ARZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | S | embedded | letters | Luapula Province | Sambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ASA a ASZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | T | embedded | letters | North-Western Province | Sambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ATA a ATZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | U | embedded | letters | Western Province | Sambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de AUA a AUZ. Territorio de la antigua Barotseland. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | R | embedded | letters | Eastern Province | Zambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ARA a ARZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | S | embedded | letters | Luapula Province | Zambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ASA a ASZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | T | embedded | letters | North-Western Province | Zambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de ATA a ATZ. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | U | embedded | letters | Western Province | Zambia | sí | Desde 1975, formato ATA 9999: la segunda letra es el código territorial; la primera y la tercera son letras de serie. Third Schedule: de AUA a AUZ. Territorio de la antigua Barotseland. La serie de 2017 con el sufijo ZM no modifica el código territorial. Fuentes: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | B | prefix | letters | Mazabuka and Namwala districts | Southern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Rodesia del Norte y serie de 1964. No confundir con la letra B en segunda posición en la serie a partir de 1975. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | BH | prefix | letters | Broken Hill, Mkushi and Serenje districts | Central province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Rodesia del Norte. En 1964 se describe solo como Central province, excepto Lusaka. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | C | prefix | letters | Ndola city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Solo la ciudad. La página de 1964 incluye C bajo Western province. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
@@ -4950,10 +4950,10 @@ Fuentes: [ZW](../../sources/ZW.md)
 | ZM | EU | prefix | letters | Lusaka and Mumbwa districts | Central province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | EW | prefix | letters | Ndola city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | EY | prefix | letters | Lusaka and Mumbwa districts | Central province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | F | prefix | letters | Eastern province | Nordrhodesien | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZM | F | prefix | letters | Eastern province | Rodesia del Norte | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | K | prefix | letters | Lusaka and Mumbwa districts | Central province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | L | prefix | letters | Livingstone district | Southern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. No confundir con la letra L en segunda posición en la serie a partir de 1975. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | M | prefix | letters | Fort Rosebery and Kawambwa districts, ab 1958 Luapula province | Northern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZM | M | prefix | letters | Fort Rosebery and Kawambwa districts, desde 1958 Luapula province | Northern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | N | prefix | letters | Ndola district, 1935–1947 Copperbelt province | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Agotado en 1947, después NN. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | NA | prefix | letters | Kalulushi city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | NC | prefix | letters | Chingola city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
@@ -4961,23 +4961,23 @@ Fuentes: [ZW](../../sources/ZW.md)
 | ZM | NK | prefix | letters | Kitwe city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | NL | prefix | letters | Luanshya city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | NM | prefix | letters | Mufulira city | Western province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | NN | prefix | letters | Western province | Nordrhodesien | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Desde 1947 en lugar de N. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZM | NN | prefix | letters | Western province | Rodesia del Norte | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Desde 1947 en lugar de N. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | P | prefix | letters | Lusaka and Mumbwa districts | Central province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | S | prefix | letters | Kasempa and Mwinilunga districts | Nordrhodesien | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Absorbido en 1951 por el territorio de X. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZM | S | prefix | letters | Kasempa and Mwinilunga districts | Rodesia del Norte | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Absorbido en 1951 por el territorio de X. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | T | prefix | letters | Northern part of the Northern Province | Northern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
 | ZM | W | prefix | letters | Southern part of the Northern Province | Northern province | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | X | prefix | letters | Balovale district, ab 1951 North-Western province | Nordrhodesien | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZM | Y | prefix | letters | Barotse province, ab 1952 Barotseland protectorate | Nordrhodesien | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
-| ZW | A | prefix | letters | Belingwe and Shabani Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | B | prefix | letters | Bulawayo Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, primero sin letra de serie y después las letras de serie de la A a la E. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | D | prefix | letters | Marandellas Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | E | prefix | letters | Enkeldoorn and Charter Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | G | prefix | letters | Gwelo Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, primero sin letra de serie y después con A. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | H | prefix | letters | Gatooma and Hartley Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | J | prefix | letters | Gwanda Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | L | embedded | letters | Lomagundi and Sinoia Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Solo desde el 1 de enero de 1959 y únicamente en la serie R, sin letra de serie. Por eso la posición es embedded. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | M | embedded | letters | Makoni and Rusape Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Solo desde 1964, fecha exacta desconocida, únicamente en la serie R. Por eso, embedded. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | Q | prefix | letters | Que Que Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | S | prefix | letters | Salisbury Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Antes de 1959, el código con los números más altos. Desde 1959, primero sin letra de serie y después con las letras de serie de la A a la K. Wikipedia en inglés describe una foto con S como Salisbury 1931–1958. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | U | prefix | letters | Umtali Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, nunca sin letra de serie; solo se asignaron A y B. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
-| ZW | V | prefix | letters | Fort Victoria Registration Office | Simbabwe | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZM | X | prefix | letters | Balovale district, desde 1951 North-Western province | Rodesia del Norte | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZM | Y | prefix | letters | Barotse province, desde 1952 Barotseland protectorate | Rodesia del Norte | no | Histórico, serie a partir de 1929 o de 1964, formato TT más número, código al principio. Fuente: rendszam.guru, Rodesia del Norte; la página de 1964 a menudo solo indica la provincia. |
+| ZW | A | prefix | letters | Belingwe and Shabani Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | B | prefix | letters | Bulawayo Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, primero sin letra de serie y después las letras de serie de la A a la E. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | D | prefix | letters | Marandellas Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | E | prefix | letters | Enkeldoorn and Charter Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | G | prefix | letters | Gwelo Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, primero sin letra de serie y después con A. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | H | prefix | letters | Gatooma and Hartley Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | J | prefix | letters | Gwanda Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | L | embedded | letters | Lomagundi and Sinoia Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Solo desde el 1 de enero de 1959 y únicamente en la serie R, sin letra de serie. Por eso la posición es embedded. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | M | embedded | letters | Makoni and Rusape Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Solo desde 1964, fecha exacta desconocida, únicamente en la serie R. Por eso, embedded. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | Q | prefix | letters | Que Que Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | S | prefix | letters | Salisbury Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Antes de 1959, el código con los números más altos. Desde 1959, primero sin letra de serie y después con las letras de serie de la A a la K. Wikipedia en inglés describe una foto con S como Salisbury 1931–1958. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | U | prefix | letters | Umtali Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, nunca sin letra de serie; solo se asignaron A y B. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |
+| ZW | V | prefix | letters | Fort Victoria Registration Office | Zimbabue | no | Histórico. Oficina de matriculación, cuyo ámbito no coincide con un distrito o una división. Antes de 1959 la letra iba al principio. Desde el 1 de enero de 1959, la placa empezaba por R, seguida de la letra de la oficina. Sustituido en 1971 por una serie nacional de números. Desde 1959, solo sin letra de serie. Fuente: rendszam.guru, Rodesia del Sur 1923 y 1964. |

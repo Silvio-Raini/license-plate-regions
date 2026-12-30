@@ -56,17 +56,17 @@ All records are historical (`is_active: false`):
 | 臺 | suffix | letters | Taiwan | Taiwan | no | Historical, about June 1946 to April 1947: transitional format 國…臺 with the provincial character 臺 at the end (國臺字臨時號牌). From 1947 the final character was dropped. |
 | 14 | prefix | numbers | Fujian | Taiwan | no | Historical, 1949–1975: Republic of China provincial code for Fujian, used in Taiwan for Kinmen and Lienchiang (Matsu). Lienchiang went on issuing the code until its own registration office was established. |
 | 15 | prefix | numbers | Taiwan | Taiwan | no | Historical, 1949–1975: provincial code of Taiwan Province in the numbering system of the Republic of China. |
-| 70 | prefix | numbers | Taipeh | Taiwan | no | Historical, from about 1969/1970 to 1975: Taipei City's own code after it was elevated to a directly administered municipality in 1967. |
+| 70 | prefix | numbers | Taipei | Taiwan | no | Historical, from about 1969/1970 to 1975: Taipei City's own code after it was elevated to a directly administered municipality in 1967. |
 | 省 | prefix | letters | Taiwan | Taiwan | no | Historical, 1975–1978: Taiwan Province plates, with a series line ranging from 省一 to 省卅二. |
-| 市 | prefix | letters | Taipeh | Taiwan | no | Historical, 1975–1978: Taipei City plates, with a series line ranging from 市一 to 市十一. |
+| 市 | prefix | letters | Taipei | Taiwan | no | Historical, 1975–1978: Taipei City plates, with a series line ranging from 市一 to 市十一. |
 | 金 | prefix | letters | Kinmen | Taiwan | no | Historical, 1975–1978: Kinmen County plates. |
-| 台北市 | prefix | letters | Taipeh | Taiwan | no | Historical, 1984–1995 as the header of the Taipei City registration office; 1992–2006 again as the header of Taipei City on the 1992 series. No place name shown since 1 January 2007. The spelling on the plate was 台北市. |
+| 台北市 | prefix | letters | Taipei | Taiwan | no | Historical, 1984–1995 as the header of the Taipei City registration office; 1992–2006 again as the header of Taipei City on the 1992 series. No place name shown since 1 January 2007. The spelling on the plate was 台北市. |
 | 高雄市 | prefix | letters | Kaohsiung | Taiwan | no | Historical, 1984–1995 as the header of the Kaohsiung registration office; 1992–2006 as the header of Kaohsiung City. No place name shown since 1 January 2007. |
-| 台北所 | prefix | letters | Taipeh-Stelle | Taiwan | no | Historical, 1984–1995: header of the Taipei registration office for Taipei County as well as Yilan and Hualien. |
-| 新竹所 | prefix | letters | Hsinchu-Stelle | Taiwan | no | Historical, 1984–1995: header of the Hsinchu registration office for Taoyuan, Hsinchu and Miaoli. |
-| 台中所 | prefix | letters | Taichung-Stelle | Taiwan | no | Historical, 1984–1995: header of the Taichung registration office for Taichung, Changhua and Nantou. |
-| 嘉義所 | prefix | letters | Chiayi-Stelle | Taiwan | no | Historical, 1984–1995: header of the Chiayi registration office for Yunlin, Chiayi and Tainan. |
-| 高雄所 | prefix | letters | Kaohsiung-Stelle | Taiwan | no | Historical, 1984–1995: header of the Kaohsiung registration office for Kaohsiung County as well as Pingtung, Taitung and Penghu. |
+| 台北所 | prefix | letters | Taipei office | Taiwan | no | Historical, 1984–1995: header of the Taipei registration office for Taipei County as well as Yilan and Hualien. |
+| 新竹所 | prefix | letters | Hsinchu office | Taiwan | no | Historical, 1984–1995: header of the Hsinchu registration office for Taoyuan, Hsinchu and Miaoli. |
+| 台中所 | prefix | letters | Taichung office | Taiwan | no | Historical, 1984–1995: header of the Taichung registration office for Taichung, Changhua and Nantou. |
+| 嘉義所 | prefix | letters | Chiayi office | Taiwan | no | Historical, 1984–1995: header of the Chiayi registration office for Yunlin, Chiayi and Tainan. |
+| 高雄所 | prefix | letters | Kaohsiung office | Taiwan | no | Historical, 1984–1995: header of the Kaohsiung registration office for Kaohsiung County as well as Pingtung, Taitung and Penghu. |
 | 金門所 | prefix | letters | Kinmen | Taiwan | no | Historical, 1984–1995: header of the Kinmen registration office. Kinmen lies off the coast of Fujian and is administered by the Republic of China. |
 | 台灣省 | prefix | letters | Taiwan | Taiwan | no | Historical, 1992 to 31 December 2006: header of Taiwan Province. As of 1 January 2007, new plates no longer carry a territorial designation. Older plates may still show the inscription. |
 | 金門縣 | prefix | letters | Kinmen | Taiwan | no | Historical, 1992 to 31 December 2006: header of Kinmen County. |

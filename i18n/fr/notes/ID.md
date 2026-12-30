@@ -18,7 +18,7 @@ Dans la plupart des territoires, la première lettre de série désigne le distr
 - Exemples coloniaux CH, SB et SOK ; SB est aujourd'hui le code des becak de Surabaya, et l'ancienne signification n'est pas attestée sous forme de liste complète.
 
 ## Lacunes
-- Aucune liste officielle complète des lettres de série. detik (25.04.2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
+- Aucune liste officielle complète des lettres de série. detik (25 avril 2024, d'après Daihatsu et Auto2000) diverge pour de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. Les données retenues sont celles de Wikipédia en indonésien, et non celles de la liste divergente.
 - Contradictoires au sein même du tableau de Wikipédia et donc omis : AG K et AG O, DR D, KT J et KT S.
 - PG : Mamberamo Tengah et Yalimo sans lettre (`-*`). PS : Asmat et Mappi sans lettre.
 - Les anciennes lettres PA des districts détachés en 2024 ne figurent plus dans le tableau PA actuel et n'ont pas été reconstituées.

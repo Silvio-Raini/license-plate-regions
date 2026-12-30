@@ -1,7 +1,7 @@
 # Myanmar (MM)
 
 ## Système actuel
-L'immatriculation relève du Road Transport Administration Department. Depuis le 1.7.2021, la ligne supérieure comporte un code régional à trois lettres, un trait d'union et le numéro du township, par exemple YGN-38. En dessous figurent le numéro de série et la désignation du véhicule. Les codes régionaux en caractères latins sont en vigueur depuis septembre 2013 ; de 2013 à 2021, sans numéro de township. Il existe 15 codes régionaux : sept régions, sept États et Naypyidaw.
+L'immatriculation relève du Road Transport Administration Department. Depuis le 1er juillet 2021, la ligne supérieure comporte un code régional à trois lettres, un trait d'union et le numéro du township, par exemple YGN-38. En dessous figurent le numéro de série et la désignation du véhicule. Les codes régionaux en caractères latins sont en vigueur depuis septembre 2013 ; de 2013 à 2021, sans numéro de township. Il existe 15 codes régionaux : sept régions, sept États et Naypyidaw.
 
 ## Jeu de données
 - 15 codes régionaux, `position: prefix`, `code_type: letters`.
@@ -22,7 +22,7 @@ L'immatriculation relève du Road Transport Administration Department. Depuis le
 
 ## Lacunes
 - 1999–2013 : plaques en écriture birmane. Selon OpenVan, le nom de la région figurait sur la plaque. Aucune liste complète des caractères utilisés sur les plaques de l'époque n'a été trouvée.
-- La liste des townships du 1.7.2021 se présente, d'après son intitulé, comme une proposition. Les exemples de Wikipédia et la liste du 12.2.2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour ceux-ci, seule la liste de 2021 est disponible.
+- La liste des townships du 1er juillet 2021 se présente, d'après son intitulé, comme une proposition. Les exemples de Wikipédia et la liste du 12 février 2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour ceux-ci, seule la liste de 2021 est disponible.
 - YGN-6 Hlaingthaya : divisé en East et West depuis 2020. Les listes de plaques et le site du gouvernement de Yangon donnent le nom non divisé. Il n'y a pas de codes de plaque distincts.
 - YGN-37 Seikkan : Wikipédia mentionne sa dissolution en 2020. Les listes de plaques et le site du gouvernement de Yangon donnent toujours le nom.
 - Dans la liste des plaques, certains noms de townships s'écartent de la graphie administrative ; les écarts figurent dans `notes`.

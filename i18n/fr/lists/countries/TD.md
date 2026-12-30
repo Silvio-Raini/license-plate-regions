@@ -43,56 +43,56 @@ Seul rendszam.guru cite le code 23 pour Ennedi-Est. Wikipédia et globallicensep
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | prefix | numbers | Province de Batha | Tschad | oui | Depuis 2001. Jusqu'en 2018, l'entité s'appelait Région de Batha. |
-| 02 | prefix | numbers | Province de Borkou | Tschad | oui | Depuis 2001. Jusqu'à la scission de 2008, 02 désignait Borkou-Ennedi-Tibesti ; Borkou a conservé le code. |
-| 03 | prefix | numbers | Province de Chari-Baguirmi | Tschad | oui | Depuis 2001. |
-| 04 | prefix | numbers | Province de Guéra | Tschad | oui | Depuis 2001. |
-| 05 | prefix | numbers | Province de Hadjer-Lamis | Tschad | oui | Depuis 2001. Créée sous le nom éphémère de Région de Goz-Attor et renommée en 2002. |
-| 06 | prefix | numbers | Province de Kanem | Tschad | oui | Depuis 2001. |
-| 07 | prefix | numbers | Province de Lac | Tschad | oui | Depuis 2001. |
-| 08 | prefix | numbers | Province de Logone-Occidental | Tschad | oui | Depuis 2001. |
-| 09 | prefix | numbers | Province de Logone-Oriental | Tschad | oui | Depuis 2001. |
-| 10 | prefix | numbers | Province de Mandoul | Tschad | oui | Depuis 2001. |
-| 11 | prefix | numbers | Province de Mayo-Kebbi Est | Tschad | oui | Depuis 2001. |
-| 12 | prefix | numbers | Province de Mayo-Kebbi Ouest | Tschad | oui | Depuis 2001. |
-| 13 | prefix | numbers | Province de Moyen-Chari | Tschad | oui | Depuis 2001. |
-| 14 | prefix | numbers | Province de Ouaddaï | Tschad | oui | Depuis 2001. |
-| 15 | prefix | numbers | Province de Salamat | Tschad | oui | Depuis 2001. |
-| 16 | prefix | numbers | Province de Tandjilé | Tschad | oui | Depuis 2001. |
-| 17 | prefix | numbers | Province de Wadi Fira | Tschad | oui | Depuis 2001. A succédé à l'ancienne préfecture de Biltine. |
-| 18 | prefix | numbers | Ville de N'Djaména | Tschad | oui | Depuis 2001. Capitale dotée d'un statut propre. |
-| 19 | prefix | numbers | Province de Barh el Gazel | Tschad | oui | Depuis 2008. Wikipédia écrit Bahr El Gazel. |
-| 20 | prefix | numbers | Province de Ennedi-Ouest | Tschad | oui | Depuis 2008, d'abord pour Ennedi. Après la scission de 2012, Ennedi-Ouest a conservé le code 20 selon rendszam.guru. Wikipédia et globallicenseplates citent toujours Ennedi. |
-| 21 | prefix | numbers | Province de Sila | Tschad | oui | Depuis 2008. |
-| 22 | prefix | numbers | Province de Tibesti | Tschad | oui | Depuis 2008. |
-| 01 | suffix | numbers | Préfecture de Batha | Tschad | non | Historique, série à partir de 1960, format 9999 A00. Uniquement rendszam.guru. La numérotation diffère de celle du système en vigueur depuis 2001. |
-| 02 | suffix | numbers | Préfecture de Biltine | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 03 | suffix | numbers | Préfecture de Borkou-Ennedi-Tibesti | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 04 | suffix | numbers | Préfecture de Chari-Baguirmi | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 05 | suffix | numbers | Préfecture de Guéra | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 06 | suffix | numbers | Préfecture de Kanem | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 07 | suffix | numbers | Préfecture de Logone-Occidental | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 08 | suffix | numbers | Préfecture de Mayo-Kébbi | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 09 | suffix | numbers | Préfecture de Moyen-Chari | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 10 | suffix | numbers | Préfecture de Ouaddaï | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 11 | suffix | numbers | Préfecture de Salamat | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 12 | suffix | numbers | Préfecture de Logone-Oriental | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 13 | suffix | numbers | Préfecture de Tandjilé | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| 14 | suffix | numbers | Préfecture de Lac | Tschad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
-| TBA | prefix | letters | Préfecture de Batha | Tschad | non | Historique 1983–2001. Le T initial correspond à Tchad, BA à la préfecture. |
-| TBET | prefix | letters | Préfecture de Borkou-Ennedi-Tibesti | Tschad | non | Historique 1983–2001. La préfecture a été divisée en plusieurs entités par la suite. |
-| TBI | prefix | letters | Préfecture de Biltine | Tschad | non | Historique 1983–2001. Plus tard Wadi Fira. |
-| TCB | prefix | letters | Préfecture de Chari-Baguirmi | Tschad | non | Historique 1983–2001. globallicenseplates montre TCB 0009 W. |
-| TGR | prefix | letters | Préfecture de Guéra | Tschad | non | Historique 1983–2001. |
-| TKA | prefix | letters | Préfecture de Kanem | Tschad | non | Historique 1983–2001. |
-| TLC | prefix | letters | Préfecture de Lac | Tschad | non | Historique 1983–2001. |
-| TLO | prefix | letters | Préfecture de Logone-Occidental | Tschad | non | Historique 1983–2001. |
-| TLR | prefix | letters | Préfecture de Logone-Oriental | Tschad | non | Historique 1983–2001. |
-| TMC | prefix | letters | Préfecture de Moyen-Chari | Tschad | non | Historique 1983–2001. |
-| TMK | prefix | letters | Préfecture de Mayo-Kébbi | Tschad | non | Historique 1983–2001. La préfecture a été scindée par la suite. |
-| TOD | prefix | letters | Préfecture de Ouaddaï | Tschad | non | Historique 1983–2001. |
-| TSA | prefix | letters | Préfecture de Salamat | Tschad | non | Historique 1983–2001. |
-| TTA | prefix | letters | Préfecture de Tandjilé | Tschad | non | Historique 1983–2001. |
+| 01 | prefix | numbers | Province de Batha | Tchad | oui | Depuis 2001. Jusqu'en 2018, l'entité s'appelait Région de Batha. |
+| 02 | prefix | numbers | Province de Borkou | Tchad | oui | Depuis 2001. Jusqu'à la scission de 2008, 02 désignait Borkou-Ennedi-Tibesti ; Borkou a conservé le code. |
+| 03 | prefix | numbers | Province de Chari-Baguirmi | Tchad | oui | Depuis 2001. |
+| 04 | prefix | numbers | Province de Guéra | Tchad | oui | Depuis 2001. |
+| 05 | prefix | numbers | Province de Hadjer-Lamis | Tchad | oui | Depuis 2001. Créée sous le nom éphémère de Région de Goz-Attor et renommée en 2002. |
+| 06 | prefix | numbers | Province de Kanem | Tchad | oui | Depuis 2001. |
+| 07 | prefix | numbers | Province de Lac | Tchad | oui | Depuis 2001. |
+| 08 | prefix | numbers | Province de Logone-Occidental | Tchad | oui | Depuis 2001. |
+| 09 | prefix | numbers | Province de Logone-Oriental | Tchad | oui | Depuis 2001. |
+| 10 | prefix | numbers | Province de Mandoul | Tchad | oui | Depuis 2001. |
+| 11 | prefix | numbers | Province de Mayo-Kebbi Est | Tchad | oui | Depuis 2001. |
+| 12 | prefix | numbers | Province de Mayo-Kebbi Ouest | Tchad | oui | Depuis 2001. |
+| 13 | prefix | numbers | Province de Moyen-Chari | Tchad | oui | Depuis 2001. |
+| 14 | prefix | numbers | Province de Ouaddaï | Tchad | oui | Depuis 2001. |
+| 15 | prefix | numbers | Province de Salamat | Tchad | oui | Depuis 2001. |
+| 16 | prefix | numbers | Province de Tandjilé | Tchad | oui | Depuis 2001. |
+| 17 | prefix | numbers | Province de Wadi Fira | Tchad | oui | Depuis 2001. A succédé à l'ancienne préfecture de Biltine. |
+| 18 | prefix | numbers | Ville de N'Djaména | Tchad | oui | Depuis 2001. Capitale dotée d'un statut propre. |
+| 19 | prefix | numbers | Province de Barh el Gazel | Tchad | oui | Depuis 2008. Wikipédia écrit Bahr El Gazel. |
+| 20 | prefix | numbers | Province de Ennedi-Ouest | Tchad | oui | Depuis 2008, d'abord pour Ennedi. Après la scission de 2012, Ennedi-Ouest a conservé le code 20 selon rendszam.guru. Wikipédia et globallicenseplates citent toujours Ennedi. |
+| 21 | prefix | numbers | Province de Sila | Tchad | oui | Depuis 2008. |
+| 22 | prefix | numbers | Province de Tibesti | Tchad | oui | Depuis 2008. |
+| 01 | suffix | numbers | Préfecture de Batha | Tchad | non | Historique, série à partir de 1960, format 9999 A00. Uniquement rendszam.guru. La numérotation diffère de celle du système en vigueur depuis 2001. |
+| 02 | suffix | numbers | Préfecture de Biltine | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 03 | suffix | numbers | Préfecture de Borkou-Ennedi-Tibesti | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 04 | suffix | numbers | Préfecture de Chari-Baguirmi | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 05 | suffix | numbers | Préfecture de Guéra | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 06 | suffix | numbers | Préfecture de Kanem | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 07 | suffix | numbers | Préfecture de Logone-Occidental | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 08 | suffix | numbers | Préfecture de Mayo-Kébbi | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 09 | suffix | numbers | Préfecture de Moyen-Chari | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 10 | suffix | numbers | Préfecture de Ouaddaï | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 11 | suffix | numbers | Préfecture de Salamat | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 12 | suffix | numbers | Préfecture de Logone-Oriental | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 13 | suffix | numbers | Préfecture de Tandjilé | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| 14 | suffix | numbers | Préfecture de Lac | Tchad | non | Historique, série à partir de 1960. Uniquement rendszam.guru. |
+| TBA | prefix | letters | Préfecture de Batha | Tchad | non | Historique 1983–2001. Le T initial correspond à Tchad, BA à la préfecture. |
+| TBET | prefix | letters | Préfecture de Borkou-Ennedi-Tibesti | Tchad | non | Historique 1983–2001. La préfecture a été divisée en plusieurs entités par la suite. |
+| TBI | prefix | letters | Préfecture de Biltine | Tchad | non | Historique 1983–2001. Plus tard Wadi Fira. |
+| TCB | prefix | letters | Préfecture de Chari-Baguirmi | Tchad | non | Historique 1983–2001. globallicenseplates montre TCB 0009 W. |
+| TGR | prefix | letters | Préfecture de Guéra | Tchad | non | Historique 1983–2001. |
+| TKA | prefix | letters | Préfecture de Kanem | Tchad | non | Historique 1983–2001. |
+| TLC | prefix | letters | Préfecture de Lac | Tchad | non | Historique 1983–2001. |
+| TLO | prefix | letters | Préfecture de Logone-Occidental | Tchad | non | Historique 1983–2001. |
+| TLR | prefix | letters | Préfecture de Logone-Oriental | Tchad | non | Historique 1983–2001. |
+| TMC | prefix | letters | Préfecture de Moyen-Chari | Tchad | non | Historique 1983–2001. |
+| TMK | prefix | letters | Préfecture de Mayo-Kébbi | Tchad | non | Historique 1983–2001. La préfecture a été scindée par la suite. |
+| TOD | prefix | letters | Préfecture de Ouaddaï | Tchad | non | Historique 1983–2001. |
+| TSA | prefix | letters | Préfecture de Salamat | Tchad | non | Historique 1983–2001. |
+| TTA | prefix | letters | Préfecture de Tandjilé | Tchad | non | Historique 1983–2001. |
 | 8 | prefix | numbers | Tchad | Afrique-Équatoriale française | non | Historique, série AEF vers 1950. Le premier chiffre identifiait le Tchad. La subdivision plus détaillée est inconnue. |
 | BT | prefix | letters | Tchad | Afrique-Équatoriale française | non | Historique, série de l'AEF des années 1920. Connu uniquement comme code tchadien, sans rattachement géographique plus précis. |
 | LT | prefix | letters | Tchad | Afrique-Équatoriale française | non | Historique, série de l'AEF des années 1920. Sans rattachement géographique plus précis. |

@@ -27,7 +27,7 @@
 
 ## Sources
 
-# Sources CZ (retrieved 30.12.2026)
+# Sources CZ (retrieved 30 December 2026)
 
 - Regulation 343/2014 Sb., §26 and §28 (official text): https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku
@@ -41,36 +41,36 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | embedded | letters | Hlavní město Praha | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| S | embedded | letters | Středočeský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| U | embedded | letters | Ústecký kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| L | embedded | letters | Liberecký kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| K | embedded | letters | Karlovarský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| H | embedded | letters | Královéhradecký kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| E | embedded | letters | Pardubický kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| P | embedded | letters | Plzeňský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| C | embedded | letters | Jihočeský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| J | embedded | letters | Kraj Vysočina | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| B | embedded | letters | Jihomoravský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| M | embedded | letters | Olomoucký kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| T | embedded | letters | Moravskoslezský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| Z | embedded | letters | Zlínský kraj | Tschechien | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
-| 01 | prefix | numbers | Hlavní město Praha | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 11 | prefix | numbers | Středočeský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 13 | prefix | numbers | Ústecký kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 08 | prefix | numbers | Liberecký kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 07 | prefix | numbers | Karlovarský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 05 | prefix | numbers | Královéhradecký kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 04 | prefix | numbers | Pardubický kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 10 | prefix | numbers | Plzeňský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 03 | prefix | numbers | Jihočeský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 06 | prefix | numbers | Kraj Vysočina | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 02 | prefix | numbers | Jihomoravský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 09 | prefix | numbers | Olomoucký kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 12 | prefix | numbers | Moravskoslezský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| 14 | prefix | numbers | Zlínský kraj | Tschechien | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
-| A | prefix | letters | Hlavní město Praha | Tschechien | no | Historical (1960–2001 system): Prague series AB–AZ began with A (AA was reserved for diplomats). Old plates remain valid. |
-| P | prefix | letters | Hlavní město Praha | Tschechien | no | Historical (1960–2001 system): separate code for mopeds only. |
+| A | embedded | letters | Hlavní město Praha | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| S | embedded | letters | Středočeský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| U | embedded | letters | Ústecký kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| L | embedded | letters | Liberecký kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| K | embedded | letters | Karlovarský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| H | embedded | letters | Královéhradecký kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| E | embedded | letters | Pardubický kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| P | embedded | letters | Plzeňský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| C | embedded | letters | Jihočeský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| J | embedded | letters | Kraj Vysočina | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| B | embedded | letters | Jihomoravský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| M | embedded | letters | Olomoucký kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| T | embedded | letters | Moravskoslezský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| Z | embedded | letters | Zlínský kraj | Czechia | yes | Regional letter since 2001, second character of the plate (e.g. 1A2 3456); on dealer, temporary transfer and other special plates it comes first. Since 2015, the plate has been retained when moving house. |
+| 01 | prefix | numbers | Hlavní město Praha | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 11 | prefix | numbers | Středočeský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 13 | prefix | numbers | Ústecký kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 08 | prefix | numbers | Liberecký kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 07 | prefix | numbers | Karlovarský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 05 | prefix | numbers | Královéhradecký kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 04 | prefix | numbers | Pardubický kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 10 | prefix | numbers | Plzeňský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 03 | prefix | numbers | Jihočeský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 06 | prefix | numbers | Kraj Vysočina | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 02 | prefix | numbers | Jihomoravský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 09 | prefix | numbers | Olomoucký kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 12 | prefix | numbers | Moravskoslezský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| 14 | prefix | numbers | Zlínský kraj | Czechia | yes | Numeric code of the region, only on classic vehicle (V) and sports (R) plates. |
+| A | prefix | letters | Hlavní město Praha | Czechia | no | Historical (1960–2001 system): Prague series AB–AZ began with A (AA was reserved for diplomats). Old plates remain valid. |
+| P | prefix | letters | Hlavní město Praha | Czechia | no | Historical (1960–2001 system): separate code for mopeds only. |
 | BN | prefix | letters | okres Benešov | Středočeský kraj | no | Historical (1960–2001 system); old plates remain valid. The parent region is the present-day kraj. Also on mopeds. |
 | BE | prefix | letters | okres Beroun | Středočeský kraj | no | Historical (1960–2001 system); old plates remain valid. The parent region is the present-day kraj. Also on mopeds. |
 | KD | prefix | letters | okres Kladno | Středočeský kraj | no | Historical (1960–2001 system); old plates remain valid. The parent region is the present-day kraj. Also on mopeds. |

@@ -125,10 +125,10 @@
 | WH | embedded | letters | County Westmeath | Leinster | yes | Current system (e.g. 261-WH-123); the plate bears “An Iarmhí”. |
 | WW | embedded | letters | County Wicklow | Leinster | yes | Current system (e.g. 261-WW-123); the plate bears “Cill Mhantáin”. |
 | WX | embedded | letters | County Wexford | Leinster | yes | Current system (e.g. 261-WX-123); the plate bears “Loch Garman”. |
-| LK | embedded | letters | County Limerick | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31.12.2013. |
-| TN | embedded | letters | County Tipperary North Riding | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31.12.2013. |
-| TS | embedded | letters | County Tipperary South Riding | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31.12.2013. |
-| WD | embedded | letters | County Waterford | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31.12.2013. |
+| LK | embedded | letters | County Limerick | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31 December 2013. |
+| TN | embedded | letters | County Tipperary North Riding | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31 December 2013. |
+| TS | embedded | letters | County Tipperary South Riding | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31 December 2013. |
+| WD | embedded | letters | County Waterford | Munster | yes | Being phased out (1987–2013 system): since 2014, assigned only when registering imports first registered up to 31 December 2013. |
 | IC | embedded | letters | County Carlow | Leinster | no | Historical (pre-1987 system, 1903–1986). |
 | ID | embedded | letters | County Cavan | Ulster | no | Historical (pre-1987 system, 1904–1986). |
 | IE | embedded | letters | County Clare | Munster | no | Historical (pre-1987 system, 1904–1986). |

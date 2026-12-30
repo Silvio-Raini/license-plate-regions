@@ -1,7 +1,7 @@
 # Iran (IR)
 
 - Kontinent: Asien
-- Einträge: 1316 (889 aktiv, 427 nicht aktiv)
+- Einträge: 1.316 (889 aktiv, 427 nicht aktiv)
 - Daten: [`IR.json`](../../data/countries/IR.json)
 - Hinweise: [`IR.md`](../../notes/IR.md)
 - Quellen: [`IR.md`](../../sources/IR.md)

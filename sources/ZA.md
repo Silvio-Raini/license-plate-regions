@@ -1,4 +1,4 @@
-# Sources ZA (retrieved 30.12.2026)
+# Sources ZA (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika

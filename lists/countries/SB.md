@@ -30,4 +30,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| BSI | prefix | letters | British Solomon Islands | Salomonen | no | Historical: plates of the British protectorate bore BSI. worldlicenseplates: BSI = British Solomon Islands. The exact period of use is not dated there. |
+| BSI | prefix | letters | British Solomon Islands | Solomon Islands | no | Historical: plates of the British protectorate bore BSI. worldlicenseplates: BSI = British Solomon Islands. The exact period of use is not dated there. |

@@ -34,5 +34,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 974 | blue_band_right | numbers | La Réunion | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
-| 974 | suffix | numbers | La Réunion | Frankreich | no | Al final del número desde julio de 1950 hasta el 13 de octubre de 2009. Francoplaque pone un signo de interrogación junto al mes de inicio. Última serie ordinaria: 388 BZK 974. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |
+| 974 | blue_band_right | numbers | La Réunion | Francia | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
+| 974 | suffix | numbers | La Réunion | Francia | no | Al final del número desde julio de 1950 hasta el 13 de octubre de 2009. Francoplaque pone un signo de interrogación junto al mes de inicio. Última serie ordinaria: 388 BZK 974. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |

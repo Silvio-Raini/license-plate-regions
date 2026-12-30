@@ -6,4 +6,4 @@
 
 **Not recorded:** Military (`Z`, `T` with flag), red administrative plates, diplomats. Transitional plates `WW` plus province letter and dealer plates `W` plus province letter use the same six letters and are not listed again. `C` identified the dependency of the Comoros and is listed under KM; Mayotte is recorded under FR. `MA` was the series of the colonial administration, not a province code; there, the province was indicated by the color of the plate.
 
-**Gaps:** The series of the 1920s (`Nummer M-Ziffer`) is described without a code list. Whether the province letters were in use before the series of around 1950 remains an open question. The source does not state the exact area in which `H` and `R` were issued.
+**Gaps:** The series of the 1920s (`number M-digit`) is described without a code list. Whether the province letters were in use before the series of around 1950 remains an open question. The source does not state the exact area in which `H` and `R` were issued.

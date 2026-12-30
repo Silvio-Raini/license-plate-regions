@@ -1,6 +1,6 @@
 # Denmark (DK)
 
-**Current:** plates numbered sequentially nationwide (two letters, five digits) with no regional link. Central register from 1.4.1966; since 1.1.1969 there has been no geographical link anywhere in the country.
+**Current:** plates numbered sequentially nationwide (two letters, five digits) with no regional link. Central register from 1 April 1966; since 1 January 1969 there has been no geographical link anywhere in the country.
 
 **Historical (all `is_active: false`):**
 - 1903–1958: one letter for each county and for the City of Copenhagen.

@@ -50,5 +50,5 @@
 | NT | prefix | letters | Tonkolili | Northern Province | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | WR | prefix | letters | Western Rural | Western Area | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
 | WU | prefix | letters | Western Urban | Western Area | no | Histórico, desde aproximadamente los años 1970 hasta 1999: dos letras al principio, la primera para la provincia y la segunda para el distrito. Desde 1999 ya no forma parte de la serie ABC 123. |
-| N | prefix | letters | Northern Province | Sierra Leone | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica N para la región norte. |
-| F | prefix | letters | Western Province | Sierra Leone | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica F para Western Province, no W. |
+| N | prefix | letters | Northern Province | Sierra Leona | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica N para la región norte. |
+| F | prefix | letters | Western Province | Sierra Leona | no | Histórico, hasta aproximadamente 1970: una sola letra inicial. Matriculas del Mundo indica F para Western Province, no W. |

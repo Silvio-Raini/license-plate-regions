@@ -1,6 +1,6 @@
 # Nordamerika
 
-- Einträge: 83025 (42387 aktiv, 40638 nicht aktiv)
+- Einträge: 83.025 (42.387 aktiv, 40.638 nicht aktiv)
 - Daten: [`north-america.json`](../../data/continents/north-america.json)
 
 ## Länderlisten
@@ -33,7 +33,7 @@
 - [St. Martin (MF)](../countries/MF.md) — 6 Einträge
 - [Martinique (MQ)](../countries/MQ.md) — 2 Einträge
 - [Montserrat (MS)](../countries/MS.md) — 0 Einträge
-- [Mexiko (MX)](../countries/MX.md) — 40445 Einträge
+- [Mexiko (MX)](../countries/MX.md) — 40.445 Einträge
 - [Nicaragua (NI)](../countries/NI.md) — 19 Einträge
 - [Panama (PA)](../countries/PA.md) — 97 Einträge
 - [St. Pierre und Miquelon (PM)](../countries/PM.md) — 3 Einträge
@@ -42,7 +42,7 @@
 - [Sint Maarten (SX)](../countries/SX.md) — 0 Einträge
 - [Turks- und Caicosinseln (TC)](../countries/TC.md) — 7 Einträge
 - [Trinidad und Tobago (TT)](../countries/TT.md) — 0 Einträge
-- [Vereinigte Staaten (US)](../countries/US.md) — 42121 Einträge
+- [Vereinigte Staaten (US)](../countries/US.md) — 42.121 Einträge
 - [St. Vincent und die Grenadinen (VC)](../countries/VC.md) — 0 Einträge
 - [Britische Jungferninseln (VG)](../countries/VG.md) — 1 Einträge
 - [Amerikanische Jungferninseln (VI)](../countries/VI.md) — 4 Einträge

@@ -38,35 +38,35 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Tallinn | Estland | no | Historical: regional letter 1929–1940/41. |
-| B | prefix | letters | Tartu linn | Estland | no | Historical: regional letter 1929–1940/41. |
-| E | prefix | letters | Narva linn | Estland | no | Historical: regional letter 1929–1940/41. |
-| H | prefix | letters | Harju maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| J | prefix | letters | Järva maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| L | prefix | letters | Lääne maakond | Estland | no | Historical: regional letter 1929–1940/41. Including Hiiumaa and Vormsi. |
-| N | prefix | letters | Petseri maakond | Estland | no | Historical: regional letter 1929–1940/41. Most of the territory is now part of Russia. |
-| O | prefix | letters | Võru maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| P | prefix | letters | Pärnu maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| R | prefix | letters | Valga maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| S | prefix | letters | Saare maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| T | prefix | letters | Tartu maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| U | prefix | letters | Viru maakond | Estland | no | Historical: regional letter 1929–1940/41. |
-| V | prefix | letters | Viljandi maakond | Estland | no | Historical: regional letter 1929–1940/41. |
+| A | prefix | letters | Tallinn | Estonia | no | Historical: regional letter 1929–1940/41. |
+| B | prefix | letters | Tartu linn | Estonia | no | Historical: regional letter 1929–1940/41. |
+| E | prefix | letters | Narva linn | Estonia | no | Historical: regional letter 1929–1940/41. |
+| H | prefix | letters | Harju maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| J | prefix | letters | Järva maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| L | prefix | letters | Lääne maakond | Estonia | no | Historical: regional letter 1929–1940/41. Including Hiiumaa and Vormsi. |
+| N | prefix | letters | Petseri maakond | Estonia | no | Historical: regional letter 1929–1940/41. Most of the territory is now part of Russia. |
+| O | prefix | letters | Võru maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| P | prefix | letters | Pärnu maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| R | prefix | letters | Valga maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| S | prefix | letters | Saare maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| T | prefix | letters | Tartu maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| U | prefix | letters | Viru maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
+| V | prefix | letters | Viljandi maakond | Estonia | no | Historical: regional letter 1929–1940/41. |
 | A | embedded | letters | Tallinn | Harju maakond | no | Historical: first letter of the letter block (123 ABC), 1992–2007. From about 1996 also the general series of the other registration offices. |
 | B | embedded | letters | Tallinn | Harju maakond | no | Historical: first letter of the letter block (123 ABC), 2007 to early 2019. General series (mainly Tallinn), not for Tartu (T) and Harju (M). |
-| D | embedded | letters | Viljandi maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. General series from January to August 2019 (Tallinn and the other offices). |
-| F | embedded | letters | Pärnu maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| G | embedded | letters | Valga maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| H | embedded | letters | Hiiu maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| I | embedded | letters | Ida-Viru maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. Excluding the city of Narva. |
-| J | embedded | letters | Jõgeva maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| K | embedded | letters | Saare maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. K derived from Kuressaare. |
-| L | embedded | letters | Rapla maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| M | embedded | letters | Harju maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to 2019. Excluding the city of Tallinn. |
+| D | embedded | letters | Viljandi maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. General series from January to August 2019 (Tallinn and the other offices). |
+| F | embedded | letters | Pärnu maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| G | embedded | letters | Valga maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| H | embedded | letters | Hiiu maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| I | embedded | letters | Ida-Viru maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. Excluding the city of Narva. |
+| J | embedded | letters | Jõgeva maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| K | embedded | letters | Saare maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. K derived from Kuressaare. |
+| L | embedded | letters | Rapla maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| M | embedded | letters | Harju maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to 2019. Excluding the city of Tallinn. |
 | N | embedded | letters | Narva | Ida-Viru maakond | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| O | embedded | letters | Põlva maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
-| P | embedded | letters | Järva maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. P derived from Paide. |
-| R | embedded | letters | Lääne-Viru maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. R derived from Rakvere. |
-| S | embedded | letters | Lääne maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. S derived from Haapsalu. |
-| T | embedded | letters | Tartu maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to 2019. |
-| V | embedded | letters | Võru maakond | Estland | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| O | embedded | letters | Põlva maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |
+| P | embedded | letters | Järva maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. P derived from Paide. |
+| R | embedded | letters | Lääne-Viru maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. R derived from Rakvere. |
+| S | embedded | letters | Lääne maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. S derived from Haapsalu. |
+| T | embedded | letters | Tartu maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to 2019. |
+| V | embedded | letters | Võru maakond | Estonia | no | Historical: first letter of the letter block (123 ABC), 1992 to about 1996. |

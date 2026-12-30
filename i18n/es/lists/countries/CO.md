@@ -20,14 +20,14 @@ La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de l
 - **Verificación:** No se examinaron las fotos. Las abreviaturas que difieren del nombre del lugar (por ejemplo, C. BOLIVAR, LA UNION V.) y las filas separadas para varias grafías de un mismo lugar demuestran que la columna reproduce el texto impreso en la placa. 42 de las 43 inscripciones de Global License Plates coinciden exactamente. La forma divergente B/BMEJA (catálogo: B/BERMEJA) se incluye como variante adicional para Barrancabermeja.
 - **Estado de la lista:** incompleta y no oficial. No se encontró ninguna lista completa y oficial de las leyendas de municipios y abreviaturas impresas.
 - **`position: suffix`:** La leyenda figura en una línea aparte debajo de la combinación de tres letras y tres dígitos y no forma parte de la combinación en sí. `code_type` es `letters`, aunque el texto contenga puntos o barras oblicuas.
-- **Nombres:** `region_name` es la ciudad y `parent_region` el departamento que figuran en el catálogo, cada uno con la grafía oficial de la lista de municipios DIVIPOLA del DANE. Bogotá es un distrito capital independiente (en el catálogo figura bajo Cundinamarca) y por ello tiene como `parent_region` «Kolumbien».
+- **Nombres:** `region_name` es la ciudad y `parent_region` el departamento que figuran en el catálogo, cada uno con la grafía oficial de la lista de municipios DIVIPOLA del DANE. Bogotá es un distrito capital independiente (en el catálogo figura bajo Cundinamarca) y por ello tiene como `parent_region` «Colombia».
 - **Depuración:** Las dos filas EL BORDO y PATIA (EL BORDO), que tienen el mismo texto EL BORDO, se han fusionado en un solo registro para Patía. En el catálogo, Rivera figura bajo Tolima; según el DANE, un municipio con ese nombre existe únicamente en Huila, por lo que se ha clasificado allí. BARBOSA existe en Antioquia y en Santander y por eso aparece dos veces en la lista. ARMERO/GUAYABAL se ha incorporado porque Carros y Clásicos confirma que ambos nombres figuran juntos en la placa.
 
 **Regla para `is_active`:**
-- La base es el conjunto de datos del RUNT sobre los organismos de tránsito (`tipo_actor = 'OT'`, consultado en su totalidad con 7019 reportes mensuales, datos del 14.10.2026). Los datos del RUNT sirven solo para el cotejo y no aportan ningún texto de placa.
+- La base es el conjunto de datos del RUNT sobre los organismos de tránsito (`tipo_actor = 'OT'`, consultado en su totalidad con 7.019 reportes mensuales, datos del 14 de octubre de 2026). Los datos del RUNT sirven solo para el cotejo y no aportan ningún texto de placa.
 - Un municipio se considera activo si al menos uno de sus organismos de tránsito certificó en alguno de los meses de enero a julio de 2026 (`certifico = 'SI'`). Julio de 2026 es el último mes completo; los meses con datos incompletos, agosto y diciembre de 2026, no se tienen en cuenta.
-- Los 7 municipios sin coincidencias se comprobaron uno por uno. En el cotejo no hubo discrepancias de nombres. El criterio decisivo fue el conjunto de datos del RUNT sobre el parque automotor (datos del 22.12.2026): si muestra nuevas matriculaciones para 2026, la leyenda está activa.
-- Activos adicionalmente por este motivo (3): MARIQUITA (Tolima, 4312 matriculaciones), TULUA (Valle del Cauca, 4740), TUNJA (Boyacá, 6337).
+- Los 7 municipios sin coincidencias se comprobaron uno por uno. En el cotejo no hubo discrepancias de nombres. El criterio decisivo fue el conjunto de datos del RUNT sobre el parque automotor (datos del 22 de diciembre de 2026): si muestra nuevas matriculaciones para 2026, la leyenda está activa.
+- Activos adicionalmente por este motivo (3): MARIQUITA (Tolima, 4.312 matriculaciones), TULUA (Valle del Cauca, 4.740), TUNJA (Boyacá, 6.337).
 - Siguen inactivos porque no hay documentado ningún organismo de tránsito actual que realice matriculaciones (4):
   - AQUITANIA (Boyacá): ninguna matriculación en el parque automotor, ninguna sede del instituto de tránsito ITBOY.
   - BARAYA (Huila): ninguna matriculación en el parque automotor; un directorio privado menciona el cierre de la sucursal en 2003.
@@ -358,9 +358,9 @@ La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de l
 | BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | sí | Grafía tomada del catálogo de coleccionistas. |
 | BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | sí | Grafía tomada del catálogo de coleccionistas. |
 | BELLO | suffix | letters | Bello | Antioquia | sí | Grafía tomada del catálogo de coleccionistas. |
-| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | sí | Grafía tomada del catálogo de coleccionistas. |
-| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | no | Histórico hasta 1991. Grafía tomada del catálogo de coleccionistas. |
-| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | no | Histórico 1991–2000. Grafía tomada del catálogo de coleccionistas. |
+| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Colombia | sí | Grafía tomada del catálogo de coleccionistas. |
+| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Colombia | no | Histórico hasta 1991. Grafía tomada del catálogo de coleccionistas. |
+| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Colombia | no | Histórico 1991–2000. Grafía tomada del catálogo de coleccionistas. |
 | BOSCONIA | suffix | letters | Bosconia | Cesar | sí | Grafía tomada del catálogo de coleccionistas. |
 | BUCARAMANGA | suffix | letters | Bucaramanga | Santander | sí | Grafía tomada del catálogo de coleccionistas. |
 | BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | sí | Grafía tomada del catálogo de coleccionistas. |

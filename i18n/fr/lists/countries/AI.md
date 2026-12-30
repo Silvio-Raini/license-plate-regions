@@ -29,5 +29,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CN | prefix | letters | Anguilla | Vereinigtes Königreich | non | Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis. |
-| A | prefix | letters | Anguilla | Vereinigtes Königreich | non | Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé). |
+| CN | prefix | letters | Anguilla | Royaume-Uni | non | Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis. |
+| A | prefix | letters | Anguilla | Royaume-Uni | non | Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé). |

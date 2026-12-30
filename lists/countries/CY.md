@@ -31,9 +31,9 @@ Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| N | prefix | letters | Lefkosia | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
-| LL | prefix | letters | Lemesos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
-| F | prefix | letters | Ammochostos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
-| L | prefix | letters | Larnaka | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
-| P | prefix | letters | Pafos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
-| K | prefix | letters | Keryneia | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| N | prefix | letters | Lefkosia | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |
+| LL | prefix | letters | Lemesos | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |
+| F | prefix | letters | Ammochostos | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |
+| L | prefix | letters | Larnaka | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |
+| P | prefix | letters | Pafos | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |
+| K | prefix | letters | Keryneia | Cyprus | no | Historical, until 1930: district letter before the number (001–999). |

@@ -21,7 +21,7 @@
 
 ## Fuentes
 
-# Fuentes SI (Eslovenia), consultadas el 30.12.2026
+# Fuentes SI (Eslovenia), consultadas el 30 de diciembre de 2026
 
 ## Fuentes oficiales
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -39,14 +39,14 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| CE | prefix | letters | Celje | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. El escudo municipal situado después del código indica la unidad administrativa. |
-| KP | prefix | letters | Koper | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Izola, Koper, Piran, Sežana, Ilirska Bistrica. El escudo municipal situado después del código indica la unidad administrativa. |
-| KR | prefix | letters | Kranj | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. El escudo municipal situado después del código indica la unidad administrativa. |
-| KK | prefix | letters | Krško | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Brežice, Krško, Sevnica. El escudo municipal situado después del código indica la unidad administrativa. |
-| LJ | prefix | letters | Ljubljana | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. El escudo municipal situado después del código indica la unidad administrativa. |
-| MB | prefix | letters | Maribor | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. El escudo municipal situado después del código indica la unidad administrativa. |
-| MS | prefix | letters | Murska Sobota | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Gornja Radgona, Lendava, Ljutomer, Murska Sobota. El escudo municipal situado después del código indica la unidad administrativa. |
-| GO | prefix | letters | Nova Gorica | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Ajdovščina, Idrija, Nova Gorica, Tolmin. El escudo municipal situado después del código indica la unidad administrativa. |
-| NM | prefix | letters | Novo mesto | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. El escudo municipal situado después del código indica la unidad administrativa. |
-| PO | prefix | letters | Postojna | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Postojna. El escudo municipal situado después del código indica la unidad administrativa. |
-| SG | prefix | letters | Slovenj Gradec | Slowenien | sí | Área de matriculación; unidades administrativas (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. El escudo municipal situado después del código indica la unidad administrativa. |
+| CE | prefix | letters | Celje | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. El escudo municipal situado después del código indica la unidad administrativa. |
+| KP | prefix | letters | Koper | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Izola, Koper, Piran, Sežana, Ilirska Bistrica. El escudo municipal situado después del código indica la unidad administrativa. |
+| KR | prefix | letters | Kranj | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Jesenice, Kranj, Radovljica, Škofja Loka, Tržič. El escudo municipal situado después del código indica la unidad administrativa. |
+| KK | prefix | letters | Krško | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Brežice, Krško, Sevnica. El escudo municipal situado después del código indica la unidad administrativa. |
+| LJ | prefix | letters | Ljubljana | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Domžale, Grosuplje, Hrastnik, Kamnik, Kočevje, Litija, Ljubljana, Logatec, Ribnica, Trbovlje, Vrhnika, Zagorje ob Savi, Cerknica. El escudo municipal situado después del código indica la unidad administrativa. |
+| MB | prefix | letters | Maribor | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Lenart, Maribor, Ormož, Pesnica, Ptuj, Ruše, Slovenska Bistrica. El escudo municipal situado después del código indica la unidad administrativa. |
+| MS | prefix | letters | Murska Sobota | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Gornja Radgona, Lendava, Ljutomer, Murska Sobota. El escudo municipal situado después del código indica la unidad administrativa. |
+| GO | prefix | letters | Nova Gorica | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Ajdovščina, Idrija, Nova Gorica, Tolmin. El escudo municipal situado después del código indica la unidad administrativa. |
+| NM | prefix | letters | Novo mesto | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. El escudo municipal situado después del código indica la unidad administrativa. |
+| PO | prefix | letters | Postojna | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Postojna. El escudo municipal situado después del código indica la unidad administrativa. |
+| SG | prefix | letters | Slovenj Gradec | Eslovenia | sí | Área de matriculación; unidades administrativas (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. El escudo municipal situado después del código indica la unidad administrativa. |

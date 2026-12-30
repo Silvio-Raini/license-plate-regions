@@ -2,7 +2,7 @@
 
 **Sistema:** Cada estado tiene sus propias placas, pero la serie es única en todo el país. En la placa figuran el nombre del estado o una abreviatura y el Código fiscal de dos dígitos 01–32. Además, la serie de letras de cada clase de vehículo está asignada a un estado. Ciudad de México utiliza otros formatos para turismos y ninguno de los grupos de letras AA–ZH de los turismos. Las letras I, Ñ, O y Q no aparecen en las series.
 
-**Conjunto de datos:** 40445 registros, de los cuales 40306 están activos y 139 son históricos. Están activos los códigos fiscales, las abreviaturas de la NOM-001-SCT-2-2016 y las series de esta norma que se han desglosado. Los históricos son abreviaturas más antiguas y los sistemas de prefijos de 1940–1965.
+**Conjunto de datos:** 40.445 registros, de los cuales 40.306 están activos y 139 son históricos. Están activos los códigos fiscales, las abreviaturas de la NOM-001-SCT-2-2016 y las series de esta norma que se han desglosado. Los históricos son abreviaturas más antiguas y los sistemas de prefijos de 1940–1965.
 
 ## Lo que está desglosado
 
@@ -15,7 +15,7 @@
 
 - Las mismas dos letras suelen designar estados distintos en los turismos y en los camiones. Por eso las series están separadas y asignadas a su clase de vehículo en las notas.
 - En la tabla de camiones, FY y FZ figuran tanto para Durango como para Guanajuato. En los remolques, BK y BL figuran tanto para Baja California Sur como para Campeche. Los registros se mantienen e indican el solapamiento.
-- Los camiones de Morelos aparecen impresos en la NOM como UN-0001-A a NZ-9999-Z. El rango va hacia atrás. La cantidad de 1 379 862 corresponde a seis pares de letras, y entre NT y PA quedaría libre NU–NZ. Sin embargo, NU–NZ no está impreso y por eso no se incluye.
+- Los camiones de Morelos aparecen impresos en la NOM como UN-0001-A a NZ-9999-Z. El rango va hacia atrás. La cantidad de 1.379.862 corresponde a seis pares de letras, y entre NT y PA quedaría libre NU–NZ. Sin embargo, NU–NZ no está impreso y por eso no se incluye.
 - Las series de policía como AG, BC, BS son placas gubernamentales y no están incluidas.
 - En 1962–63 la abreviatura iba al final; en 1964–65, de nuevo al principio. En el conjunto de datos consta `suffix`; la nota menciona ambas posiciones.
 - La Wikipedia en español tiene una columna de abreviaturas divergente, con BN, DU, MX, entre otras. Prevalecen las normas del DOF.

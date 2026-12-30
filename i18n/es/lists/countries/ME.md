@@ -13,7 +13,7 @@
 **Sistema actual:** 25 códigos municipales (Pravilnik, Sl. list CG 10/2015 a 23/2024). Código al principio (`prefix`).
 
 **Particularidades**
-- Tuzi: el texto del reglamento indica «TU», pero desde el 19.07.2019 se expiden placas con TZ (RTCG, Standard, municipio de Tuzi). Se ha registrado TZ.
+- Tuzi: el texto del reglamento indica «TU», pero desde el 19 de julio de 2019 se expiden placas con TZ (RTCG, Standard, municipio de Tuzi). Se ha registrado TZ.
 - Las placas anteriores, de la época de la República Federal de Yugoslavia (hasta junio de 2008), usaban los mismos códigos de localidad que siguen vigentes hoy.
 
 **Histórico:** IG (Ivangrad, hoy Berane), TG (Titograd, hoy Podgorica).
@@ -22,7 +22,7 @@
 
 ## Fuentes
 
-# Fuentes ME (Montenegro), consultadas el 30.12.2026
+# Fuentes ME (Montenegro), consultadas el 30 de diciembre de 2026
 
 ## Fuentes oficiales
 - https://www.nabavke.com/tdoc-cejn/documents/112418-2026-04-09-15-00-Pravilnik_o_registraciji_motornih_i.pdf
@@ -65,7 +65,7 @@
 | PG | prefix | letters | Podgorica | Montenegro | sí | Sustituyó a TG (Titograd) en 1992. |
 | RO | prefix | letters | Rožaje | Montenegro | sí |  |
 | TV | prefix | letters | Tivat | Montenegro | sí |  |
-| TZ | prefix | letters | Tuzi | Montenegro | sí | Asignado desde el 19.07.2019. El texto del reglamento indica TU, pero las placas que realmente se expiden llevan TZ. |
+| TZ | prefix | letters | Tuzi | Montenegro | sí | Asignado desde el 19 de julio de 2019. El texto del reglamento indica TU, pero las placas que realmente se expiden llevan TZ. |
 | UL | prefix | letters | Ulcinj | Montenegro | sí |  |
 | HN | prefix | letters | Herceg Novi | Montenegro | sí |  |
 | CT | prefix | letters | Cetinje | Montenegro | sí |  |

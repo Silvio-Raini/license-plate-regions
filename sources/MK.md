@@ -1,4 +1,4 @@
-# Sources MK (North Macedonia), retrieved 30.12.2026
+# Sources MK (North Macedonia), retrieved 30 December 2026
 
 ## Official sources
 - https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf

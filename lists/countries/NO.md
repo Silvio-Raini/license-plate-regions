@@ -12,7 +12,7 @@
 
 **Current:** Two letters indicate the registration office, followed by five digits.
 
-**Rule for `is_active`:** `true` only for the ongoing five-digit passenger car series of each registration office (based on the highest sighted numbers on olavsplates, as of 29.12.2026). Predecessor series, codes used only for four-digit plates and dealer plates, and historical letters are set to `false`.
+**Rule for `is_active`:** `true` only for the ongoing five-digit passenger car series of each registration office (based on the highest sighted numbers on olavsplates, as of 29 December 2026). Predecessor series, codes used only for four-digit plates and dealer plates, and historical letters are set to `false`.
 
 **Special cases:**
 - Electric vehicle series (EL family) apply nationwide; ES/EX/EY/EZ are recorded as former regional codes with `false`. According to SNL, since 2025 electric cars have once again been able to receive district numbers.
@@ -463,25 +463,25 @@
 | PG | prefix | letters | Arendal | Agder | no | Only on dealer plates (red, 1971–2015; central series since 2015). |
 | UG | prefix | letters | Ålesund | Møre og Romsdal | no | Only on dealer plates (red, 1971–2015; central series since 2015). |
 | XG | prefix | letters | Namsos | Trøndelag | no | Only on dealer plates (red, 1971–2015; central series since 2015). |
-| A | prefix | letters | Oslo | Norwegen | no | Historical: Kristiania/Oslo; 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| B | prefix | letters | Østfold | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| C | prefix | letters | Akershus | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| D | prefix | letters | Hedmark | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| E | prefix | letters | Oppland | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| F | prefix | letters | Buskerud | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| G | prefix | letters | Vestfold | Norwegen | no | Historical: 1913–1929, thereafter Z. Now available only for classic vehicles (built up to 1971). |
-| H | prefix | letters | Telemark | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| I | prefix | letters | Aust-Agder | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| K | prefix | letters | Vest-Agder | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| L | prefix | letters | Rogaland | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| O | prefix | letters | Bergen | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| P | prefix | letters | Svalbard | Norwegen | no | Historical: from 1967 to 1971. Now available only for classic vehicles (built up to 1971). |
-| R | prefix | letters | Hordaland | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| S | prefix | letters | Sogn og Fjordane | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| T | prefix | letters | Møre og Romsdal | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| U | prefix | letters | Sør-Trøndelag | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| V | prefix | letters | Nord-Trøndelag | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| W | prefix | letters | Nordland | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| X | prefix | letters | Troms | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| Y | prefix | letters | Finnmark | Norwegen | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
-| Z | prefix | letters | Vestfold | Norwegen | no | Historical: 1929–1971. Now available only for classic vehicles (built up to 1971). |
+| A | prefix | letters | Oslo | Norway | no | Historical: Kristiania/Oslo; 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| B | prefix | letters | Østfold | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| C | prefix | letters | Akershus | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| D | prefix | letters | Hedmark | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| E | prefix | letters | Oppland | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| F | prefix | letters | Buskerud | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| G | prefix | letters | Vestfold | Norway | no | Historical: 1913–1929, thereafter Z. Now available only for classic vehicles (built up to 1971). |
+| H | prefix | letters | Telemark | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| I | prefix | letters | Aust-Agder | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| K | prefix | letters | Vest-Agder | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| L | prefix | letters | Rogaland | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| O | prefix | letters | Bergen | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| P | prefix | letters | Svalbard | Norway | no | Historical: from 1967 to 1971. Now available only for classic vehicles (built up to 1971). |
+| R | prefix | letters | Hordaland | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| S | prefix | letters | Sogn og Fjordane | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| T | prefix | letters | Møre og Romsdal | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| U | prefix | letters | Sør-Trøndelag | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| V | prefix | letters | Nord-Trøndelag | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| W | prefix | letters | Nordland | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| X | prefix | letters | Troms | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| Y | prefix | letters | Finnmark | Norway | no | Historical: 1913–1971. Now available only for classic vehicles (built up to 1971). |
+| Z | prefix | letters | Vestfold | Norway | no | Historical: 1929–1971. Now available only for classic vehicles (built up to 1971). |

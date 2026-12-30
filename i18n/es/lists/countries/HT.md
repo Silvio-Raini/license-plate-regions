@@ -34,13 +34,13 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Grafía de Wikipedia. |
-| Nord | suffix | letters | Nord | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
-| Nord-Est | suffix | letters | Nord-Est | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
-| Artibonite | suffix | letters | Artibonite | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Ejemplo: las placas expedidas en Saint-Marc llevaban Artibonite. |
-| Centre | suffix | letters | Centre | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
-| Ouest | suffix | letters | Ouest | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Foto de 2007: Plateshack escribe «Quest». |
-| Sud-Est | suffix | letters | Sud-Est | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
-| Sud | suffix | letters | Sud | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
-| Grand Anse | suffix | letters | Grand Anse | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Wikipedia escribe Grand Anse; OpenVan, Grand'Anse. |
-| Nippes | suffix | letters | Nippes | Haiti | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. OpenVan incluye Nippes; la DGI empezó a expedir placas en Miragoâne en 2008. Wikipedia no menciona Nippes en la lista de nombres. |
+| Nord-Ouest | suffix | letters | Nord-Ouest | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Grafía de Wikipedia. |
+| Nord | suffix | letters | Nord | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
+| Nord-Est | suffix | letters | Nord-Est | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
+| Artibonite | suffix | letters | Artibonite | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Ejemplo: las placas expedidas en Saint-Marc llevaban Artibonite. |
+| Centre | suffix | letters | Centre | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
+| Ouest | suffix | letters | Ouest | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Foto de 2007: Plateshack escribe «Quest». |
+| Sud-Est | suffix | letters | Sud-Est | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
+| Sud | suffix | letters | Sud | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. |
+| Grand Anse | suffix | letters | Grand Anse | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. Wikipedia escribe Grand Anse; OpenVan, Grand'Anse. |
+| Nippes | suffix | letters | Nippes | Haití | no | Histórico, serie 2006–2013, expedida a partir de 2007: nombre del département en la parte inferior, sobre una franja negra. OpenVan incluye Nippes; la DGI empezó a expedir placas en Miragoâne en 2008. Wikipedia no menciona Nippes en la lista de nombres. |

@@ -45,20 +45,20 @@ Djibloho, creada en 2017 a partir de Wele-Nzas, no tiene código de placa en Wik
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AN | prefix | letters | Annobón | Äquatorialguinea | sí | Prefijo de las placas ordinarias desde el sistema de 1985. |
-| BN | prefix | letters | Bioko Norte | Äquatorialguinea | sí | Desde 1985. Anteriormente, la provincia se identificaba con el sufijo N detrás del prefijo regional B. |
-| BS | prefix | letters | Bioko Sur | Äquatorialguinea | sí | Desde 1985. Anteriormente, sufijo S detrás del prefijo B. |
-| CS | prefix | letters | Centro Sur | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, CS era un sufijo detrás de RM. |
-| KN | prefix | letters | Kié-Ntem | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, KN era un sufijo detrás de RM. |
-| LT | prefix | letters | Litoral | Äquatorialguinea | sí | Desde 1985. matriculasdelmundo escribe LC en un pie de foto; la tabla de códigos de la misma página y las demás fuentes indican LT. |
-| WN | prefix | letters | Wele-Nzas | Äquatorialguinea | sí | Prefijo desde 1985. En el sistema de 1980, WN era un sufijo detrás de RM. |
-| B | prefix | letters | Bioko | Äquatorialguinea | no | Histórico. Después de 1978, B sustituyó al prefijo MNB. En el sistema de 1980 le seguía un sufijo de provincia. |
-| RM | prefix | letters | Río Muni | Äquatorialguinea | no | Histórico. Provincia española desde 1961 y después prefijo regional hasta el cambio a prefijos de provincia. Desde 1980, con sufijo de provincia. |
-| MNB | prefix | letters | Región de Macías Nguema Bioko | Äquatorialguinea | no | Histórico desde 1969 para la antigua provincia de Fernando Poo. Sustituido por B después de 1978. |
-| MN | prefix | letters | Macías Nguema | Äquatorialguinea | no | Histórico. rendszam.guru recoge MN en placas de camiones de la serie de 1969, probablemente una forma abreviada de Macías Nguema. Es la única fuente. |
-| FP | prefix | letters | Fernando Poo | Äquatorialguinea | no | Histórico, provincia española. Prefijo a partir de la Orden del 20 de junio de 1961; anteriormente, TEG. Annobón pertenecía a esta provincia y no tenía código propio. |
-| TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Äquatorialguinea | no | Histórico, prefijo territorial desde 1929. Dividido en FP y RM en 1961. |
-| GE | prefix | letters | Guinea Ecuatorial | Äquatorialguinea | no | Histórico. rendszam.guru: código territorial desde 1926 hasta mediados de los años 1930, sustituido después por TEG. El actual GE de las placas CEMAC es solo un código de país no oficial. |
+| AN | prefix | letters | Annobón | Guinea Ecuatorial | sí | Prefijo de las placas ordinarias desde el sistema de 1985. |
+| BN | prefix | letters | Bioko Norte | Guinea Ecuatorial | sí | Desde 1985. Anteriormente, la provincia se identificaba con el sufijo N detrás del prefijo regional B. |
+| BS | prefix | letters | Bioko Sur | Guinea Ecuatorial | sí | Desde 1985. Anteriormente, sufijo S detrás del prefijo B. |
+| CS | prefix | letters | Centro Sur | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, CS era un sufijo detrás de RM. |
+| KN | prefix | letters | Kié-Ntem | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, KN era un sufijo detrás de RM. |
+| LT | prefix | letters | Litoral | Guinea Ecuatorial | sí | Desde 1985. matriculasdelmundo escribe LC en un pie de foto; la tabla de códigos de la misma página y las demás fuentes indican LT. |
+| WN | prefix | letters | Wele-Nzas | Guinea Ecuatorial | sí | Prefijo desde 1985. En el sistema de 1980, WN era un sufijo detrás de RM. |
+| B | prefix | letters | Bioko | Guinea Ecuatorial | no | Histórico. Después de 1978, B sustituyó al prefijo MNB. En el sistema de 1980 le seguía un sufijo de provincia. |
+| RM | prefix | letters | Río Muni | Guinea Ecuatorial | no | Histórico. Provincia española desde 1961 y después prefijo regional hasta el cambio a prefijos de provincia. Desde 1980, con sufijo de provincia. |
+| MNB | prefix | letters | Región de Macías Nguema Bioko | Guinea Ecuatorial | no | Histórico desde 1969 para la antigua provincia de Fernando Poo. Sustituido por B después de 1978. |
+| MN | prefix | letters | Macías Nguema | Guinea Ecuatorial | no | Histórico. rendszam.guru recoge MN en placas de camiones de la serie de 1969, probablemente una forma abreviada de Macías Nguema. Es la única fuente. |
+| FP | prefix | letters | Fernando Poo | Guinea Ecuatorial | no | Histórico, provincia española. Prefijo a partir de la Orden del 20 de junio de 1961; anteriormente, TEG. Annobón pertenecía a esta provincia y no tenía código propio. |
+| TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Guinea Ecuatorial | no | Histórico, prefijo territorial desde 1929. Dividido en FP y RM en 1961. |
+| GE | prefix | letters | Guinea Ecuatorial | Guinea Ecuatorial | no | Histórico. rendszam.guru: código territorial desde 1926 hasta mediados de los años 1930, sustituido después por TEG. El actual GE de las placas CEMAC es solo un código de país no oficial. |
 | N | suffix | letters | Bioko Norte | Bioko | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo B. |
 | S | suffix | letters | Bioko Sur | Bioko | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo B. |
 | CS | suffix | letters | Centro Sur | Río Muni | no | Histórico, en el sistema de 1980: sufijo detrás del prefijo RM. Posteriormente se siguió usando como prefijo. |

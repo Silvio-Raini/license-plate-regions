@@ -28,6 +28,6 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Bonaire | Niederlande | sí | Las placas de los turismos empiezan por B; los demás prefijos (AB, BF, D, H, MF, TX, V, Z) indican el tipo de vehículo. |
-| E | prefix | letters | Sint Eustatius | Niederlande | sí | Las placas de los turismos empiezan por E. |
-| S | prefix | letters | Saba | Niederlande | sí | Las placas de los turismos empiezan por S; R o D indican el tipo de vehículo. |
+| B | prefix | letters | Bonaire | Países Bajos | sí | Las placas de los turismos empiezan por B; los demás prefijos (AB, BF, D, H, MF, TX, V, Z) indican el tipo de vehículo. |
+| E | prefix | letters | Sint Eustatius | Países Bajos | sí | Las placas de los turismos empiezan por E. |
+| S | prefix | letters | Saba | Países Bajos | sí | Las placas de los turismos empiezan por S; R o D indican el tipo de vehículo. |

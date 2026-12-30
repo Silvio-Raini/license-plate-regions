@@ -5,7 +5,7 @@ Since 2001, the name of the province or prefecture has appeared in Lao script on
 
 ## Dataset
 - 18 active names, `position: prefix` (top line; the permitted values have no separate option for “top”).
-- 1 historical name: ກຳແພງນະຄອນ for the capital, until 1.3.2024. Since then ນະຄອນຫຼວງວຽງຈັນ has been assigned. Old plates remained valid until the registration expired.
+- 1 historical name: ກຳແພງນະຄອນ for the capital, until 1 March 2024. Since then ນະຄອນຫຼວງວຽງຈັນ has been assigned. Old plates remained valid until the registration expired.
 - `parent_region` is "Laos".
 - Vientiane Province is shown as ວຽງຈັນ on the plate and should be distinguished from the capital.
 

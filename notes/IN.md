@@ -3,7 +3,7 @@
 ## Current system
 Since 1 July 1989: two letters for the state or union territory, then the number of the Regional Transport Office, series letters and a four-digit number. Example on the plate: `MH 12 AB 1234`. Delhi writes the office number without a leading zero (`DL 1`). Andhra Pradesh has assigned `AP 39` statewide since 2019 and additionally `AP 40` since 2023.
 
-`code` is the character string on the plate, with a space between the letters and the office number. For the state codes, `parent_region` is “Indien”; for the office codes, it is the state or union territory.
+`code` is the character string on the plate, with a space between the letters and the office number. For the state codes, `parent_region` is “India”; for the office codes, it is the state or union territory.
 
 ## Dataset
 - Current and former two-letter codes of the states and union territories.

@@ -10,7 +10,7 @@
 
 # Kosovo (XK)
 
-**Sistema actual:** Placas RKS (desde el 06.12.2010) con un código regional de dos dígitos 01–07 al principio (`prefix`, `numbers`), según la Instrucción Administrativa MPB 01/2026. `region_name` está en albanés; el nombre serbio figura en `notes`.
+**Sistema actual:** Placas RKS (desde el 6 de diciembre de 2010) con un código regional de dos dígitos 01–07 al principio (`prefix`, `numbers`), según la Instrucción Administrativa MPB 01/2026. `region_name` está en albanés; el nombre serbio figura en `notes`.
 
 **Particularidades**
 - 01 (Prishtinë) tiene además números de serie de cuatro dígitos 1001–9999.
@@ -24,7 +24,7 @@
 
 ## Fuentes
 
-# Fuentes XK (Kosovo), consultadas el 30.12.2026
+# Fuentes XK (Kosovo), consultadas el 30 de diciembre de 2026
 
 ## Fuentes oficiales
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf
@@ -44,13 +44,13 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | prefix | numbers | Prishtinë | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Priština. Para 01 existen además números de serie de cuatro dígitos (1001–9999). |
-| 02 | prefix | numbers | Mitrovicë | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Kosovska Mitrovica. |
-| 03 | prefix | numbers | Pejë | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Peć. |
-| 04 | prefix | numbers | Prizren | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Prizren. |
-| 05 | prefix | numbers | Ferizaj | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Uroševac. |
-| 06 | prefix | numbers | Gjilan | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Gnjilane. |
-| 07 | prefix | numbers | Gjakovë | Kosovo | sí | Código regional en las placas RKS (desde el 06.12.2010); en serbio, Đakovica. |
+| 01 | prefix | numbers | Prishtinë | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Priština. Para 01 existen además números de serie de cuatro dígitos (1001–9999). |
+| 02 | prefix | numbers | Mitrovicë | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Kosovska Mitrovica. |
+| 03 | prefix | numbers | Pejë | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Peć. |
+| 04 | prefix | numbers | Prizren | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Prizren. |
+| 05 | prefix | numbers | Ferizaj | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Uroševac. |
+| 06 | prefix | numbers | Gjilan | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Gnjilane. |
+| 07 | prefix | numbers | Gjakovë | Kosovo | sí | Código regional en las placas RKS (desde el 6 de diciembre de 2010); en serbio, Đakovica. |
 | PR | prefix | letters | Prishtinë | Kosovo | no | Histórico. Código yugoslavo/serbio (Priština). En Kosovo ya solo son válidas las placas RKS; en 2022, Serbia se comprometió a no asignar más códigos de este tipo. |
 | KM | prefix | letters | Mitrovicë | Kosovo | no | Histórico. Código yugoslavo/serbio (Kosovska Mitrovica). En Kosovo ya solo son válidas las placas RKS; en 2022, Serbia se comprometió a no asignar más códigos de este tipo. |
 | PE | prefix | letters | Pejë | Kosovo | no | Histórico. Código yugoslavo/serbio (Peć). En Kosovo ya solo son válidas las placas RKS; en 2022, Serbia se comprometió a no asignar más códigos de este tipo. |

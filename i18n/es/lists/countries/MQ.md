@@ -33,5 +33,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 972 | blue_band_right | numbers | Martinique | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
-| 972 | suffix | numbers | Martinique | Frankreich | no | Desde 1950 hasta el 13 de octubre de 2009, al final del número, por ejemplo 1 A 972. Última serie ordinaria según Francoplaque: 489 BCQ 972. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |
+| 972 | blue_band_right | numbers | Martinique | Francia | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identifiant territorial es obligatorio y de libre elección, y figura a la derecha en la banda azul. La placa sigue el sistema francés. Sin identificador municipal en la serie ordinaria. |
+| 972 | suffix | numbers | Martinique | Francia | no | Desde 1950 hasta el 13 de octubre de 2009, al final del número, por ejemplo 1 A 972. Última serie ordinaria según Francoplaque: 489 BCQ 972. A partir de octubre de 1996, el 9 y el 7 podían colocarse uno encima del otro. En proceso de retirada en los vehículos cuya matriculación no se ha transferido al SIV. |

@@ -1,6 +1,6 @@
 # Europa
 
-- Einträge: 7608 (3359 aktiv, 4249 nicht aktiv)
+- Einträge: 7.608 (3.359 aktiv, 4.249 nicht aktiv)
 - Daten: [`europe.json`](../../data/continents/europe.json)
 
 ## Länderlisten
@@ -48,7 +48,7 @@
 - [Malta (MT)](../countries/MT.md) — 2 Einträge
 - [Niederlande (NL)](../countries/NL.md) — 25 Einträge
 - [Norwegen (NO)](../countries/NO.md) — 444 Einträge
-- [Polen (PL)](../countries/PL.md) — 1094 Einträge
+- [Polen (PL)](../countries/PL.md) — 1.094 Einträge
 - [Portugal (PT)](../countries/PT.md) — 732 Einträge
 - [Rumänien (RO)](../countries/RO.md) — 155 Einträge
 - [Serbien (RS)](../countries/RS.md) — 83 Einträge

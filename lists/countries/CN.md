@@ -50,21 +50,21 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 京A | prefix | letters | Peking | China | yes | Series for Beijing; buses and some government vehicles, among others. |
-| 京B | prefix | letters | Peking | China | yes | Series for Beijing; passenger cars, mainly taxis, and suburban motorcycles. |
-| 京C | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京E | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京F | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京G | prefix | letters | Peking | China | no | Formerly suburbs; new plates in this series are no longer issued. |
-| 京H | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京J | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京K | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京L | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京M | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京N | prefix | letters | Peking | China | yes | Series for Beijing. |
-| 京P | prefix | letters | Peking | China | yes | Series for Beijing; initially vehicles of the 2008 Olympic Games. |
-| 京Q | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京Y | prefix | letters | Peking | China | no | Formerly suburbs; new plates in this series are no longer issued. |
+| 京A | prefix | letters | Beijing | China | yes | Series for Beijing; buses and some government vehicles, among others. |
+| 京B | prefix | letters | Beijing | China | yes | Series for Beijing; passenger cars, mainly taxis, and suburban motorcycles. |
+| 京C | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京E | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京F | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京G | prefix | letters | Beijing | China | no | Formerly suburbs; new plates in this series are no longer issued. |
+| 京H | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京J | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京K | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京L | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京M | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京N | prefix | letters | Beijing | China | yes | Series for Beijing. |
+| 京P | prefix | letters | Beijing | China | yes | Series for Beijing; initially vehicles of the 2008 Olympic Games. |
+| 京Q | prefix | letters | Beijing | China | yes | Series for Beijing, urban area. |
+| 京Y | prefix | letters | Beijing | China | no | Formerly suburbs; new plates in this series are no longer issued. |
 | 津A | prefix | letters | Tianjin | China | yes | Series for Tianjin; buses, among others. |
 | 津B | prefix | letters | Tianjin | China | yes | Series for Tianjin. |
 | 津C | prefix | letters | Tianjin | China | yes | Series for Tianjin. |
@@ -94,12 +94,12 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 | 沪M | prefix | letters | Shanghai | China | yes | Shanghai urban area. |
 | 沪N | prefix | letters | Shanghai | China | yes | Shanghai urban area. |
 | 沪R | prefix | letters | Chongming | Shanghai | yes | Chongming, Changxing and Hengsha; vehicles are not allowed to leave the three islands. The Chongming city page and the English Wikipedia give the code; the Chinese Wikipedia article on civilian plates and dataonmap do not include it in the Shanghai list. A few reports describe the series as being phased out. |
-| 沪C·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. Since 1987, with R in the first position of the serial number. |
-| 沪D·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. |
-| 沪E·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. |
+| 沪C·R | prefix | letters | Chongming, Changxing and Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. Since 1987, with R in the first position of the serial number. |
+| 沪D·R | prefix | letters | Chongming, Changxing and Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. |
+| 沪E·R | prefix | letters | Chongming, Changxing and Hengsha | Shanghai | yes | Motorcycle series for the three islands; driving outside the islands is prohibited. |
 | 渝A | prefix | letters | Chongqing | China | yes | Freely selectable throughout the city since 18 May 2017; previously inner-city districts. |
 | 渝B | prefix | letters | Chongqing | China | yes | Freely selectable throughout the city since 18 May 2017; previously other urban districts. |
-| 渝C | prefix | letters | Yongchuan und Hechuan | Chongqing | no | Formerly a separate area; according to the Chinese Wikipedia, has not been assigned for new registrations since about 2018. |
+| 渝C | prefix | letters | Yongchuan and Hechuan | Chongqing | no | Formerly a separate area; according to the Chinese Wikipedia, has not been assigned for new registrations since about 2018. |
 | 渝D | prefix | letters | Chongqing | China | yes | Supplementary series for the inner city; available for selection throughout the city since 2017. |
 | 渝F | prefix | letters | Wanzhou | Chongqing | no | Formerly a separate area; according to the Chinese Wikipedia, has not been assigned for new registrations since about 2018. |
 | 渝G | prefix | letters | Fuling | Chongqing | no | Formerly a separate area; according to the Chinese Wikipedia, has not been assigned for new registrations since about 2018. |
@@ -128,18 +128,18 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 | 晋K | prefix | letters | Jinzhong | Shanxi | yes |  |
 | 晋L | prefix | letters | Linfen | Shanxi | yes |  |
 | 晋M | prefix | letters | Yuncheng | Shanxi | yes |  |
-| 蒙A | prefix | letters | Hohhot | Innere Mongolei | yes |  |
-| 蒙B | prefix | letters | Baotou | Innere Mongolei | yes |  |
-| 蒙C | prefix | letters | Wuhai | Innere Mongolei | yes |  |
-| 蒙D | prefix | letters | Chifeng | Innere Mongolei | yes |  |
-| 蒙E | prefix | letters | Hulunbuir | Innere Mongolei | yes |  |
-| 蒙F | prefix | letters | Hinggan | Innere Mongolei | yes |  |
-| 蒙G | prefix | letters | Tongliao | Innere Mongolei | yes |  |
-| 蒙H | prefix | letters | Xilin Gol | Innere Mongolei | yes |  |
-| 蒙J | prefix | letters | Ulanqab | Innere Mongolei | yes |  |
-| 蒙K | prefix | letters | Ordos | Innere Mongolei | yes |  |
-| 蒙L | prefix | letters | Bayannur | Innere Mongolei | yes |  |
-| 蒙M | prefix | letters | Alxa | Innere Mongolei | yes |  |
+| 蒙A | prefix | letters | Hohhot | Inner Mongolia | yes |  |
+| 蒙B | prefix | letters | Baotou | Inner Mongolia | yes |  |
+| 蒙C | prefix | letters | Wuhai | Inner Mongolia | yes |  |
+| 蒙D | prefix | letters | Chifeng | Inner Mongolia | yes |  |
+| 蒙E | prefix | letters | Hulunbuir | Inner Mongolia | yes |  |
+| 蒙F | prefix | letters | Hinggan | Inner Mongolia | yes |  |
+| 蒙G | prefix | letters | Tongliao | Inner Mongolia | yes |  |
+| 蒙H | prefix | letters | Xilin Gol | Inner Mongolia | yes |  |
+| 蒙J | prefix | letters | Ulanqab | Inner Mongolia | yes |  |
+| 蒙K | prefix | letters | Ordos | Inner Mongolia | yes |  |
+| 蒙L | prefix | letters | Bayannur | Inner Mongolia | yes |  |
+| 蒙M | prefix | letters | Alxa | Inner Mongolia | yes |  |
 | 辽A | prefix | letters | Shenyang | Liaoning | yes |  |
 | 辽B | prefix | letters | Dalian | Liaoning | yes |  |
 | 辽C | prefix | letters | Anshan | Liaoning | yes |  |
@@ -356,8 +356,8 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 | 桂R | prefix | letters | Guigang | Guangxi | yes |  |
 | 琼A | prefix | letters | Haikou | Hainan | yes |  |
 | 琼B | prefix | letters | Sanya | Hainan | yes |  |
-| 琼C | prefix | letters | Nord-Hainan | Hainan | yes | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
-| 琼D | prefix | letters | Süd-Hainan | Hainan | yes | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
+| 琼C | prefix | letters | Northern Hainan | Hainan | yes | Qionghai, Wenchang, Wanning, Ding'an, Tunchang, Chengmai, Lingao. |
+| 琼D | prefix | letters | Southern Hainan | Hainan | yes | Wuzhishan, Dongfang, Baisha, Changjiang, Ledong, Lingshui, Baoting, Qiongzhong. |
 | 琼E | prefix | letters | Yangpu | Hainan | yes | Yangpu Economic Zone. |
 | 琼F | prefix | letters | Danzhou | Hainan | yes | Since 1 July 2016, after Danzhou was elevated to a prefecture-level city. |
 | 川A | prefix | letters | Chengdu | Sichuan | yes |  |
@@ -476,13 +476,13 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 | 新Q | prefix | letters | Kashgar | Xinjiang | yes | Excluding Kargilik; also Tumxuk and Caohu. |
 | 新R | prefix | letters | Hotan | Xinjiang | yes | Also Kargilik. The Kunyu city page, the Chinese Wikipedia article on civilian plates and dataonmap assign Kunyu to 新R; the English Wikipedia gives 新S, see Gaps. |
 | 琼C·XS | prefix | letters | Sansha | Hainan | yes | Separate number range for Sansha within the 琼C series. Sansha lies in the South China Sea; the territorial claim of the People's Republic of China is internationally disputed. |
-| 港 | suffix | letters | Hongkong | Guangdong | yes | Final character on the additional mainland plate 粤Z for vehicles from Hong Kong. Hong Kong is a special administrative region of the People's Republic of China. |
+| 港 | suffix | letters | Hong Kong | Guangdong | yes | Final character on the additional mainland plate 粤Z for vehicles from Hong Kong. Hong Kong is a special administrative region of the People's Republic of China. |
 | 澳 | suffix | letters | Macau | Guangdong | yes | Final character on the additional mainland plate 粤Z for vehicles from Macau. Macau is a special administrative region of the People's Republic of China. |
-| 北京 | prefix | letters | Peking | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
+| 北京 | prefix | letters | Beijing | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 天津 | prefix | letters | Tianjin | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 河北 | prefix | letters | Hebei | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 山西 | prefix | letters | Shanxi | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
-| 内蒙古 | prefix | letters | Innere Mongolei | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
+| 内蒙古 | prefix | letters | Inner Mongolia | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 辽宁 | prefix | letters | Liaoning | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 吉林 | prefix | letters | Jilin | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 黑龙江 | prefix | letters | Heilongjiang | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
@@ -510,15 +510,15 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 | 新疆 | prefix | letters | Xinjiang | China | no | Historical, from 1986 until the changeover that began in July 1994: full province name on the top line, followed by a two-digit office code. |
 | 广东02 | prefix | alphanumeric | Shenzhen | Guangdong | no | Historical: 1986 series for vehicles from Hong Kong, issued in Shenzhen; used until 2001, then replaced by 粤Z·…港. |
 | 广东03 | prefix | alphanumeric | Zhuhai | Guangdong | no | Historical: 1986 series for vehicles from Macau, issued in Zhuhai; used until 2001, then replaced by 粤Z·…澳. |
-| 01 | prefix | numbers | Peking | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
-| 31 | prefix | numbers | Peking | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
-| 61 | prefix | numbers | Peking | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |
+| 01 | prefix | numbers | Beijing | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
+| 31 | prefix | numbers | Beijing | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
+| 61 | prefix | numbers | Beijing | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |
 | 02 | prefix | numbers | Hebei | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
 | 32 | prefix | numbers | Hebei | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
 | 62 | prefix | numbers | Hebei | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |
-| 03 | prefix | numbers | Innere Mongolei | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
-| 33 | prefix | numbers | Innere Mongolei | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
-| 63 | prefix | numbers | Innere Mongolei | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |
+| 03 | prefix | numbers | Inner Mongolia | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
+| 33 | prefix | numbers | Inner Mongolia | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
+| 63 | prefix | numbers | Inner Mongolia | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |
 | 04 | prefix | numbers | Shanxi | China | no | Historical, from 1960 to 1986: two-digit province code at the start of the seven-digit number. |
 | 34 | prefix | numbers | Shanxi | China | no | Historical, from 8 April 1975: additional code, base code plus 30. |
 | 64 | prefix | numbers | Shanxi | China | no | Historical, from 1983: second additional code, base code plus 60. Not every province actually used up this series. |

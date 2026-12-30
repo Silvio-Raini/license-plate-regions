@@ -6,10 +6,10 @@
 
 **Cas particuliers :**
 - 富士山 s'applique à Shizuoka et à Yamanashi (un seul objet).
-- 草加 (Soka, Saitama) a été adopté le 18.12.2026, avec une attribution à partir de novembre 2027 environ. Pas encore dans le JSON.
+- 草加 (Soka, Saitama) a été adopté le 18 décembre 2026, avec une attribution à partir de novembre 2027 environ. Pas encore dans le JSON.
 - D'autres numéros Gotochi prévus pour mai 2029 environ sont à l'étude.
 
 **Lacunes :**
 - Les plaques de 1913–1919 (initiales latines, ambiguës) ne sont pas enregistrées.
-- Les plaques des petites motos et des cyclomoteurs jusqu'à 125 cm³ sont délivrées par les communes et portent le nom de la commune. Les quelque 1.700 communes ne sont pas enregistrées.
+- Les plaques des petites motos et des cyclomoteurs jusqu'à 125 cm³ sont délivrées par les communes et portent le nom de la commune. Les quelque 1 700 communes ne sont pas enregistrées.
 - L'armée, les diplomates et les forces armées des États-Unis sont exclus conformément aux consignes.

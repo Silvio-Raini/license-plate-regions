@@ -1,4 +1,4 @@
 [
-  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis."},
-  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé)."}
+  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Royaume-Uni", "is_active": false, "notes": "Historique, avant 1967 : plaques de la colonie de St. Christopher and Nevis."},
+  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Royaume-Uni", "is_active": false, "notes": "Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre initiale indique le type de véhicule (P privé)."}
 ]

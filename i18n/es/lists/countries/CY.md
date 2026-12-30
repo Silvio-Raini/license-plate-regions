@@ -31,9 +31,9 @@ Solo las letras de distrito anteriores a 1930 (N, LL, F, L, P, K), todas con `is
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| N | prefix | letters | Lefkosia | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
-| LL | prefix | letters | Lemesos | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
-| F | prefix | letters | Ammochostos | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
-| L | prefix | letters | Larnaka | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
-| P | prefix | letters | Pafos | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
-| K | prefix | letters | Keryneia | Zypern | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| N | prefix | letters | Lefkosia | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| LL | prefix | letters | Lemesos | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| F | prefix | letters | Ammochostos | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| L | prefix | letters | Larnaka | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| P | prefix | letters | Pafos | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |
+| K | prefix | letters | Keryneia | Chipre | no | Histórico, hasta 1930: letra de distrito delante del número (001–999). |

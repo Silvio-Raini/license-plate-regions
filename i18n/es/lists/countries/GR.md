@@ -253,7 +253,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, 
 | TY | prefix | letters | Chania | Kriti | sí | Datos de alrededor de 2014/15: asignada a motocicletas. |
 | XI | prefix | letters | Chios | Voreio Aigaio | sí |  |
 | XO | prefix | letters | Chios | Voreio Aigaio | sí | Datos de alrededor de 2014/15: asignada a motocicletas. También sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 7, números 1000–3999. |
-| AO | prefix | letters | Agio Oros | Griechenland | sí | República Monástica Autónoma de Athos, formato AO 000 00: los dos últimos dígitos indican el titular (01–20 uno de los 20 monasterios, 21 Santa Comunidad y autoridades). |
+| AO | prefix | letters | Agio Oros | Grecia | sí | República Monástica Autónoma de Athos, formato AO 000 00: los dos últimos dígitos indican el titular (01–20 uno de los 20 monasterios, 21 Santa Comunidad y autoridades). |
 | BA | prefix | letters | Athina | Attiki | no | Histórico: sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 1. |
 | BB | prefix | letters | Athina | Attiki | no | Histórico: sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 1. |
 | BE | prefix | letters | Athina | Attiki | no | Histórico: sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 1. |
@@ -452,11 +452,11 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, 
 | Α | embedded | letters | Athina | Attiki | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. También utilizada en 1954–1956 como letra inicial en el formato L-NNNN. |
 | Β | embedded | letters | Volos | Thessalia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Δ | embedded | letters | Drama | Anatoliki Makedonia kai Thraki | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
-| Ηπ | embedded | letters | Ipeiros | Griechenland | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
+| Ηπ | embedded | letters | Ipeiros | Grecia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Θ | embedded | letters | Thessaloniki | Kentriki Makedonia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. También utilizada en 1954–1956 como letra inicial en el formato L-NNNN. |
 | Θρ | embedded | letters | Thraki | Anatoliki Makedonia kai Thraki | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Κ | embedded | letters | Kozani | Dytiki Makedonia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
-| Κρ | embedded | letters | Kriti | Griechenland | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
+| Κρ | embedded | letters | Kriti | Grecia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Λ | embedded | letters | Lamia | Sterea Ellada | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Λρ | embedded | letters | Larisa | Thessalia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | Μ | embedded | letters | Mytilini | Voreio Aigaio | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |

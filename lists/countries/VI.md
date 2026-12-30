@@ -35,7 +35,7 @@ The first letter of the series denotes the island. Current format: C AB 123, T A
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | yes | Island code since 1939, current. Current format: C AB 123. |
-| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | yes | Island code since 1939. Also Saint John until 1974; only Saint Thomas since 1975. Current format: T AB 123. |
-| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | During the period 1939–1974, Saint John shared the code T with Saint Thomas. |
-| J | prefix | letters | Saint John | Amerikanische Jungferninseln | yes | Island code since 1975, current. Current format: J AB 123. |
+| C | prefix | letters | Saint Croix | U.S. Virgin Islands | yes | Island code since 1939, current. Current format: C AB 123. |
+| T | prefix | letters | Saint Thomas | U.S. Virgin Islands | yes | Island code since 1939. Also Saint John until 1974; only Saint Thomas since 1975. Current format: T AB 123. |
+| T | prefix | letters | Saint John | U.S. Virgin Islands | no | During the period 1939–1974, Saint John shared the code T with Saint Thomas. |
+| J | prefix | letters | Saint John | U.S. Virgin Islands | yes | Island code since 1975, current. Current format: J AB 123. |

@@ -29,7 +29,7 @@
 
 ## Sources
 
-# Sources CX (retrieved 30.12.2026)
+# Sources CX (retrieved 30 December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
 - https://matriculasdelmundo.com/navidad.html
@@ -43,6 +43,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Christmas Island | Weihnachtsinsel | yes | Since 2003, prefix of the general series CI•1234. CHRISTMAS ISLAND at the top, INDIAN OCEAN AUSTRALIA at the bottom. |
-| XI | prefix | letters | Christmas Island | Weihnachtsinsel | no | Historical. 1958 series in the format XI-999; some plates additionally bore CHRISTMAS ISLAND. dna.nl mentions XI without a date. |
-| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | yes | Territory name at the top of plates of the 1972 series (digits only) and of the series in use since 2003. position prefix, because the schema has no top band. |
+| CI | prefix | letters | Christmas Island | Christmas Island | yes | Since 2003, prefix of the general series CI•1234. CHRISTMAS ISLAND at the top, INDIAN OCEAN AUSTRALIA at the bottom. |
+| XI | prefix | letters | Christmas Island | Christmas Island | no | Historical. 1958 series in the format XI-999; some plates additionally bore CHRISTMAS ISLAND. dna.nl mentions XI without a date. |
+| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Christmas Island | yes | Territory name at the top of plates of the 1972 series (digits only) and of the series in use since 2003. position prefix, because the schema has no top band. |

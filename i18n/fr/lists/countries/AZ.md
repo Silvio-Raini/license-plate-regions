@@ -44,71 +44,71 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | prefix | numbers | Abşeron rayonu | Aserbaidschan | oui |  |
-| 02 | prefix | numbers | Ağdam rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 03 | prefix | numbers | Ağdaş rayonu | Aserbaidschan | oui |  |
-| 04 | prefix | numbers | Ağcabədi rayonu | Aserbaidschan | oui |  |
-| 05 | prefix | numbers | Ağstafa rayonu | Aserbaidschan | oui |  |
-| 06 | prefix | numbers | Ağsu rayonu | Aserbaidschan | oui |  |
-| 07 | prefix | numbers | Astara rayonu | Aserbaidschan | oui |  |
-| 08 | prefix | numbers | Balakən rayonu | Aserbaidschan | oui |  |
-| 09 | prefix | numbers | Bərdə rayonu | Aserbaidschan | oui |  |
-| 10 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui |  |
-| 11 | prefix | numbers | Beyləqan rayonu | Aserbaidschan | oui |  |
-| 12 | prefix | numbers | Biləsuvar rayonu | Aserbaidschan | oui |  |
-| 14 | prefix | numbers | Cəbrayıl rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 15 | prefix | numbers | Cəlilabad rayonu | Aserbaidschan | oui |  |
-| 16 | prefix | numbers | Daşkəsən rayonu | Aserbaidschan | oui |  |
-| 17 | prefix | numbers | Şabran rayonu | Aserbaidschan | oui | Le rayon s'appelait Dəvəçi jusqu'en 2010 |
-| 18 | prefix | numbers | Şirvan şəhəri | Aserbaidschan | oui |  |
-| 19 | prefix | numbers | Füzuli rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 20 | prefix | numbers | Gəncə şəhəri | Aserbaidschan | oui |  |
-| 21 | prefix | numbers | Gədəbəy rayonu | Aserbaidschan | oui |  |
-| 22 | prefix | numbers | Goranboy rayonu | Aserbaidschan | oui |  |
-| 23 | prefix | numbers | Göyçay rayonu | Aserbaidschan | oui |  |
-| 24 | prefix | numbers | Hacıqabul rayonu | Aserbaidschan | oui |  |
-| 25 | prefix | numbers | Göygöl rayonu | Aserbaidschan | oui | Le rayon s'appelait autrefois Xanlar |
-| 26 | prefix | numbers | Xankəndi şəhəri | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 27 | prefix | numbers | Xaçmaz rayonu | Aserbaidschan | oui |  |
-| 28 | prefix | numbers | Xocavənd rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 29 | prefix | numbers | Xızı rayonu | Aserbaidschan | oui |  |
-| 30 | prefix | numbers | İmişli rayonu | Aserbaidschan | oui |  |
-| 31 | prefix | numbers | İsmayıllı rayonu | Aserbaidschan | oui |  |
-| 32 | prefix | numbers | Kəlbəcər rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 33 | prefix | numbers | Kürdəmir rayonu | Aserbaidschan | oui |  |
-| 34 | prefix | numbers | Qax rayonu | Aserbaidschan | oui |  |
-| 35 | prefix | numbers | Qazax rayonu | Aserbaidschan | oui |  |
-| 36 | prefix | numbers | Qəbələ rayonu | Aserbaidschan | oui |  |
-| 37 | prefix | numbers | Qobustan rayonu | Aserbaidschan | oui |  |
-| 38 | prefix | numbers | Qusar rayonu | Aserbaidschan | oui |  |
-| 39 | prefix | numbers | Qubadlı rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 40 | prefix | numbers | Quba rayonu | Aserbaidschan | oui |  |
-| 41 | prefix | numbers | Laçın rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 42 | prefix | numbers | Lənkəran şəhəri və rayonu | Aserbaidschan | oui |  |
-| 43 | prefix | numbers | Lerik rayonu | Aserbaidschan | oui |  |
-| 44 | prefix | numbers | Masallı rayonu | Aserbaidschan | oui |  |
-| 45 | prefix | numbers | Mingəçevir şəhəri | Aserbaidschan | oui |  |
-| 46 | prefix | numbers | Naftalan şəhəri | Aserbaidschan | oui |  |
-| 47 | prefix | numbers | Neftçala rayonu | Aserbaidschan | oui |  |
-| 48 | prefix | numbers | Oğuz rayonu | Aserbaidschan | oui |  |
-| 49 | prefix | numbers | Saatlı rayonu | Aserbaidschan | oui |  |
-| 50 | prefix | numbers | Sumqayıt şəhəri | Aserbaidschan | oui |  |
-| 51 | prefix | numbers | Samux rayonu | Aserbaidschan | oui |  |
-| 52 | prefix | numbers | Salyan rayonu | Aserbaidschan | oui |  |
-| 53 | prefix | numbers | Siyəzən rayonu | Aserbaidschan | oui |  |
-| 54 | prefix | numbers | Sabirabad rayonu | Aserbaidschan | oui |  |
-| 55 | prefix | numbers | Şəki şəhəri və rayonu | Aserbaidschan | oui |  |
-| 56 | prefix | numbers | Şamaxı rayonu | Aserbaidschan | oui |  |
-| 57 | prefix | numbers | Şəmkir rayonu | Aserbaidschan | oui |  |
-| 58 | prefix | numbers | Şuşa rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 59 | prefix | numbers | Tərtər rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 60 | prefix | numbers | Tovuz rayonu | Aserbaidschan | oui |  |
-| 61 | prefix | numbers | Ucar rayonu | Aserbaidschan | oui |  |
-| 62 | prefix | numbers | Zaqatala rayonu | Aserbaidschan | oui |  |
-| 63 | prefix | numbers | Zərdab rayonu | Aserbaidschan | oui |  |
-| 64 | prefix | numbers | Zəngilan rayonu | Aserbaidschan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
-| 65 | prefix | numbers | Yardımlı rayonu | Aserbaidschan | oui |  |
-| 66 | prefix | numbers | Yevlax şəhəri və rayonu | Aserbaidschan | oui |  |
+| 01 | prefix | numbers | Abşeron rayonu | Azerbaïdjan | oui |  |
+| 02 | prefix | numbers | Ağdam rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 03 | prefix | numbers | Ağdaş rayonu | Azerbaïdjan | oui |  |
+| 04 | prefix | numbers | Ağcabədi rayonu | Azerbaïdjan | oui |  |
+| 05 | prefix | numbers | Ağstafa rayonu | Azerbaïdjan | oui |  |
+| 06 | prefix | numbers | Ağsu rayonu | Azerbaïdjan | oui |  |
+| 07 | prefix | numbers | Astara rayonu | Azerbaïdjan | oui |  |
+| 08 | prefix | numbers | Balakən rayonu | Azerbaïdjan | oui |  |
+| 09 | prefix | numbers | Bərdə rayonu | Azerbaïdjan | oui |  |
+| 10 | prefix | numbers | Bakı şəhəri | Azerbaïdjan | oui |  |
+| 11 | prefix | numbers | Beyləqan rayonu | Azerbaïdjan | oui |  |
+| 12 | prefix | numbers | Biləsuvar rayonu | Azerbaïdjan | oui |  |
+| 14 | prefix | numbers | Cəbrayıl rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 15 | prefix | numbers | Cəlilabad rayonu | Azerbaïdjan | oui |  |
+| 16 | prefix | numbers | Daşkəsən rayonu | Azerbaïdjan | oui |  |
+| 17 | prefix | numbers | Şabran rayonu | Azerbaïdjan | oui | Le rayon s'appelait Dəvəçi jusqu'en 2010 |
+| 18 | prefix | numbers | Şirvan şəhəri | Azerbaïdjan | oui |  |
+| 19 | prefix | numbers | Füzuli rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 20 | prefix | numbers | Gəncə şəhəri | Azerbaïdjan | oui |  |
+| 21 | prefix | numbers | Gədəbəy rayonu | Azerbaïdjan | oui |  |
+| 22 | prefix | numbers | Goranboy rayonu | Azerbaïdjan | oui |  |
+| 23 | prefix | numbers | Göyçay rayonu | Azerbaïdjan | oui |  |
+| 24 | prefix | numbers | Hacıqabul rayonu | Azerbaïdjan | oui |  |
+| 25 | prefix | numbers | Göygöl rayonu | Azerbaïdjan | oui | Le rayon s'appelait autrefois Xanlar |
+| 26 | prefix | numbers | Xankəndi şəhəri | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 27 | prefix | numbers | Xaçmaz rayonu | Azerbaïdjan | oui |  |
+| 28 | prefix | numbers | Xocavənd rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 29 | prefix | numbers | Xızı rayonu | Azerbaïdjan | oui |  |
+| 30 | prefix | numbers | İmişli rayonu | Azerbaïdjan | oui |  |
+| 31 | prefix | numbers | İsmayıllı rayonu | Azerbaïdjan | oui |  |
+| 32 | prefix | numbers | Kəlbəcər rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 33 | prefix | numbers | Kürdəmir rayonu | Azerbaïdjan | oui |  |
+| 34 | prefix | numbers | Qax rayonu | Azerbaïdjan | oui |  |
+| 35 | prefix | numbers | Qazax rayonu | Azerbaïdjan | oui |  |
+| 36 | prefix | numbers | Qəbələ rayonu | Azerbaïdjan | oui |  |
+| 37 | prefix | numbers | Qobustan rayonu | Azerbaïdjan | oui |  |
+| 38 | prefix | numbers | Qusar rayonu | Azerbaïdjan | oui |  |
+| 39 | prefix | numbers | Qubadlı rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 40 | prefix | numbers | Quba rayonu | Azerbaïdjan | oui |  |
+| 41 | prefix | numbers | Laçın rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 42 | prefix | numbers | Lənkəran şəhəri və rayonu | Azerbaïdjan | oui |  |
+| 43 | prefix | numbers | Lerik rayonu | Azerbaïdjan | oui |  |
+| 44 | prefix | numbers | Masallı rayonu | Azerbaïdjan | oui |  |
+| 45 | prefix | numbers | Mingəçevir şəhəri | Azerbaïdjan | oui |  |
+| 46 | prefix | numbers | Naftalan şəhəri | Azerbaïdjan | oui |  |
+| 47 | prefix | numbers | Neftçala rayonu | Azerbaïdjan | oui |  |
+| 48 | prefix | numbers | Oğuz rayonu | Azerbaïdjan | oui |  |
+| 49 | prefix | numbers | Saatlı rayonu | Azerbaïdjan | oui |  |
+| 50 | prefix | numbers | Sumqayıt şəhəri | Azerbaïdjan | oui |  |
+| 51 | prefix | numbers | Samux rayonu | Azerbaïdjan | oui |  |
+| 52 | prefix | numbers | Salyan rayonu | Azerbaïdjan | oui |  |
+| 53 | prefix | numbers | Siyəzən rayonu | Azerbaïdjan | oui |  |
+| 54 | prefix | numbers | Sabirabad rayonu | Azerbaïdjan | oui |  |
+| 55 | prefix | numbers | Şəki şəhəri və rayonu | Azerbaïdjan | oui |  |
+| 56 | prefix | numbers | Şamaxı rayonu | Azerbaïdjan | oui |  |
+| 57 | prefix | numbers | Şəmkir rayonu | Azerbaïdjan | oui |  |
+| 58 | prefix | numbers | Şuşa rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 59 | prefix | numbers | Tərtər rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 60 | prefix | numbers | Tovuz rayonu | Azerbaïdjan | oui |  |
+| 61 | prefix | numbers | Ucar rayonu | Azerbaïdjan | oui |  |
+| 62 | prefix | numbers | Zaqatala rayonu | Azerbaïdjan | oui |  |
+| 63 | prefix | numbers | Zərdab rayonu | Azerbaïdjan | oui |  |
+| 64 | prefix | numbers | Zəngilan rayonu | Azerbaïdjan | oui | Territoire situé dans le Haut-Karabakh ou à ses abords, faisant partie de l'Azerbaïdjan au regard du droit international ; entièrement ou partiellement sous contrôle arménien jusqu'en 2020/2023 |
+| 65 | prefix | numbers | Yardımlı rayonu | Azerbaïdjan | oui |  |
+| 66 | prefix | numbers | Yevlax şəhəri və rayonu | Azerbaïdjan | oui |  |
 | 67 | prefix | numbers | Babək rayonu | Naxçıvan Muxtar Respublikası | oui |  |
 | 68 | prefix | numbers | Şərur rayonu | Naxçıvan Muxtar Respublikası | oui |  |
 | 69 | prefix | numbers | Ordubad rayonu | Naxçıvan Muxtar Respublikası | oui |  |
@@ -117,8 +117,8 @@
 | 72 | prefix | numbers | Culfa rayonu | Naxçıvan Muxtar Respublikası | oui |  |
 | 73 | prefix | numbers | Sədərək rayonu | Naxçıvan Muxtar Respublikası | oui | Absent de la liste de la police de la circulation ; tiré de sources secondaires |
 | 74 | prefix | numbers | Kəngərli rayonu | Naxçıvan Muxtar Respublikası | oui | Absent de la liste de la police de la circulation ; tiré de sources secondaires |
-| 75 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | oui | Code supplémentaire de la République autonome ; certaines sources n'indiquent que la ville de Naxçıvan |
-| 77 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Attribué depuis juillet 2021 |
-| 85 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | oui |  |
-| 88 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Attribué depuis mars 2026 |
-| 90 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui |  |
+| 75 | prefix | numbers | Naxçıvan Muxtar Respublikası | Azerbaïdjan | oui | Code supplémentaire de la République autonome ; certaines sources n'indiquent que la ville de Naxçıvan |
+| 77 | prefix | numbers | Bakı şəhəri | Azerbaïdjan | oui | Attribué depuis juillet 2021 |
+| 85 | prefix | numbers | Naxçıvan Muxtar Respublikası | Azerbaïdjan | oui |  |
+| 88 | prefix | numbers | Bakı şəhəri | Azerbaïdjan | oui | Attribué depuis mars 2026 |
+| 90 | prefix | numbers | Bakı şəhəri | Azerbaïdjan | oui |  |

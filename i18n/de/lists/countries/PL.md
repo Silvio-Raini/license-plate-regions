@@ -1,7 +1,7 @@
 # Polen (PL)
 
 - Kontinent: Europa
-- Einträge: 1094 (703 aktiv, 391 nicht aktiv)
+- Einträge: 1.094 (703 aktiv, 391 nicht aktiv)
 - Daten: [`PL.json`](../../data/countries/PL.json)
 - Hinweise: [`PL.md`](../../notes/PL.md)
 - Quellen: [`PL.md`](../../sources/PL.md)

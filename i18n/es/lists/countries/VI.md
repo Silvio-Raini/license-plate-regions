@@ -35,7 +35,7 @@ La primera letra de la serie designa la isla. Formato actual: C AB 123, T AB 123
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | sí | Código de isla desde 1939, actual. Formato actual: C AB 123. |
-| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | sí | Código de isla desde 1939. Hasta 1974, también Saint John; desde 1975, solo Saint Thomas. Formato actual: T AB 123. |
-| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | En el período 1939–1974, Saint John compartió el código T con Saint Thomas. |
-| J | prefix | letters | Saint John | Amerikanische Jungferninseln | sí | Código de isla desde 1975, actual. Formato actual: J AB 123. |
+| C | prefix | letters | Saint Croix | Islas Vírgenes de los Estados Unidos | sí | Código de isla desde 1939, actual. Formato actual: C AB 123. |
+| T | prefix | letters | Saint Thomas | Islas Vírgenes de los Estados Unidos | sí | Código de isla desde 1939. Hasta 1974, también Saint John; desde 1975, solo Saint Thomas. Formato actual: T AB 123. |
+| T | prefix | letters | Saint John | Islas Vírgenes de los Estados Unidos | no | En el período 1939–1974, Saint John compartió el código T con Saint Thomas. |
+| J | prefix | letters | Saint John | Islas Vírgenes de los Estados Unidos | sí | Código de isla desde 1975, actual. Formato actual: J AB 123. |

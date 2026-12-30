@@ -27,4 +27,4 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| VI | prefix | letters | British Virgin Islands | Vereinigtes Königreich | non | Historique, utilisé comme préfixe uniquement en 1995–1996. Identifie le territoire, et non une sous-région. |
+| VI | prefix | letters | British Virgin Islands | Royaume-Uni | non | Historique, utilisé comme préfixe uniquement en 1995–1996. Identifie le territoire, et non une sous-région. |

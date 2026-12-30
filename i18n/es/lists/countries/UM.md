@@ -52,7 +52,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Histórico. En las placas de los años 1960, a la izquierda, en vertical, junto con ISLAND a la derecha. Hacia 1970 y en 1973, arriba, encima del número. Wikipedia: la expedición terminó en los años 1970. Las Islas Marshall reclaman Wake Island; ISO sigue siendo UM. |
-| WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Nombre completo debajo del número, documentado en la placa de 1960 con P-302. Histórico. |
-| MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Debajo del número en placas de bicicleta de los años 1970. Wikipedia: expedición para turismos, bicicletas y ciclomotores en los años 1970; terminó en los años 1980. |
-| MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Encima del número, documentado en una placa de los años 1970 con el número 10. En la parte superior de la placa, registrado aquí como prefijo. |
+| WAKE | prefix | letters | Wake Island | Estados Unidos | no | Histórico. En las placas de los años 1960, a la izquierda, en vertical, junto con ISLAND a la derecha. Hacia 1970 y en 1973, arriba, encima del número. Wikipedia: la expedición terminó en los años 1970. Las Islas Marshall reclaman Wake Island; ISO sigue siendo UM. |
+| WAKE ISLAND | suffix | letters | Wake Island | Estados Unidos | no | Nombre completo debajo del número, documentado en la placa de 1960 con P-302. Histórico. |
+| MIDWAY | suffix | letters | Midway Atoll | Estados Unidos | no | Debajo del número en placas de bicicleta de los años 1970. Wikipedia: expedición para turismos, bicicletas y ciclomotores en los años 1970; terminó en los años 1980. |
+| MIDWAY ISLAND | prefix | letters | Midway Atoll | Estados Unidos | no | Encima del número, documentado en una placa de los años 1970 con el número 10. En la parte superior de la placa, registrado aquí como prefijo. |

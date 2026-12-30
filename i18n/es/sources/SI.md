@@ -1,4 +1,4 @@
-# Fuentes SI (Eslovenia), consultadas el 30.12.2026
+# Fuentes SI (Eslovenia), consultadas el 30 de diciembre de 2026
 
 ## Fuentes oficiales
 - https://pisrs.si/pregledPredpisa?id=PRAV10486

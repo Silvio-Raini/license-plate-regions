@@ -37,50 +37,50 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | suffix | numbers | Bresckaja voblasć | Belarus | sí |  |
-| 2 | suffix | numbers | Viciebskaja voblasć | Belarus | sí |  |
-| 3 | suffix | numbers | Homieĺskaja voblasć | Belarus | sí |  |
-| 4 | suffix | numbers | Hrodzienskaja voblasć | Belarus | sí |  |
-| 5 | suffix | numbers | Minskaja voblasć | Belarus | sí |  |
-| 6 | suffix | numbers | Mahilioŭskaja voblasć | Belarus | sí |  |
-| 7 | suffix | numbers | horad Minsk | Belarus | sí | Sustituido gradualmente por el 8 para turismos desde 2025; sigue en uso para otros tipos de vehículo |
-| 8 | suffix | numbers | horad Minsk | Belarus | sí | De uso ordinario para turismos en Minsk desde 2025 (antes en placas de tránsito desde alrededor de 2010) |
-| A | embedded | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| B | embedded | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| E | embedded | letters | Homieĺskaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| H | embedded | letters | Homieĺskaja voblasć | Belarus | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos; excepción: HK correspondía a la ciudad de Minsk |
-| C | embedded | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| O | embedded | letters | Minskaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| P | embedded | letters | Minskaja voblasć | Belarus | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| T | embedded | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| M | embedded | letters | horad Minsk | Belarus | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| K | embedded | letters | horad Minsk | Belarus | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos |
-| IA | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IB | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IC | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IE | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IH | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| II | suffix | letters | Bresckaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IK | suffix | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IM | suffix | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IO | suffix | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IT | suffix | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IX | suffix | letters | Viciebskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XA | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XB | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XC | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XE | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XH | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XI | suffix | letters | Hrodzienskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XM | suffix | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XO | suffix | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XP | suffix | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XT | suffix | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XX | suffix | letters | Mahilioŭskaja voblasć | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| HK | suffix | letters | horad Minsk | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| IP | suffix | letters | horad Minsk | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| PI | suffix | letters | horad Minsk | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| PH | suffix | letters | horad Minsk | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| XK | suffix | letters | horad Minsk | Belarus | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
-| AAX | suffix | letters | horad Minsk | Belarus | no | Histórico 2000-2004; serie de letras que sigue a los cuatro dígitos |
-| EAK | suffix | letters | horad Minsk | Belarus | no | Histórico 2000-2004; serie de letras que sigue a los cuatro dígitos |
+| 1 | suffix | numbers | Bresckaja voblasć | Bielorrusia | sí |  |
+| 2 | suffix | numbers | Viciebskaja voblasć | Bielorrusia | sí |  |
+| 3 | suffix | numbers | Homieĺskaja voblasć | Bielorrusia | sí |  |
+| 4 | suffix | numbers | Hrodzienskaja voblasć | Bielorrusia | sí |  |
+| 5 | suffix | numbers | Minskaja voblasć | Bielorrusia | sí |  |
+| 6 | suffix | numbers | Mahilioŭskaja voblasć | Bielorrusia | sí |  |
+| 7 | suffix | numbers | horad Minsk | Bielorrusia | sí | Sustituido gradualmente por el 8 para turismos desde 2025; sigue en uso para otros tipos de vehículo |
+| 8 | suffix | numbers | horad Minsk | Bielorrusia | sí | De uso ordinario para turismos en Minsk desde 2025 (antes en placas de tránsito desde alrededor de 2010) |
+| A | embedded | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| B | embedded | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| E | embedded | letters | Homieĺskaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| H | embedded | letters | Homieĺskaja voblasć | Bielorrusia | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos; excepción: HK correspondía a la ciudad de Minsk |
+| C | embedded | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| O | embedded | letters | Minskaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| P | embedded | letters | Minskaja voblasć | Bielorrusia | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| T | embedded | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| M | embedded | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2004; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| K | embedded | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; primera letra de la serie de letras que sigue a los cuatro dígitos |
+| IA | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IB | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IC | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IE | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IH | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| II | suffix | letters | Bresckaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IK | suffix | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IM | suffix | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IO | suffix | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IT | suffix | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IX | suffix | letters | Viciebskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XA | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XB | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XC | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XE | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XH | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XI | suffix | letters | Hrodzienskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XM | suffix | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XO | suffix | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XP | suffix | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XT | suffix | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XX | suffix | letters | Mahilioŭskaja voblasć | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| HK | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| IP | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| PI | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| PH | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| XK | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 1992-2000; serie de letras que sigue a los cuatro dígitos |
+| AAX | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 2000-2004; serie de letras que sigue a los cuatro dígitos |
+| EAK | suffix | letters | horad Minsk | Bielorrusia | no | Histórico 2000-2004; serie de letras que sigue a los cuatro dígitos |

@@ -30,5 +30,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| WF | suffix | letters | Wallis-et-Futuna | Frankreich | oui | Série normale actuelle : chiffres suivis de WF. Depuis le 2 janvier 1977. Identifie l'ensemble du territoire, et non Wallis ou Futuna séparément. |
-| WF | prefix | letters | Wallis-et-Futuna | Frankreich | non | Historique : préfixe WF de septembre 1967 jusqu'au passage au suffixe en 1977. Francoplaque : WF 0101 à WF 0399, puis WF 1000 à WF 1157. |
+| WF | suffix | letters | Wallis-et-Futuna | France | oui | Série normale actuelle : chiffres suivis de WF. Depuis le 2 janvier 1977. Identifie l'ensemble du territoire, et non Wallis ou Futuna séparément. |
+| WF | prefix | letters | Wallis-et-Futuna | France | non | Historique : préfixe WF de septembre 1967 jusqu'au passage au suffixe en 1977. Francoplaque : WF 0101 à WF 0399, puis WF 1000 à WF 1157. |

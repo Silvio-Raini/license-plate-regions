@@ -30,7 +30,7 @@
 
 ## Fuentes
 
-# Fuentes ZA (consultadas el 30.12.2026)
+# Fuentes ZA (consultadas el 30 de diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
@@ -56,17 +56,17 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| EC | suffix | letters | Eastern Cape | Südafrika | sí | Código provincial al final. Formato estándar: tres letras, tres dígitos y después EC. |
-| FS | suffix | letters | Free State | Südafrika | sí | Código provincial al final. Antiguamente Orange Free State. |
-| GP | suffix | letters | Gauteng | Südafrika | sí | Código provincial al final. Desde alrededor de 2012, formato de dos letras, dos dígitos, dos letras y GP, porque la serie de tres caracteres se estaba agotando. |
-| L | suffix | letters | Limpopo | Südafrika | sí | Código provincial al final desde el 1 de agosto de 2003 para nuevas matriculaciones. Sucedió a N después de que Northern Province pasara a llamarse Limpopo en 2002/2003. |
-| MP | suffix | letters | Mpumalanga | Südafrika | sí | Código provincial al final. |
-| NC | suffix | letters | Northern Cape | Südafrika | sí | Código provincial al final. No debe confundirse con el prefijo histórico NC de Camperdown. |
-| NW | suffix | letters | North West | Südafrika | sí | Código provincial al final. No debe confundirse con el prefijo histórico NW de Weenen. |
-| ZN | suffix | letters | KwaZulu-Natal | Südafrika | sí | Código provincial de todas las placas nuevas desde el 1 de diciembre de 2023, con un formato como BB 00 CC ZN. Anteriormente, sobre todo en placas personalizadas. Los antiguos códigos locales dejaron de ser válidos el 1 de diciembre de 2025. |
-| WP | suffix | letters | Western Cape | Südafrika | sí | Código al final de las placas personalizadas. Las placas estándar siguen llevando prefijos locales, sin WP. |
-| N | suffix | letters | Northern Province | Südafrika | no | Histórico. Northern Province, posteriormente Limpopo. Sustituido por L para nuevas matriculaciones a partir del 1 de agosto de 2003. Los plazos de transición se aplazaron varias veces; a partir del 24 de noviembre de 2017, NaTIS dejó de expedir discos de licencia para los números con N. En noviembre de 2026, Plate Atlas todavía recoge N entre los códigos actuales. No debe confundirse con la primera letra de los antiguos códigos locales de Natal. |
-| T | suffix | letters | Transvaal | Südafrika | no | Histórico, alrededor de 1975–1994. Sistema común a toda la provincia, sin código local; formato: tres letras, tres dígitos y T. Se suprimieron los prefijos locales de la provincia. |
+| EC | suffix | letters | Eastern Cape | Sudáfrica | sí | Código provincial al final. Formato estándar: tres letras, tres dígitos y después EC. |
+| FS | suffix | letters | Free State | Sudáfrica | sí | Código provincial al final. Antiguamente Orange Free State. |
+| GP | suffix | letters | Gauteng | Sudáfrica | sí | Código provincial al final. Desde alrededor de 2012, formato de dos letras, dos dígitos, dos letras y GP, porque la serie de tres caracteres se estaba agotando. |
+| L | suffix | letters | Limpopo | Sudáfrica | sí | Código provincial al final desde el 1 de agosto de 2003 para nuevas matriculaciones. Sucedió a N después de que Northern Province pasara a llamarse Limpopo en 2002/2003. |
+| MP | suffix | letters | Mpumalanga | Sudáfrica | sí | Código provincial al final. |
+| NC | suffix | letters | Northern Cape | Sudáfrica | sí | Código provincial al final. No debe confundirse con el prefijo histórico NC de Camperdown. |
+| NW | suffix | letters | North West | Sudáfrica | sí | Código provincial al final. No debe confundirse con el prefijo histórico NW de Weenen. |
+| ZN | suffix | letters | KwaZulu-Natal | Sudáfrica | sí | Código provincial de todas las placas nuevas desde el 1 de diciembre de 2023, con un formato como BB 00 CC ZN. Anteriormente, sobre todo en placas personalizadas. Los antiguos códigos locales dejaron de ser válidos el 1 de diciembre de 2025. |
+| WP | suffix | letters | Western Cape | Sudáfrica | sí | Código al final de las placas personalizadas. Las placas estándar siguen llevando prefijos locales, sin WP. |
+| N | suffix | letters | Northern Province | Sudáfrica | no | Histórico. Northern Province, posteriormente Limpopo. Sustituido por L para nuevas matriculaciones a partir del 1 de agosto de 2003. Los plazos de transición se aplazaron varias veces; a partir del 24 de noviembre de 2017, NaTIS dejó de expedir discos de licencia para los números con N. En noviembre de 2026, Plate Atlas todavía recoge N entre los códigos actuales. No debe confundirse con la primera letra de los antiguos códigos locales de Natal. |
+| T | suffix | letters | Transvaal | Sudáfrica | no | Histórico, alrededor de 1975–1994. Sistema común a toda la provincia, sin código local; formato: tres letras, tres dígitos y T. Se suprimieron los prefijos locales de la provincia. |
 | CAA | prefix | letters | Cape Town | Western Cape | sí | Prefijo local actual en Western Cape. Desde el 13 de abril de 2019, tras agotarse la serie CA. Se sigue asignando; en 2025, la autoridad menciona la reutilización de números que han quedado libres. |
 | CAG | prefix | letters | George | Western Cape | sí | Prefijo local actual en Western Cape. Se usa para George desde finales de 2019, tras agotarse CAW. Anteriormente, código de Barkly West, Northern Cape. |
 | CAM | prefix | letters | Caledon | Western Cape | sí | Prefijo local actual en Western Cape. También Villiersdorp, Riviersonderend y Kleinmond. |

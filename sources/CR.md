@@ -1,4 +1,4 @@
-# Sources CR (retrieved 30.12.2026)
+# Sources CR (retrieved 30 December 2026)
 
 - https://www.ctp.go.cr/Archivos/Publicaciones/225/CTP-DE-PI-COM-026-2025-Indentificar%20placas%20reguladas.pdf
 - https://www.ctp.go.cr/publicaciones?publicacion=225

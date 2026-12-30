@@ -50,107 +50,107 @@ Purely numeric since 1975: serial number, three-digit group (vehicle class and y
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | suffix | numbers | Adrar | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 02 | suffix | numbers | Chlef | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 03 | suffix | numbers | Laghouat | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 04 | suffix | numbers | Oum El Bouaghi | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 05 | suffix | numbers | Batna | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 06 | suffix | numbers | Béjaïa | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 07 | suffix | numbers | Biskra | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 08 | suffix | numbers | Béchar | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 09 | suffix | numbers | Blida | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 10 | suffix | numbers | Bouira | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 11 | suffix | numbers | Tamanrasset | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 12 | suffix | numbers | Tébessa | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 13 | suffix | numbers | Tlemcen | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 14 | suffix | numbers | Tiaret | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 15 | suffix | numbers | Tizi Ouzou | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 16 | suffix | numbers | Alger | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. In Alger the serial number has six digits; elsewhere it has five. |
-| 17 | suffix | numbers | Djelfa | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 18 | suffix | numbers | Jijel | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 19 | suffix | numbers | Sétif | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 20 | suffix | numbers | Saïda | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 21 | suffix | numbers | Skikda | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 22 | suffix | numbers | Sidi Bel Abbès | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 23 | suffix | numbers | Annaba | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 24 | suffix | numbers | Guelma | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 25 | suffix | numbers | Constantine | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 26 | suffix | numbers | Médéa | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 27 | suffix | numbers | Mostaganem | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 28 | suffix | numbers | M'Sila | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 29 | suffix | numbers | Mascara | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 30 | suffix | numbers | Ouargla | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 31 | suffix | numbers | Oran | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 32 | suffix | numbers | El Bayadh | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 33 | suffix | numbers | Illizi | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 34 | suffix | numbers | Bordj Bou Arreridj | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 35 | suffix | numbers | Boumerdès | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 36 | suffix | numbers | El Tarf | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 37 | suffix | numbers | Tindouf | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 38 | suffix | numbers | Tissemsilt | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 39 | suffix | numbers | El Oued | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 40 | suffix | numbers | Khenchela | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 41 | suffix | numbers | Souk Ahras | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 42 | suffix | numbers | Tipaza | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 43 | suffix | numbers | Mila | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 44 | suffix | numbers | Aïn Defla | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 45 | suffix | numbers | Naâma | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 46 | suffix | numbers | Aïn Témouchent | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 47 | suffix | numbers | Ghardaïa | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 48 | suffix | numbers | Relizane | Algerien | yes | Wilaya number at the end of the plate, system in use since 1975. |
-| 49 | suffix | numbers | Timimoun | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 50 | suffix | numbers | Bordj Badji Mokhtar | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 51 | suffix | numbers | Ouled Djellal | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 52 | suffix | numbers | Béni Abbès | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 53 | suffix | numbers | In Salah | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 54 | suffix | numbers | In Guezzam | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 55 | suffix | numbers | Touggourt | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 56 | suffix | numbers | Djanet | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 57 | suffix | numbers | El M'Ghair | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 58 | suffix | numbers | El Meniaa | Algerien | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
-| 59 | suffix | numbers | Aflou | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 60 | suffix | numbers | Barika | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 61 | suffix | numbers | El Kantara | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 62 | suffix | numbers | Bir El Ater | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 63 | suffix | numbers | El Aricha | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 64 | suffix | numbers | Ksar Chellala | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 65 | suffix | numbers | Aïn Ouessara | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 66 | suffix | numbers | Messaad | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 67 | suffix | numbers | Ksar El Boukhari | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 68 | suffix | numbers | Bou Saâda | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 69 | suffix | numbers | El Abiodh Sidi Cheikh | Algerien | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
-| 91 | suffix | numbers | Alger | Algerien | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
-| 92 | suffix | numbers | Oran | Algerien | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
-| 93 | suffix | numbers | Constantine | Algerien | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
-| 94 | suffix | numbers | Territoires du Sud | Algerien | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
-| 9A | suffix | alphanumeric | Alger | Algerien | no | Historical, 1957 to 1963, successor to 91. |
-| 9B | suffix | alphanumeric | Batna | Algerien | no | Historical, 1957 to 1963. |
-| 9C | suffix | alphanumeric | Bône | Algerien | no | Historical, 1957 to 1963. Now Annaba. |
-| 9D | suffix | alphanumeric | Constantine | Algerien | no | Historical, 1957 to 1963, successor to 93. |
-| 9E | suffix | alphanumeric | Médéa | Algerien | no | Historical, 1957 to 1963. |
-| 9F | suffix | alphanumeric | Mostaganem | Algerien | no | Historical, 1957 to 1963. |
-| 9G | suffix | alphanumeric | Oran | Algerien | no | Historical, 1957 to 1963, successor to 92. |
-| 9H | suffix | alphanumeric | Orléansville | Algerien | no | Historical, 1957 to 1963. Later El Asnam, now Chlef. |
-| 9J | suffix | alphanumeric | Sétif | Algerien | no | Historical, 1957 to 1963. |
-| 9K | suffix | alphanumeric | Tiaret | Algerien | no | Historical, 1957 to 1963. |
-| 9L | suffix | alphanumeric | Tizi-Ouzou | Algerien | no | Historical, 1957 to 1963. |
-| 9M | suffix | alphanumeric | Tlemcen | Algerien | no | Historical, 1957 to 1963. |
-| 9R | suffix | alphanumeric | Saïda | Algerien | no | Historical, from 1958/1960 to 1963. The sources date its introduction to either 1958 or 1960. |
-| 9T | suffix | alphanumeric | Territoires du Sud | Algerien | no | Historical, 1957 to 1958, successor to 94. Replaced by 8A and 8B in 1958. |
-| 8A | suffix | alphanumeric | Oasis | Algerien | no | Historical, from 1958 to 1963. Southern département, area around Laghouat. |
-| 8B | suffix | alphanumeric | Saoura | Algerien | no | Historical, from 1958 to 1963. Southern département, area around Béchar. |
-| A | prefix | letters | Alger | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| B | prefix | letters | Batna | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| C | prefix | letters | Bône | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Bône is now called Annaba. |
-| D | prefix | letters | Constantine | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| E | prefix | letters | Médéa | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| F | prefix | letters | Mostaganem | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| G | prefix | letters | Oasis | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Area around Laghouat. |
-| H | prefix | letters | Oran | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| J | prefix | letters | Orléansville | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Orléansville was later called El Asnam and is now Chlef. |
-| K | prefix | letters | Saïda | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| L | prefix | letters | Saoura | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Area around Béchar. |
-| M | prefix | letters | Sétif | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| R | prefix | letters | Tiaret | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| S | prefix | letters | Tizi-Ouzou | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
-| T | prefix | letters | Tlemcen | Algerien | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| 01 | suffix | numbers | Adrar | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 02 | suffix | numbers | Chlef | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 03 | suffix | numbers | Laghouat | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 04 | suffix | numbers | Oum El Bouaghi | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 05 | suffix | numbers | Batna | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 06 | suffix | numbers | Béjaïa | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 07 | suffix | numbers | Biskra | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 08 | suffix | numbers | Béchar | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 09 | suffix | numbers | Blida | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 10 | suffix | numbers | Bouira | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 11 | suffix | numbers | Tamanrasset | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 12 | suffix | numbers | Tébessa | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 13 | suffix | numbers | Tlemcen | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 14 | suffix | numbers | Tiaret | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 15 | suffix | numbers | Tizi Ouzou | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 16 | suffix | numbers | Alger | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. In Alger the serial number has six digits; elsewhere it has five. |
+| 17 | suffix | numbers | Djelfa | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 18 | suffix | numbers | Jijel | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 19 | suffix | numbers | Sétif | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 20 | suffix | numbers | Saïda | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 21 | suffix | numbers | Skikda | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 22 | suffix | numbers | Sidi Bel Abbès | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 23 | suffix | numbers | Annaba | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 24 | suffix | numbers | Guelma | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 25 | suffix | numbers | Constantine | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 26 | suffix | numbers | Médéa | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 27 | suffix | numbers | Mostaganem | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 28 | suffix | numbers | M'Sila | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 29 | suffix | numbers | Mascara | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 30 | suffix | numbers | Ouargla | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 31 | suffix | numbers | Oran | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 32 | suffix | numbers | El Bayadh | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 33 | suffix | numbers | Illizi | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 34 | suffix | numbers | Bordj Bou Arreridj | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 35 | suffix | numbers | Boumerdès | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 36 | suffix | numbers | El Tarf | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 37 | suffix | numbers | Tindouf | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 38 | suffix | numbers | Tissemsilt | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 39 | suffix | numbers | El Oued | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 40 | suffix | numbers | Khenchela | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 41 | suffix | numbers | Souk Ahras | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 42 | suffix | numbers | Tipaza | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 43 | suffix | numbers | Mila | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 44 | suffix | numbers | Aïn Defla | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 45 | suffix | numbers | Naâma | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 46 | suffix | numbers | Aïn Témouchent | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 47 | suffix | numbers | Ghardaïa | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 48 | suffix | numbers | Relizane | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
+| 49 | suffix | numbers | Timimoun | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 50 | suffix | numbers | Bordj Badji Mokhtar | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 51 | suffix | numbers | Ouled Djellal | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 52 | suffix | numbers | Béni Abbès | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 53 | suffix | numbers | In Salah | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 54 | suffix | numbers | In Guezzam | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 55 | suffix | numbers | Touggourt | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 56 | suffix | numbers | Djanet | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 57 | suffix | numbers | El M'Ghair | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 58 | suffix | numbers | El Meniaa | Algeria | yes | Has had its own code since January 2022; the wilaya was created in December 2019. Wilaya number at the end of the plate, system in use since 1975. |
+| 59 | suffix | numbers | Aflou | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 60 | suffix | numbers | Barika | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 61 | suffix | numbers | El Kantara | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 62 | suffix | numbers | Bir El Ater | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 63 | suffix | numbers | El Aricha | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 64 | suffix | numbers | Ksar Chellala | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 65 | suffix | numbers | Aïn Ouessara | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 66 | suffix | numbers | Messaad | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 67 | suffix | numbers | Ksar El Boukhari | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 68 | suffix | numbers | Bou Saâda | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 69 | suffix | numbers | El Abiodh Sidi Cheikh | Algeria | no | Laid down in Journal officiel No. 50 of 15 July 2026. Assignment begins on 1 January 2027; until then, the code of the previous wilaya applies. |
+| 91 | suffix | numbers | Alger | Algeria | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
+| 92 | suffix | numbers | Oran | Algeria | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
+| 93 | suffix | numbers | Constantine | Algeria | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
+| 94 | suffix | numbers | Territoires du Sud | Algeria | no | Historical, 1951 to 1957: French system, département code at the end of the plate. From 1 June 1951, in place of AL. |
+| 9A | suffix | alphanumeric | Alger | Algeria | no | Historical, 1957 to 1963, successor to 91. |
+| 9B | suffix | alphanumeric | Batna | Algeria | no | Historical, 1957 to 1963. |
+| 9C | suffix | alphanumeric | Bône | Algeria | no | Historical, 1957 to 1963. Now Annaba. |
+| 9D | suffix | alphanumeric | Constantine | Algeria | no | Historical, 1957 to 1963, successor to 93. |
+| 9E | suffix | alphanumeric | Médéa | Algeria | no | Historical, 1957 to 1963. |
+| 9F | suffix | alphanumeric | Mostaganem | Algeria | no | Historical, 1957 to 1963. |
+| 9G | suffix | alphanumeric | Oran | Algeria | no | Historical, 1957 to 1963, successor to 92. |
+| 9H | suffix | alphanumeric | Orléansville | Algeria | no | Historical, 1957 to 1963. Later El Asnam, now Chlef. |
+| 9J | suffix | alphanumeric | Sétif | Algeria | no | Historical, 1957 to 1963. |
+| 9K | suffix | alphanumeric | Tiaret | Algeria | no | Historical, 1957 to 1963. |
+| 9L | suffix | alphanumeric | Tizi-Ouzou | Algeria | no | Historical, 1957 to 1963. |
+| 9M | suffix | alphanumeric | Tlemcen | Algeria | no | Historical, 1957 to 1963. |
+| 9R | suffix | alphanumeric | Saïda | Algeria | no | Historical, from 1958/1960 to 1963. The sources date its introduction to either 1958 or 1960. |
+| 9T | suffix | alphanumeric | Territoires du Sud | Algeria | no | Historical, 1957 to 1958, successor to 94. Replaced by 8A and 8B in 1958. |
+| 8A | suffix | alphanumeric | Oasis | Algeria | no | Historical, from 1958 to 1963. Southern département, area around Laghouat. |
+| 8B | suffix | alphanumeric | Saoura | Algeria | no | Historical, from 1958 to 1963. Southern département, area around Béchar. |
+| A | prefix | letters | Alger | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| B | prefix | letters | Batna | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| C | prefix | letters | Bône | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Bône is now called Annaba. |
+| D | prefix | letters | Constantine | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| E | prefix | letters | Médéa | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| F | prefix | letters | Mostaganem | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| G | prefix | letters | Oasis | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Area around Laghouat. |
+| H | prefix | letters | Oran | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| J | prefix | letters | Orléansville | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Orléansville was later called El Asnam and is now Chlef. |
+| K | prefix | letters | Saïda | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| L | prefix | letters | Saoura | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. Area around Béchar. |
+| M | prefix | letters | Sétif | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| R | prefix | letters | Tiaret | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| S | prefix | letters | Tizi-Ouzou | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |
+| T | prefix | letters | Tlemcen | Algeria | no | Historical, from 1963 until the changeover to wilaya numbers (decree of 23 June 1975). Letter at the start of the plate. |

@@ -1,15 +1,15 @@
 # Brazil (BR)
 
-**Current:** Mercosur plate `ABC1D23` since September 2018 (first in Rio de Janeiro, nationwide by 2020). Gray RENAVAM plates `ABC·1234` (1990 to about 2020) remain valid. The first three letters indicate the Unidade federativa of first registration; the combination stays with the vehicle. The current Mercosur plate bears `BRASIL`, the Mercosur emblem, the Brazilian flag and `BR`, but no UF abbreviation and no municipality name. Early Mercosur plates (Sep.–Nov. 2018) still bore the state flag and the municipal coat of arms; Resolução 748/2018 abolished this.
+**Current:** Mercosur plate `ABC1D23` since September 2018 (first in Rio de Janeiro, nationwide by 2020). Gray RENAVAM plates `ABC·1234` (1990 to about 2020) remain valid. The first three letters indicate the Unidade federativa of first registration; the combination stays with the vehicle. The current Mercosur plate bears `BRASIL`, the Mercosur emblem, the Brazilian flag and `BR`, but no UF abbreviation and no municipality name. Early Mercosur plates (September–November 2018) still bore the state flag and the municipal coat of arms; Resolução 748/2018 abolished this.
 
 `is_active: true` applies only to the three-letter prefixes of the most recently documented series of each UF (as of December 2026). Within a series, prefixes are assigned sequentially; early prefixes may already be exhausted. UF abbreviations and municipality names now appear only on the tarjeta of gray plates and are therefore `false`.
 
 **Historical codes recorded:**
 - Abbreviations of the 27 UFs; `GB`, `Distrito Federal` and `Guanabara` for Rio before 1975 or 1960, as applicable.
-- All three-letter prefixes assigned from 1990 onward, each listed individually. `SAV` is split: São Paulo only `SAV 0001–1000` (from 09/2009), the rest later went to Ceará.
-- `RIO` (Rio de Janeiro, from 09/2018).
+- All three-letter prefixes assigned from 1990 onward, each listed individually. `SAV` is split: São Paulo only `SAV 0001–1000` (from September 2009), the rest later went to Ceará.
+- `RIO` (Rio de Janeiro, from September 2018).
 - “Placa paulistinha” (São Paulo, not recognized under federal law): `S`, `SA`, `SB`, `SC`, `SG`, `SJ`, `SO`, `SP`, `SR`, `SS`, `ST`.
-- All 5571 IBGE municipality names that could appear on the tarjeta. The DETRANs were allowed to shorten long names; shortened forms are not recorded, only the official name. 232 names occur in more than one state and are distinguished by `parent_region`.
+- All 5,571 IBGE municipality names that could appear on the tarjeta. The DETRANs were allowed to shorten long names; shortened forms are not recorded, only the official name. 232 names occur in more than one state and are distinguished by `parent_region`.
 
 **Special cases and gaps:**
 - `position` is `prefix` because the schema has no top band. This refers to the inscription above or at the start of the combination.

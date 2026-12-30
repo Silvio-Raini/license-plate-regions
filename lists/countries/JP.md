@@ -16,12 +16,12 @@
 
 **Special cases:**
 - 富士山 applies in Shizuoka and Yamanashi (one object).
-- 草加 (Soka, Saitama) was approved on 18.12.2026, with issue starting around November 2027. Not yet in the JSON.
+- 草加 (Soka, Saitama) was approved on 18 December 2026, with issue starting around November 2027. Not yet in the JSON.
 - Further Gotochi numbers for around May 2029 are under consideration.
 
 **Gaps:**
 - Plates from 1913–1919 (Latin initial letters, ambiguous) are not recorded.
-- Plates for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the name of the municipality. The roughly 1.700 municipalities are not recorded.
+- Plates for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the name of the municipality. The roughly 1,700 municipalities are not recorded.
 - The military, diplomats and US armed forces are omitted as specified.
 
 ## Sources
@@ -45,64 +45,64 @@
 | 函館 | prefix | letters | Hakodate | Hokkaido | yes |  |
 | 旭川 | prefix | letters | Asahikawa | Hokkaido | yes |  |
 | 室蘭 | prefix | letters | Muroran | Hokkaido | yes |  |
-| 苫小牧 | prefix | letters | Tomakomai | Hokkaido | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 苫小牧 | prefix | letters | Tomakomai | Hokkaido | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 釧路 | prefix | letters | Kushiro | Hokkaido | yes |  |
-| 知床 | prefix | letters | Shiretoko | Hokkaido | yes | Local place name (Gotochi number), introduced on 11.05.2020. Issued by the Kushiro and Kitami offices. |
+| 知床 | prefix | letters | Shiretoko | Hokkaido | yes | Local place name (Gotochi number), introduced on 11 May 2020. Issued by the Kushiro and Kitami offices. |
 | 帯広 | prefix | letters | Obihiro | Hokkaido | yes | Early short form using the old character form 帶. |
-| 十勝 | prefix | letters | Tokachi | Hokkaido | yes | Local place name (Gotochi number), introduced on 07.05.2025. |
+| 十勝 | prefix | letters | Tokachi | Hokkaido | yes | Local place name (Gotochi number), introduced on 7 May 2025. |
 | 北見 | prefix | letters | Kitami | Hokkaido | yes |  |
 | 青森 | prefix | letters | Aomori | Aomori | yes |  |
-| 弘前 | prefix | letters | Hirosaki | Aomori | yes | Local place name (Gotochi number), introduced on 11.05.2020. Since 07.05.2025, also for the village of Inakadate. |
+| 弘前 | prefix | letters | Hirosaki | Aomori | yes | Local place name (Gotochi number), introduced on 11 May 2020. Since 7 May 2025, also for the village of Inakadate. |
 | 八戸 | prefix | letters | Hachinohe | Aomori | yes |  |
-| 盛岡 | prefix | letters | Morioka | Iwate | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
+| 盛岡 | prefix | letters | Morioka | Iwate | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
 | 岩手 | prefix | letters | Iwate | Iwate | yes |  |
-| 平泉 | prefix | letters | Hiraizumi | Iwate | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
-| 仙台 | prefix | letters | Sendai | Miyagi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 平泉 | prefix | letters | Hiraizumi | Iwate | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
+| 仙台 | prefix | letters | Sendai | Miyagi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 宮城 | prefix | letters | Miyagi | Miyagi | yes |  |
 | 秋田 | prefix | letters | Akita | Akita | yes |  |
 | 山形 | prefix | letters | Yamagata | Yamagata | yes |  |
 | 庄内 | prefix | letters | Shonai | Yamagata | yes |  |
 | 福島 | prefix | letters | Fukushima | Fukushima | yes |  |
-| 会津 | prefix | letters | Aizu | Fukushima | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
-| 郡山 | prefix | letters | Koriyama | Fukushima | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
-| 白河 | prefix | letters | Shirakawa | Fukushima | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 会津 | prefix | letters | Aizu | Fukushima | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
+| 郡山 | prefix | letters | Koriyama | Fukushima | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
+| 白河 | prefix | letters | Shirakawa | Fukushima | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | いわき | prefix | letters | Iwaki | Fukushima | yes | Written in hiragana. |
 | 水戸 | prefix | letters | Mito | Ibaraki | yes |  |
 | 土浦 | prefix | letters | Tsuchiura | Ibaraki | yes |  |
-| つくば | prefix | letters | Tsukuba | Ibaraki | yes | Local place name (Gotochi number), introduced on 13.02.2007. Written in hiragana. |
+| つくば | prefix | letters | Tsukuba | Ibaraki | yes | Local place name (Gotochi number), introduced on 13 February 2007. Written in hiragana. |
 | 宇都宮 | prefix | letters | Utsunomiya | Tochigi | yes |  |
-| 日光 | prefix | letters | Nikko | Tochigi | yes | Local place name (Gotochi number), introduced on 07.05.2025. |
-| 那須 | prefix | letters | Nasu | Tochigi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 日光 | prefix | letters | Nikko | Tochigi | yes | Local place name (Gotochi number), introduced on 7 May 2025. |
+| 那須 | prefix | letters | Nasu | Tochigi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | とちぎ | prefix | letters | Tochigi | Tochigi | yes | Written in hiragana. |
-| 前橋 | prefix | letters | Maebashi | Gunma | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
-| 高崎 | prefix | letters | Takasaki | Gunma | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 前橋 | prefix | letters | Maebashi | Gunma | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
+| 高崎 | prefix | letters | Takasaki | Gunma | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 群馬 | prefix | letters | Gunma | Gunma | yes |  |
 | 大宮 | prefix | letters | Omiya | Saitama | yes |  |
-| 川口 | prefix | letters | Kawaguchi | Saitama | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
-| 川越 | prefix | letters | Kawagoe | Saitama | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 川口 | prefix | letters | Kawaguchi | Saitama | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
+| 川越 | prefix | letters | Kawagoe | Saitama | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 所沢 | prefix | letters | Tokorozawa | Saitama | yes |  |
 | 熊谷 | prefix | letters | Kumagaya | Saitama | yes |  |
 | 春日部 | prefix | letters | Kasukabe | Saitama | yes | The city of Soka will get its own place designation 草加 from around November 2027. |
-| 越谷 | prefix | letters | Koshigaya | Saitama | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
+| 越谷 | prefix | letters | Koshigaya | Saitama | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
 | 千葉 | prefix | letters | Chiba | Chiba | yes |  |
-| 成田 | prefix | letters | Narita | Chiba | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
-| 市川 | prefix | letters | Ichikawa | Chiba | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 船橋 | prefix | letters | Funabashi | Chiba | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 成田 | prefix | letters | Narita | Chiba | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
+| 市川 | prefix | letters | Ichikawa | Chiba | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 船橋 | prefix | letters | Funabashi | Chiba | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 習志野 | prefix | letters | Narashino | Chiba | yes |  |
 | 袖ケ浦 | prefix | letters | Sodegaura | Chiba | yes | Also written 袖ヶ浦. |
-| 市原 | prefix | letters | Ichihara | Chiba | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 松戸 | prefix | letters | Matsudo | Chiba | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 市原 | prefix | letters | Ichihara | Chiba | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 松戸 | prefix | letters | Matsudo | Chiba | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 野田 | prefix | letters | Noda | Chiba | yes |  |
-| 柏 | prefix | letters | Kashiwa | Chiba | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 柏 | prefix | letters | Kashiwa | Chiba | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 品川 | prefix | letters | Shinagawa | Tokyo | yes |  |
-| 世田谷 | prefix | letters | Setagaya | Tokyo | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
+| 世田谷 | prefix | letters | Setagaya | Tokyo | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
 | 練馬 | prefix | letters | Nerima | Tokyo | yes |  |
-| 杉並 | prefix | letters | Suginami | Tokyo | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
-| 板橋 | prefix | letters | Itabashi | Tokyo | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 杉並 | prefix | letters | Suginami | Tokyo | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
+| 板橋 | prefix | letters | Itabashi | Tokyo | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 足立 | prefix | letters | Adachi | Tokyo | yes |  |
-| 江東 | prefix | letters | Koto | Tokyo | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 葛飾 | prefix | letters | Katsushika | Tokyo | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 江戸川 | prefix | letters | Edogawa | Tokyo | yes | Local place name (Gotochi number), introduced on 07.05.2025. |
+| 江東 | prefix | letters | Koto | Tokyo | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 葛飾 | prefix | letters | Katsushika | Tokyo | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 江戸川 | prefix | letters | Edogawa | Tokyo | yes | Local place name (Gotochi number), introduced on 7 May 2025. |
 | 八王子 | prefix | letters | Hachioji | Tokyo | yes |  |
 | 多摩 | prefix | letters | Tama | Tokyo | yes |  |
 | 横浜 | prefix | letters | Yokohama | Kanagawa | yes |  |
@@ -110,59 +110,59 @@
 | 湘南 | prefix | letters | Shonan | Kanagawa | yes |  |
 | 相模 | prefix | letters | Sagami | Kanagawa | yes |  |
 | 山梨 | prefix | letters | Yamanashi | Yamanashi | yes |  |
-| 富士山 | prefix | letters | Fujisan | Yamanashi/Shizuoka | yes | Local place name (Gotochi number), introduced on 04.11.2008. Applies in two prefectures (Numazu and Yamanashi offices). |
+| 富士山 | prefix | letters | Fujisan | Yamanashi/Shizuoka | yes | Local place name (Gotochi number), introduced on 4 November 2008. Applies in two prefectures (Numazu and Yamanashi offices). |
 | 新潟 | prefix | letters | Niigata | Niigata | yes |  |
 | 長岡 | prefix | letters | Nagaoka | Niigata | yes |  |
-| 上越 | prefix | letters | Joetsu | Niigata | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 上越 | prefix | letters | Joetsu | Niigata | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 富山 | prefix | letters | Toyama | Toyama | yes |  |
-| 金沢 | prefix | letters | Kanazawa | Ishikawa | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 金沢 | prefix | letters | Kanazawa | Ishikawa | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 石川 | prefix | letters | Ishikawa | Ishikawa | yes |  |
 | 長野 | prefix | letters | Nagano | Nagano | yes |  |
 | 松本 | prefix | letters | Matsumoto | Nagano | yes |  |
-| 諏訪 | prefix | letters | Suwa | Nagano | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
-| 南信州 | prefix | letters | Minami-Shinshu | Nagano | yes | Local place name (Gotochi number), introduced on 07.05.2025. |
-| 安曇野 | prefix | letters | Azumino | Nagano | yes | Local place name (Gotochi number), introduced on 07.05.2025. |
+| 諏訪 | prefix | letters | Suwa | Nagano | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
+| 南信州 | prefix | letters | Minami-Shinshu | Nagano | yes | Local place name (Gotochi number), introduced on 7 May 2025. |
+| 安曇野 | prefix | letters | Azumino | Nagano | yes | Local place name (Gotochi number), introduced on 7 May 2025. |
 | 福井 | prefix | letters | Fukui | Fukui | yes |  |
 | 岐阜 | prefix | letters | Gifu | Gifu | yes |  |
 | 飛騨 | prefix | letters | Hida | Gifu | yes |  |
 | 静岡 | prefix | letters | Shizuoka | Shizuoka | yes |  |
 | 浜松 | prefix | letters | Hamamatsu | Shizuoka | yes |  |
 | 沼津 | prefix | letters | Numazu | Shizuoka | yes |  |
-| 伊豆 | prefix | letters | Izu | Shizuoka | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 伊豆 | prefix | letters | Izu | Shizuoka | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 名古屋 | prefix | letters | Nagoya | Aichi | yes |  |
 | 豊橋 | prefix | letters | Toyohashi | Aichi | yes |  |
-| 岡崎 | prefix | letters | Okazaki | Aichi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 岡崎 | prefix | letters | Okazaki | Aichi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 三河 | prefix | letters | Mikawa | Aichi | yes |  |
-| 豊田 | prefix | letters | Toyota | Aichi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
-| 一宮 | prefix | letters | Ichinomiya | Aichi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 豊田 | prefix | letters | Toyota | Aichi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
+| 一宮 | prefix | letters | Ichinomiya | Aichi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 尾張小牧 | prefix | letters | Owari-Komaki | Aichi | yes | Komaki office. |
-| 春日井 | prefix | letters | Kasugai | Aichi | yes | Local place name (Gotochi number), introduced on 17.11.2014. |
+| 春日井 | prefix | letters | Kasugai | Aichi | yes | Local place name (Gotochi number), introduced on 17 November 2014. |
 | 三重 | prefix | letters | Mie | Mie | yes |  |
-| 四日市 | prefix | letters | Yokkaichi | Mie | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 伊勢志摩 | prefix | letters | Ise-Shima | Mie | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
-| 鈴鹿 | prefix | letters | Suzuka | Mie | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 四日市 | prefix | letters | Yokkaichi | Mie | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 伊勢志摩 | prefix | letters | Ise-Shima | Mie | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
+| 鈴鹿 | prefix | letters | Suzuka | Mie | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 滋賀 | prefix | letters | Shiga | Shiga | yes |  |
 | 京都 | prefix | letters | Kyoto | Kyoto | yes |  |
 | 大阪 | prefix | letters | Osaka | Osaka | yes |  |
 | なにわ | prefix | letters | Naniwa | Osaka | yes | Written in hiragana; city of Osaka. |
-| 堺 | prefix | letters | Sakai | Osaka | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 堺 | prefix | letters | Sakai | Osaka | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 和泉 | prefix | letters | Izumi | Osaka | yes |  |
 | 神戸 | prefix | letters | Kobe | Hyogo | yes |  |
 | 姫路 | prefix | letters | Himeji | Hyogo | yes |  |
 | 奈良 | prefix | letters | Nara | Nara | yes |  |
-| 飛鳥 | prefix | letters | Asuka | Nara | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 飛鳥 | prefix | letters | Asuka | Nara | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 和歌山 | prefix | letters | Wakayama | Wakayama | yes |  |
 | 鳥取 | prefix | letters | Tottori | Tottori | yes |  |
 | 島根 | prefix | letters | Shimane | Shimane | yes |  |
-| 出雲 | prefix | letters | Izumo | Shimane | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 出雲 | prefix | letters | Izumo | Shimane | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 岡山 | prefix | letters | Okayama | Okayama | yes |  |
-| 倉敷 | prefix | letters | Kurashiki | Okayama | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 倉敷 | prefix | letters | Kurashiki | Okayama | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 広島 | prefix | letters | Hiroshima | Hiroshima | yes |  |
 | 福山 | prefix | letters | Fukuyama | Hiroshima | yes |  |
-| 下関 | prefix | letters | Shimonoseki | Yamaguchi | yes | Local place name (Gotochi number), introduced on 10.10.2006. |
+| 下関 | prefix | letters | Shimonoseki | Yamaguchi | yes | Local place name (Gotochi number), introduced on 10 October 2006. |
 | 山口 | prefix | letters | Yamaguchi | Yamaguchi | yes |  |
 | 徳島 | prefix | letters | Tokushima | Tokushima | yes |  |
-| 高松 | prefix | letters | Takamatsu | Kagawa | yes | Local place name (Gotochi number), introduced on 11.05.2020. |
+| 高松 | prefix | letters | Takamatsu | Kagawa | yes | Local place name (Gotochi number), introduced on 11 May 2020. |
 | 香川 | prefix | letters | Kagawa | Kagawa | yes |  |
 | 愛媛 | prefix | letters | Ehime | Ehime | yes |  |
 | 高知 | prefix | letters | Kochi | Kochi | yes |  |
@@ -216,7 +216,7 @@
 | 奈 | prefix | letters | Nara | Nara | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 奈良. |
 | 和 | prefix | letters | Wakayama | Wakayama | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 和歌山. |
 | 鳥 | prefix | letters | Tottori | Tottori | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 鳥取. |
-| 嶋 | prefix | letters | Shimane | Shimane | no | Historical, until 14.10.1963: variant of 島, thereafter 島根. |
+| 嶋 | prefix | letters | Shimane | Shimane | no | Historical, until 14 October 1963: variant of 島, thereafter 島根. |
 | 岡 | prefix | letters | Okayama | Okayama | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 岡山. |
 | 広 | prefix | letters | Hiroshima | Hiroshima | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 広島. |
 | 山 | prefix | letters | Yamaguchi | Yamaguchi | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 山口. |
@@ -229,6 +229,6 @@
 | 鹿 | prefix | letters | Kagoshima | Kagoshima | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 鹿児島. |
 | 沖 | prefix | letters | Okinawa | Okinawa | no | Historical: single-character short form, new issues until 1987; still seen on older vehicles. Now 沖縄. |
 | 東 | prefix | letters | Tokyo | Tokyo | no | Historical, 1961–1962: only minicars (kei) and motorcycles. |
-| 茨城 | prefix | letters | Ibaraki | Ibaraki | no | Historical, 01/1975–05/1978: only kei vehicles over 360 and up to 550 cm³. |
-| 埼玉 | prefix | letters | Saitama | Saitama | no | Historical, 01/1975–03/1975: only kei vehicles over 360 and up to 550 cm³. |
+| 茨城 | prefix | letters | Ibaraki | Ibaraki | no | Historical, January 1975–May 1978: only kei vehicles over 360 and up to 550 cm³. |
+| 埼玉 | prefix | letters | Saitama | Saitama | no | Historical, January 1975–March 1975: only kei vehicles over 360 and up to 550 cm³. |
 | 沖繩 | prefix | letters | Okinawa | Okinawa | no | Historical, 1972–1987: old character form on kei vehicles, now 沖縄. |

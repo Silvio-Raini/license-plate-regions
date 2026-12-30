@@ -18,7 +18,7 @@ En la mayoría de los territorios, la primera letra de serie designa el distrito
 - Ejemplos coloniales CH, SB y SOK; SB es hoy el código de los becak de Surabaya, y el antiguo significado no está documentado en forma de lista completa.
 
 ## Lagunas
-- No existe una lista oficial completa de las letras de serie. detik (25.04.2024, según Daihatsu y Auto2000) difiere en muchas asignaciones, entre ellas Aceh, Tapanuli, las islas Riau, Jawa Timur y los territorios de Papúa antes de 2024. Se ha adoptado Wikipedia en indonesio, no la lista divergente.
+- No existe una lista oficial completa de las letras de serie. detik (25 de abril de 2024, según Daihatsu y Auto2000) difiere en muchas asignaciones, entre ellas Aceh, Tapanuli, las islas Riau, Jawa Timur y los territorios de Papúa antes de 2024. Se ha adoptado Wikipedia en indonesio, no la lista divergente.
 - Contradictorios en la propia tabla de Wikipedia y por ello omitidos: AG K y AG O, DR D, KT J y KT S.
 - PG: Mamberamo Tengah y Yalimo sin letra (`-*`). PS: Asmat y Mappi sin letra.
 - Las antiguas letras PA de los distritos segregados en 2024 ya no figuran en la tabla PA actual y no se han reconstruido.

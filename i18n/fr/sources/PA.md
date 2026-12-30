@@ -1,4 +1,4 @@
-# Sources PA (consultées le 30.12.2026)
+# Sources PA (consultées le 30 décembre 2026)
 
 - https://www.telemetro.com/nacionales/2013/03/19/dejan-expedir-numericas-circulacion-alfanumericas/1887715.html
 - https://www.panamaamerica.com.pa/nacion/comienza-el-uso-de-letras-en-la-placa-vehicular-868832
