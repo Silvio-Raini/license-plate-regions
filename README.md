@@ -4,7 +4,7 @@ Regional codes on vehicle license plates, listed by country, by continent and wo
 
 Primary language: **English**. Translations: [Deutsch](README.de.md), [Français](README.fr.md), [Español](README.es.md).
 
-The fields `code`, `country_code`, `position`, `code_type` and `is_active`, as well as the order of the records, are identical in every language. `region_name`, `parent_region` and `notes` may differ. Country names, German descriptive text and common exonyms for places in Germany, Austria and Switzerland in `region_name` and `parent_region` are localized through a fixed mapping table per language. The same tables translate English descriptive text and generic administrative designations in these fields into French and Spanish, for example `Southern Province` or `Nakuru Registration District`. Local names such as `województwo łódzkie` or `Innlandet` keep the spelling used in the source data. Notes, sources and the explanatory texts are translated, with numbers and dates written in the usual form of each language.
+The fields `code`, `country_code`, `position`, `code_type` and `is_active`, as well as the order of the records, are identical in every language. `region_name`, `parent_region` and `notes` may differ. Country names, German descriptive text and common exonyms for places in Germany, Austria and Switzerland in `region_name` and `parent_region` are localized in each language. English descriptive text and generic administrative designations in these fields are also translated into French and Spanish, for example `Southern Province` or `Nakuru Registration District`. Local names such as `województwo łódzkie` or `Innlandet` keep the spelling used in the source data. Notes, sources and the explanatory texts are translated, with numbers and dates written in the usual form of each language.
 
 ## Contents
 
@@ -33,7 +33,6 @@ Each record keeps these fields:
 - [`lists/world.md`](lists/world.md) — English world list with notes and sources
 - [`notes/`](notes/) and [`sources/`](sources/) — English notes and sources
 - [`i18n/de/`](i18n/de/), [`i18n/fr/`](i18n/fr/) and [`i18n/es/`](i18n/es/) — German, French and Spanish versions of the records, lists, country notes and sources
-- [`i18n/localization/`](i18n/localization/) — fixed mapping tables from the German source values to English, French and Spanish
 - [`coverage.json`](coverage.json) — included codes and record counts per territory
 
 ## Lists

@@ -4,7 +4,7 @@ Códigos regionales de las placas de matrícula de vehículos, enumerados por pa
 
 Idioma principal: **inglés**. Traducciones: [English](README.md), [Deutsch](README.de.md), [Français](README.fr.md).
 
-Los campos `code`, `country_code`, `position`, `code_type` e `is_active`, así como el orden de los registros, son idénticos en todos los idiomas. `region_name`, `parent_region` y `notes` pueden variar. En `region_name` y `parent_region`, los nombres de países, los textos descriptivos en alemán y los exónimos habituales de lugares de Alemania, Austria y Suiza se localizan mediante una tabla de correspondencias fija por idioma. Las mismas tablas traducen al francés y al español los textos descriptivos y las denominaciones administrativas genéricas en inglés de estos campos, por ejemplo `Southern Province` o `Nakuru Registration District`. Los nombres locales como `województwo łódzkie` o `Innlandet` conservan la grafía de los datos de origen. Las notas, las fuentes y los textos explicativos están traducidos, con los números y las fechas escritos según el uso de cada idioma.
+Los campos `code`, `country_code`, `position`, `code_type` e `is_active`, así como el orden de los registros, son idénticos en todos los idiomas. `region_name`, `parent_region` y `notes` pueden variar. En `region_name` y `parent_region`, los nombres de países, los textos descriptivos en alemán y los exónimos habituales de lugares de Alemania, Austria y Suiza se localizan en cada idioma. Los textos descriptivos y las denominaciones administrativas genéricas en inglés de estos campos también se traducen al francés y al español, por ejemplo `Southern Province` o `Nakuru Registration District`. Los nombres locales como `województwo łódzkie` o `Innlandet` conservan la grafía de los datos de origen. Las notas, las fuentes y los textos explicativos están traducidos, con los números y las fechas escritos según el uso de cada idioma.
 
 ## Contenido
 
@@ -33,7 +33,6 @@ Cada registro conserva estos campos:
 - [`lists/world.md`](lists/world.md) — lista mundial en inglés, con notas y fuentes
 - [`notes/`](notes/) y [`sources/`](sources/) — notas y fuentes en inglés
 - [`i18n/es/`](i18n/es/) — versión en español de los registros, las listas, las notas por país y las fuentes
-- [`i18n/localization/`](i18n/localization/) — tablas de correspondencias fijas de los valores de origen en alemán al inglés, al francés y al español
 - [`coverage.json`](coverage.json) — códigos incluidos y número de registros por territorio
 
 ## Listas
