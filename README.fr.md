@@ -4,7 +4,7 @@ Codes régionaux figurant sur les plaques d'immatriculation, répertoriés par p
 
 Langue principale : **anglais**. Traductions : [English](README.md), [Deutsch](README.de.md), [Español](README.es.md).
 
-Les champs `code`, `country_code`, `position`, `code_type` et `is_active`, ainsi que l'ordre des entrées, sont identiques dans toutes les langues. `region_name`, `parent_region` et `notes` peuvent différer. Dans `region_name` et `parent_region`, les noms de pays, les textes descriptifs en allemand et les exonymes usuels des lieux d'Allemagne, d'Autriche et de Suisse sont localisés au moyen d'une table de correspondance fixe par langue. Les mêmes tables traduisent en français et en espagnol les textes descriptifs et les désignations administratives génériques en anglais présents dans ces champs, par exemple `Southern Province` ou `Nakuru Registration District`. Les noms locaux tels que `województwo łódzkie` ou `Innlandet` conservent la graphie des données sources. Les notes, les sources et les textes explicatifs sont traduits ; les nombres et les dates suivent l'usage de chaque langue.
+Les champs `code`, `country_code`, `position`, `code_type` et `is_active`, ainsi que l'ordre des entrées, sont identiques dans toutes les langues. `region_name`, `parent_region` et `notes` peuvent différer. Dans `region_name` et `parent_region`, les noms de pays, les textes descriptifs en allemand et les exonymes usuels des lieux d'Allemagne, d'Autriche et de Suisse sont localisés dans chaque langue. Les textes descriptifs et les désignations administratives génériques en anglais présents dans ces champs sont également traduits en français et en espagnol, par exemple `Southern Province` ou `Nakuru Registration District`. Les noms locaux tels que `województwo łódzkie` ou `Innlandet` conservent la graphie des données sources. Les notes, les sources et les textes explicatifs sont traduits ; les nombres et les dates suivent l'usage de chaque langue.
 
 ## Contenu
 
@@ -33,7 +33,6 @@ Chaque entrée conserve les champs suivants :
 - [`lists/world.md`](lists/world.md) — liste mondiale en anglais, avec notes et sources
 - [`notes/`](notes/) et [`sources/`](sources/) — notes et sources en anglais
 - [`i18n/fr/`](i18n/fr/) — version française des entrées, des listes, des notes par pays et des sources
-- [`i18n/localization/`](i18n/localization/) — tables de correspondance fixes entre les valeurs sources allemandes et l'anglais, le français et l'espagnol
 - [`coverage.json`](coverage.json) — codes inclus et nombre d'entrées par territoire
 
 ## Listes
