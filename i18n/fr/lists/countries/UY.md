@@ -1,40 +1,40 @@
 # Uruguay (UY)
 
-- Continent: Amérique du Sud
-- Entrées: 35 (27 actifs, 8 inactifs)
-- Données: [`UY.json`](../../data/countries/UY.json)
-- Notes: [`UY.md`](../../notes/UY.md)
-- Sources: [`UY.md`](../../sources/UY.md)
+- Continent : Amérique du Sud
+- Entrées : 35 (27 actives, 8 inactives)
+- Données : [`UY.json`](../../data/countries/UY.json)
+- Notes : [`UY.md`](../../notes/UY.md)
+- Sources : [`UY.md`](../../sources/UY.md)
 
 ## Informations complémentaires
 
 # Uruguay (UY)
 
-**Actuellement:** Format ABC 1234 (Motos ABC 123), dans la conception Mercosur depuis 2015. La première lettre est le département (A–S, sans Ñ) et est attribuée ensuite. À Maldonado, la deuxième lettre désigne le municipio (BA-BH) depuis le 4 janvier 2019 ; le nom est également inscrit sur une barre sous l'enseigne.
+**Actuel :** Format ABC 1234 (motos ABC 123), au graphisme Mercosur depuis 2015. La première lettre correspond au departamento (A–S, sans Ñ) et continue d'être attribuée. À Maldonado, depuis le 4.1.2019, la deuxième lettre désigne le municipio (BA–BH) ; le nom figure en outre sur un bandeau sous la plaque.
 
-**Historique enregistré:** À Maldonado de 1992 au 3 janvier 2019, le premier chiffre après B indiquait le municipio (1-8). Les mêmes lettres départementales figuraient sur de nombreuses plaques d'immatriculation avant la série nationale. Selon les plaques d'immatriculation mondiales, Montevideo (S) et Paysandú (I) n'ont reçu leurs lettres avec la série qu'à partir de 2000.
+**Codes historiques enregistrés :** À Maldonado, de 1992 au 3.1.2019, le premier chiffre après B indiquait le municipio (1–8). Les mêmes lettres départementales figuraient déjà sur de nombreuses plaques avant la série nationale. Selon worldlicenseplates, Montevideo (S) et Paysandú (I) n'ont reçu leur lettre qu'avec la série introduite en 2000.
 
-**Lettres Maldonado :** Les adoptés sont BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. C’est ce que répertorient Wikipédia et matriculasdelmundo en anglais et en portugais. Une photo sur Wikimedia Commons montre BGA sur une plaque décrite comme Piriápolis. Cependant, trois rapports locaux du début de l'année 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) mentionnent B5-BFA, B6-BGA, B7-BHA et B8-BIA. La page Maldonado Noticias, à laquelle Wikipédia fait référence, n'était pas accessible lors de l'accès ; l'extrait de recherche mentionne B5-BEA à B8-BHA.
+**Lettres de Maldonado :** Les attributions retenues sont BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. C'est ainsi que les répertorient Wikipédia en anglais, Wikipédia en portugais et matriculasdelmundo. Une photo sur Wikimedia Commons montre BGA sur une plaque décrite comme celle de Piriápolis. En revanche, trois articles de presse locaux parus au tournant de l'année 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indiquent B5-BFA, B6-BGA, B7-BHA et B8-BIA. La page de Maldonado Noticias sur laquelle s'appuie Wikipédia était inaccessible lors de la consultation ; l'extrait affiché par le moteur de recherche indique B5-BEA à B8-BHA.
 
-**Non enregistré:**
-- Séquences de caractères spéciales pour le type de véhicule ou l'autorité (TX, OF, CD et autres).
-- Le nom de lieu écrit sur les plaques plus anciennes, comme PANDO sur la plaque 70-660 ou MELO sur la plaque E M-55411, et le nom du municipio sous Maldonado et, selon matriculasdelmundo, également la plaque d'immatriculation Rocha : pas de code.
-- La liste DGI « Códigos departamento y Localidad ». Montevideo est là V, sur la plaque d'immatriculation S. Fray Bentos est là FU, l'exemple de plaque d'immatriculation est JFB. Cerrillos est CA là-bas, licenseplatemania définit la deuxième lettre C pour Canelones. Pando est NA là-bas, une plaque émise comme dans Pando indique AGD 791. Juan Lacaze est MA là-bas, la manie des plaques d'immatriculation définit F sur les anciens bus de Colonia.
-- Les séries électorales des communes de Canelones (CAA, CDA et autres) sont des séries du Credencial Cívica, et non des codes d'identification.
+**Non enregistré :**
+- Combinaisons spéciales de caractères indiquant le type de véhicule ou l'administration (TX, OF, CD et autres).
+- Le nom de la localité écrit en toutes lettres sur les plaques plus anciennes, par exemple PANDO sur la plaque 70-660 ou MELO sur la plaque E M-55411, ainsi que le nom du municipio sous les plaques de Maldonado et, selon matriculasdelmundo, également de Rocha : ce n'est pas un code.
+- La liste de la DGI « Códigos de Departamento y Localidad ». Montevideo y correspond à V, mais à S sur les plaques. Fray Bentos y correspond à FU, alors que l'exemple de plaque est JFB. Cerrillos y correspond à CA, alors que licenseplatemania indique C comme deuxième lettre pour Canelones. Pando y correspond à NA, alors qu'une plaque présentée comme délivrée à Pando porte AGD 791. Juan Lacaze y correspond à MA, alors que licenseplatemania indique F sur d'anciens autobus de Colonia.
+- Les séries électorales des municipios de Canelones (CAA, CDA et autres) sont des séries de la Credencial Cívica, et non des codes de plaque.
 
-**Lacunes:**
-- Dans les départements de l'intérieur, les deuxièmes et parfois troisièmes lettres désignent des municipios ou des lieux. Aucune liste complète relative aux plaques d’immatriculation n’a été trouvée lors de la recherche. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino et Olav ne répertorient que les lettres départementales, à l'exclusion de Maldonado.
-- Seuls les exemples et listes partielles sont documentés. Ils ne sont pas inclus car les listes des autres lieux manquent :
-- Wikipédia espagnol : Série JFB, J = Río Negro, FB = Fray Bentos. Subrayado nomme la Matrícula JFB 1252 de Fray Bentos en 2015. La photo Commons JFB 5555 ne montre pas de nom de lieu sur la plaque. Les autres séries de Río Negro ne sont pas documentées. Le Wikipédia anglais nomme le format J AB 123 et l'empreinte FRAY BENTOS pour les anciennes plaques Fray Bentos ; AB y est défini comme un modèle de série et non comme un code de localisation.
-- licenseplatemania : Canelones de 2000, deuxième lettre C = Cerrillos. La photo montre l'ACP 677, sans nom de lieu sur la plaque.
-- auteur et informations sur le livre : Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. La liste se termine en G. La même équipe a été incomplète à Maldonado et a parié 4 sur Piriápolis.
-- plateshack : la plaque AGD 791 est décrite comme étant émise à Pando. AAP 904 et AGF 320 sont uniquement appelés canelones.
-- licenseplatemania : ancienne plaque d'immatriculation de Colonia, la lettre après le champ L représente l'emplacement ; A = Colonia, F = Juan L. Lacaze. Les photos montrent l'A-8702, l'A-8291 et le bus F-1031. Une photo D-2835 est uniquement attribuée au département de Colonia. Les autres lettres de la ville de Colonia ne sont pas répertoriées.
-- Wikipédia anglais et photo E M-55411 : le petit M et l'imprimé MELO identifient Melo. Il manque une liste des emplacements restants de Cerro Largo.
-- Wikipédia anglais : dans les plaques d'immatriculation spéciales Artigas GAM, GBM et séries correspondantes, la deuxième lettre indique la commune. Il n'est pas précisé quelle ville est A ou B.
-- licenseplatemania : une enseigne plus ancienne de Treinta y Tres porte l'empreinte CERRO CHATO sur la droite. Un code de lettre pour cela n’est pas mentionné.
-- Il n'est pas prouvé si Rocha utilise aujourd'hui également la deuxième lettre pour municipios. matriculasdelmundo ne mentionne que la barre de nom. Aucune photo d'un bar Rocha portant le nom d'un municipio n'a été trouvée.
-- L'ancienne liste de authorandbookinfo place Maldonado 4 sur Piriápolis et omet Aiguá, Garzón et Solís. Le dernier tableau de Wikipédia portugais et de Wikipédia anglais mettait 4 sur Aiguá, 7 sur Piriápolis et 8 sur Solís. Le dernier tableau est adopté.
+**Lacunes :**
+- Dans les departamentos de l'intérieur du pays, la deuxième et parfois la troisième lettre désignent des municipios ou des localités. Même des recherches complémentaires n'ont permis de trouver aucune liste complète propre aux plaques d'immatriculation. Les intendencias, le SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino et Olav ne répertorient que les lettres départementales, à l'exception de Maldonado.
+- Seuls des exemples et des listes partielles sont attestés. Ils n'ont pas été retenus, car les listes des autres localités manquent :
+  - Wikipédia en espagnol : série JFB, J = Río Negro, FB = Fray Bentos. En 2015, Subrayado mentionne la Matrícula JFB 1252 de Fray Bentos. La photo JFB 5555 sur Commons ne montre aucun nom de localité sur la plaque. Aucune autre série de Río Negro n'est attestée. Pour les plaques plus anciennes de Fray Bentos, Wikipédia en anglais indique le format J AB 123 et l'inscription FRAY BENTOS ; AB y sert d'exemple de série, et non de code de localité.
+  - licenseplatemania : Canelones à partir de 2000, deuxième lettre C = Cerrillos. La photo correspondante montre ACP 677, sans nom de localité sur la plaque.
+  - authorandbookinfo : Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. La liste s'arrête à G. La même page était incomplète pour Maldonado et attribuait 4 à Piriápolis.
+  - plateshack : la plaque AGD 791 est décrite comme délivrée à Pando. Pour AAP 904 et AGF 320, seule la mention Canelones est indiquée.
+  - licenseplatemania : plaques plus anciennes de Colonia ; la lettre qui suit le champ L représente la localité ; A = Colonia, F = Juan L. Lacaze. Des photos montrent A-8702, A-8291 et l'autobus F-1031. Une photo de D-2835 est rattachée uniquement au departamento de Colonia. Les autres lettres de localité de Colonia ne sont pas répertoriées.
+  - Wikipédia en anglais et photo E M-55411 : le petit M et l'inscription MELO désignent Melo. Il manque une liste des autres localités de Cerro Largo.
+  - Wikipédia en anglais : sur les plaques spéciales d'Artigas GAM, GBM et les séries correspondantes, la deuxième lettre désigne la localité. Il n'est pas précisé à quelle localité correspond A ou B.
+  - licenseplatemania : une plaque ancienne de Treinta y Tres porte à droite l'inscription CERRO CHATO. Aucun code alphabétique correspondant n'est indiqué.
+- Aucune attestation ne permet de savoir si Rocha utilise aujourd'hui lui aussi la deuxième lettre pour les municipios. matriculasdelmundo ne mentionne que le bandeau portant le nom. Aucune photo d'un bandeau de Rocha avec le nom d'un municipio n'a été trouvée.
+- La liste plus ancienne d'authorandbookinfo attribue, pour Maldonado, 4 à Piriápolis et omet Aiguá, Garzón et Solís. Le tableau ultérieur de Wikipédia en portugais ainsi que Wikipédia en anglais attribuent 4 à Aiguá, 7 à Piriápolis et 8 à Solís. C'est le tableau ultérieur qui a été retenu.
 
 ## Sources
 
@@ -78,37 +78,37 @@
 - https://www.imcanelones.gub.uy/noticias/los-municipios-canelones
 - https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/documentos/publicaciones/Codigos%20de%20Departamento%20y%20Localidad.pdf
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Canelones | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| B | prefix | letters | Maldonado | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. Maldonado n'est passé au format alphanumérique Mercosur que le 4.1.2019. |
-| C | prefix | letters | Rocha | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| D | prefix | letters | Treinta y Tres | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| E | prefix | letters | Cerro Largo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| F | prefix | letters | Rivera | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| G | prefix | letters | Artigas | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| H | prefix | letters | Salto | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| I | prefix | letters | Paysandú | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. worldlicenseplates : la lettre I est arrivée avec la série nationale à partir de 2000 ; les anciennes plaques de Paysandú pouvaient commencer par n'importe quelle lettre. |
-| J | prefix | letters | Río Negro | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| K | prefix | letters | Soriano | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| L | prefix | letters | Colonia | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| M | prefix | letters | San José | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| N | prefix | letters | Flores | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| O | prefix | letters | Florida | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| P | prefix | letters | Lavalleja | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| Q | prefix | letters | Durazno | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| R | prefix | letters | Tacuarembó | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. La même lettre figurait déjà sur de nombreuses anciennes plaques départementales. |
-| S | prefix | letters | Montevideo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être émis. worldlicenseplates : la lettre S est arrivée avec la série nationale à partir de 2000 ; les anciennes plaques de Montevideo ne portaient pas de lettre départementale. S figure aussi sur les plaques d'État émises de manière centralisée. |
-| BA | prefix | letters | Maldonado | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BB | prefix | letters | San Carlos | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BC | prefix | letters | Pan de Azúcar | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BD | prefix | letters | Aiguá | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BE | prefix | letters | Punta del Este | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BF | prefix | letters | Garzón | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BG | prefix | letters | Piriápolis | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
-| BH | prefix | letters | Solís | Maldonado | oui | Depuis 4.1.2019. La deuxième lettre après B désigne le municipio ; le nom figure en plus sur une bande sous la plaque. |
+| A | prefix | letters | Canelones | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| B | prefix | letters | Maldonado | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. Maldonado n'est passé au format alphanumérique Mercosur que le 4.1.2019. |
+| C | prefix | letters | Rocha | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| D | prefix | letters | Treinta y Tres | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| E | prefix | letters | Cerro Largo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| F | prefix | letters | Rivera | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| G | prefix | letters | Artigas | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| H | prefix | letters | Salto | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| I | prefix | letters | Paysandú | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. worldlicenseplates : la lettre I est apparue avec la série nationale introduite en 2000 ; les plaques plus anciennes de Paysandú pouvaient commencer par n'importe quelle lettre. |
+| J | prefix | letters | Río Negro | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| K | prefix | letters | Soriano | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| L | prefix | letters | Colonia | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| M | prefix | letters | San José | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| N | prefix | letters | Flores | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| O | prefix | letters | Florida | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| P | prefix | letters | Lavalleja | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| Q | prefix | letters | Durazno | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| R | prefix | letters | Tacuarembó | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. La même lettre figurait déjà sur de nombreuses plaques départementales plus anciennes. |
+| S | prefix | letters | Montevideo | Uruguay | oui | Première lettre de la série ABC 1234 ou ABC 123. Continue d'être attribuée. worldlicenseplates : la lettre S est apparue avec la série nationale introduite en 2000 ; les plaques plus anciennes de Montevideo ne portaient pas de lettre départementale. S figure aussi sur les plaques de l'État délivrées de façon centralisée. |
+| BA | prefix | letters | Maldonado | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BB | prefix | letters | San Carlos | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BC | prefix | letters | Pan de Azúcar | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BD | prefix | letters | Aiguá | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BE | prefix | letters | Punta del Este | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BF | prefix | letters | Garzón | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BG | prefix | letters | Piriápolis | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
+| BH | prefix | letters | Solís | Maldonado | oui | Depuis le 4.1.2019. La deuxième lettre, après B, désigne le municipio ; le nom figure en outre sur un bandeau sous la plaque. |
 | 1 | embedded | numbers | Maldonado | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
 | 2 | embedded | numbers | San Carlos | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |
 | 3 | embedded | numbers | Pan de Azúcar | Maldonado | non | Historique jusqu'au 3.1.2019. Premier chiffre après la lettre départementale B dans le format B 123·456 (depuis 1992). Le nom du municipio figurait en bas de la plaque. |

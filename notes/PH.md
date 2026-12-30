@@ -4,7 +4,7 @@
 Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter of government plates has carried the same regional letter.
 
 ## Dataset
-- Current regional letters, checked against English Wikipedia and AutoIndustriya (2023). On motorcycles the regional letter is the first letter, even if it is not at the front.
+- Current regional letters, checked against English Wikipedia and AutoIndustriya (2023). On motorcycles the regional letter is the first letter, even if it is not at the beginning.
 
 - Historical meanings of the same letters as separate objects with `is_active: false`.
 - Government plates: second letter, `position: embedded`.
@@ -22,4 +22,4 @@ Since the 2018 series, the first letter on passenger cars indicates the region o
 - The complete list of the 1933–1960 territorial codes is lacking; only Manila = 1 is documented.
 - Place names at the bottom of plates until 1976 and place prefixes such as PS for Pasay are not fully documented.
 - The sources differ on whether W currently also applies to passenger cars in Central Luzon. AutoIndustriya (2023) lists W alongside C and R for Region 3; English Wikipedia describes the new issue for motorcycles. The record is active; the vehicle class remains open.
-- On motorcycles the regional letter is not always at the beginning (formats such as 123ABC). The records are listed as `prefix` because the passenger car format ABC 1234 has the letter at the front; Wikipedia says that on motorcycles the first letter counts regardless of its position.
+- On motorcycles the regional letter is not always at the beginning (formats such as 123ABC). The records are listed as `prefix` because the passenger car format ABC 1234 has the letter at the beginning; Wikipedia says that on motorcycles the first letter counts regardless of its position.

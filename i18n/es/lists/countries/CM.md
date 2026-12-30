@@ -10,17 +10,17 @@
 
 # Camerún (CM)
 
-**Actual:** Desde 1985, dos letras al principio de la placa representan una de las diez regiones. Los códigos siguen activos. En 2008, las provincias pasaron a denominarse regiones; Los códigos siguieron siendo los mismos.
+**Actual:** Desde 1985, dos letras al principio de la placa representan una de las diez regiones. Los códigos siguen activos. En 2008 las provincias pasaron a denominarse regiones; los códigos no cambiaron.
 
-**Histórico:** Antes de 1985 una o dos iniciales. `C` fue válido para Centro-Sur hasta 1976, luego `CS`. Europlate denomina la serie de 1963/64 con `W` Región Occidental Buea, `N` Región Norte Garoua y `C` Región Central. Según rendszam.guru, `W` representaba la provincia conjunta del Noroeste y del Sudoeste.
+**Histórico:** Antes de 1985, una o dos letras iniciales. `C` se aplicó a Centre-Sud hasta 1976 y, después, `CS`. Europlate menciona la serie vigente a partir de 1963/64 con `W` Western Region Buea, `N` Northern Region Garoua y `C` Central Region. Según rendszam.guru, `W` correspondía a la entidad conjunta North-West and South-West Province.
 
 **No registrado:**
-- `AN`, `CA`, `IT`, `SN`, `RT` y abreviaturas diplomáticas: sin códigos geográficos.
-- `C` o `CM` en placas de la época del Trust francés y del antiguo sur de Camerún británico: símbolos de país o territorio, sin subdivisión. rendszam.guru dice específicamente que estas series no tenían códigos de área.
+- `AN`, `CA`, `IT`, `SN`, `RT` y códigos diplomáticos: no son códigos geográficos.
+- `C` y `CM` en las placas del período de administración fiduciaria francesa y del antiguo Camerún Meridional británico, respectivamente: distintivos del país o del territorio, no de una subdivisión. rendszam.guru afirma expresamente que estas series no tenían códigos territoriales.
 
 ## Lagunas
 
-No se encontró ningún código separado para Adamaoua, Extrême-Nord y una antigua provincia del Noroeste separada antes de 1985. La asignación de `W` no es consistente entre las fuentes.
+No se ha encontrado ningún código propio anterior a 1985 para Adamaoua, Extrême-Nord ni una antigua provincia del Noroeste diferenciada. La asignación de `W` no es uniforme entre las fuentes.
 
 ## Fuentes
 
@@ -38,24 +38,24 @@ No se encontró ningún código separado para Adamaoua, Extrême-Nord y una anti
 - https://blog.europlate.org.uk/2013/02/07/cameroons/
 - https://blog.europlate.org.uk/2018/12/13/early-africans-unearthed/
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AD | prefix | letters | Région de l'Adamaoua | Kamerun | sí | Desde 1985 prefijo de placas ordinarias. Hasta 2008 la unidad se llamó Provincia de l'Adamaoua. |
-| CE | prefix | letters | Région du Centre | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Centro. |
-| EN | prefix | letters | Région de l'Extrême-Nord | Kamerun | sí | Desde 1985. Hasta 2008 Provincia de l'Extrême-Nord. |
-| ES | prefix | letters | Région de l'Est | Kamerun | sí | Desde 1985. Hasta 2008 Provincia de l'Est. |
-| LT | prefix | letters | Région du Littoral | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Litoral. |
-| NO | prefix | letters | Région du Nord | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Norte. |
-| NW | prefix | letters | Région du Nord-Ouest | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Noroeste. |
-| OU | prefix | letters | Région de l'Ouest | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Oeste. |
-| SU | prefix | letters | Région du Sud | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Sur. |
-| SW | prefix | letters | Région du Sud-Ouest | Kamerun | sí | Desde 1985. Hasta 2008 Provincia del Suroeste. |
-| C | prefix | letters | Province du Centre-Sud | Kamerun | no | Históricamente para Centro-Sud hasta 1976, luego reemplazado por CS. La Europlate nombra C para la Región Central. |
-| CS | prefix | letters | Province du Centre-Sud | Kamerun | no | Históricamente desde 1976 hasta la introducción de los códigos de dos letras en 1985. |
+| AD | prefix | letters | Région de l'Adamaoua | Kamerun | sí | Prefijo de las placas ordinarias desde 1985. Hasta 2008 la entidad se llamaba Province de l'Adamaoua. |
+| CE | prefix | letters | Région du Centre | Kamerun | sí | Desde 1985. Hasta 2008, Province du Centre. |
+| EN | prefix | letters | Région de l'Extrême-Nord | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Extrême-Nord. |
+| ES | prefix | letters | Région de l'Est | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Est. |
+| LT | prefix | letters | Région du Littoral | Kamerun | sí | Desde 1985. Hasta 2008, Province du Littoral. |
+| NO | prefix | letters | Région du Nord | Kamerun | sí | Desde 1985. Hasta 2008, Province du Nord. |
+| NW | prefix | letters | Région du Nord-Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Northwest Province. |
+| OU | prefix | letters | Région de l'Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Province de l'Ouest. |
+| SU | prefix | letters | Région du Sud | Kamerun | sí | Desde 1985. Hasta 2008, Province du Sud. |
+| SW | prefix | letters | Région du Sud-Ouest | Kamerun | sí | Desde 1985. Hasta 2008, Southwest Province. |
+| C | prefix | letters | Province du Centre-Sud | Kamerun | no | Histórico, para Centre-Sud hasta 1976; después sustituido por CS. Europlate indica C para la Central Region. |
+| CS | prefix | letters | Province du Centre-Sud | Kamerun | no | Histórico, desde 1976 hasta la introducción de los códigos de dos letras en 1985. |
 | E | prefix | letters | Province de l'Est | Kamerun | no | Histórico, sistema anterior a 1985. |
 | L | prefix | letters | Province du Littoral | Kamerun | no | Histórico, sistema anterior a 1985. |
-| N | prefix | letters | Province du Nord | Kamerun | no | Sistema histórico anterior a 1985. Europlate confirma N para la región norte. |
+| N | prefix | letters | Province du Nord | Kamerun | no | Histórico, sistema anterior a 1985. Europlate confirma N para la región del Norte. |
 | O | prefix | letters | Province de l'Ouest | Kamerun | no | Histórico, sistema anterior a 1985. |
-| W | prefix | letters | North-West and South-West Province | Kamerun | no | Históricamente hasta 1985. rendszam.guru: código común de los antiguos territorios británicos. kingkong asigna W sólo al Sud-Oeste. Europlate: W = Región Occidental, Buea, placa W 2326 A de 1963. |
+| W | prefix | letters | North-West and South-West Province | Kamerun | no | Histórico hasta 1985. rendszam.guru: código común de los antiguos territorios británicos. kingkong asigna W solo a Sud-Ouest. Europlate: W = Western Region, Buea, placa W 2326 A de 1963. |

@@ -10,20 +10,20 @@
 
 # Ecuador (EC)
 
-**Actual:** Para vehículos con cuatro o más ruedas, la primera de tres letras indica la provincia del primer registro (24 letras, todas activas). La base es el Cuadro 1 de la normativa ANT (Res. 008-DIR-2017-ANT, reforma 2024), cotejado con la versión 2020 y Wikipedia.
+**Actual:** En los vehículos de cuatro o más ruedas, la primera de las tres letras indica la provincia de primera matriculación (24 letras, todas activas). La base es la tabla 1 del reglamento de la ANT (Res. 008-DIR-2017-ANT, reforma de 2024), cotejada con la versión de 2020 y con Wikipedia.
 
-**Histórico:** Se siguen aplicando las mismas letras provinciales. Las nuevas incorporaciones fueron `J` y `Y` a finales de 2007. No se encontraron códigos históricos propios con otros significados.
+**Histórico:** Siguen vigentes las mismas letras provinciales. A finales de 2007 se añadieron `J` e `Y`. No se encontraron códigos históricos propios con otro significado.
 
 **Casos especiales:**
 - La segunda letra indica el tipo de uso, no la región.
-- Según el art. 125, las placas de motocicletas vigentes se expiden a nivel nacional sin letras provinciales. En 2007, las placas de las motocicletas todavía llevaban la letra provincial.
-- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segundo lugar.
-- El escudo de la Comisión de Tránsito del Guayas en escudos del Guayas no es un código separado.
+- Según el art. 125, las placas actuales de motocicleta se asignan a escala nacional sin letra provincial. En 2007, las placas de motocicleta aún llevaban la letra provincial.
+- No registrados: `F` militares, diplomáticos `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segunda posición.
+- El escudo de la Comisión de Tránsito del Guayas en las placas de Guayas no constituye un código propio.
 
 **Lagunas:**
-- Los años de introducción de `K` (1989), `Q` (1998) y `Z` (2007) sólo están disponibles para Matrículas del Mundo y Plate Atlas.
-- Una tabla de registro-civil.ec contradice la tabla oficial y no fue utilizada.
-- Los identificadores regionales anteriores al sistema de letras (Matriculas del Mundo: letras desde 1979) no están documentados.
+- Los años de introducción de `K` (1989), `Q` (1998) y `Z` (2007) solo figuran en Matriculas del Mundo y Plate Atlas.
+- Una tabla de registro-civil.ec contradice la tabla oficial y no se ha utilizado.
+- No hay constancia de placas regionales anteriores al sistema de letras (Matriculas del Mundo: letras desde 1979).
 
 ## Fuentes
 
@@ -43,31 +43,31 @@
 - https://plateatlas.org/countries/ec/z/
 - http://www.worldlicenseplates.com/world/SA_ECUA.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Azuay | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| B | prefix | letters | Bolívar | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| C | prefix | letters | Carchi | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| E | prefix | letters | Esmeraldas | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| G | prefix | letters | Guayas | Ecuador | sí | Primera letra de la provincia de primera inscripción. Hasta la fundación de la provincia en 2007, abarcaba también la zona de la actual Santa Elena. |
-| H | prefix | letters | Chimborazo | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| I | prefix | letters | Imbabura | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| J | prefix | letters | Santo Domingo de los Tsáchilas | Ecuador | sí | Desde finales de 2007, tras la fundación de la provincia. Anteriormente el área utilizaba P (Pichincha). |
-| K | prefix | letters | Sucumbíos | Ecuador | sí | Letra de provincia. Introducción en 1989 sólo documentada en Matriculas del Mundo y Plate Atlas. |
-| L | prefix | letters | Loja | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| M | prefix | letters | Manabí | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| N | prefix | letters | Napo | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| O | prefix | letters | El Oro | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| P | prefix | letters | Pichincha | Ecuador | sí | Primera letra de la provincia de primera inscripción. También para Santo Domingo hasta finales de 2007. |
-| Q | prefix | letters | Francisco de Orellana | Ecuador | sí | Letra de provincia. Introducido en 1998 sólo documentado en Matriculas del Mundo y Plate Atlas. Wikipedia llama a la provincia Orellana. |
-| R | prefix | letters | Los Ríos | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| S | prefix | letters | Pastaza | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| T | prefix | letters | Tungurahua | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| U | prefix | letters | Cañar | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| V | prefix | letters | Morona Santiago | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| W | prefix | letters | Galápagos | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| X | prefix | letters | Cotopaxi | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
-| Y | prefix | letters | Santa Elena | Ecuador | sí | Desde finales de 2007, tras la fundación de la provincia. Anteriormente se utilizaba la zona G (Guayas). |
-| Z | prefix | letters | Zamora Chinchipe | Ecuador | sí | Primera letra de la provincia de primera inscripción. Año de introducción no probado independientemente; Matrículas del Mundo y Plate Atlas mención 2007. |
+| A | prefix | letters | Azuay | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| B | prefix | letters | Bolívar | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| C | prefix | letters | Carchi | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| E | prefix | letters | Esmeraldas | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| G | prefix | letters | Guayas | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. Hasta la creación de la provincia en 2007, utilizada también para el territorio de la actual Santa Elena. |
+| H | prefix | letters | Chimborazo | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| I | prefix | letters | Imbabura | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| J | prefix | letters | Santo Domingo de los Tsáchilas | Ecuador | sí | Desde finales de 2007, tras la creación de la provincia. Anteriormente, el territorio utilizaba P (Pichincha). |
+| K | prefix | letters | Sucumbíos | Ecuador | sí | Letra provincial. Introducción en 1989 documentada solo en Matriculas del Mundo y Plate Atlas. |
+| L | prefix | letters | Loja | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| M | prefix | letters | Manabí | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| N | prefix | letters | Napo | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| O | prefix | letters | El Oro | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| P | prefix | letters | Pichincha | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. Hasta finales de 2007, utilizada también para Santo Domingo. |
+| Q | prefix | letters | Francisco de Orellana | Ecuador | sí | Letra provincial. Introducción en 1998 documentada solo en Matriculas del Mundo y Plate Atlas. Wikipedia llama Orellana a la provincia. |
+| R | prefix | letters | Los Ríos | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| S | prefix | letters | Pastaza | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| T | prefix | letters | Tungurahua | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| U | prefix | letters | Cañar | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| V | prefix | letters | Morona Santiago | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| W | prefix | letters | Galápagos | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| X | prefix | letters | Cotopaxi | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. |
+| Y | prefix | letters | Santa Elena | Ecuador | sí | Desde finales de 2007, tras la creación de la provincia. Anteriormente, el territorio utilizaba G (Guayas). |
+| Z | prefix | letters | Zamora Chinchipe | Ecuador | sí | Primera letra, que indica la provincia de primera matriculación. Año de introducción no documentado de forma independiente; Matriculas del Mundo y Plate Atlas indican 2007. |

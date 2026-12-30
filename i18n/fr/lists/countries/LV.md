@@ -1,10 +1,10 @@
 # Lettonie (LV)
 
-- Continent: Europe
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`LV.json`](../../data/countries/LV.json)
-- Notes: [`LV.md`](../../notes/LV.md)
-- Sources: [`LV.md`](../../sources/LV.md)
+- Continent : Europe
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`LV.json`](../../data/countries/LV.json)
+- Notes : [`LV.md`](../../notes/LV.md)
+- Sources : [`LV.md`](../../sources/LV.md)
 
 ## Informations complémentaires
 
@@ -12,12 +12,12 @@
 
 **Résultat : `[]`.** Aucun code régional alphabétique n'a été trouvé.
 
-**Actuellement :** AB-1234 sans référence régionale. Les séries spéciales (taxi TE/TX/TQ, électrique EX/EY, etc.) ne sont pas géographiques.
+**Actuel :** AB-1234 sans signification régionale. Les séries spéciales (taxi TE/TX/TQ, électrique EX/EY, etc.) ne sont pas géographiques.
 
 **Caractéristiques régionales qui ne peuvent pas être représentées sous forme de code (1926–1940) :**
-Le lieu d'immatriculation découlait de la plage de numéros ; dans les années 1930, le nom de la localité figurait en outre sur la plaque arrière. Les plages de numéros pour voitures/camions selon rendszam.guru :
+Le lieu d'immatriculation se déduisait de la plage de numéros ; dans les années 1930, le nom de la localité figurait en outre sur la plaque arrière. Les plages de numéros pour voitures particulières/camions selon rendszam.guru :
 
-| Lieu | 1926–1930 | 1931–1936 | 1937–1940 |
+| Ort | 1926–1930 | 1931–1936 | 1937–1940 |
 | --- | --- | --- | --- |
 | Rīga | 1–1500 | 1–5000 | 1–10000 |
 | Liepāja | 1501–1800 | 5001–5300 | 10001–11000 |
@@ -26,7 +26,7 @@ Le lieu d'immatriculation découlait de la plage de numéros ; dans les années 
 | Daugavpils | 2201–2300 | 5601–5800 | 12001–12500 |
 | Jelgava | – | 5801–6000 | 12501–13000 |
 | Kuldīga | – | 6001–6100 | 13001–13500 |
-| Jēkabpils | – | 3101–6150 (ainsi dans la source, apparemment une erreur) | 13501–14000 |
+| Jēkabpils | – | 3101–6150 (tel quel dans la source, apparemment une erreur) | 13501–14000 |
 | Tukums | – | 6151–6250 | 14001–14500 |
 | Madona | – | 6251–6400 | 14501–15000 |
 | Valmiera | – | 6401–6500 | 15001–15500 |
@@ -37,7 +37,7 @@ Le lieu d'immatriculation découlait de la plage de numéros ; dans les années 
 
 D'autres sources (autogallery.org.ru) indiquent des plages en partie différentes.
 
-**Lacunes:** Il manque une liste complète des noms de lieux figurant sur les plaques avant 1926. Les codes soviétiques (ЛА, ЛТ, LA) ne désignaient que la république.
+**Lacunes :** Il manque une liste complète des noms de localités figurant sur les plaques avant 1926. Les codes soviétiques (ЛА, ЛТ, LA) désignaient uniquement la république.
 
 ## Sources
 
@@ -53,6 +53,6 @@ D'autres sources (autogallery.org.ru) indiquent des plages en partie différente
 - https://rus.delfi.lv/life/56196060/auto/43757150/adskiy-bronevik-p-dlya-pyanic-i-20-let-evrostandartam-istoriya-latviyskih-avtomobilnyh-nomerov
 - http://www.autogallery.org.ru/i/ynomlag.htm
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

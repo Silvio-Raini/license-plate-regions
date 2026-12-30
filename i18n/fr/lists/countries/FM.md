@@ -1,23 +1,23 @@
 # États fédérés de Micronésie (FM)
 
-- Continent: Océanie
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`FM.json`](../../data/countries/FM.json)
-- Notes: [`FM.md`](../../notes/FM.md)
-- Sources: [`FM.md`](../../sources/FM.md)
+- Continent : Océanie
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`FM.json`](../../data/countries/FM.json)
+- Notes : [`FM.md`](../../notes/FM.md)
+- Sources : [`FM.md`](../../sources/FM.md)
 
 ## Informations complémentaires
 
 # États fédérés de Micronésie (FM)
 
-**Actuellement:** Chuuk, Kosrae, Pohnpei et Yap émettent leurs propres plaques. Le Wikipédia allemand indique que le nom de l'État figure généralement sur la plaque. L'orthographe exacte imprimée n'est pas systématiquement citée pour les quatre États dans les pages consultées. Ce n'est donc pas un objet de code.
+**Actuel :** Chuuk, Kosrae, Pohnpei et Yap délivrent leurs propres plaques. Selon Wikipédia en allemand, le nom de l'État figure en règle générale sur la plaque. Pour les quatre États, la graphie exacte imprimée n'est pas citée de manière uniforme dans les pages consultées. D'où l'absence d'objet de code.
 
-**Non enregistré:** Le FSM sur les plaques gouvernementales représente le gouvernement fédéral. Les PV et CV sur les anciennes plaques Pohnpei sont des types de véhicules. Les abréviations d'aéroport telles que KSA, PNI ou TRK ne sont pas des codes de plaque d'immatriculation.
+**Non enregistré :** Sur les plaques gouvernementales, FSM désigne le gouvernement fédéral. PV et CV, sur les plaques plus anciennes de Pohnpei, désignent des types de véhicules. Les codes d'aéroport comme KSA, PNI ou TRK ne sont pas des codes d'immatriculation.
 
-**Lacunes:**
-- Libellé des noms d'État sur les plaques actuelles non citées pour chaque État.
-- Listes des municipalités de Pohnpei non récupérées.
-- Les noms historiques Truk et Ponape uniquement à titre historique, et non comme inscriptions de plaques documentées dans les pages lues.
+**Lacunes :**
+- Libellé des noms d'État sur les plaques actuelles non cité pour tous les États.
+- Listes des communes de Pohnpei non consultées.
+- Dans les pages lues, les noms historiques Truk et Ponape n'apparaissent que comme éléments de l'histoire, et non comme inscriptions attestées sur des plaques.
 
 ## Sources
 
@@ -27,6 +27,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Federated_States_of_Micronesia
 - https://matriculasdelmundo.com/en/micronesia.html
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

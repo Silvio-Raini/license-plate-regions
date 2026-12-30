@@ -16,5 +16,5 @@ Deux systèmes. En Cisjordanie, depuis juillet 2018, cinq chiffres et une lettre
 - En juin 2018, le porte-parole du ministère a déclaré que la nouvelle lettre ne désignait aucune région. La répartition de juillet 2018 et les sources ultérieures attribuent les lettres aux directions. Le jeu de données suit la répartition de juillet 2018.
 - matriculasdelmundo attribue les anciens chiffres `8` et `9` de façon plus restrictive et cite un chiffre `2`. Wikipédia et ROADPOL citent `1`/`3`, `4`/`7`, `5`/`6`, `8`/`9`. Le chiffre `2` n'est pas inclus.
 - Wikipédia en arabe omet le code `ד` de Gaza. Il figure dans le jeu de données d'après Wikipédia en anglais.
-- Le guide ROADPOL montre des exemples de plaques portant la lettre `I`, sans attribution. `I` n'est pas inclus.
+- Le guide ROADPOL montre des exemples de plaques portant la lettre `I`, sans attribution. La lettre `I` n'est pas incluse.
 - Une série de plaques palestiniennes distincte pour 1948–1967 n'existe dans Wikipédia en anglais que sous la forme d'un titre de section.

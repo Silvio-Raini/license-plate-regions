@@ -28,4 +28,4 @@ Wikipedia en alemán y las páginas saharauis de Wikipedia describen el formato 
 ## Lagunas
 - El significado regional de los pares de dígitos saharauis no está documentado de forma fiable.
 - Al margen de las listas de Wikipedia y los resúmenes de prensa, no se ha comprobado en ningún reglamento si el `89` se asigna realmente.
-- Para antes de 1983, una lista de coleccionista indica `77` y `87` para Laâyoune. La lista es incompleta y contradictoria, por lo que no se ha incorporado.
+- Para el período anterior a 1983, una lista de coleccionista indica `77` y `87` para Laâyoune. La lista es incompleta y contradictoria, por lo que no se ha incorporado.

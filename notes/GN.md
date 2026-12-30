@@ -1,6 +1,6 @@
 # Guinea (GN)
 
-**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small print on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list.
+**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small characters on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list.
 
 **Historical 1994–2021:** Wikipedia documents only `RC` for Conakry. For 1994, Matriculas del Mundo gives the natural regions `GF`, `GM`, `HG`, `MG` and `RC`. World License Plates gives `BO`, `CO`, `NZ`, `MG`, `RC`. These letters are included, each with a source reference. The allocations partly contradict each other (natural region versus prefecture).
 

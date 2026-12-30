@@ -10,9 +10,9 @@
 
 # Ciudad del Vaticano (VA)
 
-**Actual:** SCV (vehículos estatales) y CV (vehículos privados) con números. Estas son categorías de vehículos, no regiones.
+**Actual:** SCV (vehículos del Estado) y CV (vehículos privados) con dígitos. Son categorías de vehículos, no regiones.
 
-**Histórico:** Desde 1930 “S.C.V.”. Nunca los códigos de la región, por lo tanto `[]`.
+**Histórico:** «S.C.V.» desde 1930. Nunca ha habido códigos regionales, de ahí `[]`.
 
 ## Fuentes
 
@@ -21,6 +21,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Vatican_City
 - https://it.wikipedia.org/wiki/Targhe_d%27immatricolazione_della_Citt%C3%A0_del_Vaticano
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

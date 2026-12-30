@@ -4,7 +4,7 @@
 
 **Conjunto de datos:** 25 registros, todos históricos.
 
-- 15 placas provinciales 1906–1951 (las últimas sustituidas a más tardar en 1956), incluidas las series siguientes `GZ`, `GX`, `HZ`, `HX`.
+- 15 placas provinciales 1906–1951 (las últimas sustituidas a más tardar en 1956), incluidas las series complementarias `GZ`, `GX`, `HZ`, `HX`.
 - 10 letras de zona de las placas temporales (1957/58–1998).
 
 ## Casos especiales

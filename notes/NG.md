@@ -26,11 +26,11 @@ Before 1992 there were regional and city codes. The following are documented and
 ## Not recorded
 - Government, military, police, diplomatic, consular and dealer plates.
 - Personalized plates.
-- The BA and LA given in a Wikipedia table have not been adopted as separate civilian codes; in the current format, the state appears on the plate by name.
+- BA and LA, as given in a Wikipedia table, have not been adopted as separate civilian codes; in the current format, the state appears on the plate by name.
 
 ## Gaps
 - There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, based solely on a vehicle having been photographed in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
 - Not adopted from the 2010 list because the place given is ambiguous: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - The 2010 list assigns KAA to Oka or Akoko South and KAK to Ikare or Akoko North East. Later Ondo lists assign KAA to Ikare and KAK to Oka. The later assignment has been adopted as current; any earlier change of meaning is not listed separately as a historical record.
-- Whether EKD and DWN were still issued after 2011 is documented only by 2020 lists, not by an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
+- The only evidence as to whether EKD and DWN were still issued after 2011 comes from 2020 lists, not from an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
 - No complete official FRSC list of LGA codes could be retrieved.

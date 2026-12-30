@@ -10,21 +10,21 @@
 
 # Kosovo (XK)
 
-**Current system:** RKS plates (since December 6, 2010) with two-digit region code 01-07 at the front (`prefix`, `numbers`), according to administrative instructions MPB 01/2026. `region_name` is Albanian, the Serbian name is in `notes`.
+**Current system:** RKS plates (since 06.12.2010) with a two-digit regional code 01–07 at the front (`prefix`, `numbers`), according to Administrative Instruction MPB 01/2026. `region_name` is in Albanian; the Serbian name is given in `notes`.
 
-**Special features:**
-- 01 (Prishtinë) additionally has four-digit serial numbers 1001–9999.
-- UNMIK plates “KS” (1999 to around 2020) did not show a region and are not recorded.
+**Special features**
+- 01 (Prishtinë) also has four-digit serial numbers 1001–9999.
+- UNMIK “KS” plates (1999 to about 2020) showed no region and are not recorded.
 
-**Historical:** Yugoslavian or Serbian abbreviations PR, KM, PE, PZ, UR, GL, ĐA, DJ, TM, PJ.
+**Historical:** Yugoslav or Serbian codes PR, KM, PE, PZ, UR, GL, ĐA, DJ, TM, PJ.
 
-**Gaps:**
-- The year of the renaming TM → KM is inconsistent (1989 or 1991).
-- The issuing periods of PJ are not documented.
+**Gaps**
+- The year given for the TM → KM renaming is inconsistent (1989 or 1991).
+- The periods during which PJ was issued are not documented.
 
 ## Sources
 
-# Sources XK (retrieved 30.12.2026)
+# Sources XK (Kosovo), retrieved 30.12.2026
 
 ## Official sources
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf
@@ -40,24 +40,24 @@
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | prefix | numbers | Prishtinë | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Pristina. For 01 there are additional four-digit serial numbers (1001-9999). |
-| 02 | prefix | numbers | Mitrovicë | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Kosovska Mitrovica. |
-| 03 | prefix | numbers | Pejë | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Peć. |
-| 04 | prefix | numbers | Prizren | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Prizren. |
-| 05 | prefix | numbers | Ferizaj | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Uroševac. |
-| 06 | prefix | numbers | Gjilan | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Gnjilane. |
-| 07 | prefix | numbers | Gjakovë | Kosovo | yes | Region code on RKS plates (since December 6, 2010); Serbian Đakovica. |
-| PR | prefix | letters | Prishtinë | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Priština). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| KM | prefix | letters | Mitrovicë | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Kosovska Mitrovica). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| PE | prefix | letters | Pejë | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Peć). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| PZ | prefix | letters | Prizren | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Prizren). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| UR | prefix | letters | Ferizaj | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Uroševac). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| GL | prefix | letters | Gjilan | Kosovo | no | Historical. Yugoslavian/Serbian abbreviation (Gnjilane). In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| ĐA | prefix | letters | Gjakovë | Kosovo | no | Historical. Serbian abbreviation (Đakovica), successor to DJ from 2011. In Kosovo only RKS plates are valid; Serbia has promised to stop issuing such abbreviations in 2022. |
-| DJ | prefix | letters | Gjakovë | Kosovo | no | Historical. Yugoslavian abbreviation (Đakovica), replaced by ĐA in 2011. No longer reissued. |
-| TM | prefix | letters | Mitrovicë | Kosovo | no | Historical. Yugoslavian abbreviation for Titova Mitrovica; replaced by KM around 1989/1991 (sources disagree). No longer reissued. |
-| PJ | prefix | letters | Podujevë | Kosovo | no | Historical. Yugoslavian abbreviation (Podujevo). No longer reissued. |
+| 01 | prefix | numbers | Prishtinë | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Priština. There are also four-digit serial numbers (1001–9999) for 01. |
+| 02 | prefix | numbers | Mitrovicë | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Kosovska Mitrovica. |
+| 03 | prefix | numbers | Pejë | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Peć. |
+| 04 | prefix | numbers | Prizren | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Prizren. |
+| 05 | prefix | numbers | Ferizaj | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Uroševac. |
+| 06 | prefix | numbers | Gjilan | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Gnjilane. |
+| 07 | prefix | numbers | Gjakovë | Kosovo | yes | Regional code on RKS plates (since 06.12.2010); in Serbian, Đakovica. |
+| PR | prefix | letters | Prishtinë | Kosovo | no | Historical. Yugoslav/Serbian code (Priština). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| KM | prefix | letters | Mitrovicë | Kosovo | no | Historical. Yugoslav/Serbian code (Kosovska Mitrovica). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| PE | prefix | letters | Pejë | Kosovo | no | Historical. Yugoslav/Serbian code (Peć). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| PZ | prefix | letters | Prizren | Kosovo | no | Historical. Yugoslav/Serbian code (Prizren). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| UR | prefix | letters | Ferizaj | Kosovo | no | Historical. Yugoslav/Serbian code (Uroševac). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| GL | prefix | letters | Gjilan | Kosovo | no | Historical. Yugoslav/Serbian code (Gnjilane). Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| ĐA | prefix | letters | Gjakovë | Kosovo | no | Historical. Serbian code (Đakovica), successor to DJ from 2011. Only RKS plates are now valid in Kosovo; in 2022 Serbia pledged to stop issuing such codes. |
+| DJ | prefix | letters | Gjakovë | Kosovo | no | Historical. Yugoslav code (Đakovica), replaced by ĐA in 2011. No longer issued for new registrations. |
+| TM | prefix | letters | Mitrovicë | Kosovo | no | Historical. Yugoslav code for Titova Mitrovica; replaced by KM around 1989/1991 (sources disagree). No longer issued for new registrations. |
+| PJ | prefix | letters | Podujevë | Kosovo | no | Historical. Yugoslav code (Podujevo). No longer issued for new registrations. |

@@ -10,10 +10,10 @@
 **Contradictions in the sources**
 - totalcar.hu interprets the two digits of 1922 as the year of issue; two other sources interpret them as district blocks. The district blocks have been adopted.
 - 80–94: one source assigns the block to Budapest, another to the surrounding area.
-- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably CU). AQ and BQ, which can only be inferred from stated ranges, are absent.
+- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably CU). AQ and BQ, which are derived solely from stated ranges, are absent.
 - The later use of C and J series for Budapest is noted in `notes`, without a second record.
 
 **Gaps**
-- Single-letter codes for state vehicles in 1933–1945 (district-based) and military, police and postal codes are excluded as plates of public authorities.
+- Single-letter codes for state vehicles in 1933–1945 (district-based) and codes for the military, police and postal service are excluded as plates of public authorities.
 - C for Croatia-Slavonia (1910) and an uncertain M (Miskolc) are insufficiently documented and are absent.
 - Several 1933 codes rely on a single source (e.g. AX, VK).

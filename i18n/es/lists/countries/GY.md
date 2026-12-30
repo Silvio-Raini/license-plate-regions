@@ -10,13 +10,13 @@
 
 # Guyana (GY)
 
-**Actual:** Sin códigos de región. Blanco sobre negro. La primera letra indica la clase de vehículo (P privado, H coche de alquiler/taxi, B autobús, G mercancías, C motocicleta, T remolque). Las siguientes letras son la serie temporal, no la región. La Guayana Francesa no pertenece aquí; está registrado bajo FR.
+**Actual:** Sin códigos regionales. Blanco sobre negro. La primera letra indica la clase de vehículo (P privado, H automóvil de alquiler/taxi, B autobús, G mercancías, C motocicleta, T remolque). Las letras siguientes indican la serie cronológica, no la región. La Guayana Francesa no corresponde a este apartado; está registrada en FR.
 
-**Histórico:** Tampoco se encontraron códigos de matrícula regionales para la Guayana Británica. Por lo tanto `[]`.
+**Histórico:** Tampoco se encontraron códigos regionales de placa para la Guayana Británica. De ahí `[]`.
 
-**Casos especiales:** Los diplomáticos `DPL`/`DC`, Defensa `DFB` y State Pool `CRG` no son geográficos.
+**Casos especiales:** Los códigos de diplomáticos `DPL`/`DC`, defensa `DFB` y parque automotor estatal `CRG` no son geográficos.
 
-**Lagunas:** No está documentado si series anteriores alguna vez mostraron una ubicación en la placa. Las letras seriales indican la hora y no la región.
+**Lagunas:** No está documentado si las series anteriores mostraron alguna vez una localidad en la placa. Las letras de serie indican el período, no la región.
 
 ## Fuentes
 
@@ -27,6 +27,6 @@
 - https://matriculasdelmundo.com/guyana.html
 - https://plateatlas.org/compare/gy-vs-sr/
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

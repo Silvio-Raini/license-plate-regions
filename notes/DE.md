@@ -3,24 +3,24 @@
 ## System
 
 - The distinguishing code (1–3 letters, which may include Ä, Ö, Ü) comes first and denotes the registration district (rural district or independent city).
-- Since 1 November 2012, a district may issue several codes (license plate liberalization, “former plate codes”). A code may also belong to several districts.
+- Since 1 November 2012, a district has been allowed to issue several codes (license plate liberalization, “former plate codes”). A code may also belong to several districts.
 
 ## State of the data
 
 769 codes: 714 active, 55 inactive.
 
-- Inactive: 52 codes being phased out, plus OVP, UER and WBG (designated according to the KBA, but not issued).
+- Inactive: 52 codes being phased out, plus OVP, UER and WBG (according to the KBA, designated but not issued).
 - 28 active codes are additionally being phased out in a former district (e.g. AM, C, L, HZ). This is noted in `notes`.
 
 ## Modelling
 
 - One object per code. Multiple districts are listed in `region_name` separated by “ / ”; for BK, two federal states are also listed in `parent_region`.
-- Past abolitions, in individual former districts, of a code that is still active today (apart from those listed by the KBA) are not recorded.
+- Past abolitions of a still-active code in individual former districts (apart from those listed by the KBA) are not recorded.
 
 ## Special cases
 
 - SNH: active again since 01.10.2026 (still listed as being phased out in the KBA list of 16.04.2026).
-- VIB: district of Mühldorf a.Inn added (issue documented since 02.01.2019, missing from the KBA list).
+- VIB: district of Mühldorf a.Inn added (documented as having been issued since 02.01.2019; missing from the KBA list).
 - MU (district of Munich, since 19.01.2026) and MUC (city of Munich) are new codes.
 - BU, SPR, NRÜ: return in the Region Hannover announced for 2027; still `is_active: false`.
 

@@ -1,14 +1,14 @@
 # Jersey (JE)
 
-- Continent: Europe
-- Entrées: 2 (2 actifs, 0 inactifs)
-- Données: [`JE.json`](../../data/countries/JE.json)
-- Notes: [`JE.md`](../../notes/JE.md)
-- Sources: [`JE.md`](../../sources/JE.md)
+- Continent : Europe
+- Entrées : 2 (2 actives, 0 inactive)
+- Données : [`JE.json`](../../data/countries/JE.json)
+- Notes : [`JE.md`](../../notes/JE.md)
+- Sources : [`JE.md`](../../sources/JE.md)
 
 ## Informations complémentaires
 
-# Jersey (JE)
+# JE (Jersey)
 
 2 entrées, toutes deux actives.
 
@@ -25,9 +25,9 @@
 - https://www.gov.je/SiteCollectionDocuments/Travel%20and%20transport/Guide%20to%20Jersey%20registration%20plates.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Jersey
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| J | prefix | letters | Jersey | Jersey | oui | Désigne l'ensemble de l'île ; J suivi d'au plus six chiffres (depuis 1915 environ). |
+| J | prefix | letters | Jersey | Jersey | oui | Désigne l'ensemble de l'île ; J suivi de six chiffres au maximum (depuis 1915 environ). |
 | JSY | prefix | letters | Jersey | Jersey | oui | Désigne l'ensemble de l'île ; série JSY 1 à JSY 999. |

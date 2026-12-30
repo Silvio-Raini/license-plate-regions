@@ -11,22 +11,22 @@
 # Egypt (EG)
 
 ## Current system
-Since August 2008, private plates have had numbers and Arabic letters. The letters are on the right of the plate, hence `suffix`. The code letter is the first letter or the first pair of letters in Arabic reading order. The remaining letters are free.
+Since August 2008, private plates have carried digits and Arabic letters. The letters are on the right of the plate, hence `suffix`. The identifying letter is the first letter, or the first pair of letters, in Arabic reading order. The remaining letters are variable.
 
-Cairo and Giza do not have a fixed code. Cairo can be recognized by its format of three numbers and three letters, Giza by its format of four numbers and two letters. Therefore they are not included as code in the data set.
+Cairo and Giza have no fixed identifying letter. Cairo can be recognized by the format of three digits and three letters, Giza by four digits and two letters. They therefore do not appear as codes in the dataset.
 
 ## Dataset
-25 entries, all active. Latin equivalents of the transport authority are in `notes`; Since the early changeover, only the Arabic letters have appeared on the plate itself.
+25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; since the early changeover, only the Arabic letters have appeared on the plate itself.
 
 ## Not recorded
 - Army, police, diplomats, customs plates.
-- The free series letters.
+- The variable series letters.
 - Class colors.
 
 ## Gaps
-- The English Wikipedia table contains rows `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` and `ط ن` without governorate names. The Arabic Wikipedia and Masrawy do not assign these pairs to any governorate. Not recorded.
-- Before 2008, according to the main sources, the plates were purely numerical and registered by governorate, with no code on the plate. A single overview mentions Latin abbreviations such as `C`, `ALX` and `GZ` on older plates. This has not been checked against a second source and is therefore not recorded.
-- The sources say differently whether the plates for Asyut say `ى` or `ي`. The data record says `ى`.
+- The table on the English Wikipedia contains the rows `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` and `ط ن` without governorate names. The Arabic Wikipedia and Masrawy do not allocate these pairs to any governorate. Not included.
+- According to the main sources, plates before 2008 were purely numeric and registered by governorate, with no code on the plate. A single overview mentions Latin abbreviations such as `C`, `ALX` and `GZ` on older plates. This has not been checked against a second source and is therefore not recorded.
+- The sources differ on whether plates for Asyut carry `ى` or `ي`. The dataset uses `ى`.
 
 ## Sources
 
@@ -40,26 +40,26 @@ Cairo and Giza do not have a fixed code. Cairo can be recognized by its format o
 - https://nemarmasr.wordpress.com/تفصيل-الحروف-والأرقام-لكل-محافظة/
 - https://openvan.camp/en/license-plates/egypt
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| س | suffix | letters | Alexandria | Ägypten | yes | Since 2008. First letter of the letter group; the remaining letters are free. Latin equivalent of the Transport Authority: S. |
+| س | suffix | letters | Alexandria | Ägypten | yes | Since 2008. First letter of the letter group; the remaining letters are variable. Latin equivalent given by the traffic authority: S. |
 | ق | suffix | letters | Qalyubia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: K. |
 | ر | suffix | letters | Sharqia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: R. |
 | م | suffix | letters | Monufia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: M. |
 | ب | suffix | letters | Beheira | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: B. |
 | د | suffix | letters | Dakahlia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: D. |
-| ع | suffix | letters | Gharbia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: E. An older version from 2009 states differently غ; The later sources are decisive. |
-| ل | suffix | letters | Kafr El Sheikh | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: L. An older version from 2009 states differently ك; The later sources are decisive. |
+| ع | suffix | letters | Gharbia | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: E. An older account from 2009 instead gives غ; the later sources are authoritative. |
+| ل | suffix | letters | Kafr El Sheikh | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: L. An older account from 2009 instead gives ك; the later sources are authoritative. |
 | ف | suffix | letters | Faiyum | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: F. |
 | و | suffix | letters | Beni Suef | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: W. |
 | ن | suffix | letters | Minya | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: N. |
-| ى | suffix | letters | Asyut | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: Y. Sources also write the letter ي. |
+| ى | suffix | letters | Asyut | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: Y. Sources also write the letter as ي. |
 | هـ | suffix | letters | Sohag | Ägypten | yes | Since 2008. First letter of the letter group. Latin equivalent: H. |
-| ص أ | suffix | letters | Qena | Ägypten | yes | Since 2008. The first two letters; the third is free. Latin equivalent: C A. |
-| ص ق | suffix | letters | Luxor | Ägypten | yes | Since 2008. The first two letters; the third is free. Latin equivalent: C K. |
-| ص و | suffix | letters | Aswan | Ägypten | yes | Since 2008. The first two letters; the third is free. Latin equivalent: C W. |
+| ص أ | suffix | letters | Qena | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C A. |
+| ص ق | suffix | letters | Luxor | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C K. |
+| ص و | suffix | letters | Aswan | Ägypten | yes | Since 2008. The first two letters; the third is variable. Latin equivalent: C W. |
 | ط د | suffix | letters | Damietta | Ägypten | yes | Since 2008. First letter ط for the canal and border group, second letter for the governorate. Latin equivalent: T D. |
 | ط ع | suffix | letters | Port Said | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T E. |
 | ط ص | suffix | letters | Ismailia | Ägypten | yes | Since 2008. First letter ط, second letter for the governorate. Latin equivalent: T C. |

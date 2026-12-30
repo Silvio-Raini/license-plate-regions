@@ -47,7 +47,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 
 ## Quellen
 
-# Quellen NG
+# Quellen NG (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nigeria
 - https://en.wikipedia.org/wiki/Local_government_areas_of_Nigeria

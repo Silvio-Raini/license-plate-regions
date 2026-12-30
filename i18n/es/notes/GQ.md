@@ -12,4 +12,4 @@
 
 ## Lagunas
 
-Djibloho, creada en 2017 a partir de Wele-Nzas, no tiene código de placa en Wikipedia, OpenVan ni globallicenseplates. rendszam.guru indica DJ; no se ha incluido por falta de una segunda confirmación. Según rendszam.guru, en el sistema de 1980 no se expedían placas en Annobón. matriculasdelmundo menciona un código temprano GE; solo rendszam.guru ofrece una datación más precisa.
+Djibloho, creada en 2017 a partir de Wele-Nzas, no tiene código de placa en Wikipedia, OpenVan ni globallicenseplates. rendszam.guru indica DJ; no se ha incluido por falta de una segunda confirmación. Según rendszam.guru, en el sistema de 1980 no se expedían placas en Annobón. matriculasdelmundo menciona un código GE de época temprana; solo rendszam.guru ofrece una datación más precisa.

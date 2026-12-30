@@ -1,7 +1,7 @@
 # Islas Turcas y Caicos (TC)
 
 - Continente: América del Norte
-- Registros: 7 (6 activos, 1 inactivos)
+- Registros: 7 (6 activos, 1 inactivo)
 - Datos: [`TC.json`](../../data/countries/TC.json)
 - Notas: [`TC.md`](../../notes/TC.md)
 - Fuentes: [`TC.md`](../../sources/TC.md)
@@ -10,13 +10,13 @@
 
 # Islas Turcas y Caicos (TC)
 
-**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propia placa. A la izquierda hay un motivo isleño. Para providenciales, el nombre de isla anunciado también está documentado. El número de serie es numérico.
+**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propia placa. A la izquierda figura un motivo de la isla. Para Providenciales también está documentado el nombre de la isla escrito íntegramente. El número de serie es numérico.
 
-**Histórico:** Prefijo TC en señales más antiguas, territorio, ninguna isla. Alrededor de 2000 pequeños símbolos de esquinas; una asignación a islas no está documentada.
+**Histórico:** Prefijo TC en placas más antiguas; designa el territorio y no una isla concreta. Hacia el año 2000, pequeños símbolos en las esquinas; no está documentada ninguna vinculación con las islas.
 
 **Lagunas:**
-- si Grand Turk, Caicos del Norte, Caicos Medio, Salt Cay y Caicos del Sur imprimen el nombre de la isla además del motivo.
-- Conciencia: significado de los símbolos de las esquinas de la serie alrededor del año 2000.
+- Determinar si Grand Turk, North Caicos, Middle Caicos, Salt Cay y South Caicos imprimen el nombre de la isla además del motivo.
+- Significado de los símbolos de las esquinas en la serie de alrededor del año 2000.
 
 ## Fuentes
 
@@ -29,14 +29,14 @@
 - https://globallicenseplates.com/en/countries/turks-and-caicos/
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Prefijo de territorio histórico, incluido 1978 y en placas de vehículos comerciales y de alquiler más antiguas. |
-| Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo de la izquierda: cactus. |
-| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo izquierda: playa; La placa de ejemplo 19532 indica el nombre de la isla. |
-| North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: campos verdes. |
-| Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: cestería. |
-| Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: salinas. |
-| South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: langosta. |
+| TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Prefijo territorial histórico, usado, entre otros casos, en 1978 y en placas más antiguas de vehículos de alquiler y de vehículos comerciales. |
+| Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cactus. |
+| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: playa; la placa de ejemplo 19532 muestra el nombre de la isla. |
+| North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: campos verdes. |
+| Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cestería. |
+| Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: salinas. |
+| South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: langosta. |

@@ -4,9 +4,9 @@
 
 **Sigles régionaux :** 20 codes de `BKO` à `BGA`, identiques dans l'arrêté et dans Wikipédia en français.
 
-**Bamako :** arrondissements `A1` à `A7`. Un exemple du ministère écrit `A03`. La graphie complétée par un zéro n'est pas incluse en tant que code distinct.
+**Bamako :** arrondissements `A1` à `A7`. Un exemple du ministère utilise la graphie `A03`. La graphie complétée par un zéro n'est pas incluse en tant que code distinct.
 
-**Cercles :** l'arrêté indique la plage `C01` à `C20`, mais aucun nom. Un exemple donne `KAY CO2`. Faute de liste de noms, aucune entrée pour les cercles.
+**Cercles :** l'arrêté indique la plage de `C01` à `C20`, mais aucun nom. Un exemple donne `KAY CO2`. Faute de liste de noms, aucune entrée pour les cercles.
 
 **Vélomoteurs :** chiffre de région en tête, Bamako avec `D`. Les chiffres 2 à 20 sont associés aux numéros du tableau du même texte réglementaire. Le chiffre 1 n'apparaît qu'à titre d'exemple, sans nom de région, et n'est donc pas répertorié comme code de vélomoteur actuel.
 

@@ -2,7 +2,7 @@
 
 2 entrées, toutes deux historiques : `K` et `KER`.
 
-**Actuel :** Ce n'est qu'aux Kerguelen (Port-aux-Français) que des véhicules portent des plaques ; tous appartiennent à l'administration des TAAF. Format depuis 1996 : deux chiffres pour l'année suivis des quatre derniers chiffres du numéro de châssis, souvent avec une eurobande F, car les plaques viennent de La Réunion. Pas de code régional. Un message publié sur un forum en 2024 affirme que plus aucune nouvelle plaque n'est désormais attribuée. Cela n'a pas pu être confirmé.
+**Actuel :** Ce n'est qu'aux Kerguelen (Port-aux-Français) que des véhicules portent des plaques ; tous appartiennent à l'administration des TAAF. Format depuis 1996 : deux chiffres pour l'année suivis des quatre derniers chiffres du numéro de châssis, souvent avec une eurobande F, car les plaques viennent de La Réunion. Pas de code régional. Un message publié sur un forum en 2024 estime que plus aucune nouvelle plaque n'est désormais attribuée. Cela n'a pas pu être confirmé.
 
 **Historique :**
 - `K 000` : fin des années 1960/début des années 1970. K = Kerguelen.

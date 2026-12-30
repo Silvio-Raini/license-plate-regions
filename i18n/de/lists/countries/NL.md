@@ -32,7 +32,7 @@
 
 ## Quellen
 
-# Quellen NL (abgerufen am 30.12.2026)
+# Quellen NL (abgerufen 30.12.2026)
 
 - https://kentekenkennis.nl/historie (Provinzbuchstaben 1906–1951)
 - https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (Gebietsbuchstaben temporärer Schilder)

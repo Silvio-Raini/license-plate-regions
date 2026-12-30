@@ -11,4 +11,4 @@
 
 ## Gaps
 
-Only rendszam.guru gives code 23 for Ennedi-Est. Wikipedia and globallicenseplates say that a new code has not been confirmed. 23 is therefore not included. The 1960 list has no second source. The finer AEF subdivision is unknown. rendszam.guru saw a plate with 29 and itself has doubts, because this regional code does not exist.
+Only rendszam.guru gives code 23 for Ennedi-Est. Wikipedia and globallicenseplates say that a new code has not been confirmed. 23 is therefore not included. The 1960 list has no second source. The finer AEF subdivision is unknown. rendszam.guru saw a plate with 29 and has doubts of its own, because this regional code does not exist.

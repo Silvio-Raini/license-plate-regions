@@ -35,12 +35,12 @@
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia-Schreibweise. |
-| Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | Artibonite | suffix | letters | Artibonite | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Beispiel: Ausgabe in Saint-Marc trug Artibonite. |
-| Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | Ouest | suffix | letters | Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Foto 2007: Plateshack schreibt „Quest“. |
-| Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | Grand Anse | suffix | letters | Grand Anse | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia schreibt Grand Anse; OpenVan Grand'Anse. |
 | Nippes | suffix | letters | Nippes | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. OpenVan listet Nippes; die DGI begann 2008 in Miragoâne mit der Ausgabe. Wikipedia nennt Nippes nicht in der Namensliste. |

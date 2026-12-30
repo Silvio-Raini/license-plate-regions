@@ -4,7 +4,7 @@
 
 **Casos especiales:**
 - 10 se aplica a vehículos legalizados y 11 a vehículos matriculados temporalmente. Ninguno de los dos es geográfico y ambos se omiten.
-- En las placas de 2016–2025, el código figura encima de la bandera y de KG. Desde finales de 2025, la bandera y KG deberían figurar encima del código. Una foto de diciembre de 2025 muestra todavía la disposición anterior, siempre a la izquierda.
+- En las placas de 2016–2025, el código figura encima de la bandera y de KG. Desde finales de 2025, la bandera y KG deberían figurar encima del código. Una foto de diciembre de 2025 muestra todavía la disposición anterior, que sigue estando a la izquierda.
 - La F de la serie 1994–2016 se aplicaba solo a no residentes.
 
 **Lagunas / incertidumbres:**

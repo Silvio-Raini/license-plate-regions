@@ -1,7 +1,7 @@
 # Marruecos (MA)
 
 ## Sistema actual
-Desde 2000: número de serie, letra de serie árabe y, a la derecha, el código de la prefectura o provincia. El código se mantiene como `suffix`. La lista 1–88 sigue el anexo 9 de la Orden 2711-10. Los nombres de región en `parent_region` siguen la división administrativa vigente desde 2015 y no figuran en la placa.
+Desde 2000: número de serie, letra árabe de serie y, a la derecha, el código de la prefectura o provincia. El código se mantiene como `suffix`. La lista 1–88 sigue el anexo 9 de la Orden 2711-10. Los nombres de región en `parent_region` siguen la división administrativa vigente desde 2015 y no figuran en la placa.
 
 ## Conjunto de datos
 - Códigos de prefectura actuales y los suprimidos en 2003, sin los códigos del Sáhara Occidental.
@@ -18,6 +18,6 @@ Los códigos marroquíes `63`, `68`, `69`, `70`, `71` y `89`, así como los anti
 - `MA` como distintivo nacional.
 
 ## Lagunas
-- La lista de ciudades de 1983–2000 procede en lo esencial de una lista de coleccionista. Están confirmados el sentido de lectura y algunos ejemplos (`1|5` Oujda, `1|7` Tánger, `45|2` Casablanca). Los demás números de ciudad, aparte de `1` y `11`–`19` así como `45`, no están completamente documentados. Wikipedia en francés menciona la zona `9`, pero falta una lista de ciudades correspondiente.
+- La lista de ciudades de 1983–2000 procede en lo esencial de una lista de coleccionista. Están confirmados el sentido de lectura y algunos ejemplos (`1|5` Oujda, `1|7` Tánger, `45|2` Casablanca). Los números de ciudad distintos de `1`, `11`–`19` y `45` no están completamente documentados. Wikipedia en francés menciona la zona `9`, pero falta una lista de ciudades correspondiente.
 - Los códigos anteriores a 1983, de uno o dos dígitos a la derecha, solo figuran en la misma lista de coleccionista, con signos de interrogación e indicaciones de lugar contradictorias. No incluidos.
 - En un sitio web de coleccionista, `8` se describe como Aïn Chock–Hay Hassani; la lista de la orden indica Hay Hassani. Se utiliza la lista de la orden.

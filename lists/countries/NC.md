@@ -10,13 +10,13 @@
 
 # New Caledonia (NC)
 
-**Current:** Normal series: up to six digits and the suffix NC. No province codes found for North, South or Loyalty Islands.
+**Current:** Standard series: up to six digits and the suffix NC. No provincial codes found for North, South or the Loyalty Islands.
 
-**Historical:** Until March 31, 1953, the number was followed by the letter W. The DITTT describes W as a series letter, not as a location identifier. Therefore not recorded as a region code.
+**Historical:** Until 31 March 1953, the number was followed by the letter W. The DITTT describes W as a series letter, not as a place identifier. Hence not recorded as a regional code.
 
-**Not recorded:** Two-wheeler letters, agricultural prefix A, WW and AT.
+**Not recorded:** Letters for two-wheelers, agricultural prefix A, WW and AT.
 
-**Gaps:** No subdivision of territory found on license plate.
+**Gaps:** No subdivision of the territory found on the plate.
 
 ## Sources
 
@@ -28,8 +28,8 @@
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://francoplaque.fr/site_html/f_dom_f.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NC | suffix | letters | Nouvelle-Calédonie | Frankreich | yes | Since April 1, 1953: one to six digits, followed by NC. Denotes the entire territory. Code de la route, Article R. 112. |
+| NC | suffix | letters | Nouvelle-Calédonie | Frankreich | yes | Since 1 April 1953: one to six digits followed by NC. Identifies the territory as a whole. Code de la route, Article R. 112. |

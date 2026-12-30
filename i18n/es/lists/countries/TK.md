@@ -10,9 +10,9 @@
 
 # Tokelau (TK)
 
-**Resultado:** Lista vacía. worldlicenseplates lidera a Tokelau en las zonas sin registro regular: pocos vehículos sin registro.
+**Resultado:** Lista vacía. worldlicenseplates incluye Tokelau entre los territorios sin matriculación regular: unos pocos vehículos sin matricular.
 
-**Lagunas:** No se encontró ningún formato de matrícula ni código de aldea para Atafu, Nukunonu o Fakaofo.
+**Lagunas:** No se ha encontrado ningún formato de placa ni ningún código de aldea para Atafu, Nukunonu o Fakaofo.
 
 ## Fuentes
 
@@ -21,6 +21,6 @@
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - http://www.worldlicenseplates.com/world/PA_NZEA.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

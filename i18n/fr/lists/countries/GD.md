@@ -1,20 +1,20 @@
 # Grenade (GD)
 
-- Continent: Amérique du Nord
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`GD.json`](../../data/countries/GD.json)
-- Notes: [`GD.md`](../../notes/GD.md)
-- Sources: [`GD.md`](../../sources/GD.md)
+- Continent : Amérique du Nord
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`GD.json`](../../data/countries/GD.json)
+- Notes : [`GD.md`](../../notes/GD.md)
+- Sources : [`GD.md`](../../sources/GD.md)
 
 ## Informations complémentaires
 
 # Grenade (GD)
 
-**Actuellement:** La première lettre indique le type de véhicule, P pour privé. Carriacou utilise la même série.
+**Actuel :** La première lettre désigne le type de véhicule, P pour privé. Carriacou utilise la même série.
 
-**Historique:** Cap. 201 et Cap. 289A permettent à la lettre de désigner la classe de véhicule ou la paroisse du demandeur. Il n'y a pas d'attribution de lettres aux paroisses dans les textes juridiques trouvés. Les plaques actuelles utilisent des lettres de classe.
+**Historique :** Cap. 201 et Cap. 289A permettent que la lettre désigne la classe du véhicule ou la parish du demandeur. Les textes de loi trouvés ne contiennent aucune correspondance entre lettres et parishes. Les plaques actuelles utilisent des lettres de classe.
 
-**Lacunes:** Lettres paroissiales, si jamais émises avec une liste fixe. Donc `[]`.
+**Lacunes :** Lettres de parish, si tant est qu'elles aient jamais été attribuées selon une liste fixe. D'où `[]`.
 
 ## Sources
 
@@ -26,6 +26,6 @@
 - https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap289A-ROAD-TRAFFIC-ACT.pdf
 - https://plateatlas.org/countries/gd/
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

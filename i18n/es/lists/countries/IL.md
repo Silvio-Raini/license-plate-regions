@@ -11,21 +11,21 @@
 # Israel (IL)
 
 ## Sistema actual
-Desde julio de 2017, números de ocho dígitos sin código de región. Los dos últimos dígitos son el número de serie. ROADPOL escribe que no existe un código de región. Los residentes de los Altos del Golán anexados y los residentes palestinos de Jerusalén Este también reciben placas amarillas israelíes. Los Altos del Golán y Jerusalén Este son controvertidos según el derecho internacional.
+Desde julio de 2017, números de ocho dígitos sin código regional. Los dos últimos dígitos son el número de serie. ROADPOL escribe que no existe un código regional. También reciben placas israelíes amarillas los residentes de los Altos del Golán anexionados y los residentes palestinos de Jerusalén Este. Los Altos del Golán y Jerusalén Este están en disputa según el derecho internacional.
 
 ## Conjunto de datos
-Las 110 entradas son históricas.
-- Mandato de 1922 hasta su sustitución por `M`: `JM`, `JA`, `HA`, `SM`, `GZ`. La historia especializada dice 1933, la Wikipedia hebrea 1936. `SM` y `GZ` están ubicados total o parcialmente en áreas que ahora están asignadas a los territorios palestinos; los mismos códigos están en `PS.json`.
+Los 110 registros son todos históricos.
+- Mandato, desde 1922 hasta la sustitución por `M`: `JM`, `JA`, `HA`, `SM`, `GZ`. La fuente histórica especializada indica 1933 y Wikipedia en hebreo, 1936. `SM` y `GZ` se encuentran total o parcialmente en zonas que hoy se adscriben a los territorios palestinos; los mismos códigos figuran en `PS.json`.
 - 1949: `ים`, `ת`, `כ`, `נ`, `ג`.
-- Asignación 1958: inicios de dos dígitos `00`–`59` Tel Aviv, `60`–`69` Jerusalén, `70`–`99` Haifa.
+- Asignación de 1958: dos primeros dígitos `00`–`59` Tel Aviv, `60`–`69` Jerusalén, `70`–`99` Haifa.
 
 ## No registrado
-- `M` del mandato, policía `מ`, militar `צ`, diplomáticos, números postales como códigos propios.
-- El identificador del mandato en la transcripción hebrea o árabe: la fuente describe cambios ortográficos, no una forma de placa fija.
+- `M` del Mandato, policía `מ`, ejército `צ`, diplomáticos, números de correos como códigos independientes.
+- El identificador del Mandato en transcripción hebrea o árabe: la fuente describe grafías variables, sin una forma fija en la placa.
 
 ## Lagunas
-- Para los números de seis dígitos 1961-1979, la Wikipedia hebrea sólo dice que el número dependía del distrito emisor, con referencia a la fuente: “Documento perdido”. La información de los coleccionistas sobre el primer dígito se contradice (0–5 versus 2–4 para Tel Aviv; 6 y 9 para Jerusalén; 7–9 versus 7–8 para Haifa). Estos números no están incluidos.
-- lachs.net también asigna los primeros dígitos a los distritos posteriores a 1980. Wikipedia y ROADPOL describen las series de siete y ocho dígitos sin código de región. Los números no están incluidos.
+- Para los números de seis dígitos 1961–1979, Wikipedia en hebreo solo dice que el número dependía del distrito que lo asignaba, con la nota de fuente «cita requerida». Los datos de los coleccionistas sobre el primer dígito se contradicen (0–5 frente a 2–4 para Tel Aviv; 6 y 9 para Jerusalén; 7–9 frente a 7–8 para Haifa). Estos dígitos no se han incluido.
+- lachs.net asigna primeros dígitos a distritos también después de 1980. Wikipedia y ROADPOL describen las series de siete y ocho dígitos sin código regional. Los dígitos no se han incluido.
 
 ## Fuentes
 
@@ -39,117 +39,117 @@ Las 110 entradas son históricas.
 - http://plates.lachs.net/col/il/
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| JM | prefix | letters | Jerusalem | Israel | no | Históricamente mandato británico, introducido en 1922, sustituido de 1933 por el identificador nacional M. Distrito de Jerusalén. La Wikipedia hebrea da el cambio en 1936. |
-| JA | prefix | letters | Jaffa | Israel | no | Históricamente mandato británico, introducido en 1922, sustituido de 1933 por el identificador nacional M. Jaffa District. La Wikipedia hebrea da el cambio en 1936. |
-| HA | prefix | letters | Haifa | Israel | no | Históricamente mandato británico, introducido en 1922, sustituido de 1933 por el identificador nacional M. Haifa District. La Wikipedia hebrea da el cambio en 1936. |
-| SM | prefix | letters | Shechem-Samaria | Israel | no | Históricamente el mandato británico, introducido en 1922, sustituido de 1933 por el identificador nacional M. Shechem-Samaria District. El mandato también incluye áreas que ahora son parte de los territorios palestinos. La Wikipedia hebrea da el cambio en 1936. |
-| GZ | prefix | letters | Gaza | Israel | no | Históricamente mandato británico, introducido en 1922, sustituido de 1933 por el identificador nacional M. Distrito de Gaza. La zona del mandato también incluye lo que ahora es la Franja de Gaza. La Wikipedia hebrea da el cambio en 1936. |
-| ים | prefix | letters | Jerusalem | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asignado: ירושלים. |
-| ת | prefix | letters | Tel Aviv | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asignado: תל אביב. |
-| כ | prefix | letters | Haifa | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asignado: כרמל, חיפה. |
-| נ | prefix | letters | Negev | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asignado: נגב. La Wikipedia en hebreo no menciona este identificador; la historia del automóvil y un foro de coleccionistas mencionan נ para el Néguev. |
-| ג | prefix | letters | Galilee | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asignado: גליל. |
-| 00 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque varió de 00-101 a 59-999. Números 1 a 100 fueron reservados para la oficina de correos. |
-| 01 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 02 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 03 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 04 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 05 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 06 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 07 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 08 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 09 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 10 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 11 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 12 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 13 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 14 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 15 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 16 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 17 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 18 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 19 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 20 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 21 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 22 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 23 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 24 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 25 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 26 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 27 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 28 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 29 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 30 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 31 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 32 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 33 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 34 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 35 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 36 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 37 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 38 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 39 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 40 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 41 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 42 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 43 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 44 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 45 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 46 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 47 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 48 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 49 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 50 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 51 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 52 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 53 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 54 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 55 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 56 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 57 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 58 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 59 | prefix | numbers | Tel Aviv | Israel | no | Asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Tel Aviv. El bloque oscilaba entre 00-101 y 59-999. |
-| 60 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 61 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 62 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 63 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 64 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 65 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 66 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 67 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 68 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 69 | prefix | numbers | Jerusalem | Israel | no | Asignación histórica de 1958: las dos primeras cifras del número de cinco cifras identificaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
-| 70 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 71 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 72 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 73 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 74 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 75 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 76 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 77 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 78 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 79 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 80 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 81 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 82 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 83 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 84 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 85 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 86 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 87 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 88 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 89 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 90 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 91 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 92 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 93 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 94 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 95 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 96 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 97 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 98 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
-| 99 | prefix | numbers | Haifa | Israel | no | La asignación histórica 1958: los dos primeros dígitos del número de cinco dígitos identificaron el distrito de Haifa. El bloque oscilaba entre 70-001 y 99-999. |
+| JM | prefix | letters | Jerusalem | Israel | no | Histórico, Mandato británico, introducido en 1922, sustituido a partir de 1933 por el identificador M, común a todo el territorio. Distrito de Jerusalén. Wikipedia en hebreo indica 1936 para el cambio de sistema. |
+| JA | prefix | letters | Jaffa | Israel | no | Histórico, Mandato británico, introducido en 1922, sustituido a partir de 1933 por el identificador M, común a todo el territorio. Distrito de Jaffa. Wikipedia en hebreo indica 1936 para el cambio de sistema. |
+| HA | prefix | letters | Haifa | Israel | no | Histórico, Mandato británico, introducido en 1922, sustituido a partir de 1933 por el identificador M, común a todo el territorio. Distrito de Haifa. Wikipedia en hebreo indica 1936 para el cambio de sistema. |
+| SM | prefix | letters | Shechem-Samaria | Israel | no | Histórico, Mandato británico, introducido en 1922, sustituido a partir de 1933 por el identificador M, común a todo el territorio. Distrito de Siquem-Samaria. El territorio bajo mandato comprendía también zonas que hoy pertenecen a los territorios palestinos. Wikipedia en hebreo indica 1936 para el cambio de sistema. |
+| GZ | prefix | letters | Gaza | Israel | no | Histórico, Mandato británico, introducido en 1922, sustituido a partir de 1933 por el identificador M, común a todo el territorio. Distrito de Gaza. El territorio bajo mandato comprendía también la actual Franja de Gaza. Wikipedia en hebreo indica 1936 para el cambio de sistema. |
+| ים | prefix | letters | Jerusalem | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asociado: ירושלים. |
+| ת | prefix | letters | Tel Aviv | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asociado: תל אביב. |
+| כ | prefix | letters | Haifa | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asociado: כרמל, חיפה. |
+| נ | prefix | letters | Negev | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asociado: נגב. Wikipedia en hebreo no menciona este identificador; la fuente de historia del automóvil y un foro de coleccionistas indican נ para el Néguev. |
+| ג | prefix | letters | Galilee | Israel | no | Histórico desde 1949: identificador de distrito en hebreo antes del número. Nombre asociado: גליל. |
+| 00 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. Los números del 1 al 100 estaban reservados al servicio de correos. |
+| 01 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 02 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 03 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 04 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 05 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 06 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 07 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 08 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 09 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 10 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 11 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 12 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 13 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 14 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 15 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 16 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 17 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 18 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 19 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 20 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 21 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 22 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 23 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 24 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 25 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 26 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 27 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 28 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 29 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 30 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 31 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 32 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 33 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 34 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 35 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 36 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 37 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 38 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 39 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 40 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 41 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 42 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 43 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 44 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 45 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 46 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 47 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 48 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 49 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 50 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 51 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 52 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 53 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 54 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 55 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 56 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 57 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 58 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 59 | prefix | numbers | Tel Aviv | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Tel Aviv. El bloque iba de 00-101 a 59-999. |
+| 60 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 61 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 62 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 63 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 64 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 65 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 66 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 67 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 68 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 69 | prefix | numbers | Jerusalem | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Jerusalén. El bloque iba de 60-000 a 69-999. |
+| 70 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 71 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 72 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 73 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 74 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 75 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 76 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 77 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 78 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 79 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 80 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 81 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 82 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 83 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 84 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 85 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 86 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 87 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 88 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 89 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 90 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 91 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 92 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 93 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 94 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 95 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 96 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 97 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 98 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |
+| 99 | prefix | numbers | Haifa | Israel | no | Histórico, asignación de 1958: los dos primeros dígitos del número de cinco dígitos designaban el distrito de Haifa. El bloque iba de 70-001 a 99-999. |

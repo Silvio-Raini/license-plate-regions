@@ -1,4 +1,4 @@
-# Turks & Caicos Islands (TC)
+# Turks and Caicos Islands (TC)
 
 - Continent: North America
 - Records: 7 (6 active, 1 inactive)
@@ -8,15 +8,15 @@
 
 ## Further information
 
-# Turks & Caicos Islands (TC)
+# Turks and Caicos Islands (TC)
 
-**Current:** Since December 2022, each inhabited island has its own plate. On the left is an island motif. For Providenciales, the spelled-out island name is also documented. The serial number is numeric.
+**Current:** Since December 2022, each inhabited island has had its own plate. An island motif appears on the left. For Providenciales, the island name written out in full is also documented. The serial number is numeric.
 
-**Historical:** Prefix TC on older signs, territory, no single island. Around 2000 small corner symbols; an assignment to islands is not documented.
+**Historical:** Prefix TC on older plates, denoting the territory, not an individual island. Around 2000, small corner symbols; no link to islands is documented.
 
 **Gaps:**
 - Whether Grand Turk, North Caicos, Middle Caicos, Salt Cay and South Caicos print the island name in addition to the motif.
-- Meaning of the corner symbols of the series around 2000.
+- Meaning of the corner symbols in the series from around 2000.
 
 ## Sources
 
@@ -29,14 +29,14 @@
 - https://globallicenseplates.com/en/countries/turks-and-caicos/
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Historical territory prefix, including 1978 and on older rental and commercial vehicle plates. |
-| Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: cactus. |
-| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: beach; Example plate 19532 states the island name. |
-| North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: green fields. |
-| Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: basket weaving. |
-| Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: salt pans. |
-| South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: lobster. |
+| TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Historical territory prefix, used in 1978 and on older rental and commercial vehicle plates, among others. |
+| Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: cactus. |
+| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: beach; example plate 19532 shows the island name. |
+| North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: green fields. |
+| Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: basketry. |
+| Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: salt pans. |
+| South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; motif on the left: spiny lobster. |

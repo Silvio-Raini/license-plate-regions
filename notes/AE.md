@@ -24,4 +24,4 @@ Plate texts included, insofar as the sources describe them as inscriptions:
 ## Gaps
 - Reference works abbreviate Fujairah as `FUJ`, Umm Al Quwain as `UAQ` and Abu Dhabi as `AD`. These abbreviations are not documented as inscriptions on the plates described and are therefore not included.
 - For the Trucial States period before 1971, sources mention town names on hand-painted plates, without giving a complete list of names.
-- The 2023 ROADPOL guide leaves open whether the Umm Al Quwain design in use since December 2020 still bears the Arabic name; the photos in it mainly show the letter and number.
+- The 2023 ROADPOL guide still leaves open whether the Umm Al Quwain design in use since December 2020 continues to bear the Arabic name; the photos in it mainly show the letter and number.

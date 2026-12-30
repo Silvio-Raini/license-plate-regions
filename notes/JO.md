@@ -12,5 +12,5 @@ Since 2007, the number before the hyphen has indicated the vehicle class. ROADPO
 - The 2007 code 9 for temporary importation into the Aqaba zone.
 
 ## Gaps
-- There is no reliable, complete list of historical governorate numbers from before 2007. A few undocumented assignments are not included.
+- There is no reliable, complete list of historical governorate numbers from before 2007. Isolated undocumented assignments have not been included.
 - It is not documented whether old plates with `6` have already been fully replaced.

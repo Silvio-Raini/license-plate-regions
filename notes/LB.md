@@ -8,7 +8,7 @@ Since 1998, private plates have begun with a Latin letter denoting the registrat
 - Not in use: `K` Baalbek.
 
 ## Not recorded
-- `A`: added later to older numbers that had no place letter.
+- `A`: added later to older numbers that had no locality letter.
 - `J`, `R`, `MP`: judges, religious dignitaries, members of parliament.
 - `M`, `C`, `D`, `P`: motorcycles, commerce, diplomats, public transport.
 

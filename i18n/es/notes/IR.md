@@ -5,7 +5,7 @@
 **Casos especiales:**
 - `is_active` sigue a Wikipedia en persa: los códigos con la indicación پایان شماره‌گذاری ya no están activos.
 - 21, 30, 38 y 78 son comunes a la provincia de Teherán, excluida la ciudad, y a Alborz. Tras la división de Jorasán, 32 y 42 son utilizados por varias provincias.
-- Desde 2017, las zonas francas tienen sus propios códigos numéricos en otro tipo de placa. Los mismos dígitos pueden ser códigos nacionales; los registros se distinguen por las observaciones.
+- Desde 2017, las zonas francas tienen sus propios códigos numéricos en otro tipo de placa. Los mismos dígitos pueden ser códigos nacionales; los registros se distinguen por sus notas.
 - 80 y 90 están en reserva y no se incluyen.
 - Se omiten el gobierno, el ejército, la policía y los diplomáticos. Sus letras no son códigos de condado.
 

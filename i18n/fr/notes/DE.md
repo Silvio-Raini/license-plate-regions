@@ -9,7 +9,7 @@
 
 769 codes : 714 actifs, 55 inactifs.
 
-- Inactifs : 52 codes en voie de retrait, ainsi que OVP, UER et WBG (fixés selon le KBA, mais non attribués).
+- Inactifs : 52 codes en voie de retrait, ainsi qu'OVP, UER et WBG (fixés selon le KBA, mais non attribués).
 - 28 codes actifs sont par ailleurs en voie de retrait dans un ancien arrondissement (par ex. AM, C, L, HZ). Cela est indiqué dans `notes`.
 
 ## Modélisation

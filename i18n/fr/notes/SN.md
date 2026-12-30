@@ -13,4 +13,4 @@
 **Lacunes :**
 - Il manque une liste complète des codes de département. Le décret 2018-711 n'a pas pu être consulté. Rendszam.guru écrit qu'aucune information n'est disponible sur ces codes.
 - Reste à savoir si le chiffre de région sur la plaque doit se lire simplement `1` ou `S1` : la description de la série présente `S` et le chiffre séparément ; Zipiti indique `S1` pour Cap-Vert.
-- Le code territorial 1 de l'AOF pour le Sénégal ou Dakar est un code colonial du territoire, et non un code régional actuel ; il ne figure donc pas dans l'array.
+- Le code territorial 1 de l'AOF pour le Sénégal ou Dakar est un code colonial du territoire, et non un code régional actuel ; il ne figure donc pas dans le tableau de données.

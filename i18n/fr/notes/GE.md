@@ -7,6 +7,6 @@
 **Droit international :** L'Abkhazie et l'Ossétie du Sud appartiennent à la Géorgie. Elles sont sous occupation russe et les autorités séparatistes délivrent leurs propres plaques, sans codes régionaux géorgiens.
 
 **Lacunes et contradictions**
-- Abkhazie : Wikipédia en anglais et Wikipédia en allemand indiquent C, Wikipédia en géorgien indique G. C'est C qui est inclus.
+- Abkhazie : Wikipédia en anglais et Wikipédia en allemand indiquent C, Wikipédia en géorgien indique G. Le code C est inclus.
 - L (Poti) et M (Guria) ne figurent que dans Wikipédia en anglais.
 - Les codes soviétiques (entre autres АИ Abkhazie, ЮО Ossétie du Sud) ne sont pas enregistrés.

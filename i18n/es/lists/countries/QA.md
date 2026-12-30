@@ -11,16 +11,16 @@
 # Catar (QA)
 
 ## Sistema actual
-Sistema nacional sin código de región. Desde 2012: placa blanca, números negros, a la izquierda un campo rojo vino con `QATAR`. El número de serie tiene hasta seis dígitos; Los números de un solo dígito están reservados para la familia gobernante. Desde diciembre de 2025 está en funcionamiento una nueva serie con una letra delante de los números (`Q`, más tarde `T` y `R` para vehículos privados). La letra es una extensión de serie y no un símbolo territorial.
+Sistema nacional sin código regional. Desde 2012: placa blanca, dígitos negros y, a la izquierda, un recuadro de color burdeos con `QATAR`. El número de serie tiene hasta seis dígitos; los números de un solo dígito están reservados a la familia gobernante. Desde diciembre de 2025 está en curso una nueva serie con una letra delante de los dígitos (`Q`, más tarde `T` y `R` para vehículos privados). La letra sirve para ampliar la serie y no es un distintivo territorial.
 
-Las series más antiguas (de la década de 1950, acuñadas entre 1997 y 2011) también solo mostraban el nombre del país y un número. Los números `01` en la parte superior izquierda de las placas de 1997 a 2011 indican la clase de vehículo (privado), no una región.
+Las series más antiguas (a partir de los años 1950, troqueladas en 1997–2011) también mostraban solo el nombre del país y un número. Los dígitos `01` de la esquina superior izquierda de las placas de 1997–2011 indican la clase de vehículo (privado) y no una región.
 
 ## Conjunto de datos
-`[]`. No hay evidencia de un símbolo de ciudad, distrito o gobernación en las fuentes consultadas, ni hoy ni históricamente.
+`[]`. En las fuentes consultadas no está documentado ningún distintivo de ciudad, distrito o gobernación, ni actual ni histórico.
 
 ## No registrado
-- Clases de vehículos (`01`, taxi, motocicleta), policía, diplomático (`CD`), números cortos reales.
-- Las nuevas letras de la serie `Q`/`T`/`R`.
+- Clases de vehículos (`01`, taxi, motocicleta), policía, diplomáticos (`CD`), números cortos de la realeza.
+- Las nuevas letras de serie `Q`/`T`/`R`.
 
 ## Fuentes
 
@@ -30,6 +30,6 @@ Las series más antiguas (de la década de 1950, acuñadas entre 1997 y 2011) ta
 - https://globallicenseplates.com/en/countries/qatar/
 - https://www.olavsplates.com/qatar_slow.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

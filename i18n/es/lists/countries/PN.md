@@ -10,9 +10,9 @@
 
 # Islas Pitcairn (PN)
 
-**Resultado:** Lista vacía. matrículas mundiales: sin matrículas oficiales; Allí las placas que dicen “de Pitcairn” se consideran falsos.
+**Resultado:** Lista vacía. worldlicenseplates: no hay placas oficiales; las placas «de Pitcairn» se consideran allí falsificaciones.
 
-**Lagunas:** No hay registro local documentado.
+**Lagunas:** Ninguna matriculación local documentada.
 
 ## Fuentes
 
@@ -20,6 +20,6 @@
 
 - http://www.worldlicenseplates.com/world/PA_PITC.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

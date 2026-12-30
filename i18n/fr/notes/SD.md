@@ -14,7 +14,7 @@ Plaques bilingues depuis 2009. À gauche figurent un chiffre et le code de l'Ét
 - Les codes ISO des États, par exemple `SD-KH`. Ce ne sont pas des codes de plaque.
 
 ## Lacunes
-- Aucune liste officielle complète des codes d'État pour l'ensemble des 18 États n'a été trouvée. Non inclus, car les attestations sont seulement incertaines ou contradictoires :
+- Aucune liste officielle complète des codes d'État pour l'ensemble des 18 États n'a été trouvée. Non inclus, car les seules attestations sont incertaines ou contradictoires :
   - `NS` : Global License Plates indique Northern State, un logiciel de reconnaissance indique River Nile et un autre site indique des lieux contradictoires.
   - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د` : mentionnés uniquement comme observations d'un logiciel, sans deuxième attribution publiée.
   - `ك` pour Kassala : un seul site de collectionneur.

@@ -6,7 +6,7 @@
 
 **Historique :**
 - 1996–2024 : deux lettres initiales. La liste complète provient de rendszam.guru. Les codes observés de manière indépendante sont surtout LD, LB, BG, KE, CB et NB.
-- De 1955 à 1996 environ : format `Axx-00-00`. Wikipédia en portugais et Viegas interprètent les deux lettres qui suivent le A comme une zone. rendszam.guru interprète le A et la deuxième lettre comme le bureau d'immatriculation ; la source exclut K, Q et W comme deuxième lettre. Dans les deux interprétations, BB revient à Benguela.
+- De 1955 à 1996 environ : format `Axx-00-00`. Wikipédia en portugais et Viegas interprètent les deux lettres qui suivent le A comme une zone. rendszam.guru interprète le A et la deuxième lettre comme le bureau d'immatriculation ; la source exclut K, Q et W comme deuxième lettre. Dans les deux interprétations, BB correspond à Benguela.
 - Avant 1955 : lettre initiale ; L est attesté pour Luanda.
 
 **Non enregistré :** CD, CC, GG, GP, CTT, OP et SP. Les codes des motos correspondent à des communes ; le décret ne cite que l'exemple VNA. Aucune liste complète des communes n'a été trouvée, c'est pourquoi aucun échantillon n'en a été inclus.

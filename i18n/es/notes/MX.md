@@ -2,7 +2,7 @@
 
 **Sistema:** Cada estado tiene sus propias placas, pero la serie es única en todo el país. En la placa figuran el nombre del estado o una abreviatura y el Código fiscal de dos dígitos 01–32. Además, la serie de letras de cada clase de vehículo está asignada a un estado. Ciudad de México utiliza otros formatos para turismos y ninguno de los grupos de letras AA–ZH de los turismos. Las letras I, Ñ, O y Q no aparecen en las series.
 
-**Conjunto de datos:** 40445 registros, de los cuales 40306 están activos y 139 son históricos. Están activos los códigos fiscales, las abreviaturas de la NOM-001-SCT-2-2016 y las series de esta norma que se han desglosado. Son históricos los siguientes: abreviaturas más antiguas y los sistemas de prefijos de 1940–1965.
+**Conjunto de datos:** 40445 registros, de los cuales 40306 están activos y 139 son históricos. Están activos los códigos fiscales, las abreviaturas de la NOM-001-SCT-2-2016 y las series de esta norma que se han desglosado. Los históricos son abreviaturas más antiguas y los sistemas de prefijos de 1940–1965.
 
 ## Lo que está desglosado
 
@@ -34,7 +34,7 @@
 - Las series de motocicletas particulares y públicas de los estados están asignadas en la NOM, pero como cadenas mixtas de caracteres y no como una abreviatura fija de letras. No desglosadas.
 - Las placas de concesionario y las placas de autobuses y remolques públicos comparten bloques de números y de letras. No desglosadas.
 - Los bloques de números de los dollys identifican el estado mediante rangos de números, no mediante un código corto.
-- Los bloques de turismos de cada expedición bienal de 1966–1991 cambiaban y no están desglosados año por año.
+- Los bloques de turismos variaban de una serie bienal a otra de 1966–1991 y no están desglosados año por año.
 - Camiones de Morelos UN–NZ no desglosados.
 - No se ha comprobado para cada estado si cada abreviatura de la NOM 2016 sigue figurando hoy en las placas nuevas. La norma permite el nombre o la abreviatura.
 - En 1940–1946 falta el nombre del estado en la placa; la asignación se basa en observaciones de coleccionistas.

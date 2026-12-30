@@ -10,15 +10,15 @@
 
 # Guam (GU)
 
-**Current:** Since February 27, 2009, two-digit village prefixes, format AB 1234.
+**Current:** Since 27 February 2009, two-letter village prefixes, format AB 1234.
 
-**Historical:** Three-digit village prefixes since 1994. Trucks of the same base bore geographical suffixes FAP, FSO, MLL, PDE, TFL, TLP.
+**Historical:** Since 1994, three-letter village prefixes. Trucks using the same baseplate bore the geographic suffixes FAP, FSO, MLL, PDE, TFL, TLP.
 
-**Difference:** Base 2009 Wikipedia table contains 22 codes and omits Chalan Pago. CP is taken from allaboutlicenseplates. Harmon HAR and Malojloj MAL were already set on the 1994 basis.
+**Discrepancy:** The Wikipedia table for the 2009 baseplate contains 22 codes and omits Chalan Pago. CP is taken from allaboutlicenseplates. Harmon HAR and Malojloj MAL had already been discontinued on the 1994 baseplate.
 
-**Not recorded:** BUS, DLR, TXI, TRL, Veterans AF and N, government plates with numbers only.
+**Not recorded:** BUS, DLR, TXI, TRL, veterans AF and N, government plates with digits only.
 
-**Gaps:** The Wikipedia page does not say whether the truck codes will continue to apply after 2009. They are recorded as historical at the 1994 base. Series areas of allaboutlicenseplates are observation points and are not adopted as codes.
+**Gaps:** The Wikipedia page does not say whether the truck codes remained valid after 2009. They are recorded as historical under the 1994 baseplate. The series ranges from allaboutlicenseplates reflect what had been observed at the time and have not been adopted as codes.
 
 ## Sources
 
@@ -28,63 +28,63 @@
 - https://allaboutlicenseplates.com/displayPage.asp?code=gu&country=US&jurisdiction=Guam&p=County+Codes
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AGA | prefix | letters | Agana | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Old name; since 1998 Hagåtña. |
-| AGT | prefix | letters | Agat | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| AHT | prefix | letters | Agana Heights | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| ASA | prefix | letters | Asan-Maina | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Wikipedia table: Asan-Maina. allaboutlicenseplates: Asan. |
-| BAR | prefix | letters | Barrigada | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| CHP | prefix | letters | Chalan Pago | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| DED | prefix | letters | Dededo | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| HAR | prefix | letters | Harmon | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historically since February 27, 2009. Wikipedia: discontinued. Already set on the base in 1994. |
-| INA | prefix | letters | Inarajan | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| MAI | prefix | letters | Maite | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Second abbreviation next to MTE. |
-| MAL | prefix | letters | Malojloj | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historically since February 27, 2009. Wikipedia: discontinued. Already set on the base in 1994. |
-| MAN | prefix | letters | Mangilao | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| MER | prefix | letters | Merizo | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| MNG | prefix | letters | Mongmong | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| MTE | prefix | letters | Maite | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Second abbreviation next to MAI. |
-| ORD | prefix | letters | Ordot | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| PIT | prefix | letters | Piti | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| SNJ | prefix | letters | Sinajana | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| SRT | prefix | letters | Santa Rita | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Second abbreviation next to STR. |
-| STR | prefix | letters | Santa Rita | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Second abbreviation next to SRT. allaboutlicenseplates: STR only from 914. |
-| TAL | prefix | letters | Talofofo | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| TAM | prefix | letters | Tamuning | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| TOT | prefix | letters | Toto | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. Residential area, not one of the 19 communities. |
-| TUM | prefix | letters | Tumon | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| UMA | prefix | letters | Umatac | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| YIG | prefix | letters | Yigo | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| YON | prefix | letters | Yona | Guam | no | Base 1994, car, three-digit village prefix, smaller font than the numbers. Historical since February 27, 2009. |
-| FAP | suffix | letters | Fort Apugan | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. Hagåtña. Base 1994 truck code, geographical feature, no municipality. |
-| FSO | suffix | letters | Fort Soledad | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. Umatac. |
-| MLL | suffix | letters | Mount Lamlam | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. |
-| PDE | suffix | letters | Plaza de España | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. Hagåtña. |
-| TFL | suffix | letters | Talofofo Falls | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. Talofofo. |
-| TLP | suffix | letters | Two Lovers Point | Guam | no | Base 1994, commercial truck, suffix in 1234 ABC format. Historical. Tumon. |
-| AH | prefix | letters | Agana Heights | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| AT | prefix | letters | Agat | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| AN | prefix | letters | Asan-Maina | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| BR | prefix | letters | Barrigada | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| CP | prefix | letters | Chalan Pago | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. The 2009 Wikipedia table omits CP. allaboutlicenseplates runs CP for Chalan Pago. |
-| DE | prefix | letters | Dededo | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| HG | prefix | letters | Hagåtña | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| IN | prefix | letters | Inarajan | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| ME | prefix | letters | Maite | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| MN | prefix | letters | Mangilao | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| MG | prefix | letters | Mongmong | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| MZ | prefix | letters | Merizo | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| OR | prefix | letters | Ordot | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| PT | prefix | letters | Piti | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| SJ | prefix | letters | Sinajana | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| SR | prefix | letters | Santa Rita | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| TL | prefix | letters | Talofofo | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| TM | prefix | letters | Tamuning | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| TO | prefix | letters | Toto | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. Toto is a residential place. |
-| TU | prefix | letters | Tumon | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| UM | prefix | letters | Umatac | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| YG | prefix | letters | Yigo | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
-| YN | prefix | letters | Yona | Guam | yes | Since February 27, 2009, format AB 1234. Prefix in the same font size as the numbers. |
+| AGA | prefix | letters | Agana | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Former name; Hagåtña since 1998. |
+| AGT | prefix | letters | Agat | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| AHT | prefix | letters | Agana Heights | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| ASA | prefix | letters | Asan-Maina | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Wikipedia table: Asan-Maina. allaboutlicenseplates: Asan. |
+| BAR | prefix | letters | Barrigada | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| CHP | prefix | letters | Chalan Pago | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| DED | prefix | letters | Dededo | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| HAR | prefix | letters | Harmon | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Wikipedia: discontinued. Already discontinued on the 1994 baseplate. |
+| INA | prefix | letters | Inarajan | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| MAI | prefix | letters | Maite | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Second code alongside MTE. |
+| MAL | prefix | letters | Malojloj | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Wikipedia: discontinued. Already discontinued on the 1994 baseplate. |
+| MAN | prefix | letters | Mangilao | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| MER | prefix | letters | Merizo | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| MNG | prefix | letters | Mongmong | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| MTE | prefix | letters | Maite | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Second code alongside MAI. |
+| ORD | prefix | letters | Ordot | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| PIT | prefix | letters | Piti | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| SNJ | prefix | letters | Sinajana | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| SRT | prefix | letters | Santa Rita | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Second code alongside STR. |
+| STR | prefix | letters | Santa Rita | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Second code alongside SRT. allaboutlicenseplates: STR only from 914 onward. |
+| TAL | prefix | letters | Talofofo | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| TAM | prefix | letters | Tamuning | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| TOT | prefix | letters | Toto | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. Locality, not one of the 19 municipalities in its own right. |
+| TUM | prefix | letters | Tumon | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| UMA | prefix | letters | Umatac | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| YIG | prefix | letters | Yigo | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| YON | prefix | letters | Yona | Guam | no | 1994 baseplate, passenger cars, three-letter village prefix in smaller lettering than the digits. Historical since 27 February 2009. |
+| FAP | suffix | letters | Fort Apugan | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. Hagåtña. Truck code of the 1994 baseplate, geographic feature, not a municipality. |
+| FSO | suffix | letters | Fort Soledad | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. Umatac. |
+| MLL | suffix | letters | Mount Lamlam | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. |
+| PDE | suffix | letters | Plaza de España | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. Hagåtña. |
+| TFL | suffix | letters | Talofofo Falls | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. Talofofo. |
+| TLP | suffix | letters | Two Lovers Point | Guam | no | 1994 baseplate, commercial trucks, suffix in the format 1234 ABC. Historical. Tumon. |
+| AH | prefix | letters | Agana Heights | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| AT | prefix | letters | Agat | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| AN | prefix | letters | Asan-Maina | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| BR | prefix | letters | Barrigada | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| CP | prefix | letters | Chalan Pago | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. The 2009 Wikipedia table omits CP. allaboutlicenseplates lists CP for Chalan Pago. |
+| DE | prefix | letters | Dededo | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| HG | prefix | letters | Hagåtña | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| IN | prefix | letters | Inarajan | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| ME | prefix | letters | Maite | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| MN | prefix | letters | Mangilao | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| MG | prefix | letters | Mongmong | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| MZ | prefix | letters | Merizo | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| OR | prefix | letters | Ordot | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| PT | prefix | letters | Piti | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| SJ | prefix | letters | Sinajana | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| SR | prefix | letters | Santa Rita | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| TL | prefix | letters | Talofofo | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| TM | prefix | letters | Tamuning | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| TO | prefix | letters | Toto | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. Toto is a locality. |
+| TU | prefix | letters | Tumon | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| UM | prefix | letters | Umatac | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| YG | prefix | letters | Yigo | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
+| YN | prefix | letters | Yona | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |

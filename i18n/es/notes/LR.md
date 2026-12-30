@@ -2,9 +2,9 @@
 
 **Resultado:** `[]` para códigos alfanuméricos. La región figura en la placa como bandera del condado, no como código de letras o dígitos.
 
-**Actual:** Desde 2021, placas naranjas con la bandera de Liberia, `LB` y la bandera del condado a la izquierda. Las letras iniciales indican la clase de vehículo (`A` particular, `TX` taxi, `B` autobús), no el condado. Hasta 2021, las placas mostraban la bandera del condado en la parte superior.
+**Actual:** Desde 2021, placas naranjas que llevan a la izquierda la bandera de Liberia, `LB` y la bandera del condado. Las letras iniciales indican la clase de vehículo (`A` particular, `TX` taxi, `B` autobús), no el condado. Hasta 2021, las placas mostraban la bandera del condado en la parte superior.
 
-**Histórico:** World License Plates cita en placas más antiguas las abreviaturas de condado `Mont` (Montserrado), `Bassa` (Grand Bassa) y `M'land` (Maryland). Faltan una lista completa de los 15 condados, la posición exacta y el período. Por ello, las tres abreviaturas no se han incluido como registros.
+**Histórico:** World License Plates cita las abreviaturas de condado `Mont` (Montserrado), `Bassa` (Grand Bassa) y `M'land` (Maryland) en placas más antiguas. Faltan una lista completa de los 15 condados, la posición exacta y el período. Por ello, las tres abreviaturas no se han incluido como registros.
 
 **Período intermedio:** según Matriculas del Mundo, en 2005–2010 las placas particulares empezaban por `PC`, sin código de condado en el número de serie.
 

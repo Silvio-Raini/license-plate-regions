@@ -1,10 +1,10 @@
 # Svalbard et Jan Mayen (SJ)
 
-- Continent: Europe
-- Entrées: 3 (1 actifs, 2 inactifs)
-- Données: [`SJ.json`](../../data/countries/SJ.json)
-- Notes: [`SJ.md`](../../notes/SJ.md)
-- Sources: [`SJ.md`](../../sources/SJ.md)
+- Continent : Europe
+- Entrées : 3 (1 active, 2 inactives)
+- Données : [`SJ.json`](../../data/countries/SJ.json)
+- Notes : [`SJ.md`](../../notes/SJ.md)
+- Sources : [`SJ.md`](../../sources/SJ.md)
 
 ## Informations complémentaires
 
@@ -12,17 +12,17 @@
 
 3 entrées : 1 active (`ZN`), 2 historiques (`FH`, `P`).
 
-**Actuellement :** La plaque suit le système norvégien, avec des caractères jaunes sur fond noir. Statens vegvesen indique `ZN` et `FH` pour le Svalbard. `ZN` est la série courante à cinq chiffres ; la plus haute observation est ZN 13876 le 31 août 2026. Olav's Plates : officiellement Tromsø y compris le Svalbard, en pratique seulement le Svalbard, sauf les plaques de concessionnaire.
+**Actuel :** La plaque suit le système norvégien, avec des caractères jaunes sur fond noir. Statens vegvesen répertorie `ZN` et `FH` pour le Svalbard. `ZN` est la série à cinq chiffres en cours ; numéro le plus élevé observé : ZN 13876, le 31 août 2026. Olav's Plates : officiellement Tromsø, Svalbard compris, en pratique le Svalbard uniquement, sauf pour les plaques de concessionnaire.
 
-**Pas le Svalbard :** Le code norvégien `SJ` appartient à Haugesund et figure dans NO.json.
+**Ne concerne pas le Svalbard :** le code norvégien `SJ` correspond à Haugesund et figure dans NO.json.
 
-**Historique :** `P` de 1967 au 31 mars 1971. Sur les plaques de collection, selon Wikipédia en norvégien, toutes les anciennes lettres sauf `P` et `Q` sont de nouveau choisissables. `FH` était la série à quatre chiffres. Depuis le 9 février 2017, les plaques à quatre chiffres ne sont plus réparties géographiquement.
+**Historique :** `P` de 1967 au 31 mars 1971. Selon Wikipédia en norvégien, toutes les anciennes lettres, sauf `P` et `Q`, peuvent de nouveau être choisies pour les plaques de véhicules de collection. `FH` était la série à quatre chiffres. Depuis le 9 février 2017, les plaques à quatre chiffres ne sont plus réparties géographiquement.
 
-**Jan Mayen :** World License Plates cite quelques véhicules sans immatriculation ou avec des plaques militaires norvégiennes. Il n'y a pas de série civile propre. Les plaques militaires ne sont pas enregistrées.
+**Jan Mayen :** World License Plates mentionne quelques véhicules non immatriculés ou portant des plaques militaires norvégiennes. Pas de série civile propre. Les plaques militaires ne sont pas enregistrées.
 
-**Non enregistré :** Plaques de concessionnaire et plaques provisoires. Plaques russes à Barentsburg et Pyramiden : DNA cite le format `1234 APb` et `1234 APn`, mais la page présente ici ces plaques seulement comme recherchées. La suite de caractères n'a pas été vérifiée sur une photo et n'est donc pas reprise.
+**Non enregistré :** Plaques de concessionnaire et plaques provisoires. Plaques russes à Barentsburg et Pyramiden : DNA indique le format `1234 APb` et `1234 APn`, mais la page ne présente ici ces plaques que comme recherchées. La suite de caractères n'a pas été vérifiée sur une photo et n'est donc pas incluse.
 
-**Lacunes :** Il n'est pas établi officiellement si, après 2017, de nouvelles plaques `FH` à quatre chiffres liées au Svalbard ont encore été attribuées. La règle de 2017 s'oppose à une nouvelle attribution géographique.
+**Lacunes :** Il n'a pas été officiellement établi si de nouvelles plaques `FH` à quatre chiffres liées au Svalbard ont encore été attribuées après 2017. La règle de 2017 plaide contre toute nouvelle attribution sur une base géographique.
 
 ## Sources
 
@@ -40,10 +40,10 @@
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - https://en.wikipedia.org/wiki/Jan_Mayen
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ZN | prefix | letters | Svalbard | Norwegen | oui | Depuis 1971. Statens vegvesen indique ZN et FH sous Svalbard. ZN est la série à cinq chiffres ; la plus haute observation est ZN 13876 le 31 août 2026. Officiellement Tromsø y compris le Svalbard, en pratique le Svalbard, sauf les plaques de concessionnaire. Caractères jaunes sur fond noir. La plaque suit le système norvégien. SJ dans la liste norvégienne est Haugesund. |
-| FH | prefix | letters | Svalbard | Norwegen | non | Série du Svalbard à quatre chiffres. La liste officielle cite encore FH. Depuis le 9 février 2017, les plaques à quatre chiffres ne sont plus réparties géographiquement. Donc pas de nouvelle attribution géographique. |
-| P | prefix | letters | Svalbard | Norwegen | non | De 1967 au 31 mars 1971, jaune sur noir. Wikipédia en norvégien : sur les plaques de collection, toutes les anciennes lettres sauf P et Q sont de nouveau choisissables. |
+| ZN | prefix | letters | Svalbard | Norwegen | oui | Depuis 1971. Statens vegvesen répertorie ZN et FH sous Svalbard. ZN est la série à cinq chiffres ; numéro le plus élevé observé : ZN 13876, le 31 août 2026. Officiellement Tromsø, Svalbard compris, en pratique le Svalbard, sauf pour les plaques de concessionnaire. Caractères jaunes sur fond noir. La plaque suit le système norvégien. SJ correspond à Haugesund dans la liste norvégienne. |
+| FH | prefix | letters | Svalbard | Norwegen | non | Série à quatre chiffres du Svalbard. La liste officielle mentionne toujours FH. Depuis le 9 février 2017, les plaques à quatre chiffres ne sont plus réparties géographiquement. D'où l'absence de nouvelle attribution sur une base géographique. |
+| P | prefix | letters | Svalbard | Norwegen | non | De 1967 au 31 mars 1971, jaune sur fond noir. Wikipédia en norvégien : toutes les anciennes lettres, sauf P et Q, peuvent de nouveau être choisies pour les plaques de véhicules de collection. |

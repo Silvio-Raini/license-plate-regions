@@ -10,9 +10,9 @@
 
 # Andorra (AD)
 
-**Actual:** Una letra y cuatro dígitos, a nivel nacional; sin señalización de las parroquias.
+**Actual:** Una letra y cuatro dígitos, en todo el país; sin indicación de las parroquias.
 
-**Histórico:** Serie temprana “AND 1234”. No hay códigos de región documentados, por lo tanto `[]`.
+**Histórico:** Serie de los primeros tiempos «AND 1234». No hay códigos regionales documentados, de ahí `[]`.
 
 ## Fuentes
 
@@ -21,6 +21,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Andorra
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_andorrane
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

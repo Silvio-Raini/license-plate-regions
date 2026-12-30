@@ -2,7 +2,7 @@
 
 **Sistema actual:** `AB-123-CD` sin vinculación regional desde septiembre de 2014. No hay códigos regionales actuales; todos los registros son históricos.
 
-**Histórico:** En el formato `AAA-123` (desde 1993), la primera letra indicaba el lugar de matriculación. El sistema se agotó en 2004.
+**Histórico:** En el formato `AAA-123` (desde 1993), la primera letra indicaba el lugar de matriculación. En 2004 el sistema estaba agotado.
 
 **Derecho internacional:** Abjasia y Osetia del Sur pertenecen a Georgia. Están bajo ocupación rusa y las autoridades secesionistas expiden sus propias placas sin códigos regionales georgianos.
 

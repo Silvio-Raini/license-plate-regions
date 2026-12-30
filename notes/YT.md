@@ -8,4 +8,4 @@
 
 **Not recorded:** `W`, `WW`, `WAE`, `WAL`, `976D`. The `D` in `1 D MTE` denotes the administration and is marked by Francoplaque as requiring confirmation.
 
-**Gaps:** The sequence `1 MTE` to `99 MTE` is mentioned only as requiring confirmation. No plate series is documented before 1976. The logo that appears above `976` today has not been verified here against an official list. No municipality identifier.
+**Gaps:** The sequence `1 MTE` to `99 MTE` is mentioned only as requiring confirmation. No plate series is documented before 1976. Which logo appears above `976` today has not been verified here against an official list. No municipality identifier.

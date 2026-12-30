@@ -7,4 +7,4 @@
 **Lacunes :**
 - Libellé des noms d'État sur les plaques actuelles non cité pour tous les États.
 - Listes des communes de Pohnpei non consultées.
-- Dans les pages lues, les noms historiques Truk et Ponape n'apparaissent qu'au titre de l'histoire, et non comme inscriptions attestées sur des plaques.
+- Dans les pages lues, les noms historiques Truk et Ponape n'apparaissent que comme éléments de l'histoire, et non comme inscriptions attestées sur des plaques.

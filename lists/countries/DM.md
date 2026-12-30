@@ -10,11 +10,11 @@
 
 # Dominica (DM)
 
-**Current:** First letter indicates the type of vehicle (P private, H taxi, T commercial).
+**Current:** The first letter indicates the vehicle type (P private, H taxi, T commercial).
 
-**Historical:** No Parish Codes found.
+**Historical:** No parish codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Dominica
 - https://matriculasdelmundo.com/dominica.html
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

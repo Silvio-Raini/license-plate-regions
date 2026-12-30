@@ -5,7 +5,7 @@
 ## Suppression
 - Hirantha (vérifié le 28 décembre 2026, source Sri Lanka Mirror, 30 décembre 2022) : pas de lettres provinciales pour les véhicules immatriculés après le 1er janvier 2023.
 - Sunday Observer, 5 mai 2024 : Gazette Extraordinary No. 2352/29 du 5 octobre 2023 ; à compter du 1er janvier 2025, l'indication de la province disparaît complètement.
-- Wikipédia en anglais et en allemand décrivent encore les abréviations de province comme le système en vigueur.
+- Wikipédia en anglais et Wikipédia en allemand décrivent encore les abréviations de province comme le système en vigueur.
 
 ## Historique
 - `NE` pour la province du Nord-Est (de 1988 à 2007) n'est attesté que dans deux sources secondaires.

@@ -12,21 +12,21 @@
 
 **System:** `34 ABC 123`. The first two digits are the province number (01-81), position `prefix`.
 
-**Special features:**
-- 01-67 follow the alphabet, 68-81 are provinces founded later.
+**Special features**
+- 01-67 follow alphabetical order; 68-81 are provinces established later.
 - Letter blocks for individual districts are not recorded as separate codes.
 
-**Gaps:** none in the provincial codes. Special license plates (authorities, diplomats, military) are deliberately not included.
+**Gaps:** none among the province codes. Special plates (public authorities, diplomats, military) are deliberately omitted.
 
 ## Sources
 
-# Sources TR
+# Sources TR (retrieved December 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@
 | 30 | prefix | numbers | Hakkâri | Türkei | yes |  |
 | 31 | prefix | numbers | Hatay | Türkei | yes |  |
 | 32 | prefix | numbers | Isparta | Türkei | yes |  |
-| 33 | prefix | numbers | Mersin | Türkei | yes | The province was called İçel until 2002 |
+| 33 | prefix | numbers | Mersin | Türkei | yes | Province called İçel until 2002 |
 | 34 | prefix | numbers | İstanbul | Türkei | yes |  |
 | 35 | prefix | numbers | İzmir | Türkei | yes |  |
 | 36 | prefix | numbers | Kars | Türkei | yes |  |
@@ -75,7 +75,7 @@
 | 43 | prefix | numbers | Kütahya | Türkei | yes |  |
 | 44 | prefix | numbers | Malatya | Türkei | yes |  |
 | 45 | prefix | numbers | Manisa | Türkei | yes |  |
-| 46 | prefix | numbers | Kahramanmaraş | Türkei | yes | The province was called Maraş until 1973 |
+| 46 | prefix | numbers | Kahramanmaraş | Türkei | yes | Province called Maraş until 1973 |
 | 47 | prefix | numbers | Mardin | Türkei | yes |  |
 | 48 | prefix | numbers | Muğla | Türkei | yes |  |
 | 49 | prefix | numbers | Muş | Türkei | yes |  |
@@ -92,7 +92,7 @@
 | 60 | prefix | numbers | Tokat | Türkei | yes |  |
 | 61 | prefix | numbers | Trabzon | Türkei | yes |  |
 | 62 | prefix | numbers | Tunceli | Türkei | yes |  |
-| 63 | prefix | numbers | Şanlıurfa | Türkei | yes | The province was called Urfa until 1984 |
+| 63 | prefix | numbers | Şanlıurfa | Türkei | yes | Province called Urfa until 1984 |
 | 64 | prefix | numbers | Uşak | Türkei | yes |  |
 | 65 | prefix | numbers | Van | Türkei | yes |  |
 | 66 | prefix | numbers | Yozgat | Türkei | yes |  |

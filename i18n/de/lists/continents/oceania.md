@@ -5,34 +5,34 @@
 
 ## Länderlisten
 
-- [Amerikanisch-Samoa (AS)](../countries/AS.md) — 0 einträge
-- [Australien (AU)](../countries/AU.md) — 529 einträge
-- [Kokosinseln (CC)](../countries/CC.md) — 3 einträge
-- [Cookinseln (CK)](../countries/CK.md) — 0 einträge
-- [Weihnachtsinsel (CX)](../countries/CX.md) — 3 einträge
-- [Fidschi (FJ)](../countries/FJ.md) — 2 einträge
-- [Mikronesien (FM)](../countries/FM.md) — 0 einträge
-- [Guam (GU)](../countries/GU.md) — 56 einträge
-- [Kiribati (KI)](../countries/KI.md) — 14 einträge
-- [Marshallinseln (MH)](../countries/MH.md) — 1 einträge
-- [Nördliche Marianen (MP)](../countries/MP.md) — 0 einträge
-- [Neukaledonien (NC)](../countries/NC.md) — 1 einträge
-- [Norfolkinsel (NF)](../countries/NF.md) — 2 einträge
-- [Nauru (NR)](../countries/NR.md) — 0 einträge
-- [Niue (NU)](../countries/NU.md) — 0 einträge
-- [Neuseeland (NZ)](../countries/NZ.md) — 178 einträge
-- [Französisch-Polynesien (PF)](../countries/PF.md) — 0 einträge
-- [Papua-Neuguinea (PG)](../countries/PG.md) — 21 einträge
-- [Pitcairninseln (PN)](../countries/PN.md) — 0 einträge
-- [Palau (PW)](../countries/PW.md) — 16 einträge
-- [Salomonen (SB)](../countries/SB.md) — 1 einträge
-- [Tokelau (TK)](../countries/TK.md) — 0 einträge
-- [Tonga (TO)](../countries/TO.md) — 0 einträge
-- [Tuvalu (TV)](../countries/TV.md) — 9 einträge
-- [Amerikanische Überseeinseln (UM)](../countries/UM.md) — 4 einträge
-- [Vanuatu (VU)](../countries/VU.md) — 0 einträge
-- [Wallis und Futuna (WF)](../countries/WF.md) — 2 einträge
-- [Samoa (WS)](../countries/WS.md) — 0 einträge
+- [Amerikanisch-Samoa (AS)](../countries/AS.md) — 0 Einträge
+- [Australien (AU)](../countries/AU.md) — 529 Einträge
+- [Kokosinseln (CC)](../countries/CC.md) — 3 Einträge
+- [Cookinseln (CK)](../countries/CK.md) — 0 Einträge
+- [Weihnachtsinsel (CX)](../countries/CX.md) — 3 Einträge
+- [Fidschi (FJ)](../countries/FJ.md) — 2 Einträge
+- [Mikronesien (FM)](../countries/FM.md) — 0 Einträge
+- [Guam (GU)](../countries/GU.md) — 56 Einträge
+- [Kiribati (KI)](../countries/KI.md) — 14 Einträge
+- [Marshallinseln (MH)](../countries/MH.md) — 1 Einträge
+- [Nördliche Marianen (MP)](../countries/MP.md) — 0 Einträge
+- [Neukaledonien (NC)](../countries/NC.md) — 1 Einträge
+- [Norfolkinsel (NF)](../countries/NF.md) — 2 Einträge
+- [Nauru (NR)](../countries/NR.md) — 0 Einträge
+- [Niue (NU)](../countries/NU.md) — 0 Einträge
+- [Neuseeland (NZ)](../countries/NZ.md) — 178 Einträge
+- [Französisch-Polynesien (PF)](../countries/PF.md) — 0 Einträge
+- [Papua-Neuguinea (PG)](../countries/PG.md) — 21 Einträge
+- [Pitcairninseln (PN)](../countries/PN.md) — 0 Einträge
+- [Palau (PW)](../countries/PW.md) — 16 Einträge
+- [Salomonen (SB)](../countries/SB.md) — 1 Einträge
+- [Tokelau (TK)](../countries/TK.md) — 0 Einträge
+- [Tonga (TO)](../countries/TO.md) — 0 Einträge
+- [Tuvalu (TV)](../countries/TV.md) — 9 Einträge
+- [Amerikanische Überseeinseln (UM)](../countries/UM.md) — 4 Einträge
+- [Vanuatu (VU)](../countries/VU.md) — 0 Einträge
+- [Wallis und Futuna (WF)](../countries/WF.md) — 2 Einträge
+- [Samoa (WS)](../countries/WS.md) — 0 Einträge
 
 ## Weitere Informationen
 
@@ -165,7 +165,7 @@ Quellen: [FJ](../../sources/FJ.md)
 
 ### Mikronesien (FM)
 
-# Mikronesien (FM)
+# Föderierte Staaten von Mikronesien (FM)
 
 **Aktuell:** Chuuk, Kosrae, Pohnpei und Yap geben eigene Schilder aus. Die deutsche Wikipedia sagt, in der Regel stehe der Name des Staates auf dem Schild. Die genaue gedruckte Schreibweise ist für die vier Staaten in den abgerufenen Seiten nicht einheitlich zitiert. Deshalb kein Code-Objekt.
 
@@ -505,7 +505,7 @@ Quellen: [WS](../../sources/WS.md)
 
 ### Australien (AU)
 
-# Quellen AU (abgerufen am 30.12.2026)
+# Quellen AU (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Australia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Australian_Capital_Territory
@@ -542,7 +542,7 @@ Quellen: [WS](../../sources/WS.md)
 
 ### Kokosinseln (CC)
 
-# Quellen CC (abgerufen am 30.12.2026)
+# Quellen CC (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
@@ -561,7 +561,7 @@ Quellen: [WS](../../sources/WS.md)
 
 ### Weihnachtsinsel (CX)
 
-# Quellen CX (abgerufen am 30.12.2026)
+# Quellen CX (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
 - https://matriculasdelmundo.com/navidad.html
@@ -636,7 +636,7 @@ Quellen: [WS](../../sources/WS.md)
 
 ### Norfolkinsel (NF)
 
-# Quellen NF (abgerufen am 30.12.2026)
+# Quellen NF (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html

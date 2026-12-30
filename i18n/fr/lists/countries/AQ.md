@@ -1,48 +1,48 @@
 # Antarctique (AQ)
 
-- Continent: Antarctique
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`AQ.json`](../../data/countries/AQ.json)
-- Notes: [`AQ.md`](../../notes/AQ.md)
-- Sources: [`AQ.md`](../../sources/AQ.md)
+- Continent : Antarctique
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`AQ.json`](../../data/countries/AQ.json)
+- Notes : [`AQ.md`](../../notes/AQ.md)
+- Sources : [`AQ.md`](../../sources/AQ.md)
 
 ## Informations complémentaires
 
 # Antarctique (AQ)
 
-**Résultat:** `[]`. Il n'y a aucune autorité d'enregistrement, aucune exigence de plaque d'immatriculation et aucun code régional. Les véhicules ne portent pas de plaques d'immatriculation de l'État d'origine, de numéros de flotte ou de plaques d'État rapportées. Ces codes d'origine appartiennent au fichier de l'État concerné.
+**Résultat :** `[]`. Il n'existe ni autorité d'immatriculation, ni obligation de porter des plaques, ni codes régionaux. Les véhicules ne portent aucune plaque, ou bien des numéros de flotte ou des plaques apportées de leur pays d'origine. Ces codes d'origine ont leur place dans le fichier du pays concerné.
 
-## Zones et stations revendiquées
+## Territoires revendiqués et stations
 
-| Zone / Opérateur | Trouver |
+| Territoire / Opérateur | Constatations |
 | --- | --- |
-| Territoire antarctique britannique | Pas de plaques d'immatriculation. La liste des lois publiées par la région ne contient aucune réglementation concernant la circulation routière ou l'immatriculation des véhicules. |
-| Dépendance de Ross (NZ, base Scott) | Pas d'immatriculation propre. Une photo montre une plaque néo-zélandaise à la base Scott (cas isolé, seul le titre de l'image a été vérifié). |
-| Territoire Antarctique Australien | Stationner les véhicules sans plaque d'immatriculation. Selon un post sur le forum, certains Hilux conservent leur plaque australienne. |
-| Adélieland (FR, partie des TAAF) | Aucune immatriculation. Selon la norme ISO 3166, cela compte comme AQ et non comme TF. |
-| Chili | Véhicules de l'Instituto Antártico Chileno : Un décret de 2014 nomme un Ford F-350 immatriculé au Chili ZZ8824-6. Pas de code région. |
-| Stations américaines | Anciennement plaques privées des États d'origine, interdits depuis les années 2000 selon le message du forum. |
-| Argentine, Norvège (Terre de la Reine Maud) | Aucune preuve fiable de plaques dans les gares n'a été trouvée. |
+| British Antarctic Territory | Aucune plaque d'immatriculation. La liste publiée des lois du territoire ne contient aucun règlement sur la circulation routière ou l'immatriculation des véhicules. |
+| Ross Dependency (NZ, Scott Base) | Pas d'immatriculation propre. Une photo montre une plaque néo-zélandaise à Scott Base (cas isolé, seul le titre de l'image a été vérifié). |
+| Australian Antarctic Territory | Véhicules des stations sans plaque d'immatriculation. Selon un message sur un forum, certains Hilux conservent leur plaque australienne. |
+| Terre Adélie (FR, partie des TAAF) | Aucune immatriculation. Selon la norme ISO 3166, elle relève d'AQ et non de TF. |
+| Chili | Véhicules de l'Instituto Antártico Chileno : un décret de 2014 mentionne un Ford F-350 portant l'immatriculation chilienne ZZ8824-6. Pas de code régional. |
+| Stations des États-Unis | Autrefois, plaques privées des États d'origine, interdites depuis les années 2000 selon un message sur un forum. |
+| Argentine, Norvège (Terre de la Reine-Maud) | Aucune attestation fiable trouvée concernant les plaques dans les stations. |
 
-## Non enregistré (pas de codes de région)
+## Non enregistré (pas de codes régionaux)
 
-- `ANTARCTICA 1` / `ANTARCTICA 2` : Plaques sur les VW Beetles de l'Australian Expedition (Mawson, de 1963), sans validité officielle.
-- `SP 90°` : plaque souvenir américaine (1963).
-- Insignes de l'US Navy Squadron VXE-6 (1955-1999) : militaire.
+- `ANTARCTICA 1` / `ANTARCTICA 2` : plaques sur des Coccinelles VW de l'expédition australienne (Mawson, à partir de 1963), sans validité officielle.
+- `SP 90°` : plaque souvenir des États-Unis (1963).
+- Plaques de l'escadron VXE-6 de l'US Navy (1955–1999) : militaires.
 
 ## Remarque pour le fichier AR
 
-Dans l'ancien système argentin, `V` signifiait la province de la Terre de Feu, Antártida et Islas del Atlántico Sur. Il s'agit d'un code argentin et n'est donc pas enregistré ici.
+Dans l'ancien système argentin, `V` désignait la province de Tierra del Fuego, Antártida e Islas del Atlántico Sur. Il s'agit d'un code argentin, qui n'est donc pas enregistré ici.
 
 ## Lacunes
 
-Pour les gares situées dans d'autres pays (par exemple Russie, Chine, Italie, Inde), il n'était pas documenté individuellement quels plaques portaient leurs véhicules. Aucun système régional AQ distinct n’a été trouvé dans aucune source.
+Pour les stations d'autres pays (p. ex. Russie, Chine, Italie, Inde), les plaques portées par leurs véhicules n'ont pas été attestées au cas par cas. Aucun système régional propre à AQ n'a été trouvé dans les sources.
 
 ## Sources
 
 # Sources AQ
 
-- https://en.wikipedia.org/wiki/Vehicle_registration_plate (section Antarctique)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plate (section Antarctica)
 - http://worldlicenseplates.com/general/XX_ANTA.html
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
@@ -57,6 +57,6 @@ Pour les gares situées dans d'autres pays (par exemple Russie, Chine, Italie, I
 - https://www.clubvw.org.au/vwreference/antarctic-vws
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Argentina
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

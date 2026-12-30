@@ -10,9 +10,9 @@
 
 # Niue (NU)
 
-**Current:** Numeric series 1234. No region code.
+**Current:** Numeric series 1234. No regional code.
 
-**Gaps:** No historical region codes found.
+**Gaps:** No historical regional codes found.
 
 ## Sources
 
@@ -20,6 +20,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niue
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

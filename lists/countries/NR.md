@@ -10,9 +10,9 @@
 
 # Nauru (NR)
 
-**Current:** Since 2015 format ABC 123. Before that, numerical. No region code. Nauru has districts, but the sources accessed do not mention district codes on the plate.
+**Current:** Since 2015, format ABC 123. Numeric before that. No regional code. Nauru has districts, but the sources retrieved mention no district codes on the plate.
 
-**Gaps:** No historical region identifier found.
+**Gaps:** No historical regional identifier found.
 
 ## Sources
 
@@ -20,6 +20,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nauru
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

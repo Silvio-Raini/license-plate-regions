@@ -10,13 +10,13 @@
 
 # Fiji (FJ)
 
-**Current:** The general series AB 123 does not have a region code. Since April 2019, taxis in Nadi and Lautoka have carried the prefixes ND and LK.
+**Current:** The general series AB 123 has no regional code. Since April 2019, taxis in Nadi and Lautoka have borne the prefixes ND and LK.
 
-**Not recorded:** LT (licensed taxi), LH, LM, LR and GI are vehicle or authority types. The colors blue, lime and orange indicate divisions but are not codes.
+**Not recorded:** LT (licensed taxi), LH, LM, LR and GI denote types of vehicle or authority. The colors blue, lime and orange identify divisions but are not codes.
 
 **Gaps:**
-- A travel guide writes “LTK” for Lautoka. Fiji Sun and another taxi guide mention LK. LK is recorded.
-- Other city prefixes of the taxi zones were not mentioned in the sources accessed. The introduction should be nationwide and gradual.
+- A travel guide gives “LTK” for Lautoka. Fiji Sun and another guide to taxis give LK. LK has been recorded.
+- No further city prefixes for the taxi zones were mentioned in the sources retrieved. The rollout was intended to be nationwide and gradual.
 
 ## Sources
 
@@ -29,9 +29,9 @@
 - https://gofiji.net/useful-travel-tips-for-fiji-travellers-transport-edition/
 - https://fijipocketguide.com/10-things-you-need-to-know-about-taxis-in-fiji/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | yes | Taxi zone prefix since April 23, 2019. First issuance ND0001 to ND0050. Western Division blue plates. |
-| LK | prefix | letters | Lautoka | Fidschi | yes | Taxi zone prefix since April 23, 2019. First issuance LK0001 to LK0050. Western Division blue plates. |
+| ND | prefix | letters | Nadi | Fidschi | yes | Taxi zone prefix since 23 April 2019. First issue: ND0001 to ND0050. Blue plates of the Western Division. |
+| LK | prefix | letters | Lautoka | Fidschi | yes | Taxi zone prefix since 23 April 2019. First issue: LK0001 to LK0050. Blue plates of the Western Division. |

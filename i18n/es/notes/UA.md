@@ -2,7 +2,7 @@
 
 **Sistema:** `AA 1234 BB`. Las dos primeras letras son el código regional (`prefix`), con cuatro códigos por región. Las dos últimas letras son solo una serie. Además, existen los códigos numéricos 01-27 y 31 (placas temporales de traslado, placas personalizadas y placas de policía).
 
-**Derecho internacional:** Crimea y Sebastopol pertenecen a Ucrania y están ocupadas por Rusia desde 2014. Sus códigos figuran como inactivos. Donetsk, Luhansk, Jersón, Zaporiyia y Járkov se encuentran bajo ocupación parcial o en gran parte; sus códigos siguen activos.
+**Derecho internacional:** Crimea y Sebastopol pertenecen a Ucrania y están ocupadas por Rusia desde 2014. Sus códigos figuran como inactivos. Donetsk, Luhansk, Jersón, Zaporiyia y Járkov están ocupadas parcialmente o en gran parte; sus códigos siguen activos.
 
 **Particularidades**
 - Desde 2023 (Orden 354 del MVS): IM en lugar de MM, PI en lugar de OK, EE (óblast de Kyiv) en lugar de ME, KK (ciudad de Kyiv) en lugar de TA, EP en lugar de EE (Luhansk). Los códigos antiguos figuran en el archivo como históricos, por lo que EE y KK aparecen dos veces.

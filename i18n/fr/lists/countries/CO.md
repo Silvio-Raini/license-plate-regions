@@ -1,68 +1,68 @@
 # Colombie (CO)
 
-- Continent: Amérique du Sud
-- Entrées: 230 (213 actifs, 17 inactifs)
-- Données: [`CO.json`](../../data/countries/CO.json)
-- Notes: [`CO.md`](../../notes/CO.md)
-- Sources: [`CO.md`](../../sources/CO.md)
+- Continent : Amérique du Sud
+- Entrées : 230 (213 actives, 17 inactives)
+- Données : [`CO.json`](../../data/countries/CO.json)
+- Notes : [`CO.md`](../../notes/CO.md)
+- Sources : [`CO.md`](../../sources/CO.md)
 
 ## Informations complémentaires
 
 # Colombie (CO)
 
-**Actuellement:** Les plaques des voitures portent trois lettres et trois chiffres. L'indication géographique est le nom du municipio où est tenu le dossier du véhicule, embossé en bas (Ficha técnica MT-001). La Dirección General de Transporte abrège les noms longs. Les plaques de moto portent à la place COLOMBIA et aucun nom de lieu. Aujourd'hui, la série de lettres n'est pas géographique de façon fiable.
+**Actuel :** Les plaques des voitures particulières portent trois lettres et trois chiffres. L'indication géographique est le nom, estampé en bas, du municipio où est tenu le dossier du véhicule (Ficha técnica MT-001). La Dirección General de Transporte abrège les noms longs. Les plaques de moto portent à la place COLOMBIA, sans nom de lieu. Aujourd'hui, la série de lettres n'est pas un indicateur géographique fiable.
 
-La légende de lieu reste en vigueur (état décembre 2026). Le projet de loi « Una placa, un país » (137/2022C) visant à supprimer le nom du municipio a été archivé. En octobre 2026, le ministère des Transports renvoie à la Ficha técnica MT-001.
+La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi « Una placa, un país » (137/2022C) visant à supprimer le nom du municipio a été archivé. En octobre 2026, le ministère des Transports renvoie à la Ficha técnica MT-001.
 
-**Jeu de données:** 230 entrées pour 217 municipios (y compris Bogotá et San Andrés), dont 213 actives et 17 inactives. 229 entrées proviennent du catalogue de collectionneurs, une de Global License Plates.
+**Jeu de données :** 230 entrées pour 217 municipios (dont Bogotá et San Andrés), parmi lesquelles 213 actives et 17 inactives. 229 entrées proviennent du catalogue de collectionneurs, une de Global License Plates.
 
-- **Origine:** Sauf pour B/BMEJA, le texte de la plaque (`code`) provient de la colonne PLACA du catalogue public de collectionneurs du groupe Flickr « placas ». Sont reprises les lignes comportant un texte de plaque et au moins une URL de photo. Le texte est repris sans modification ; seuls les espaces en début et en fin ont été supprimés. Les entrées du catalogue datent majoritairement de 2008–2009, la plus récente de 2014.
-- **Vérification:** Les photos n'ont pas été examinées. Le fait que la colonne reproduit le texte imprimé sur la plaque ressort des abréviations qui diffèrent du nom de lieu (par exemple C. BOLIVAR, LA UNION V.) et des lignes distinctes pour plusieurs graphies du même lieu. 42 des 43 inscriptions de Global License Plates concordent exactement. La forme divergente B/BMEJA (catalogue : B/BERMEJA) est reprise comme variante supplémentaire pour Barrancabermeja.
-- **Statut de la liste:** incomplète et non officielle. Aucune liste complète et officielle des légendes de municipio et des abréviations imprimées n'a été trouvée.
-- **`position: suffix`:** La légende forme une ligne distincte sous la combinaison de trois lettres et trois chiffres et ne fait pas partie de la combinaison elle-même. `code_type` vaut `letters`, même lorsque le texte contient des points ou des barres obliques.
-- **Noms:** `region_name` est la ville et `parent_region` le departamento du catalogue, chacun dans la graphie officielle de la liste des communes DANE DIVIPOLA. Bogotá est un district de la capitale distinct (classé sous Cundinamarca dans le catalogue) et a donc pour `parent_region` « Kolumbien ».
-- **Nettoyage:** Les deux lignes EL BORDO et PATIA (EL BORDO) portant le même texte EL BORDO sont fusionnées en une entrée pour Patía. Rivera figure sous Tolima dans le catalogue ; selon le DANE, un municipio de ce nom n'existe que dans le Huila, il y est donc classé. BARBOSA existe en Antioquia et à Santander et figure donc deux fois dans la liste. ARMERO/GUAYABAL est repris car Carros y Clásicos confirme que les deux noms figurent ensemble sur la plaque.
+- **Origine :** À l'exception de B/BMEJA, le texte de la plaque (`code`) provient de la colonne PLACA du catalogue public de collectionneurs du groupe Flickr « placas ». Sont incluses les lignes comportant un texte de plaque et au moins une URL de photo. Le texte est repris tel quel ; seuls les espaces de début et de fin ont été supprimés. Les entrées du catalogue sont pour la plupart datées de 2008–2009, la plus récente de 2014.
+- **Vérification :** Les photos n'ont pas été examinées. Les abréviations qui s'écartent du nom de lieu (par exemple C. BOLIVAR, LA UNION V.) et les lignes distinctes consacrées à plusieurs graphies d'un même lieu montrent que la colonne reproduit le texte imprimé sur la plaque. 42 des 43 inscriptions de Global License Plates concordent exactement. La forme divergente B/BMEJA (catalogue : B/BERMEJA) est incluse comme variante supplémentaire pour Barrancabermeja.
+- **Statut de la liste :** incomplète et non officielle. Aucune liste complète et officielle des légendes de municipios et des abréviations imprimées n'a été trouvée.
+- **`position: suffix` :** La légende occupe une ligne distincte sous la combinaison de trois lettres et trois chiffres et ne fait pas partie de la combinaison elle-même. `code_type` vaut `letters`, même si le texte contient des points ou des barres obliques.
+- **Noms :** `region_name` correspond à la ville et `parent_region` au departamento indiqués dans le catalogue, chacun dans la graphie officielle de la liste des communes DIVIPOLA du DANE. Bogotá constitue un district capitale à part (classé sous Cundinamarca dans le catalogue) et a donc pour `parent_region` « Kolumbien ».
+- **Nettoyage :** Les deux lignes EL BORDO et PATIA (EL BORDO), qui ont le même texte EL BORDO, sont fusionnées en une seule entrée pour Patía. Dans le catalogue, Rivera figure sous Tolima ; selon le DANE, il n'existe de municipio de ce nom que dans le Huila, où il est donc classé. BARBOSA existe en Antioquia et dans le Santander et figure donc deux fois dans la liste. ARMERO/GUAYABAL est repris, car Carros y Clásicos confirme que les deux noms figurent ensemble sur la plaque.
 
-**Règle pour `is_active`:**
-- La base est le jeu de données RUNT des bureaux de la circulation (`tipo_actor = 'OT'`, récupéré intégralement avec 7019 déclarations mensuelles, état au 14.10.2026). Les données RUNT servent uniquement au recoupement et ne fournissent aucun texte de plaque.
-- Un municipio est considéré comme actif si au moins un bureau de la circulation y a certifié au cours d'un des mois de janvier à juillet 2026 (`certifico = 'SI'`). Juillet 2026 est le dernier mois complet ; les mois incomplets d'août et de décembre 2026 ne comptent pas.
-- Les 7 municipios sans correspondance ont été vérifiés individuellement. Il n'y avait aucune divergence de nom lors du recoupement. Le jeu de données RUNT du parc automobile a été déterminant (état au 22.12.2026) : s'il indique de nouvelles immatriculations pour 2026, la légende est active.
-- Actifs en plus de ce fait (3): MARIQUITA (Tolima, 4312 immatriculations), TULUA (Valle del Cauca, 4740), TUNJA (Boyacá, 6337).
-- Toujours inactifs, faute de bureau de la circulation actuel attesté pour les immatriculations (4):
-  - AQUITANIA (Boyacá): aucune immatriculation dans le parc automobile, aucun site de l'institut de la circulation ITBOY.
-  - BARAYA (Huila): aucune immatriculation dans le parc automobile ; un annuaire privé mentionne la fermeture de l'antenne en 2003.
-  - CAMPOALEGRE (Huila): L'institut ITTC est répertorié mais n'a pas certifié de janvier à juillet 2026 ; le parc automobile ne contient aucune immatriculation.
-  - LA UNION (Antioquia): dernières immatriculations dans le parc automobile en 2004.
-- La règle de base continue de s'appliquer aux autres municipios. ARANZAZU (Caldas) est le seul d'entre eux sans nouvelles immatriculations en 2026 (dernières en 2024) et reste actif.
-- En cas de plusieurs graphies pour le même municipio, seule celle qui compte le plus d'URL de photos dans le catalogue est active (9 municipios). Les 11 autres sont inactives : 10 formes plus rarement attestées dans le catalogue et B/BMEJA, qui ne figure que sur Global License Plates. La date du catalogue ne convient pas pour cela, car elle figure à côté de l'auteur du téléversement et n'atteste aucune année d'émission. La forme émise aujourd'hui n'est attestée dans aucun de ces cas :
-  - Barrancabermeja: actif B/BERMEJA; inactif B/BMEJA
-  - Ciudad Bolívar: actif C. BOLIVAR; inactif CIUDAD BOLIVAR
-  - Floridablanca: actif FLORIDABLANCA; inactif FDA. BLANCA
-  - Puerto Asís: actif PTO. ASIS; inactif PUERTO ASIS
-  - Santa Rosa de Cabal: actif S. ROSA CABAL; inactif STA. R. CABAL, STA. ROSA CABAL, STA R. DE CABAL
-  - Santa Fé de Antioquia: actif STAFE DE ANT.; inactif STAFE ANT.
-  - Socorro: actif SOCORRO; inactif EL SOCORRO
-  - Villa de Leyva: actif VILLADELEYVA; inactif V. DE LEYVA
-  - Villavicencio: actif VILLAVICENCIO; inactif V/VICENCIO
-- Bogotá: BOGOTA D.C. est actif ; BOGOTA D.E. et STFE DE BOGOTA sont historiques d'après les périodes attestées. Les deux figurent aussi dans le catalogue.
+**Règle pour `is_active` :**
+- La base est le jeu de données RUNT des bureaux de la circulation (`tipo_actor = 'OT'`, consulté dans son intégralité avec 7019 déclarations mensuelles, état au 14.10.2026). Les données RUNT servent uniquement au recoupement et ne fournissent aucun texte de plaque.
+- Un municipio est considéré comme actif si au moins un bureau de la circulation y a effectué une certification au cours de l'un des mois de janvier à juillet 2026 (`certifico = 'SI'`). Juillet 2026 est le dernier mois complet ; les mois lacunaires d'août et de décembre 2026 ne sont pas pris en compte.
+- Les 7 municipios sans correspondance ont été vérifiés un par un. Le recoupement n'a révélé aucune divergence de noms. Le critère déterminant a été le jeu de données RUNT sur le parc de véhicules (état au 22.12.2026) : s'il fait état de nouvelles immatriculations pour 2026, la légende est active.
+- Également actifs de ce fait (3) : MARIQUITA (Tolima, 4312 immatriculations), TULUA (Valle del Cauca, 4740), TUNJA (Boyacá, 6337).
+- Restent inactifs, car aucun bureau de la circulation actuel chargé des immatriculations n'est attesté (4) :
+  - AQUITANIA (Boyacá) : aucune immatriculation dans le parc de véhicules, aucun site de l'institut de la circulation ITBOY.
+  - BARAYA (Huila) : aucune immatriculation dans le parc de véhicules ; un annuaire privé fait état de la fermeture de l'antenne en 2003.
+  - CAMPOALEGRE (Huila) : l'institut ITTC est répertorié, mais n'a effectué aucune certification de janvier à juillet 2026 ; le parc de véhicules ne contient aucune immatriculation.
+  - LA UNION (Antioquia) : dernières immatriculations dans le parc de véhicules en 2004.
+- La règle de base reste applicable aux autres municipios. ARANZAZU (Caldas) est le seul d'entre eux à n'avoir aucune nouvelle immatriculation en 2026 (les dernières datent de 2024) et reste actif.
+- Lorsqu'il existe plusieurs graphies pour un même municipio, seule celle qui compte le plus d'URL de photos dans le catalogue est active (9 municipios). Les 11 autres sont inactives : 10 formes plus rarement attestées dans le catalogue et B/BMEJA, qui ne figure que sur Global License Plates. La date du catalogue ne se prête pas à cet usage, car elle figure à côté du nom de la personne ayant mis la photo en ligne et n'atteste aucune année d'attribution. Dans tous ces cas, la forme attribuée aujourd'hui n'est pas attestée :
+  - Barrancabermeja : active B/BERMEJA ; inactive B/BMEJA
+  - Ciudad Bolívar : active C. BOLIVAR ; inactive CIUDAD BOLIVAR
+  - Floridablanca : active FLORIDABLANCA ; inactive FDA. BLANCA
+  - Puerto Asís : active PTO. ASIS ; inactive PUERTO ASIS
+  - Santa Rosa de Cabal : active S. ROSA CABAL ; inactives STA. R. CABAL, STA. ROSA CABAL, STA R. DE CABAL
+  - Santa Fé de Antioquia : active STAFE DE ANT. ; inactive STAFE ANT.
+  - Socorro : active SOCORRO ; inactive EL SOCORRO
+  - Villa de Leyva : active VILLADELEYVA ; inactive V. DE LEYVA
+  - Villavicencio : active VILLAVICENCIO ; inactive V/VICENCIO
+- Bogotá : BOGOTA D.C. est active ; BOGOTA D.E. et STFE DE BOGOTA sont historiques d'après les périodes attestées. Toutes deux figurent également dans le catalogue.
 
-**Lignes du catalogue écartées (17 sur 247):**
-- Texte de plaque sans URL de photo (1): EL GUAMO (Guamo, Tolima).
-- Sans texte de plaque et sans URL de photo (16): AMBORCO-PALERMO (HUILA), BOLIVAR (CAUCA), CAREPA (ANTIOQUIA), CONVENCION (NORTE DE SANTANDER), EL ALISAL (ARAUCA), LA MACARENA (META), LERIDA (TOLIMA), MAICAO (GUAJIRA), MALAMBO (ATLANTICO), PUERTO INIRIDA (GUAINIA), ROVIRA (TOLIMA), SAN JOSE DEL GUAVIARE (GUAVIARE), SAN VICENTE DEL CAGUAN (CAQUETA), SANTA ROSA DEL SUR (BOLIVAR), SARAVENA (ARAUCA), TARQUI (HUILA).
-- Aucune ligne n'a été écartée pour un texte de plaque peu clair ou ambigu.
+**Lignes du catalogue écartées (17 sur 247) :**
+- Texte de plaque sans URL de photo (1) : EL GUAMO (Guamo, Tolima).
+- Sans texte de plaque ni URL de photo (16) : AMBORCO-PALERMO (HUILA), BOLIVAR (CAUCA), CAREPA (ANTIOQUIA), CONVENCION (NORTE DE SANTANDER), EL ALISAL (ARAUCA), LA MACARENA (META), LERIDA (TOLIMA), MAICAO (GUAJIRA), MALAMBO (ATLANTICO), PUERTO INIRIDA (GUAINIA), ROVIRA (TOLIMA), SAN JOSE DEL GUAVIARE (GUAVIARE), SAN VICENTE DEL CAGUAN (CAQUETA), SANTA ROSA DEL SUR (BOLIVAR), SARAVENA (ARAUCA), TARQUI (HUILA).
+- Aucune ligne n'a été écartée en raison d'un texte de plaque peu clair ou ambigu.
 
-**Historique, impossible à recenser sous forme de liste complète:**
-- Avant 1972, les departamentos et les municipios émettaient leurs propres plaques. 1967–1972 : une lettre pour les capitales de departamento, deux pour les bureaux municipaux de la circulation. Pas de liste complète des lettres.
-- 1972–1988, plaques noires : deux lettres superposées désignaient la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero ou l'ancien Caldas sont attestés plusieurs fois. Pour le service public, Carros y Clásicos cite S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Ce n'est pas une correspondance complète.
-- À partir de 1988, d'abord des séries initiales liées aux villes (entre autres BAA Bogotá, MLA Medellín, CAA Cali). Abandonnées plus tard.
-- Légendes de Bogotá: BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. depuis 2000.
+**Historique, impossible à enregistrer sous forme de liste complète :**
+- Avant 1972, les departamentos et les municipios délivraient leurs propres plaques. 1967–1972 : une lettre pour les capitales de departamento, deux pour les bureaux municipaux de la circulation. Aucune liste complète des lettres.
+- 1972–1988, plaques noires : deux lettres superposées désignaient la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero, ou l'ancien Caldas, sont attestés à plusieurs reprises. Pour les véhicules de service public, Carros y Clásicos cite S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Il ne s'agit pas d'une table de correspondance complète.
+- À partir de 1988, d'abord des séries initiales évoquant la ville (entre autres BAA Bogotá, MLA Medellín, CAA Cali). Abandonnées par la suite.
+- Légendes de Bogotá : BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. depuis 2000.
 
-**Lacunes:**
-- Une légende manque pour 79 des 292 municipios actifs selon le RUNT (bureau de la circulation certifiant ou nouvelles immatriculations en 2026). Les graphies plus récentes depuis environ 2010 sont à peine recensées.
-- Il n'est pas officiellement confirmé qu'une graphie marquée comme active soit encore émise aujourd'hui sous cette forme exacte.
-- La liste de collectionneurs sur authorandbookinfo.com est incomplète, contient des blancs et des correspondances alternatives, et n'a pas été reprise.
-- Un article d'El Tiempo (2025) cite d'autres lettres isolées, mais les signale comme jamais uniformes ni entièrement officielles, et a été rédigé avec l'aide de l'IA. Non repris.
-- Les plaques de Cartagena peuvent porter CARTAGENA au-dessus de la série et COLOMBIA en bas ; il s'agit d'une variante de présentation, pas d'une seconde liste de codes.
+**Lacunes :**
+- Il manque une légende pour 79 des 292 municipios actifs selon le RUNT (bureau de la circulation effectuant des certifications ou nouvelles immatriculations en 2026). Les graphies plus récentes, depuis 2010 environ, sont à peine enregistrées.
+- Il n'est pas confirmé officiellement qu'une graphie marquée comme active soit encore délivrée aujourd'hui exactement sous cette forme.
+- La liste de collectionneur publiée sur authorandbookinfo.com est incomplète, comporte des cases vides et des correspondances en « ou », et n'a pas été reprise.
+- Un article d'El Tiempo (2025) cite d'autres lettres isolées, mais les présente comme n'ayant jamais été uniformes ni pleinement officielles, et a été rédigé avec l'aide de l'IA. Non repris.
+- Les plaques de Cartagena peuvent porter CARTAGENA au-dessus de la série et COLOMBIA en bas ; il s'agit d'une variante de design, et non d'une seconde liste de codes.
 
 ## Sources
 
@@ -84,20 +84,20 @@ La légende de lieu reste en vigueur (état décembre 2026). Le projet de loi «
 
 ## Catalogue de collectionneurs et recoupement
 - https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (catalogue de collectionneurs, texte de plaque)
-- https://www.flickr.com/groups/placas/ (groupe Flickr du catalogue)
-- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (bureaux de la circulation RUNT, uniquement pour `is_active`)
-- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parc automobile RUNT, nouvelles immatriculations 2026 à Mariquita, Tuluá et Tunja)
-- https://simutsas.com/tarifas/ (Tuluá, frais 2026 de première immatriculation)
+- https://www.flickr.com/groups/placas/ (groupe Flickr associé au catalogue)
+- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (bureaux de la circulation du RUNT, uniquement pour `is_active`)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parc de véhicules du RUNT, nouvelles immatriculations en 2026 à Mariquita, Tuluá et Tunja)
+- https://simutsas.com/tarifas/ (Tuluá, tarifs 2026 de la première immatriculation)
 - https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, première immatriculation)
 - https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, bureau de la circulation)
-- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sites ITBOY, sans Aquitania)
-- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture 2003)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sites de l'ITBOY, sans Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture en 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, noms officiels)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi archivé visant à supprimer la légende de lieu)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi archivé visant à abolir la légende de lieu)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Justificatifs par légende
+## Attestations par légende
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/
@@ -329,237 +329,237 @@ La légende de lieu reste en vigueur (état décembre 2026). Le projet de loi «
 - ZARZAL (Zarzal, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2553866665
 - ZIPAQUIRA (Zipaquirá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2537026231/
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ACACIAS | suffix | letters | Acacías | Meta | oui | Graphie issue du catalogue de collectionneurs. |
-| AGUACHICA | suffix | letters | Aguachica | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
-| AGUADAS | suffix | letters | Aguadas | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| AGUAZUL | suffix | letters | Aguazul | Casanare | oui | Graphie issue du catalogue de collectionneurs. |
-| ALVARADO | suffix | letters | Alvarado | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| ANDALUCIA | suffix | letters | Andalucía | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| ANDES | suffix | letters | Andes | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| ANSERMA | suffix | letters | Anserma | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| APARTADO | suffix | letters | Apartadó | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| AQUITANIA | suffix | letters | Aquitania | Boyacá | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
-| ARACATACA | suffix | letters | Aracataca | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| ARANZAZU | suffix | letters | Aranzazu | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| ARAUCA | suffix | letters | Arauca | Arauca | oui | Graphie issue du catalogue de collectionneurs. |
-| ARJONA | suffix | letters | Arjona | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| ARMENIA | suffix | letters | Armenia | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
-| ARMERO/GUAYABAL | suffix | letters | Armero | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| BARANOA | suffix | letters | Baranoa | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| BARAYA | suffix | letters | Baraya | Huila | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
-| BARBOSA | suffix | letters | Barbosa | Antioquia | oui | Même texte dans plusieurs departamentos. Graphie issue du catalogue de collectionneurs. |
-| BARBOSA | suffix | letters | Barbosa | Santander | oui | Même texte dans plusieurs departamentos. Graphie issue du catalogue de collectionneurs. |
-| B/BERMEJA | suffix | letters | Barrancabermeja | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| B/BMEJA | suffix | letters | Barrancabermeja | Santander | non | Autre graphie, attestée sur Global License Plates ; forme émise aujourd'hui non attestée. |
-| BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
-| BELLO | suffix | letters | Bello | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | oui | Graphie issue du catalogue de collectionneurs. |
-| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique jusqu'en 1991. Graphie issue du catalogue de collectionneurs. |
-| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique 1991–2000. Graphie issue du catalogue de collectionneurs. |
-| BOSCONIA | suffix | letters | Bosconia | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
-| BUCARAMANGA | suffix | letters | Bucaramanga | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| BUESACO | suffix | letters | Buesaco | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| BUGA | suffix | letters | Guadalajara de Buga | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CAICEDONIA | suffix | letters | Caicedonia | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CALARCA | suffix | letters | Calarcá | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
-| CALDAS | suffix | letters | Caldas | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| CALI | suffix | letters | Santiago de Cali | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CAMPOALEGRE | suffix | letters | Campoalegre | Huila | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
-| CALOTO | suffix | letters | Caloto | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CANDELARIA | suffix | letters | Candelaria | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CAQUEZA | suffix | letters | Cáqueza | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| CARMEN BOL. | suffix | letters | El Carmen de Bolívar | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| CARTAGENA | suffix | letters | Cartagena de Indias | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| CARTAGO | suffix | letters | Cartago | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| CAUCASIA | suffix | letters | Caucasia | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| CERETE | suffix | letters | Cereté | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| CHACHAGUI | suffix | letters | Chachagüí | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| CHAPARRAL | suffix | letters | Chaparral | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| CHARALA | suffix | letters | Charalá | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| CHIA | suffix | letters | Chía | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| CHINCHINA | suffix | letters | Chinchiná | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| CHINU | suffix | letters | Chinú | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| CHIQUINQUIRA | suffix | letters | Chiquinquirá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| CHOCONTA | suffix | letters | Chocontá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| CIENAGA | suffix | letters | Ciénaga | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| CIRCASIA | suffix | letters | Circasia | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
-| C. BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| CIUDAD BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| CLEMENCIA | suffix | letters | Clemencia | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| CODAZZI | suffix | letters | Agustín Codazzi | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
-| COMBITA | suffix | letters | Cómbita | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| COPACABANA | suffix | letters | Copacabana | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| COROZAL | suffix | letters | Corozal | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
-| COTA | suffix | letters | Cota | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| CUCUTA | suffix | letters | San José de Cúcuta | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| DOSQUEBRADAS | suffix | letters | Dosquebradas | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
-| DUITAMA | suffix | letters | Duitama | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| EL BANCO | suffix | letters | El Banco | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| EL BORDO | suffix | letters | Patía | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| EL CERRITO | suffix | letters | El Cerrito | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| EL ROSAL | suffix | letters | El Rosal | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| EL TAMBO | suffix | letters | El Tambo | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| EL ZULIA | suffix | letters | El Zulia | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| ENVIGADO | suffix | letters | Envigado | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| ESPINAL | suffix | letters | Espinal | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| FACATATIVA | suffix | letters | Facatativá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| FLORENCIA | suffix | letters | Florencia | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
-| FLORIDA | suffix | letters | Florida | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| FDA. BLANCA | suffix | letters | Floridablanca | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| FLORIDABLANCA | suffix | letters | Floridablanca | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| FRESNO | suffix | letters | Fresno | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| FRONTINO | suffix | letters | Frontino | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| FUNDACION | suffix | letters | Fundación | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| FUNZA | suffix | letters | Funza | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| FUSAGASUGA | suffix | letters | Fusagasugá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| GALAPA | suffix | letters | Galapa | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| GARZON | suffix | letters | Garzón | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| GIRARDOT | suffix | letters | Girardot | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| GIRARDOTA | suffix | letters | Girardota | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| GIRON | suffix | letters | Girón | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| GRANADA | suffix | letters | Granada | Meta | oui | Graphie issue du catalogue de collectionneurs. |
-| GUACARI | suffix | letters | Guacarí | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| GUACHUCAL | suffix | letters | Guachucal | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| GUADALUPE | suffix | letters | Guadalupe | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| GUAMAL | suffix | letters | Guamal | Meta | oui | Graphie issue du catalogue de collectionneurs. |
-| GUAMO | suffix | letters | Guamo | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| GUARNE | suffix | letters | Guarne | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| GUATEQUE | suffix | letters | Guateque | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| HATONUEVO | suffix | letters | Hatonuevo | La Guajira | oui | Graphie issue du catalogue de collectionneurs. |
-| HONDA | suffix | letters | Honda | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| IBAGUE | suffix | letters | Ibagué | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| IMUES | suffix | letters | Imués | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| IPIALES | suffix | letters | Ipiales | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| ISTMINA | suffix | letters | Istmina | Chocó | oui | Graphie issue du catalogue de collectionneurs. |
-| ITAGUI | suffix | letters | Itagüí | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| JAMUNDI | suffix | letters | Jamundí | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| LA CALERA | suffix | letters | La Calera | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| LA CEJA | suffix | letters | La Ceja | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| LA DORADA | suffix | letters | La Dorada | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| LA ESTRELLA | suffix | letters | La Estrella | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| LA PAZ | suffix | letters | La Paz | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
-| LA PLATA | suffix | letters | La Plata | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| LA TEBAIDA | suffix | letters | La Tebaida | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
-| LA UNION | suffix | letters | La Unión | Antioquia | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
-| LA UNION V. | suffix | letters | La Unión | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| LA VIRGINIA | suffix | letters | La Virginia | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
-| LETICIA | suffix | letters | Leticia | Amazonas | oui | Graphie issue du catalogue de collectionneurs. |
-| LIBANO | suffix | letters | Líbano | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| LORICA | suffix | letters | Lorica | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| LOS PATIOS | suffix | letters | Los Patios | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| MAGANGUE | suffix | letters | Magangué | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| MALAGA | suffix | letters | Málaga | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| MANIZALES | suffix | letters | Manizales | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| MANZANARES | suffix | letters | Manzanares | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| MARINILLA | suffix | letters | Marinilla | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| MARIQUITA | suffix | letters | San Sebastián de Mariquita | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| MEDELLIN | suffix | letters | Medellín | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| MELGAR | suffix | letters | Melgar | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| MIRAFLORES | suffix | letters | Miraflores | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| MIRANDA | suffix | letters | Miranda | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| MOCOA | suffix | letters | Mocoa | Putumayo | oui | Graphie issue du catalogue de collectionneurs. |
-| MOMPOS | suffix | letters | Santa Cruz de Mompox | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| MONIQUIRA | suffix | letters | Moniquirá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| MONTERIA | suffix | letters | Montería | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| MOSQUERA | suffix | letters | Mosquera | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| NARINO N. | suffix | letters | Nariño | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| NEIVA | suffix | letters | Neiva | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| NOBSA | suffix | letters | Nobsa | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| OCAÑA | suffix | letters | Ocaña | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| ORITO | suffix | letters | Orito | Putumayo | oui | Graphie issue du catalogue de collectionneurs. |
-| PACHO | suffix | letters | Pacho | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| PAIPA | suffix | letters | Paipa | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| PALERMO | suffix | letters | Palermo | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| PALMIRA | suffix | letters | Palmira | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| PAMPLONA | suffix | letters | Pamplona | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| PASTO | suffix | letters | Pasto | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| PAUJIL | suffix | letters | El Paujíl | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
-| PEREIRA | suffix | letters | Pereira | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
-| PIEDECUESTA | suffix | letters | Piedecuesta | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| PIENDAMO | suffix | letters | Piendamó-Tunía | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| PITALITO | suffix | letters | Pitalito | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| PLANETA RICA | suffix | letters | Planeta Rica | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| PLATO | suffix | letters | Plato | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| POPAYAN | suffix | letters | Popayán | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| PRADERA | suffix | letters | Pradera | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| PTO. ASIS | suffix | letters | Puerto Asís | Putumayo | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| PUERTO ASIS | suffix | letters | Puerto Asís | Putumayo | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| PUERTO BERRIO | suffix | letters | Puerto Berrío | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| PTO. BOYACA | suffix | letters | Puerto Boyacá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| PTO. CARREÑO | suffix | letters | Puerto Carreño | Vichada | oui | Graphie issue du catalogue de collectionneurs. |
-| PTO. COLOMBIA | suffix | letters | Puerto Colombia | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| PTO TEJADA | suffix | letters | Puerto Tejada | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| PUPIALES | suffix | letters | Pupiales | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| PURIFICACION | suffix | letters | Purificación | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
-| QUIBDO | suffix | letters | Quibdó | Chocó | oui | Graphie issue du catalogue de collectionneurs. |
-| QUIMBAYA | suffix | letters | Quimbaya | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
-| RAMIRIQUI | suffix | letters | Ramiriquí | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| RESTREPO | suffix | letters | Restrepo | Meta | oui | Graphie issue du catalogue de collectionneurs. |
-| RICAURTE | suffix | letters | Ricaurte | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| RIOHACHA | suffix | letters | Riohacha | La Guajira | oui | Graphie issue du catalogue de collectionneurs. |
-| RIONEGRO | suffix | letters | Rionegro | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| RIOSUCIO | suffix | letters | Riosucio | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| RIVERA | suffix | letters | Rivera | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| ROLDANILLO | suffix | letters | Roldanillo | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| SABANAGRANDE | suffix | letters | Sabanagrande | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| SABANETA | suffix | letters | Sabaneta | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| SABOYA | suffix | letters | Saboyá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| SAHAGUN | suffix | letters | Sahagún | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
-| SALAMINA | suffix | letters | Salamina | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| SAMANIEGO | suffix | letters | Samaniego | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| SAMPUES | suffix | letters | Sampués | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
-| EL SANTUARIO | suffix | letters | El Santuario | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| S. ANDRES ISLA | suffix | letters | San Andrés | Archipiélago de San Andrés, Providencia y Santa Catalina | oui | Graphie issue du catalogue de collectionneurs. |
-| SAN GIL | suffix | letters | San Gil | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| SAN JUAN NEP | suffix | letters | San Juan Nepomuceno | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| S. V. CHUCURI | suffix | letters | San Vicente de Chucurí | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| SANDONA | suffix | letters | Sandoná | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| SANTA MARTA | suffix | letters | Santa Marta | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
-| S. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| STA. R. CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| STA. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| STA R. DE CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| STA. ROSA OSOS | suffix | letters | Santa Rosa de Osos | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| STA ROSA VTBO | suffix | letters | Santa Rosa de Viterbo | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| STAFE DE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| STAFE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| S. QUILICHAO | suffix | letters | Santander de Quilichao | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| SEVILLA | suffix | letters | Sevilla | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| SINCELEJO | suffix | letters | Sincelejo | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
-| SOACHA | suffix | letters | Soacha | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| SOATA | suffix | letters | Soatá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| SOCORRO | suffix | letters | Socorro | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| EL SOCORRO | suffix | letters | Socorro | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| SOGAMOSO | suffix | letters | Sogamoso | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| SOLEDAD | suffix | letters | Soledad | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
-| SONSON | suffix | letters | Sonsón | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| TIMANA | suffix | letters | Timaná | Huila | oui | Graphie issue du catalogue de collectionneurs. |
-| TIMBIO | suffix | letters | Timbío | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| TULUA | suffix | letters | Tuluá | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| TUMACO | suffix | letters | San Andrés de Tumaco | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| TUNJA | suffix | letters | Tunja | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
-| TUQUERRES | suffix | letters | Túquerres | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
-| TURBACO | suffix | letters | Turbaco | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
-| TURBO | suffix | letters | Turbo | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| UBATE | suffix | letters | Villa de San Diego de Ubaté | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| URRAO | suffix | letters | Urrao | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| VALLEDUPAR | suffix | letters | Valledupar | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
-| VELEZ | suffix | letters | Vélez | Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| VILLADELEYVA | suffix | letters | Villa de Leyva | Boyacá | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| V. DE LEYVA | suffix | letters | Villa de Leyva | Boyacá | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| V. DEL ROSARIO | suffix | letters | Villa del Rosario | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
-| VILLAMARIA | suffix | letters | Villamaría | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
-| V/VICENCIO | suffix | letters | Villavicencio | Meta | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| VILLAVICENCIO | suffix | letters | Villavicencio | Meta | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
-| VILLETA | suffix | letters | Villeta | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
-| YARUMAL | suffix | letters | Yarumal | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
-| YOPAL | suffix | letters | Yopal | Casanare | oui | Graphie issue du catalogue de collectionneurs. |
-| YUMBO | suffix | letters | Yumbo | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| ZARZAL | suffix | letters | Zarzal | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
-| ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| ACACIAS | suffix | letters | Acacías | Meta | oui | Graphie tirée du catalogue de collectionneurs. |
+| AGUACHICA | suffix | letters | Aguachica | Cesar | oui | Graphie tirée du catalogue de collectionneurs. |
+| AGUADAS | suffix | letters | Aguadas | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| AGUAZUL | suffix | letters | Aguazul | Casanare | oui | Graphie tirée du catalogue de collectionneurs. |
+| ALVARADO | suffix | letters | Alvarado | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| ANDALUCIA | suffix | letters | Andalucía | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| ANDES | suffix | letters | Andes | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| ANSERMA | suffix | letters | Anserma | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| APARTADO | suffix | letters | Apartadó | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| AQUITANIA | suffix | letters | Aquitania | Boyacá | non | Aucun bureau de la circulation actuel chargé des immatriculations n'est attesté. Graphie tirée du catalogue de collectionneurs. |
+| ARACATACA | suffix | letters | Aracataca | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| ARANZAZU | suffix | letters | Aranzazu | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| ARAUCA | suffix | letters | Arauca | Arauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| ARJONA | suffix | letters | Arjona | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| ARMENIA | suffix | letters | Armenia | Quindío | oui | Graphie tirée du catalogue de collectionneurs. |
+| ARMERO/GUAYABAL | suffix | letters | Armero | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| BARANOA | suffix | letters | Baranoa | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| BARAYA | suffix | letters | Baraya | Huila | non | Aucun bureau de la circulation actuel chargé des immatriculations n'est attesté. Graphie tirée du catalogue de collectionneurs. |
+| BARBOSA | suffix | letters | Barbosa | Antioquia | oui | Même texte dans plusieurs departamentos. Graphie tirée du catalogue de collectionneurs. |
+| BARBOSA | suffix | letters | Barbosa | Santander | oui | Même texte dans plusieurs departamentos. Graphie tirée du catalogue de collectionneurs. |
+| B/BERMEJA | suffix | letters | Barrancabermeja | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| B/BMEJA | suffix | letters | Barrancabermeja | Santander | non | Autre graphie, attestée sur Global License Plates ; forme attribuée aujourd'hui non attestée. |
+| BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | oui | Graphie tirée du catalogue de collectionneurs. |
+| BELLO | suffix | letters | Bello | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | oui | Graphie tirée du catalogue de collectionneurs. |
+| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique jusqu'en 1991. Graphie tirée du catalogue de collectionneurs. |
+| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique 1991–2000. Graphie tirée du catalogue de collectionneurs. |
+| BOSCONIA | suffix | letters | Bosconia | Cesar | oui | Graphie tirée du catalogue de collectionneurs. |
+| BUCARAMANGA | suffix | letters | Bucaramanga | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| BUESACO | suffix | letters | Buesaco | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| BUGA | suffix | letters | Guadalajara de Buga | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CAICEDONIA | suffix | letters | Caicedonia | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CALARCA | suffix | letters | Calarcá | Quindío | oui | Graphie tirée du catalogue de collectionneurs. |
+| CALDAS | suffix | letters | Caldas | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| CALI | suffix | letters | Santiago de Cali | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CAMPOALEGRE | suffix | letters | Campoalegre | Huila | non | Aucun bureau de la circulation actuel chargé des immatriculations n'est attesté. Graphie tirée du catalogue de collectionneurs. |
+| CALOTO | suffix | letters | Caloto | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CANDELARIA | suffix | letters | Candelaria | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CAQUEZA | suffix | letters | Cáqueza | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CARMEN BOL. | suffix | letters | El Carmen de Bolívar | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| CARTAGENA | suffix | letters | Cartagena de Indias | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| CARTAGO | suffix | letters | Cartago | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CAUCASIA | suffix | letters | Caucasia | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| CERETE | suffix | letters | Cereté | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHACHAGUI | suffix | letters | Chachagüí | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHAPARRAL | suffix | letters | Chaparral | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHARALA | suffix | letters | Charalá | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHIA | suffix | letters | Chía | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHINCHINA | suffix | letters | Chinchiná | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHINU | suffix | letters | Chinú | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHIQUINQUIRA | suffix | letters | Chiquinquirá | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| CHOCONTA | suffix | letters | Chocontá | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CIENAGA | suffix | letters | Ciénaga | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| CIRCASIA | suffix | letters | Circasia | Quindío | oui | Graphie tirée du catalogue de collectionneurs. |
+| C. BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| CIUDAD BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| CLEMENCIA | suffix | letters | Clemencia | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| CODAZZI | suffix | letters | Agustín Codazzi | Cesar | oui | Graphie tirée du catalogue de collectionneurs. |
+| COMBITA | suffix | letters | Cómbita | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| COPACABANA | suffix | letters | Copacabana | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| COROZAL | suffix | letters | Corozal | Sucre | oui | Graphie tirée du catalogue de collectionneurs. |
+| COTA | suffix | letters | Cota | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| CUCUTA | suffix | letters | San José de Cúcuta | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| DOSQUEBRADAS | suffix | letters | Dosquebradas | Risaralda | oui | Graphie tirée du catalogue de collectionneurs. |
+| DUITAMA | suffix | letters | Duitama | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL BANCO | suffix | letters | El Banco | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL BORDO | suffix | letters | Patía | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL CERRITO | suffix | letters | El Cerrito | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL ROSAL | suffix | letters | El Rosal | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL TAMBO | suffix | letters | El Tambo | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL ZULIA | suffix | letters | El Zulia | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| ENVIGADO | suffix | letters | Envigado | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| ESPINAL | suffix | letters | Espinal | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| FACATATIVA | suffix | letters | Facatativá | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| FLORENCIA | suffix | letters | Florencia | Caquetá | oui | Graphie tirée du catalogue de collectionneurs. |
+| FLORIDA | suffix | letters | Florida | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| FDA. BLANCA | suffix | letters | Floridablanca | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| FLORIDABLANCA | suffix | letters | Floridablanca | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| FRESNO | suffix | letters | Fresno | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| FRONTINO | suffix | letters | Frontino | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| FUNDACION | suffix | letters | Fundación | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| FUNZA | suffix | letters | Funza | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| FUSAGASUGA | suffix | letters | Fusagasugá | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| GALAPA | suffix | letters | Galapa | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| GARZON | suffix | letters | Garzón | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| GIRARDOT | suffix | letters | Girardot | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| GIRARDOTA | suffix | letters | Girardota | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| GIRON | suffix | letters | Girón | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| GRANADA | suffix | letters | Granada | Meta | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUACARI | suffix | letters | Guacarí | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUACHUCAL | suffix | letters | Guachucal | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUADALUPE | suffix | letters | Guadalupe | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUAMAL | suffix | letters | Guamal | Meta | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUAMO | suffix | letters | Guamo | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUARNE | suffix | letters | Guarne | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| GUATEQUE | suffix | letters | Guateque | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| HATONUEVO | suffix | letters | Hatonuevo | La Guajira | oui | Graphie tirée du catalogue de collectionneurs. |
+| HONDA | suffix | letters | Honda | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| IBAGUE | suffix | letters | Ibagué | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| IMUES | suffix | letters | Imués | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| IPIALES | suffix | letters | Ipiales | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| ISTMINA | suffix | letters | Istmina | Chocó | oui | Graphie tirée du catalogue de collectionneurs. |
+| ITAGUI | suffix | letters | Itagüí | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| JAMUNDI | suffix | letters | Jamundí | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA CALERA | suffix | letters | La Calera | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA CEJA | suffix | letters | La Ceja | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA DORADA | suffix | letters | La Dorada | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA ESTRELLA | suffix | letters | La Estrella | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA PAZ | suffix | letters | La Paz | Cesar | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA PLATA | suffix | letters | La Plata | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA TEBAIDA | suffix | letters | La Tebaida | Quindío | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA UNION | suffix | letters | La Unión | Antioquia | non | Aucun bureau de la circulation actuel chargé des immatriculations n'est attesté. Graphie tirée du catalogue de collectionneurs. |
+| LA UNION V. | suffix | letters | La Unión | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| LA VIRGINIA | suffix | letters | La Virginia | Risaralda | oui | Graphie tirée du catalogue de collectionneurs. |
+| LETICIA | suffix | letters | Leticia | Amazonas | oui | Graphie tirée du catalogue de collectionneurs. |
+| LIBANO | suffix | letters | Líbano | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| LORICA | suffix | letters | Lorica | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| LOS PATIOS | suffix | letters | Los Patios | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| MAGANGUE | suffix | letters | Magangué | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| MALAGA | suffix | letters | Málaga | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| MANIZALES | suffix | letters | Manizales | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| MANZANARES | suffix | letters | Manzanares | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| MARINILLA | suffix | letters | Marinilla | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| MARIQUITA | suffix | letters | San Sebastián de Mariquita | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| MEDELLIN | suffix | letters | Medellín | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| MELGAR | suffix | letters | Melgar | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| MIRAFLORES | suffix | letters | Miraflores | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| MIRANDA | suffix | letters | Miranda | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| MOCOA | suffix | letters | Mocoa | Putumayo | oui | Graphie tirée du catalogue de collectionneurs. |
+| MOMPOS | suffix | letters | Santa Cruz de Mompox | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| MONIQUIRA | suffix | letters | Moniquirá | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| MONTERIA | suffix | letters | Montería | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| MOSQUERA | suffix | letters | Mosquera | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| NARINO N. | suffix | letters | Nariño | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| NEIVA | suffix | letters | Neiva | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| NOBSA | suffix | letters | Nobsa | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| OCAÑA | suffix | letters | Ocaña | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| ORITO | suffix | letters | Orito | Putumayo | oui | Graphie tirée du catalogue de collectionneurs. |
+| PACHO | suffix | letters | Pacho | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PAIPA | suffix | letters | Paipa | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| PALERMO | suffix | letters | Palermo | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| PALMIRA | suffix | letters | Palmira | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PAMPLONA | suffix | letters | Pamplona | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| PASTO | suffix | letters | Pasto | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| PAUJIL | suffix | letters | El Paujíl | Caquetá | oui | Graphie tirée du catalogue de collectionneurs. |
+| PEREIRA | suffix | letters | Pereira | Risaralda | oui | Graphie tirée du catalogue de collectionneurs. |
+| PIEDECUESTA | suffix | letters | Piedecuesta | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| PIENDAMO | suffix | letters | Piendamó-Tunía | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PITALITO | suffix | letters | Pitalito | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| PLANETA RICA | suffix | letters | Planeta Rica | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| PLATO | suffix | letters | Plato | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| POPAYAN | suffix | letters | Popayán | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PRADERA | suffix | letters | Pradera | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PTO. ASIS | suffix | letters | Puerto Asís | Putumayo | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| PUERTO ASIS | suffix | letters | Puerto Asís | Putumayo | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| PUERTO BERRIO | suffix | letters | Puerto Berrío | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| PTO. BOYACA | suffix | letters | Puerto Boyacá | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| PTO. CARREÑO | suffix | letters | Puerto Carreño | Vichada | oui | Graphie tirée du catalogue de collectionneurs. |
+| PTO. COLOMBIA | suffix | letters | Puerto Colombia | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| PTO TEJADA | suffix | letters | Puerto Tejada | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| PUPIALES | suffix | letters | Pupiales | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| PURIFICACION | suffix | letters | Purificación | Tolima | oui | Graphie tirée du catalogue de collectionneurs. |
+| QUIBDO | suffix | letters | Quibdó | Chocó | oui | Graphie tirée du catalogue de collectionneurs. |
+| QUIMBAYA | suffix | letters | Quimbaya | Quindío | oui | Graphie tirée du catalogue de collectionneurs. |
+| RAMIRIQUI | suffix | letters | Ramiriquí | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| RESTREPO | suffix | letters | Restrepo | Meta | oui | Graphie tirée du catalogue de collectionneurs. |
+| RICAURTE | suffix | letters | Ricaurte | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| RIOHACHA | suffix | letters | Riohacha | La Guajira | oui | Graphie tirée du catalogue de collectionneurs. |
+| RIONEGRO | suffix | letters | Rionegro | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| RIOSUCIO | suffix | letters | Riosucio | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| RIVERA | suffix | letters | Rivera | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| ROLDANILLO | suffix | letters | Roldanillo | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| SABANAGRANDE | suffix | letters | Sabanagrande | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| SABANETA | suffix | letters | Sabaneta | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| SABOYA | suffix | letters | Saboyá | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| SAHAGUN | suffix | letters | Sahagún | Córdoba | oui | Graphie tirée du catalogue de collectionneurs. |
+| SALAMINA | suffix | letters | Salamina | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| SAMANIEGO | suffix | letters | Samaniego | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| SAMPUES | suffix | letters | Sampués | Sucre | oui | Graphie tirée du catalogue de collectionneurs. |
+| EL SANTUARIO | suffix | letters | El Santuario | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| S. ANDRES ISLA | suffix | letters | San Andrés | Archipiélago de San Andrés, Providencia y Santa Catalina | oui | Graphie tirée du catalogue de collectionneurs. |
+| SAN GIL | suffix | letters | San Gil | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| SAN JUAN NEP | suffix | letters | San Juan Nepomuceno | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| S. V. CHUCURI | suffix | letters | San Vicente de Chucurí | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| SANDONA | suffix | letters | Sandoná | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| SANTA MARTA | suffix | letters | Santa Marta | Magdalena | oui | Graphie tirée du catalogue de collectionneurs. |
+| S. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| STA. R. CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| STA. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| STA R. DE CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| STA. ROSA OSOS | suffix | letters | Santa Rosa de Osos | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| STA ROSA VTBO | suffix | letters | Santa Rosa de Viterbo | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| STAFE DE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| STAFE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| S. QUILICHAO | suffix | letters | Santander de Quilichao | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| SEVILLA | suffix | letters | Sevilla | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| SINCELEJO | suffix | letters | Sincelejo | Sucre | oui | Graphie tirée du catalogue de collectionneurs. |
+| SOACHA | suffix | letters | Soacha | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| SOATA | suffix | letters | Soatá | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| SOCORRO | suffix | letters | Socorro | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| EL SOCORRO | suffix | letters | Socorro | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| SOGAMOSO | suffix | letters | Sogamoso | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| SOLEDAD | suffix | letters | Soledad | Atlántico | oui | Graphie tirée du catalogue de collectionneurs. |
+| SONSON | suffix | letters | Sonsón | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| TIMANA | suffix | letters | Timaná | Huila | oui | Graphie tirée du catalogue de collectionneurs. |
+| TIMBIO | suffix | letters | Timbío | Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| TULUA | suffix | letters | Tuluá | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| TUMACO | suffix | letters | San Andrés de Tumaco | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| TUNJA | suffix | letters | Tunja | Boyacá | oui | Graphie tirée du catalogue de collectionneurs. |
+| TUQUERRES | suffix | letters | Túquerres | Nariño | oui | Graphie tirée du catalogue de collectionneurs. |
+| TURBACO | suffix | letters | Turbaco | Bolívar | oui | Graphie tirée du catalogue de collectionneurs. |
+| TURBO | suffix | letters | Turbo | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| UBATE | suffix | letters | Villa de San Diego de Ubaté | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| URRAO | suffix | letters | Urrao | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| VALLEDUPAR | suffix | letters | Valledupar | Cesar | oui | Graphie tirée du catalogue de collectionneurs. |
+| VELEZ | suffix | letters | Vélez | Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| VILLADELEYVA | suffix | letters | Villa de Leyva | Boyacá | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| V. DE LEYVA | suffix | letters | Villa de Leyva | Boyacá | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| V. DEL ROSARIO | suffix | letters | Villa del Rosario | Norte de Santander | oui | Graphie tirée du catalogue de collectionneurs. |
+| VILLAMARIA | suffix | letters | Villamaría | Caldas | oui | Graphie tirée du catalogue de collectionneurs. |
+| V/VICENCIO | suffix | letters | Villavicencio | Meta | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| VILLAVICENCIO | suffix | letters | Villavicencio | Meta | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme attribuée aujourd'hui non attestée. |
+| VILLETA | suffix | letters | Villeta | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |
+| YARUMAL | suffix | letters | Yarumal | Antioquia | oui | Graphie tirée du catalogue de collectionneurs. |
+| YOPAL | suffix | letters | Yopal | Casanare | oui | Graphie tirée du catalogue de collectionneurs. |
+| YUMBO | suffix | letters | Yumbo | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| ZARZAL | suffix | letters | Zarzal | Valle del Cauca | oui | Graphie tirée du catalogue de collectionneurs. |
+| ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | oui | Graphie tirée du catalogue de collectionneurs. |

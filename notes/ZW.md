@@ -2,7 +2,7 @@
 
 **Current:** Since 2006, a format of three letters plus four digits, centralized and without a local code. From 1971 to 2006, a number series with a check letter; the last letter was a check digit, not a region.
 
-**Historical:** The registration offices of Southern Rhodesia and Rhodesia used a letter until the 1971 series. Before 1959 it came at the start, and from 1959 after the national `R`. The offices were larger than districts and smaller than divisions; their exact extent is unknown on rendszam.guru.
+**Historical:** The registration offices of Southern Rhodesia and Rhodesia used a letter until the 1971 series. Before 1959 it came at the start, and from 1959 after the national `R`. The offices were larger than districts and smaller than divisions; rendszam.guru does not know their exact extent.
 
 **Not recorded:** Government, `DC`, `ZRP`, `HM` of the Harare city administration, diplomats, military, dealer `G`.
 

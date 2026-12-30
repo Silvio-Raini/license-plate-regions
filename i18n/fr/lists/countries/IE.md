@@ -1,33 +1,33 @@
 # Irlande (IE)
 
-- Continent: Europe
-- Entrées: 91 (31 actifs, 60 inactifs)
-- Données: [`IE.json`](../../data/countries/IE.json)
-- Notes: [`IE.md`](../../notes/IE.md)
-- Sources: [`IE.md`](../../sources/IE.md)
+- Continent : Europe
+- Entrées : 91 (31 actives, 60 inactives)
+- Données : [`IE.json`](../../data/countries/IE.json)
+- Notes : [`IE.md`](../../notes/IE.md)
+- Sources : [`IE.md`](../../sources/IE.md)
 
 ## Informations complémentaires
 
-# Irlande (IE)
+# IE (Irlande)
 
 91 entrées : 31 actives, 60 historiques.
 
 ## Système actuel
-- Depuis 2013 `261-D-12345` (année, semestre, abréviation, numéro d'ordre), auparavant à partir de 1987 `87-D-12345`. L'abréviation se trouve au milieu (`embedded`).
-- 26 abréviations actuelles. Le nom irlandais figure en outre sur la plaque (dans `notes`).
-- LK, TN, TS, WD : supprimés en 2014, mais toujours émis pour les importations dont la première immatriculation date de 2013 au plus tard, d'où `is_active: true`.
+- Depuis 2013, `261-D-12345` (année, semestre, code, numéro d'ordre) ; auparavant, à partir de 1987, `87-D-12345`. Le code se trouve au milieu (`embedded`).
+- 26 codes actuels. La plaque porte en outre le nom irlandais (dans `notes`).
+- LK, TN, TS, WD : supprimés en 2014, mais toujours attribués aux véhicules importés dont la première immatriculation remonte à 2013 ou avant, d'où `is_active: true`.
 - `parent_region` = province historique (Leinster, Munster, Connacht, Ulster).
 
 ## Avant 1987
-- 60 abréviations historiques selon le schéma britannique (`IF 1234`, `AIF 123`, `123 AIF`). Position `embedded`, `prefix` pour l'abréviation à une lettre Z.
-- Base : S.I. 14/1958 (officiel) plus SI, ZG, ZS, IV, IS, GI ajoutés en 1982–1985 (Wikipédia, dereklehane.ie).
-- Les années indiquées dans `notes` donnent la date de début approximative.
-- Selon le S.I. 14/1958, ZX appartient au Kerry (oldclassiccar.co.uk diverge et indique Kildare).
+- 60 codes historiques suivant le modèle britannique (`IF 1234`, `AIF 123`, `123 AIF`). Position `embedded` ; `prefix` pour le code à une lettre Z.
+- Base : S.I. 14/1958 (officiel), plus SI, ZG, ZS, IV, IS, GI, ajoutés en 1982–1985 (Wikipédia, dereklehane.ie).
+- Les années figurant dans `notes` indiquent le début approximatif.
+- Selon le S.I. 14/1958, ZX appartient à Kerry (oldclassiccar.co.uk diverge et indique Kildare).
 - ZV peut aujourd'hui être choisi dans tout le pays pour les véhicules de plus de 30 ans (`is_active: true`).
 
 ## Non inclus
 - ZZ (immatriculation temporaire, sans lien géographique), plaques de concessionnaire, CD.
-- Les abréviations d'Irlande du Nord figurent dans GB.json.
+- Les codes d'Irlande du Nord figurent dans GB.json.
 
 ## Sources
 
@@ -95,40 +95,40 @@
 - https://www.oldclassiccar.co.uk/registrations/zx.htm
 - https://www.oldclassiccar.co.uk/registrations/zy.htm
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | embedded | letters | Cork | Munster | oui | Système actuel (p. ex. 261-C-123), la plaque porte « Corcaigh ». Ville et comté. |
-| CE | embedded | letters | County Clare | Munster | oui | Système actuel (p. ex. 261-CE-123), la plaque porte « An Clár ». |
-| CN | embedded | letters | County Cavan | Ulster | oui | Système actuel (p. ex. 261-CN-123), la plaque porte « An Cabhán ». |
-| CW | embedded | letters | County Carlow | Leinster | oui | Système actuel (p. ex. 261-CW-123), la plaque porte « Ceatharlach ». |
-| D | embedded | letters | Dublin | Leinster | oui | Système actuel (p. ex. 261-D-123), la plaque porte « Baile Átha Cliath ». Ensemble de Dublin (la ville et les trois comtés). |
-| DL | embedded | letters | County Donegal | Ulster | oui | Système actuel (p. ex. 261-DL-123), la plaque porte « Dún na nGall ». |
-| G | embedded | letters | Galway | Connacht | oui | Système actuel (p. ex. 261-G-123), la plaque porte « Gaillimh ». Ville et comté. |
-| KE | embedded | letters | County Kildare | Leinster | oui | Système actuel (p. ex. 261-KE-123), la plaque porte « Cill Dara ». |
-| KK | embedded | letters | County Kilkenny | Leinster | oui | Système actuel (p. ex. 261-KK-123), la plaque porte « Cill Chainnigh ». |
-| KY | embedded | letters | County Kerry | Munster | oui | Système actuel (p. ex. 261-KY-123), la plaque porte « Ciarraí ». |
-| L | embedded | letters | Limerick | Munster | oui | Système actuel (p. ex. 261-L-123), la plaque porte « Luimneach ». Depuis 2014, ville et comté ; jusqu'en 2013, uniquement la ville de Limerick. |
-| LD | embedded | letters | County Longford | Leinster | oui | Système actuel (p. ex. 261-LD-123), la plaque porte « An Longfort ». |
-| LH | embedded | letters | County Louth | Leinster | oui | Système actuel (p. ex. 261-LH-123), la plaque porte « Lú ». |
-| LM | embedded | letters | County Leitrim | Connacht | oui | Système actuel (p. ex. 261-LM-123), la plaque porte « Liatroim ». |
-| LS | embedded | letters | County Laois | Leinster | oui | Système actuel (p. ex. 261-LS-123), la plaque porte « Laois ». |
-| MH | embedded | letters | County Meath | Leinster | oui | Système actuel (p. ex. 261-MH-123), la plaque porte « An Mhí ». |
-| MN | embedded | letters | County Monaghan | Ulster | oui | Système actuel (p. ex. 261-MN-123), la plaque porte « Muineachán ». |
-| MO | embedded | letters | County Mayo | Connacht | oui | Système actuel (p. ex. 261-MO-123), la plaque porte « Maigh Eo ». |
-| OY | embedded | letters | County Offaly | Leinster | oui | Système actuel (p. ex. 261-OY-123), la plaque porte « Uíbh Fhailí ». |
-| RN | embedded | letters | County Roscommon | Connacht | oui | Système actuel (p. ex. 261-RN-123), la plaque porte « Ros Comáin ». |
-| SO | embedded | letters | County Sligo | Connacht | oui | Système actuel (p. ex. 261-SO-123), la plaque porte « Sligeach ». |
-| T | embedded | letters | County Tipperary | Munster | oui | Système actuel (p. ex. 261-T-123), la plaque porte « Tiobraid Árann ». Depuis 2014 ; remplace TN et TS. |
-| W | embedded | letters | Waterford | Munster | oui | Système actuel (p. ex. 261-W-123), la plaque porte « Port Láirge ». Depuis 2014, ville et comté ; jusqu'en 2013, uniquement la ville de Waterford. |
-| WH | embedded | letters | County Westmeath | Leinster | oui | Système actuel (p. ex. 261-WH-123), la plaque porte « An Iarmhí ». |
-| WW | embedded | letters | County Wicklow | Leinster | oui | Système actuel (p. ex. 261-WW-123), la plaque porte « Cill Mhantáin ». |
-| WX | embedded | letters | County Wexford | Leinster | oui | Système actuel (p. ex. 261-WX-123), la plaque porte « Loch Garman ». |
-| LK | embedded | letters | County Limerick | Munster | oui | En extinction (système 1987–2013) : depuis 2014, émis uniquement lors de l'immatriculation d'importations dont la première immatriculation date du 31.12.2013 au plus tard. |
-| TN | embedded | letters | County Tipperary North Riding | Munster | oui | En extinction (système 1987–2013) : depuis 2014, émis uniquement lors de l'immatriculation d'importations dont la première immatriculation date du 31.12.2013 au plus tard. |
-| TS | embedded | letters | County Tipperary South Riding | Munster | oui | En extinction (système 1987–2013) : depuis 2014, émis uniquement lors de l'immatriculation d'importations dont la première immatriculation date du 31.12.2013 au plus tard. |
-| WD | embedded | letters | County Waterford | Munster | oui | En extinction (système 1987–2013) : depuis 2014, émis uniquement lors de l'immatriculation d'importations dont la première immatriculation date du 31.12.2013 au plus tard. |
+| C | embedded | letters | Cork | Munster | oui | Système actuel (p. ex. 261-C-123) ; la plaque porte « Corcaigh ». Ville et comté. |
+| CE | embedded | letters | County Clare | Munster | oui | Système actuel (p. ex. 261-CE-123) ; la plaque porte « An Clár ». |
+| CN | embedded | letters | County Cavan | Ulster | oui | Système actuel (p. ex. 261-CN-123) ; la plaque porte « An Cabhán ». |
+| CW | embedded | letters | County Carlow | Leinster | oui | Système actuel (p. ex. 261-CW-123) ; la plaque porte « Ceatharlach ». |
+| D | embedded | letters | Dublin | Leinster | oui | Système actuel (p. ex. 261-D-123) ; la plaque porte « Baile Átha Cliath ». L'ensemble de Dublin (la ville et les trois comtés). |
+| DL | embedded | letters | County Donegal | Ulster | oui | Système actuel (p. ex. 261-DL-123) ; la plaque porte « Dún na nGall ». |
+| G | embedded | letters | Galway | Connacht | oui | Système actuel (p. ex. 261-G-123) ; la plaque porte « Gaillimh ». Ville et comté. |
+| KE | embedded | letters | County Kildare | Leinster | oui | Système actuel (p. ex. 261-KE-123) ; la plaque porte « Cill Dara ». |
+| KK | embedded | letters | County Kilkenny | Leinster | oui | Système actuel (p. ex. 261-KK-123) ; la plaque porte « Cill Chainnigh ». |
+| KY | embedded | letters | County Kerry | Munster | oui | Système actuel (p. ex. 261-KY-123) ; la plaque porte « Ciarraí ». |
+| L | embedded | letters | Limerick | Munster | oui | Système actuel (p. ex. 261-L-123) ; la plaque porte « Luimneach ». Ville et comté depuis 2014 ; jusqu'en 2013, uniquement Limerick City. |
+| LD | embedded | letters | County Longford | Leinster | oui | Système actuel (p. ex. 261-LD-123) ; la plaque porte « An Longfort ». |
+| LH | embedded | letters | County Louth | Leinster | oui | Système actuel (p. ex. 261-LH-123) ; la plaque porte « Lú ». |
+| LM | embedded | letters | County Leitrim | Connacht | oui | Système actuel (p. ex. 261-LM-123) ; la plaque porte « Liatroim ». |
+| LS | embedded | letters | County Laois | Leinster | oui | Système actuel (p. ex. 261-LS-123) ; la plaque porte « Laois ». |
+| MH | embedded | letters | County Meath | Leinster | oui | Système actuel (p. ex. 261-MH-123) ; la plaque porte « An Mhí ». |
+| MN | embedded | letters | County Monaghan | Ulster | oui | Système actuel (p. ex. 261-MN-123) ; la plaque porte « Muineachán ». |
+| MO | embedded | letters | County Mayo | Connacht | oui | Système actuel (p. ex. 261-MO-123) ; la plaque porte « Maigh Eo ». |
+| OY | embedded | letters | County Offaly | Leinster | oui | Système actuel (p. ex. 261-OY-123) ; la plaque porte « Uíbh Fhailí ». |
+| RN | embedded | letters | County Roscommon | Connacht | oui | Système actuel (p. ex. 261-RN-123) ; la plaque porte « Ros Comáin ». |
+| SO | embedded | letters | County Sligo | Connacht | oui | Système actuel (p. ex. 261-SO-123) ; la plaque porte « Sligeach ». |
+| T | embedded | letters | County Tipperary | Munster | oui | Système actuel (p. ex. 261-T-123) ; la plaque porte « Tiobraid Árann ». Depuis 2014 ; remplace TN et TS. |
+| W | embedded | letters | Waterford | Munster | oui | Système actuel (p. ex. 261-W-123) ; la plaque porte « Port Láirge ». Ville et comté depuis 2014 ; jusqu'en 2013, uniquement Waterford City. |
+| WH | embedded | letters | County Westmeath | Leinster | oui | Système actuel (p. ex. 261-WH-123) ; la plaque porte « An Iarmhí ». |
+| WW | embedded | letters | County Wicklow | Leinster | oui | Système actuel (p. ex. 261-WW-123) ; la plaque porte « Cill Mhantáin ». |
+| WX | embedded | letters | County Wexford | Leinster | oui | Système actuel (p. ex. 261-WX-123) ; la plaque porte « Loch Garman ». |
+| LK | embedded | letters | County Limerick | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
+| TN | embedded | letters | County Tipperary North Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
+| TS | embedded | letters | County Tipperary South Riding | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
+| WD | embedded | letters | County Waterford | Munster | oui | En voie de retrait (système 1987–2013) : depuis 2014, attribué uniquement lors de l'immatriculation de véhicules importés dont la première immatriculation remonte au 31.12.2013 ou avant. |
 | IC | embedded | letters | County Carlow | Leinster | non | Historique (système antérieur à 1987, 1903–1986). |
 | ID | embedded | letters | County Cavan | Ulster | non | Historique (système antérieur à 1987, 1904–1986). |
 | IE | embedded | letters | County Clare | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
@@ -189,4 +189,4 @@
 | MI | embedded | letters | County Wexford | Leinster | non | Historique (système antérieur à 1987, à partir de 1904). |
 | ZR | embedded | letters | County Wexford | Leinster | non | Historique (système antérieur à 1987, à partir de 1952). |
 | NI | embedded | letters | County Wicklow | Leinster | non | Historique (système antérieur à 1987, 1904–1986). |
-| ZV | prefix | letters | Dublin City and County | Leinster | oui | Dublin depuis 1985 ; aujourd'hui disponible dans tout le pays comme alternative pour les véhicules de plus de 30 ans lors de leur première immatriculation en Irlande (sans lien régional). |
+| ZV | prefix | letters | Dublin City and County | Leinster | oui | Dublin depuis 1985 ; peut aujourd'hui être choisi dans tout le pays comme autre possibilité pour les véhicules de plus de 30 ans lors de leur première immatriculation en Irlande (sans signification régionale). |

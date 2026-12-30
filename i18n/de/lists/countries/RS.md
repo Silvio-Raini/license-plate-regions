@@ -24,7 +24,7 @@
 
 ## Quellen
 
-# Quellen RS (abgerufen am 30.12.2026)
+# Quellen RS (Serbien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://reg.pravno-informacioni-sistem.rs/api/Attachment/prilozi/438541/prilog1.html

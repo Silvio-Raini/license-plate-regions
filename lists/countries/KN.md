@@ -1,4 +1,4 @@
-# St. Kitts & Nevis (KN)
+# St. Kitts and Nevis (KN)
 
 - Continent: North America
 - Records: 0 (0 active, 0 inactive)
@@ -8,13 +8,13 @@
 
 ## Further information
 
-# St. Kitts & Nevis (KN)
+# St. Kitts and Nevis (KN)
 
-**Current:** Common system. P denotes private vehicles, the second letter is series.
+**Current:** Shared system. P denotes private vehicles; the second letter indicates the series.
 
-**Historical:** No separate Nevis prefix documented.
+**Historical:** No separate prefix for Nevis documented.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saint_Kitts_and_Nevis
 - https://matriculasdelmundo.com/san-cristobal-nieves.html
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

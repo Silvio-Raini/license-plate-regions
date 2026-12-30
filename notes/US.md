@@ -36,7 +36,7 @@ Arizona: county codes 1922–1944 and county names 1936–1938; Arkansas 1957–
 
 - Alabama 1976–1981: county on a sticker, wording not documented.
 - Arizona 1929: number blocks without a code list; 1930–31: the letter at the top left is recorded; 1945–1946: county-coded, but without a list; 1947–1958: only allaboutlicenseplates.
-- Arkansas: ShopLicensePlates and allaboutlicenseplates agree on the assignment of numbers, but not on the year of the changeover (1961 and 1963).
+- Arkansas: ShopLicensePlates and allaboutlicenseplates agree on the assignment of numbers, but not on the year of the changeover (1961 and 1963 respectively).
 - California: 1921–1928 only number blocks, not recorded as codes. 1930 taken from California Highways and Public Works. 1932–1933 only allaboutlicenseplates. 1934–1940 and later offices only patchily covered, therefore not included. allaboutlicenseplates also writes that California never used county codes; the office letters are not county codes.
 - Colorado: the Wikipedia table of blocks actually issued contains no I, O, Q. Whether individual I/O combinations occurred from July 1992 onward is not listed separately.
 - Iowa 1922–1927 only allaboutlicenseplates. The Wikipedia county list claims that the alphabetical number was already in use in 1922–1978; the license plate table contradicts this for the early years. Iowa letter blocks 1985–1996 not included because the collectors' lists are contradictory.
@@ -54,7 +54,7 @@ States without a record of their own in the JSON file have neither current nor h
 
 ### Current systems
 
-- **Nebraska:** County number before the hyphen in 90 counties. Douglas (1), Lancaster (2) and Sarpy (59) have used the ABC 123 format since 2002. The same numbers remain active on county message plates.
+- **Nebraska:** County number before the hyphen in 90 counties. Douglas (1), Lancaster (2) and Sarpy (59) have used the ABC 123 format since 2002. The same numbers remain active on County Message Plates.
 - **Wyoming:** County number 1–23 on the left edge, still assigned. 99 is a rental car plate and is not included.
 - **South Dakota:** County number since 1987, using the 1956 scheme. 66 active numbers. Washabaugh (66) ended in 1983.
 - **Ohio:** The county name on the lower sticker is the norm. The number 01–88 remains available on request and on special plates. Both forms are active.
@@ -69,8 +69,8 @@ States without a record of their own in the JSON file have neither current nor h
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: letter codes, ranges expanded in full.
 - New Jersey 1926–1938: single letters; 1939–1958: two-letter blocks.
 - New Mexico: numbers 1947–1974, then the county name on the upper sticker until after 1996. Cibola was not created until 1981.
-- New York: in 1922–1970 the county was contained in allocated series, with many exceptions. The initial allocation of 1973 has been expanded in full.
-- Oklahoma: numbers 1940–1962, two letters 1963–1982, three letters until 2009, county abbreviation on the month sticker until 2024. In 1939, serial blocks were assigned by county and branch office.
+- New York: in 1922–1970 the county was implicit in allocated series, with many exceptions. The initial allocation of 1973 has been expanded in full.
+- Oklahoma: numbers 1940–1962, two letters 1963–1982, three letters until 2009, county abbreviation on the month sticker until 2024. In 1939, blocks of series were assigned by county and branch office.
 - Tennessee: county numbers 1939–1965 and 1971–1988, with the county name on the sticker in between.
 - South Dakota: numbers 1925–1955, letters 1976–1980, county name on the upper sticker 1981–1986.
 
@@ -91,5 +91,5 @@ States without a record of their own in the JSON file have neither current nor h
 - New Mexico and South Dakota: the exact inscription of the county name on the sticker (with or without “County”) is not documented by a plate photo. The county name is included.
 - Virginia: the type code list retrieved gives, among others, CH for Chesterfield County and CK for Chesapeake City. This is a list of special plates, not a complete county system, and has therefore not been adopted as county codes.
 - Wisconsin: tribal plates, including Menominee, are not county codes of the standard series. No complete list of tribes was adopted.
-- South Dakota: Armstrong County and Washington County had no numbers of their own; they were issued from other counties. allaboutlicenseplates also lists the unexplained codes BB, MB, MF, MG, MK and MM.
+- South Dakota: Armstrong County and Washington County had no numbers of their own; plates were issued from other counties. allaboutlicenseplates also lists the unexplained codes BB, MB, MF, MG, MK and MM.
 - Ohio before 1983: series were assigned in blocks by county; no list of blocks was retrieved.

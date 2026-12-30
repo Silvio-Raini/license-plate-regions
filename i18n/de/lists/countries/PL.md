@@ -29,7 +29,7 @@
 
 ## Quellen
 
-# Quellen PL (abgerufen am 30.12.2026)
+# Quellen PL (abgerufen 30.12.2026)
 
 - Verordnung Dz.U. 2024 poz. 1709, Anlage 13 (amtlich): https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Änderung 2025 poz. 939: https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf

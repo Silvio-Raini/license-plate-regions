@@ -10,11 +10,11 @@
 
 # Samoa Americana (AS)
 
-**Actual:** Numeric series 1234. No hay código de región.
+**Actual:** Serie numérica 1234. Sin código regional.
 
-**No registrado:** AC para vehículos agrícolas y R para autos de alquiler son tipos de vehículos.
+**No registrado:** AC para vehículos agrícolas y R para coches de alquiler son tipos de vehículo.
 
-**Lagunas:** No se encontraron códigos para Tutuila, Manuʻa o Swains Island.
+**Lagunas:** No se han encontrado códigos para Tutuila, Manuʻa ni Swains Island.
 
 ## Fuentes
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_American_Samoa
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

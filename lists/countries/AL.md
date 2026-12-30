@@ -11,13 +11,13 @@
 # Albania (AL)
 
 ## Current system
-Since February 16, 2011 national format `AB 123 CD` without regional reference. The right blue band was intended for the year and region abbreviation, but in practice remains empty. That's why there are no active abbreviations.
+Since 16.02.2011, national format `AB 123 CD` with no regional link. The blue band on the right was intended for the year and a regional code, but in practice it remains blank. There are therefore no active codes.
 
 ## Dataset
-36 district abbreviations (rreth) from the format 1993–2011 (`LL NNNN L`), all `is_active: false`. `parent_region` is today's Qark (prefecture) to which the district belonged.
+36 district codes (rreth) from the 1993–2011 format (`LL NNNN L`), all `is_active: false`. `parent_region` is the present-day qark (prefecture) to which the district belonged.
 
 ## Gaps
-- License plates before 1993 (district initials from the communist era) are not documented and not recorded.
+- Pre-1993 plates (district initials from the communist era) are neither documented nor recorded.
 
 ## Sources
 
@@ -30,43 +30,43 @@ Since February 16, 2011 national format `AB 123 CD` without regional reference. 
 - https://plateatlas.org/countries/al/
 - https://globallicenseplates.com/en/countries/albania/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| BC | prefix | letters | Tropojë | Qarku Kukës | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| BR | prefix | letters | Berat | Qarku Berat | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| BZ | prefix | letters | Bulqizë | Qarku Dibër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| DI | prefix | letters | Dibër | Qarku Dibër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| DL | prefix | letters | Delvinë | Qarku Vlorë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| DR | prefix | letters | Durrës | Qarku Durrës | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| DV | prefix | letters | Devoll | Qarku Korçë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| EL | prefix | letters | Elbasan | Qarku Elbasan | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| ER | prefix | letters | Kolonjë | Qarku Korçë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| FR | prefix | letters | Fier | Qarku Fier | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| GJ | prefix | letters | Gjirokastër | Qarku Gjirokastër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| GR | prefix | letters | Gramsh | Qarku Elbasan | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| HS | prefix | letters | Has | Qarku Kukës | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| KJ | prefix | letters | Kavajë | Qarku Tiranë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| KO | prefix | letters | Korçë | Qarku Korçë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| KR | prefix | letters | Krujë | Qarku Durrës | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| KU | prefix | letters | Kukës | Qarku Kukës | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| KV | prefix | letters | Kuçovë | Qarku Berat | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| LA | prefix | letters | Kurbin | Qarku Lezhë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| LB | prefix | letters | Librazhd | Qarku Elbasan | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| LE | prefix | letters | Lezhë | Qarku Lezhë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| LU | prefix | letters | Lushnjë | Qarku Fier | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| MA | prefix | letters | Malësi e Madhe | Qarku Shkodër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| MK | prefix | letters | Mallakastër | Qarku Fier | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| MR | prefix | letters | Mirditë | Qarku Lezhë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| MT | prefix | letters | Mat | Qarku Dibër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| PE | prefix | letters | Peqin | Qarku Elbasan | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| PG | prefix | letters | Pogradec | Qarku Korçë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| PR | prefix | letters | Përmet | Qarku Gjirokastër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| PU | prefix | letters | Pukë | Qarku Shkodër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| SH | prefix | letters | Shkodër | Qarku Shkodër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| SK | prefix | letters | Skrapar | Qarku Berat | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| SR | prefix | letters | Sarandë | Qarku Vlorë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| TP | prefix | letters | Tepelenë | Qarku Gjirokastër | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| TR | prefix | letters | Tiranë | Qarku Tiranë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
-| VL | prefix | letters | Vlorë | Qarku Vlorë | no | District abbreviation (rreth) in license plate format 1993–2011; no longer available since February 16, 2011, old signs remain valid. |
+| BC | prefix | letters | Tropojë | Qarku Kukës | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| BR | prefix | letters | Berat | Qarku Berat | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| BZ | prefix | letters | Bulqizë | Qarku Dibër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| DI | prefix | letters | Dibër | Qarku Dibër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| DL | prefix | letters | Delvinë | Qarku Vlorë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| DR | prefix | letters | Durrës | Qarku Durrës | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| DV | prefix | letters | Devoll | Qarku Korçë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| EL | prefix | letters | Elbasan | Qarku Elbasan | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| ER | prefix | letters | Kolonjë | Qarku Korçë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| FR | prefix | letters | Fier | Qarku Fier | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| GJ | prefix | letters | Gjirokastër | Qarku Gjirokastër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| GR | prefix | letters | Gramsh | Qarku Elbasan | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| HS | prefix | letters | Has | Qarku Kukës | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| KJ | prefix | letters | Kavajë | Qarku Tiranë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| KO | prefix | letters | Korçë | Qarku Korçë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| KR | prefix | letters | Krujë | Qarku Durrës | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| KU | prefix | letters | Kukës | Qarku Kukës | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| KV | prefix | letters | Kuçovë | Qarku Berat | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| LA | prefix | letters | Kurbin | Qarku Lezhë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| LB | prefix | letters | Librazhd | Qarku Elbasan | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| LE | prefix | letters | Lezhë | Qarku Lezhë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| LU | prefix | letters | Lushnjë | Qarku Fier | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| MA | prefix | letters | Malësi e Madhe | Qarku Shkodër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| MK | prefix | letters | Mallakastër | Qarku Fier | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| MR | prefix | letters | Mirditë | Qarku Lezhë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| MT | prefix | letters | Mat | Qarku Dibër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| PE | prefix | letters | Peqin | Qarku Elbasan | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| PG | prefix | letters | Pogradec | Qarku Korçë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| PR | prefix | letters | Përmet | Qarku Gjirokastër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| PU | prefix | letters | Pukë | Qarku Shkodër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| SH | prefix | letters | Shkodër | Qarku Shkodër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| SK | prefix | letters | Skrapar | Qarku Berat | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| SR | prefix | letters | Sarandë | Qarku Vlorë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| TP | prefix | letters | Tepelenë | Qarku Gjirokastër | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| TR | prefix | letters | Tiranë | Qarku Tiranë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |
+| VL | prefix | letters | Vlorë | Qarku Vlorë | no | District code (rreth) in the 1993–2011 plate format; not assigned since 16.02.2011; old plates remain valid. |

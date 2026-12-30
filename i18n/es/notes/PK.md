@@ -18,7 +18,7 @@ Azad Jammu y Cachemira, así como Gilgit-Baltistan, están administrados por Pak
 ## Lagunas
 - Falta una lista completa de los nombres de ciudades inscritos en la parte inferior en Balochistan, Sindh, Punjab, ICT, AJK y Gilgit-Baltistan. Solo se mencionan ejemplos.
 - KP tiene oficinas de matriculación en otros distritos. Wikipedia y ROADPOL solo mencionan como ciudades expedidoras las seis incluidas. No está documentado si en las placas ordinarias figuran otros nombres de distritos. Los números especiales de enero de 2026 con otros nombres de distritos y de tribus no constituyen una serie ordinaria y no están incluidos.
-- Ordenanza de AJK: cada distrito inscribe su nombre y, en el caso de las motocicletas, la primera y la última letra. Solo se ilustran Mirpur y MR, respectivamente. Se conocen los diez distritos, pero no la grafía exacta de los otros nueve en la placa.
+- Ordenanza de AJK: cada distrito inscribe su nombre y, en el caso de las motocicletas, la primera y la última letra. Solo se muestran imágenes de Mirpur y MR, respectivamente. Se conocen los diez distritos, pero no la grafía exacta de los otros nueve en la placa.
 - Gilgit-Baltistan: diez distritos de matriculación, pero no hay constancia de que el nombre del distrito o un código como GLT figure en la placa.
 - Punjab antes de agosto de 2020: falta una lista completa de las letras iniciales de las ciudades.
 - Códigos de distrito de dos letras de la época anterior a las placas provinciales actuales: existen listas de aficionados, pero ninguna fuente completa fiable. No incluidos.

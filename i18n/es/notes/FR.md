@@ -8,7 +8,7 @@
 - 1901–1928: letras de los distritos mineros (arrondissements minéralogiques).
 
 **Casos especiales y lagunas:**
-- Faltan `MN` y `MS`: la tabla los recoge como asignados (59) y Francoplaque como no utilizados a causa de los óvalos de nacionalidad.
+- Faltan `MN` y `MS`: la tabla los recoge como adjudicados (59) y Francoplaque como no utilizados a causa de los óvalos de nacionalidad.
 - La tabla imprime «TU» desplazado una columna (en TV). Se ha interpretado como en fr.wiki y en la leyenda: TU reservado, TV = Seine.
 - La indicación asignado/nunca asignado procede de los colores de las celdas de la tabla.
 - Los bloques por département dentro de las series de distrito a partir de 1922/23 (p. ej., Y10–Y20 Aisne) solo están documentados con algunos ejemplos y no se han registrado.

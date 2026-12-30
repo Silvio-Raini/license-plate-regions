@@ -14,4 +14,4 @@ Un único sistema para todo el territorio, expedido actualmente por la autoridad
 
 ## Lagunas
 - No está documentado ningún prefijo histórico propio para Coloane.
-- El año exacto en que terminaron las placas de Taipa solo está documentado como «años 1960».
+- El año exacto en que dejaron de usarse las placas de Taipa solo está documentado como «años 1960».

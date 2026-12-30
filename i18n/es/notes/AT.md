@@ -1,8 +1,8 @@
 # Austria (AT)
 
-**Sistema:** Desde 1990, la placa comienza con un código (1–2 letras) que corresponde a un distrito, una ciudad estatutaria o una oficina delegada, seguido del escudo del estado federado y de la combinación individual de matriculación. Lista oficial: anexo 5d du KDV 1967 (98 códigos, cotejados en su totalidad).
+**Sistema:** Desde 1990, la placa comienza con un código (1–2 letras) que corresponde a un distrito, una ciudad estatutaria o una oficina delegada, seguido del escudo del estado federado y de la combinación individual de matriculación. Lista oficial: anexo 5d del KDV 1967 (98 códigos, cotejados en su totalidad).
 
-**Conjunto de datos:** 114 registros: 98 del anexo 5d, 8 códigos de estado federado según el § 26, apdo. 3 du KDV y 8 códigos de distrito en proceso de retirada.
+**Conjunto de datos:** 114 registros: 98 del anexo 5d, 8 códigos de estado federado según el § 26, apdo. 3 del KDV y 8 códigos de distrito en proceso de retirada.
 
 ## Casos especiales
 

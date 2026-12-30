@@ -11,23 +11,23 @@
 # Yemen (YE)
 
 ## Current system
-National format since 1993, design 2018. The government code 1-22 in the small field on the left, the serial number on the right. Both numbers are in eastern and western numerals; The eastern form is in the data set, the western form is in `notes`.
+National format since 1993, in its 2018 design. The governorate code 1–22 appears in the small box on the left, the serial number on the right. Both numbers are shown in Eastern Arabic and Western digits; the dataset gives the Eastern form, with the Western form in `notes`.
 
-The national format applies primarily in the northern areas under the Supreme Political Council. Several southern and eastern governorates issue their own plates. Control is contested; The plates belong to the Republic of Yemen under international law.
+The national format applies mainly in the northern areas under the Supreme Political Council. Several southern and eastern governorates issue their own plates. Control is contested; under international law, the plates belong to the Republic of Yemen.
 
 ## Dataset
-- 22 numerical codes according to Wikipedia, globallicenseplates and OpenVan. The codes 3, 4, 5, 15, 16 and 17 are `is_active: false` because the respective governorates practically no longer use the numerical code.
-- Replacement identifiers: Aden `عدن`/`Aden`, Taiz `تعز`, Hadramaut `حضرموت`/`H`, Schabwa `شبوة`/`W`, Marib `مأرب`/`M`, al-Mahra `المهرة`/`M`.
+- 22 numeric codes according to Wikipedia, globallicenseplates and OpenVan. Codes 3, 4, 5, 15, 16 and 17 are `is_active: false` because the respective governorates have practically stopped using the numeric code.
+- Replacement identifiers: Aden `عدن`/`Aden`, Taiz `تعز`, Hadhramaut `حضرموت`/`H`, Shabwa `شبوة`/`W`, Marib `مأرب`/`M`, al-Mahra `المهرة`/`M`.
 - `M` occurs twice, for Marib and for al-Mahra.
 
 ## Not recorded
 - Police, military, government, export, diplomats.
-- `HP` on police plates in Hadramaut: authority abbreviation, no second civil code.
+- `HP` on police plates in Hadhramaut: an authority code, not a second civilian code.
 
 ## Gaps
-- The 2023 ROADPOL guide only lists 19 codes in a different assignment (1 Sanaa, 2 Aden, 3 Taiz, etc.). This older list contradicts Wikipedia, OpenVan and globallicenseplates and has not been adopted.
-- A 1987 plate from Sanaa (Yemen Arab Republic) bore the city's name. A complete list of names for North and South Yemen before 1993 is missing.
-- Whether codes 11, 12, 20 and 22 will be issued again today depends on local control and is not confirmed for every governorate with a current issue receipt.
+- The 2023 ROADPOL guide lists only 19 codes, with a different allocation (1 Sanaa, 2 Aden, 3 Taiz, etc.). This older list contradicts Wikipedia, OpenVan and globallicenseplates and has not been adopted.
+- A 1987 plate from Sanaa (Yemen Arab Republic) bore the name of the city. There is no complete list of names for North and South Yemen before 1993.
+- Whether codes 11, 12, 20 and 22 are still being issued for new registrations today depends on local control and is not confirmed for every governorate by recent evidence of issue.
 
 ## Sources
 
@@ -42,40 +42,40 @@ The national format applies primarily in the northern areas under the Supreme Po
 - https://commons.wikimedia.org/wiki/File:Yemen_-_License_Plate_-_Private.png
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ١ | prefix | numbers | Sanaa City | Jemen | yes | Eastern numerals on the plate; western equivalent 1. capital. National format, still assigned in areas with this system. |
-| ٢ | prefix | numbers | Sanaa Governorate | Jemen | yes | Eastern numerals on the plate; Western equivalent 2. Sanaa Governorate. Olav confirms 2 as Sana'a Governorate. |
-| ٣ | prefix | numbers | Aden | Jemen | no | Eastern numerals on the plate; western equivalent 3. Numerical code. Since 2021, Aden has been issuing its own plates with عدن/Aden; the numerical code is practically no longer used there. Under international law part of the Republic of Yemen; the issue is carried out by the administration dominated by the Southern Transitional Council. |
-| ٤ | prefix | numbers | Taiz | Jemen | no | Eastern numerals on the plate; western equivalent 4. Numerical code. The traffic police in Taiz de facto issue crossing plates with تعز instead of the national numerical code. |
-| ٥ | prefix | numbers | Hadhramaut | Jemen | no | Eastern numerals on the plate; western equivalent 5. Numerical code. Hadramaut issues its own plates with حضرموت and the letter H. |
-| ٦ | prefix | numbers | Al Hudaydah | Jemen | yes | Eastern numerals on the plate; western equivalent 6. National format. |
-| ٧ | prefix | numbers | Ibb | Jemen | yes | Eastern numerals on the plate; western equivalent 7. National format. |
-| ٨ | prefix | numbers | Hajjah | Jemen | yes | Eastern numerals on the plate; western equivalent 8. National format. |
-| ٩ | prefix | numbers | Dhamar | Jemen | yes | Eastern numerals on the plate; western equivalent 9. National format. |
-| ١٠ | prefix | numbers | Saada | Jemen | yes | Eastern digits on the plate; Western equivalent 10. National format. |
-| ١١ | prefix | numbers | Abyan | Jemen | yes | Eastern numerals on the plate; Western equivalent 11. National format, if still issued there. |
-| ١٢ | prefix | numbers | Lahij | Jemen | yes | Eastern numerals on the plate; Western equivalent 12. National format, if still issued there. |
-| ١٣ | prefix | numbers | Al Bayda | Jemen | yes | Eastern digits on the plate; Western equivalent 13. National format. |
-| ١٤ | prefix | numbers | Al Mahwit | Jemen | yes | Eastern digits on the plate; Western equivalent 14. National format. |
-| ١٥ | prefix | numbers | Shabwah | Jemen | no | Eastern numerals on the plate; western equivalent 15. Numerical code. Since February 2020, our own plates with شبوة and the letter W. |
-| ١٦ | prefix | numbers | Marib | Jemen | no | Eastern numerals on the plate; western equivalent 16. Numerical code. Since 2019, own plates with مأرب and the letter M. |
-| ١٧ | prefix | numbers | Al Mahrah | Jemen | no | Eastern numerals on the plate; western equivalent 17. Numerical code. Own plates with المهرة and the letter M. |
-| ١٨ | prefix | numbers | Al Jawf | Jemen | yes | Eastern digits on the plate; Western equivalent 18. National format. |
-| ١٩ | prefix | numbers | Amran | Jemen | yes | Eastern digits on the plate; Western equivalent 19. National format. |
-| ٢٠ | prefix | numbers | Dhale | Jemen | yes | Eastern digits on the plate; Western equivalent 20. National format. |
-| ٢١ | prefix | numbers | Raymah | Jemen | yes | Eastern digits on the plate; Western equivalent 21. National format. |
-| ٢٢ | prefix | numbers | Socotra | Jemen | yes | Eastern numerals on the plate; western equivalent 22. Socotra. National format, as far as still issued there. |
-| عدن | prefix | letters | Aden | Jemen | yes | On Aden plates since 2021, along with the English word Aden. Replaces the numeric code 3rd issuance by the administration in Aden under the Southern Transitional Council; under international law, the Republic of Yemen. |
+| ١ | prefix | numbers | Sanaa City | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 1. Capital city. National format, still issued in areas using this system. |
+| ٢ | prefix | numbers | Sanaa Governorate | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 2. Sanaa Governorate. Olav confirms 2 as Sana'a Governorate. |
+| ٣ | prefix | numbers | Aden | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 3. Numeric code. Since 2021, Aden has issued its own plates bearing عدن/Aden; the numeric code has practically ceased to be used there. Part of the Republic of Yemen under international law; the plates are issued by the administration dominated by the Southern Transitional Council. |
+| ٤ | prefix | numbers | Taiz | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 4. Numeric code. The traffic police in Taiz de facto issue transitional plates bearing تعز instead of the national numeric code. |
+| ٥ | prefix | numbers | Hadhramaut | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 5. Numeric code. Hadhramaut issues its own plates bearing حضرموت and the letter H. |
+| ٦ | prefix | numbers | Al Hudaydah | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 6. National format. |
+| ٧ | prefix | numbers | Ibb | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 7. National format. |
+| ٨ | prefix | numbers | Hajjah | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 8. National format. |
+| ٩ | prefix | numbers | Dhamar | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 9. National format. |
+| ١٠ | prefix | numbers | Saada | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 10. National format. |
+| ١١ | prefix | numbers | Abyan | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 11. National format, insofar as it is still issued there. |
+| ١٢ | prefix | numbers | Lahij | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 12. National format, insofar as it is still issued there. |
+| ١٣ | prefix | numbers | Al Bayda | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 13. National format. |
+| ١٤ | prefix | numbers | Al Mahwit | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 14. National format. |
+| ١٥ | prefix | numbers | Shabwah | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 15. Numeric code. Separate plates bearing شبوة and the letter W since February 2020. |
+| ١٦ | prefix | numbers | Marib | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 16. Numeric code. Separate plates bearing مأرب and the letter M since 2019. |
+| ١٧ | prefix | numbers | Al Mahrah | Jemen | no | Eastern Arabic digits on the plate; Western equivalent: 17. Numeric code. Separate plates bearing المهرة and the letter M. |
+| ١٨ | prefix | numbers | Al Jawf | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 18. National format. |
+| ١٩ | prefix | numbers | Amran | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 19. National format. |
+| ٢٠ | prefix | numbers | Dhale | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format. |
+| ٢١ | prefix | numbers | Raymah | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 21. National format. |
+| ٢٢ | prefix | numbers | Socotra | Jemen | yes | Eastern Arabic digits on the plate; Western equivalent: 22. Socotra. National format, insofar as it is still issued there. |
+| عدن | prefix | letters | Aden | Jemen | yes | On Aden plates since 2021, together with the English word Aden. Replaces the numeric code 3. Issued by the administration in Aden under the Southern Transitional Council; Republic of Yemen under international law. |
 | Aden | prefix | letters | Aden | Jemen | yes | English name on Aden plates since 2021. |
-| تعز | embedded | letters | Taiz | Jemen | yes | On Taiz traffic police crossing plates, next to مؤقت. De facto output format, not a national new plate. |
-| حضرموت | embedded | letters | Hadhramaut | Jemen | yes | Governorate name on Hadramaut's own plates. |
-| H | prefix | letters | Hadhramaut | Jemen | yes | Letter on the left strip of the Hadramaut plates. The color of the stripe indicates the vehicle class. |
-| شبوة | embedded | letters | Shabwah | Jemen | yes | On Schabwa's own plates since February 2020. |
-| W | prefix | letters | Shabwah | Jemen | yes | Letter on the left strip of the Schabwa plates since February 2020. |
+| تعز | embedded | letters | Taiz | Jemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto, not a new national plate. |
+| حضرموت | embedded | letters | Hadhramaut | Jemen | yes | Governorate name on Hadhramaut's own plates. |
+| H | prefix | letters | Hadhramaut | Jemen | yes | Letter on the left-hand strip of Hadhramaut plates. The color of the strip indicates the vehicle class. |
+| شبوة | embedded | letters | Shabwah | Jemen | yes | On Shabwa's own plates since February 2020. |
+| W | prefix | letters | Shabwah | Jemen | yes | Letter on the left-hand strip of Shabwa plates since February 2020. |
 | مأرب | embedded | letters | Marib | Jemen | yes | On Marib's own plates since 2019. |
-| M | prefix | letters | Marib | Jemen | yes | Letter on the left strip of the Marib plates. The same letter M also appears on plates from al-Mahra; The distinction is made using the governorate name. |
+| M | prefix | letters | Marib | Jemen | yes | Letter on the left-hand strip of Marib plates. The same letter M also appears on al-Mahra plates; the governorate name distinguishes between them. |
 | المهرة | embedded | letters | Al Mahrah | Jemen | yes | Governorate name on al-Mahra's own plates. |
-| M | prefix | letters | Al Mahrah | Jemen | yes | Letter on the left strip of the Mahra plates. The same letter M also appears on plates in Marib; The distinction is made using the governorate name. |
+| M | prefix | letters | Al Mahrah | Jemen | yes | Letter on the left-hand strip of Mahra plates. The same letter M also appears on Marib plates; the governorate name distinguishes between them. |

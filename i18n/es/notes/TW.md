@@ -6,7 +6,7 @@ Desde el 1 de enero de 2007, las nuevas placas de matrícula no llevan indicaci�
 ## Conjunto de datos
 Todos los registros son históricos (`is_active: false`):
 - 1921–1946: códigos de las prefecturas del período colonial japonés.
-- De aproximadamente junio de 1946 a abril de 1947: carácter provincial `臺` al final de la placa.
+- Desde junio de 1946 aproximadamente hasta abril de 1947: carácter provincial `臺` al final de la placa.
 - 1949–1975: códigos provinciales `15` (Taiwán), `14` (Fujian, para Kinmen y Matsu), `70` (Taipéi).
 - 1975–1978: `省`, `市`, `金`.
 - 1984–1995: encabezados de las oficinas de matriculación.
@@ -18,5 +18,5 @@ Todos los registros son históricos (`is_active: false`):
 - Militares, diplomáticos y caracteres especiales (`使`, `外`, `軍`).
 
 ## Lagunas
-- Los códigos de jurisdicción de dos dígitos del período de transición 1946–1949 no están documentados.
+- Los códigos de jurisdicción de dos caracteres del período de transición 1946–1949 no están documentados.
 - En cuanto a si los encabezados de la serie de 1984 aparecían exactamente con la grafía 台北市, etc., o solo como nombre de la oficina, se sigue a la Wikipedia en chino; las fotos de las distintas variantes no se comprobaron una por una.

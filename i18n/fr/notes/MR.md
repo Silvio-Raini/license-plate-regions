@@ -8,4 +8,4 @@
 
 **Non enregistré :** `CD`, `CC`, `ONU`, `IT`, `TT`, `IF`, plaques jaunes du gouvernement.
 
-**Lacunes :** Rien dans le décret de 1980 ni dans les sources sur les plaques d'immatriculation n'atteste si Nouakchott a reçu de nouveaux codes après sa division en trois régions. Les codes 13 à 15 provenant de synthèses non attestées n'ont pas été repris.
+**Lacunes :** Ni le décret de 1980 ni les sources sur les plaques d'immatriculation ne contiennent d'attestation indiquant si Nouakchott a reçu de nouveaux codes après sa division en trois régions. Les codes 13 à 15 provenant de synthèses non attestées n'ont pas été repris.

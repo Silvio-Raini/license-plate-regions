@@ -1,40 +1,40 @@
 # Grèce (GR)
 
-- Continent: Europe
-- Entrées: 408 (163 actifs, 245 inactifs)
-- Données: [`GR.json`](../../data/countries/GR.json)
-- Notes: [`GR.md`](../../notes/GR.md)
-- Sources: [`GR.md`](../../sources/GR.md)
+- Continent : Europe
+- Entrées : 408 (163 actives, 245 inactives)
+- Données : [`GR.json`](../../data/countries/GR.json)
+- Notes : [`GR.md`](../../notes/GR.md)
+- Sources : [`GR.md`](../../sources/GR.md)
 
 ## Informations complémentaires
 
 # Grèce (GR)
 
 ## Système actuel
-Depuis 1984 `LLL-NNNN` ; les deux premières lettres désignent l'ancien Nomos ou la direction des immatriculations. Les codes sont écrits en homoglyphes latins (Ρ = P, Η = H, Χ = X). `parent_region` est la périphérie.
+Depuis 1984, `LLL-NNNN` ; les deux premières lettres désignent l'ancien nomos ou la direction des immatriculations. Les codes sont écrits avec des homoglyphes latins (Ρ = P, Η = H, Χ = X). `parent_region` correspond à la périphérie.
 
 ## Actif et inactif
-- Sont inactives 31 séries que greeklicenseplates.blogspot (état vers 2014/15) présente comme épuisées. Toutes les autres séries attribuées sont considérées comme actives.
-- Les séries qui étaient encore des séries futures à l'époque sont actives avec une référence en `notes`. Il n'a pas été vérifié s'ils seront désormais délivrés.
-- Depuis 2015, des séries supplémentaires peuvent être épuisées (notamment Attique et Thessalonique) ; aucun aperçu officiel actuel n’a été trouvé.
-- KOH et KOK étaient des allocations temporaires vers 2004/2005.
+- Sont inactives 31 séries que greeklicenseplates.blogspot (état vers 2014/15) indique comme épuisées. Toutes les autres séries attribuées sont considérées comme actives.
+- Les séries qui étaient alors encore des séries futures sont actives, avec une mention dans `notes`. Il n'a pas été vérifié si elles sont désormais délivrées.
+- D'autres séries ont pu être épuisées depuis 2015 (en particulier en Attique et à Thessalonique) ; aucun relevé officiel à jour n'a été trouvé.
+- KOH et KOK étaient des attributions temporaires vers 2004/2005.
 
 ## Mont Athos
-AO au format `AO 000 00`. Les deux derniers chiffres désignent le détenteur (01-20 monastères, 21 communautés saintes). Ils ne possèdent pas leur propre abréviation et ne sont pas enregistrés comme entrées. Achaia utilise AO indépendamment pour les motos.
+AO au format `AO 000 00`. Les deux derniers chiffres désignent le titulaire (01–20 monastères, 21 Sainte Communauté). Ils ne constituent pas un code distinct et ne sont pas enregistrés comme entrées. Indépendamment de cela, Achaia utilise AO pour les motos.
 
 ## Historique
-- 1972-1984 `XX-0000` par bureau d'enregistrement. Pour les lignes fractionnées, la plage de nombres est en `notes`.
-- 1956-1972 lettres de district dans la barre supérieure, laissé en écriture grecque (`embedded`).
+- 1972–1984 : `XX-0000` par bureau d'immatriculation. Pour les séries partagées, la plage de numéros figure dans `notes`.
+- 1956–1972 : lettres de district dans le bandeau supérieur, conservées en caractères grecs (`embedded`).
 
 ## Non enregistré (non géographique)
 TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomates, offshore (EY 1972–84), État (KY 1972–84), séries spéciales pour camions.
 
 ## Contradictions et lacunes
-- ZE, ZI, ZO: Wikipedia Athens, Blog Thessaloniki; Athènes a été prise en charge.
-- Le MX est également classé sous les rubriques Lesbos et HT sous Héraklion. Il n'est pas non plus adopté (MX seulement Evros, HT Xanthi).
-- 1956-1972 basé uniquement sur el.wikipedia.
-- Liste complète des initiales de la ville 1954-1956 et abréviations de la ville sur les taxis avant 1954 est manquant.
-- Les affectations temporaires de blocs de nombres individuels à d'autres régions (en particulier 2003-2005) ne sont pas enregistrées.
+- ZE, ZI, ZO : Athènes selon Wikipédia, Thessalonique selon le blog ; Athènes a été retenue.
+- el.wikipedia classe également MX sous Lesbos et HT sous Irakleio. Aucune des deux attributions n'a été retenue (MX uniquement Evros, HT Xanthi).
+- La période 1956–1972 repose uniquement sur el.wikipedia.
+- Il manque une liste complète des initiales de villes de 1954–1956 et des codes de villes sur les taxis avant 1954.
+- Les attributions temporaires de certains blocs de numéros à d'autres régions (nombreuses, surtout en 2003–2005) ne sont pas enregistrées.
 
 ## Sources
 
@@ -43,217 +43,217 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomat
 - https://el.wikipedia.org/wiki/Πινακίδες_κυκλοφορίας_οχημάτων_της_Ελλάδας
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Greece
 - https://www.pronews.gr/auto-moto/pinakides-kykloforias-ti-simainoun-ta-grammata-kai-se-poia-perioxi-antistoixoun/
-- https://greeklicenseplates.blogspot.com/2011/02/3.html (trois lignes de lettres, état)
-- https://greeklicenseplates.blogspot.com/2011/02/3_15.html (lignes selon Nomos)
-- https://greeklicenseplates.blogspot.com/2011/02/2.html (1972-1984, alphabétique)
-- https://greeklicenseplates.blogspot.com/2011/02/blog-post_17.html (1972-1984, après le mandat)
+- https://greeklicenseplates.blogspot.com/2011/02/3.html (séries à trois lettres, statut)
+- https://greeklicenseplates.blogspot.com/2011/02/3_15.html (séries par nomos)
+- https://greeklicenseplates.blogspot.com/2011/02/2.html (1972–1984, par ordre alphabétique)
+- https://greeklicenseplates.blogspot.com/2011/02/blog-post_17.html (1972–1984, par bureau)
 - https://greeklicenseplates.blogspot.com/2011/02/1972_20.html (Attique depuis 1972)
 - https://greeklicenseplates.blogspot.com/2011/02/1972_4136.html
-- https://greeklicenseplates.blogspot.com/2011/02/blog-post.html (Mont Athos)
+- https://greeklicenseplates.blogspot.com/2011/02/blog-post.html (mont Athos)
 - https://www.carandmotor.gr/nea/teleionoyn-oi-pinakides-kykloforias-ton-ih
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| YA | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| YB | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| YE | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| YZ | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| YH | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZZ | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZH | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZK | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZM | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| IB | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| IE | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| IZ | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| IH | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| IK | prefix | letters | Athina | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YA | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YB | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YE | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YZ | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YH | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZZ | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZH | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZK | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZM | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| IB | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| IE | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| IZ | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| IH | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| IK | prefix | letters | Athina | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
 | IM | prefix | letters | Athina | Attiki | oui |  |
-| IO | prefix | letters | Athina | Attiki | oui | Depuis 2023, IO figure aussi sur les plaques officielles de véhicules de collection (IO-12345). |
+| IO | prefix | letters | Athina | Attiki | oui | Depuis 2023, IO figure également sur les plaques de véhicules de collection délivrées par l'État (IO-12345). |
 | IP | prefix | letters | Athina | Attiki | oui |  |
-| IT | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| IY | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| XE | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| XZ | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| XH | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| XP | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| XT | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| XY | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| XX | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| HB | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| OA | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OB | prefix | letters | Athina | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OE | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OZ | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OH | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OI | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OK | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OM | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ON | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OO | prefix | letters | Athina | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OT | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OY | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| OX | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| XM | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZE | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZI | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| ZO | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
-| YI | prefix | letters | Peiraias | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| YK | prefix | letters | Peiraias | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| YM | prefix | letters | Peiraias | Attiki | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| IT | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| IY | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| XE | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| XZ | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| XH | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| XP | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| XT | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| XY | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| XX | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| HB | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| OA | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OB | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OE | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OZ | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OH | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OI | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OK | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OM | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ON | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OO | prefix | letters | Athina | Attiki | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OT | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OY | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| OX | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| XM | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZE | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZI | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| ZO | prefix | letters | Athina | Attiki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Les sources se contredisent : el./en.wikipedia classent la série sous Athènes, greeklicenseplates (vers 2014/15) sous Thessalonique. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
+| YI | prefix | letters | Peiraias | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| YK | prefix | letters | Peiraias | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| YM | prefix | letters | Peiraias | Attiki | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | YN | prefix | letters | Peiraias | Attiki | oui |  |
-| ZN | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| ZP | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BE | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BZ | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BH | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BX | prefix | letters | Peiraias | Attiki | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| TZ | prefix | letters | Peiraias | Attiki | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| YO | prefix | letters | Dytiki Attiki | Attiki | non | Bureau d'immatriculation d'Elefsina. En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| YP | prefix | letters | Dytiki Attiki | Attiki | non | Bureau d'immatriculation d'Elefsina. En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| ZN | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| ZP | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BE | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BZ | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BH | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BX | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| TZ | prefix | letters | Peiraias | Attiki | oui | État vers 2014/15 : attribuée aux motos. |
+| YO | prefix | letters | Dytiki Attiki | Attiki | non | Bureau d'immatriculation d'Elefsina. En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| YP | prefix | letters | Dytiki Attiki | Attiki | non | Bureau d'immatriculation d'Elefsina. En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | YT | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. |
-| ZT | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BN | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. Émis pour les motos, selon l'état vers 2014/15. |
-| BP | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| YY | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| YX | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| ZY | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| ZT | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BN | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. État vers 2014/15 : attribuée aux motos. |
+| BP | prefix | letters | Dytiki Attiki | Attiki | oui | Bureau d'immatriculation d'Elefsina. Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| YY | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| YX | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| ZY | prefix | letters | Anatoliki Attiki | Attiki | non | Bureau d'immatriculation de Pallini. En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | ZX | prefix | letters | Anatoliki Attiki | Attiki | oui | Bureau d'immatriculation de Pallini. |
-| BK | prefix | letters | Anatoliki Attiki | Attiki | oui | Bureau d'immatriculation de Pallini. Émis pour les motos, selon l'état vers 2014/15. |
-| BM | prefix | letters | Anatoliki Attiki | Attiki | oui | Bureau d'immatriculation de Pallini. Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| BK | prefix | letters | Anatoliki Attiki | Attiki | oui | Bureau d'immatriculation de Pallini. État vers 2014/15 : attribuée aux motos. |
+| BM | prefix | letters | Anatoliki Attiki | Attiki | oui | Bureau d'immatriculation de Pallini. Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | ME | prefix | letters | Aitoloakarnania | Dytiki Ellada | oui | Bureau d'immatriculation de Mesolongi. |
 | AI | prefix | letters | Aitoloakarnania | Dytiki Ellada | oui | Bureau d'immatriculation d'Agrinio. |
-| TH | prefix | letters | Aitoloakarnania | Dytiki Ellada | oui | Bureau d'immatriculation d'Agrinio. Émis pour les motos, selon l'état vers 2014/15. |
-| KOH | prefix | letters | Aitoloakarnania | Dytiki Ellada | non | Bureau d'immatriculation d'Agrinio. Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série de la plage KO, Rodopi). |
+| TH | prefix | letters | Aitoloakarnania | Dytiki Ellada | oui | Bureau d'immatriculation d'Agrinio. État vers 2014/15 : attribuée aux motos. |
+| KOH | prefix | letters | Aitoloakarnania | Dytiki Ellada | non | Bureau d'immatriculation d'Agrinio. Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série issue de la plage KO, Rodopi). |
 | AP | prefix | letters | Argolida | Peloponnisos | oui |  |
-| TM | prefix | letters | Argolida | Peloponnisos | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| TM | prefix | letters | Argolida | Peloponnisos | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | TP | prefix | letters | Arkadia | Peloponnisos | oui | Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 24, numéros 5001–6000. |
 | AT | prefix | letters | Arta | Ipeiros | oui |  |
-| AX | prefix | letters | Achaia | Dytiki Ellada | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| AX | prefix | letters | Achaia | Dytiki Ellada | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | AZ | prefix | letters | Achaia | Dytiki Ellada | oui |  |
-| AO | prefix | letters | Achaia | Dytiki Ellada | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| AA | prefix | letters | Achaia | Dytiki Ellada | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| AY | prefix | letters | Achaia | Dytiki Ellada | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| AO | prefix | letters | Achaia | Dytiki Ellada | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| AA | prefix | letters | Achaia | Dytiki Ellada | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| AY | prefix | letters | Achaia | Dytiki Ellada | oui | État vers 2014/15 : attribuée aux motos. |
 | BI | prefix | letters | Voiotia | Sterea Ellada | oui |  |
-| BY | prefix | letters | Voiotia | Sterea Ellada | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| BY | prefix | letters | Voiotia | Sterea Ellada | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | PN | prefix | letters | Grevena | Dytiki Makedonia | oui |  |
 | PM | prefix | letters | Drama | Anatoliki Makedonia kai Thraki | oui |  |
-| TO | prefix | letters | Drama | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| PO | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rhodes. |
-| PK | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rhodes. Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| PY | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rhodes. Émis pour les motos, selon l'état vers 2014/15. |
-| PX | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rhodes. Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| TO | prefix | letters | Drama | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| PO | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rodos. |
+| PK | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rodos. État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| PY | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rodos. État vers 2014/15 : attribuée aux motos. |
+| PX | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Rodos. Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KX | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Kos. |
-| EA | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Kos. Émis pour les motos, selon l'état vers 2014/15. |
+| EA | prefix | letters | Dodekanisos | Notio Aigaio | oui | Bureau d'immatriculation de Kos. État vers 2014/15 : attribuée aux motos. |
 | EB | prefix | letters | Evros | Anatoliki Makedonia kai Thraki | oui | Bureau d'immatriculation d'Alexandroupoli. |
-| MX | prefix | letters | Evros | Anatoliki Makedonia kai Thraki | oui | Bureau d'immatriculation d'Alexandroupoli. Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| MX | prefix | letters | Evros | Anatoliki Makedonia kai Thraki | oui | Bureau d'immatriculation d'Alexandroupoli. Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | OP | prefix | letters | Evros | Anatoliki Makedonia kai Thraki | oui | Bureau d'immatriculation d'Orestiada. |
 | XA | prefix | letters | Evvoia | Sterea Ellada | oui |  |
-| EH | prefix | letters | Evvoia | Sterea Ellada | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| EI | prefix | letters | Evvoia | Sterea Ellada | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| EH | prefix | letters | Evvoia | Sterea Ellada | oui | État vers 2014/15 : attribuée aux motos. |
+| EI | prefix | letters | Evvoia | Sterea Ellada | oui | État vers 2014/15 : attribuée aux motos. |
 | KH | prefix | letters | Evrytania | Sterea Ellada | oui |  |
 | ZA | prefix | letters | Zakynthos | Ionia Nisia | oui |  |
-| ZB | prefix | letters | Zakynthos | Ionia Nisia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| ZB | prefix | letters | Zakynthos | Ionia Nisia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | HA | prefix | letters | Ileia | Dytiki Ellada | oui |  |
-| HE | prefix | letters | Ileia | Dytiki Ellada | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| HE | prefix | letters | Ileia | Dytiki Ellada | oui | État vers 2014/15 : attribuée aux motos. |
 | HM | prefix | letters | Imathia | Kentriki Makedonia | oui |  |
-| HX | prefix | letters | Imathia | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| HP | prefix | letters | Irakleio | Kriti | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46, numéros 3000–6999. |
-| HK | prefix | letters | Irakleio | Kriti | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46. |
+| HX | prefix | letters | Imathia | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| HP | prefix | letters | Irakleio | Kriti | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46, numéros 3000–6999. |
+| HK | prefix | letters | Irakleio | Kriti | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46. |
 | HZ | prefix | letters | Irakleio | Kriti | oui |  |
-| HH | prefix | letters | Irakleio | Kriti | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| HI | prefix | letters | Irakleio | Kriti | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46. |
+| HH | prefix | letters | Irakleio | Kriti | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| HI | prefix | letters | Irakleio | Kriti | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 46. |
 | HN | prefix | letters | Thesprotia | Ipeiros | oui |  |
-| NA | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
-| NB | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
-| NE | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
-| NZ | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
-| NH | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| NA | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
+| NB | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
+| NE | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 12. |
+| NZ | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
+| NH | prefix | letters | Thessaloniki | Kentriki Makedonia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | NI | prefix | letters | Thessaloniki | Kentriki Makedonia | oui |  |
 | NK | prefix | letters | Thessaloniki | Kentriki Makedonia | oui |  |
-| NM | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| NN | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| NO | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| NP | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| NT | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| NY | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| NX | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| KOH | prefix | letters | Thessaloniki | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série de la plage KO, Rodopi). |
-| KOK | prefix | letters | Thessaloniki | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série de la plage KO, Rodopi). |
+| NM | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| NN | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | État vers 2014/15 : attribuée aux motos. |
+| NO | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | État vers 2014/15 : attribuée aux motos. |
+| NP | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | État vers 2014/15 : attribuée aux motos. |
+| NT | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| NY | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| NX | prefix | letters | Thessaloniki | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| KOH | prefix | letters | Thessaloniki | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série issue de la plage KO, Rodopi). |
+| KOK | prefix | letters | Thessaloniki | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série issue de la plage KO, Rodopi). |
 | IN | prefix | letters | Ioannina | Ipeiros | oui |  |
-| II | prefix | letters | Ioannina | Ipeiros | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| II | prefix | letters | Ioannina | Ipeiros | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KB | prefix | letters | Kavala | Anatoliki Makedonia kai Thraki | oui |  |
-| AB | prefix | letters | Kavala | Anatoliki Makedonia kai Thraki | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| AB | prefix | letters | Kavala | Anatoliki Makedonia kai Thraki | oui | État vers 2014/15 : attribuée aux motos. |
 | KA | prefix | letters | Karditsa | Thessalia | oui |  |
-| MK | prefix | letters | Karditsa | Thessalia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| MK | prefix | letters | Karditsa | Thessalia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KT | prefix | letters | Kastoria | Dytiki Makedonia | oui |  |
 | KY | prefix | letters | Kerkyra | Ionia Nisia | oui |  |
-| ET | prefix | letters | Kerkyra | Ionia Nisia | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| TB | prefix | letters | Kerkyra | Ionia Nisia | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| TE | prefix | letters | Kerkyra | Ionia Nisia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| ET | prefix | letters | Kerkyra | Ionia Nisia | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| TB | prefix | letters | Kerkyra | Ionia Nisia | oui | État vers 2014/15 : attribuée aux motos. |
+| TE | prefix | letters | Kerkyra | Ionia Nisia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KE | prefix | letters | Kefallinia | Ionia Nisia | oui |  |
 | KI | prefix | letters | Kilkis | Kentriki Makedonia | oui |  |
-| EX | prefix | letters | Kilkis | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| EX | prefix | letters | Kilkis | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KZ | prefix | letters | Kozani | Dytiki Makedonia | oui |  |
 | MN | prefix | letters | Kozani | Dytiki Makedonia | oui |  |
 | KP | prefix | letters | Korinthia | Peloponnisos | oui |  |
-| PB | prefix | letters | Korinthia | Peloponnisos | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| PB | prefix | letters | Korinthia | Peloponnisos | oui | État vers 2014/15 : attribuée aux motos. |
 | EM | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. |
-| EZ | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. Émis pour les motos, selon l'état vers 2014/15. |
-| EN | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. Émis pour les motos, selon l'état vers 2014/15. |
-| EO | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| EZ | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. État vers 2014/15 : attribuée aux motos. |
+| EN | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. État vers 2014/15 : attribuée aux motos. |
+| EO | prefix | letters | Kyklades | Notio Aigaio | oui | Bureau d'immatriculation d'Ermoupoli. Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | AK | prefix | letters | Lakonia | Peloponnisos | oui |  |
-| MP | prefix | letters | Lakonia | Peloponnisos | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| PI | prefix | letters | Larisa | Thessalia | non | En extinction : série épuisée selon greeklicenseplates (état vers 2014/15) ; anciennes plaques valables. |
+| MP | prefix | letters | Lakonia | Peloponnisos | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| PI | prefix | letters | Larisa | Thessalia | non | En voie de retrait : série épuisée selon greeklicenseplates (état vers 2014/15) ; les anciennes plaques restent valables. |
 | PP | prefix | letters | Larisa | Thessalia | oui |  |
-| PT | prefix | letters | Larisa | Thessalia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| PT | prefix | letters | Larisa | Thessalia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | AN | prefix | letters | Lasithi | Kriti | oui |  |
-| AE | prefix | letters | Lasithi | Kriti | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| AE | prefix | letters | Lasithi | Kriti | oui | État vers 2014/15 : attribuée aux motos. |
 | MY | prefix | letters | Lesvos | Voreio Aigaio | oui |  |
-| MT | prefix | letters | Lesvos | Voreio Aigaio | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| MT | prefix | letters | Lesvos | Voreio Aigaio | oui | État vers 2014/15 : attribuée aux motos. |
 | MH | prefix | letters | Limnos | Voreio Aigaio | oui | Bureau d'immatriculation de Myrina. |
 | EY | prefix | letters | Lefkada | Ionia Nisia | oui |  |
 | BO | prefix | letters | Magnisia | Thessalia | oui |  |
-| BB | prefix | letters | Magnisia | Thessalia | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| BA | prefix | letters | Magnisia | Thessalia | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| BT | prefix | letters | Magnisia | Thessalia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| BB | prefix | letters | Magnisia | Thessalia | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| BA | prefix | letters | Magnisia | Thessalia | oui | État vers 2014/15 : attribuée aux motos. |
+| BT | prefix | letters | Magnisia | Thessalia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | KM | prefix | letters | Messinia | Peloponnisos | oui |  |
-| MZ | prefix | letters | Messinia | Peloponnisos | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| MZ | prefix | letters | Messinia | Peloponnisos | oui | État vers 2014/15 : attribuée aux motos. |
 | AH | prefix | letters | Xanthi | Anatoliki Makedonia kai Thraki | oui |  |
-| HO | prefix | letters | Xanthi | Anatoliki Makedonia kai Thraki | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| HT | prefix | letters | Xanthi | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| HO | prefix | letters | Xanthi | Anatoliki Makedonia kai Thraki | oui | État vers 2014/15 : attribuée aux motos. |
+| HT | prefix | letters | Xanthi | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | EE | prefix | letters | Pella | Kentriki Makedonia | oui |  |
-| MM | prefix | letters | Pella | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
-| KOK | prefix | letters | Pella | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série de la plage KO, Rodopi). |
+| MM | prefix | letters | Pella | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
+| KOK | prefix | letters | Pella | Kentriki Makedonia | non | Historique : attribution temporaire vers 2004/2005 en raison d'une pénurie de numéros (série issue de la plage KO, Rodopi). |
 | KN | prefix | letters | Pieria | Kentriki Makedonia | oui |  |
-| TI | prefix | letters | Pieria | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| TI | prefix | letters | Pieria | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | PZ | prefix | letters | Preveza | Ipeiros | oui |  |
-| TX | prefix | letters | Preveza | Ipeiros | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| TX | prefix | letters | Preveza | Ipeiros | oui | État vers 2014/15 : attribuée aux motos. |
 | PE | prefix | letters | Rethymni | Kriti | oui |  |
-| PH | prefix | letters | Rethymni | Kriti | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| PH | prefix | letters | Rethymni | Kriti | oui | État vers 2014/15 : attribuée aux motos. |
 | KO | prefix | letters | Rodopi | Anatoliki Makedonia kai Thraki | oui |  |
-| KK | prefix | letters | Rodopi | Anatoliki Makedonia kai Thraki | oui | Émis pour les motos, selon l'état vers 2014/15. |
-| TT | prefix | letters | Rodopi | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| KK | prefix | letters | Rodopi | Anatoliki Makedonia kai Thraki | oui | État vers 2014/15 : attribuée aux motos. |
+| TT | prefix | letters | Rodopi | Anatoliki Makedonia kai Thraki | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | MO | prefix | letters | Samos | Voreio Aigaio | oui |  |
-| MB | prefix | letters | Samos | Voreio Aigaio | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| MB | prefix | letters | Samos | Voreio Aigaio | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | EP | prefix | letters | Serres | Kentriki Makedonia | oui |  |
-| IX | prefix | letters | Serres | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| IX | prefix | letters | Serres | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | TK | prefix | letters | Trikala | Thessalia | oui |  |
-| TN | prefix | letters | Trikala | Thessalia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 34. |
+| TN | prefix | letters | Trikala | Thessalia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 34. |
 | MI | prefix | letters | Fthiotida | Sterea Ellada | oui |  |
-| HY | prefix | letters | Fthiotida | Sterea Ellada | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| HY | prefix | letters | Fthiotida | Sterea Ellada | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | PA | prefix | letters | Florina | Dytiki Makedonia | oui |  |
 | AM | prefix | letters | Fokida | Sterea Ellada | oui |  |
 | XK | prefix | letters | Chalkidiki | Kentriki Makedonia | oui |  |
-| MA | prefix | letters | Chalkidiki | Kentriki Makedonia | oui | Série attribuée à la région ; selon l'état vers 2014/15, encore une série future, émission effective non vérifiée. |
+| MA | prefix | letters | Chalkidiki | Kentriki Makedonia | oui | Série attribuée à la région ; encore une série future (état vers 2014/15), délivrance effective non vérifiée. |
 | XN | prefix | letters | Chania | Kriti | oui |  |
-| XB | prefix | letters | Chania | Kriti | oui | Selon l'état vers 2014/15, épuisé pour les motos, encore une série future pour les voitures. |
-| TY | prefix | letters | Chania | Kriti | oui | Émis pour les motos, selon l'état vers 2014/15. |
+| XB | prefix | letters | Chania | Kriti | oui | État vers 2014/15 : épuisée pour les motos, encore une série future pour les voitures particulières. |
+| TY | prefix | letters | Chania | Kriti | oui | État vers 2014/15 : attribuée aux motos. |
 | XI | prefix | letters | Chios | Voreio Aigaio | oui |  |
-| XO | prefix | letters | Chios | Voreio Aigaio | oui | Émis pour les motos, selon l'état vers 2014/15. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 7, numéros 1000–3999. |
-| AO | prefix | letters | Agio Oros | Griechenland | oui | République monastique autonome du mont Athos, format AO 000 00 : les deux derniers chiffres indiquent le détenteur (01–20 l'un des 20 monastères, 21 Sainte Communauté et autorités). |
+| XO | prefix | letters | Chios | Voreio Aigaio | oui | État vers 2014/15 : attribuée aux motos. Également système à deux lettres 1972–1984 (format XX-0000), bureau n° 7, numéros 1000–3999. |
+| AO | prefix | letters | Agio Oros | Griechenland | oui | République monastique autonome du mont Athos, format AO 000 00 : les deux derniers chiffres indiquent le titulaire (01–20 l'un des 20 monastères, 21 Sainte Communauté et autorités). |
 | BA | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
 | BB | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
 | BE | prefix | letters | Athina | Attiki | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 1. |
@@ -449,18 +449,18 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomat
 | KO | prefix | letters | Serres | Kentriki Makedonia | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 53. |
 | KP | prefix | letters | Serres | Kentriki Makedonia | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 53. |
 | KT | prefix | letters | Serres | Kentriki Makedonia | non | Historique : système à deux lettres 1972–1984 (format XX-0000), bureau n° 53, numéros 7000–8999. |
-| Α | embedded | letters | Athina | Attiki | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. Également en 1954–1956 comme lettre initiale dans le format L-NNNN. |
-| Β | embedded | letters | Volos | Thessalia | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Δ | embedded | letters | Drama | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Ηπ | embedded | letters | Ipeiros | Griechenland | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Θ | embedded | letters | Thessaloniki | Kentriki Makedonia | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. Également en 1954–1956 comme lettre initiale dans le format L-NNNN. |
-| Θρ | embedded | letters | Thraki | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Κ | embedded | letters | Kozani | Dytiki Makedonia | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Κρ | embedded | letters | Kriti | Griechenland | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Λ | embedded | letters | Lamia | Sterea Ellada | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Λρ | embedded | letters | Larisa | Thessalia | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Μ | embedded | letters | Mytilini | Voreio Aigaio | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Π | embedded | letters | Patra | Dytiki Ellada | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Ρ | embedded | letters | Rodos | Notio Aigaio | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Τ | embedded | letters | Trikala | Thessalia | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
-| Τρ | embedded | letters | Tripoli | Peloponnisos | non | Historique 1956–1972 : lettre de district (alphabet grec) dans la barre supérieure au-dessus d'un simple numéro. |
+| Α | embedded | letters | Athina | Attiki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. Également utilisée en 1954–1956 comme lettre initiale au format L-NNNN. |
+| Β | embedded | letters | Volos | Thessalia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Δ | embedded | letters | Drama | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Ηπ | embedded | letters | Ipeiros | Griechenland | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Θ | embedded | letters | Thessaloniki | Kentriki Makedonia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. Également utilisée en 1954–1956 comme lettre initiale au format L-NNNN. |
+| Θρ | embedded | letters | Thraki | Anatoliki Makedonia kai Thraki | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Κ | embedded | letters | Kozani | Dytiki Makedonia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Κρ | embedded | letters | Kriti | Griechenland | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Λ | embedded | letters | Lamia | Sterea Ellada | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Λρ | embedded | letters | Larisa | Thessalia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Μ | embedded | letters | Mytilini | Voreio Aigaio | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Π | embedded | letters | Patra | Dytiki Ellada | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Ρ | embedded | letters | Rodos | Notio Aigaio | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Τ | embedded | letters | Trikala | Thessalia | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |
+| Τρ | embedded | letters | Tripoli | Peloponnisos | non | Historique 1956–1972 : lettre de district (caractères grecs) dans le bandeau supérieur, au-dessus d'un simple numéro. |

@@ -8,4 +8,4 @@
 
 **No registrado:** `972D`, `W`, `WAL`, `TAA`. Las placas consulares no son códigos regionales.
 
-**Lagunas:** Francoplaque escribe que los camiones llevan una placa adicional que empieza por `TD` o `TP` e indica el nombre de la localidad. No están documentados ni una lista de localidades ni el uso actual; por eso no se incluyen. Ningún identificador de municipio en la serie normal.
+**Lagunas:** Francoplaque escribe que los camiones llevan una placa adicional que empieza por `TD` o `TP` e indica el nombre de la localidad. No están documentados ni una lista de localidades ni el uso actual; por eso no se incluye. Ningún identificador de municipio en la serie normal.

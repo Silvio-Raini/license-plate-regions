@@ -12,17 +12,17 @@
 
 **Current system:** 25 municipality codes (Pravilnik, Sl. list CG 10/2015 to 23/2024). Code at the front (`prefix`).
 
-**Special features:**
-- Tuzi: The text of the regulation is called "TU", but since 19.07.2019 plates with TZ (RTCG, standard, municipality of Tuzi) are issued.
-- The older plates from the time of BR Yugoslavia (until June 2008) used the same location codes that still apply today.
+**Special features**
+- Tuzi: the text of the regulation gives “TU”, but plates with TZ have been issued since 19.07.2019 (RTCG, Standard, municipality of Tuzi). TZ is recorded.
+- The older plates from the time of the Federal Republic of Yugoslavia (until June 2008) used the same place codes that are still valid today.
 
-**Historical:** Historical: IG (Ivangrad, today Berane), TG (Titograd, today Podgorica).
+**Historical:** IG (Ivangrad, now Berane), TG (Titograd, now Podgorica).
 
 **Gaps:** None known.
 
 ## Sources
 
-# Sources ME (retrieved 30.12.2026)
+# Sources ME (Montenegro), retrieved 30.12.2026
 
 ## Official sources
 - https://www.nabavke.com/tdoc-cejn/documents/112418-2026-04-09-15-00-Pravilnik_o_registraciji_motornih_i.pdf
@@ -41,7 +41,7 @@
 - https://sh.wikipedia.org/wiki/Registarske_oznake_motornih_vozila_u_Crnoj_Gori
 - https://sr.wikipedia.org/wiki/Регистарске_ознаке_у_Црној_Гори
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -65,10 +65,10 @@
 | PG | prefix | letters | Podgorica | Montenegro | yes | Replaced TG (Titograd) in 1992. |
 | RO | prefix | letters | Rožaje | Montenegro | yes |  |
 | TV | prefix | letters | Tivat | Montenegro | yes |  |
-| TZ | prefix | letters | Tuzi | Montenegro | yes | Issued since July 19, 2019. The text of the regulation states TU, the plates actually issued bear TZ. |
+| TZ | prefix | letters | Tuzi | Montenegro | yes | Issued since 19.07.2019. The text of the regulation gives TU, but the plates actually issued carry TZ. |
 | UL | prefix | letters | Ulcinj | Montenegro | yes |  |
 | HN | prefix | letters | Herceg Novi | Montenegro | yes |  |
 | CT | prefix | letters | Cetinje | Montenegro | yes |  |
 | ŠN | prefix | letters | Šavnik | Montenegro | yes |  |
-| IG | prefix | letters | Ivangrad | Montenegro | no | Historically until 1992 (town is called Berane again, code BA). |
-| TG | prefix | letters | Titograd | Montenegro | no | Historically until 1992 (the city is called Podgorica again, code PG). |
+| IG | prefix | letters | Ivangrad | Montenegro | no | Historical, until 1992 (the city is called Berane again, code BA). |
+| TG | prefix | letters | Titograd | Montenegro | no | Historical, until 1992 (the city is called Podgorica again, code PG). |

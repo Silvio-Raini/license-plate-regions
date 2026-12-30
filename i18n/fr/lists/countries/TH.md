@@ -1,33 +1,33 @@
 # Thaïlande (TH)
 
-- Continent: Asie
-- Entrées: 158 (155 actifs, 3 inactifs)
-- Données: [`TH.json`](../../data/countries/TH.json)
-- Notes: [`TH.md`](../../notes/TH.md)
-- Sources: [`TH.md`](../../sources/TH.md)
+- Continent : Asie
+- Entrées : 158 (155 actives, 3 inactives)
+- Données : [`TH.json`](../../data/countries/TH.json)
+- Notes : [`TH.md`](../../notes/TH.md)
+- Sources : [`TH.md`](../../sources/TH.md)
 
 ## Informations complémentaires
 
 # Thaïlande (TH)
 
 ## Système actuel
-Immatriculation par le Department of Land Transport. Voitures particulières : lettres de série et jusqu'à quatre chiffres, en dessous le nom complet de la province en écriture thaïe ; pour les motos, il figure sur la ligne du milieu. Les plaques des bus et des camions portent en plus "THAILAND" et un code numérique de la province.
+Immatriculation assurée par le Department of Land Transport. Voitures particulières : lettres de série et jusqu'à quatre chiffres, avec en dessous le nom de la province écrit en toutes lettres en écriture thaïe ; sur les motos, il figure sur la ligne du milieu. Les plaques des bus et des camions portent en outre « THAILAND » et un code numérique de la province.
 
 ## Jeu de données
-- 77 noms de provinces (76 provinces et Bangkok) plus Betong (district de Yala), `position: suffix` (en dessous du numéro ; les quatre valeurs autorisées n'ont pas de « dessous »).
-- 77 codes numériques pour bus/camion, `position: embedded`. Betong n'a pas de code numérique.
-- 3 abréviations historiques documentées.
-- `parent_region` est « Thaïlande » (pas de niveau administratif au-dessus de la province) ; près de Betong la province de Yala.
+- 77 noms de provinces (76 provinces et Bangkok) plus Betong (district situé à Yala), `position: suffix` (sous le numéro ; les quatre valeurs autorisées ne prévoient pas « en dessous »).
+- 77 codes numériques pour les bus/camions, `position: embedded`. Betong n'a pas de code numérique.
+- 3 abréviations historiques attestées.
+- `parent_region` vaut « Thailand » (aucun niveau administratif au-dessus de la province) ; pour Betong, c'est la province de Yala.
 
 ## Cas particuliers
-- Les lettres de série indiquent la classe du véhicule, et non la région, et ne sont pas enregistrées.
-- Les codes numériques ne sont pas identiques à la norme ISO 3166-2:TH ou aux codes du Ministère de l'Intérieur.
-- Les plaques pour l'étranger (translittération latine avec "THAILAND") affichent le code numérique de la province en bas à droite.
+- Les lettres de série désignent la catégorie du véhicule et non la région ; elles ne sont pas enregistrées.
+- Les codes numériques ne sont identiques ni à ISO 3166-2:TH ni aux codes du ministère de l'Intérieur.
+- Les plaques destinées à l'étranger (translittération latine avec « THAILAND ») affichent le code numérique de la province en bas à droite.
 
 ## Lacunes
-- Abréviations provinciales avant 1975 : seulement ก.ท. est documenté ; Une liste complète des abréviations utilisées sur les plaques à l’époque n’a pas été trouvée.
-- Des noms provinciaux abrégés étaient utilisés en 1997-1998; Seuls les exemples กทม et ชม sont documentés.
-- Codes numériques : la deuxième source est une observation de 2009 (Fuller). Pour Bueng Kan (38 ans, depuis 2011), il n’existe qu’une seule source de plaque ; le système GPS DLT utilise un compte différent à trois chiffres (là 309).
+- Abréviations des provinces avant 1975 : seule ก.ท. est attestée ; aucune liste complète des abréviations alors utilisées sur les plaques n'a été trouvée.
+- De 1997 à 1998, des noms de provinces abrégés étaient en usage ; seuls les exemples กทม et ชม sont attestés.
+- Codes numériques : la deuxième source est une observation de 2009 (Fuller). Pour Bueng Kan (38, depuis 2011), il n'existe qu'une seule source relative aux plaques ; le système GPS du DLT utilise une autre numérotation, à trois chiffres (309 dans ce système).
 
 ## Sources
 
@@ -43,9 +43,9 @@ Immatriculation par le Department of Land Transport. Voitures particulières : l
 - https://www.worldlease.co.th/news-2554018.html
 - https://www.dlt-inspection.info/dlt/indexn/pdf/2-2022-11-22_15_22.pdf
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | กรุงเทพมหานคร | suffix | letters | Bangkok | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
 | สมุทรปราการ | suffix | letters | Samut Prakan | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
@@ -122,86 +122,86 @@ Immatriculation par le Department of Land Transport. Voitures particulières : l
 | ตรัง | suffix | letters | Trang | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
 | พัทลุง | suffix | letters | Phatthalung | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
 | ปัตตานี | suffix | letters | Pattani | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| ยะลา | suffix | letters | Yala | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Dans le district de Betong, il existe en plus la plaque propre เบตง. |
+| ยะลา | suffix | letters | Yala | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). Le district de Betong dispose en outre de sa propre plaque, เบตง. |
 | นราธิวาส | suffix | letters | Narathiwat | Thailand | oui | Nom de la province en écriture thaïe sous le numéro d'immatriculation (sur la ligne du milieu pour les motos). |
-| เบตง | suffix | letters | Betong | Yala | oui | Seul district doté de son propre service d'immatriculation ; translittération "Betong" au lieu du nom de la province. |
-| 01 | embedded | numbers | Bangkok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 10 | embedded | numbers | Chai Nat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 11 | embedded | numbers | Sing Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 12 | embedded | numbers | Lop Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 13 | embedded | numbers | Ang Thong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 14 | embedded | numbers | Saraburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 15 | embedded | numbers | Phra Nakhon Si Ayutthaya | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 16 | embedded | numbers | Pathum Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 17 | embedded | numbers | Nonthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 18 | embedded | numbers | Samut Prakan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 20 | embedded | numbers | Nakhon Nayok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 21 | embedded | numbers | Prachin Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 22 | embedded | numbers | Chachoengsao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 23 | embedded | numbers | Chon Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 24 | embedded | numbers | Rayong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 25 | embedded | numbers | Chanthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 26 | embedded | numbers | Trat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 27 | embedded | numbers | Sa Kaeo | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 30 | embedded | numbers | Chaiyaphum | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 31 | embedded | numbers | Yasothon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 32 | embedded | numbers | Ubon Ratchathani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 33 | embedded | numbers | Si Sa Ket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 34 | embedded | numbers | Buri Ram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 35 | embedded | numbers | Nakhon Ratchasima | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 36 | embedded | numbers | Surin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 37 | embedded | numbers | Amnat Charoen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 38 | embedded | numbers | Bueng Kan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). Attesté comme code de plaque uniquement par matriculasdelmundo. |
-| 401 | embedded | numbers | Nong Bua Lam Phu | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). À trois chiffres. |
-| 40 | embedded | numbers | Nong Khai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 41 | embedded | numbers | Loei | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 42 | embedded | numbers | Udon Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 43 | embedded | numbers | Nakhon Phanom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 44 | embedded | numbers | Sakon Nakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 45 | embedded | numbers | Khon Kaen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 46 | embedded | numbers | Kalasin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 47 | embedded | numbers | Maha Sarakham | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 48 | embedded | numbers | Roi Et | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 49 | embedded | numbers | Mukdahan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 50 | embedded | numbers | Chiang Rai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 51 | embedded | numbers | Mae Hong Son | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 52 | embedded | numbers | Chiang Mai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 53 | embedded | numbers | Phayao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 54 | embedded | numbers | Nan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 55 | embedded | numbers | Lamphun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 56 | embedded | numbers | Lampang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 57 | embedded | numbers | Phrae | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 60 | embedded | numbers | Uttaradit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 61 | embedded | numbers | Sukhothai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 62 | embedded | numbers | Tak | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 63 | embedded | numbers | Phitsanulok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 64 | embedded | numbers | Kamphaeng Phet | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 65 | embedded | numbers | Phichit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 66 | embedded | numbers | Phetchabun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 67 | embedded | numbers | Nakhon Sawan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 68 | embedded | numbers | Uthai Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 70 | embedded | numbers | Suphan Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 71 | embedded | numbers | Kanchanaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 72 | embedded | numbers | Nakhon Pathom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 73 | embedded | numbers | Ratchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 74 | embedded | numbers | Samut Sakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 75 | embedded | numbers | Samut Songkhram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 76 | embedded | numbers | Phetchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 77 | embedded | numbers | Prachuap Khiri Khan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 80 | embedded | numbers | Chumphon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 81 | embedded | numbers | Ranong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 82 | embedded | numbers | Surat Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 83 | embedded | numbers | Phangnga | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 84 | embedded | numbers | Nakhon Si Thammarat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 85 | embedded | numbers | Krabi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 86 | embedded | numbers | Phuket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 90 | embedded | numbers | Phatthalung | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 91 | embedded | numbers | Trang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 92 | embedded | numbers | Songkhla | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 93 | embedded | numbers | Satun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 94 | embedded | numbers | Pattani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 95 | embedded | numbers | Yala | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| 96 | embedded | numbers | Narathiwat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, pour les camions privés également en bas à droite). |
-| ก.ท. | prefix | letters | Bangkok | Thailand | non | Historique jusqu'en 1975 : abréviation de la province disposée verticalement à gauche (ก.ท. = Krung Thep). |
-| กทม | suffix | letters | Bangkok | Thailand | non | Historique de 1997 à 1998 : nom abrégé de la province au lieu de กรุงเทพมหานคร. |
-| ชม | suffix | letters | Chiang Mai | Thailand | non | Historique de 1997 à 1998 : nom abrégé de la province au lieu de เชียงใหม่. |
+| เบตง | suffix | letters | Betong | Yala | oui | Seul district doté de son propre bureau d'immatriculation ; translittération « Betong » au lieu du nom de la province. |
+| 01 | embedded | numbers | Bangkok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 10 | embedded | numbers | Chai Nat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 11 | embedded | numbers | Sing Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 12 | embedded | numbers | Lop Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 13 | embedded | numbers | Ang Thong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 14 | embedded | numbers | Saraburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 15 | embedded | numbers | Phra Nakhon Si Ayutthaya | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 16 | embedded | numbers | Pathum Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 17 | embedded | numbers | Nonthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 18 | embedded | numbers | Samut Prakan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 20 | embedded | numbers | Nakhon Nayok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 21 | embedded | numbers | Prachin Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 22 | embedded | numbers | Chachoengsao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 23 | embedded | numbers | Chon Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 24 | embedded | numbers | Rayong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 25 | embedded | numbers | Chanthaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 26 | embedded | numbers | Trat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 27 | embedded | numbers | Sa Kaeo | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 30 | embedded | numbers | Chaiyaphum | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 31 | embedded | numbers | Yasothon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 32 | embedded | numbers | Ubon Ratchathani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 33 | embedded | numbers | Si Sa Ket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 34 | embedded | numbers | Buri Ram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 35 | embedded | numbers | Nakhon Ratchasima | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 36 | embedded | numbers | Surin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 37 | embedded | numbers | Amnat Charoen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 38 | embedded | numbers | Bueng Kan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). Attesté comme code de plaque uniquement par matriculasdelmundo. |
+| 401 | embedded | numbers | Nong Bua Lam Phu | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). À trois chiffres. |
+| 40 | embedded | numbers | Nong Khai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 41 | embedded | numbers | Loei | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 42 | embedded | numbers | Udon Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 43 | embedded | numbers | Nakhon Phanom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 44 | embedded | numbers | Sakon Nakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 45 | embedded | numbers | Khon Kaen | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 46 | embedded | numbers | Kalasin | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 47 | embedded | numbers | Maha Sarakham | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 48 | embedded | numbers | Roi Et | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 49 | embedded | numbers | Mukdahan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 50 | embedded | numbers | Chiang Rai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 51 | embedded | numbers | Mae Hong Son | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 52 | embedded | numbers | Chiang Mai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 53 | embedded | numbers | Phayao | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 54 | embedded | numbers | Nan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 55 | embedded | numbers | Lamphun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 56 | embedded | numbers | Lampang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 57 | embedded | numbers | Phrae | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 60 | embedded | numbers | Uttaradit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 61 | embedded | numbers | Sukhothai | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 62 | embedded | numbers | Tak | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 63 | embedded | numbers | Phitsanulok | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 64 | embedded | numbers | Kamphaeng Phet | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 65 | embedded | numbers | Phichit | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 66 | embedded | numbers | Phetchabun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 67 | embedded | numbers | Nakhon Sawan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 68 | embedded | numbers | Uthai Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 70 | embedded | numbers | Suphan Buri | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 71 | embedded | numbers | Kanchanaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 72 | embedded | numbers | Nakhon Pathom | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 73 | embedded | numbers | Ratchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 74 | embedded | numbers | Samut Sakhon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 75 | embedded | numbers | Samut Songkhram | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 76 | embedded | numbers | Phetchaburi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 77 | embedded | numbers | Prachuap Khiri Khan | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 80 | embedded | numbers | Chumphon | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 81 | embedded | numbers | Ranong | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 82 | embedded | numbers | Surat Thani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 83 | embedded | numbers | Phangnga | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 84 | embedded | numbers | Nakhon Si Thammarat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 85 | embedded | numbers | Krabi | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 86 | embedded | numbers | Phuket | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 90 | embedded | numbers | Phatthalung | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 91 | embedded | numbers | Trang | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 92 | embedded | numbers | Songkhla | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 93 | embedded | numbers | Satun | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 94 | embedded | numbers | Pattani | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 95 | embedded | numbers | Yala | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| 96 | embedded | numbers | Narathiwat | Thailand | oui | Code numérique de la province sur les plaques des bus et des camions (en haut à droite, également en bas à droite sur les camions privés). |
+| ก.ท. | prefix | letters | Bangkok | Thailand | non | Historique, jusqu'en 1975 : abréviation de la province disposée verticalement à gauche (ก.ท. = Krung Thep). |
+| กทม | suffix | letters | Bangkok | Thailand | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant กรุงเทพมหานคร. |
+| ชม | suffix | letters | Chiang Mai | Thailand | non | Historique, de 1997 à 1998 : nom de province abrégé remplaçant เชียงใหม่. |

@@ -1,20 +1,20 @@
 # Samoa (WS)
 
-- Continent: Océanie
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`WS.json`](../../data/countries/WS.json)
-- Notes: [`WS.md`](../../notes/WS.md)
-- Sources: [`WS.md`](../../sources/WS.md)
+- Continent : Océanie
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`WS.json`](../../data/countries/WS.json)
+- Notes : [`WS.md`](../../notes/WS.md)
+- Sources : [`WS.md`](../../sources/WS.md)
 
 ## Informations complémentaires
 
 # Samoa (WS)
 
-**Actuellement:** Série numérique, format 1234, slogan « Penina ole Pasefika ». Pas de code région.
+**Actuel :** Série numérique, format 1234, slogan « Penina ole Pasefika ». Aucun code régional.
 
-**Historique:** Séries plus anciennes également numériques. « Gouvernement ». indique les véhicules du gouvernement.
+**Historique :** Les séries plus anciennes étaient également numériques. « Govt. » identifie les véhicules gouvernementaux.
 
-**Lacunes:** Aucun code d'île trouvé pour Upolu ou Savaiʻi.
+**Lacunes :** Aucun code d'île trouvé pour Upolu ou Savaiʻi.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Samoa
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

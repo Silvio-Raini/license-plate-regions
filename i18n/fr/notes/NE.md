@@ -8,4 +8,4 @@
 
 **Non enregistré :** Armée, diplomates, `ARN` de l'administration de l'État. Le chiffre régional des plaques administratives est le même que dans le système civil.
 
-**Lacunes :** Il n'est pas établi si la série de chiffres de 2005 fait encore l'objet de nouvelles attributions après 2017. Aucun règlement officiel sur les codes alphabétiques n'a été consulté. Les codes territoriaux de l'AOF pour le Niger ne sont pas attestés sous forme de liste sur les pages consultées.
+**Lacunes :** La question de savoir si la série de chiffres de 2005 fait encore l'objet de nouvelles attributions après 2017 n'est pas tranchée. Aucun règlement officiel sur les codes alphabétiques n'a été consulté. Les codes territoriaux de l'AOF pour le Niger ne sont pas attestés sous forme de liste sur les pages consultées.

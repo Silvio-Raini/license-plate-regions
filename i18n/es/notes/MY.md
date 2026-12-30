@@ -16,4 +16,4 @@ Península: letra del estado + letras de serie + número. Sarawak: `Q` + letra d
 
 ## Lagunas
 - Los códigos históricos de Sabah se basan en fuentes de aficionados (Platehaus, Europlate); los años exactos no están confirmados.
-- No está documentado si todos los prefijos de taxi se siguen asignando junto con las nuevas placas de taxi disponibles desde 2026.
+- No está documentado si todos los prefijos de taxi se siguen asignando en paralelo a las nuevas placas de taxi disponibles desde 2026.

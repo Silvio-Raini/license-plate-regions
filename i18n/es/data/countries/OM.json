@@ -6,5 +6,5 @@
   {"country_code": "OM", "code": "J", "position": "embedded", "code_type": "letters", "region_name": "Dhofar", "parent_region": "Oman", "is_active": false, "notes": "Histórico, hasta 2001: código de distrito en el centro. Junubiyah/Dhofar, capital Salalah."},
   {"country_code": "OM", "code": "M", "position": "embedded", "code_type": "letters", "region_name": "Musandam", "parent_region": "Oman", "is_active": false, "notes": "Histórico, hasta 2001: código de distrito en el centro. Musandam, capital Khasab."},
   {"country_code": "OM", "code": "MCT", "position": "embedded", "code_type": "letters", "region_name": "Muscat Capital Town", "parent_region": "Muscat", "is_active": false, "notes": "Histórico, hasta 2001: código propio para el área de la capital, además de A para Muscat."},
-  {"country_code": "OM", "code": "SH", "position": "embedded", "code_type": "letters", "region_name": "Sharqiya", "parent_region": "Oman", "is_active": false, "notes": "Histórico, hasta 2001: código de distrito en el centro. Ash Sharqiyah, capital Sur."}
+  {"country_code": "OM", "code": "SH", "position": "embedded", "code_type": "letters", "region_name": "Sharqiya", "parent_region": "Oman", "is_active": false, "notes": "Histórico, hasta 2001: código de distrito en el centro. Ash Sharqiyah, cuya capital es Sur."}
 ]

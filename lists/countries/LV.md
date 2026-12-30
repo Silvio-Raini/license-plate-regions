@@ -12,12 +12,12 @@
 
 **Result: `[]`.** No regional letter codes were found.
 
-**Current:** AB-1234 without regional reference. Special series (Taxi TE/TX/TQ, Elektro EX/EY, etc.) are not geographical.
+**Current:** AB-1234 with no regional significance. Special series (taxi TE/TX/TQ, electric EX/EY, etc.) are not geographic.
 
 **Regional features that cannot be represented as a code (1926–1940):**
-The place of registration was determined by the number range; in the 1930s the place name also appeared on the rear plate. The number ranges for cars/trucks according to rendszam.guru:
+The place of registration could be determined from the number range; in the 1930s, the place name also appeared on the rear plate. The number ranges for passenger cars/trucks according to rendszam.guru:
 
-| Place | 1926–1930 | 1931–1936 | 1937–1940 |
+| Ort | 1926–1930 | 1931–1936 | 1937–1940 |
 | --- | --- | --- | --- |
 | Rīga | 1–1500 | 1–5000 | 1–10000 |
 | Liepāja | 1501–1800 | 5001–5300 | 10001–11000 |
@@ -26,7 +26,7 @@ The place of registration was determined by the number range; in the 1930s the p
 | Daugavpils | 2201–2300 | 5601–5800 | 12001–12500 |
 | Jelgava | – | 5801–6000 | 12501–13000 |
 | Kuldīga | – | 6001–6100 | 13001–13500 |
-| Jēkabpils | – | 3101–6150 (as in the source, apparently an error) | 13501–14000 |
+| Jēkabpils | – | 3101–6150 (as given in the source, apparently an error) | 13501–14000 |
 | Tukums | – | 6151–6250 | 14001–14500 |
 | Madona | – | 6251–6400 | 14501–15000 |
 | Valmiera | – | 6401–6500 | 15001–15500 |
@@ -35,9 +35,9 @@ The place of registration was determined by the number range; in the 1930s the p
 | Valka | – | – | 16501–17000 |
 | Abrene | – | – | 17001–17500 |
 
-Other sources (autogallery.org.ru) sometimes call different areas.
+Other sources (autogallery.org.ru) give partly different ranges.
 
-**Gaps:** Full list of place names on plates before 1926 missing. Soviet codes (ЛА, ЛТ, LA) only denoted the Republic.
+**Gaps:** A complete list of the place names on plates before 1926 is missing. Soviet codes (ЛА, ЛТ, LA) denoted only the republic.
 
 ## Sources
 
@@ -53,6 +53,6 @@ Other sources (autogallery.org.ru) sometimes call different areas.
 - https://rus.delfi.lv/life/56196060/auto/43757150/adskiy-bronevik-p-dlya-pyanic-i-20-let-evrostandartam-istoriya-latviyskih-avtomobilnyh-nomerov
 - http://www.autogallery.org.ru/i/ynomlag.htm
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

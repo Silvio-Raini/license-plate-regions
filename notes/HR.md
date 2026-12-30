@@ -4,7 +4,7 @@
 
 **Historical**
 - PS, SP, SI, KN, TK, DJK, ŽP: predecessors from the Yugoslav era or the early 1990s.
-- KNN, GN, KE, OK, VN, MK: Republika Srpska Krajina (1992–1995, not internationally recognized). The RSK codes BM and VU are mentioned only in `notes` of the active records.
+- KNN, GN, KE, OK, VN, MK: Republika Srpska Krajina (1992–1995, not internationally recognized). The RSK codes BM and VU are mentioned only in the `notes` field of the active records.
 
 **Contradictions and gaps**
 - KE: the German and Italian Wikipedias give Korenica, plates.gaja.hu gives Kistanje.

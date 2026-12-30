@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Kongo-Brazzaville (CG)
+# Republik Kongo (CG)
 
 **Aktuell:** Die letzte Zahl oder die letzten zwei Ziffern sind der Gebietscode. Die Zuordnung 1–14 gilt seit 1982 und steht so bei Wikipedia, OpenVan und rendszam.guru. Die Codes mischen Départements und Städte und folgen einer älteren Gliederung.
 

@@ -10,18 +10,18 @@
 
 # Cuba (CU)
 
-**Actual:** Desde mayo de 2013, una letra más seis dígitos. La letra indica el sector (Administración A, Diplomacia C/D/E, Ejército F, Extranjeros K, Ministerio del Interior M, Turismo T). La provincia ya no está en la placa.
+**Actual:** Desde mayo de 2013, una letra más seis dígitos. La letra indica el sector (A administración, C/D/E diplomacia, F ejército, K extranjeros, M Ministerio del Interior, T turismo). La provincia ya no figura en la placa.
 
 **Histórico:**
-- 1978–2013: primera letra = provincia. Formatos AB 1234, de 1989 AB 12345, 2002-2013 ABC 123.
-- 1974-1978: Formato 12 AB 34, primera de las dos letras por provincia y privado/gubernamental. Están documentados BA–BZ y HA–HZ (La Habana), RA–RZ y PA–PZ (Pinar del Río), ZA–ZZ y MA–MZ (Matanzas), VA–VZ y LA–LZ (Las Villas), YA–YZ (privado de Camagüey), TA–TZ (privado de Oriente).
+- 1978–2013: primera letra = provincia. Formatos AB 1234, desde 1989 AB 12345, 2002–2013 ABC 123.
+- 1974–1978: formato 12 AB 34, en el que la primera de las dos letras dependía de la provincia y del carácter particular/estatal. Están documentados los rangos BA–BZ y HA–HZ (La Habana), RA–RZ y PA–PZ (Pinar del Río), ZA–ZZ y MA–MZ (Matanzas), VA–VZ y LA–LZ (Las Villas), YA–YZ (Camagüey, particular), TA–TZ (Oriente, particular).
 
-**Casos especiales:** Las placas temporales llevaban la letra provincial, cuatro dígitos y P. No se registran porque la serie era sólo temporal y utiliza la misma lista provincial.
+**Casos especiales:** Las placas provisionales llevaban la letra de provincia, cuatro dígitos y P. No registradas porque la serie era solo temporal y utiliza la misma lista de provincias.
 
 **Lagunas:**
-- Letra para Artemisa posterior a 2011: pt.wikipedia llama a B, en.wikipedia y de.wikipedia un signo de interrogación.
-- Bloques estatales 1974-1978 para Camagüey y Oriente: la tabla de dna.nl se contradice (el estado de Camagüey una vez YA-YZ, una vez OA-OZ).
-- Antes de 1974, mayoritariamente numéricos; el nombre de la provincia escrito en las primeras placas no está documentado como una lista completa.
+- Letra de Artemisa después de 2011: pt.wikipedia indica B; en.wikipedia y de.wikipedia, un signo de interrogación.
+- Bloques estatales 1974–1978 para Camagüey y Oriente: la tabla de dna.nl se contradice (Camagüey estatal figura una vez como YA–YZ y otra como OA–OZ).
+- Antes de 1974, principalmente numérico; no hay constancia de una lista completa de los nombres de provincia escritos íntegramente en placas antiguas.
 
 ## Fuentes
 
@@ -34,26 +34,26 @@
 - https://matriculasdelmundo.com/cuba.html
 - http://dna.nl/cuba.htm
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ciego de Ávila | Kuba | no | Histórico 1978-2013, primera letra. |
-| B | prefix | letters | La Habana | Kuba | no | Históricamente, hasta 2011, primera letra de la antigua provincia de La Habana; luego Mayabeque. La Wikipedia portuguesa también asigna B a Artemisa; la Wikipedia en inglés y en alemán dejan abierto Artemisa. 1974–1978: vehículos privados BA–BZ, letra en el medio. |
-| C | prefix | letters | Camagüey | Kuba | no | Histórico 1978-2013, primera letra. |
-| F | prefix | letters | Cienfuegos | Kuba | no | Histórico 1978-2013, primera letra. |
-| G | prefix | letters | Granma | Kuba | no | Histórico 1978-2013, primera letra. |
-| H | prefix | letters | Ciudad de La Habana | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos estatales HA – HZ. Desde 1978, H significa Ciudad de La Habana; la antigua provincia de La Habana usaba B. En el formato 1974-1978, la letra provincial estaba en el medio. |
-| I | prefix | letters | Isla de la Juventud | Kuba | no | Histórico 1978-2013, primera letra. Comunidad especial. |
-| M | prefix | letters | Matanzas | Kuba | no | Histórico 1978-2013, primera letra. 1974-1978 M significa Vehículos del Estado de Matanzas (MA-MZ); en formato 12 AB 34 la letra estaba en el medio. |
-| N | prefix | letters | Guantánamo | Kuba | no | Histórico 1978-2013, primera letra. |
-| O | prefix | letters | Holguín | Kuba | no | Histórico 1978-2013, primera letra. |
-| P | prefix | letters | Pinar del Río | Kuba | no | Histórico 1978-2013, primera letra. 1974–1978 P representaba vehículos estatales de Pinar del Río (PA–PZ); en formato 12 AB 34 la letra estaba en el medio. |
-| S | prefix | letters | Sancti Spíritus | Kuba | no | Histórico 1978-2013, primera letra. |
-| T | prefix | letters | Las Tunas | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos privados TA – TZ. Oriente incluía las provincias orientales posteriores. Desde 1978, T significa Las Tunas. En el formato 1974-1978, la letra provincial estaba en el medio. |
-| U | prefix | letters | Santiago de Cuba | Kuba | no | Histórico 1978-2013, primera letra. |
-| V | prefix | letters | Villa Clara | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos privados VA – VZ. Las Villas corresponde a la posterior provincia de Villa Clara y provincias vecinas. A partir de 1978 V significa Villa Clara. En el formato 1974-1978, la letra provincial estaba en el medio. |
-| R | embedded | letters | Pinar del Río | Kuba | no | Histórico 1974-1978: vehículos privados RA – RZ. |
-| Z | embedded | letters | Matanzas | Kuba | no | Histórico 1974-1978: vehículos privados ZA-ZZ. |
-| L | embedded | letters | Las Villas | Kuba | no | Histórico 1974-1978: vehículos estatales LA – LZ. |
-| Y | embedded | letters | Camagüey | Kuba | no | Histórico 1974-1978: vehículos privados YA – YZ. |
+| A | prefix | letters | Ciego de Ávila | Kuba | no | Histórico 1978–2013, primera letra. |
+| B | prefix | letters | La Habana | Kuba | no | Histórico, primera letra de la antigua provincia de La Habana hasta 2011; después, Mayabeque. Wikipedia en portugués también asigna B a Artemisa; Wikipedia en inglés y Wikipedia en alemán dejan abierta la cuestión de Artemisa. 1974–1978: vehículos particulares BA–BZ, letra en el centro. |
+| C | prefix | letters | Camagüey | Kuba | no | Histórico 1978–2013, primera letra. |
+| F | prefix | letters | Cienfuegos | Kuba | no | Histórico 1978–2013, primera letra. |
+| G | prefix | letters | Granma | Kuba | no | Histórico 1978–2013, primera letra. |
+| H | prefix | letters | Ciudad de La Habana | Kuba | no | Histórico 1978–2013, primera letra. Histórico 1974–1978: vehículos estatales HA–HZ. Desde 1978, H designa Ciudad de La Habana; la antigua provincia de La Habana utilizaba B. En el formato 1974–1978, la letra de provincia iba en el centro. |
+| I | prefix | letters | Isla de la Juventud | Kuba | no | Histórico 1978–2013, primera letra. Municipio especial. |
+| M | prefix | letters | Matanzas | Kuba | no | Histórico 1978–2013, primera letra. En 1974–1978, M designaba los vehículos estatales de Matanzas (MA–MZ); en el formato 12 AB 34, la letra iba en el centro. |
+| N | prefix | letters | Guantánamo | Kuba | no | Histórico 1978–2013, primera letra. |
+| O | prefix | letters | Holguín | Kuba | no | Histórico 1978–2013, primera letra. |
+| P | prefix | letters | Pinar del Río | Kuba | no | Histórico 1978–2013, primera letra. En 1974–1978, P designaba los vehículos estatales de Pinar del Río (PA–PZ); en el formato 12 AB 34, la letra iba en el centro. |
+| S | prefix | letters | Sancti Spíritus | Kuba | no | Histórico 1978–2013, primera letra. |
+| T | prefix | letters | Las Tunas | Kuba | no | Histórico 1978–2013, primera letra. Histórico 1974–1978: vehículos particulares TA–TZ. Oriente abarcaba las que después serían las provincias orientales. Desde 1978, T designa Las Tunas. En el formato 1974–1978, la letra de provincia iba en el centro. |
+| U | prefix | letters | Santiago de Cuba | Kuba | no | Histórico 1978–2013, primera letra. |
+| V | prefix | letters | Villa Clara | Kuba | no | Histórico 1978–2013, primera letra. Histórico 1974–1978: vehículos particulares VA–VZ. Las Villas corresponde a lo que luego fue la provincia de Villa Clara y a provincias vecinas. Desde 1978, V designa Villa Clara. En el formato 1974–1978, la letra de provincia iba en el centro. |
+| R | embedded | letters | Pinar del Río | Kuba | no | Histórico 1974–1978: vehículos particulares RA–RZ. |
+| Z | embedded | letters | Matanzas | Kuba | no | Histórico 1974–1978: vehículos particulares ZA–ZZ. |
+| L | embedded | letters | Las Villas | Kuba | no | Histórico 1974–1978: vehículos estatales LA–LZ. |
+| Y | embedded | letters | Camagüey | Kuba | no | Histórico 1974–1978: vehículos particulares YA–YZ. |

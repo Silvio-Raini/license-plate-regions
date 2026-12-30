@@ -17,4 +17,4 @@ La page de Wikipédia consacrée aux territoires des États-Unis affirme que le 
 
 ## Lacunes
 
-- Un codage historique par commune n'est attesté ni par un tableau ni par une liste officielle. L'indication contradictoire de la page sur les territoires reste inexpliquée.
+- Aucun codage historique par commune n'est attesté, ni par un tableau ni par une liste officielle. L'indication contradictoire de la page sur les territoires reste inexpliquée.

@@ -10,13 +10,13 @@
 
 # Eritrea (ER)
 
-**Current:** Since 1993 format `ER` plus category digit plus number, since 2014 additionally a serial letter. `ER` is the country identifier. The digits `1` to `4` and the letters `G`, `P`, `PR` are vehicle or authority categories, not regions. Plate Atlas and rendszam.guru do not describe region codes.
+**Current:** Since 1993, the format `ER` plus category digit plus number, with an additional series letter since 2014. `ER` is the country identifier. The digits `1` to `4` and the letters `G`, `P`, `PR` are vehicle or authority categories, not regions. Plate Atlas and rendszam.guru describe no regional codes.
 
-**Historically recorded:** Italian colony with `ERITREA` and, according to Wikipedia, later `ER`. Italian East Africa `ER` for the governorate. British military administration from 1942 and the Ethiopian period with `አሥ·`, from 1983 `አሥ`. Assab `ዓሰ` was created in 1981 as a separate Ethiopian region and is listed under ET.
+**Historical codes recorded:** Italian colony with `ERITREA` and, according to Wikipedia, later `ER`. Italian East Africa: `ER` for the governorate. British military administration from 1942 and the Ethiopian period with `አሥ·`, and `አሥ` from 1983. Assab `ዓሰ` was established in 1981 as a separate Ethiopian region and is listed under ET.
 
-**Not recorded:** Category numbers, Government, Police, Military, Diplomats, `B.A.E`.
+**Not recorded:** Category digits, government, police, military, diplomats, `B.A.E`.
 
-**Gaps:** rendszam.guru calls for Massaua the AOI code `MA`, but says that some sources thought the issuance had never been done. Therefore, not included. Whether the short form `ER` was on civilian plates before 1936, says only Wikipedia, not the colonial site of rendszam.guru. A region code within Eritrea is not documented in any retrieved source.
+**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says whether the short form `ER` already appeared on civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
 
 ## Sources
 
@@ -33,11 +33,11 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ethiopia
 - https://plateatlas.org/countries/er/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ERITREA | prefix | letters | Eritrea | Eritrea | no | Historical. Italian colony, spelled-out name at the top of the plate. The English Wikipedia name is ERITREA, later ER. rendszam.guru describes the spelling of Eritrea for the colony until 1936. Source: Wikipedia Eritrea and Ethiopia; rendszam.guru, Colonia Eritrea. |
-| ER | prefix | letters | Eritrea | Eritrea | no | Historical. Italian East Africa 1936-1941, Eritrea Governorate, format with AOI field. The same abbreviation ER is now on the mark as a country identifier and is not a region code. Source: rendszam.guru, AOI code table; Wikipedia. |
-| አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with final point. Introduced in 1942 under British military administration and in use according to rendszam.guru until the 1980s. From 1952 Eritrea was Ethiopian region; the code is therefore under ER, not ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
-| አሥ | prefix | letters | Eritrea | Äthiopien | no | Historical. The same Eritrea marking without the final dot. The Derg table says the dot is missing on the 1983 series. Not the same code as አሥ·. Source: rendszam.guru, Derg code table. |
+| ERITREA | prefix | letters | Eritrea | Eritrea | no | Historical. Italian colony, name written in full at the start of the plate. The English Wikipedia gives ERITREA, later ER. rendszam.guru describes the spelling Eritrea for the colony up to 1936. Source: Wikipedia Eritrea and Ethiopia; rendszam.guru, Colonia Eritrea. |
+| ER | prefix | letters | Eritrea | Eritrea | no | Historical. Italian East Africa 1936–1941, Eritrea Governorate, format with an AOI field. The same abbreviation ER appears today on plates as the country identifier and is not a regional code. Source: rendszam.guru, AOI code table; Wikipedia. |
+| አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with a trailing dot. Introduced in 1942 under British military administration and, according to rendszam.guru, in use into the 1980s. From 1952 Eritrea was an Ethiopian region; the code is therefore listed under ER, not under ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
+| አሥ | prefix | letters | Eritrea | Äthiopien | no | Historical. The same marking for Eritrea without the final dot. The Derg table states that the dot is missing from the 1983 series. Not the same code as አሥ·. Source: rendszam.guru, Derg code table. |

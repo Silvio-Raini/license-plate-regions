@@ -4,7 +4,7 @@
 
 La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de ley «Una placa, un país» (137/2022C) para suprimir el nombre del municipio fue archivado. En octubre de 2026, el Ministerio de Transporte remite a la Ficha técnica MT-001.
 
-**Conjunto de datos:** 230 registros para 217 municipios (incluidos Bogotá y San Andrés), de los cuales 213 están activos y 17 inactivos. 229 registros proceden del catálogo de coleccionistas y uno de Global License Plates.
+**Conjunto de datos:** 230 registros para 217 municipios (incluidos Bogotá y San Andrés); de esos registros, 213 están activos y 17 inactivos. 229 registros proceden del catálogo de coleccionistas y uno de Global License Plates.
 
 - **Origen:** Salvo en el caso de B/BMEJA, el texto de la placa (`code`) procede de la columna PLACA del catálogo público de coleccionistas del grupo de Flickr «placas». Se incluyen las filas con texto de placa y al menos una URL de foto. El texto se ha tomado sin modificaciones; solo se eliminaron los espacios iniciales y finales. Los registros del catálogo están fechados en su mayoría en 2008–2009; el más reciente, en 2014.
 - **Verificación:** No se examinaron las fotos. Las abreviaturas que difieren del nombre del lugar (por ejemplo, C. BOLIVAR, LA UNION V.) y las filas separadas para varias grafías de un mismo lugar demuestran que la columna reproduce el texto impreso en la placa. 42 de las 43 inscripciones de Global License Plates coinciden exactamente. La forma divergente B/BMEJA (catálogo: B/BERMEJA) se incluye como variante adicional para Barrancabermeja.
@@ -42,14 +42,14 @@ La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de l
 - No se omitió ninguna fila a causa de un texto de placa poco claro o ambiguo.
 
 **Histórico, imposible de registrar como lista completa:**
-- Antes de 1972, los departamentos y municipios expedían sus propias placas. 1967–1972: una letra en las capitales de departamento y dos en los organismos de tránsito municipales. No existe una lista completa de letras.
+- Antes de 1972, los departamentos y municipios expedían sus propias placas. 1967–1972: una letra en las capitales de departamento y dos en los organismos de tránsito municipales. Sin lista completa de letras.
 - 1972–1988, placas negras: dos letras colocadas una encima de la otra designaban la ciudad. Solo están documentados en más de una ocasión AA Bogotá, KA Medellín y H para el Eje Cafetero o antiguo Caldas. Para el servicio público, Carros y Clásicos menciona S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. No se trata de una tabla de correspondencias completa.
 - A partir de 1988, en un principio series iniciales que evocaban la ciudad (entre otras, BAA Bogotá, MLA Medellín, CAA Cali). Abandonadas posteriormente.
 - Leyendas de Bogotá: BOGOTA D.E. hasta 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. desde 2000.
 
 **Lagunas:**
 - Falta una leyenda para 79 de los 292 municipios activos según el RUNT (organismo de tránsito que certifica o nuevas matriculaciones en 2026). Las grafías más recientes, desde aproximadamente 2010, apenas están registradas.
-- No hay confirmación oficial de si una grafía marcada como activa se sigue expidiendo hoy exactamente de esa forma.
+- No está confirmado oficialmente si una grafía marcada como activa se sigue expidiendo hoy exactamente de esa forma.
 - La lista de coleccionista de authorandbookinfo.com está incompleta, contiene espacios en blanco y correspondencias con «o», y no se ha incorporado.
 - Un artículo de El Tiempo (2025) menciona otras letras sueltas, pero las describe como letras que nunca fueron uniformes ni plenamente oficiales, y fue elaborado con ayuda de IA. No incorporado.
 - Las placas de Cartagena pueden llevar CARTAGENA encima de la serie y COLOMBIA en la parte inferior; se trata de una variante de diseño, no de una segunda lista de códigos.

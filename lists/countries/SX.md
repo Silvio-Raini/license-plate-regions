@@ -10,11 +10,11 @@
 
 # Sint Maarten (SX)
 
-**Current:** Letters indicate the type of vehicle (V commercial, TX taxi, D state, AB bus). No island code compared to Saint-Martin.
+**Current:** Letters identify the vehicle type (V commercial, TX taxi, D government, AB bus). No island code to distinguish it from Saint-Martin.
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** The meaning of other letters such as P and M is unclear on Wikipedia; They are not geographically proven. Therefore `[]`.
+**Gaps:** The meaning of other letters such as P and M is unresolved on Wikipedia; no geographical meaning is documented for them. Hence `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Sint_Maarten
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

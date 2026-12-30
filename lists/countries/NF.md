@@ -10,24 +10,24 @@
 
 # Norfolk Island (NF)
 
-**Current:** Serial number purely numerical, black on yellow. At the top it says `N·I` or `N.I`. Photos `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (12/23/2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series since 1960.
+**Current:** Purely numeric serial number, black on yellow. `N·I` or `N.I` appears at the top. Photos of `2·661`, `3•203` and `1•935` show the inscription. matriculasdelmundo (23.12.2026) and plates.gaja.hu confirm `N.I` / `N·I` on the series in use since 1960.
 
-**Dataset:** 2 entries. `NI` is active, `N/I` is historical.
+**Dataset:** 2 records. `NI` is active, `N/I` historical.
 
 ## Historical
 
-- From 1929 initially hand-painted number plates.
-- `NI` before the number from World War II, also stacked (plates.gaja.hu).
+- From 1929, initially hand-painted plates with digits.
+- `NI` before the number from the Second World War onward, also stacked (plates.gaja.hu).
 - dna.nl: `NI` and `N/I` until March 1960.
 
 ## Not recorded
 
-- Motorcycle and trailer signs with a leading `C`: the `C` is a separator or type symbol, the area inscription remains `N·I`.
-- Administration `A` and `ADMR`, dealer `D`.
+- Motorcycle and trailer plates with a leading `C`: the `C` is a separator or vehicle type character; the territory inscription remains `N·I`.
+- Administration `A` and `ADMR`, dealers `D`.
 
 ## Gaps
 
-- The English Wikipedia describes the current series as purely numerical and does not mention `N·I` in the running text. The inscription is proven by photos and the other sources mentioned.
+- English Wikipedia describes the current series as purely numeric and does not mention `N·I` in the body text. The inscription is documented by photos and the other sources cited.
 
 ## Sources
 
@@ -41,9 +41,9 @@
 - https://matriculasdelmundo.com/matriculatop/paises/norfolk.jpg
 - http://plates.lachs.net/col/nf/nf_1-935.jpg
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | yes | Currently marked N·I or N.I at the top of the yellow plates; the sequence number itself is purely numerical. Historically from the Second World War to March 1960 also as a prefix before the number, spellings NI and stacked. position prefix because the scheme does not recognize an upper band. |
-| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Historically until March 1960, format N/I before the number. Only documented at dna.nl. |
+| NI | prefix | letters | Norfolk Island | Norfolkinsel | yes | Currently appears as the inscription N·I or N.I at the top of the yellow plates; the serial number itself is purely numeric. Historically, from the Second World War until March 1960, also used as a prefix before the number, written NI or stacked. position prefix, because the schema has no top band. |
+| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Historical, until March 1960, format N/I before the number. Documented only on dna.nl. |

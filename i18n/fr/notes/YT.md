@@ -8,4 +8,4 @@
 
 **Non enregistré :** `W`, `WW`, `WAE`, `WAL`, `976D`. Le `D` de `1 D MTE` désigne l'administration et Francoplaque l'indique comme étant à confirmer.
 
-**Lacunes :** La suite allant de `1 MTE` à `99 MTE` n'est mentionnée que comme étant à confirmer. Aucune série de plaques attestée avant 1976. Le logo qui figure aujourd'hui au-dessus de `976` n'a pas été vérifié ici à l'aide d'une liste officielle. Aucun identifiant communal.
+**Lacunes :** La suite allant de `1 MTE` à `99 MTE` n'est mentionnée que comme étant à confirmer. Aucune série de plaques attestée avant 1976. Il n'a pas été vérifié ici, à l'aide d'une liste officielle, quel logo figure aujourd'hui au-dessus de `976`. Aucun identifiant communal.

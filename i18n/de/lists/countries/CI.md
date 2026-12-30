@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Côte d’Ivoire (CI)
+# Côte d'Ivoire (CI)
 
 **Aktuell:** Seit 1. Juni 2023 Format `AA-123-AA`. Rechts steht `CI`, darunter der zweistellige Zonencode. Die amtliche Tabelle von Service Public nennt zehn Zonen, benannt nach der Hauptstadt der Zone: 01 Abidjan bis 10 Odienné. Dieselben Codes standen seit 1992 am Ende der blauen Schilder.
 

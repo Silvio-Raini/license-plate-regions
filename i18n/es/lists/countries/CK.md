@@ -10,9 +10,9 @@
 
 # Islas Cook (CK)
 
-**Actual:** Serie numérica 1234, eslogan Kia Orana. Sin código de isla.
+**Actual:** Serie numérica 1234, eslogan Kia Orana. Ningún código de isla.
 
-**Lagunas:** No se encontraron códigos para Rarotonga o las islas exteriores. Nueva Zelanda reservó la serie MN para las Islas Cook en 1985; Este es un candado de serie de Nueva Zelanda, no un código de región de las Islas Cook.
+**Lagunas:** No se han encontrado códigos para Rarotonga ni para las islas exteriores. En 1985, Nueva Zelanda reservó la serie MN para las Islas Cook; se trata de una serie bloqueada en el sistema neozelandés, no de un código regional de las Islas Cook.
 
 ## Fuentes
 
@@ -21,6 +21,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cook_Islands
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_Zealand
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

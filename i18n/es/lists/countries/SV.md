@@ -10,22 +10,22 @@
 
 # El Salvador (SV)
 
-**Sistema:** Desde el diseño de 2011, un prefijo de clase precede a seis dígitos (P privado, C comercial, A taxi, AB autobús, MB minibús, M motocicleta). No existe código departamental. Los registros de 1976, 1994 y 2000 siguen el mismo principio de clase.
+**Sistema:** Desde el diseño de 2011, un prefijo de clase precede a seis dígitos (P particular, C comercial, A taxi, AB autobús, MB microbús, M motocicleta). No hay código departamental. Las placas de 1976, 1994 y 2000 siguen el mismo principio de clases.
 
-**Conjunto de datos:** `[]`. Ni la serie actual ni la historia documentada de 1976 contienen códigos regionales. Las abreviaturas ISO de los departamentos no son símbolos de placa.
+**Conjunto de datos:** `[]`. Ni la serie actual ni la historia documentada a partir de 1976 contienen códigos regionales. Los códigos ISO de los departamentos no son códigos de placa.
 
 ## Lagunas
 
-- No se encontraron fuentes anteriores a 1976. Para el período documentado desde 1976 en adelante, Wikipedia, Global License Plates y LPGA 2023 solo mencionan letras de clase.
+- No se encontraron fuentes anteriores a 1976. Para el período documentado a partir de 1976, Wikipedia, Global License Plates y la LPGA 2023 solo mencionan letras de clase.
 
 ## Fuentes
 
-# Fuentes SV (consultado el 30.12.2026)
+# Fuentes SV (consultadas el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_El_Salvador
 - https://globallicenseplates.com/en/countries/el-salvador/
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

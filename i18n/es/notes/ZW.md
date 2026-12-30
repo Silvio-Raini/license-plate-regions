@@ -2,7 +2,7 @@
 
 **Actual:** Desde 2006, formato de tres letras más cuatro dígitos, centralizado y sin código local. De 1971 a 2006, una serie de números con letra de control; la última letra era un dígito de control, no una región.
 
-**Histórico:** Las oficinas de matriculación de Rodesia del Sur y de Rodesia utilizaron una letra hasta la serie de 1971. Antes de 1959 iba al principio y, desde 1959, después de la `R` nacional. Las oficinas eran más grandes que los distritos y más pequeñas que las divisiones; su extensión exacta es desconocida en rendszam.guru.
+**Histórico:** Las oficinas de matriculación de Rodesia del Sur y de Rodesia utilizaron una letra hasta la serie de 1971. Antes de 1959 iba al principio y, desde 1959, después de la `R` nacional. Las oficinas eran más grandes que los distritos y más pequeñas que las divisiones; rendszam.guru desconoce su extensión exacta.
 
 **No registrado:** Gobierno, `DC`, `ZRP`, `HM` de la administración municipal de Harare, diplomáticos, fuerzas armadas, `G` de concesionario.
 

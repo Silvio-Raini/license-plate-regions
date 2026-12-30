@@ -8,30 +8,30 @@
 
 ## Información adicional
 
-# Reino Unido (GB)
+# GB (Gran Bretaña e Irlanda del Norte)
 
-471 entradas: 441 activas, 30 históricas.
+471 registros: 441 activos, 30 históricos.
 
-## Gran Bretaña (433 abreviaturas actuales + 4 históricas)
-- Formato desde 09/2001: `AB12 CDE`. Las dos primeras letras son región y distrito de registro (`prefix`), el número es el período de tiempo, el resto son aleatorios.
-- La asignación sigue el folleto INF104 de la DVLA (Sección 05). `region_name` = Ubicación según DVLA, `parent_region` = Región de la primera letra (K no tiene nombre).
-- Las oficinas de la DVLA cerraron en 2013; las abreviaturas siguen aplicándose como información de región.
-- No asignados y por tanto no incluidos: FO, FU, NF, MN (reservados para la Isla de Man). I, Q, Z nunca aparecen en abreviaturas.
-- 21 abreviaturas están reservadas únicamente para la venta especial de DVLA (marcadas en `notes`; fuente no oficial).
-- TF, TJ, TK, TN: sólo período 07 (2007), `is_active: false`. TN está cubierto por la BBC, TF/TJ/TK sólo por Wikipedia.
-- SU: INF104 lo asigna a Aberdeen, Wikipedia lo enumera como una abreviatura de ventas especial.
-- YU: INF104 lo asigna a Beverly, la tabla de Wikipedia a Sheffield. Se ha adoptado INF104.
+## Gran Bretaña (433 códigos actuales + 4 históricos)
+- Formato desde 09/2001: `AB12 CDE`. Las dos primeras letras indican la región y el distrito de matriculación (`prefix`), el número indica el periodo y el resto es aleatorio.
+- La asignación sigue el folleto INF104 de la DVLA (apartado 05). `region_name` = ubicación según la DVLA, `parent_region` = región de la letra inicial (K no tiene nombre).
+- Las oficinas de la DVLA cerraron en 2013; los códigos siguen vigentes como indicación de la región.
+- No asignados y, por tanto, no incluidos: FO, FU, NF, MN (reservado para Isle of Man). I, Q y Z nunca aparecen en los códigos.
+- 21 códigos están reservados exclusivamente para las ventas especiales de la DVLA (marcados en `notes`; fuente no oficial).
+- TF, TJ, TK, TN: solo el periodo 07 (2007), `is_active: false`. TN está documentado por la BBC; TF/TJ/TK, solo por Wikipedia.
+- SU: INF104 lo asigna a Aberdeen y Wikipedia lo recoge como código de venta especial.
+- YU: INF104 lo asigna a Beverley y la tabla de Wikipedia a Sheffield. Se ha seguido INF104.
 
-## Irlanda del Norte (34 abreviaturas)
-- Formato `ABZ 1234`: las letras 2 y 3 nombran el condado o ciudad (`embedded`), la primera es una letra serial. Formas más antiguas: `XZ 1234` y `1234 XZ`.
-- Activo = series emitidas actualmente: IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (a partir de Wikipedia 11/2026). Todos los demás están completos. Las matrículas aún se pueden transferir.
-- TZ, UZ, WZ: catalogados como Belfast. La reasignación según Wikipedia en 2025 (Downpatrick, Ballymena, Armagh) no está documentada oficialmente.
-- No se encontró una lista oficial de abreviaturas de NI. Documentado por Wikipedia y oldclassiccar.co.uk (IG y VI: Wikipedia y otros sitios especializados).
+## Irlanda del Norte (34 códigos)
+- Formato `ABZ 1234`: las letras 2 y 3 indican el condado o la ciudad (`embedded`); la primera es una letra de serie. Formas más antiguas: `XZ 1234` y `1234 XZ`.
+- Activo = serie que se asigna actualmente: IG, MZ, RZ, SZ, VI, VZ, XZ, YZ (datos de Wikipedia de 11/2026). Todas las demás están cerradas. Las placas se pueden seguir transfiriendo.
+- TZ, UZ, WZ: figuran como Belfast. La reasignación que, según Wikipedia, se produjo en 2025 (Downpatrick, Ballymena, Armagh) no está documentada oficialmente.
+- No se ha encontrado ninguna lista oficial de los códigos NI. Documentados por Wikipedia y oldclassiccar.co.uk (IG y VI: Wikipedia y otros sitios web especializados).
 
-## No incluido / huecos
-- Abreviaturas británicas de sistemas anteriores a 2001 (sin fecha, sufijo, prefijo), que siguen apareciendo en vehículos antiguos. La orden establecía el sistema actual; se puede entregar más tarde.
-- Abreviaturas especiales sin referencia de ubicación: XA–XF (exportación), Q, LTZ como serie separada, QNI.
-- TP07 fue reportado, pero está desocupado y desaparecido.
+## No incluido / lagunas
+- Códigos británicos de los sistemas anteriores a 2001 (sin fecha, sufijo, prefijo) que siguen apareciendo en vehículos antiguos. El encargo indicaba el sistema actual; pueden entregarse más adelante.
+- Códigos especiales sin vinculación geográfica: XA–XF (exportación), Q, LTZ como serie propia, QNI.
+- Se ha informado de la existencia de TP07, pero no está documentado y falta.
 
 ## Fuentes
 
@@ -81,7 +81,7 @@
 - https://www.oldclassiccar.co.uk/registrations/xz.htm
 - https://www.oldclassiccar.co.uk/registrations/yz.htm
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -92,10 +92,10 @@
 | AE | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AE26 ABC). |
 | AF | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AF26 ABC). |
 | AG | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AG26 ABC). |
-| AH | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AH26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| AH | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AH26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | AJ | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AJ26 ABC). |
 | AK | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AK26 ABC). |
-| AL | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AL26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| AL | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AL26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | AM | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AM26 ABC). |
 | AN | prefix | letters | Peterborough | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AN26 ABC). |
 | AO | prefix | letters | Norwich | Anglia | sí | Sistema actual desde 09/2001 (p. ej. AO26 ABC). |
@@ -130,7 +130,7 @@
 | BV | prefix | letters | Birmingham | Birmingham | sí | Sistema actual desde 09/2001 (p. ej. BV26 ABC). |
 | BW | prefix | letters | Birmingham | Birmingham | sí | Sistema actual desde 09/2001 (p. ej. BW26 ABC). |
 | BX | prefix | letters | Birmingham | Birmingham | sí | Sistema actual desde 09/2001 (p. ej. BX26 ABC). |
-| BY | prefix | letters | Birmingham | Birmingham | sí | Sistema actual desde 09/2001 (p. ej. BY26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| BY | prefix | letters | Birmingham | Birmingham | sí | Sistema actual desde 09/2001 (p. ej. BY26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | CA | prefix | letters | Cardiff | Cymru | sí | Sistema actual desde 09/2001 (p. ej. CA26 ABC). |
 | CB | prefix | letters | Cardiff | Cymru | sí | Sistema actual desde 09/2001 (p. ej. CB26 ABC). |
 | CC | prefix | letters | Cardiff | Cymru | sí | Sistema actual desde 09/2001 (p. ej. CC26 ABC). |
@@ -169,7 +169,7 @@
 | DN | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DN26 ABC). |
 | DO | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DO26 ABC). |
 | DP | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DP26 ABC). |
-| DR | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DR26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| DR | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | DS | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DS26 ABC). |
 | DT | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DT26 ABC). |
 | DU | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde 09/2001 (p. ej. DU26 ABC). |
@@ -180,11 +180,11 @@
 | EA | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EA26 ABC). |
 | EB | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EB26 ABC). |
 | EC | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EC26 ABC). |
-| ED | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. ED26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| ED | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. ED26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | EE | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EE26 ABC). |
 | EF | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EF26 ABC). |
 | EG | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EG26 ABC). |
-| EH | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EH26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| EH | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EH26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | EJ | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EJ26 ABC). |
 | EK | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EK26 ABC). |
 | EL | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde 09/2001 (p. ej. EL26 ABC). |
@@ -234,7 +234,7 @@
 | GL | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GL26 ABC). |
 | GM | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GM26 ABC). |
 | GN | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GN26 ABC). |
-| GO | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GO26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| GO | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | GP | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GP26 ABC). |
 | GR | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GR26 ABC). |
 | GS | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde 09/2001 (p. ej. GS26 ABC). |
@@ -257,7 +257,7 @@
 | HL | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HL26 ABC). |
 | HM | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HM26 ABC). |
 | HN | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HN26 ABC). |
-| HO | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HO26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| HO | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | HP | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HP26 ABC). |
 | HR | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HR26 ABC). |
 | HS | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HS26 ABC). |
@@ -266,30 +266,30 @@
 | HV | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HV26 ABC). |
 | HX | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HX26 ABC). |
 | HY | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HY26 ABC). |
-| HW | prefix | letters | Isle of Wight | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HW26 ABC). Solo para residentes de la Isla de Wight (emitido a través de Portsmouth). |
-| KA | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KA26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KB | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KB26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KC | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KC26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KD | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KD26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KE | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KE26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KF | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KF26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KG | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KG26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KH | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KH26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KJ | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KJ26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KK | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KK26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KL | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KL26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KM | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KM26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KN | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KN26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KO | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KO26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KP | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KP26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KR | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KR26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KS | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KS26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KT | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KT26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KU | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KU26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KV | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KV26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KW | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KW26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KX | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KX26 ABC). No hay nombre oficial de región para la letra inicial K. |
-| KY | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KY26 ABC). No hay nombre oficial de región para la letra inicial K. |
+| HW | prefix | letters | Isle of Wight | Hampshire & Dorset | sí | Sistema actual desde 09/2001 (p. ej. HW26 ABC). Exclusivamente para residentes de Isle of Wight (expedido a través de Portsmouth). |
+| KA | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KA26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KB | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KB26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KC | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KC26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KD | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KD26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KE | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KE26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KF | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KF26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KG | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KG26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KH | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KH26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KJ | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KJ26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KK | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KK26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KL | prefix | letters | Borehamwood | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KL26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KM | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KM26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KN | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KN26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KO | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KO26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KP | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KP26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KR | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KR26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KS | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KS26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KT | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KT26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KU | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KU26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KV | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KV26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KW | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KW26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KX | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KX26 ABC). No existe un nombre de región oficial para la letra inicial K. |
+| KY | prefix | letters | Northampton | Vereinigtes Königreich | sí | Sistema actual desde 09/2001 (p. ej. KY26 ABC). No existe un nombre de región oficial para la letra inicial K. |
 | LA | prefix | letters | Wimbledon | London | sí | Sistema actual desde 09/2001 (p. ej. LA26 ABC). |
 | LB | prefix | letters | Wimbledon | London | sí | Sistema actual desde 09/2001 (p. ej. LB26 ABC). |
 | LC | prefix | letters | Wimbledon | London | sí | Sistema actual desde 09/2001 (p. ej. LC26 ABC). |
@@ -325,16 +325,16 @@
 | MK | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MK26 ABC). |
 | ML | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. ML26 ABC). |
 | MM | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MM26 ABC). |
-| MO | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MO26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| MO | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | MP | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MP26 ABC). |
-| MR | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MR26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
-| MS | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MS26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| MR | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| MS | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MS26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | MT | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MT26 ABC). |
 | MU | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MU26 ABC). |
 | MV | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MV26 ABC). |
 | MW | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MW26 ABC). |
 | MX | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MX26 ABC). |
-| MY | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MY26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| MY | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde 09/2001 (p. ej. MY26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | NA | prefix | letters | Newcastle | North | sí | Sistema actual desde 09/2001 (p. ej. NA26 ABC). |
 | NB | prefix | letters | Newcastle | North | sí | Sistema actual desde 09/2001 (p. ej. NB26 ABC). |
 | NC | prefix | letters | Newcastle | North | sí | Sistema actual desde 09/2001 (p. ej. NC26 ABC). |
@@ -366,14 +366,14 @@
 | OG | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OG26 ABC). |
 | OH | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OH26 ABC). |
 | OJ | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OJ26 ABC). |
-| OK | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OK26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| OK | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OK26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | OL | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OL26 ABC). |
 | OM | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OM26 ABC). |
-| ON | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. ON26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| ON | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. ON26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | OO | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OO26 ABC). |
 | OP | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OP26 ABC). |
-| OR | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OR26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
-| OS | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OS26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| OR | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| OS | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OS26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | OT | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OT26 ABC). |
 | OU | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OU26 ABC). |
 | OV | prefix | letters | Oxford | Oxford | sí | Sistema actual desde 09/2001 (p. ej. OV26 ABC). |
@@ -421,7 +421,7 @@
 | RR | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RR26 ABC). |
 | RS | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RS26 ABC). |
 | RT | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RT26 ABC). |
-| RU | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RU26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| RU | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RU26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | RV | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RV26 ABC). |
 | RW | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RW26 ABC). |
 | RX | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde 09/2001 (p. ej. RX26 ABC). |
@@ -444,7 +444,7 @@
 | SR | prefix | letters | Dundee | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SR26 ABC). |
 | SS | prefix | letters | Dundee | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SS26 ABC). |
 | ST | prefix | letters | Dundee | Scotland | sí | Sistema actual desde 09/2001 (p. ej. ST26 ABC). |
-| SU | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SU26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| SU | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SU26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | SV | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SV26 ABC). |
 | SW | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SW26 ABC). |
 | SX | prefix | letters | Inverness | Scotland | sí | Sistema actual desde 09/2001 (p. ej. SX26 ABC). |
@@ -452,7 +452,7 @@
 | VA | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VA26 ABC). |
 | VB | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VB26 ABC). |
 | VC | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VC26 ABC). |
-| VD | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VD26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| VD | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VD26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | VE | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VE26 ABC). |
 | VF | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VF26 ABC). |
 | VG | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VG26 ABC). |
@@ -469,12 +469,12 @@
 | VT | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VT26 ABC). |
 | VU | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VU26 ABC). |
 | VV | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VV26 ABC). |
-| VW | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VW26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| VW | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VW26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | VX | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VX26 ABC). |
 | VY | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde 09/2001 (p. ej. VY26 ABC). |
 | WA | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WA26 ABC). |
 | WB | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WB26 ABC). |
-| WC | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WC26 ABC). No asignado regularmente a concesionarios, sino reservado para ventas especiales de DVLA (matrículas personalizadas). |
+| WC | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WC26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
 | WD | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WD26 ABC). |
 | WE | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WE26 ABC). |
 | WF | prefix | letters | Exeter | West of England | sí | Sistema actual desde 09/2001 (p. ej. WF26 ABC). |
@@ -505,7 +505,7 @@
 | YH | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YH26 ABC). |
 | YJ | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YJ26 ABC). |
 | YK | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YK26 ABC). |
-| YL | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde 09/2001 (por ejemplo, YL26 ABC). Según INF104 hoy Leeds; 2001/02 o en ediciones anteriores asignadas a Sheffield. |
+| YL | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YL26 ABC). Hoy Leeds según INF104; asignado a Sheffield en 2001/02 y en ediciones anteriores. |
 | YM | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YM26 ABC). |
 | YN | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YN26 ABC). |
 | YO | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YO26 ABC). |
@@ -513,46 +513,46 @@
 | YR | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YR26 ABC). |
 | YS | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YS26 ABC). |
 | YT | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YT26 ABC). |
-| YV | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (por ejemplo, YV26 ABC). Según INF104 hoy Sheffield; 2001/02 o en ediciones anteriores asignadas a Beverly. |
-| YU | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde 09/2001 (por ejemplo, YU26 ABC). Según INF104 hoy Beverly; asignado a Sheffield en ediciones anteriores. |
+| YV | prefix | letters | Sheffield | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YV26 ABC). Hoy Sheffield según INF104; asignado a Beverley en 2001/02 y en ediciones anteriores. |
+| YU | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YU26 ABC). Hoy Beverley según INF104; asignado a Sheffield en ediciones anteriores. |
 | YW | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YW26 ABC). |
 | YX | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YX26 ABC). |
 | YY | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde 09/2001 (p. ej. YY26 ABC). |
-| TF | prefix | letters | Glasgow | Scotland | no | Históricamente: sólo el período de emisión 07 (marzo a agosto de 2007) como complemento a las abreviaturas S. |
-| TJ | prefix | letters | Glasgow | Scotland | no | Históricamente: sólo el período de emisión 07 (marzo a agosto de 2007) como complemento a las abreviaturas S. |
-| TK | prefix | letters | Edinburgh | Scotland | no | Históricamente: sólo el período de emisión 07 (marzo a agosto de 2007) como complemento a las abreviaturas S. |
-| TN | prefix | letters | Edinburgh | Scotland | no | Históricamente: sólo el período de emisión 07 (marzo a agosto de 2007) como complemento a las abreviaturas S. Reemplazó a SN07, que se consideró ofensivo. |
-| AZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AAZ 1234. En extinción: serie agotada (emisión 1928–1999), solo placas existentes y transferencias. |
-| BZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. ABZ 1234. En extinción: serie agotada (emisión 1930–2000), solo placas existentes y transferencias. |
-| CZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. ACZ 1234. En extinción: serie agotada (emisión 1932–2004), solo placas existentes y transferencias. |
-| DZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. ADZ 1234. En extinción: serie agotada (emisión 1932–1998), solo placas existentes y transferencias. |
-| EZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AEZ 1234. En extinción: serie agotada (emisión 1935–2009), solo placas existentes y transferencias. |
-| FZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AFZ 1234. En extinción: serie agotada (emisión 1938–2015), solo placas existentes y transferencias. |
-| GZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AGZ 1234. En extinción: serie agotada (emisión 1942–2023), solo placas existentes y transferencias. |
-| HZ | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AHZ 1234. En extinción: serie agotada (emisión 1944–2021), solo placas existentes y transferencias. |
-| IA | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIA 1234. En extinción: serie agotada (emisión 1903–1985), solo placas existentes y transferencias. |
-| IB | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIB 1234. En extinción: serie agotada (emisión 1903–1996), solo placas existentes y transferencias. |
-| IG | embedded | letters | County Fermanagh | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AIG 1234. Serie en proceso de emisión. Desde 12/2004 como sucesor de IL. |
-| IJ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIJ 1234. En extinción: serie agotada (emisión 1903–1987), solo placas existentes y transferencias. |
-| IL | embedded | letters | County Fermanagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIL 1234. En extinción: serie agotada (emisión 1904–2004), solo placas existentes y transferencias. |
-| IW | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIW 1234. En extinción: serie agotada (emisión 1903–2000), solo placas existentes y transferencias. |
-| JI | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJI 1234. En extinción: serie agotada (emisión 1903–1999), solo placas existentes y transferencias. |
-| JZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJZ 1234. En extinción: serie agotada (emisión 1946–2016), solo placas existentes y transferencias. |
-| KZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AKZ 1234. En extinción: serie agotada (emisión 1947–2010), solo placas existentes y transferencias. |
-| LZ | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. ALZ 1234. En extinción: serie agotada (emisión 1947–2010), solo placas existentes y transferencias. |
-| MZ | embedded | letters | Belfast | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AMZ 1234. La serie se está emitiendo actualmente. |
-| NZ | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. ANZ 1234. En extinción: serie agotada (emisión 1949–2020), solo placas existentes y transferencias. |
-| OI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AOI 1234. En extinción: serie agotada (emisión 1904–1982), solo placas existentes y transferencias. |
-| OZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p.ej. AOZ 1234. Discontinuado: Serie completada (emisión 1950-1966), sólo inventario y transferencias. Según Wikipedia, probablemente la próxima serie de Belfast. |
-| PZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. APZ 1234. En extinción: serie agotada (emisión 1953–1967), solo placas existentes y transferencias. |
-| RZ | embedded | letters | County Antrim | Northern Ireland | sí | Irlanda del Norte, formato p.ej. ARZ 1234. Actualmente se está emitiendo la serie. |
-| SZ | embedded | letters | County Down | Northern Ireland | sí | Irlanda del Norte, formato p.ej. ASZ 1234. La serie se está publicando actualmente. |
-| TZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p.ej. ATZ 1234. Discontinuado: Serie completada (emisión 1954-1967), sólo inventario y transferencias. La serie especial LTZ se utiliza desde 2013 para los autobuses londinenses fabricados en Irlanda del Norte. Según Wikipedia, el condado de Down (Downpatrick) ha sido reasignado desde 2025; No confirmado oficialmente. |
-| UI | embedded | letters | Derry / Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AUI 1234. En extinción: serie agotada (emisión 1904–2023), solo placas existentes y transferencias. |
-| UZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p.ej. AUZ 1234. Descatalogado: Serie terminada (emisión 1955-1968), sólo inventario y traslados. Según Wikipedia, el condado de Antrim (Ballymena) ha sido reasignado desde 2025; No confirmado oficialmente. |
-| VI | embedded | letters | Derry / Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AVI 1234. La serie se está publicando actualmente. Desde el 10/2023 como sucesor de UI. |
-| VZ | embedded | letters | County Tyrone | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AVZ 1234. Actualmente se está emitiendo la serie. |
-| WZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p.ej. AWZ 1234. Discontinuado: Serie completada (emisión 1957-1969), solo inventario y transferencias. Según Wikipedia, el condado de Armagh ha sido reasignado desde 2025; No confirmado oficialmente. |
-| XI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AXI 1234. En extinción: serie agotada (emisión 1921–1993), solo placas existentes y transferencias. |
-| XZ | embedded | letters | County Armagh | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AXZ 1234. La serie se está publicando actualmente. |
-| YZ | embedded | letters | County Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p.ej. AYZ 1234. La serie se está emitiendo actualmente. |
+| TF | prefix | letters | Glasgow | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| TJ | prefix | letters | Glasgow | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| TK | prefix | letters | Edinburgh | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| TN | prefix | letters | Edinburgh | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. Sustituyó a SN07, que se consideraba ofensivo. |
+| AZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AAZ 1234. En proceso de retirada: serie cerrada (asignación 1928–1999), solo placas existentes y transferencias. |
+| BZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. ABZ 1234. En proceso de retirada: serie cerrada (asignación 1930–2000), solo placas existentes y transferencias. |
+| CZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. ACZ 1234. En proceso de retirada: serie cerrada (asignación 1932–2004), solo placas existentes y transferencias. |
+| DZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. ADZ 1234. En proceso de retirada: serie cerrada (asignación 1932–1998), solo placas existentes y transferencias. |
+| EZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AEZ 1234. En proceso de retirada: serie cerrada (asignación 1935–2009), solo placas existentes y transferencias. |
+| FZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AFZ 1234. En proceso de retirada: serie cerrada (asignación 1938–2015), solo placas existentes y transferencias. |
+| GZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AGZ 1234. En proceso de retirada: serie cerrada (asignación 1942–2023), solo placas existentes y transferencias. |
+| HZ | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AHZ 1234. En proceso de retirada: serie cerrada (asignación 1944–2021), solo placas existentes y transferencias. |
+| IA | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIA 1234. En proceso de retirada: serie cerrada (asignación 1903–1985), solo placas existentes y transferencias. |
+| IB | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIB 1234. En proceso de retirada: serie cerrada (asignación 1903–1996), solo placas existentes y transferencias. |
+| IG | embedded | letters | County Fermanagh | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AIG 1234. Serie que se asigna actualmente. Sucede a IL desde 12/2004. |
+| IJ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIJ 1234. En proceso de retirada: serie cerrada (asignación 1903–1987), solo placas existentes y transferencias. |
+| IL | embedded | letters | County Fermanagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIL 1234. En proceso de retirada: serie cerrada (asignación 1904–2004), solo placas existentes y transferencias. |
+| IW | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIW 1234. En proceso de retirada: serie cerrada (asignación 1903–2000), solo placas existentes y transferencias. |
+| JI | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJI 1234. En proceso de retirada: serie cerrada (asignación 1903–1999), solo placas existentes y transferencias. |
+| JZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJZ 1234. En proceso de retirada: serie cerrada (asignación 1946–2016), solo placas existentes y transferencias. |
+| KZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AKZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
+| LZ | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. ALZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
+| MZ | embedded | letters | Belfast | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AMZ 1234. Serie que se asigna actualmente. |
+| NZ | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. ANZ 1234. En proceso de retirada: serie cerrada (asignación 1949–2020), solo placas existentes y transferencias. |
+| OI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AOI 1234. En proceso de retirada: serie cerrada (asignación 1904–1982), solo placas existentes y transferencias. |
+| OZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AOZ 1234. En proceso de retirada: serie cerrada (asignación 1950–1966), solo placas existentes y transferencias. Según Wikipedia, se prevé que sea la próxima serie de Belfast. |
+| PZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. APZ 1234. En proceso de retirada: serie cerrada (asignación 1953–1967), solo placas existentes y transferencias. |
+| RZ | embedded | letters | County Antrim | Northern Ireland | sí | Irlanda del Norte, formato p. ej. ARZ 1234. Serie que se asigna actualmente. |
+| SZ | embedded | letters | County Down | Northern Ireland | sí | Irlanda del Norte, formato p. ej. ASZ 1234. Serie que se asigna actualmente. |
+| TZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. ATZ 1234. En proceso de retirada: serie cerrada (asignación 1954–1967), solo placas existentes y transferencias. La serie especial LTZ se utiliza desde 2013 para autobuses londinenses fabricados en Irlanda del Norte. Según Wikipedia, reasignado a County Down (Downpatrick) desde 2025; sin confirmación oficial. |
+| UI | embedded | letters | Derry / Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AUI 1234. En proceso de retirada: serie cerrada (asignación 1904–2023), solo placas existentes y transferencias. |
+| UZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AUZ 1234. En proceso de retirada: serie cerrada (asignación 1955–1968), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Antrim (Ballymena) desde 2025; sin confirmación oficial. |
+| VI | embedded | letters | Derry / Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AVI 1234. Serie que se asigna actualmente. Sucede a UI desde 10/2023. |
+| VZ | embedded | letters | County Tyrone | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AVZ 1234. Serie que se asigna actualmente. |
+| WZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AWZ 1234. En proceso de retirada: serie cerrada (asignación 1957–1969), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Armagh desde 2025; sin confirmación oficial. |
+| XI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AXI 1234. En proceso de retirada: serie cerrada (asignación 1921–1993), solo placas existentes y transferencias. |
+| XZ | embedded | letters | County Armagh | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AXZ 1234. Serie que se asigna actualmente. |
+| YZ | embedded | letters | County Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AYZ 1234. Serie que se asigna actualmente. |

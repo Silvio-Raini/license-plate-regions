@@ -1,32 +1,32 @@
 # Égypte (EG)
 
-- Continent: Afrique
-- Entrées: 25 (25 actifs, 0 inactifs)
-- Données: [`EG.json`](../../data/countries/EG.json)
-- Notes: [`EG.md`](../../notes/EG.md)
-- Sources: [`EG.md`](../../sources/EG.md)
+- Continent : Afrique
+- Entrées : 25 (25 actives, 0 inactive)
+- Données : [`EG.json`](../../data/countries/EG.json)
+- Notes : [`EG.md`](../../notes/EG.md)
+- Sources : [`EG.md`](../../sources/EG.md)
 
 ## Informations complémentaires
 
 # Égypte (EG)
 
 ## Système actuel
-Depuis août 2008, les plaques privées comportent des chiffres et des lettres arabes. Les lettres sont à droite de la plaque, d'où `suffix`. La lettre code est la première lettre ou la première paire de lettres dans l’ordre de lecture arabe. Les lettres restantes sont gratuites.
+Depuis août 2008, les plaques privées portent des chiffres et des lettres arabes. Les lettres figurent à droite sur la plaque, d'où `suffix`. La lettre d'identification est la première lettre, ou la première paire de lettres, dans le sens de lecture arabe. Les autres lettres sont libres.
 
-Le Caire et Gizeh n'ont pas de code fixe. Le Caire peut être reconnu par son format de trois chiffres et trois lettres, Gizeh par son format de quatre chiffres et deux lettres. Ils ne sont donc pas inclus sous forme de code dans l’ensemble de données.
+Le Caire et Gizeh n'ont pas de lettre d'identification fixe. Le Caire se reconnaît au format à trois chiffres et trois lettres, Gizeh à celui à quatre chiffres et deux lettres. Ils ne figurent donc pas sous forme de code dans le jeu de données.
 
 ## Jeu de données
-25 entrées, toutes actives. Les équivalents latins de l'autorité de transport sont en `notes` ; Depuis le début du changement, seules les lettres arabes apparaissent sur la plaque lui-même.
+25 entrées, toutes actives. Les équivalents latins de l'autorité de la circulation figurent dans `notes` ; depuis le changement de système précoce, seules les lettres arabes apparaissent sur la plaque elle-même.
 
 ## Non enregistré
-- Armée, police, diplomates, plaques douaniers.
-- Les lettres de la série gratuite.
-- Couleurs de classe.
+- Armée, police, diplomates, plaques douanières.
+- Les lettres de série libres.
+- Couleurs des catégories.
 
 ## Lacunes
-- Le tableau Wikipédia en anglais contient les lignes `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` et `ط ن` sans noms de gouvernorats. Wikipédia arabe et Masrawy n'attribuent ces paires à aucun gouvernorat. Non enregistré.
-- Avant 2008, selon les principales sources, les plaques étaient purement numériques et enregistrées par gouvernorat, sans code sur la plaque. Un seul aperçu mentionne des abréviations latines telles que `C`, `ALX` et `GZ` sur des plaques plus anciennes. Cela n'a pas été vérifié par rapport à une deuxième source et n'est donc pas enregistré.
-- Les sources disent différemment selon que les plaques pour Assiout indiquent `ى` ou `ي`. L'enregistrement de données indique `ى`.
+- Le tableau de Wikipédia en anglais contient les lignes `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` et `ط ن` sans nom de gouvernorat. Wikipédia en arabe et Masrawy n'attribuent ces paires à aucun gouvernorat. Non incluses.
+- Avant 2008, selon les principales sources, les plaques étaient purement numériques et immatriculées par gouvernorat, sans code sur la plaque. Un seul récapitulatif mentionne des abréviations latines telles que `C`, `ALX` et `GZ` sur des plaques plus anciennes. Cette information n'a pas été vérifiée auprès d'une seconde source et n'est donc pas enregistrée.
+- Les sources divergent sur la lettre figurant sur les plaques d'Asyut : `ى` ou `ي`. Le jeu de données indique `ى`.
 
 ## Sources
 
@@ -40,9 +40,9 @@ Le Caire et Gizeh n'ont pas de code fixe. Le Caire peut être reconnu par son fo
 - https://nemarmasr.wordpress.com/تفصيل-الحروف-والأرقام-لكل-محافظة/
 - https://openvan.camp/en/license-plates/egypt
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | س | suffix | letters | Alexandria | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres ; les autres lettres sont libres. Équivalent latin de l'autorité de la circulation : S. |
 | ق | suffix | letters | Qalyubia | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : K. |
@@ -50,12 +50,12 @@ Le Caire et Gizeh n'ont pas de code fixe. Le Caire peut être reconnu par son fo
 | م | suffix | letters | Monufia | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : M. |
 | ب | suffix | letters | Beheira | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : B. |
 | د | suffix | letters | Dakahlia | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : D. |
-| ع | suffix | letters | Gharbia | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : E. Une présentation plus ancienne de 2009 diverge et indique غ ; les sources ultérieures font foi. |
-| ل | suffix | letters | Kafr El Sheikh | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : L. Une présentation plus ancienne de 2009 diverge et indique ك ; les sources ultérieures font foi. |
+| ع | suffix | letters | Gharbia | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : E. Une description plus ancienne, datant de 2009, indique en revanche غ ; les sources ultérieures font foi. |
+| ل | suffix | letters | Kafr El Sheikh | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : L. Une description plus ancienne, datant de 2009, indique en revanche ك ; les sources ultérieures font foi. |
 | ف | suffix | letters | Faiyum | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : F. |
 | و | suffix | letters | Beni Suef | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : W. |
 | ن | suffix | letters | Minya | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : N. |
-| ى | suffix | letters | Asyut | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : Y. Des sources écrivent aussi la lettre ي. |
+| ى | suffix | letters | Asyut | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : Y. Des sources écrivent aussi cette lettre ي. |
 | هـ | suffix | letters | Sohag | Ägypten | oui | Depuis 2008. Première lettre du groupe de lettres. Équivalent latin : H. |
 | ص أ | suffix | letters | Qena | Ägypten | oui | Depuis 2008. Les deux premières lettres ; la troisième est libre. Équivalent latin : C A. |
 | ص ق | suffix | letters | Luxor | Ägypten | oui | Depuis 2008. Les deux premières lettres ; la troisième est libre. Équivalent latin : C K. |

@@ -1,35 +1,35 @@
 # Namibie (NA)
 
-- Continent: Afrique
-- Entrées: 79 (43 actifs, 36 inactifs)
-- Données: [`NA.json`](../../data/countries/NA.json)
-- Notes: [`NA.md`](../../notes/NA.md)
-- Sources: [`NA.md`](../../sources/NA.md)
+- Continent : Afrique
+- Entrées : 79 (43 actives, 36 inactives)
+- Données : [`NA.json`](../../data/countries/NA.json)
+- Notes : [`NA.md`](../../notes/NA.md)
+- Sources : [`NA.md`](../../sources/NA.md)
 
 ## Informations complémentaires
 
 # Namibie (NA)
 
-**Actuellement:** Identifiant standard `N` + numéro de série + abréviation de localisation à la fin (suffixe). L'abréviation fait référence au bureau d'enregistrement et non à la région. 43 postes actuels sur Wikipédia allemand sont pourvus de numéros d'immatriculation jusqu'en 2023 et comparés à Wikipédia anglais, NamWheels et Global License Plates.
+**Actuel :** Plaque standard `N` + numéro d'ordre + abréviation de localité à la fin (suffixe). L'abréviation désigne le bureau d'immatriculation, et non la région. 43 bureaux actuels sont attestés sur Wikipédia en allemand avec des chiffres d'immatriculation jusqu'en 2023 et ont été recoupés avec Wikipédia en anglais, NamWheels et Global License Plates.
 
-**Historique:**
-- Jusqu'en 1968 : préfixes à une et deux lettres sans lettres de pays (W, L, R, Sd, T, Wb).
-- 1968-1990 : Afrique du Sud-Ouest, préfixes avec S, similaire au système sud-africain.
-- `AD` a été la première abréviation introduite pour Arandis et a ensuite été remplacée par `A`.
-- `CWB` pour Walvis Bay dans les années 1980 appartient au système sud-africain du Cap et est dans le fichier ZA.
+**Historique :**
+- Jusqu'en 1968 : préfixes à une ou deux lettres sans lettre désignant le pays (W, L, R, Sd, T, Wb).
+- 1968–1990 : Sud-Ouest africain, préfixes en S, semblables au système sud-africain.
+- `AD` était l'abréviation introduite en premier pour Arandis ; elle a ensuite été changée en `A`.
+- `CWB` pour Walvis Bay dans les années 1980 relève du système sud-africain du Cap et figure dans le fichier ZA.
 
-**Non enregistré:** Gouvernement, police, militaire, diplomates, plaque d'immatriculation souhaitée avec `NA` sans code de localisation.
+**Non enregistré :** Gouvernement, police, armée, diplomates, plaques personnalisées avec `NA` sans code de localité.
 
-**Lacunes:**
-- Wikipédia en anglais indique explicitement que sa liste de lieux peut être incomplète. Les 43 codes de Wikipédia allemand avec numéros d'inventaire constituent la liste la plus complète trouvée.
-- `SNA` (Aranos) est uniquement disponible chez NamWheels.
-- Seules six abréviations sont documentées pour la période antérieure à 1968 ; d'autres lieux de cette époque manquent.
-- `Sd` et `Wb` suivent l'orthographe de Wikipédia anglais ; aucune deuxième source avec la même orthographe n’a été trouvée.
-- Les plaques consulaires peuvent contenir un code de localisation (exemple `CC-RU`) ; il ne s'agit pas d'un système régional distinct.
+**Lacunes**
+- Wikipédia en anglais qualifie expressément sa liste de localités de possiblement incomplète. Les 43 codes de Wikipédia en allemand, avec les chiffres du parc automobile, constituent la liste la plus complète trouvée.
+- `SNA` (Aranos) ne figure que sur NamWheels.
+- Seules six abréviations sont attestées pour la période antérieure à 1968 ; d'autres localités de cette époque manquent.
+- `Sd` et `Wb` suivent la graphie de Wikipédia en anglais ; aucune seconde source présentant la même graphie n'a été trouvée.
+- Les plaques consulaires peuvent porter une abréviation de localité (exemple `CC-RU`) ; il ne s'agit pas d'un système régional distinct.
 
 ## Sources
 
-# Sources NA (consulté le 30.12.2026)
+# Sources NA (consultées le 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
@@ -45,11 +45,11 @@
 - http://plate-planet.com/bodypages/af-nami.html
 - https://www.nbcnews.na/node/103340
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | suffix | letters | Arandis | Erongo | oui | Depuis 2019. D'abord approuvé sous la forme AD, changé plus tard en A sur demande. |
+| A | suffix | letters | Arandis | Erongo | oui | Depuis 2019. D'abord approuvé sous la forme AD, puis changé en A à la suite d'une demande. |
 | AR | suffix | letters | Aranos | Hardap | oui | Bureau d'immatriculation actuel. |
 | B | suffix | letters | Bethanie | ǁKaras | oui | Bureau d'immatriculation actuel. S'écrit aussi Bethanien. |
 | BK | suffix | letters | Bukalo | Zambezi | oui | Depuis 2023. |
@@ -62,7 +62,7 @@
 | K | suffix | letters | Keetmanshoop | ǁKaras | oui | Bureau d'immatriculation actuel. |
 | KA | suffix | letters | Karasburg | ǁKaras | oui | Bureau d'immatriculation actuel. |
 | KH | suffix | letters | Khorixas | Kunene | oui | Bureau d'immatriculation actuel. |
-| KM | suffix | letters | Katima Mulilo | Zambezi | oui | Bureau d'immatriculation actuel de la région du Zambèze (anciennement Caprivi). |
+| KM | suffix | letters | Katima Mulilo | Zambezi | oui | Bureau d'immatriculation actuel de la région de Zambezi (anciennement Caprivi). |
 | KO | suffix | letters | Okongo | Ohangwena | oui | Depuis 2019. |
 | KR | suffix | letters | Karibib | Erongo | oui | Bureau d'immatriculation actuel. |
 | L | suffix | letters | Lüderitz | ǁKaras | oui | Bureau d'immatriculation actuel. |
@@ -92,25 +92,25 @@
 | UP | suffix | letters | Outapi | Omusati | oui | Bureau d'immatriculation actuel. |
 | W | suffix | letters | Windhoek | Khomas | oui | Bureau d'immatriculation actuel de la capitale. |
 | WB | suffix | letters | Walvis Bay | Erongo | oui | Bureau d'immatriculation actuel. |
-| AD | suffix | letters | Arandis | Erongo | non | Historique : abréviation d'abord approuvée et introduite pour Arandis, changée plus tard en A sur demande. |
-| SA | prefix | letters | Karasburg | Südwestafrika | non | Historique 1968–1990, Sud-Ouest africain. Aujourd'hui KA. NamWheels indique en outre Warmbad. |
-| SB | prefix | letters | Bethanie | Südwestafrika | non | Historique 1968–1990, Sud-Ouest africain. Aujourd'hui B. |
-| SBA | prefix | letters | Ovamboland | Südwestafrika | non | Historique 1968–1990. Code régional, NamWheels l'attribue à Oshakati/Ovamboland. |
+| AD | suffix | letters | Arandis | Erongo | non | Historique : abréviation d'abord approuvée et introduite pour Arandis, puis changée en A à la suite d'une demande. |
+| SA | prefix | letters | Karasburg | Südwestafrika | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui KA. NamWheels mentionne en outre Warmbad. |
+| SB | prefix | letters | Bethanie | Südwestafrika | non | Historique, 1968–1990, Sud-Ouest africain. Aujourd'hui B. |
+| SBA | prefix | letters | Ovamboland | Südwestafrika | non | Historique 1968–1990. Code régional ; NamWheels l'attribue à Oshakati/Ovamboland. |
 | SC | prefix | letters | Oranjemund | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OR. |
 | SCA | prefix | letters | Okavango | Südwestafrika | non | Historique 1968–1990. Code régional pour Okavango. |
-| SDA | prefix | letters | Kaokoveld | Südwestafrika | non | Historique 1968–1990. NamWheels indique Sesfontein/Kaokoveld. |
+| SDA | prefix | letters | Kaokoveld | Südwestafrika | non | Historique 1968–1990. NamWheels mentionne Sesfontein/Kaokoveld. |
 | SE | prefix | letters | Otavi | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OV. |
 | SEA | prefix | letters | Otjinene | Südwestafrika | non | Historique 1968–1990. NamWheels : Eastern Hereroland. Aujourd'hui ON. |
 | SEB | prefix | letters | Okakarara | Südwestafrika | non | Historique 1968–1990. NamWheels : Western Hereroland. Aujourd'hui OK. |
 | SF | prefix | letters | Grootfontein | Südwestafrika | non | Historique 1968–1990. Aujourd'hui G. |
 | SFA | prefix | letters | Damaraland | Südwestafrika | non | Historique 1968–1990. Code régional. |
-| SH | prefix | letters | Okahandja | Südwestafrika | non | Historique 1968–1990 en préfixe. Aujourd'hui OH. Ne pas confondre avec l'actuel suffixe SH pour Oshakati. |
+| SH | prefix | letters | Okahandja | Südwestafrika | non | Historique, 1968–1990 comme préfixe. Aujourd'hui OH. Ne pas confondre avec l'actuel suffixe SH d'Oshakati. |
 | SJ | prefix | letters | Outjo | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OJ. |
 | SK | prefix | letters | Keetmanshoop | Südwestafrika | non | Historique 1968–1990. Aujourd'hui K. |
 | SL | prefix | letters | Lüderitz | Südwestafrika | non | Historique 1968–1990. Aujourd'hui L. |
 | SM | prefix | letters | Maltahöhe | Südwestafrika | non | Historique 1968–1990. Aujourd'hui MA. |
 | SN | prefix | letters | Mariental | Südwestafrika | non | Historique 1968–1990. Aujourd'hui M. |
-| SNA | prefix | letters | Aranos | Südwestafrika | non | Historique. Attesté uniquement chez NamWheels, absent de la liste de Wikipédia. |
+| SNA | prefix | letters | Aranos | Südwestafrika | non | Historique. Attesté uniquement sur NamWheels, pas dans la liste de Wikipédia. |
 | SO | prefix | letters | Otjiwarongo | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OT. |
 | SP | prefix | letters | Karibib | Südwestafrika | non | Historique 1968–1990. Aujourd'hui KR. |
 | SR | prefix | letters | Rehoboth | Südwestafrika | non | Historique 1968–1990. Aujourd'hui R. |
@@ -121,10 +121,10 @@
 | SW | prefix | letters | Windhoek | Südwestafrika | non | Historique 1968–1990. Aujourd'hui W. |
 | SX | prefix | letters | Gobabis | Südwestafrika | non | Historique 1968–1990. Aujourd'hui GO. |
 | SY | prefix | letters | Omaruru | Südwestafrika | non | Historique 1968–1990. Aujourd'hui OM. |
-| ECZ | prefix | letters | Caprivi Strip | Südwestafrika | non | Historique. Caprivi, aujourd'hui région du Zambèze avec le code KM. |
-| W | prefix | letters | Windhoek | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. Préfixe sans lettre nationale. |
+| ECZ | prefix | letters | Caprivi Strip | Südwestafrika | non | Historique. Caprivi, aujourd'hui région de Zambezi avec le code KM. |
+| W | prefix | letters | Windhoek | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. Préfixe sans lettre désignant le pays. |
 | L | prefix | letters | Lüderitz | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
 | R | prefix | letters | Rehoboth | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
-| Sd | prefix | letters | Swakopmund | Südwestafrika | non | Historique jusqu'en 1968. Wikipédia écrit Sd ; la graphie exacte sur la plaque n'a pas été vérifiée par ailleurs. |
+| Sd | prefix | letters | Swakopmund | Südwestafrika | non | Historique jusqu'en 1968. Wikipédia écrit Sd ; la graphie exacte sur la plaque n'a pas été recoupée par ailleurs. |
 | T | prefix | letters | Tsumeb | Südwestafrika | non | Historique jusqu'en 1968, avant le système S. |
-| Wb | prefix | letters | Walvis Bay | Südwestafrika | non | Historique jusqu'en 1968. Walvis Bay a longtemps été administrée comme partie du Sud-Ouest africain. |
+| Wb | prefix | letters | Walvis Bay | Südwestafrika | non | Historique jusqu'en 1968. Walvis Bay a longtemps été administrée comme partie intégrante du Sud-Ouest africain. |

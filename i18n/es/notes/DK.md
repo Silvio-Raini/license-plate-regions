@@ -1,6 +1,6 @@
 # Dinamarca (DK)
 
-**Actual:** placas con numeración correlativa en todo el país (dos letras, cinco dígitos), sin vinculación regional. Registro central desde el 1.4.1966; a partir del 1.1.1969 ya no hay vinculación geográfica en todo el país.
+**Actual:** placas con numeración correlativa en todo el país (dos letras, cinco dígitos), sin vinculación regional. Registro central desde el 1.4.1966; a partir del 1.1.1969 ya no hay vinculación geográfica en ninguna parte del país.
 
 **Histórico (todos con `is_active: false`):**
 - 1903–1958: una letra para cada condado y para la ciudad de Copenhague.

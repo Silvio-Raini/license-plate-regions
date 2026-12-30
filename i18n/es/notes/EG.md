@@ -11,7 +11,7 @@ El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce p
 ## No registrado
 - Ejército, policía, diplomáticos, placas aduaneras.
 - Las letras de serie libres.
-- Colores de clase.
+- Colores según la clase.
 
 ## Lagunas
 - La tabla de Wikipedia en inglés contiene las filas `..أ`, `ط م`, `ج م`, `ج ى`, `ط ب` y `ط ن` sin nombre de gobernación. Wikipedia en árabe y Masrawy no asignan estos pares a ninguna gobernación. No incluidos.

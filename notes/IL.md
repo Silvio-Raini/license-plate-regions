@@ -7,7 +7,7 @@ Eight-digit numbers without a regional code since July 2017. The last two digits
 All 110 records are historical.
 - Mandate, from 1922 until replacement by `M`: `JM`, `JA`, `HA`, `SM`, `GZ`. The specialist historical source gives 1933, the Hebrew Wikipedia 1936. `SM` and `GZ` lie wholly or partly in areas now considered part of the Palestinian territories; the same codes appear in `PS.json`.
 - 1949: `ים`, `ת`, `כ`, `נ`, `ג`.
-- 1958 allocation: two-digit beginnings `00`–`59` Tel Aviv, `60`–`69` Jerusalem, `70`–`99` Haifa.
+- 1958 allocation: first two digits `00`–`59` Tel Aviv, `60`–`69` Jerusalem, `70`–`99` Haifa.
 
 ## Not recorded
 - `M` of the Mandate, police `מ`, military `צ`, diplomats, postal service numbers as separate codes.

@@ -10,31 +10,31 @@
 
 # Uruguay (UY)
 
-**Actual:** Formato ABC 1234 (Motos ABC 123), en diseño Mercosur desde 2015. La primera letra es el departamento (A–S, sin Ñ) y se asigna a continuación. En Maldonado, la segunda letra designa al municipio (BA–BH) desde el 4 de enero de 2019; el nombre también está escrito en una barra debajo de la placa.
+**Actual:** Formato ABC 1234 (motocicletas ABC 123), con diseño Mercosur desde 2015. La primera letra corresponde al departamento (A–S, sin Ñ) y se sigue asignando. En Maldonado, desde el 4.1.2019 la segunda letra identifica el municipio (BA–BH); el nombre figura además en una franja debajo de la placa.
 
-**Histórico registrado:** En Maldonado desde 1992 hasta el 3 de enero de 2019, el primer dígito después de B mostraba el municipio (1-8). Las mismas letras departamentales aparecieron en muchas matrículas antes de la serie nacional. Según matrículas mundiales, Montevideo (S) y Paysandú (I) sólo recibieron sus letras con la serie del año 2000.
+**Códigos históricos registrados:** En Maldonado, desde 1992 hasta el 3.1.2019, el primer dígito después de B indicaba el municipio (1–8). Las mismas letras departamentales ya figuraban en muchas placas anteriores a la serie nacional. Según worldlicenseplates, Montevideo (S) y Paysandú (I) no recibieron su letra hasta la serie introducida en 2000.
 
-**Letras de Maldonado:** Se adoptan BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. Esto es lo que enumeran la Wikipedia en inglés y en portugués y las matriculasdelmundo. Una fotografía en Wikimedia Commons muestra BGA en una placa descrita como Piriápolis. Sin embargo, tres informes locales del cambio de año 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) mencionan B5-BFA, B6-BGA, B7-BHA y B8-BIA. La página de Maldonado Noticias, a la que hace referencia Wikipedia, no era accesible cuando se accedió; el extracto de búsqueda menciona B5-BEA a B8-BHA.
+**Letras de Maldonado:** Se han adoptado BA Maldonado, BB San Carlos, BC Pan de Azúcar, BD Aiguá, BE Punta del Este, BF Garzón, BG Piriápolis, BH Solís. Así las enumeran Wikipedia en inglés, Wikipedia en portugués y matriculasdelmundo. Una foto en Wikimedia Commons muestra BGA en una placa descrita como de Piriápolis. En cambio, tres noticias locales del cambio de año 2018/2019 (Revista CERO, FM Gente, Semanario La Prensa) indican B5-BFA, B6-BGA, B7-BHA y B8-BIA. La página de Maldonado Noticias en la que se basa Wikipedia no estaba disponible en el momento de la consulta; el extracto del buscador indica de B5-BEA a B8-BHA.
 
 **No registrado:**
-- Secuencias de caracteres especiales para tipo de vehículo o autoridad (TX, OF, CD y otros).
-- El topónimo escrito en placas más antiguas, como PANDO en la placa 70-660 o MELO en la placa E M-55411, y el nombre del municipio bajo Maldonado y, según matriculas del mundo, también la placa de Rocha: sin código.
-- El listado de la DGI “Códigos departamento y Localidad”. Montevideo está ahí V, en matrícula S. Fray Bentos está ahí FU, el ejemplo de matrícula es JFB. Cerrillos es CA ahí, licenseplatemania pone la segunda letra C de Canelones. Pando es NA allí, una placa emitida como en Pando dice AGD 791. Allí Juan Lacaze es MA, la licenseplatemania pone F en los autobuses antiguos de Colonia.
-- Las series electorales de los municipios de Canelones (CAA, CDA y otros) son series de la Credencial Cívica, no códigos de identificación.
+- Combinaciones especiales de caracteres para el tipo de vehículo o el organismo público (TX, OF, CD y otras).
+- El nombre de la localidad escrito con todas sus letras en placas más antiguas, por ejemplo PANDO en la placa 70-660 o MELO en la placa E M-55411, y el nombre del municipio debajo de las placas de Maldonado y, según matriculasdelmundo, también de Rocha: no es un código.
+- La lista de la DGI «Códigos de Departamento y Localidad». Allí Montevideo es V, pero en las placas es S. Fray Bentos es allí FU, mientras que el ejemplo de placa es JFB. Cerrillos es allí CA, mientras que licenseplatemania indica C como segunda letra para Canelones. Pando es allí NA, mientras que una placa que se presenta como expedida en Pando lleva AGD 791. Juan Lacaze es allí MA, mientras que licenseplatemania indica F en autobuses antiguos de Colonia.
+- Las series electorales de los municipios de Canelones (CAA, CDA y otras) son series de la Credencial Cívica, no códigos de placa.
 
 **Lagunas:**
-- En los departamentos del interior, la segunda y a veces tercera letra indican municipios o lugares. Durante la búsqueda no se encontró una lista completa relacionada con las matrículas. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino y Olav sólo listan las letras departamentales, excluyendo Maldonado.
-- Sólo se documentan ejemplos y listas parciales. No están incluidos porque faltan las listas de los demás lugares:
-- Wikipedia en español: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nombra la Matrícula JFB 1252 de Fray Bentos en 2015. La foto de Commons JFB 5555 no muestra el nombre del lugar en la placa. Otras series de Río Negro no están documentadas. La Wikipedia en inglés nombra el formato J AB 123 y el sello FRAY BENTOS para las placas más antiguas de Fray Bentos; AB se establece allí como un patrón de serie, no como un código de ubicación.
-- licenseplatemania: Canelones del 2000, segunda letra C = Cerrillos. La foto muestra el ACP 677, sin topónimo en la placa.
-- authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. La lista termina en G. El mismo lateral quedó incompleto en Maldonado y apostó 4 por Piriápolis.
-- plateshack: plate AGD 791 se describe como se está publicando en Pando. AAP 904 y AGF 320 son sólo referidos como canelones.
-- licenseplatemania: placa antigua de licencia de Colonia, la letra después del campo L significa la ubicación; A = Colonia, F = Juan L. Lacaze. Fotos mostrar A-8702, A-8291 y autobús F-1031. Una foto D-2835 se asigna sólo al Departamento de Colonia. Las otras letras de la ciudad de Colonia no están enumeradas.
-- Inglés Wikipedia y foto E M-55411: el pequeño M y la impresión MELO identifican Melo. Falta una lista de los lugares restantes de Cerro Largo.
-- Wikipedia en inglés: en las placas especiales de Artigas GAM, GBM y series equivalentes, la segunda letra identifica la localidad. No se indica qué localidad corresponde a A o B.
-- licenseplatemania: una placa más antigua de Treinta y Tres lleva a la derecha la impresión CERRO CHATO. No se menciona un código de letras para ella.
-- No se ha comprobado si Rocha también utiliza la segunda letra para municipios hoy. matriculasdelmundo sólo menciona la barra de nombres. No se encontró una foto de un bar Rocha con un nombre municipal.
-- La lista anterior de authorandbookinfo pone Maldonado 4 sobre Piriápolis y omits Aiguá, Garzón y Solís. La tabla posterior de la Wikipedia portuguesa y la Wikipedia inglesa puso 4 sobre Aiguá, 7 sobre Piriápolis y 8 sobre Solís. La tabla posterior es adoptada.
+- En los departamentos del interior, la segunda y, en algunos casos, la tercera letra identifican municipios o localidades. Tampoco en una búsqueda complementaria se encontró una lista completa específica de placas de matrícula. Las intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino y Olav solo enumeran las letras departamentales, con excepción de Maldonado.
+- Solo están documentados ejemplos y listas parciales. No se han adoptado porque faltan las listas de las demás localidades:
+  - Wikipedia en español: serie JFB, J = Río Negro, FB = Fray Bentos. En 2015, Subrayado menciona la Matrícula JFB 1252 de Fray Bentos. La foto JFB 5555 de Commons no muestra ningún nombre de localidad en la placa. No están documentadas otras series de Río Negro. Para las placas más antiguas de Fray Bentos, Wikipedia en inglés indica el formato J AB 123 y la inscripción FRAY BENTOS; allí AB se usa como modelo de serie, no como código de localidad.
+  - licenseplatemania: Canelones desde 2000, segunda letra C = Cerrillos. La foto correspondiente muestra ACP 677, sin nombre de localidad en la placa.
+  - authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. La lista termina en G. La misma página estaba incompleta en el caso de Maldonado y asignaba 4 a Piriápolis.
+  - plateshack: la placa AGD 791 se describe como expedida en Pando. AAP 904 y AGF 320 se identifican solo como Canelones.
+  - licenseplatemania: placas más antiguas de Colonia; la letra que sigue al campo L representa la localidad; A = Colonia, F = Juan L. Lacaze. Hay fotos que muestran A-8702, A-8291 y el autobús F-1031. Una foto de D-2835 se atribuye solo al departamento de Colonia. Las demás letras de localidad de Colonia no figuran en la lista.
+  - Wikipedia en inglés y foto E M-55411: la M pequeña y la inscripción MELO identifican a Melo. Falta una lista de las demás localidades de Cerro Largo.
+  - Wikipedia en inglés: en las placas especiales de Artigas GAM, GBM y series correspondientes, la segunda letra identifica la localidad. No se indica a qué localidad corresponde A o B.
+  - licenseplatemania: una placa antigua de Treinta y Tres lleva a la derecha la inscripción CERRO CHATO. No se indica ningún código alfabético correspondiente.
+- No está documentado si Rocha utiliza hoy también la segunda letra para los municipios. matriculasdelmundo solo menciona la franja con el nombre. No se encontró ninguna foto de una franja de Rocha con el nombre de un municipio.
+- La lista más antigua de authorandbookinfo asigna, en Maldonado, 4 a Piriápolis y omite Aiguá, Garzón y Solís. Tanto la tabla posterior de Wikipedia en portugués como Wikipedia en inglés asignan 4 a Aiguá, 7 a Piriápolis y 8 a Solís. Se ha adoptado la tabla posterior.
 
 ## Fuentes
 
@@ -78,42 +78,42 @@
 - https://www.imcanelones.gub.uy/noticias/los-municipios-canelones
 - https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/documentos/publicaciones/Codigos%20de%20Departamento%20y%20Localidad.pdf
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Canelones | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| B | prefix | letters | Maldonado | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. Maldonado cambió al formato alfanumérico Mercosur recién el 4 de enero de 2019. |
-| C | prefix | letters | Rocha | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| D | prefix | letters | Treinta y Tres | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| E | prefix | letters | Cerro Largo | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| F | prefix | letters | Rivera | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| G | prefix | letters | Artigas | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| H | prefix | letters | Salto | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| I | prefix | letters | Paysandú | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. worldlicenseplates: la letra que vine con la serie nacional del 2000; Las placas de Paysandú más antiguas podían comenzar con cualquier letra. |
-| J | prefix | letters | Río Negro | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| K | prefix | letters | Soriano | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| L | prefix | letters | Colonia | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| M | prefix | letters | San José | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| N | prefix | letters | Flores | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| O | prefix | letters | Florida | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| P | prefix | letters | Lavalleja | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| Q | prefix | letters | Durazno | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| R | prefix | letters | Tacuarembó | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. La misma letra apareció en muchas placas departamentales más antiguas. |
-| S | prefix | letters | Montevideo | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Seguirá asignada. matrículas mundiales: la letra S venía con la serie nacional del año 2000; Las matrículas más antiguas de Montevideo no tenían letra departamental. La S también se encuentra en las placas estatales emitidas centralmente. |
-| BA | prefix | letters | Maldonado | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BB | prefix | letters | San Carlos | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BC | prefix | letters | Pan de Azúcar | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BD | prefix | letters | Aiguá | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BE | prefix | letters | Punta del Este | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BF | prefix | letters | Garzón | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BG | prefix | letters | Piriápolis | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| BH | prefix | letters | Solís | Maldonado | sí | Desde el 4 de enero de 2019. La segunda letra después de la B identifica al municipio; el nombre también está en una barra debajo de la matrícula. |
-| 1 | embedded | numbers | Maldonado | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 2 | embedded | numbers | San Carlos | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 3 | embedded | numbers | Pan de Azúcar | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 4 | embedded | numbers | Aiguá | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 5 | embedded | numbers | Punta del Este | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 6 | embedded | numbers | Garzón | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 7 | embedded | numbers | Piriápolis | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
-| 8 | embedded | numbers | Solís | Maldonado | no | Históricamente hasta el 3 de enero de 2019. Primer dígito después de la letra del departamento B en el formato B 123·456 (desde 1992). El nombre del municipio estaba en la parte inferior de la placa. |
+| A | prefix | letters | Canelones | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| B | prefix | letters | Maldonado | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. Maldonado no adoptó el formato alfanumérico Mercosur hasta el 4.1.2019. |
+| C | prefix | letters | Rocha | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| D | prefix | letters | Treinta y Tres | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| E | prefix | letters | Cerro Largo | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| F | prefix | letters | Rivera | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| G | prefix | letters | Artigas | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| H | prefix | letters | Salto | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| I | prefix | letters | Paysandú | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. worldlicenseplates: la letra I apareció con la serie nacional introducida en 2000; las placas más antiguas de Paysandú podían empezar por cualquier letra. |
+| J | prefix | letters | Río Negro | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| K | prefix | letters | Soriano | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| L | prefix | letters | Colonia | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| M | prefix | letters | San José | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| N | prefix | letters | Flores | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| O | prefix | letters | Florida | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| P | prefix | letters | Lavalleja | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| Q | prefix | letters | Durazno | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| R | prefix | letters | Tacuarembó | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. La misma letra ya figuraba en muchas placas departamentales más antiguas. |
+| S | prefix | letters | Montevideo | Uruguay | sí | Primera letra de la serie ABC 1234 o ABC 123. Se sigue asignando. worldlicenseplates: la letra S apareció con la serie nacional introducida en 2000; las placas más antiguas de Montevideo no llevaban letra departamental. S figura también en placas estatales expedidas de forma centralizada. |
+| BA | prefix | letters | Maldonado | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BB | prefix | letters | San Carlos | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BC | prefix | letters | Pan de Azúcar | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BD | prefix | letters | Aiguá | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BE | prefix | letters | Punta del Este | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BF | prefix | letters | Garzón | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BG | prefix | letters | Piriápolis | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| BH | prefix | letters | Solís | Maldonado | sí | Desde el 4.1.2019. La segunda letra, a continuación de B, identifica el municipio; el nombre figura además en una franja debajo de la placa. |
+| 1 | embedded | numbers | Maldonado | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 2 | embedded | numbers | San Carlos | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 3 | embedded | numbers | Pan de Azúcar | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 4 | embedded | numbers | Aiguá | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 5 | embedded | numbers | Punta del Este | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 6 | embedded | numbers | Garzón | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 7 | embedded | numbers | Piriápolis | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |
+| 8 | embedded | numbers | Solís | Maldonado | no | Histórico hasta el 3.1.2019. Primer dígito después de la letra departamental B en el formato B 123·456 (desde 1992). El nombre del municipio figuraba en la parte inferior de la placa. |

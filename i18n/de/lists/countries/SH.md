@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# St. Helena (SH)
+# St. Helena, Ascension und Tristan da Cunha (SH)
 
 **Aktuell:** Drei getrennte Register innerhalb eines Überseegebiets.
 - Saint Helena: gewöhnliche Schilder nur mit Ziffern, ohne Inselcode.

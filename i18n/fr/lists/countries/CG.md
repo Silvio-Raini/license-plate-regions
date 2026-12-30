@@ -1,24 +1,24 @@
-# Congo-Brazzaville (CG)
+# République du Congo (CG)
 
-- Continent: Afrique
-- Entrées: 26 (14 actifs, 12 inactifs)
-- Données: [`CG.json`](../../data/countries/CG.json)
-- Notes: [`CG.md`](../../notes/CG.md)
-- Sources: [`CG.md`](../../sources/CG.md)
+- Continent : Afrique
+- Entrées : 26 (14 actives, 12 inactives)
+- Données : [`CG.json`](../../data/countries/CG.json)
+- Notes : [`CG.md`](../../notes/CG.md)
+- Sources : [`CG.md`](../../sources/CG.md)
 
 ## Informations complémentaires
 
-# Congo-Brazzaville (CG)
+# République du Congo (CG)
 
-**Actuellement :** le dernier nombre ou les deux derniers chiffres constituent le code territorial. L'attribution 1–14 s'applique depuis 1982 et figure ainsi chez Wikipédia, OpenVan et rendszam.guru. Les codes mêlent départements et villes et suivent un découpage plus ancien.
+**Actuel :** Le dernier nombre ou les deux derniers chiffres constituent le code territorial. La répartition 1–14 est en vigueur depuis 1982 et figure sous cette forme sur Wikipédia, OpenVan et rendszam.guru. Les codes mêlent départements et villes et suivent un découpage plus ancien.
 
-**Historique :** le décret n° 261-59 du 29 décembre 1959 fixe les mêmes chiffres finaux 1–14, en partie pour d'autres préfectures. Lorsque la signification a changé, il existe une entrée historique distincte. Lorsque le lieu est resté le même, l'ancien nom figure dans les notes.
+**Historique :** Le décret n° 261-59 du 29 décembre 1959 fixe les mêmes chiffres finaux 1–14, en partie pour d'autres préfectures. Lorsque la signification a changé, il existe une entrée historique distincte. Lorsque le lieu est resté le même, l'ancien nom figure dans les notes.
 
 **Non enregistré :** TT, IT, W, WW, Y, PR et lettres d'identification militaires.
 
 ## Lacunes
 
-rendszam.guru répertorie en outre pour 1960–1982 les codes 15 Léfini, 16 Mossaka, 17 N'Kéni et 18 Létili, et doute lui-même de cette liste, car il n'y a jamais eu 18 préfectures. Le décret de 1959 s'arrête à 14. Ces quatre codes n'ont pas été inclus. rendszam.guru cite par ailleurs 15 pour la Cuvette-Ouest à partir de 1995 ; Wikipédia et OpenVan ne mentionnent pas ce code. Aucun code n'a été trouvé pour les départements Djoué-Léfini, Nkeni-Alima et Congo-Oubangui créés en 2024. La subdivision plus fine de l'AEF et l'attribution géographique de BA, BC et BR sont inconnues. rendszam.guru mentionne que certaines sources considèrent que les codes de ville 1, 6 et 10 ne sont plus émis depuis 2002 ; les listes actuelles les mentionnent toujours.
+Pour 1960–1982, rendszam.guru répertorie en outre 15 Léfini, 16 Mossaka, 17 N'Kéni et 18 Létili, tout en doutant lui-même de cette liste, car il n'y a jamais eu 18 préfectures. Le décret de 1959 s'arrête à 14. Ces quatre codes ne sont pas inclus. rendszam.guru indique par ailleurs 15 pour la Cuvette-Ouest à partir de 1995 ; Wikipédia et OpenVan ne mentionnent pas ce code. Aucun code n'a été trouvé pour les départements du Djoué-Léfini, de Nkeni-Alima et du Congo-Oubangui, créés en 2024. La subdivision plus fine au sein de l'AEF et le rattachement géographique de BA, BC et BR sont inconnus. rendszam.guru signale que certaines sources estiment que les codes de ville 1, 6 et 10 ne sont plus attribués depuis 2002 ; les listes actuelles continuent de les mentionner.
 
 ## Sources
 
@@ -38,33 +38,33 @@ rendszam.guru répertorie en outre pour 1960–1982 les codes 15 Léfini, 16 Mos
 - https://sgg.cg/JO/2024/congo-jo-2024-42.pdf
 - https://assets.publishing.service.gov.uk/media/671267969cd657734653d7f5/Congo_Toponymic_Factfile.pdf
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | suffix | numbers | Nkayi | Bouenza | oui | Depuis l'attribution de 1982. Code de ville. Le décret de 1959 attribuait 1 à la Préfecture de l'Alima-Léfini. |
-| 2 | suffix | numbers | Lékoumou | Republik Kongo | oui | Depuis 1982. En 1959, 2 désignait la Préfecture de la Bouenza-Louessé. |
-| 3 | suffix | numbers | Ouesso | Sangha | oui | Depuis 1982. Code de ville. En 1959, 3 désignait la Préfecture du Djoué. |
+| 1 | suffix | numbers | Nkayi | Bouenza | oui | Depuis la répartition de 1982. Code de ville. Le décret de 1959 attribuait le 1 à la Préfecture de l'Alima-Léfini. |
+| 2 | suffix | numbers | Lékoumou | Republik Kongo | oui | Depuis 1982. En 1959, le 2 désignait la Préfecture de la Bouenza-Louessé. |
+| 3 | suffix | numbers | Ouesso | Sangha | oui | Depuis 1982. Code de ville. En 1959, le 3 désignait la Préfecture du Djoué. |
 | 4 | suffix | numbers | Brazzaville | Republik Kongo | oui | Depuis au moins 1982. En 1959, Commune de Brazzaville. |
 | 5 | suffix | numbers | Kouilou | Republik Kongo | oui | Depuis au moins 1959. |
-| 6 | suffix | numbers | Pointe-Noire | Republik Kongo | oui | Depuis au moins 1959. globallicenseplates montre la plaque 663 AK 6 des années 1960–1982 avec le chiffre final 6 pour Pointe-Noire. |
+| 6 | suffix | numbers | Pointe-Noire | Republik Kongo | oui | Depuis au moins 1959. globallicenseplates montre la plaque 663 AK 6 des années 1960–1982, avec le chiffre final 6 pour Pointe-Noire. |
 | 7 | suffix | numbers | Likouala | Republik Kongo | oui | Depuis au moins 1959. |
-| 8 | suffix | numbers | Cuvette | Republik Kongo | oui | Depuis 1982. En 1959, 8 désignait la Préfecture de la Likouala-Mossaka. La Cuvette-Ouest, détachée en 1995, n'a pas de code propre dans les listes actuelles. |
+| 8 | suffix | numbers | Cuvette | Republik Kongo | oui | Depuis 1982. En 1959, le 8 désignait la Préfecture de la Likouala-Mossaka. La Cuvette-Ouest, détachée en 1995, n'a pas de code propre dans les listes actuelles. |
 | 9 | suffix | numbers | Niari | Republik Kongo | oui | Depuis au moins 1959. Wikipédia écrit Nyari. |
 | 10 | suffix | numbers | Dolisie | Niari | oui | Code de ville. Anciennement Loubomo ; changement de nom en 1991. En 1959, Commune de Dolisie. |
-| 11 | suffix | numbers | Bouenza | Republik Kongo | oui | Depuis 1982. En 1959, 11 désignait la Préfecture du Niari-Bouenza. |
-| 12 | suffix | numbers | Pool | Republik Kongo | oui | Depuis 1982. En 1959, 12 désignait la Préfecture de la Nyanga-Louessé et 13 le Pool. |
-| 13 | suffix | numbers | Sangha | Republik Kongo | oui | Depuis 1982. En 1959, 13 désignait le Pool et 14 la Sangha. Wikipédia écrit Sanga. |
-| 14 | suffix | numbers | Plateaux | Republik Kongo | oui | Depuis 1982. En 1959, 14 désignait la Sangha. Wikipédia écrit Plateau. En 2024, les Plateaux ont été réduits ; aucun nouveau code n'est connu. |
+| 11 | suffix | numbers | Bouenza | Republik Kongo | oui | Depuis 1982. En 1959, le 11 désignait la Préfecture du Niari-Bouenza. |
+| 12 | suffix | numbers | Pool | Republik Kongo | oui | Depuis 1982. En 1959, le 12 désignait la Préfecture de la Nyanga-Louessé et le 13 le Pool. |
+| 13 | suffix | numbers | Sangha | Republik Kongo | oui | Depuis 1982. En 1959, le 13 désignait le Pool et le 14 la Sangha. Wikipédia écrit Sanga. |
+| 14 | suffix | numbers | Plateaux | Republik Kongo | oui | Depuis 1982. En 1959, le 14 désignait la Sangha. Wikipédia écrit Plateau. En 2024, le territoire des Plateaux a été réduit ; aucun nouveau code n'est connu. |
 | 1 | suffix | numbers | Préfecture de l'Alima-Léfini | Republik Kongo | non | Historique, décret n° 261-59 du 29 décembre 1959, article 4. |
 | 2 | suffix | numbers | Préfecture de la Bouenza-Louessé | Republik Kongo | non | Historique, décret de 1959. |
 | 3 | suffix | numbers | Préfecture du Djoué | Republik Kongo | non | Historique, décret de 1959. |
 | 8 | suffix | numbers | Préfecture de la Likouala-Mossaka | Republik Kongo | non | Historique, décret de 1959. |
 | 11 | suffix | numbers | Préfecture du Niari-Bouenza | Republik Kongo | non | Historique, décret de 1959. |
 | 12 | suffix | numbers | Préfecture de la Nyanga-Louessé | Republik Kongo | non | Historique, décret de 1959. |
-| 13 | suffix | numbers | Préfecture du Pool | Republik Kongo | non | Historique, décret de 1959. Le numéro est passé plus tard à 12. |
-| 14 | suffix | numbers | Préfecture de la Sangha | Republik Kongo | non | Historique, décret de 1959. Le numéro est passé plus tard à 13. |
-| 3 | prefix | numbers | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série AEF vers 1950. Le premier chiffre désignait le Moyen-Congo. La subdivision plus fine est inconnue. |
-| BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série AEF des années 1920. Connu uniquement comme code du Moyen-Congo, sans attribution géographique plus précise. |
-| BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série AEF des années 1920. Sans attribution géographique plus précise. |
-| BR | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série AEF des années 1920. Sans attribution géographique plus précise. |
+| 13 | suffix | numbers | Préfecture du Pool | Republik Kongo | non | Historique, décret de 1959. Le numéro est ensuite passé à 12. |
+| 14 | suffix | numbers | Préfecture de la Sangha | Republik Kongo | non | Historique, décret de 1959. Le numéro est ensuite passé à 13. |
+| 3 | prefix | numbers | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série AEF vers 1950. Le premier chiffre désignait le Moyen-Congo. La subdivision plus détaillée est inconnue. |
+| BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série de l'AEF des années 1920. Connu uniquement comme code du Moyen-Congo, sans rattachement géographique plus précis. |
+| BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série de l'AEF des années 1920. Sans rattachement géographique plus précis. |
+| BR | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | non | Historique, série de l'AEF des années 1920. Sans rattachement géographique plus précis. |

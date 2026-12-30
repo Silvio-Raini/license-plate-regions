@@ -16,5 +16,5 @@ Dos sistemas. En Cisjordania, desde julio de 2018, cinco dígitos y una letra fi
 - En junio de 2018, el portavoz del ministerio dijo que la nueva letra no designaba ninguna región. El reparto de julio de 2018 y las fuentes posteriores asignan las letras a las direcciones. El conjunto de datos sigue el reparto de julio de 2018.
 - matriculasdelmundo asigna los antiguos dígitos `8` y `9` de forma más restrictiva y menciona un dígito `2`. Wikipedia y ROADPOL mencionan `1`/`3`, `4`/`7`, `5`/`6`, `8`/`9`. El dígito `2` no está incluido.
 - La Wikipedia en árabe omite el código `ד` de Gaza. Figura en el conjunto de datos conforme a la Wikipedia en inglés.
-- La guía de ROADPOL muestra placas de ejemplo con la letra `I`, sin asignación. `I` no está incluido.
+- La guía de ROADPOL muestra placas de ejemplo con la letra `I`, sin asignación. La `I` no está incluida.
 - Una serie propia de placas palestinas para 1948–1967 solo aparece en la Wikipedia en inglés como encabezado.

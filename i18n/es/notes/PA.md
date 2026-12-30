@@ -2,7 +2,7 @@
 
 **Sistema:** Desde 2013 se aplica AB1234 a las nuevas matriculaciones. Los resúmenes actuales de Global License Plates y Plate Atlas afirman que la serie actual no muestra ninguna región. Las placas de seis dígitos de los vehículos más antiguos siguen siendo válidas; matriculasdelmundo escribe que los dos primeros dígitos indican la región. Hasta 2007, el nombre de la provincia o de la localidad figuraba en la placa.
 
-**Conjunto de datos:** 97 registros, todos históricos. No hay ningún código del que esté documentado que se siga asignando para nuevas matriculaciones.
+**Conjunto de datos:** 97 registros, todos históricos. No está documentado ningún código que siga asignándose para nuevas matriculaciones.
 
 ## Casos especiales
 
@@ -16,7 +16,7 @@
 ## Lagunas
 
 - Falta una asignación completa de los pares de letras posteriores a AI.
-- Los prefijos de dos dígitos no incluidos en la lista de las placas de seis dígitos no están documentados.
+- Los prefijos de dos dígitos de las placas de seis dígitos que no figuran en la lista no están documentados.
 - Los dígitos de provincia 1–7 y 9 solo tienen una lista como fuente.
 - Falta una lista completa de los nombres de localidades y provincias impresos hasta 2007.
 - No está documentado si AA–AI todavía se asignan hoy en nuevas matriculaciones.

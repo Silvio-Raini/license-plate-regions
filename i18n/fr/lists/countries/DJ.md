@@ -1,20 +1,20 @@
 # Djibouti (DJ)
 
-- Continent: Afrique
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`DJ.json`](../../data/countries/DJ.json)
-- Notes: [`DJ.md`](../../notes/DJ.md)
-- Sources: [`DJ.md`](../../sources/DJ.md)
+- Continent : Afrique
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`DJ.json`](../../data/countries/DJ.json)
+- Notes : [`DJ.md`](../../notes/DJ.md)
+- Sources : [`DJ.md`](../../sources/DJ.md)
 
 ## Informations complémentaires
 
 # Djibouti (DJ)
 
-**Actuellement:** Les plaques d'immatriculation normales comportent la lettre `D` (arabe `ج`) et un chiffre. `D` désigne l'État, pas une région. La même série s’est poursuivie à partir de l’ère française des Afar et du territoire Issa après l’indépendance en 1977.
+**Actuel :** Les plaques ordinaires portent la lettre `D` (en arabe `ج`) et un numéro. `D` désigne l'État, et non une région. La même série, héritée de l'époque du Territoire français des Afars et des Issas, a été poursuivie après l'indépendance en 1977.
 
-**Historique:** Aucun code de district n'est décrit dans les pages consultées pour Djibouti et les territoires français prédécesseurs.
+**Historique :** Les pages consultées sur Djibouti et les territoires français qui l'ont précédé ne décrivent aucun code de district.
 
-**Jeu de données:** `[]`.
+**Jeu de données :** `[]`.
 
 ## Sources
 
@@ -24,6 +24,6 @@
 - https://rendszam.guru/data/f/ecf/tfai/index.html
 - https://rendszam.guru/data/f/ecf/cfs/index.html
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

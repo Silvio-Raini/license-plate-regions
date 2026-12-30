@@ -12,6 +12,6 @@
 
 ## Lagunas
 - Las tablas históricas proceden de en.wikipedia. Solo el periodo de entreguerras se ha cotejado con ru.wikipedia. Discrepancias en esa fuente: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
-- Los códigos de 1913 (escritos con espacio en la fuente, p. ej., «P t») se escriben aquí juntos.
+- Los códigos de 1913 (escritos con espacio en la fuente, p. ej., «P t») se escriben aquí sin espacio.
 - Faltan los códigos de ciudades de 1908–1913 aparte de Bc, así como las efímeras placas de Transnistria de 1941–1944 (`Tr-Nummer-Ortskürzel`, solo Ods está documentado).
 - Las placas municipales amarillas (sin formato uniforme) no están registradas.

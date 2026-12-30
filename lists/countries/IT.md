@@ -10,16 +10,16 @@
 
 # Italy (IT)
 
-**Current:** Nationwide Series AA 000 AA; on the right in the blue band voluntary provincial sticker (110 codes). Transfer license plates carry codes from the registration authorities (A1–X4).
+**Current:** Nationwide series AA 000 AA; optional provincial sticker in the blue band on the right (110 codes). Temporary transfer plates carry the codes of the registration offices (A1–X4).
 
-**Historically recorded:** Province numbers 1-76 (1905-1927), replaced provincial abbreviations, abbreviations of the provisional license plates 1927-1959, `Z` Trieste.
+**Historical codes recorded:** Province numbers 1–76 (1905–1927), superseded provincial codes, codes of the provisional plates of 1927–1959, `Z` Trieste.
 
 **Special cases and gaps:**
-- Sardinia: new abbreviations OT, VS, OG, SU according to DPR 183/2026.
-- H3 = La Spezia, H4 = Savona according to the regulation text; it.wiki has it the other way around.
-- B12, O5, T6 only from one source (Circolazione-Stradale).
-- Position of the abbreviations 1933–1959 as adopted in 1927.
-- Not recorded: colonial and occupation abbreviations, non-geographic abbreviations; From 1901 to 1905 the city name was written out.
+- Sardinia: new codes OT, VS, OG, SU according to DPR 183/2026.
+- H3 = La Spezia, H4 = Savona according to the text of the regulation; it.wiki has them the other way round.
+- B12, O5, T6 come from only one source (Circolazione-Stradale).
+- Position of the 1933–1959 codes assumed to be the same as in 1927.
+- Not recorded: colonial and occupation codes, non-geographic codes; in 1901–1905 the city name was written out in full.
 
 ## Sources
 
@@ -35,131 +35,131 @@
 - https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv
 - https://vehiclesdb.com/sigle-province-italiane
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AG | blue_band_right | letters | Agrigento | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AL | blue_band_right | letters | Alessandria | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AN | blue_band_right | letters | Ancona | Marche | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AO | blue_band_right | letters | Aosta/Aoste | Valle d'Aosta/Vallée d'Aoste | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. With coat of arms in a blue band. |
-| AP | blue_band_right | letters | Ascoli Piceno | Marche | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AQ | blue_band_right | letters | L'Aquila | Abruzzo | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AR | blue_band_right | letters | Arezzo | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AT | blue_band_right | letters | Asti | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| AV | blue_band_right | letters | Avellino | Campania | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BA | blue_band_right | letters | Bari | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BG | blue_band_right | letters | Bergamo | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BI | blue_band_right | letters | Biella | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BL | blue_band_right | letters | Belluno | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BN | blue_band_right | letters | Benevento | Campania | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BO | blue_band_right | letters | Bologna | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BR | blue_band_right | letters | Brindisi | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BS | blue_band_right | letters | Brescia | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BT | blue_band_right | letters | Barletta-Andria-Trani | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| BZ | blue_band_right | letters | Bolzano/Bozen | Trentino-Alto Adige/Südtirol | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. With coat of arms in a blue band. |
-| CA | blue_band_right | letters | Cagliari | Sardegna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CB | blue_band_right | letters | Campobasso | Molise | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CE | blue_band_right | letters | Caserta | Campania | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CH | blue_band_right | letters | Chieti | Abruzzo | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CL | blue_band_right | letters | Caltanissetta | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CN | blue_band_right | letters | Cuneo | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CO | blue_band_right | letters | Como | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CR | blue_band_right | letters | Cremona | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CS | blue_band_right | letters | Cosenza | Calabria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CT | blue_band_right | letters | Catania | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| CZ | blue_band_right | letters | Catanzaro | Calabria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| EN | blue_band_right | letters | Enna | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FC | blue_band_right | letters | Forlì-Cesena | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FE | blue_band_right | letters | Ferrara | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FG | blue_band_right | letters | Foggia | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FI | blue_band_right | letters | Firenze | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FM | blue_band_right | letters | Fermo | Marche | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| FR | blue_band_right | letters | Frosinone | Lazio | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| GE | blue_band_right | letters | Genova | Liguria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| GO | blue_band_right | letters | Gorizia | Friuli-Venezia Giulia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| GR | blue_band_right | letters | Grosseto | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| IM | blue_band_right | letters | Imperia | Liguria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| IS | blue_band_right | letters | Isernia | Molise | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| KR | blue_band_right | letters | Crotone | Calabria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LC | blue_band_right | letters | Lecco | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LE | blue_band_right | letters | Lecce | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LI | blue_band_right | letters | Livorno | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LO | blue_band_right | letters | Lodi | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LT | blue_band_right | letters | Latina | Lazio | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| LU | blue_band_right | letters | Lucca | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MB | blue_band_right | letters | Monza e della Brianza | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MC | blue_band_right | letters | Macerata | Marche | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| ME | blue_band_right | letters | Messina | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MI | blue_band_right | letters | Milano | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MN | blue_band_right | letters | Mantova | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MO | blue_band_right | letters | Modena | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MS | blue_band_right | letters | Massa-Carrara | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| MT | blue_band_right | letters | Matera | Basilicata | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| NA | blue_band_right | letters | Napoli | Campania | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| NO | blue_band_right | letters | Novara | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| NU | blue_band_right | letters | Nuoro | Sardegna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| OG | blue_band_right | letters | Ogliastra | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since October 28, 2026. Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. Already used 2008-2016. |
-| OR | blue_band_right | letters | Oristano | Sardegna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| OT | blue_band_right | letters | Gallura Nord-Est Sardegna | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since October 28, 2026. Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. Already used 2008-2016. |
-| PA | blue_band_right | letters | Palermo | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PC | blue_band_right | letters | Piacenza | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PD | blue_band_right | letters | Padova | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PE | blue_band_right | letters | Pescara | Abruzzo | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PG | blue_band_right | letters | Perugia | Umbria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PI | blue_band_right | letters | Pisa | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PN | blue_band_right | letters | Pordenone | Friuli-Venezia Giulia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PO | blue_band_right | letters | Prato | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PR | blue_band_right | letters | Parma | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PT | blue_band_right | letters | Pistoia | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PU | blue_band_right | letters | Pesaro e Urbino | Marche | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PV | blue_band_right | letters | Pavia | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| PZ | blue_band_right | letters | Potenza | Basilicata | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RA | blue_band_right | letters | Ravenna | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RC | blue_band_right | letters | Reggio Calabria | Calabria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RE | blue_band_right | letters | Reggio Emilia | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RG | blue_band_right | letters | Ragusa | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RI | blue_band_right | letters | Rieti | Lazio | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| ROMA | blue_band_right | letters | Roma | Lazio | yes | “ROMA” spelled out on license plates (RM only in documents and on trailer repeat plates). Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RN | blue_band_right | letters | Rimini | Emilia-Romagna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| RO | blue_band_right | letters | Rovigo | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SA | blue_band_right | letters | Salerno | Campania | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SI | blue_band_right | letters | Siena | Toscana | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SO | blue_band_right | letters | Sondrio | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SP | blue_band_right | letters | La Spezia | Liguria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SR | blue_band_right | letters | Siracusa | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SS | blue_band_right | letters | Sassari | Sardegna | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| SU | blue_band_right | letters | Sulcis Iglesiente | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since October 28, 2026. Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. 2017–2025 Abbreviation of the province of Sud Sardegna. |
-| SV | blue_band_right | letters | Savona | Liguria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TA | blue_band_right | letters | Taranto | Puglia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TE | blue_band_right | letters | Teramo | Abruzzo | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TN | blue_band_right | letters | Trento | Trentino-Alto Adige/Südtirol | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. With coat of arms in a blue band. |
-| TO | blue_band_right | letters | Torino | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TP | blue_band_right | letters | Trapani | Sicilia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TR | blue_band_right | letters | Terni | Umbria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TS | blue_band_right | letters | Trieste | Friuli-Venezia Giulia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| TV | blue_band_right | letters | Treviso | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| UD | blue_band_right | letters | Udine | Friuli-Venezia Giulia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VA | blue_band_right | letters | Varese | Lombardia | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VB | blue_band_right | letters | Verbano-Cusio-Ossola | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VC | blue_band_right | letters | Vercelli | Piemonte | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VE | blue_band_right | letters | Venezia | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VI | blue_band_right | letters | Vicenza | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VR | blue_band_right | letters | Verona | Veneto | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VS | blue_band_right | letters | Medio Campidano | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since October 28, 2026. Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. Already used 2008-2016. |
-| VT | blue_band_right | letters | Viterbo | Lazio | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| VV | blue_band_right | letters | Vibo Valentia | Calabria | yes | Voluntary provincial sticker in the right blue band since 1999; 1927–1994 part of the license plate. |
-| GI | suffix | letters | Girgenti | Sicilia | no | Historically 1927: today Agrigento (AG). |
-| CG | suffix | letters | Castrogiovanni | Sicilia | no | Historically 1927: today Enna (EN). |
-| CU | suffix | letters | Cuneo | Piemonte | no | Historical 1927–1928; replaced by CN. |
-| PU | suffix | letters | Perugia | Umbria | no | Historical 1927–1932; replaced by PG (PU today stands for Pesaro e Urbino). |
+| AG | blue_band_right | letters | Agrigento | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AL | blue_band_right | letters | Alessandria | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AN | blue_band_right | letters | Ancona | Marche | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AO | blue_band_right | letters | Aosta/Aoste | Valle d'Aosta/Vallée d'Aoste | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. With coat of arms in the blue band. |
+| AP | blue_band_right | letters | Ascoli Piceno | Marche | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AQ | blue_band_right | letters | L'Aquila | Abruzzo | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AR | blue_band_right | letters | Arezzo | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AT | blue_band_right | letters | Asti | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| AV | blue_band_right | letters | Avellino | Campania | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BA | blue_band_right | letters | Bari | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BG | blue_band_right | letters | Bergamo | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BI | blue_band_right | letters | Biella | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BL | blue_band_right | letters | Belluno | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BN | blue_band_right | letters | Benevento | Campania | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BO | blue_band_right | letters | Bologna | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BR | blue_band_right | letters | Brindisi | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BS | blue_band_right | letters | Brescia | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BT | blue_band_right | letters | Barletta-Andria-Trani | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| BZ | blue_band_right | letters | Bolzano/Bozen | Trentino-Alto Adige/Südtirol | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. With coat of arms in the blue band. |
+| CA | blue_band_right | letters | Cagliari | Sardegna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CB | blue_band_right | letters | Campobasso | Molise | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CE | blue_band_right | letters | Caserta | Campania | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CH | blue_band_right | letters | Chieti | Abruzzo | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CL | blue_band_right | letters | Caltanissetta | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CN | blue_band_right | letters | Cuneo | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CO | blue_band_right | letters | Como | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CR | blue_band_right | letters | Cremona | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CS | blue_band_right | letters | Cosenza | Calabria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CT | blue_band_right | letters | Catania | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| CZ | blue_band_right | letters | Catanzaro | Calabria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| EN | blue_band_right | letters | Enna | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FC | blue_band_right | letters | Forlì-Cesena | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FE | blue_band_right | letters | Ferrara | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FG | blue_band_right | letters | Foggia | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FI | blue_band_right | letters | Firenze | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FM | blue_band_right | letters | Fermo | Marche | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| FR | blue_band_right | letters | Frosinone | Lazio | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| GE | blue_band_right | letters | Genova | Liguria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| GO | blue_band_right | letters | Gorizia | Friuli-Venezia Giulia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| GR | blue_band_right | letters | Grosseto | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| IM | blue_band_right | letters | Imperia | Liguria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| IS | blue_band_right | letters | Isernia | Molise | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| KR | blue_band_right | letters | Crotone | Calabria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LC | blue_band_right | letters | Lecco | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LE | blue_band_right | letters | Lecce | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LI | blue_band_right | letters | Livorno | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LO | blue_band_right | letters | Lodi | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LT | blue_band_right | letters | Latina | Lazio | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| LU | blue_band_right | letters | Lucca | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MB | blue_band_right | letters | Monza e della Brianza | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MC | blue_band_right | letters | Macerata | Marche | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| ME | blue_band_right | letters | Messina | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MI | blue_band_right | letters | Milano | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MN | blue_band_right | letters | Mantova | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MO | blue_band_right | letters | Modena | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MS | blue_band_right | letters | Massa-Carrara | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| MT | blue_band_right | letters | Matera | Basilicata | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| NA | blue_band_right | letters | Napoli | Campania | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| NO | blue_band_right | letters | Novara | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| NU | blue_band_right | letters | Nuoro | Sardegna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| OG | blue_band_right | letters | Ogliastra | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since 28.10.2026. Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. Already used in 2008–2016. |
+| OR | blue_band_right | letters | Oristano | Sardegna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| OT | blue_band_right | letters | Gallura Nord-Est Sardegna | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since 28.10.2026. Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. Already used in 2008–2016. |
+| PA | blue_band_right | letters | Palermo | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PC | blue_band_right | letters | Piacenza | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PD | blue_band_right | letters | Padova | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PE | blue_band_right | letters | Pescara | Abruzzo | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PG | blue_band_right | letters | Perugia | Umbria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PI | blue_band_right | letters | Pisa | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PN | blue_band_right | letters | Pordenone | Friuli-Venezia Giulia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PO | blue_band_right | letters | Prato | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PR | blue_band_right | letters | Parma | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PT | blue_band_right | letters | Pistoia | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PU | blue_band_right | letters | Pesaro e Urbino | Marche | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PV | blue_band_right | letters | Pavia | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| PZ | blue_band_right | letters | Potenza | Basilicata | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RA | blue_band_right | letters | Ravenna | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RC | blue_band_right | letters | Reggio Calabria | Calabria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RE | blue_band_right | letters | Reggio Emilia | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RG | blue_band_right | letters | Ragusa | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RI | blue_band_right | letters | Rieti | Lazio | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| ROMA | blue_band_right | letters | Roma | Lazio | yes | Written out in full as “ROMA” on plates (RM only in documents and on trailer repeater plates). Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RN | blue_band_right | letters | Rimini | Emilia-Romagna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| RO | blue_band_right | letters | Rovigo | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SA | blue_band_right | letters | Salerno | Campania | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SI | blue_band_right | letters | Siena | Toscana | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SO | blue_band_right | letters | Sondrio | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SP | blue_band_right | letters | La Spezia | Liguria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SR | blue_band_right | letters | Siracusa | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SS | blue_band_right | letters | Sassari | Sardegna | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| SU | blue_band_right | letters | Sulcis Iglesiente | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since 28.10.2026. Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. Code of the province of Sud Sardegna in 2017–2025. |
+| SV | blue_band_right | letters | Savona | Liguria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TA | blue_band_right | letters | Taranto | Puglia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TE | blue_band_right | letters | Teramo | Abruzzo | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TN | blue_band_right | letters | Trento | Trentino-Alto Adige/Südtirol | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. With coat of arms in the blue band. |
+| TO | blue_band_right | letters | Torino | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TP | blue_band_right | letters | Trapani | Sicilia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TR | blue_band_right | letters | Terni | Umbria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TS | blue_band_right | letters | Trieste | Friuli-Venezia Giulia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| TV | blue_band_right | letters | Treviso | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| UD | blue_band_right | letters | Udine | Friuli-Venezia Giulia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VA | blue_band_right | letters | Varese | Lombardia | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VB | blue_band_right | letters | Verbano-Cusio-Ossola | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VC | blue_band_right | letters | Vercelli | Piemonte | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VE | blue_band_right | letters | Venezia | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VI | blue_band_right | letters | Vicenza | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VR | blue_band_right | letters | Verona | Veneto | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VS | blue_band_right | letters | Medio Campidano | Sardegna | yes | According to DPR 4.8.2026 n. 183, in force since 28.10.2026. Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. Already used in 2008–2016. |
+| VT | blue_band_right | letters | Viterbo | Lazio | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| VV | blue_band_right | letters | Vibo Valentia | Calabria | yes | Optional provincial sticker in the blue band on the right since 1999; part of the plate in 1927–1994. |
+| GI | suffix | letters | Girgenti | Sicilia | no | Historical, 1927: now Agrigento (AG). |
+| CG | suffix | letters | Castrogiovanni | Sicilia | no | Historical, 1927: now Enna (EN). |
+| CU | suffix | letters | Cuneo | Piemonte | no | Historical, 1927–1928; replaced by CN. |
+| PU | suffix | letters | Perugia | Umbria | no | Historical, 1927–1932; replaced by PG (PU now stands for Pesaro e Urbino). |
 | FU | suffix | letters | Fiume | Italien | no | Historical 1927–1930. |
-| FM | prefix | letters | Fiume | Italien | no | Historically 1930–1944 (FM today stands for Fermo). |
-| PL | prefix | letters | Pola | Italien | no | Historically until 1947. |
-| ZA | prefix | letters | Zara | Italien | no | Historically until 1943. |
-| AU | prefix | letters | Apuania | Toscana | no | Historical 1939–1949; today Massa-Carrara (MS). |
-| PS | prefix | letters | Pesaro e Urbino | Marche | no | Discontinued: issued until 1999, replaced by PU. |
-| FO | prefix | letters | Forlì | Emilia-Romagna | no | Discontinued: issued until 1999, replaced by FC. |
+| FM | prefix | letters | Fiume | Italien | no | Historical, 1930–1944 (FM now stands for Fermo). |
+| PL | prefix | letters | Pola | Italien | no | Historical, until 1947. |
+| ZA | prefix | letters | Zara | Italien | no | Historical, until 1943. |
+| AU | prefix | letters | Apuania | Toscana | no | Historical, 1939–1949; now Massa-Carrara (MS). |
+| PS | prefix | letters | Pesaro e Urbino | Marche | no | Being phased out: issued until 1999, replaced by PU. |
+| FO | prefix | letters | Forlì | Emilia-Romagna | no | Being phased out: issued until 1999, replaced by FC. |
 | CI | blue_band_right | letters | Carbonia-Iglesias | Sardegna | no | Historical 2008–2016. |
 | A1 | prefix | alphanumeric | Alessandria | Piemonte | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | A2 | prefix | alphanumeric | Aosta/Aoste | Valle d'Aosta/Vallée d'Aoste | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
@@ -181,7 +181,7 @@
 | B9 | prefix | alphanumeric | Varese | Lombardia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | B10 | prefix | alphanumeric | Lecco | Lombardia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | B11 | prefix | alphanumeric | Lodi | Lombardia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| B12 | prefix | alphanumeric | Monza e della Brianza | Lombardia | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. Only documented in the text at Circolazione-Stradale; it.wiki mentions B6. |
+| B12 | prefix | alphanumeric | Monza e della Brianza | Lombardia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. Documented only in the text on Circolazione-Stradale; it.wiki gives B6. |
 | C1 | prefix | alphanumeric | Bolzano/Bozen | Trentino-Alto Adige/Südtirol | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | C2 | prefix | alphanumeric | Trento | Trentino-Alto Adige/Südtirol | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | D1 | prefix | alphanumeric | Belluno | Veneto | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
@@ -194,11 +194,11 @@
 | E1 | prefix | alphanumeric | Gorizia | Friuli-Venezia Giulia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | E2 | prefix | alphanumeric | Udine | Friuli-Venezia Giulia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | E3 | prefix | alphanumeric | Pordenone | Friuli-Venezia Giulia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| E4 | prefix | alphanumeric | Trieste | Friuli-Venezia Giulia | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. Since 1994 (previously Z). |
+| E4 | prefix | alphanumeric | Trieste | Friuli-Venezia Giulia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. Since 1994 (previously Z). |
 | H1 | prefix | alphanumeric | Genova | Liguria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | H2 | prefix | alphanumeric | Imperia | Liguria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| H3 | prefix | alphanumeric | La Spezia | Liguria | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. it.wiki swaps H3/H4; The text of the regulation applies here. |
-| H4 | prefix | alphanumeric | Savona | Liguria | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. it.wiki swaps H3/H4; The text of the regulation applies here. |
+| H3 | prefix | alphanumeric | La Spezia | Liguria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. it.wiki swaps H3/H4; the text of the regulation is followed here. |
+| H4 | prefix | alphanumeric | Savona | Liguria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. it.wiki swaps H3/H4; the text of the regulation is followed here. |
 | L1 | prefix | alphanumeric | Bologna | Emilia-Romagna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | L2 | prefix | alphanumeric | Ferrara | Emilia-Romagna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | L3 | prefix | alphanumeric | Forlì-Cesena | Emilia-Romagna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
@@ -224,7 +224,7 @@
 | O2 | prefix | alphanumeric | Ascoli Piceno | Marche | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | O3 | prefix | alphanumeric | Macerata | Marche | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | O4 | prefix | alphanumeric | Pesaro e Urbino | Marche | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| O5 | prefix | alphanumeric | Fermo | Marche | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. Only documented in the text at Circolazione-Stradale; it.wiki mentions O2. |
+| O5 | prefix | alphanumeric | Fermo | Marche | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. Documented only in the text on Circolazione-Stradale; it.wiki gives O2. |
 | P1 | prefix | alphanumeric | Frosinone | Lazio | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | P2 | prefix | alphanumeric | Latina | Lazio | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | P3 | prefix | alphanumeric | Rieti | Lazio | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
@@ -248,7 +248,7 @@
 | T3 | prefix | alphanumeric | Foggia | Puglia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | T4 | prefix | alphanumeric | Lecce | Puglia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | T5 | prefix | alphanumeric | Taranto | Puglia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| T6 | prefix | alphanumeric | Barletta-Andria-Trani | Puglia | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. Only documented in the text at Circolazione-Stradale; it.wiki calls T1. |
+| T6 | prefix | alphanumeric | Barletta-Andria-Trani | Puglia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. Documented only in the text on Circolazione-Stradale; it.wiki gives T1. |
 | V1 | prefix | alphanumeric | Catanzaro | Calabria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | V2 | prefix | alphanumeric | Cosenza | Calabria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | V3 | prefix | alphanumeric | Reggio Calabria | Calabria | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
@@ -263,11 +263,11 @@
 | W7 | prefix | alphanumeric | Ragusa | Sicilia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | W8 | prefix | alphanumeric | Siracusa | Sicilia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
 | W9 | prefix | alphanumeric | Trapani | Sicilia | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| X1 | prefix | alphanumeric | Cagliari | Sardegna | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. According to it.wiki also for Sulcis Iglesiente and Medio Campidano. |
-| X2 | prefix | alphanumeric | Nuoro | Sardegna | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. According to it.wiki also for Ogliastra. |
-| X3 | prefix | alphanumeric | Sassari | Sardegna | yes | Only on temporary transfer license plates (targa provvisoria): Code of the registration office. According to it.wiki also for Gallura. |
+| X1 | prefix | alphanumeric | Cagliari | Sardegna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. According to it.wiki, also for Sulcis Iglesiente and Medio Campidano. |
+| X2 | prefix | alphanumeric | Nuoro | Sardegna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. According to it.wiki, also for Ogliastra. |
+| X3 | prefix | alphanumeric | Sassari | Sardegna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. According to it.wiki, also for Gallura. |
 | X4 | prefix | alphanumeric | Oristano | Sardegna | yes | Only on temporary transfer plates (targa provvisoria): code of the registration office. |
-| Z | prefix | letters | Trieste | Friuli-Venezia Giulia | no | Historical until 1994: Trieste transfer license plate (Z without number), replaced by E4. |
+| Z | prefix | letters | Trieste | Friuli-Venezia Giulia | no | Historical, until 1994: temporary transfer plate for Trieste (Z without a digit), replaced by E4. |
 | 1 | prefix | numbers | Alessandria | Italien | no | Historical 1905–1927: red province number before the serial number. |
 | 2 | prefix | numbers | Ancona | Italien | no | Historical 1905–1927: red province number before the serial number. |
 | 3 | prefix | numbers | Aquila | Italien | no | Historical 1905–1927: red province number before the serial number. |
@@ -344,38 +344,38 @@
 | 74 | prefix | numbers | Trieste | Italien | no | Historical 1923–1927: red province number before the serial number. |
 | 75 | prefix | numbers | Zara | Italien | no | Historical 1923–1927: red province number before the serial number. |
 | 76 | prefix | numbers | Carnaro | Italien | no | Historical 1924–1927: red province number before the serial number. |
-| IA | suffix | letters | Circolo Ferroviario di Ispezione di Ancona | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IB | suffix | letters | Circolo Ferroviario di Ispezione di Bari | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IC | suffix | letters | Circolo Ferroviario di Ispezione di Bologna | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| ID | suffix | letters | Circolo Ferroviario di Ispezione di Bolzano | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IE | suffix | letters | Circolo Ferroviario di Ispezione di Brescia | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IF | suffix | letters | Circolo Ferroviario di Ispezione di Cagliari | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IG | suffix | letters | Circolo Ferroviario di Ispezione di Catanzaro | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IH | suffix | letters | Circolo Ferroviario di Ispezione di Firenze | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| II | suffix | letters | Circolo Ferroviario di Ispezione di Genova | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IL | suffix | letters | Circolo Ferroviario di Ispezione di Milano | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IN | suffix | letters | Circolo Ferroviario di Ispezione di Napoli | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IO | suffix | letters | Circolo Ferroviario di Ispezione di Palermo | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IP | suffix | letters | Circolo Ferroviario di Ispezione di Roma | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IQ | suffix | letters | Circolo Ferroviario di Ispezione di Torino | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IR | suffix | letters | Circolo Ferroviario di Ispezione di Trieste | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| IS | suffix | letters | Circolo Ferroviario di Ispezione di Verona | Italien | no | Historical 1927–1933: provisional test/transfer license plates, abbreviation behind the number. |
-| A | suffix | letters | Circolo di Ancona | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Ba | suffix | letters | Circolo di Bari | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Bo | suffix | letters | Circolo di Bologna | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Bz | suffix | letters | Circolo di Bolzano | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Bs | suffix | letters | Circolo di Brescia | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Ca | suffix | letters | Circolo di Cagliari | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Cz | suffix | letters | Circolo di Catanzaro | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| F | suffix | letters | Circolo di Firenze | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| G | suffix | letters | Circolo di Genova | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| M | suffix | letters | Circolo di Milano | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| N | suffix | letters | Circolo di Napoli | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| P | suffix | letters | Circolo di Palermo | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| R | suffix | letters | Circolo di Roma | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| To | suffix | letters | Circolo di Torino | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Ts | suffix | letters | Circolo di Trieste | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Vr | suffix | letters | Circolo di Verona | Italien | no | Historical 1933–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Pd | suffix | letters | Circolo di Padova | Italien | no | Historical 1946–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Pe | suffix | letters | Circolo di Pescara | Italien | no | Historical 1946–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
-| Ud | suffix | letters | Circolo di Udine | Italien | no | Historical 1946–1959: provisional license plates. Position as adopted in 1927 (source only gives new abbreviations). |
+| IA | suffix | letters | Circolo Ferroviario di Ispezione di Ancona | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IB | suffix | letters | Circolo Ferroviario di Ispezione di Bari | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IC | suffix | letters | Circolo Ferroviario di Ispezione di Bologna | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| ID | suffix | letters | Circolo Ferroviario di Ispezione di Bolzano | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IE | suffix | letters | Circolo Ferroviario di Ispezione di Brescia | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IF | suffix | letters | Circolo Ferroviario di Ispezione di Cagliari | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IG | suffix | letters | Circolo Ferroviario di Ispezione di Catanzaro | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IH | suffix | letters | Circolo Ferroviario di Ispezione di Firenze | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| II | suffix | letters | Circolo Ferroviario di Ispezione di Genova | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IL | suffix | letters | Circolo Ferroviario di Ispezione di Milano | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IN | suffix | letters | Circolo Ferroviario di Ispezione di Napoli | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IO | suffix | letters | Circolo Ferroviario di Ispezione di Palermo | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IP | suffix | letters | Circolo Ferroviario di Ispezione di Roma | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IQ | suffix | letters | Circolo Ferroviario di Ispezione di Torino | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IR | suffix | letters | Circolo Ferroviario di Ispezione di Trieste | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| IS | suffix | letters | Circolo Ferroviario di Ispezione di Verona | Italien | no | Historical, 1927–1933: provisional test/transfer plates, code after the number. |
+| A | suffix | letters | Circolo di Ancona | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Ba | suffix | letters | Circolo di Bari | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Bo | suffix | letters | Circolo di Bologna | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Bz | suffix | letters | Circolo di Bolzano | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Bs | suffix | letters | Circolo di Brescia | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Ca | suffix | letters | Circolo di Cagliari | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Cz | suffix | letters | Circolo di Catanzaro | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| F | suffix | letters | Circolo di Firenze | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| G | suffix | letters | Circolo di Genova | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| M | suffix | letters | Circolo di Milano | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| N | suffix | letters | Circolo di Napoli | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| P | suffix | letters | Circolo di Palermo | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| R | suffix | letters | Circolo di Roma | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| To | suffix | letters | Circolo di Torino | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Ts | suffix | letters | Circolo di Trieste | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Vr | suffix | letters | Circolo di Verona | Italien | no | Historical, 1933–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Pd | suffix | letters | Circolo di Padova | Italien | no | Historical, 1946–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Pe | suffix | letters | Circolo di Pescara | Italien | no | Historical, 1946–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |
+| Ud | suffix | letters | Circolo di Udine | Italien | no | Historical, 1946–1959: provisional plates. Position assumed to be the same as in 1927 (the source gives only the new codes). |

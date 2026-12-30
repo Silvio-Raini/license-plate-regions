@@ -10,19 +10,19 @@
 
 # Eswatini (SZ)
 
-**Current:** Since 2010 format like `JSD 136 AM`.The last letter is the district: `H` Hhohho, `L` Lubombo, `M` Manzini, `S` Shiselweni. `SD` is the sign of the country and not a regional code.
+**Current:** Since 2010, format such as `JSD 136 AM`. The last letter is the district: `H` Hhohho, `L` Lubombo, `M` Manzini, `S` Shiselweni. `SD` is the country mark and not a regional code.
 
 **Historical:**
-- Before 1980: `SD` plus digits, without district.
-- 1980–2011: `SD` + three digits + two letters. The English Wikipedia says the final letters initially denoted the district and were later issued at random. The specific letter pairs of this phase are not documented.
-- For the period up to 2010, dna.nl mentions the final letters `G` (Hhohho, about 1994–2010) and `N` (Manzini, about 1996–2010) as well as `H`, `L`, `M`, `S`. `K` and `T` have been assigned but not used.
+- Before 1980: `SD` plus digits, with no district.
+- 1980–2011: `SD` + three digits + two letters. English Wikipedia says that the final letters initially denoted the district and were later assigned at random. The specific pairs of letters from this phase are not documented.
+- For the period up to 2010, dna.nl gives the final letters `G` (Hhohho, about 1994–2010) and `N` (Manzini, about 1996–2010), as well as `H`, `L`, `M`, `S`. According to this source, `K` and `T` were allocated but not used.
 
-**Not recorded:** `GSD`/`GTS` (Government), diplomats, royal signs, wish mark with `SD` at the end.
+**Not recorded:** `GSD`/`GTS` (government), diplomats, royal plates, personalized plates ending in `SD`.
 
-**Gaps:**
-- The two-letter district codes of the yellow series 1980–2011 are missing.
-- NamWheels cites `HD`, `LD`, `MD` and `SD` as district codes; there `SD` conflicts with the country code. Not adopted without a second source.
-- Whether `G` and `N` still appear on the plates since 2010 is not documented; they are listed as historical.
+**Gaps**
+- The two-letter district codes of the yellow 1980–2011 series are missing.
+- NamWheels gives `HD`, `LD`, `MD` and `SD` as district codes; there, `SD` clashes with the country mark. Not adopted for lack of a second source.
+- Whether `G` and `N` still occur on the plates used since 2010 is not documented; they are listed as historical.
 
 ## Sources
 
@@ -36,13 +36,13 @@
 - https://openvan.camp/en/license-plates/eswatini
 - https://www.namwheels.com/old-south-african-license-plates/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| H | suffix | letters | Hhohho | Eswatini | yes | Last letter of the current format since 2010, example JSD 136 AH. Regional capital Mbabane. |
-| L | suffix | letters | Lubombo | Eswatini | yes | Last letter of the current format since 2010. Regional capital Siteki. |
-| M | suffix | letters | Manzini | Eswatini | yes | Last letter of the current format since 2010, example JSD 136 AM. |
-| S | suffix | letters | Shiselweni | Eswatini | yes | Last letter of the current format since 2010. Regional capital Nhlangano. |
-| G | suffix | letters | Hhohho | Eswatini | no | Historical. dna.nl: last letter for Hhohho around 1994–2010, regional capital Pigg's Peak. |
-| N | suffix | letters | Manzini | Eswatini | no | Historical. dna.nl: last letter for Manzini around 1996–2010. |
+| H | suffix | letters | Hhohho | Eswatini | yes | Last letter in the current format, in use since 2010; example: JSD 136 AH. Regional capital: Mbabane. |
+| L | suffix | letters | Lubombo | Eswatini | yes | Last letter in the current format, in use since 2010. Regional capital: Siteki. |
+| M | suffix | letters | Manzini | Eswatini | yes | Last letter in the current format, in use since 2010; example: JSD 136 AM. |
+| S | suffix | letters | Shiselweni | Eswatini | yes | Last letter in the current format, in use since 2010. Regional capital: Nhlangano. |
+| G | suffix | letters | Hhohho | Eswatini | no | Historical. dna.nl: last letter for Hhohho, about 1994–2010; regional capital: Pigg's Peak. |
+| N | suffix | letters | Manzini | Eswatini | no | Historical. dna.nl: last letter for Manzini, about 1996–2010. |

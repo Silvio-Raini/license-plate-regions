@@ -4,7 +4,7 @@
 
 **Historical codes recorded:**
 - Second letter 1974–2009, `position: embedded` (26 letters). The first letter indicated the vehicle type.
-- `Y` from 2010 onwards also appears as a historical record for the former zone of Ayacucho, Huancavelica and Ica.
+- `Y` (from 2010) also appears as a historical record for the former zone of Ayacucho, Huancavelica and Ica.
 
 **Special cases:**
 - `E` denotes special plates and is not a regional code.

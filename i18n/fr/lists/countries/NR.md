@@ -1,18 +1,18 @@
 # Nauru (NR)
 
-- Continent: Océanie
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`NR.json`](../../data/countries/NR.json)
-- Notes: [`NR.md`](../../notes/NR.md)
-- Sources: [`NR.md`](../../sources/NR.md)
+- Continent : Océanie
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`NR.json`](../../data/countries/NR.json)
+- Notes : [`NR.md`](../../notes/NR.md)
+- Sources : [`NR.md`](../../sources/NR.md)
 
 ## Informations complémentaires
 
 # Nauru (NR)
 
-**Actuellement:** Depuis 2015, format ABC 123. Avant cela, numérique. Pas de code région. Nauru a des districts, mais les sources consultées ne mentionnent pas les codes de district sur la plaque.
+**Actuel :** Depuis 2015, format ABC 123. Auparavant, format numérique. Aucun code régional. Nauru compte des districts, mais les sources consultées ne mentionnent aucun code de district sur la plaque.
 
-**Lacunes:** Aucun identifiant de région historique trouvé.
+**Lacunes :** Aucun identifiant régional historique trouvé.
 
 ## Sources
 
@@ -20,6 +20,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nauru
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

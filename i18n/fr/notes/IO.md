@@ -6,7 +6,7 @@
 
 **Activité :** La photo la plus récente datée ici est une photo de police du 21 octobre 2008 montrant `BIOT 2`, `BIOT 3` et `BIOT 5`. Aucune liste officielle des nouvelles attributions en cours n'a été trouvée.
 
-**Non enregistré :** `CUSTOMS`, `BRIT REP`, `VEH MECH`, `CO-1`, `NGC` et `AP` sont des inscriptions de fonction ou de série sans signification géographique attestée. Les numéros seuls des débuts, sans indication de lieu, ne sont pas des codes régionaux. Les faux présents dans la galerie Francoplaque sont exclus.
+**Non enregistré :** `CUSTOMS`, `BRIT REP`, `VEH MECH`, `CO-1`, `NGC` et `AP` sont des inscriptions de fonction ou de série sans signification géographique attestée. Les simples numéros de la première époque, sans indication de lieu, ne sont pas des codes régionaux. Les faux présents dans la galerie Francoplaque sont exclus.
 
 **Statut :** La souveraineté sur les îles Chagos est contestée. Le traité du 22 mai 2025 entre le Royaume-Uni et Maurice n'est pas en vigueur. Le fichier reste sous ISO IO.
 

@@ -9,5 +9,5 @@
 **Historical:** ŠT (Štip, until 2012), TV (Titov Veles, now VE).
 
 **Gaps**
-- It is uncertain until when TV was issued (around 1996 or 1999).
+- The date until which TV was issued is uncertain (around 1996 or 1999).
 - The amending regulation concerning PE was not checked in the original.

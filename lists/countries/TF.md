@@ -1,4 +1,4 @@
-# French Southern Territories (TF)
+# French Southern and Antarctic Lands (TF)
 
 - Continent: Antarctica
 - Records: 2 (0 active, 2 inactive)
@@ -8,26 +8,26 @@
 
 ## Further information
 
-# French Southern Territories (TF)
+# French Southern and Antarctic Lands (TF)
 
-2 entries, both historical: `K` and `KER`.
+2 records, both historical: `K` and `KER`.
 
-**Current:** Only on the Kerguelen (Port-aux-Français) vehicles are marked, all belong to the TAAF administration. Format since 1996: two digits for the year plus the last four digits of the chassis number, often with F-Euro bars, because the plates come from La Réunion. No regional code. A forum article from 2024 says that now no new plates are issued. This could not be confirmed.
+**Current:** Vehicles carry plates only on Kerguelen (Port-aux-Français); all belong to the TAAF administration. Format since 1996: two digits for the year plus the last four digits of the chassis number, often with an F Euroband, because the plates come from La Réunion. No regional code. A 2024 forum post takes the view that no new plates at all are issued anymore. This could not be confirmed.
 
 **Historical:**
 - `K 000`: late 1960s/early 1970s. K = Kerguelen.
-- `KER CS 0000`, `KER MR 0000`, `0000 ST KER`: 1980s to mid-1990s. `KER` stands as an entry (prefix), although it also occurs re-enacted.
+- `KER CS 0000`, `KER MR 0000`, `0000 ST KER`: 1980s to mid-1990s. `KER` is listed as a single record (prefix), although it also occurs at the end.
 
-**Other areas:** On Crozet, Amsterdam and in Adélieland (ISO: AQ) no registrations according to francoplaque.
+**Other territories:** According to francoplaque, no registrations on Crozet or Amsterdam or in Adélie Land (ISO: AQ).
 
-**SIV:** Only départements of a region are permitted as a French territorial identifier (right-hand blue band). `984` is therefore not provided for under Art. 9 of the Arrêté of 9 February 2009 and is not recorded. Corresponding stickers are unofficial.
+**SIV:** Only départements of a region are permitted as a French territorial identifier (right-hand blue band). `984` is therefore not provided for under Art. 9 of the Arrêté of 9 February 2009 and is not recorded. Such stickers are unofficial.
 
 ## Gaps
 
-- meaning of `MR` and `ST` is not documented. `CS` (Chef de Station), `AS` and `CD` are according to francoplaque function abbreviations, no regions.
+- Meaning of `MR` and `ST` not documented. According to francoplaque, `CS` (Chef de Station), `AS` and `CD` are codes for functions, not regions.
 - Exact start and end dates of `K` and `KER` not documented.
-- For the Îles Éparses (part of the TAAF) no information on marks found.
-- An official TAAF source was not found. The 1969 order cited in francoplaque was not available.
+- No information on license plates found for the Îles Éparses (part of the TAAF).
+- No official TAAF source was found. The 1969 internal instruction cited by francoplaque could not be retrieved.
 
 ## Sources
 
@@ -35,16 +35,16 @@
 
 - https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html
-- http://stni.free.fr/outre_mer/TAAF/TAAFphotos.html (Photos K 102, KER CS 1301, KER MR 1289, 1309 ST KER reviewed)
+- http://stni.free.fr/outre_mer/TAAF/TAAFphotos.html (photos K 102, KER CS 1301, KER MR 1289, 1309 ST KER checked)
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://globallicenseplates.com/fr/countries/french-southern-and-antarctic-lands/
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1g0rsq0/savoie_73_france_plus_local_plates_through/
 - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041887883
 - https://en.wikipedia.org/wiki/ISO_3166-2:TF
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | no | Historical, documented for the late 1960s/early 1970s. Format K 000 (first digit = vehicle type); internal fleet in Port-aux-Français. |
-| KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | no | Historical, 1980s to mid-1990s. Format e.g. KER CS 0000 or KER MR 0000; also suffixed (0000 ST KER). |
+| K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | no | Historical, documented for the late 1960s/early 1970s. Format K 000 (first digit = vehicle type); internal fleet at Port-aux-Français. |
+| KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | no | Historical, 1980s to mid-1990s. Format e.g. KER CS 0000 or KER MR 0000; also at the end (0000 ST KER). |

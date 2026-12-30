@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Bonaire, Sint Eustatius und Saba (BQ)
+# Karibische Niederlande (BQ)
 
 **Aktuell:** Personenwagen beginnen mit dem Inselbuchstaben: B Bonaire, E Sint Eustatius, S Saba. Der Inselname steht zusätzlich auf dem Schild.
 

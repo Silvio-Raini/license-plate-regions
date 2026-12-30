@@ -10,11 +10,11 @@
 
 # Montserrat (MS)
 
-**Current:** First letter indicates the type of vehicle (M private, R rental, H taxi).
+**Current:** The first letter indicates the vehicle type (M private, R rental, H taxi).
 
-**Historical:** No Parish Codes found.
+**Historical:** No parish codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

@@ -12,7 +12,7 @@ Les noms de comté utilisés comme codes suivent l'orthographe officielle des li
 
 - **Alabama :** numéro de comté 1–67 au début. 1 Jefferson, 2 Mobile, 3 Montgomery, 4–67 par ordre alphabétique. Depuis 1941, avec une interruption en 1976–1981.
 - **Connecticut :** 140 codes municipaux sur les plaques municipales, pas sur les voitures particulières standard.
-- **Florida :** nom du comté en bas, proposé en option à la place de Sunshine State ou In God We Trust. Non disponible dans Miami-Dade County. Nom historique Dade jusque vers 1994.
+- **Florida :** nom du comté en bas, proposé en option à la place de Sunshine State ou In God We Trust. Non disponible pour Miami-Dade County. Nom historique Dade jusque vers 1994.
 - **Georgia :** nom du comté en bas depuis 1971, avec In God We Trust en option.
 - **Hawaii :** première lettre. H/Z Hawaiʻi, K Kauaʻi, M/L Maui, les autres lettres sauf I, O, Q Honolulu.
 - **Idaho :** code de comté depuis 1945, p. ex. 1A Ada, 10B Butte, V Valley.
@@ -36,7 +36,7 @@ Arizona : codes de comté 1922–1944 et noms de comté 1936–1938 ; Arkansas 1
 
 - Alabama 1976–1981 : comté sur un autocollant, libellé non attesté.
 - Arizona 1929 : blocs de numéros sans liste de codes ; 1930–31 : la lettre en haut à gauche est enregistrée ; 1945–1946 : codage par comté, mais sans liste ; 1947–1958 : uniquement allaboutlicenseplates.
-- Arkansas : ShopLicensePlates et allaboutlicenseplates concordent sur l'attribution des numéros, mais pas sur l'année du changement (1961 et 1963).
+- Arkansas : ShopLicensePlates et allaboutlicenseplates concordent sur l'attribution des numéros, mais pas sur l'année du changement (1961 et 1963 respectivement).
 - California : 1921–1928 uniquement des blocs de numéros, non enregistrés comme codes. 1930 tiré de California Highways and Public Works. 1932–1933 uniquement allaboutlicenseplates. 1934–1940 et les bureaux ultérieurs ne sont couverts que de façon lacunaire et n'ont donc pas été inclus. allaboutlicenseplates écrit par ailleurs que California n'a jamais utilisé de codes de comté ; les lettres des bureaux ne sont pas des codes de comté.
 - Colorado : le tableau de Wikipédia des blocs effectivement attribués ne contient ni I, ni O, ni Q. Il n'est pas indiqué séparément si certaines combinaisons avec I/O sont apparues à partir de juillet 1992.
 - Iowa 1922–1927 : uniquement allaboutlicenseplates. La liste des comtés de Wikipédia affirme que le numéro alphabétique était déjà en vigueur en 1922–1978 ; le tableau des plaques la contredit pour les premières années. Les blocs de lettres d'Iowa 1985–1996 n'ont pas été inclus, car les listes de collectionneurs sont contradictoires.
@@ -54,7 +54,7 @@ Les États qui n'ont pas d'entrée propre dans le fichier JSON n'ont, sur les pl
 
 ### Systèmes actuels
 
-- **Nebraska :** numéro de comté avant le trait d'union dans 90 comtés. Douglas (1), Lancaster (2) et Sarpy (59) utilisent le format ABC 123 depuis 2002. Les mêmes numéros restent actifs sur les « message plates » de comté.
+- **Nebraska :** numéro de comté avant le trait d'union dans 90 comtés. Douglas (1), Lancaster (2) et Sarpy (59) utilisent le format ABC 123 depuis 2002. Les mêmes numéros restent actifs sur les County Message Plates.
 - **Wyoming :** numéro de comté 1–23 sur le bord gauche, toujours attribué. 99 est une plaque de voiture de location et n'est pas inclus.
 - **South Dakota :** numéro de comté depuis 1987, selon le système de 1956. 66 numéros actifs. Washabaugh (66) a pris fin en 1983.
 - **Ohio :** le nom du comté sur l'autocollant du bas est la règle. Le numéro 01–88 reste disponible sur demande et sur les plaques spéciales. Les deux formes sont actives.
@@ -69,7 +69,7 @@ Les États qui n'ont pas d'entrée propre dans le fichier JSON n'ont, sur les pl
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981 : codes alphabétiques, plages développées en détail.
 - New Jersey 1926–1938 : lettres seules ; 1939–1958 : blocs à deux lettres.
 - New Mexico : numéros 1947–1974, puis nom du comté sur l'autocollant du haut jusqu'après 1996. Cibola n'a été créé qu'en 1981.
-- New York : en 1922–1970, le comté était contenu dans les séries attribuées, avec de nombreuses exceptions. C'est l'attribution initiale de 1973 qui a été développée en détail.
+- New York : en 1922–1970, le comté était indiqué implicitement par les séries attribuées, avec de nombreuses exceptions. C'est l'attribution initiale de 1973 qui a été développée en détail.
 - Oklahoma : numéros 1940–1962, deux lettres 1963–1982, trois lettres jusqu'en 2009, abréviation du comté sur l'autocollant du mois jusqu'en 2024. En 1939, des blocs de séries étaient attribués par comté et par antenne.
 - Tennessee : numéros de comté 1939–1965 et 1971–1988 ; entre ces deux périodes, nom du comté sur l'autocollant.
 - South Dakota : numéros 1925–1955, lettres 1976–1980, nom du comté sur l'autocollant du haut 1981–1986.

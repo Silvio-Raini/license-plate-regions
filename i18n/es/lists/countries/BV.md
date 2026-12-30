@@ -10,11 +10,11 @@
 
 # Isla Bouvet (BV)
 
-**Resultado:** `[]`. Sin matrículas ni códigos de región.
+**Resultado:** `[]`. Sin placas ni códigos regionales.
 
-**Antecedentes:** Sideland noruego deshabitado, reserva natural desde 1971, sin carreteras. Sólo estancias de investigación ocasionales (estación Noruega).
+**Contexto:** Dependencia noruega deshabitada, reserva natural desde 1971, sin carreteras. Solo estancias de investigación ocasionales (estación Norvegia).
 
-**Lagunas:** No se encontró ninguna declaración oficial noruega específicamente sobre las matrículas.
+**Lagunas:** No se encontró ninguna declaración oficial noruega específicamente sobre placas de matrícula.
 
 ## Fuentes
 
@@ -23,6 +23,6 @@
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - https://www.freight-academy.com/en/information/land/bv
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

@@ -13,8 +13,8 @@ Les **codes de bureau prévus** comme `AD` Adenta ou `KM` Kumasi relèvent du sy
 **Non enregistré :** `CD`, `GA`, `GP`, `FS`, `PS`, `GV` et `GVA`–`GVD`, `GGV`, `FZB`, `DV`, `DP`.
 
 **Lacunes :**
-- Si `GR` fait encore l'objet de nouvelles attributions aujourd'hui.
+- Question de savoir si `GR` fait encore l'objet de nouvelles attributions aujourd'hui.
 - Codes propres aux régions de 2018, à l'exception de Bono et Bono East.
 - Correspondance complète entre chaque préfixe actuel et un bureau de la DVLA. Seuls les neuf bureaux de 2020 sont nommés.
 - `AB` et le `GN` historique uniquement dans l'une des deux listes historiques.
-- Matriculas del Mundo présente un système à partir de 2027 comme déjà en vigueur. Cela contredit la suspension et le maintien de la délivrance de plaques portant l'année, et n'a pas été retenu.
+- Matriculas del Mundo présente comme déjà en vigueur un système prévu à partir de 2027. Cela contredit la suspension et le maintien de la délivrance de plaques portant l'année, et n'a pas été retenu.

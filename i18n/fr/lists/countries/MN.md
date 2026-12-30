@@ -1,26 +1,26 @@
 # Mongolie (MN)
 
-- Continent: Asie
-- Entrées: 32 (29 actifs, 3 inactifs)
-- Données: [`MN.json`](../../data/countries/MN.json)
-- Notes: [`MN.md`](../../notes/MN.md)
-- Sources: [`MN.md`](../../sources/MN.md)
+- Continent : Asie
+- Entrées : 32 (29 actives, 3 inactives)
+- Données : [`MN.json`](../../data/countries/MN.json)
+- Notes : [`MN.md`](../../notes/MN.md)
+- Sources : [`MN.md`](../../sources/MN.md)
 
 ## Informations complémentaires
 
 # Mongolie (MN)
 
-**Actuellement:** quatre chiffres et trois lettres cyrilliques. Les deux premières lettres nomment l'aimag, la capitale ou le district (`position: suffix`) ; le troisième est une série.
+**Actuel :** quatre chiffres et trois lettres cyrilliques. Les deux premières lettres désignent l'aimag, la capitale ou le district (`position: suffix`) ; la troisième correspond à une série.
 
-**Cas particuliers:**
-- Oulan-Bator a cinq abréviations, Baganuur (БР) et Nalaikh (НА) ; la ville de Sükhbaatar (СБ) est différente de la province (СҮ).
-- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25 juillet 2026) prévoit des plaques d'immatriculation sans référence régionale ; les anciens numéros restaient valables. Il n’existe aucune preuve d’entrée en vigueur. Le règlement d'immatriculation de septembre 2026 fait toujours référence au MNS 4410:2002.
-- Un changement politique est en cours à Oulan-Bator en décembre 2026 ; les abréviations elles-mêmes ne les affectent pas.
+**Cas particuliers :**
+- Ulaanbaatar a cinq codes, Baganuur (БР) et Nalaikh (НА) ont les leurs ; la ville de Sükhbaatar (СБ) se distingue de la province (СҮ).
+- Le projet de norme MNS 4410:2026 (consultation jusqu'au 25.07.2026) prévoit des plaques sans référence régionale ; les anciens numéros resteraient valables. Aucune entrée en vigueur n'est attestée. Le règlement d'immatriculation de septembre 2026 renvoie encore à la norme MNS 4410:2002.
+- Un changement de politique concernant l'attribution à Ulaanbaatar est en cours en décembre 2026 ; il ne touche pas les codes eux-mêmes.
 
-**Lacunes / incertitudes:**
-- ГО, ЧО, ЭТ : documentés uniquement par Wikipédia allemand.
-- БР, НА, СБ et УН/УА/УЕ/УК sont absents de Wikipédia mongol ; documenté par Wikipédia anglais et allemand et par les catalogues de plaques d'immatriculation.
-- Les abréviations militaires et frontalières (ЦАБ, ХЦА) et diplomates (ДК) sont omises.
+**Lacunes / incertitudes :**
+- ГО, ЧО, ЭТ : attestés uniquement par Wikipédia en allemand.
+- БР, НА, СБ et УН/УА/УЕ/УК sont absents de Wikipédia en mongol ; attestés par Wikipédia en anglais et en allemand ou par des catalogues de plaques d'immatriculation.
+- Les codes des militaires et des troupes frontalières (ЦАБ, ХЦА) ainsi que les diplomates (ДК) sont omis.
 
 ## Sources
 
@@ -36,15 +36,15 @@
 - https://legalinfo.mn/mn/detail?lawId=17438933784542&showType=1
 - https://www.egov.mn/mn/article/niisleld-avtomashiny-dugaar-olgoltyg-hyazgaarlasan-zhurmyg-cuclah-uurgiig-zam-teevriin-saidad-ogloo
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| УБ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur et Nalaikh. |
-| УН | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur et Nalaikh. |
-| УА | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur et Nalaikh. |
-| УЕ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur et Nalaikh. |
-| УК | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur et Nalaikh. |
+| УБ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УН | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УА | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УЕ | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
+| УК | suffix | letters | Ulaanbaatar | Mongolei | oui | Deux premières lettres du groupe de trois ; sans Baganuur ni Nalaikh. |
 | БР | suffix | letters | Baganuur | Ulaanbaatar | oui | District périphérique de la capitale. |
 | НА | suffix | letters | Nalaikh | Ulaanbaatar | oui | District périphérique de la capitale. |
 | АР | suffix | letters | Arkhangai | Mongolei | oui |  |

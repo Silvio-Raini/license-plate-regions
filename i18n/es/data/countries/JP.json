@@ -129,7 +129,7 @@
   {"country_code": "JP", "code": "久留米", "position": "prefix", "code_type": "letters", "region_name": "Kurume", "parent_region": "Fukuoka", "is_active": true, "notes": ""},
   {"country_code": "JP", "code": "筑豊", "position": "prefix", "code_type": "letters", "region_name": "Chikuho", "parent_region": "Fukuoka", "is_active": true, "notes": ""},
   {"country_code": "JP", "code": "佐賀", "position": "prefix", "code_type": "letters", "region_name": "Saga", "parent_region": "Saga", "is_active": true, "notes": ""},
-  {"country_code": "JP", "code": "長崎", "position": "prefix", "code_type": "letters", "region_name": "Nagasaki", "parent_region": "Nagasaki", "is_active": true, "notes": "También lo expide la oficina de Izuhara (Tsushima)."},
+  {"country_code": "JP", "code": "長崎", "position": "prefix", "code_type": "letters", "region_name": "Nagasaki", "parent_region": "Nagasaki", "is_active": true, "notes": "También expedido por la oficina de Izuhara (Tsushima)."},
   {"country_code": "JP", "code": "佐世保", "position": "prefix", "code_type": "letters", "region_name": "Sasebo", "parent_region": "Nagasaki", "is_active": true, "notes": ""},
   {"country_code": "JP", "code": "熊本", "position": "prefix", "code_type": "letters", "region_name": "Kumamoto", "parent_region": "Kumamoto", "is_active": true, "notes": ""},
   {"country_code": "JP", "code": "大分", "position": "prefix", "code_type": "letters", "region_name": "Oita", "parent_region": "Oita", "is_active": true, "notes": ""},

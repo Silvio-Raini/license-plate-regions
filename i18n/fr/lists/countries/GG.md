@@ -1,20 +1,20 @@
 # Guernesey (GG)
 
-- Continent: Europe
-- Entrées: 1 (1 actifs, 0 inactifs)
-- Données: [`GG.json`](../../data/countries/GG.json)
-- Notes: [`GG.md`](../../notes/GG.md)
-- Sources: [`GG.md`](../../sources/GG.md)
+- Continent : Europe
+- Entrées : 1 (1 active, 0 inactive)
+- Données : [`GG.json`](../../data/countries/GG.json)
+- Notes : [`GG.md`](../../notes/GG.md)
+- Sources : [`GG.md`](../../sources/GG.md)
 
 ## Informations complémentaires
 
-# Guernesey (GG)
+# GG (Guernesey)
 
 1 entrée, active.
 
-- Guernesey même : uniquement des chiffres (jusqu'à cinq), pas de code régional.
+- Guernsey proprement dit : chiffres uniquement (jusqu'à cinq), pas de code régional.
 - Alderney : `AY 1234`. Le site officiel d'Alderney ne mentionne pas le préfixe ; attesté par Wikipédia et des sites de collectionneurs.
-- Sercq et Herm n'autorisent aucun véhicule à moteur hormis les tracteurs ; pas d'abréviation.
+- Sark et Herm n'autorisent aucun véhicule à moteur, à l'exception des tracteurs ; pas de code.
 
 ## Sources
 
@@ -27,8 +27,8 @@
 - https://alderney.gov.gg/article/179111/Vehicle-ownership
 - https://www.gov.gg/RegistrationNumbers
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | oui | Île d'Aurigny ; AY suivi de quatre chiffres au maximum. Guernesey même n'utilise que des chiffres. |
+| AY | prefix | letters | Alderney | Bailiwick of Guernsey | oui | Île d'Alderney ; AY suivi de quatre chiffres au maximum. Guernsey proprement dit n'utilise que des chiffres. |

@@ -1,30 +1,30 @@
 # Papouasie-Nouvelle-Guinée (PG)
 
-- Continent: Océanie
-- Entrées: 21 (21 actifs, 0 inactifs)
-- Données: [`PG.json`](../../data/countries/PG.json)
-- Notes: [`PG.md`](../../notes/PG.md)
-- Sources: [`PG.md`](../../sources/PG.md)
+- Continent : Océanie
+- Entrées : 21 (21 actives, 0 inactive)
+- Données : [`PG.json`](../../data/countries/PG.json)
+- Notes : [`PG.md`](../../notes/PG.md)
+- Sources : [`PG.md`](../../sources/PG.md)
 
 ## Informations complémentaires
 
 # Papouasie-Nouvelle-Guinée (PG)
 
-**Actuellement:** Depuis 1993 environ, la première lettre de la série ABC 123 désigne la province de l'édition. Jiwaka utilise le préfixe JWK. Selon Wikipédia, les plaques d'immatriculation des motos sont des éditions nationales ; un échantillon CA-003 indique seulement une série provinciale planifiée.
+**Actuel :** Depuis environ 1993, la première lettre de la série ABC 123 indique la province de délivrance. Jiwaka utilise le préfixe JWK. Selon Wikipédia, les plaques de moto relèvent de séries nationales ; un spécimen CA-003 laisse seulement supposer une série provinciale en projet.
 
-**Non enregistré:**
-- A était la série nationale de 1975 à 1993 environ et ne désigne pas une province.
-- P est réservé aux véhicules du gouvernement provincial, Z au gouvernement national. Q n'est pas émis.
-- Taxi T, PMV P, Hire H et Trailer TR sont des types de véhicules.
-- Diplomates DC et Consulats CC.
+**Non enregistré :**
+- A était la série nationale de 1975 à environ 1993 et ne désigne aucune province.
+- P est réservé aux véhicules des gouvernements provinciaux, Z au gouvernement national. Q n'est pas attribué.
+- Taxi T, PMV P, Hire H et remorque TR sont des types de véhicules.
+- Diplomates DC et consulats CC.
 
-**Lacunes:**
-- Aucune liste officielle de Motor Vehicle Insurance Limited n'a été trouvée. L'attribution suit Wikipédia, retenue contre deux listes secondaires.
-- H : Wikipédia « Highlands Province », autres listes « Western Highlands ». Le nom Wikipédia est dans le jeu de données, la contradiction est notée dans les notes.
-- W : Wikipédia « Wewak Province », autres listes « East Sepik ». Noté également.
-- Enga : aucune lettre distincte utilisée.
-- Les plaques territoriales historiques TP (Territoire de Papouasie), TNG (Territoire de Nouvelle-Guinée) et TP&NG sont mentionnés dans Wikipédia, mais la position exacte sur la plaque n'y est pas décrite. Par conséquent, non enregistré comme objet de code.
-- La série spéciale Bougainville ABA/ABB de 2010 est une série promotionnelle, et non un code provincial supplémentaire en dehors de U.
+**Lacunes :**
+- Aucune liste officielle de Motor Vehicle Insurance Limited n'a été trouvée. La correspondance suit Wikipédia, après comparaison avec deux listes secondaires.
+- H : Wikipédia « Highlands Province », d'autres listes « Western Highlands ». Le jeu de données reprend la dénomination de Wikipédia ; la contradiction est signalée dans les notes.
+- W : Wikipédia « Wewak Province », d'autres listes « East Sepik ». Signalé de la même manière.
+- Enga : aucune lettre propre attestée.
+- Les marques territoriales historiques TP (Territory of Papua), TNG (Territory of New Guinea) et TP&NG sont mentionnées dans Wikipédia, mais leur emplacement exact sur la plaque n'y est pas décrit. Elles n'ont donc pas été enregistrées comme objets de type code.
+- La série spéciale ABA/ABB de Bougainville de 2010 est une série promotionnelle, et non un code provincial qui viendrait s'ajouter à U.
 
 ## Sources
 
@@ -36,28 +36,28 @@
 - https://openvan.camp/en/license-plates/papua-new-guinea
 - https://plateatlas.org/countries/pg/w/
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | National Capital District | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Port Moresby. Depuis environ 1993, première lettre de la série. |
-| C | prefix | letters | Central Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| D | prefix | letters | Western Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia : Western (Fly) Province. |
-| E | prefix | letters | Eastern Highlands Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| F | prefix | letters | Milne Bay Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| G | prefix | letters | Gulf Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| H | prefix | letters | Highlands Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Highlands Province » et n'attribue la lettre à aucune province actuelle en particulier. D'autres sources secondaires assimilent H à Western Highlands. Enga n'a pas de lettre propre dans les listes consultées. |
-| I | prefix | letters | Chimbu Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia : Chimbu/Simbu Province. |
-| J | prefix | letters | Manus Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia : Manus Island. |
-| JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Préfixe à trois lettres, et pas seulement la première lettre. |
-| K | prefix | letters | West New Britain Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| L | prefix | letters | Morobe Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Plaques Euro-Flag souvent avec le drapeau provincial de Morobe. |
-| M | prefix | letters | Madang Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Plaques Euro-Flag souvent avec le drapeau provincial de Madang. |
-| N | prefix | letters | New Ireland Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| O | prefix | letters | Oro Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| R | prefix | letters | East New Britain Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| S | prefix | letters | Southern Highlands Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
-| T | prefix | letters | Hela Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Depuis la création de la province ; Wikipédia répertorie T parmi les lettres provinciales. |
-| U | prefix | letters | Autonomous Region of Bougainville | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Bouganville ». |
-| V | prefix | letters | West Sepik Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia : West Sepik/Sandaun. Nom ISO West Sepik, anciennement Sandaun. |
-| W | prefix | letters | Wewak Province | Papua-Neuguinea | oui | Actuellement dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Wewak Province ». Wewak est la capitale d'East Sepik. D'autres sources secondaires assimilent W à East Sepik. Le nom officiel de la province est East Sepik. |
+| B | prefix | letters | National Capital District | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Port Moresby. Première lettre de la série depuis environ 1993. |
+| C | prefix | letters | Central Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| D | prefix | letters | Western Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Western (Fly) Province. |
+| E | prefix | letters | Eastern Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| F | prefix | letters | Milne Bay Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| G | prefix | letters | Gulf Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| H | prefix | letters | Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Highlands Province » et n'attribue la lettre à aucune province actuelle en particulier. D'autres sources secondaires assimilent H à Western Highlands. Enga n'a pas de lettre propre dans les listes consultées. |
+| I | prefix | letters | Chimbu Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Chimbu/Simbu Province. |
+| J | prefix | letters | Manus Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : Manus Island. |
+| JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Préfixe à trois lettres, et pas seulement la première lettre. |
+| K | prefix | letters | West New Britain Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| L | prefix | letters | Morobe Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Morobe. |
+| M | prefix | letters | Madang Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. Les plaques Euro-Flag portent souvent le drapeau provincial de Madang. |
+| N | prefix | letters | New Ireland Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| O | prefix | letters | Oro Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| R | prefix | letters | East New Britain Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| S | prefix | letters | Southern Highlands Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis environ 1993. |
+| T | prefix | letters | Hela Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Depuis la création de la province ; Wikipédia répertorie T parmi les lettres provinciales. |
+| U | prefix | letters | Autonomous Region of Bougainville | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Bouganville ». |
+| V | prefix | letters | West Sepik Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia : West Sepik/Sandaun. Nom ISO West Sepik, anciennement Sandaun. |
+| W | prefix | letters | Wewak Province | Papua-Neuguinea | oui | Actuel dans les séries privées et commerciales, format ABC 123. Wikipédia écrit « Wewak Province ». Wewak est la capitale d'East Sepik. D'autres sources secondaires assimilent W à East Sepik. Le nom officiel de la province est East Sepik. |

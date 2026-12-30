@@ -10,13 +10,13 @@
 
 # Guinea-Bissau (GW)
 
-**Current:** Since 2006 four numbers and two letters, often a date field on the right. Matriculas del Mundo says the first letter denotes the region, but does not specify any assignment. Groups of letters seen appear like a continuous series. Without a code list, there are no current entries.
+**Current:** Since 2006, four digits and two letters, often with a date field on the right. Matriculas del Mundo says the first letter denotes the region but gives no mapping. The letter groups seen look like a sequential series. Without a code list, no current records.
 
-**Historical:** Author and Book Info: End codes `CA` Bissau, `E` East, `N` North, `S` South. The German Wikipedia confirms a region abbreviation since 1989 without mentioning the codes. The entries are based on the collectors' list and are listed as historical because the current meaning of the letters has not been confirmed.
+**Historical:** Author and Book Info: end codes `CA` Bissau, `E` East, `N` North, `S` South. German Wikipedia confirms a regional code since 1989 without naming the codes. The records are based on the collector's list and are listed as historical because the present meaning of the letters is unconfirmed.
 
-**Colonial:** The letter `G` indicated Portuguese Guinea as a whole, not an internal region. Not recorded.
+**Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current assignment of letters; Period in which `CA`/`E`/`N`/`S` applied; official Portuguese region names on the old plates.
+**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.
 
 ## Sources
 
@@ -28,11 +28,11 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
 - https://globallicenseplates.com/en/countries/guinea-bissau/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CA | suffix | letters | Bissau | Guinea-Bissau | no | Historical: Author and Book Info, Centro Autonomo Bissau. The German Wikipedia says that since 1989 two letters have stood for the region, without a list. |
-| E | suffix | letters | Leste | Guinea-Bissau | no | Historically: a final letter E for the east, capital according to the collector's list Bafatá. Portuguese administrative name of the source: East. |
-| N | suffix | letters | Norte | Guinea-Bissau | no | Historical: Final letter N for the north, capital according to the collector's list Teixeira Pinto. |
-| S | suffix | letters | Sul | Guinea-Bissau | no | Historically: Final letter S for the south, capital according to the collector's list Bolama. |
+| CA | suffix | letters | Bissau | Guinea-Bissau | no | Historical: Author and Book Info, Centro Autónomo Bissau. German Wikipedia says that two letters have stood for the region since 1989, but gives no list. |
+| E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Portuguese administrative designation in the source: East. |
+| N | suffix | letters | Norte | Guinea-Bissau | no | Historical: final letter N for the North, main town Teixeira Pinto according to the collector's list. |
+| S | suffix | letters | Sul | Guinea-Bissau | no | Historical: final letter S for the South, main town Bolama according to the collector's list. |

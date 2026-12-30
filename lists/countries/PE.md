@@ -10,23 +10,23 @@
 
 # Peru (PE)
 
-**Current:** Placa Única Nacional de Rodaje since January 2010. For cars, trucks and trailers, the first letter is the SUNARP registration zone (19 letters, active). Since December 1, 2026, the same applies to motorcycles (seven characters, DS 021-2024-MTC). The zones often combine several departments; Appendix II is relevant, not the outdated Wikipedia tables (where W without Huancavelica and Y with Ayacucho and Huancavelica).
+**Current:** Placa Única Nacional de Rodaje since January 2010. For passenger cars, trucks and trailers, the first letter indicates the SUNARP registry zone (19 letters, active). Since 1.12.2026 the same has applied to motorcycles (seven characters, DS 021-2024-MTC). The zones often group several departamentos; Annex II is authoritative, not the outdated Wikipedia tables (which still show W without Huancavelica and Y with Ayacucho and Huancavelica).
 
-**Historically recorded:**
-- Second letter 1974-2009, `position: embedded` (26 letters). The first letter was the type of vehicle.
-- `Y` from 2010 additionally as a historical entry for the former Ayacucho, Huancavelica and Ica zones.
+**Historical codes recorded:**
+- Second letter 1974–2009, `position: embedded` (26 letters). The first letter indicated the vehicle type.
+- `Y` (from 2010) also appears as a historical record for the former zone of Ayacucho, Huancavelica and Ica.
 
 **Special cases:**
-- `E` indicates special plates and is not a region code.
-- Motorcycles until November 30, 2026: zone letter at the end (sixth character). The current position is `prefix` in the data set.
-- `K` follows in Zona II after exhaustion of `M`.
-- Loreto is divided: Iquitos `L`, Yurimaguas `S`.
+- `E` denotes special plates and is not a regional code.
+- Motorcycles until 30.11.2026: zone letter at the end (sixth character). The dataset gives the present position `prefix`.
+- In Zona II, `K` follows once `M` is exhausted.
+- Loreto is split: Iquitos `L`, Yurimaguas `S`.
 
 **Gaps:**
-- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were only for motorcycles from May 18th. released by RD 0013-2026-MTC/18 until November 30, 2026. It is not documented whether plates were issued with this and whether the letters will continue to apply from December 1, 2026. Appendix II continues to list it as a reserve. Not recorded.
-- The plan appendix from 2008 (other letters), which was never issued, is not recorded.
-- 1924–1973 many plates bore city names; a complete list is missing.
-- Whether `K` is already running on new car registrations today has not been confirmed independently of the regulation.
+- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were authorized by RD 0013-2026-MTC/18 for motorcycles only, from 18.5. to 30.11.2026. It is not documented whether plates bearing them were issued or whether the letters remain valid from 1.12.2026. Annex II continues to list them as reserved. Not recorded.
+- The annex of the 2008 plan (different letters), whose codes were never issued, is not recorded.
+- In 1924–1973 many plates bore city names; a complete list is lacking.
+- Whether `K` is already in use today for new registrations of passenger cars has not been confirmed independently of the regulation.
 
 ## Sources
 
@@ -43,53 +43,53 @@
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Peru)
 - https://matriculasdelmundo.com/peru.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| B | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| C | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| D | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| F | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| H | prefix | letters | Áncash | Peru | yes | Zone letter since January 2010. Zona Registral VII, offices Huaraz, Chimbote and Casma. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| I | prefix | letters | Ayacucho | Peru | yes | Zona Registral XIV. In the appendix since DS 004-2014; the zone began operations at the end of 2015. Annex 2024 lists the offices of Ayacucho, Huanta and Pichari. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| K | prefix | letters | Amazonas / Cajamarca / Lambayeque | Peru | yes | Zona Registral II. Subsequent letter after exhaustion of M. Temporarily released in 2012 by Resolución 287-2012-SUNARP/SN. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| L | prefix | letters | Loreto | Peru | yes | Zone letter since January 2010. Zona Registral IV, Iquitos Office. Yurimaguas belongs to Zona III and uses S. Since December 1, 2026, it has also been the first letter of motorcycle signs. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| M | prefix | letters | Amazonas / Cajamarca / Lambayeque | Peru | yes | Zone letter since January 2010. Zona Registral II. K follows after exhaustion of M. Since December 1st, 2026 also the first letter of the motorcycle signs. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| P | prefix | letters | Piura / Tumbes | Peru | yes | Zone letter since January 2010. Zona Registral I. Also the first letter of motorcycle signs since December 1, 2026. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| S | prefix | letters | Loreto / San Martín | Peru | yes | Zone letter since January 2010. Zona Registral III: Moyobamba, Tarapoto, Juanjuí and Yurimaguas (Loreto). Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| T | prefix | letters | La Libertad | Peru | yes | Zone letter since January 2010. Zona Registral V. Also the first letter of motorcycle signs since December 1, 2026. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| U | prefix | letters | Ucayali | Peru | yes | Zone letter since January 2010. Zona Registral VI. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| V | prefix | letters | Arequipa | Peru | yes | Zone letter since January 2010. Zona Registral XII. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| W | prefix | letters | Huancavelica / Huánuco / Junín / Pasco | Peru | yes | Zona Registral VIII. Since DS 004-2014 including Huancavelica; previously Huánuco, Junín and Pasco. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| X | prefix | letters | Apurímac / Cusco / Madre de Dios | Peru | yes | Zone letter since January 2010. Zona Registral X. Pichari is assigned to Zona XIV in Annex 2024. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| Y | prefix | letters | Ica | Peru | yes | Zona Registral XI. Since DS 004-2014 only Ica; previously also Ayacucho and Huancavelica. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
-| Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | no | Historical. First letter from January 2010; Ayacucho and Huancavelica later assigned to other zones (DS 004-2014, Zona XIV end of 2015). At that time, the last letter on motorcycles. |
-| A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| N | embedded | letters | Pasco | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
-| Y | embedded | letters | Loreto / Ucayali | Peru | no | Historical 1974–2009. Second letter for Loreto and Ucayali; the first letter indicated the type of vehicle. |
-| Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
+| A | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| B | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| C | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| D | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| F | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| H | prefix | letters | Áncash | Peru | yes | Zone letter since January 2010. Zona Registral VII, offices in Huaraz, Chimbote and Casma. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| I | prefix | letters | Ayacucho | Peru | yes | Zona Registral XIV. In the annex since DS 004-2014; the zone began operating in late 2015. The 2024 annex lists the offices in Ayacucho, Huanta and Pichari. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| K | prefix | letters | Amazonas / Cajamarca / Lambayeque | Peru | yes | Zona Registral II. Follow-up letter once M is exhausted. Temporarily authorized in 2012 by Resolución 287-2012-SUNARP/SN. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| L | prefix | letters | Loreto | Peru | yes | Zone letter since January 2010. Zona Registral IV, office in Iquitos. Yurimaguas belongs to Zona III and uses S. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| M | prefix | letters | Amazonas / Cajamarca / Lambayeque | Peru | yes | Zone letter since January 2010. Zona Registral II. K follows once M is exhausted. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| P | prefix | letters | Piura / Tumbes | Peru | yes | Zone letter since January 2010. Zona Registral I. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| S | prefix | letters | Loreto / San Martín | Peru | yes | Zone letter since January 2010. Zona Registral III: Moyobamba, Tarapoto, Juanjuí and Yurimaguas (Loreto). Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| T | prefix | letters | La Libertad | Peru | yes | Zone letter since January 2010. Zona Registral V. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| U | prefix | letters | Ucayali | Peru | yes | Zone letter since January 2010. Zona Registral VI. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| V | prefix | letters | Arequipa | Peru | yes | Zone letter since January 2010. Zona Registral XII. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| W | prefix | letters | Huancavelica / Huánuco / Junín / Pasco | Peru | yes | Zona Registral VIII. Since DS 004-2014, includes Huancavelica; previously Huánuco, Junín and Pasco. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| X | prefix | letters | Apurímac / Cusco / Madre de Dios | Peru | yes | Zone letter since January 2010. Zona Registral X. In the 2024 annex, Pichari is assigned to Zona XIV. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| Y | prefix | letters | Ica | Peru | yes | Zona Registral XI. Since DS 004-2014, Ica only; previously also Ayacucho and Huancavelica. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since 1.12.2026, also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) for motorcycles. |
+| Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | no | Historical. First letter from January 2010; Ayacucho and Huancavelica later assigned to other zones (DS 004-2014, Zona XIV in late 2015). At the time, the last letter on motorcycles. |
+| A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| N | embedded | letters | Pasco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| Y | embedded | letters | Loreto / Ucayali | Peru | no | Historical 1974–2009. Second letter for Loreto and Ucayali; the first letter denoted the vehicle type. |
+| Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |

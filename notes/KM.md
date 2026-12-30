@@ -6,4 +6,4 @@
 
 **Not recorded:** The central series with the suffix `C` from 1975 to 1993 identified the Comoros as a whole, not an individual island. Government series `DAL`, `DAM`, `DAN` and the subdistrict letters `F`, `M`, `N`, `S` on government plates before 1993.
 
-**Gaps:** rendszam.guru cites no photograph for `MA`, `ND` and `NG`. A second list of these three codes was not found. The regional assignment is based on rendszam.guru and, for `71`/`72`/`73`, additionally on authorandbookinfo.com; a 2012 article confirms `73` as the zone designation for Ngazidja.
+**Gaps:** rendszam.guru cites no photograph for `MA`, `ND` or `NG`. No second list of these three codes was found. The regional assignment is based on rendszam.guru and, for `71`/`72`/`73`, additionally on authorandbookinfo.com; a 2012 article confirms `73` as the zone designation for Ngazidja.

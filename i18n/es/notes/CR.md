@@ -6,7 +6,7 @@
 
 ## Casos especiales
 
-- En 1961, SJ también era un código de ciudad en las placas particulares, por ejemplo SJ-12345. Según Wikipedia, durante un tiempo los primeros caracteres indicaban la ciudad de matriculación. SJ sigue activo en el transporte público; su uso particular figura como registro histórico aparte.
+- En 1961, SJ también era un código de ciudad en las placas particulares, por ejemplo SJ-12345. Según Wikipedia, durante un tiempo los primeros caracteres indicaban la ciudad de matriculación. SJ sigue activo en el transporte público; su uso en placas particulares figura como registro histórico aparte.
 - En 2006, Chevry vio los mismos siete códigos de provincia en autobuses y taxis.
 - SM, para servicios municipales de San José, solo aparece en authorandbookinfo.com y falta en la lista del CTP de 2025. No incluido.
 

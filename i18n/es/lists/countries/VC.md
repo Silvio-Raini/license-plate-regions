@@ -10,11 +10,11 @@
 
 # San Vicente y las Granadinas (VC)
 
-**Actual:** Números P plus para vehículos privados; T, H, D indican el tipo de vehículo. No hay códigos de isla para las Granadinas.
+**Actual:** P seguida de dígitos para vehículos privados; T, H, D indican el tipo de vehículo. No hay códigos de isla para las Granadinas.
 
-**Histórico:** No se encontraron códigos de región.
+**Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.
 
 ## Fuentes
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saint_Vincent_and_the_Grenadines
 - https://matriculasdelmundo.com/san-vicente-granadinas.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

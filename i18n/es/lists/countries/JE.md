@@ -8,12 +8,12 @@
 
 ## Información adicional
 
-# Jersey (JE)
+# JE (Jersey)
 
-2 entradas, ambas activas.
+2 registros, ambos activos.
 
-- No hay códigos de región dentro de la isla. J (estándar) y JSY indican Jersey en su conjunto.
-- No incluye: E (importaciones temporales), JT (remolque), placas de concesionario.
+- No hay códigos regionales dentro de la isla. J (estándar) y JSY identifican a Jersey en su conjunto.
+- No incluido: E (importaciones temporales), JT (remolques), placas de concesionario.
 
 ## Fuentes
 
@@ -25,9 +25,9 @@
 - https://www.gov.je/SiteCollectionDocuments/Travel%20and%20transport/Guide%20to%20Jersey%20registration%20plates.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Jersey
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| J | prefix | letters | Jersey | Jersey | sí | Características de toda la isla; J más hasta seis dígitos (desde alrededor de 1915). |
-| JSY | prefix | letters | Jersey | Jersey | sí | Características de toda la isla; Serie JSY 1 a JSY 999. |
+| J | prefix | letters | Jersey | Jersey | sí | Identifica a toda la isla; J seguida de hasta seis dígitos (desde aproximadamente 1915). |
+| JSY | prefix | letters | Jersey | Jersey | sí | Identifica a toda la isla; serie de JSY 1 a JSY 999. |

@@ -10,14 +10,14 @@
 
 # Honduras (HN)
 
-**System:** Since 2018, cars have had H and motorcycles have B, then two serial letters and four numbers. The series is nationwide. Before 2018, the first letter indicated the class (P private, A commercial, N government, R trailer, PP light truck), not the department.
+**System:** Since 2018, cars have carried H and motorcycles B, followed by two series letters and four digits. The series is nationwide. Before 2018, the first letter indicated the class (P private, A commercial, N government, R trailer, PP light trucks), not the departamento.
 
-**Dataset:** `[]`. Neither the current nor the older documented series contain regional codes.
+**Dataset:** `[]`. Neither the current series nor the older documented series contains regional codes.
 
 ## Gaps
 
-- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. An official list without region codes was not found.
-- Sources before 1976 are missing.
+- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. No official list without regional codes was found.
+- Sources for the period before 1976 are lacking.
 
 ## Sources
 
@@ -27,6 +27,6 @@
 - https://globallicenseplates.com/en/countries/honduras/
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

@@ -30,7 +30,7 @@
 
 ## Quellen
 
-# Quellen HU (abgerufen am 30.12.2026)
+# Quellen HU (abgerufen 30.12.2026)
 
 - https://hu.wikipedia.org/wiki/Magyarországi_forgalmi_rendszámok
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hungary

@@ -1,7 +1,7 @@
 # San Pedro y Miquelón (PM)
 
 - Continente: América del Norte
-- Registros: 3 (1 activos, 2 inactivos)
+- Registros: 3 (1 activo, 2 inactivos)
 - Datos: [`PM.json`](../../data/countries/PM.json)
 - Notas: [`PM.md`](../../notes/PM.md)
 - Fuentes: [`PM.md`](../../sources/PM.md)
@@ -10,17 +10,17 @@
 
 # San Pedro y Miquelón (PM)
 
-3 entradas: 1 activa (`SPM` como prefijo), 2 históricas (`SPM` como sufijo, `975`).
+3 registros: 1 activo (`SPM` como prefijo), 2 históricos (`SPM` como sufijo, `975`).
 
-**Actual:** Sistema propio, no el SIV francés. Desde el 7 de diciembre de 2000: `SPM` + 1-3 dígitos + letra serial. No existen códigos separados para los municipios de Saint-Pierre y Miquelon-Langlade.
+**Actual:** Sistema propio, distinto del SIV francés. Desde el 7 de diciembre de 2000: `SPM` + 1–3 dígitos + letra de serie. No hay códigos separados para los municipios de Saint-Pierre y Miquelon-Langlade.
 
-**Histórico:** Hasta 1952 solo números de serie sin códigos de área. Del 2 de enero de 1952 al 2000, el número fue `SPM`.
+**Histórico:** Hasta 1952, solo números de serie sin código territorial. Del 2 de enero de 1952 a 2000, `SPM` iba detrás del número.
 
-**975:** El código INSEE no aparece en la serie normal. Está documentado en la serie administrativa 1992-2008 y en una serie de garaje. La Wikipedia alemana escribe que se puede insertar un campo derecho con `975`. La Wikipedia en inglés muestra una placa norteamericana con `975`. Por lo tanto, no se demuestra una asignación coherente de `975` para nuevos registros; por lo tanto, la entrada se establece en `is_active: false`.
+**975:** El código INSEE no aparece en la serie normal. Está documentado en la serie administrativa 1992–2008 y en una serie de garaje. La Wikipedia en alemán escribe que puede añadirse un campo a la derecha con `975`. La Wikipedia en inglés muestra una placa norteamericana con `975`. Con ello no queda documentada una asignación sistemática de `975` en las nuevas matriculaciones; por eso el registro tiene el valor `is_active: false`.
 
-**No registrado:** `D` en la antigua serie administrativa `D 1 SPM` (letra funcional), `W` para garajes, series diplomáticas y de autoridad.
+**No registrado:** `D` en la antigua serie administrativa `D 1 SPM` (letra de función), `W` para garajes, series diplomáticas y de organismos públicos.
 
-**Lagunas:** No se ha podido aclarar oficialmente si las nuevas placas de hoy tienen regularmente un jardín derecho con `975`. La serie `SPM … W` para talleres sólo está formulada como “estaría reservada” en la Wikipedia francesa.
+**Lagunas:** No fue posible aclarar mediante fuentes oficiales si las placas nuevas llevan hoy habitualmente un campo a la derecha con `975`. En la Wikipedia en francés, sobre la serie `SPM … W` para garajes solo se dice que «estaría reservada».
 
 ## Fuentes
 
@@ -38,10 +38,10 @@
 - https://www.inaxys.com/ressources/domtom.php
 - https://www.insee.fr/fr/information/7929495
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | sí | Desde el 7 de diciembre de 2000: SPM, luego de uno a tres dígitos y una letra de serie (por ejemplo, SPM 1 A). Denota toda la autoridad local, no Saint-Pierre o Miquelon-Langlade por separado. Desviación del formato francés 000 A 975 porque los residentes querían mantener SPM. |
-| SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Históricamente, del 2 de enero de 1952 al 2000: de uno a cuatro dígitos, luego SPM (por ejemplo, 9287 SPM). |
-| 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Histórico: Código de área en serie especial, no en la serie SPM normal. Serie Administrativa del 2 de enero de 1992 al 31 de diciembre de 2008 en formato 975D-1001A. Serie de garaje con el sufijo asignado 975 (0409 W 975, observado en 2011). 975N-1265A fotografiado en Saint-Pierre. |
+| SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | sí | Desde el 7 de diciembre de 2000: SPM, seguido de uno a tres dígitos y una letra de serie (p. ej., SPM 1 A). Identifica a la colectividad territorial en su conjunto, no a Saint-Pierre o Miquelon-Langlade por separado. Se aparta del formato francés 000 A 975 porque los habitantes querían conservar SPM. |
+| SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Histórico del 2 de enero de 1952 a 2000: de uno a cuatro dígitos seguidos de SPM (p. ej., 9287 SPM). |
+| 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Histórico: código territorial en series especiales, no en la serie SPM normal. Serie administrativa del 2 de enero de 1992 al 31 de diciembre de 2008 con el formato 975D-1001A. Serie de garaje con el sufijo 975 documentada (0409 W 975, observada en 2011). 975N-1265A fotografiado en Saint-Pierre. |

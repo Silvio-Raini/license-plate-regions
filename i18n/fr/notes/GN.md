@@ -8,4 +8,4 @@
 
 **Non enregistré :** `CD`, `PAT`, `IT`, `HCR`, `EP`, couleurs gouvernementales. L'identifiant AOF `G` et le code territorial `4` désignent la Guinée française dans son ensemble, et non une région interne.
 
-**Lacunes :** Quels codes alphabétiques ont réellement été attribués en plus de `RC` entre 1994 et 2021 ; période de `BO` ; si `NZ` désignait la région naturelle ou la préfecture de Nzérékoré. Wikipédia en français mentionne en outre Siguiri et Beyla sans codes.
+**Lacunes :** Codes alphabétiques réellement attribués en plus de `RC` entre 1994 et 2021 ; période de `BO` ; question de savoir si `NZ` désignait la région naturelle ou la préfecture de Nzérékoré. Wikipédia en français mentionne en outre Siguiri et Beyla sans codes.

@@ -12,5 +12,5 @@ Depuis 2007, le nombre placé avant le trait d'union indique la catégorie du v�
 - Le code 9 de 2007 pour l'importation temporaire dans la zone d'Aqaba.
 
 ## Lacunes
-- Il manque une liste fiable et complète des numéros historiques de gouvernorat antérieurs à 2007. Quelques attributions non attestées ne sont pas incluses.
-- Le remplacement complet des anciennes plaques portant `6` n'est pas attesté.
+- Il manque une liste fiable et complète des numéros historiques de gouvernorat antérieurs à 2007. Les attributions isolées non attestées ne sont pas incluses.
+- Aucune attestation n'indique si les anciennes plaques portant `6` ont déjà été entièrement remplacées.

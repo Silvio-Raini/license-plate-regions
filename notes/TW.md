@@ -18,5 +18,5 @@ All records are historical (`is_active: false`):
 - Military, diplomats and special characters (`使`, `外`, `軍`).
 
 ## Gaps
-- The two-digit jurisdiction codes of the 1946–1949 transitional period are not documented.
+- The two-character jurisdiction codes of the 1946–1949 transitional period are not documented.
 - On the question of whether the headers of the 1984 series appeared exactly in the spelling 台北市 etc. or only as the name of the office, Chinese Wikipedia is followed; photos of individual variants were not checked one by one.

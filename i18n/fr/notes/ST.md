@@ -8,7 +8,7 @@ Les plaques ordinaires commencent par le préfixe national `STP`, suivi de deux 
 
 ## Historique
 
-À partir de 1940 environ, les plaques portaient `ST` ou `S.T.P.` et un numéro d'ordre. Les deux abréviations désignent l'ensemble du territoire. Aucun code propre à Príncipe n'est attesté dans les sources consultées. Les plaques gouvernementales à fond rouge ne constituent pas des codes régionaux et ne sont pas enregistrées.
+À partir de 1940 environ, les plaques ont porté `ST` ou `S.T.P.` et un numéro d'ordre. Les deux abréviations désignent l'ensemble du territoire. Aucun code propre à Príncipe n'est attesté dans les sources consultées. Les plaques gouvernementales à fond rouge ne constituent pas des codes régionaux et ne sont pas enregistrées.
 
 ## Lacunes
 

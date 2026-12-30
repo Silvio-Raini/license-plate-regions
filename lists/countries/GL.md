@@ -10,28 +10,28 @@
 
 # Greenland (GL)
 
-57 entries, all historical. Currently no district codes.
+57 records, all historical. Currently no district codes.
 
-**Current:** Since 2016, nationwide series `GL` plus five digits, without geographical number. `GL` is the area code, not a region code, and is therefore not recorded. The same applies to the earlier `G` (1968-1976) and `GR` (1976-2016).
+**Current:** Since 2016, a nationwide series `GL` plus five digits, without a geographical number. `GL` is the territory code, not a regional code, and is therefore not recorded. The same applies to the earlier `G` (1968–1976) and `GR` (1976–2016).
 
-**Historical:** From 1968 onwards there was a two-digit police district number after the area code. 1968–1976 a dot separated the district and serial number (`G 12.3456`). From 1976 onwards, the period was no longer used, the sequence number had a maximum of three digits, and districts with more than 999 vehicles were given additional numbers. The district designation ended with the `GL` series. dna.nl and the ROADPOL guide mention 2016; nrpl.dk and the German Wikipedia only say that the geographical division was no longer used after the font change in 2008.
+**Historical:** From 1968, the territory code was followed by a two-digit police district number. In 1968–1976 a dot separated the district from the serial number (`G 12.3456`). From 1976 the dot was dropped, the serial number had at most three digits, and districts with more than 999 vehicles received additional numbers. District marking ended with the introduction of the `GL` series. dna.nl and the ROADPOL guide give 2016; nrpl.dk and the German Wikipedia only say that the geographical division was abolished after the change of lettering in 2008.
 
-**parent_region:** current municipality, not the historical police district.
+**parent_region:** present-day municipality, not the historical police district.
 
-**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
+**Not recorded:** `UA` (tax-exempt airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
 **Gaps and contradictions, therefore not included:**
-- `12`: early lists (authorandbookinfo, nrpl.dk) mention Qullissat; dna.nl and the ROADPOL guide mention Ilulissat. The entry follows the early district list and notes the later assignment.
-- `20`: dna.nl and the ROADPOL guide mention both Qaqortoq and Nuuk; a list of collectors on nrpl.dk names Kangerlussuaq.
-- `21`: dna.nl and ROADPOL call Nanortalik, the collectors list Nuuk.
-- `31`: dna.nl and ROADPOL call Ilulissat, the collector list Narsaq.
-- `35`: dna.nl and ROADPOL call Upernavik, the collector list Ilulissat.
-- `41`: dna.nl names Kangerlussuaq and Ilulissat.
-- `50`: dna.nl and ROADPOL name Paamiut, the collector list Kangerlussuaq.
-- `71`: dna.nl puts question marks on Maniitsoq and Ilulissat.
-- `18`, `28`, `37`–`39`, `42`–`45`, `51`–`59`, `72`–`80`, `92`–`99`: not used in the retrieved lists.
-- There is no official complete list. nrpl.dk writes that the allocation of subsequent series quickly becomes an estimate without an official list.
-- Ivittuut is in the ROADPOL guide with an asterisk but no number.
+- `12`: early lists (authorandbookinfo, nrpl.dk) give Qullissat; dna.nl and the ROADPOL guide give Ilulissat. The record follows the early district list and notes the later assignment.
+- `20`: dna.nl and the ROADPOL guide give both Qaqortoq and Nuuk; a collector's list on nrpl.dk gives Kangerlussuaq.
+- `21`: dna.nl and ROADPOL give Nanortalik; the collector's list gives Nuuk.
+- `31`: dna.nl and ROADPOL give Ilulissat; the collector's list gives Narsaq.
+- `35`: dna.nl and ROADPOL give Upernavik; the collector's list gives Ilulissat.
+- `41`: dna.nl gives Kangerlussuaq and Ilulissat.
+- `50`: dna.nl and ROADPOL give Paamiut; the collector's list gives Kangerlussuaq.
+- `71`: dna.nl puts question marks next to Maniitsoq and Ilulissat.
+- `18`, `28`, `37`–`39`, `42`–`45`, `51`–`59`, `72`–`80`, `92`–`99`: not documented in the lists retrieved.
+- There is no complete official list. nrpl.dk writes that, without an official list, assigning the follow-up series quickly turns into guesswork.
+- Ivittuut appears in the ROADPOL guide with an asterisk but without a number.
 
 ## Sources
 
@@ -49,64 +49,64 @@
 - https://da.wikipedia.org/wiki/Qeqqata_Kommune
 - http://www.worldlicenseplates.com/world/AT_GRNL.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | embedded | numbers | Nanortalik | Kommune Kujalleq | no | Historical: Police district, two-digit number after G (1968–1976) or GR (from 1976). District identification completed in 2016. |
-| 02 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Historical: police district. Old Danish name Julianehåb. District identification completed in 2016. |
-| 03 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: police district. Older spelling Narssaq. District identification completed in 2016. |
-| 04 | embedded | numbers | Narsarsuaq | Kommune Kujalleq | no | Historical: separate district in the early list; nrpl.dk names the later abandonment of 04. The ROADPOL Guide 2023 lists 04 under Narsaq. |
-| 05 | embedded | numbers | Paamiut | Kommuneqarfik Sermersooq | no | Historical: police district. Old Danish name Frederikshåb. District identification completed in 2016. |
-| 06 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: police district. Old Danish name Godthåb. District identification completed in 2016. |
-| 07 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: police district. Old Danish name Sukkertoppen. District identification completed in 2016. |
-| 08 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: police district. Old Danish name Holsteinsborg. District identification completed in 2016. |
-| 09 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: police district. Old Danish name Egedesminde. District identification completed in 2016. |
-| 10 | embedded | numbers | Qasigiannguit | Kommune Qeqertalik | no | Historical: police district. Old Danish name Christianshåb. District identification completed in 2016. |
-| 11 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: police district. Old Danish name Jakobshavn. District identification completed in 2016. |
-| 12 | embedded | numbers | Qullissat | Kommune Qeqertalik | no | Historically: former Qullissat District (older spelling Qutdligssat). nrpl.dk: 12 later abandoned. dna.nl and the ROADPOL Guide 2023 assign 12 Ilulissat. |
-| 13 | embedded | numbers | Qeqertarsuaq | Kommune Qeqertalik | no | Historical: police district. Old Danish name Godhavn. District identification completed in 2016. |
-| 14 | embedded | numbers | Uummannaq | Avannaata Kommunia | no | Historical: police district. Older spelling Umanak. District identification completed in 2016. |
-| 15 | embedded | numbers | Upernavik | Avannaata Kommunia | no | Historical: police district. District identification completed in 2016. |
-| 16 | embedded | numbers | Tasiilaq | Kommuneqarfik Sermersooq | no | Historical: East Greenland Police District. Old name Ammassalik. District identification completed in 2016. |
-| 17 | embedded | numbers | Ittoqqortoormiit | Kommuneqarfik Sermersooq | no | Historical: East Greenland Police District, not included in the early list of nrpl.dk, added later. Old name Scoresbysund. |
-| 19 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 22 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 23 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 24 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: follow-up series. dna.nl assigns 24 Narsaq (Narsarsuaq), the ROADPOL guide Narsaq. |
-| 25 | embedded | numbers | Paamiut | Kommuneqarfik Sermersooq | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 26 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Subsequent series for Nuuk, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 27 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 29 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 30 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 32 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: follow-up series. dna.nl notes snowmobile; the ROADPOL guide lists 32 under Ilulissat. |
-| 33 | embedded | numbers | Qeqertarsuaq | Kommune Qeqertalik | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 34 | embedded | numbers | Uummannaq | Avannaata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 36 | embedded | numbers | Tasiilaq | Kommuneqarfik Sermersooq | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 40 | embedded | numbers | Kangerlussuaq | Qeqqata Kommunia | no | Historical: Kangerlussuaq Airport (Søndre Strømfjord). Documented several times, including: dna.nl, ROADPOL guide and nrpl.dk. |
-| 46 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Subsequent series for Nuuk, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 47 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Subsequent series for Nuuk, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 48 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Subsequent series for Nuuk, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 49 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Subsequent series for Nuuk, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk. Evidenced, among other things, at authorandbookinfo, ROADPOL guide and nrpl.dk. |
-| 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, mentioned at authorandbookinfo and in the ROADPOL guide 2023. dna.nl omits 61. |
-| 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, mentioned at dna.nl, authorandbookinfo and in the ROADPOL guide. |
-| 63 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 64 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 65 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 66 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 67 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 68 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, documented several times. |
-| 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: Follow-up series for Nuuk, mentioned at dna.nl, authorandbookinfo and in the ROADPOL guide. |
-| 70 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 81 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 82 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 83 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 84 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl, in the ROADPOL guide and in a collectors list on nrpl.dk. |
-| 85 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 86 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 87 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 88 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 89 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 90 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
-| 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
+| 01 | embedded | numbers | Nanortalik | Kommune Kujalleq | no | Historical: police district, two-digit number after G (1968–1976) or GR (from 1976). District marking ended in 2016. |
+| 02 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Historical: police district. Old Danish name: Julianehåb. District marking ended in 2016. |
+| 03 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: police district. Older spelling: Narssaq. District marking ended in 2016. |
+| 04 | embedded | numbers | Narsarsuaq | Kommune Kujalleq | no | Historical: separate district in the early list; nrpl.dk mentions that 04 was later abandoned. The 2023 ROADPOL guide lists 04 under Narsaq. |
+| 05 | embedded | numbers | Paamiut | Kommuneqarfik Sermersooq | no | Historical: police district. Old Danish name: Frederikshåb. District marking ended in 2016. |
+| 06 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: police district. Old Danish name: Godthåb. District marking ended in 2016. |
+| 07 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: police district. Old Danish name: Sukkertoppen. District marking ended in 2016. |
+| 08 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: police district. Old Danish name: Holsteinsborg. District marking ended in 2016. |
+| 09 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: police district. Old Danish name: Egedesminde. District marking ended in 2016. |
+| 10 | embedded | numbers | Qasigiannguit | Kommune Qeqertalik | no | Historical: police district. Old Danish name: Christianshåb. District marking ended in 2016. |
+| 11 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: police district. Old Danish name: Jakobshavn. District marking ended in 2016. |
+| 12 | embedded | numbers | Qullissat | Kommune Qeqertalik | no | Historical: early district of Qullissat (older spelling: Qutdligssat). nrpl.dk: 12 later abandoned. dna.nl and the 2023 ROADPOL guide assign 12 to Ilulissat. |
+| 13 | embedded | numbers | Qeqertarsuaq | Kommune Qeqertalik | no | Historical: police district. Old Danish name: Godhavn. District marking ended in 2016. |
+| 14 | embedded | numbers | Uummannaq | Avannaata Kommunia | no | Historical: police district. Older spelling: Umanak. District marking ended in 2016. |
+| 15 | embedded | numbers | Upernavik | Avannaata Kommunia | no | Historical: police district. District marking ended in 2016. |
+| 16 | embedded | numbers | Tasiilaq | Kommuneqarfik Sermersooq | no | Historical: police district in East Greenland. Old name: Ammassalik. District marking ended in 2016. |
+| 17 | embedded | numbers | Ittoqqortoormiit | Kommuneqarfik Sermersooq | no | Historical: police district in East Greenland, not yet included in the early list on nrpl.dk, added later. Old name: Scoresbysund. |
+| 19 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 22 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 23 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 24 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: follow-up series. dna.nl assigns 24 to Narsaq (Narsarsuaq); the ROADPOL guide assigns it to Narsaq. |
+| 25 | embedded | numbers | Paamiut | Kommuneqarfik Sermersooq | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 26 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 27 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 29 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 30 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 32 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: follow-up series. dna.nl notes “snowmobile”; the ROADPOL guide lists 32 under Ilulissat. |
+| 33 | embedded | numbers | Qeqertarsuaq | Kommune Qeqertalik | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 34 | embedded | numbers | Uummannaq | Avannaata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 36 | embedded | numbers | Tasiilaq | Kommuneqarfik Sermersooq | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 40 | embedded | numbers | Kangerlussuaq | Qeqqata Kommunia | no | Historical: Kangerlussuaq airport (Søndre Strømfjord). Documented in several sources, including dna.nl, the ROADPOL guide and nrpl.dk. |
+| 46 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 47 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 48 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 49 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk. Documented on authorandbookinfo, in the ROADPOL guide and on nrpl.dk, among others. |
+| 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on authorandbookinfo and in the 2023 ROADPOL guide. dna.nl omits 61. |
+| 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl and authorandbookinfo and in the ROADPOL guide. |
+| 63 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 64 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 65 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 66 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 67 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 68 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, documented in several sources. |
+| 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historical: follow-up series for Nuuk, mentioned on dna.nl and authorandbookinfo and in the ROADPOL guide. |
+| 70 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 81 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 82 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 83 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 84 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl, in the ROADPOL guide and in a collector's list on nrpl.dk. |
+| 85 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 86 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 87 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 88 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 89 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 90 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |
+| 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: follow-up series, mentioned on dna.nl and in the 2023 ROADPOL guide. |

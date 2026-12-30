@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Gibraltar (GI)
+# GI (Gibraltar)
 
 1 Eintrag, aktiv.
 

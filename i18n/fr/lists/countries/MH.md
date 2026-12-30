@@ -1,20 +1,20 @@
 # Îles Marshall (MH)
 
-- Continent: Océanie
-- Entrées: 1 (1 actifs, 0 inactifs)
-- Données: [`MH.json`](../../data/countries/MH.json)
-- Notes: [`MH.md`](../../notes/MH.md)
-- Sources: [`MH.md`](../../sources/MH.md)
+- Continent : Océanie
+- Entrées : 1 (1 active, 0 inactive)
+- Données : [`MH.json`](../../data/countries/MH.json)
+- Notes : [`MH.md`](../../notes/MH.md)
+- Sources : [`MH.md`](../../sources/MH.md)
 
 ## Informations complémentaires
 
 # Îles Marshall (MH)
 
-**Actuellement :** Série numérique. Wikipédia indique MAJURO ATOLL comme slogan des plaques actuelles. Cette inscription est enregistrée comme indication régionale.
+**Actuel :** Série numérique. Wikipédia indique MAJURO ATOLL comme slogan des plaques actuelles. Cette inscription est enregistrée comme indication régionale.
 
-**Kwajalein :** plateshack montre une pancarte du gouvernement local de l'atoll de Kwajalein de 1987 à environ 2006. Une publication de 2017 de la garnison américaine décrit l'achat d'une pancarte KALGOV, mais ne cite pas l'empreinte.
+**Kwajalein :** plateshack présente une plaque du Kwajalein Atoll Local Government pour la période allant de 1987 à 2006 environ. Une publication de 2017 de la garnison américaine décrit l'achat d'une plaque KALGOV, mais n'en cite pas l'inscription. D'où l'absence de code distinct.
 
-**Lacunes:** Inscriptions d'autres atolls non attestés. Les abréviations inventées telles que MAJ provenant des pages du générateur ne sont pas utilisées.
+**Lacunes :** Aucune inscription attestée pour d'autres atolls. Les codes inventés, comme MAJ, provenant de sites générateurs n'ont pas été utilisés.
 
 ## Sources
 
@@ -25,8 +25,8 @@
 - https://api.army.mil/e2/c/downloads/495931.pdf
 - http://www.worldlicenseplates.com/world/PA_MARS.html
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | oui | Wikipédia : les plaques actuelles portent le slogan MAJURO ATOLL. L'inscription nomme l'atoll ; la série elle-même est numérique. La source ne dit pas, pour les autres atolls, si chaque plaque actuelle porte cette inscription. |
+| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | oui | Wikipédia : les plaques actuelles portent le slogan MAJURO ATOLL. L'inscription nomme l'atoll ; la série elle-même est numérique. Pour les autres atolls, la source ne précise pas si chaque plaque actuelle porte cette inscription. |

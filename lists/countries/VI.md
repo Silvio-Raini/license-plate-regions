@@ -12,17 +12,17 @@
 
 ## System
 
-The first letter in the series denotes the island. Current format: C AB 123, T AB 123 and J AB 123.
+The first letter of the series denotes the island. Current format: C AB 123, T AB 123 and J AB 123.
 
-- C: Saint Croix, active since 1939.
-- T: Saint Thomas, active since 1939. Also Saint John until 1974.
-- J: Saint John, active since 1975.
+- C: Saint Croix, since 1939, active.
+- T: Saint Thomas, since 1939, active. Also Saint John until 1974.
+- J: Saint John, since 1975, active.
 
-4 entries: 3 active, 1 historical.
+4 records: 3 active, 1 historical.
 
 ## Gaps
 
-- None. The island codes are listed in full on the Wikipedia page on plate history.
+- None. The island codes are listed in full on the Wikipedia page on the history of the plates.
 
 ## Sources
 
@@ -31,11 +31,11 @@ The first letter in the series denotes the island. Current format: C AB 123, T A
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States_Virgin_Islands
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | yes | Island code since 1939, current. Today's format C AB 123. |
-| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | yes | Island code since 1939. Also Saint John until 1974; since 1975 only Saint Thomas. Today's format T AB 123. |
-| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | 1939-1974 Saint John shared the code T with Saint Thomas. |
-| J | prefix | letters | Saint John | Amerikanische Jungferninseln | yes | Island code since 1975, current. Today's format J AB 123. |
+| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | yes | Island code since 1939, current. Current format: C AB 123. |
+| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | yes | Island code since 1939. Also Saint John until 1974; only Saint Thomas since 1975. Current format: T AB 123. |
+| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | During the period 1939–1974, Saint John shared the code T with Saint Thomas. |
+| J | prefix | letters | Saint John | Amerikanische Jungferninseln | yes | Island code since 1975, current. Current format: J AB 123. |

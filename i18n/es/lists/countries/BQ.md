@@ -10,11 +10,11 @@
 
 # Caribe neerlandés (BQ)
 
-**Actual:** Los turismos comienzan con la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla también está en la placa.
+**Actual:** Las placas de los turismos empiezan por la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla figura además en la placa.
 
-**Casos especiales:** AB, BF, D, H, MF, TX, V, Z y en Saba R o D indican el tipo de vehículo y no se registran.
+**Casos especiales:** AB, BF, D, H, MF, TX, V, Z y, en Saba, R o D indican el tipo de vehículo y no están registrados.
 
-**Lagunas:** No hay códigos de isla debajo de las tres islas.
+**Lagunas:** No hay códigos de isla en un nivel inferior al de las tres islas.
 
 ## Fuentes
 
@@ -24,10 +24,10 @@
 - https://plateatlas.org/countries/bq/
 - http://worldlicenseplates.com/world/CA_BONA.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Bonaire | Niederlande | sí | Los turismos comienzan con B; Los prefijos restantes (AB, BF, D, H, MF, TX, V, Z) identifican el tipo de vehículo. |
-| E | prefix | letters | Sint Eustatius | Niederlande | sí | Los turismos comienzan con E. |
-| S | prefix | letters | Saba | Niederlande | sí | Los turismos comienzan con S; R o D indican el tipo de vehículo. |
+| B | prefix | letters | Bonaire | Niederlande | sí | Las placas de los turismos empiezan por B; los demás prefijos (AB, BF, D, H, MF, TX, V, Z) indican el tipo de vehículo. |
+| E | prefix | letters | Sint Eustatius | Niederlande | sí | Las placas de los turismos empiezan por E. |
+| S | prefix | letters | Saba | Niederlande | sí | Las placas de los turismos empiezan por S; R o D indican el tipo de vehículo. |

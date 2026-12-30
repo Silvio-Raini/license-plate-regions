@@ -8,4 +8,4 @@
 
 **No registrado:** Fuerzas armadas, diplomáticos, `ARN` de la administración del Estado. El dígito regional de las placas administrativas es el mismo que en el sistema civil.
 
-**Lagunas:** No se ha aclarado si la serie de dígitos de 2005 sigue teniendo nuevas asignaciones después de 2017. No se consultó ningún reglamento oficial sobre los códigos de letras. Los códigos territoriales de la AOF para Níger no están documentados como lista en las páginas consultadas.
+**Lagunas:** No se ha aclarado si la serie de dígitos de 2005 se sigue asignando después de 2017. No se consultó ningún reglamento oficial sobre los códigos de letras. Los códigos territoriales de la AOF para Níger no están documentados como lista en las páginas consultadas.

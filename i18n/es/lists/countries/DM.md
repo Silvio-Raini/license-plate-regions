@@ -10,11 +10,11 @@
 
 # Dominica (DM)
 
-**Actual:** La primera letra indica el tipo de vehículo (P privado, H taxi, T comercial).
+**Actual:** La primera letra indica el tipo de vehículo (P particular, H taxi, T comercial).
 
-**Histórico:** No se encontraron códigos parisinos.
+**Histórico:** No se han encontrado códigos de parroquia.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.
 
 ## Fuentes
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Dominica
 - https://matriculasdelmundo.com/dominica.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

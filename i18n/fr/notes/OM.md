@@ -15,4 +15,4 @@ Huit codes de district historiques de la série introduite en 1986, tous `is_act
 
 ## Lacunes
 - Pour al-Wusta et ad-Dhahira, Wikipédia en allemand indique un point d'interrogation dans le tableau des districts. Aucun code historique n'est attesté.
-- Aucune confirmation officielle n'indique si la première lettre des plaques privées actuelles montre encore de manière fiable la région.
+- Il n'a pas été confirmé officiellement si la première lettre des plaques privées actuelles indique encore de façon fiable la région.

@@ -24,4 +24,4 @@ En la mayoría de los territorios, la primera letra de serie designa el distrito
 - Las antiguas letras PA de los distritos segregados en 2024 ya no figuran en la tabla PA actual y no se han reconstruido.
 - El Perpol 7/2021 sitúa Mojokerto y Jombang bajo W; las tablas de placas y Wikipedia en inglés los sitúan bajo S. Se han adoptado las tablas de placas.
 - Ibu Kota Nusantara no tiene código propio en las fuentes examinadas; el territorio corresponde a KT.
-- No se ha confirmado por separado si en 2026 todavía se hacen nuevas asignaciones de los códigos de becak y de carruajes.
+- No se ha confirmado por separado si en 2026 todavía hay nuevas asignaciones de los códigos de becak y de carruajes.

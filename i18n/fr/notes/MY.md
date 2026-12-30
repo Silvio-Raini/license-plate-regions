@@ -12,7 +12,7 @@ Péninsule : lettre de l'État + lettres de série + numéro. Sarawak : `Q` + le
 ## Non enregistré
 - Le `S` historique de Singapour (Straits Settlements) figure dans le fichier SG.
 - Séries gouvernementales (`SG`, `QSG`, `SMJ`), militaires (`Z…`), diplomatiques et commémoratives (par exemple `PUTRA`, séries universitaires).
-- Remorques (`T/…`) et plaques de garage (concessionnaire) ; limousines d'aéroport `LIMO #### W/B` (le suffixe utilise les lettres des États).
+- Remorques (`T/…`) et plaques de concessionnaire ; limousines d'aéroport `LIMO #### W/B` (le suffixe utilise les lettres des États).
 
 ## Lacunes
 - Les codes historiques du Sabah reposent sur des sources d'amateurs (Platehaus, Europlate) ; les années exactes ne sont pas certaines.

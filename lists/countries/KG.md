@@ -10,18 +10,18 @@
 
 # Kyrgyzstan (KG)
 
-**Current:** Since June 1, 2016, two-digit code in the left field (`prefix`), then three numbers and three letters. Codes 01-09 according to Annex 10 to Resolution No. 760 of November 27, 2025.
+**Current:** Since 1 June 2016, a two-digit code in the left-hand field (`prefix`), followed by three digits and three letters. Codes 01–09 according to Annex 10 to Resolution No. 760 of 27 November 2025.
 
 **Special cases:**
-- 10 applies to legalized vehicles, 11 to temporarily registered ones. Both are non-geographic and exuberant.
-- On plates 2016-2025 the code is written above the flag and KG. The flag and KG should be above the code since the end of 2025. A photo from December 2025 shows the older arrangement, still on the left.
-- F of the 1994-2016 series applied only to non-residents.
+- 10 applies to legalized vehicles, 11 to temporarily registered ones. Neither is geographic, and both are omitted.
+- On 2016–2025 plates, the code is above the flag and KG. From the end of 2025, the flag and KG are supposed to be above the code. A photo from December 2025 still shows the older layout, which remains on the left.
+- F in the 1994–2016 series applied only to non-residents.
 
 **Gaps / uncertainties:**
-- Russian and German Wikipedia contradict whether Bishkek and Tschüi had БИ/ЧС or ФИ before or after 1991.
-- H as the previous abbreviation for Naryn is only found in the Russian Wikipedia.
-- ТЯ for the dissolved Tian-Shan Oblast is only found in the English Wikipedia.
-- The English Wikipedia swaps O and Z for Osh area and city of Osh compared to the German and Russian Wikipedia.
+- Russian and German Wikipedia contradict each other on whether Bishkek and Chuy carried БИ/ЧС or ФИ before or after 1991.
+- H as a former code for Naryn appears only on Russian Wikipedia.
+- ТЯ for the dissolved Tian Shan Oblast appears only on English Wikipedia.
+- English Wikipedia swaps O and Z for Osh Region and the city of Osh compared with German and Russian Wikipedia.
 
 ## Sources
 
@@ -36,38 +36,38 @@
 - https://commons.wikimedia.org/wiki/File:2015_Kyrgyzstan_license_plate.jpg
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1prj1mn/kirgyzstan_01_bishkek_city_commercial_plate/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | prefix | numbers | Bishkek | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 02 | prefix | numbers | Osh | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 03 | prefix | numbers | Batken Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 04 | prefix | numbers | Jalal-Abad Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 05 | prefix | numbers | Naryn Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 06 | prefix | numbers | Osh Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 07 | prefix | numbers | Talas Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 08 | prefix | numbers | Chüy Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| 09 | prefix | numbers | Issyk-Kul Region | Kirgisistan | yes | In left field since June 1, 2016. On plates 2016-2025 the code is above flag and KG; Since the end of 2025, the flag and KG should be above the code. Photo of a 2016-2025 plate confirms the left position. |
-| A | prefix | letters | Batken Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| B | prefix | letters | Bishkek | Kirgisistan | no | Historical: 1994–2016, second assignment after exhaustion of E according to German Wikipedia; Russian Wikipedia names B and E. First letter. F only applied to non-residents and is not a region code. |
-| E | prefix | letters | Bishkek | Kirgisistan | no | Historical: 1994–2016. English Wikipedia: Outskirts. German Wikipedia: first series, then B. First letter. F only applied to non-residents and is not a region code. |
-| C | prefix | letters | Chüy Region | Kirgisistan | no | Historical: 1994–2016, second assignment after S. First letter. F only applied to non-residents and is not a region code. |
-| S | prefix | letters | Chüy Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| D | prefix | letters | Jalal-Abad Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| N | prefix | letters | Naryn Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| H | prefix | letters | Naryn Region | Kirgisistan | no | Historical: 1994–2016, former abbreviation before N. Russian Wikipedia only. First letter. F only applied to non-residents and is not a region code. |
-| I | prefix | letters | Issyk-Kul Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| O | prefix | letters | Osh Region | Kirgisistan | no | Historical: 1994–2016. Before the separation of the city and the Osh region also for the city; from around 2000 city of Osh with Z. English Wikipedia assigns O to the city and Z to the area; German and Russian Wikipedia vice versa. First letter. F only applied to non-residents and is not a region code. |
-| Z | prefix | letters | Osh | Kirgisistan | no | Historical: Circa 2000–2016, city of Osh. See note at O. First letter. F only applied to non-residents and is not a region code. |
-| T | prefix | letters | Talas Region | Kirgisistan | no | Historical: 1994–2016. First letter. F only applied to non-residents and is not a region code. |
-| БИ | suffix | letters | Bishkek | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Russian Wikipedia: from 1991. German Wikipedia: before 1991, after ФИ. Order contradictory. |
-| ФИ | suffix | letters | Bishkek | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Sources contradict БИ on the order. According to both, ФИ also applies to the Chui region. |
-| ФИ | suffix | letters | Chüy Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Russian Wikipedia: until 1991. German Wikipedia: from 1991. Also mentioned for Bishkek. |
-| ЧС | suffix | letters | Chüy Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Russian Wikipedia: from 1991. German Wikipedia: before 1991. |
-| ЖА | suffix | letters | Jalal-Abad Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ИК | suffix | letters | Issyk-Kul Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
-| НР | suffix | letters | Naryn Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ОШ | suffix | letters | Osh Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet; also applied to the city of Osh. Russian Wikipedia also names ОШ for the later formed Batken Oblast. |
-| ТФ | suffix | letters | Talas Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ТЯ | suffix | letters | Tian Shan Region | Kirgisistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet, dissolved Tian-Shan Oblast, later Naryn. English Wikipedia only. |
+| 01 | prefix | numbers | Bishkek | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 02 | prefix | numbers | Osh | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 03 | prefix | numbers | Batken Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 04 | prefix | numbers | Jalal-Abad Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 05 | prefix | numbers | Naryn Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 06 | prefix | numbers | Osh Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 07 | prefix | numbers | Talas Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 08 | prefix | numbers | Chüy Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| 09 | prefix | numbers | Issyk-Kul Region | Kirgisistan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
+| A | prefix | letters | Batken Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| B | prefix | letters | Bishkek | Kirgisistan | no | Historical: 1994–2016, second assignment after E was exhausted, according to German Wikipedia; Russian Wikipedia lists B and E. First letter. F applied only to non-residents and is not a regional code. |
+| E | prefix | letters | Bishkek | Kirgisistan | no | Historical: 1994–2016. English Wikipedia: outskirts of the city. German Wikipedia: first series, followed by B. First letter. F applied only to non-residents and is not a regional code. |
+| C | prefix | letters | Chüy Region | Kirgisistan | no | Historical: 1994–2016, second assignment after S. First letter. F applied only to non-residents and is not a regional code. |
+| S | prefix | letters | Chüy Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| D | prefix | letters | Jalal-Abad Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| N | prefix | letters | Naryn Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| H | prefix | letters | Naryn Region | Kirgisistan | no | Historical: 1994–2016, former code before N. Russian Wikipedia only. First letter. F applied only to non-residents and is not a regional code. |
+| I | prefix | letters | Issyk-Kul Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| O | prefix | letters | Osh Region | Kirgisistan | no | Historical: 1994–2016. Before the separation of the city and region of Osh, also used for the city; from about 2000, the city of Osh used Z. English Wikipedia assigns O to the city and Z to the region; German and Russian Wikipedia do the reverse. First letter. F applied only to non-residents and is not a regional code. |
+| Z | prefix | letters | Osh | Kirgisistan | no | Historical: about 2000–2016, city of Osh. See the note under O. First letter. F applied only to non-residents and is not a regional code. |
+| T | prefix | letters | Talas Region | Kirgisistan | no | Historical: 1994–2016. First letter. F applied only to non-residents and is not a regional code. |
+| БИ | suffix | letters | Bishkek | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Russian Wikipedia: from 1991. German Wikipedia: before 1991, followed by ФИ. The order is contradictory. |
+| ФИ | suffix | letters | Bishkek | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Sources contradict each other on its order relative to БИ. According to both, ФИ also applies to Chuy Region. |
+| ФИ | suffix | letters | Chüy Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Russian Wikipedia: until 1991. German Wikipedia: from 1991. Listed at the same time for Bishkek. |
+| ЧС | suffix | letters | Chüy Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Russian Wikipedia: from 1991. German Wikipedia: before 1991. |
+| ЖА | suffix | letters | Jalal-Abad Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet. |
+| ИК | suffix | letters | Issyk-Kul Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet. |
+| НР | suffix | letters | Naryn Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet. |
+| ОШ | suffix | letters | Osh Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet; also applied to the city of Osh. Russian Wikipedia also lists ОШ for Batken Oblast, which was formed later. |
+| ТФ | suffix | letters | Talas Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet. |
+| ТЯ | suffix | letters | Tian Shan Region | Kirgisistan | no | Historical until 1994, Cyrillic code at the end of the plate. Soviet, dissolved Tian Shan Oblast, later Naryn. English Wikipedia only. |

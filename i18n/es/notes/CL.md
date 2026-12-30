@@ -1,6 +1,6 @@
 # Chile (CL)
 
-**Actual:** Placa Patente Única nacional desde 1985, primero AA·10-00 y, desde septiembre de 2007, BB·BB·10. Sin código regional en las nuevas matriculaciones. Isla de Pascua utiliza las mismas placas chilenas.
+**Actual:** Placa Patente Única nacional desde 1985, primero AA·10-00 y, desde septiembre de 2007, BB·BB·10. Sin código regional en las nuevas matriculaciones. La Isla de Pascua utiliza las mismas placas chilenas.
 
 **Códigos históricos registrados:** 23 letras iniciales de las placas municipales de 1981–1984. Varias letras podían designar la misma región o el mismo par de regiones; cada letra tiene su propio registro. Las letras M, Ñ, Q y W no figuran en la tabla de 1981–1984.
 
@@ -13,4 +13,4 @@
 
 **Lagunas:**
 - La Wikipedia en inglés afirma que las series de los remolques municipales ligeros están distribuidas geográficamente por comuna. No se encontró ninguna lista completa de series.
-- Las fuentes examinadas no documentan mediante una tabla de códigos si antes de 1981 figuraba un código regional uniforme en las placas municipales. El nombre de la comuna era la indicación del lugar.
+- Las fuentes examinadas no documentan mediante una tabla de códigos si antes de 1981 figuraba un código regional uniforme en las placas municipales. El nombre de la comuna servía para indicar el lugar.

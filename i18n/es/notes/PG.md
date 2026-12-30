@@ -13,5 +13,5 @@
 - H: Wikipedia «Highlands Province», otras listas «Western Highlands». El conjunto de datos recoge la denominación de Wikipedia; la contradicción se señala en las notas.
 - W: Wikipedia «Wewak Province», otras listas «East Sepik». Señalado del mismo modo.
 - Enga: no hay ninguna letra propia documentada.
-- Los distintivos territoriales históricos TP (Territory of Papua), TNG (Territory of New Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe su posición exacta en la placa. Por ello, no registrado como objeto de código.
-- La serie especial ABA/ABB de Bougainville de 2010 es una serie promocional, no un código provincial adicional junto a U.
+- Los distintivos territoriales históricos TP (Territory of Papua), TNG (Territory of New Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe su posición exacta en la placa. Por ello, no se han registrado como objetos de tipo código.
+- La serie especial ABA/ABB de Bougainville de 2010 es una serie promocional, no un código provincial adicional aparte de U.

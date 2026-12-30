@@ -1,4 +1,4 @@
-# St. Barthélemy (BL)
+# Saint Barthélemy (BL)
 
 - Continent: North America
 - Records: 4 (0 active, 4 inactive)
@@ -8,11 +8,11 @@
 
 ## Further information
 
-# St. Barthélemy (BL)
+# Saint Barthélemy (BL)
 
-**Current:** Since March 3, 2008, own series of numbers and letters, without department number. Since July 1, 2009, coat of arms instead of Euroband. INSEE 977 is not on the plate.
+**Current:** Separate series of digits and letters since 3 March 2008, without a department number. Since 1 July 2009, a coat of arms instead of the Euro band. INSEE 977 does not appear on the plate.
 
-**Historical:** As part of Guadeloupe 971 as well as the island series SB, ZY and ZYA.
+**Historical:** 971 as part of Guadeloupe, as well as the island series SB, ZY and ZYA.
 
 **Gaps:** No current alphanumeric regional identifier.
 
@@ -24,11 +24,11 @@
 - https://francoplaque.fr/site_html/sbh.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 971 | suffix | numbers | Saint-Barthélemy | Frankreich | no | Historical until February 29, 2008 Departmental code of Guadeloupe. 1962-16. June 1978 was 971 at the front. |
-| SB | embedded | letters | Saint-Barthélemy | Frankreich | no | Historically 1962 to May 1995. 1962–1978 format 971 SB…; then … SB 971. In individual cases, SB followed 971. |
-| ZY | embedded | letters | Saint-Barthélemy | Frankreich | no | Historical May 15, 1995 to 2007, series 11 ZY 971 to 9999 ZY 971. |
-| ZYA | embedded | letters | Saint-Barthélemy | Frankreich | no | Historical April 30, 2007 to February 29, 2008, last series with 971. |
+| 971 | suffix | numbers | Saint-Barthélemy | Frankreich | no | Historical: department code of Guadeloupe until 29 February 2008. From 1962 to 16 June 1978, 971 came first. |
+| SB | embedded | letters | Saint-Barthélemy | Frankreich | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In isolated cases SB followed 971. |
+| ZY | embedded | letters | Saint-Barthélemy | Frankreich | no | Historical, 15 May 1995 to 2007; series from 11 ZY 971 to 9999 ZY 971. |
+| ZYA | embedded | letters | Saint-Barthélemy | Frankreich | no | Historical, 30 April 2007 to 29 February 2008; last series with 971. |

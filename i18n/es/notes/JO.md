@@ -12,5 +12,5 @@ Desde 2007, el número situado antes del guion indica la clase de vehículo. ROA
 - El código 9 de 2007 para la importación temporal a la zona de Áqaba.
 
 ## Lagunas
-- Falta una lista fiable y completa de los números históricos de gobernación anteriores a 2007. No se incluyen algunas asignaciones no documentadas.
+- Falta una lista fiable y completa de los números históricos de gobernación anteriores a 2007. No se incluyen las asignaciones aisladas no documentadas.
 - No está documentado si las placas antiguas con `6` ya se han sustituido por completo.

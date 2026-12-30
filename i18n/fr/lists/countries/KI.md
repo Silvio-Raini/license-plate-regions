@@ -1,28 +1,28 @@
 # Kiribati (KI)
 
-- Continent: Océanie
-- Entrées: 14 (4 actifs, 10 inactifs)
-- Données: [`KI.json`](../../data/countries/KI.json)
-- Notes: [`KI.md`](../../notes/KI.md)
-- Sources: [`KI.md`](../../sources/KI.md)
+- Continent : Océanie
+- Entrées : 14 (4 actives, 10 inactives)
+- Données : [`KI.json`](../../data/countries/KI.json)
+- Notes : [`KI.md`](../../notes/KI.md)
+- Sources : [`KI.md`](../../sources/KI.md)
 
 ## Informations complémentaires
 
 # Kiribati (KI)
 
-**Actuellement :** depuis 2010 à Tarawa, deux lettres et jusqu'à quatre chiffres. La première lettre indique le conseil local, la seconde la classe de véhicule. Les plaques sont souvent fabriquées par le détenteur lui-même.
+**Actuel :** Depuis 2010, à Tarawa, deux lettres et jusqu'à quatre chiffres. La première lettre indique le Local Council, la seconde la catégorie du véhicule. Les plaques sont souvent fabriquées par le détenteur lui-même.
 
-**Enregistré activement :** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa seulement d'une source secondaire.
+**Enregistrés comme actifs :** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa (d'après une seule source secondaire).
 
-**Historique:** abréviations du Concile à trois lettres et préfixe colonial GE.
+**Historique :** codes à trois lettres des Councils et préfixe colonial GE.
 
-**Non enregistré :** La deuxième lettre A, B, C, D, E, G correspond à la catégorie du véhicule. Un G final sur les plaques GE désigne les véhicules gouvernementaux.
+**Non enregistré :** La seconde lettre, A, B, C, D, E, G, indique la catégorie du véhicule. Un G final sur les plaques GE désigne les véhicules gouvernementaux.
 
-**Lacunes:**
-- La Wikipedia allemande appelle explicitement sa liste -Abréviations de certains conseils locaux. D'autres îles comme Abaiang ne sont pas énumérées là.
-- BAN, ETC, FTC, KMA, NON et XMA ne sont disponibles qu'à matriculasdelmundo. FTC contredit les Tuvaluans qui signifient Funafuti.
-- XMS contre XMA est une contradiction source.
-- Wikipedia anglaise décrit uniquement le format ABC 123 et non les codes insulaires.
+**Lacunes :**
+- Wikipédia en allemand intitule explicitement sa liste « Kürzel einiger Local Councils ». D'autres îles, comme Abaiang, n'y figurent pas.
+- BAN, ETC, FTC, KMA, NON et XMA ne figurent que sur matriculasdelmundo. FTC contredit la signification tuvaluane, Funafuti.
+- L'opposition entre XMS et XMA est une contradiction entre les sources.
+- Wikipédia en anglais décrit uniquement le format ABC 123, sans aucun code d'île.
 
 ## Sources
 
@@ -33,21 +33,21 @@
 - https://matriculasdelmundo.com/en/kiribati.html
 - http://www.worldlicenseplates.com/world/PA_KIRI.html
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| BTC | prefix | letters | Betio Town Council | Kiribati | non | Historique. Avant 2010, trois lettres pour le conseil local. Depuis 2010, première lettre B. |
-| TUC | prefix | letters | Teinainano Urban Council | Kiribati | non | Historique. Tarawa-Sud. Avant 2010. Depuis 2010, première lettre T. |
-| XMS | prefix | letters | Kiritimati | Kiribati | non | Historique. Wikipédia en allemand : avant 2010 XMS, depuis 2010 X. Une autre source secondaire écrit XMA. |
-| XMA | prefix | letters | Kiritimati | Kiribati | non | Historique. Uniquement matriculasdelmundo : XMA pour l'île Christmas. Wikipédia en allemand indique XMS. Les deux formes sont enregistrées, car les sources se contredisent. |
-| BAN | prefix | letters | Banaba | Kiribati | non | Historique. Uniquement matriculasdelmundo. worldlicenseplates répertorie Banaba comme groupe de plaques distinct, mais ne mentionne aucune abréviation. |
-| ETC | prefix | letters | North Tarawa | Kiribati | non | Historique. Uniquement matriculasdelmundo. Depuis 2010, première lettre E dans cette source. |
-| FTC | prefix | letters | Phoenix Islands | Kiribati | non | Historique. Uniquement matriculasdelmundo, attribution aux îles Phœnix. FTC est attesté indépendamment pour Funafuti aux Tuvalu. L'attribution aux Kiribati est donc incertaine. |
+| BTC | prefix | letters | Betio Town Council | Kiribati | non | Historique. Avant 2010, trois lettres pour le Local Council. Depuis 2010, première lettre B. |
+| TUC | prefix | letters | Teinainano Urban Council | Kiribati | non | Historique. South Tarawa. Avant 2010. Depuis 2010, première lettre T. |
+| XMS | prefix | letters | Kiritimati | Kiribati | non | Historique. Wikipédia en allemand : XMS avant 2010, X depuis 2010. Une autre source secondaire indique XMA. |
+| XMA | prefix | letters | Kiritimati | Kiribati | non | Historique. Uniquement matriculasdelmundo : XMA pour Christmas Island. Wikipédia en allemand donne XMS. Les deux formes sont enregistrées, car les sources se contredisent. |
+| BAN | prefix | letters | Banaba | Kiribati | non | Historique. Uniquement matriculasdelmundo. worldlicenseplates classe Banaba dans un groupe de plaques distinct, mais ne donne aucun code. |
+| ETC | prefix | letters | North Tarawa | Kiribati | non | Historique. Uniquement matriculasdelmundo. Selon cette source, première lettre E depuis 2010. |
+| FTC | prefix | letters | Phoenix Islands | Kiribati | non | Historique. Uniquement matriculasdelmundo, qui le rattache aux Phoenix Islands. Indépendamment de cela, FTC est attesté pour Funafuti, aux Tuvalu. Son rattachement aux Kiribati est donc incertain. |
 | KMA | prefix | letters | Line Islands | Kiribati | non | Historique. Uniquement matriculasdelmundo. |
 | NON | prefix | letters | Nonouti | Kiribati | non | Historique. Uniquement matriculasdelmundo. |
-| GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | non | Historique. Historique : les plaques coloniales commençaient par GE. S'appliquait à la colonie commune, dont faisaient aussi partie les futures îles Ellice. |
-| B | prefix | letters | Betio Town Council | Kiribati | oui | Actuellement. Première lettre depuis 2010. La deuxième lettre est la classe de véhicule. |
-| T | prefix | letters | Teinainano Urban Council | Kiribati | oui | Actuellement. Tarawa-Sud. Première lettre depuis 2010. |
-| X | prefix | letters | Kiritimati | Kiribati | oui | Actuellement. Depuis 2010, première lettre selon Wikipédia en allemand. |
-| E | prefix | letters | North Tarawa | Kiribati | oui | Actuellement en vigueur. matriculasdelmundo : E depuis 2010. Wikipédia en allemand ne répertorie pas E. |
+| GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | non | Historique. Historique : les plaques coloniales commençaient par GE. Ce préfixe valait pour la colonie commune, dont faisaient également partie les futures îles Ellice. |
+| B | prefix | letters | Betio Town Council | Kiribati | oui | Actuel. Première lettre depuis 2010. La seconde lettre indique la catégorie du véhicule. |
+| T | prefix | letters | Teinainano Urban Council | Kiribati | oui | Actuel. South Tarawa. Première lettre depuis 2010. |
+| X | prefix | letters | Kiritimati | Kiribati | oui | Actuel. Première lettre depuis 2010 selon Wikipédia en allemand. |
+| E | prefix | letters | North Tarawa | Kiribati | oui | Actuel. matriculasdelmundo : E depuis 2010. Wikipédia en allemand ne répertorie pas E. |

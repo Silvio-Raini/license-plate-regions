@@ -1,29 +1,29 @@
 # Chili (CL)
 
-- Continent: Amérique du Sud
-- Entrées: 23 (0 actifs, 23 inactifs)
-- Données: [`CL.json`](../../data/countries/CL.json)
-- Notes: [`CL.md`](../../notes/CL.md)
-- Sources: [`CL.md`](../../sources/CL.md)
+- Continent : Amérique du Sud
+- Entrées : 23 (0 active, 23 inactives)
+- Données : [`CL.json`](../../data/countries/CL.json)
+- Notes : [`CL.md`](../../notes/CL.md)
+- Sources : [`CL.md`](../../sources/CL.md)
 
 ## Informations complémentaires
 
 # Chili (CL)
 
-**Actuellement:** Depuis 1985, la Placa nationale dépose un brevet Única, premier AA·10-00, depuis septembre 2007 BB·BB·10. Pas de code région pour les nouvelles inscriptions. Isla de Pascua utilise les mêmes plaques d'immatriculation chiliennes.
+**Actuel :** Placa Patente Única nationale depuis 1985, d'abord AA·10-00, puis BB·BB·10 depuis septembre 2007. Aucun code régional pour les nouvelles immatriculations. L'Isla de Pascua utilise les mêmes plaques chiliennes.
 
-**Historique enregistré:** 23 premières lettres des plaques d'immatriculation municipales 1981-1984. Plusieurs lettres peuvent désigner la même région ou paire de régions ; chaque lettre a sa propre entrée. Les lettres M, Ñ, Q et W sont absentes du tableau 1981-1984.
+**Codes historiques enregistrés :** 23 lettres initiales des plaques municipales de 1981–1984. Plusieurs lettres pouvaient désigner la même région ou la même paire de régions ; chaque lettre a sa propre entrée. Les lettres M, Ñ, Q et W sont absentes du tableau de 1981–1984.
 
-**Découpage territorial:** En 1981–1984 s'appliquaient les régions du découpage de 1974. Tarapacá englobait l'actuelle Arica y Parinacota, Bío-Bío l'actuelle Ñuble, Los Lagos l'actuelle Los Ríos. Les entrées indiquent le nom de région de l'époque ; les notes indiquent les noms actuels utilisés par les sources. plates.gaja.hu n'attribue U et V qu'à Bío-Bío.
+**Découpage territorial :** En 1981–1984, les régions en vigueur étaient celles du découpage de 1974. Tarapacá englobait l'actuelle région d'Arica y Parinacota, Bío-Bío l'actuelle région de Ñuble et Los Lagos l'actuelle région de Los Ríos. Les entrées indiquent le nom de la région à l'époque ; les notes indiquent les noms actuels employés par les sources. plates.gaja.hu n'attribue U et V qu'à Bío-Bío.
 
-**Non enregistré:**
-- Le nom de la Comuna inscrit sur les plaques d'immatriculation jusqu'en 1984 et ensuite sur les remorques municipales légères. Ce n'est pas du code.
-- La liste des paires de lettres de 1985 à 1990 que Wikipedia décrit comme une distribution géographique non intentionnelle. La table est marquée par une marque de «cita requerida» et n'a pas été copiée.
-- Plaques d'immatriculation diplomatiques commençant par O. Carabineros, pompiers et couleurs de zone libre.
+**Non enregistré :**
+- Le nom de la comuna écrit en toutes lettres sur les plaques jusqu'en 1984 et toujours sur les remorques municipales légères. Ce n'est pas un code.
+- Les paires de lettres de 1985–1990, que Wikipédia décrit comme une répartition géographique involontaire. Le tableau porte la mention « cita requerida » et n'a pas été repris.
+- Plaques diplomatiques commençant par O. Carabineros, sapeurs-pompiers et couleurs des zones franches.
 
-**Lacunes:**
-- La Wikipedia anglaise dit que la série de trailers municipaux légers sont géographiquement répartis par comuna. Une liste complète de séries n'a pas été trouvée.
-- La présence d'un code régional uniforme sur les plaques d'immatriculation municipales avant 1981 n'est pas documentée comme une table de code dans les sources examinées. Le nom de comuna était l'endroit.
+**Lacunes :**
+- Selon Wikipédia en anglais, les séries des remorques municipales légères sont réparties géographiquement par comuna. Aucune liste complète des séries n'a été trouvée.
+- Aucun tableau de codes dans les sources examinées ne permet d'attester si un code régional uniforme figurait sur les plaques municipales avant 1981. C'est le nom de la comuna qui indiquait le lieu.
 
 ## Sources
 
@@ -35,11 +35,11 @@
 - https://plates.gaja.hu/rch/codes1981.html
 - https://matriculasdelmundo.com/chile.html
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Región de Tarapacá | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Tarapacá englobait aussi l'actuelle Arica y Parinacota ; les sources citent les deux régions actuelles. |
+| A | prefix | letters | Región de Tarapacá | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Tarapacá englobait aussi l'actuelle région d'Arica y Parinacota ; les sources citent les deux régions actuelles. |
 | B | prefix | letters | Región de Antofagasta | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
 | C | prefix | letters | Región de Atacama y Región de Coquimbo | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |
 | D | prefix | letters | Región de Valparaíso | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
@@ -57,8 +57,8 @@
 | R | prefix | letters | Región Metropolitana de Santiago | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
 | S | prefix | letters | Región del Libertador General Bernardo O'Higgins | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
 | T | prefix | letters | Región del Maule | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| U | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
-| V | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
+| U | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
+| V | prefix | letters | Región del Bío Bío | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Bío-Bío englobait aussi l'actuelle région de Ñuble. Wikipédia et OpenVan citent les deux régions actuelles ; plates.gaja.hu ne cite que Bío-Bío. |
 | X | prefix | letters | Región de La Araucanía | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
-| Y | prefix | letters | Región de Los Lagos | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Los Lagos englobait aussi l'actuelle Los Ríos ; les sources citent les deux régions actuelles. |
+| Y | prefix | letters | Región de Los Lagos | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Los Lagos englobait aussi l'actuelle région de Los Ríos ; les sources citent les deux régions actuelles. |
 | Z | prefix | letters | Región de Aysén del General Carlos Ibáñez del Campo y Región de Magallanes | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |

@@ -10,11 +10,11 @@
 
 # Grenada (GD)
 
-**Current:** First letter indicates the type of vehicle, P for private. Carriacou uses the same series.
+**Current:** The first letter indicates the vehicle type, P for private. Carriacou uses the same series.
 
-**Historical:** Cap. 201 and Cap. 289A allow the letter to designate the vehicle class or parish of the applicant. There is no assignment of letters to parishes in the legal texts found. Current plates use class letters.
+**Historical:** Cap. 201 and Cap. 289A allow the letter to indicate the vehicle class or the applicant's parish. The legal texts found contain no assignment of letters to parishes. Current plates use class letters.
 
-**Gaps:** Parish letters, if ever issued with a fixed list. Therefore `[]`.
+**Gaps:** Parish letters, if they were ever issued according to a fixed list. Hence `[]`.
 
 ## Sources
 
@@ -26,6 +26,6 @@
 - https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap289A-ROAD-TRAFFIC-ACT.pdf
 - https://plateatlas.org/countries/gd/
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

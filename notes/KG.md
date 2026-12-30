@@ -4,7 +4,7 @@
 
 **Special cases:**
 - 10 applies to legalized vehicles, 11 to temporarily registered ones. Neither is geographic, and both are omitted.
-- On 2016–2025 plates, the code is above the flag and KG. Since the end of 2025, the flag and KG are supposed to be above the code. A photo from December 2025 still shows the older layout, still on the left.
+- On 2016–2025 plates, the code is above the flag and KG. From the end of 2025, the flag and KG are supposed to be above the code. A photo from December 2025 still shows the older layout, which remains on the left.
 - F in the 1994–2016 series applied only to non-residents.
 
 **Gaps / uncertainties:**

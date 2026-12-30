@@ -14,6 +14,6 @@
 
 **Lacunes :**
 - Le tableau complet pour 1962–1981 ne figure que sur worldlicenseplates. Danplate confirme `F` = Bolívar et dna.nl `A` = Caracas. Ces entrées sont donc signalées comme n'étant répertoriées intégralement que sur ce site.
-- worldlicenseplates : sur la période 1984–1994, première lettre `X` pour les nouvelles immatriculations dans tout le pays, et pour Amazonas seulement à partir de 1995. Wikipédia en espagnol situe `W`, `X` et `Y` dans les années 1990. La date exacte du début de `X` pour Amazonas reste indéterminée.
+- worldlicenseplates : sur la période 1984–1994, première lettre `X` pour les nouvelles immatriculations dans tout le pays, et pour Amazonas seulement à partir de 1995. Wikipédia en espagnol situe `W`, `X` et `Y` dans les années 1990. Le début exact de l'utilisation de `X` pour Amazonas reste indéterminé.
 - Sur la période 1935–1954, les États délivraient leurs propres plaques ; il manque une liste nationale des codes.
 - 1955–1961 : plaques nationales sans identifiant d'État.

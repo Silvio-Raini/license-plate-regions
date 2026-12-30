@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Sonderverwaltungsregion Macau (MO)
+# Macau (MO)
 
 ## Aktuelles System
 Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.

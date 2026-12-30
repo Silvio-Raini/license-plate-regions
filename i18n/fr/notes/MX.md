@@ -23,7 +23,7 @@
 ## Systèmes historiques
 
 - 1933–1939 : nom de l'État ou blocs de numéros, pas de codes alphabétiques. Non enregistrés comme codes.
-- 1940–1953 : une lettre en préfixe. Seules les attributions observées chez Turnbull sont incluses. Les lettres partagées forment une seule entrée avec plusieurs noms d'États. I, R et W ont été observées, mais ne sont attribuées à aucun État. Baja California Sur et Tabasco sont inconnus.
+- 1940–1953 : une lettre en préfixe. Seules les attributions observées selon Turnbull sont incluses. Les lettres partagées forment une seule entrée avec plusieurs noms d'États. I, R et W ont été observées, mais ne sont attribuées à aucun État. Baja California Sur et Tabasco sont inconnus.
 - 1954–55 : deux lettres, superposées à gauche. Aucun préfixe n'est attesté pour Baja California Sur.
 - 1956–1959 : blocs de numéros au lieu de lettres. Non enregistrés comme codes.
 - 1960–61 et 1962–65 : abréviations mnémotechniques ; une seule source de collectionneur, Turnbull.
@@ -32,9 +32,9 @@
 ## Lacunes
 
 - Les séries de motos privées et publiques des États sont attribuées dans la NOM, mais sous forme de suites de caractères mixtes et non d'une abréviation alphabétique fixe. Non détaillées.
-- Les plaques de garage (concessionnaire) et les plaques des autobus et remorques publics partagent des blocs de numéros et de lettres. Non détaillées.
+- Les plaques de concessionnaire et les plaques des autobus et remorques publics partagent des blocs de numéros et de lettres. Non détaillées.
 - Les blocs de numéros des dollys identifient l'État par des plages de numéros, et non par un code court.
-- Les blocs des voitures particulières de chacune des attributions biennales de 1966–1991 ont varié et ne sont pas détaillés année par année.
+- Les blocs des voitures particulières ont varié d'une série biennale à l'autre en 1966–1991 et ne sont pas détaillés année par année.
 - Camions de Morelos UN–NZ non détaillés.
 - Il n'a pas été vérifié pour chaque État si chaque abréviation de la NOM 2016 figure encore aujourd'hui sur les nouvelles plaques. La norme autorise le nom ou l'abréviation.
 - En 1940–1946, le nom de l'État est absent de la plaque ; l'attribution repose sur des observations de collectionneurs.

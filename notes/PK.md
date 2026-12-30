@@ -18,7 +18,7 @@ Azad Jammu and Kashmir, as well as Gilgit-Baltistan, are administered by Pakista
 ## Gaps
 - A complete list of the city names printed at the bottom in Balochistan, Sindh, Punjab, ICT, AJK and Gilgit-Baltistan is lacking. Only examples are given.
 - KP has registration offices in other districts. Wikipedia and ROADPOL name only the six included ones as issuing cities. Whether other district names appear on ordinary plates is not documented. Special numbers from January 2026 bearing other district and tribal names are not an ordinary series and are not included.
-- AJK ordinance: each district prints its name; for motorcycles, the first and last letters. Only Mirpur and, correspondingly, MR are illustrated. The ten districts are known, but the exact spelling on the plate for the other nine is not.
+- AJK ordinance: each district prints its name; for motorcycles, the first and last letters. Only Mirpur and MR, respectively, are shown. The ten districts are known, but the exact spelling on the plate for the other nine is not.
 - Gilgit-Baltistan: ten registration districts, but no evidence that the district name or a code such as GLT appears on the plate.
 - Punjab before August 2020: a complete list of the initial letters for cities is lacking.
 - Two-letter district codes from the period before today's provincial plates: hobbyist lists exist, but there is no reliable complete source. Not included.

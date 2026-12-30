@@ -15,4 +15,4 @@
 - Faltan los sistemas anteriores a 1976 (entre otros, el de 1956–1976, sin validez desde 1983).
 - Faltan los códigos temporales de 1976 (letra + dígito).
 - Se han omitido las combinaciones de 1976 que nunca se utilizaron (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV).
-- Las placas de servicio y de las autoridades (H…) quedan excluidas según lo establecido.
+- Las placas de servicio y de las autoridades (H…) quedan excluidas conforme a las directrices.

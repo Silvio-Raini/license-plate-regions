@@ -6,4 +6,4 @@
 
 **Not recorded:** `Z`, `GK`, `CG`, `GVN`, military, diplomats, `KW` to `KZ`, dealers.
 
-**Gaps:** Neither rendszam.guru nor Wikipedia states which `KL` series went to Eldoret and Kitale. `M` Eldama Ravine and `P` Rumuruti appear only in the Saben directory 1947/48. As retrieved, the 1947 Saben list ends at `V` and does not show `W` and `Y`. The rendszam.guru code table is headed 1964, while the Kenya index dates the same series to 1950. The districts were registration districts; their exact extent is not described.
+**Gaps:** Neither rendszam.guru nor Wikipedia states which `KL` series went to Eldoret and Kitale. `M` Eldama Ravine and `P` Rumuruti appear only in the 1947/48 Saben directory. As retrieved, the 1947 Saben list ends at `V` and does not show `W` or `Y`. The rendszam.guru code table is headed 1964, while the Kenya index dates the same series to 1950. The districts were registration districts; their exact extent is not described.

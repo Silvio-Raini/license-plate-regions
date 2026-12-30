@@ -8,7 +8,7 @@
 - En 1996, 01 s'appliquait aussi aux districts de subordination républicaine.
 
 **Lacunes / incertitudes :**
-- Le code 20 pour Sughd ne figure que sur Wikipédia en russe et dans les catalogues qui s'y réfèrent. Une attribution en cours n'est pas confirmée.
+- Le code 20 pour Sughd ne figure que sur Wikipédia en russe et dans les catalogues qui s'y réfèrent. Il n'est pas confirmé qu'il soit actuellement attribué.
 - Wikipédia en allemand indique 05–16 pour les districts de subordination républicaine. Cela contredit les versions anglaise, russe et tadjike et n'a pas été repris.
 - Une note de bas de page de Wikipédia en russe selon laquelle seuls 05, 07 et 08 ont été attribués en 2017 a été rendue obsolète par des sources ultérieures.
 - Aucune attestation distincte n'indique si 02 et 06 sont aujourd'hui tous deux attribués pour de nouvelles immatriculations.

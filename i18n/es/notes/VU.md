@@ -4,4 +4,4 @@
 
 **Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** No se ha consultado ninguna lista oficial. La página de Wikipedia es breve; worldlicenseplates y plateshack se citan allí como fuentes, pero no se analizaron además de forma completa para Vanuatu.
+**Lagunas:** No se ha consultado ninguna lista oficial. La página de Wikipedia es breve; worldlicenseplates y plateshack se citan allí como fuentes, pero no se ha hecho además un análisis completo de ellas para Vanuatu.

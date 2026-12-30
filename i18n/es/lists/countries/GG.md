@@ -1,20 +1,20 @@
 # Guernsey (GG)
 
 - Continente: Europa
-- Registros: 1 (1 activos, 0 inactivos)
+- Registros: 1 (1 activo, 0 inactivos)
 - Datos: [`GG.json`](../../data/countries/GG.json)
 - Notas: [`GG.md`](../../notes/GG.md)
 - Fuentes: [`GG.md`](../../sources/GG.md)
 
 ## Información adicional
 
-# Guernsey (GG)
+# GG (Guernsey)
 
-1 entrada, activa.
+1 registro, activo.
 
-- Guernsey en sí: sólo números (hasta cinco dígitos), sin código de región.
-- Alderney: `AY 1234`. El sitio oficial de Alderney no menciona el prefijo; evidenciado por Wikipedia y sitios de coleccionistas.
-- Sark y Herm no permiten vehículos de motor que no sean tractores; sin abreviatura.
+- La propia isla de Guernsey: solo dígitos (hasta cinco), sin código regional.
+- Alderney: `AY 1234`. El sitio web oficial de Alderney no menciona el prefijo; documentado por Wikipedia y sitios web de coleccionistas.
+- Sark y Herm no permiten vehículos de motor, salvo tractores; sin código.
 
 ## Fuentes
 
@@ -27,8 +27,8 @@
 - https://alderney.gov.gg/article/179111/Vehicle-ownership
 - https://www.gov.gg/RegistrationNumbers
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | sí | Isla Alderney; AY más hasta cuatro dígitos. El propio Guernsey sólo utiliza números. |
+| AY | prefix | letters | Alderney | Bailiwick of Guernsey | sí | Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos. |

@@ -2,7 +2,7 @@
 
 **Actuel :** Les plaques des voitures particulières portent trois lettres et trois chiffres. L'indication géographique est le nom, estampé en bas, du municipio où est tenu le dossier du véhicule (Ficha técnica MT-001). La Dirección General de Transporte abrège les noms longs. Les plaques de moto portent à la place COLOMBIA, sans nom de lieu. Aujourd'hui, la série de lettres n'est pas un indicateur géographique fiable.
 
-La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi « Una placa, un país » (137/2022C) visant à supprimer le nom du municipio a été classé sans suite. En octobre 2026, le ministère des Transports renvoie à la Ficha técnica MT-001.
+La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi « Una placa, un país » (137/2022C) visant à supprimer le nom du municipio a été archivé. En octobre 2026, le ministère des Transports renvoie à la Ficha técnica MT-001.
 
 **Jeu de données :** 230 entrées pour 217 municipios (dont Bogotá et San Andrés), parmi lesquelles 213 actives et 17 inactives. 229 entrées proviennent du catalogue de collectionneurs, une de Global License Plates.
 
@@ -11,7 +11,7 @@ La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi
 - **Statut de la liste :** incomplète et non officielle. Aucune liste complète et officielle des légendes de municipios et des abréviations imprimées n'a été trouvée.
 - **`position: suffix` :** La légende occupe une ligne distincte sous la combinaison de trois lettres et trois chiffres et ne fait pas partie de la combinaison elle-même. `code_type` vaut `letters`, même si le texte contient des points ou des barres obliques.
 - **Noms :** `region_name` correspond à la ville et `parent_region` au departamento indiqués dans le catalogue, chacun dans la graphie officielle de la liste des communes DIVIPOLA du DANE. Bogotá constitue un district capitale à part (classé sous Cundinamarca dans le catalogue) et a donc pour `parent_region` « Kolumbien ».
-- **Nettoyage :** Les deux lignes EL BORDO et PATIA (EL BORDO), qui ont le même texte EL BORDO, sont fusionnées en une seule entrée pour Patía. Dans le catalogue, Rivera figure sous Tolima ; selon le DANE, il n'existe un municipio de ce nom que dans le Huila, où il est donc classé. BARBOSA existe en Antioquia et dans le Santander et figure donc deux fois dans la liste. ARMERO/GUAYABAL est repris, car Carros y Clásicos confirme que les deux noms figurent ensemble sur la plaque.
+- **Nettoyage :** Les deux lignes EL BORDO et PATIA (EL BORDO), qui ont le même texte EL BORDO, sont fusionnées en une seule entrée pour Patía. Dans le catalogue, Rivera figure sous Tolima ; selon le DANE, il n'existe de municipio de ce nom que dans le Huila, où il est donc classé. BARBOSA existe en Antioquia et dans le Santander et figure donc deux fois dans la liste. ARMERO/GUAYABAL est repris, car Carros y Clásicos confirme que les deux noms figurent ensemble sur la plaque.
 
 **Règle pour `is_active` :**
 - La base est le jeu de données RUNT des bureaux de la circulation (`tipo_actor = 'OT'`, consulté dans son intégralité avec 7019 déclarations mensuelles, état au 14.10.2026). Les données RUNT servent uniquement au recoupement et ne fournissent aucun texte de plaque.
@@ -48,8 +48,8 @@ La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi
 - Légendes de Bogotá : BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. depuis 2000.
 
 **Lacunes :**
-- Il manque une légende pour 79 des 292 municipios actifs selon le RUNT (bureau de la circulation effectuant des certifications ou nouvelles immatriculations en 2026). Les graphies plus récentes, depuis 2010 environ,, sont à peine enregistrées.
-- Aucune confirmation officielle n'indique si une graphie marquée comme active est encore délivrée aujourd'hui exactement sous cette forme.
+- Il manque une légende pour 79 des 292 municipios actifs selon le RUNT (bureau de la circulation effectuant des certifications ou nouvelles immatriculations en 2026). Les graphies plus récentes, depuis 2010 environ, sont à peine enregistrées.
+- Il n'est pas confirmé officiellement qu'une graphie marquée comme active soit encore délivrée aujourd'hui exactement sous cette forme.
 - La liste de collectionneur publiée sur authorandbookinfo.com est incomplète, comporte des cases vides et des correspondances en « ou », et n'a pas été reprise.
 - Un article d'El Tiempo (2025) cite d'autres lettres isolées, mais les présente comme n'ayant jamais été uniformes ni pleinement officielles, et a été rédigé avec l'aide de l'IA. Non repris.
 - Les plaques de Cartagena peuvent porter CARTAGENA au-dessus de la série et COLOMBIA en bas ; il s'agit d'une variante de design, et non d'une seconde liste de codes.

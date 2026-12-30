@@ -10,11 +10,11 @@
 
 # Curaçao (CW)
 
-**Current:** Prefixes indicate the type of vehicle (A, B, D and others for private cars; TX taxi; MF motorcycle). No district codes.
+**Current:** Prefixes indicate the vehicle type (A, B, D and others for private cars; TX taxi; MF motorcycle). No district codes.
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cura%C3%A7ao
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

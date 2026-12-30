@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Antarktis (AQ)
+# Antarktika (AQ)
 
 **Ergebnis:** `[]`. Es gibt keine Zulassungsbehörde, keine Kennzeichenpflicht und keine regionalen Codes. Fahrzeuge tragen keine Schilder, Flottennummern oder mitgebrachte Schilder ihres Heimatstaats. Solche Heimatcodes gehören in die Datei des jeweiligen Staats.
 

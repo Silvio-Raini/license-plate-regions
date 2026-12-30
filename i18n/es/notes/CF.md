@@ -5,7 +5,7 @@
 **Histórico:** A partir de 1984, la serie terminaba con el código de prefectura. Los códigos antiguos discrepantes AC, HM, HS, KB, NM y OP están documentados en kingkong y OpenVan. rendszam.guru también confirma HS y KB.
 
 **Conflictos:**
-- A partir de 1992, rendszam.guru consigna KE en lugar de KG y SM en lugar de SE, y recoge NM como todavía vigente. Las listas actuales lo contradicen. KE y SM no se han incorporado a la lista JSON. NM está registrado como un código que ya no está activo.
+- rendszam.guru consigna KE en lugar de KG y SM en lugar de SE a partir de 1992, y recoge NM como todavía vigente. Las listas actuales contradicen estos datos. KE y SM no se han incorporado a la lista JSON. NM está registrado como un código que ya no está activo.
 - AC, HM y OP figuran como códigos más antiguos en kingkong y OpenVan; rendszam.guru ya indica UA, HB y UP para 1984.
 - rendszam.guru describe para 2019 un formato `TT 99 AAA`. Wikipedia y globallicenseplates siguen describiendo `LL CCC LL` con la prefectura al final. La lista actual de códigos sigue a estas últimas fuentes.
 

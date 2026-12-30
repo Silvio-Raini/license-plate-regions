@@ -14,8 +14,8 @@ Bilingual plates since 2009. On the left are a digit and the state code, in Arab
 - The ISO codes of the states, such as `SD-KH`. These are not plate codes.
 
 ## Gaps
-- No complete official list of the state codes for all 18 states was found. Not included because the evidence is only uncertain or contradictory:
-  - `NS`: Global License Plates gives Northern State, recognition software gives River Nile, and another website gives contradictory places.
+- No complete official list of the state codes for all 18 states was found. Not included because the only evidence is uncertain or contradictory:
+  - `NS`: Global License Plates gives Northern State, one recognition program gives River Nile, and another website gives contradictory places.
   - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: given only as observations from software, with no second published assignment.
   - `ك` for Kassala: only one collector's website.
 - Older Arabic province letters from before 2009 are described as a system, but apart from `خ` their inscriptions are not documented. A list without legible letters names, among others, Bahr al-Ghazal, Blue Nile, Eastern Equatoria, Gezira, Jonglei, Lakes, Upper Nile and Western Equatoria. The southern provinces have belonged to SS since 2011.

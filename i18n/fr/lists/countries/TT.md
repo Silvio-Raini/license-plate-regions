@@ -1,20 +1,20 @@
 # Trinité-et-Tobago (TT)
 
-- Continent: Amérique du Nord
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`TT.json`](../../data/countries/TT.json)
-- Notes: [`TT.md`](../../notes/TT.md)
-- Sources: [`TT.md`](../../sources/TT.md)
+- Continent : Amérique du Nord
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`TT.json`](../../data/countries/TT.json)
+- Notes : [`TT.md`](../../notes/TT.md)
+- Sources : [`TT.md`](../../sources/TT.md)
 
 ## Informations complémentaires
 
 # Trinité-et-Tobago (TT)
 
-**Actuellement:** Système uniforme. La première lettre indique le type de véhicule (P privé, H location/taxi, R voiture de location, T marchandises, D concessionnaire, V visiteur, X matériel de travail), et non Tobago.
+**Actuel :** Système uniforme. La première lettre identifie le type de véhicule (P privé, H location/taxi, R voiture de location, T marchandises, D concessionnaire, V visiteur, X engin de travail), et non Tobago.
 
-**Historique:** Aucun code d'île ou de région trouvé.
+**Historique :** Aucun code insulaire ou régional trouvé.
 
-**Lacunes:** Aucun code de région documenté. Donc `[]`.
+**Lacunes :** Aucun code régional attesté. D'où `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Trinidad_and_Tobago
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

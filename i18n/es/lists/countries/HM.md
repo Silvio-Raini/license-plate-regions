@@ -10,11 +10,11 @@
 
 # Islas Heard y McDonald (HM)
 
-**Resultado:** `[]`. Sin matrículas ni códigos de región.
+**Resultado:** `[]`. Sin placas ni códigos regionales.
 
-**Antecedentes:** Territorio externo australiano deshabitado y estricta reserva natural sin carreteras. Los vehículos sólo podrán circular hasta allí con permiso.
+**Contexto:** Territorio externo australiano deshabitado y reserva natural estricta sin carreteras. Allí solo se pueden conducir vehículos con autorización.
 
-**Lagunas:** No se encontró ninguna declaración oficial específica sobre las placas de los vehículos de expedición.
+**Lagunas:** No se encontró ninguna declaración oficial específicamente sobre placas de matrícula en vehículos de expedición.
 
 ## Fuentes
 
@@ -25,6 +25,6 @@
 - https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/epub/OEBPS/document_2/document_2.html (plan de gestión: sin carreteras)
 - https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

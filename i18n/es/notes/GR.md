@@ -21,7 +21,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, 
 
 ## Contradicciones y lagunas
 - ZE, ZI, ZO: Wikipedia indica Atenas y el blog, Salónica; se ha adoptado Atenas.
-- el.wikipedia incluye también MX en Lesbos y HT en Irakleio. No se ha adoptado ninguna de las dos (MX solo Evros, HT Xanthi).
+- el.wikipedia incluye también MX en Lesbos y HT en Irakleio. No se ha adoptado ninguna de las dos asignaciones (MX solo Evros, HT Xanthi).
 - El periodo 1956–1972 se basa únicamente en el.wikipedia.
 - Falta una lista completa de las iniciales de ciudades de 1954–1956 y de los códigos de ciudades en los taxis antes de 1954.
 - No se han registrado las asignaciones temporales de bloques de números concretos a otras regiones (numerosas, sobre todo en 2003–2005).

@@ -4,7 +4,7 @@
 
 **Códigos históricos registrados:**
 - Segunda letra 1974–2009, `position: embedded` (26 letras). La primera letra indicaba el tipo de vehículo.
-- `Y` a partir de 2010 figura además como registro histórico para la antigua zona de Ayacucho, Huancavelica e Ica.
+- `Y` (a partir de 2010) figura además como registro histórico para la antigua zona de Ayacucho, Huancavelica e Ica.
 
 **Casos especiales:**
 - `E` identifica las placas especiales y no es un código regional.

@@ -286,6 +286,6 @@
   {"country_code": "KR", "code": "전남 광산", "position": "prefix", "code_type": "letters", "region_name": "Gwangsan-gun", "parent_region": "Jeollanam-do", "is_active": false, "notes": "Plaque de moto historique. Rattaché à Gwangju depuis 1988."},
   {"country_code": "KR", "code": "전남 송정", "position": "prefix", "code_type": "letters", "region_name": "Songjeong-si", "parent_region": "Jeollanam-do", "is_active": false, "notes": "Plaque de moto historique. Rattaché à Gwangju depuis 1988."},
   {"country_code": "KR", "code": "충남 대덕", "position": "prefix", "code_type": "letters", "region_name": "Daedeok-gun", "parent_region": "Chungcheongnam-do", "is_active": false, "notes": "Plaque de moto historique. Rattaché à Daejeon depuis 1989."},
-  {"country_code": "KR", "code": "충남 대전", "position": "prefix", "code_type": "letters", "region_name": "Daejeon-si", "parent_region": "Chungcheongnam-do", "is_active": false, "notes": "Plaque de moto historique. Ville indépendante de Daejeon depuis 1989."},
-  {"country_code": "KR", "code": "전남 광주", "position": "prefix", "code_type": "letters", "region_name": "Gwangju-si", "parent_region": "Jeollanam-do", "is_active": false, "notes": "Plaque de moto historique. Ville indépendante de Gwangju depuis 1986."}
+  {"country_code": "KR", "code": "충남 대전", "position": "prefix", "code_type": "letters", "region_name": "Daejeon-si", "parent_region": "Chungcheongnam-do", "is_active": false, "notes": "Plaque de moto historique. Daejeon est une ville indépendante depuis 1989."},
+  {"country_code": "KR", "code": "전남 광주", "position": "prefix", "code_type": "letters", "region_name": "Gwangju-si", "parent_region": "Jeollanam-do", "is_active": false, "notes": "Plaque de moto historique. Gwangju est une ville indépendante depuis 1986."}
 ]

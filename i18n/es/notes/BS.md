@@ -9,5 +9,5 @@
 **Lagunas:**
 - No se ha publicado oficialmente una lista completa y actual de los prefijos de las Family Islands (Eleuthera, Exuma, Cat Island y otras).
 - Aparte de AD, AH y AJ, los demás prefijos de New Providence no están documentados individualmente.
-- Grafía exacta en las placas para las islas que OpenVan no menciona.
-- Si las placas actuales todavía llevan NASSAU.
+- Grafía exacta en las placas del nombre de las islas que OpenVan no menciona.
+- Saber si las placas actuales todavía llevan NASSAU.

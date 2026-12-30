@@ -10,22 +10,22 @@
 
 # Guatemala (GT)
 
-**Sistema:** Las placas actuales comienzan con una letra de clase (P particular, C comercial, A coche de alquiler, M motocicleta, O oficial, U autobús, TC remolque). La serie es de alcance nacional y no contiene código departamental. Global License Plates, Plate Atlas y Wikipedia en inglés describen lo mismo.
+**Sistema:** Las placas actuales comienzan con una letra de clase (P particular, C comercial, A vehículo de alquiler, M motocicleta, O oficial, U autobús, TC remolque). La serie es de ámbito nacional y no contiene ningún código de departamento. Global License Plates, Plate Atlas y la Wikipedia en inglés ofrecen la misma descripción.
 
-**Conjunto de datos:** `[]`. Históricamente, en las fuentes consultadas no existían códigos regionales en las placas civiles ordinarias desde las placas anuales de 1922 en adelante.
+**Conjunto de datos:** `[]`. En las fuentes consultadas tampoco hubo históricamente códigos regionales en las placas civiles ordinarias, desde las placas anuales introducidas en 1922.
 
 ## Casos especiales
 
-- Placas policiales en formato AAA-000: matriculasdelmundo escribe que las tres letras podrían nombrar la región, y solo menciona GUA para Ciudad de Guatemala e INT para Interpol. Falta una lista completa. Las placas de Policía e Interpol son placas especiales y no están incluidas.
+- Placas de policía con el formato AAA-000: matriculasdelmundo escribe que las tres letras podrían indicar la región, y solo menciona GUA para Ciudad de Guatemala e INT para Interpol. Falta una lista completa. Las placas de policía y de Interpol son placas especiales y no están incluidas.
 
 ## Lagunas
 
-- No se encontró ninguna lista negativa oficial. La declaración se basa en fuentes secundarias consistentes.
-- No están documentadas las abreviaturas policiales históricas distintas a los dos ejemplos mencionados.
+- No se ha encontrado ninguna lista negativa oficial. La afirmación se basa en fuentes secundarias coincidentes.
+- No están documentados otros códigos históricos de policía aparte de los dos ejemplos mencionados.
 
 ## Fuentes
 
-# Fuentes GT (consultado el 30.12.2026)
+# Fuentes GT (consultadas el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala
 - https://globallicenseplates.com/en/countries/guatemala/
@@ -35,6 +35,6 @@
 - https://www.olavsplates.com/guatemala_slow.html
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

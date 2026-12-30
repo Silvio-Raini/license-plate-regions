@@ -1,34 +1,34 @@
 # Turquie (TR)
 
-- Continent: Europe
-- Entrées: 81 (81 actifs, 0 inactifs)
-- Données: [`TR.json`](../../data/countries/TR.json)
-- Notes: [`TR.md`](../../notes/TR.md)
-- Sources: [`TR.md`](../../sources/TR.md)
+- Continent : Europe
+- Entrées : 81 (81 actives, 0 inactive)
+- Données : [`TR.json`](../../data/countries/TR.json)
+- Notes : [`TR.md`](../../notes/TR.md)
+- Sources : [`TR.md`](../../sources/TR.md)
 
 ## Informations complémentaires
 
 # Turquie (TR)
 
-**Système:** `34 ABC 123`. Les deux premiers chiffres sont le numéro de province (01-81), position `prefix`.
+**Système :** `34 ABC 123`. Les deux premiers chiffres correspondent au numéro de la province (01-81), position `prefix`.
 
-**Particularités:**
-- 01-67 suivent l'alphabet, 68-81 sont des provinces fondées plus tard.
-- Les blocs de lettres pour les districts individuels ne sont pas enregistrés sous forme de codes distincts.
+**Particularités**
+- Les numéros 01-67 suivent l'ordre alphabétique ; 68-81 correspondent à des provinces créées plus tard.
+- Les blocs de lettres attribués à des districts particuliers ne sont pas enregistrés comme codes distincts.
 
-**Lacunes:** aucune dans les codes provinciaux. Les plaques d'immatriculation spéciales (autorités, diplomates, militaires) ne sont volontairement pas incluses.
+**Lacunes :** aucune pour les codes de province. Les plaques spéciales (administrations, diplomates, armée) sont volontairement exclues.
 
 ## Sources
 
-# Sources TR
+# Sources TR (consultées en décembre 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | prefix | numbers | Adana | Türkei | oui |  |
 | 02 | prefix | numbers | Adıyaman | Türkei | oui |  |
@@ -62,7 +62,7 @@
 | 30 | prefix | numbers | Hakkâri | Türkei | oui |  |
 | 31 | prefix | numbers | Hatay | Türkei | oui |  |
 | 32 | prefix | numbers | Isparta | Türkei | oui |  |
-| 33 | prefix | numbers | Mersin | Türkei | oui | La province s'appelait İçel jusqu'en 2002 |
+| 33 | prefix | numbers | Mersin | Türkei | oui | Province appelée İçel jusqu'en 2002 |
 | 34 | prefix | numbers | İstanbul | Türkei | oui |  |
 | 35 | prefix | numbers | İzmir | Türkei | oui |  |
 | 36 | prefix | numbers | Kars | Türkei | oui |  |
@@ -75,7 +75,7 @@
 | 43 | prefix | numbers | Kütahya | Türkei | oui |  |
 | 44 | prefix | numbers | Malatya | Türkei | oui |  |
 | 45 | prefix | numbers | Manisa | Türkei | oui |  |
-| 46 | prefix | numbers | Kahramanmaraş | Türkei | oui | La province s'appelait Maraş jusqu'en 1973 |
+| 46 | prefix | numbers | Kahramanmaraş | Türkei | oui | Province appelée Maraş jusqu'en 1973 |
 | 47 | prefix | numbers | Mardin | Türkei | oui |  |
 | 48 | prefix | numbers | Muğla | Türkei | oui |  |
 | 49 | prefix | numbers | Muş | Türkei | oui |  |
@@ -92,7 +92,7 @@
 | 60 | prefix | numbers | Tokat | Türkei | oui |  |
 | 61 | prefix | numbers | Trabzon | Türkei | oui |  |
 | 62 | prefix | numbers | Tunceli | Türkei | oui |  |
-| 63 | prefix | numbers | Şanlıurfa | Türkei | oui | La province s'appelait Urfa jusqu'en 1984 |
+| 63 | prefix | numbers | Şanlıurfa | Türkei | oui | Province appelée Urfa jusqu'en 1984 |
 | 64 | prefix | numbers | Uşak | Türkei | oui |  |
 | 65 | prefix | numbers | Van | Türkei | oui |  |
 | 66 | prefix | numbers | Yozgat | Türkei | oui |  |

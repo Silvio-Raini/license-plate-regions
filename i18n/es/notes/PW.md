@@ -1,6 +1,6 @@
 # Palaos (PW)
 
-**Actual:** Los 16 estados diseñan sus propias placas. A menudo el nombre del estado figura en el encabezado. Solo en algunos estados están documentadas letras delante del número.
+**Actual:** Los 16 estados diseñan sus propias placas. A menudo el nombre del estado figura en el encabezado. El uso de letras delante del número solo está documentado en algunos estados.
 
 **Registrado:** AS y ASGV Aimeliik, K79 Ngiwal, 2K y K intercalada Koror, A Angaur, NIS Ngeremlengui, encabezados citados, AIRAI histórico y la placa nacional Republic of Palau.
 

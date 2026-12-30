@@ -36,7 +36,7 @@ Arizona: códigos de condado 1922–1944 y nombres de condado 1936–1938; Arkan
 
 - Alabama 1976–1981: condado en una pegatina, texto exacto no documentado.
 - Arizona 1929: bloques de números sin lista de códigos; 1930–31: la letra de arriba a la izquierda está registrada; 1945–1946: codificación por condado, pero sin lista; 1947–1958: solo allaboutlicenseplates.
-- Arkansas: ShopLicensePlates y allaboutlicenseplates coinciden en la asignación de los números, pero no en el año del cambio (1961 y 1963).
+- Arkansas: ShopLicensePlates y allaboutlicenseplates coinciden en la asignación de los números, pero no en el año del cambio (1961 y 1963, respectivamente).
 - California: 1921–1928 solo bloques de números, no registrados como códigos. 1930 tomado de California Highways and Public Works. 1932–1933 solo allaboutlicenseplates. 1934–1940 y las oficinas posteriores solo se conocen de forma fragmentaria, por lo que no se han incluido. allaboutlicenseplates escribe además que California nunca usó códigos de condado; las letras de las oficinas no son códigos de condado.
 - Colorado: la tabla de Wikipedia de los bloques efectivamente asignados no contiene I, O ni Q. No se detalla por separado si a partir de julio de 1992 aparecieron algunas combinaciones con I/O.
 - Iowa 1922–1927: solo allaboutlicenseplates. La lista de condados de Wikipedia afirma que el número alfabético ya estuvo vigente en 1922–1978; la tabla de placas lo contradice para los primeros años. Los bloques de letras de Iowa 1985–1996 no se han incluido porque las listas de coleccionistas son contradictorias.
@@ -48,13 +48,13 @@ Arizona: códigos de condado 1922–1944 y nombres de condado 1936–1938; Arkan
 
 ## Parte 2: de Nebraska a Wyoming
 
-Datos a 30 de diciembre de 2026. 26 043 registros, de los cuales 729 activos y 25 314 históricos.
+Datos del 30 de diciembre de 2026. 26 043 registros, de los cuales 729 son activos y 25 314 históricos.
 
 Los estados sin registro propio en el archivo JSON no tienen en las placas estándar códigos de condado actuales ni históricamente documentados. Es el caso de North Dakota, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Vermont, Virginia, West Virginia y Wisconsin. West Virginia codifica el mes de vencimiento, no el condado. Wisconsin codificaba antes las clases de peso.
 
 ### Sistemas actuales
 
-- **Nebraska:** número de condado antes del guion en 90 condados. Douglas (1), Lancaster (2) y Sarpy (59) utilizan el formato ABC 123 desde 2002. Los mismos números siguen activos en las «message plates» de condado.
+- **Nebraska:** número de condado antes del guion en 90 condados. Douglas (1), Lancaster (2) y Sarpy (59) utilizan el formato ABC 123 desde 2002. Los mismos números siguen activos en las County Message Plates.
 - **Wyoming:** número de condado 1–23 en el borde izquierdo, se sigue asignando. El 99 es una placa de coche de alquiler y no está incluido.
 - **South Dakota:** número de condado desde 1987, con el esquema de 1956. 66 números activos. Washabaugh (66) terminó en 1983.
 - **Ohio:** lo habitual es el nombre del condado en la pegatina inferior. El número 01–88 sigue disponible previa solicitud y en las placas especiales. Ambas formas están activas.
@@ -65,7 +65,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 
 ### Sistemas históricos
 
-- Nebraska 1951: códigos de letras y después de nuevo números. En vertical, 5/9 para Sarpy y 2/1 para Scotts Bluff.
+- Nebraska 1951: códigos de letras y después de nuevo números. Dígitos apilados: 5/9 para Sarpy y 2/1 para Scotts Bluff.
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: códigos de letras, rangos desglosados por completo.
 - New Jersey 1926–1938: letras sueltas; 1939–1958: bloques de dos letras.
 - New Mexico: números 1947–1974 y después nombre del condado en la pegatina superior hasta después de 1996. Cibola no se creó hasta 1981.

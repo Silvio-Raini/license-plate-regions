@@ -5,20 +5,20 @@
 
 ## Länderlisten
 
-- [Argentinien (AR)](../countries/AR.md) — 24 einträge
-- [Bolivien (BO)](../countries/BO.md) — 9 einträge
-- [Brasilien (BR)](../countries/BR.md) — 20055 einträge
-- [Chile (CL)](../countries/CL.md) — 23 einträge
-- [Kolumbien (CO)](../countries/CO.md) — 230 einträge
-- [Ecuador (EC)](../countries/EC.md) — 24 einträge
-- [Falklandinseln (FK)](../countries/FK.md) — 0 einträge
-- [Französisch-Guayana (GF)](../countries/GF.md) — 2 einträge
-- [Guyana (GY)](../countries/GY.md) — 0 einträge
-- [Peru (PE)](../countries/PE.md) — 46 einträge
-- [Paraguay (PY)](../countries/PY.md) — 19 einträge
-- [Suriname (SR)](../countries/SR.md) — 0 einträge
-- [Uruguay (UY)](../countries/UY.md) — 35 einträge
-- [Venezuela (VE)](../countries/VE.md) — 65 einträge
+- [Argentinien (AR)](../countries/AR.md) — 24 Einträge
+- [Bolivien (BO)](../countries/BO.md) — 9 Einträge
+- [Brasilien (BR)](../countries/BR.md) — 20055 Einträge
+- [Chile (CL)](../countries/CL.md) — 23 Einträge
+- [Kolumbien (CO)](../countries/CO.md) — 230 Einträge
+- [Ecuador (EC)](../countries/EC.md) — 24 Einträge
+- [Falklandinseln (FK)](../countries/FK.md) — 0 Einträge
+- [Französisch-Guayana (GF)](../countries/GF.md) — 2 Einträge
+- [Guyana (GY)](../countries/GY.md) — 0 Einträge
+- [Peru (PE)](../countries/PE.md) — 46 Einträge
+- [Paraguay (PY)](../countries/PY.md) — 19 Einträge
+- [Suriname (SR)](../countries/SR.md) — 0 Einträge
+- [Uruguay (UY)](../countries/UY.md) — 35 Einträge
+- [Venezuela (VE)](../countries/VE.md) — 65 Einträge
 
 ## Weitere Informationen
 
@@ -319,14 +319,14 @@ Quellen: [SR](../../sources/SR.md)
 **Lücken:**
 - In den Departamentos des Inneren kennzeichnen zweite und teils dritte Buchstaben Municipios oder Orte. Eine vollständige, kennzeichenbezogene Liste wurde auch bei der Nachsuche nicht gefunden. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino und Olav listen nur die Departamentsbuchstaben, Maldonado ausgenommen.
 - Belegt sind nur Beispiele und Teillisten. Sie sind nicht übernommen, weil die Listen der übrigen Orte fehlen:
-- Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
-- licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
-- authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
-- plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
-- licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
-- Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
-- Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
-- licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
+  - Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
+  - licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
+  - authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
+  - plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
+  - licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
+  - Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
+  - Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
+  - licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
 - Ob Rocha heute ebenfalls den zweiten Buchstaben für Municipios nutzt, ist nicht belegt. matriculasdelmundo nennt nur die Namensleiste. Ein Foto einer Rocha-Leiste mit Municipio-Namen wurde nicht gefunden.
 - Die ältere Liste von authorandbookinfo setzt Maldonado 4 auf Piriápolis und lässt Aiguá, Garzón und Solís weg. Die spätere Tabelle der portugiesischen Wikipedia und die englische Wikipedia setzen 4 auf Aiguá, 7 auf Piriápolis und 8 auf Solís. Übernommen ist die spätere Tabelle.
 

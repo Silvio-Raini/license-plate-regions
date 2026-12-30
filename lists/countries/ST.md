@@ -1,4 +1,4 @@
-# São Tomé & Príncipe (ST)
+# São Tomé and Príncipe (ST)
 
 - Continent: Africa
 - Records: 0 (0 active, 0 inactive)
@@ -8,21 +8,21 @@
 
 ## Further information
 
-# São Tomé & Príncipe (ST)
+# São Tomé and Príncipe (ST)
 
-**Result:** `[]`. Neither the current nor any historical system uses regional codes.
+**Result:** `[]`. Neither the current system nor any historical one uses regional codes.
 
 ## Current system
 
-Ordinary signs begin with the country prefix `STP`, followed by two pairs of numbers and one or two serial letters, for example `STP-12-34AA`. Older signs end after the second pair of numbers (`STP-00-00`). The serial letters extend the serial number and do not denote a district. The country is divided into districts and the autonomous region of Príncipe; No separate license plate code was found for this. `STP` is the country code, not a region code.
+Ordinary plates begin with the country prefix `STP`, followed by two pairs of digits and one or two series letters, for example `STP-12-34AA`. Older plates end after the second pair of digits (`STP-00-00`). The series letters extend the serial number and do not denote a district. The country is divided into districts and the autonomous region of Príncipe; no separate plate code was found for them. `STP` is the country identifier, not a regional code.
 
 ## Historical
 
-From around 1940, plates bore `ST` or `S.T.P.` and a serial number. Both abbreviations refer to the entire area. A separate code for Príncipe is not documented in the sources retrieved. Government plates with a red background are not regional codes and are not recorded.
+From about 1940, plates bore `ST` or `S.T.P.` and a serial number. Both abbreviations denote the whole territory. No separate code for Príncipe is documented in the sources retrieved. Government plates with a red background are not regional codes and are not recorded.
 
 ## Gaps
 
-No regional code list found. If a district or island code did exist locally, it is not documented in the sources examined.
+No list of regional codes found. If a district or island code did nevertheless exist locally, it is not documented in the sources checked.
 
 ## Sources
 
@@ -36,6 +36,6 @@ No regional code list found. If a district or island code did exist locally, it 
 - https://portalclassicos.com/foruns/threads/matr%C3%ADculas-das-antigas-col%C3%B3nias-portuguesas.20216/
 - https://pt.wikipedia.org/wiki/Matr%C3%ADculas_de_autom%C3%B3veis_em_Portugal
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

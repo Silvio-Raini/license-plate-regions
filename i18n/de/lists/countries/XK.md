@@ -24,7 +24,7 @@
 
 ## Quellen
 
-# Quellen XK (abgerufen am 30.12.2026)
+# Quellen XK (Kosovo), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf

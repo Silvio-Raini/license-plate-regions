@@ -10,9 +10,9 @@
 
 # Cook Islands (CK)
 
-**Current:** Numerical series 1234, slogan Kia Orana. No island code.
+**Current:** Numeric series 1234, slogan Kia Orana. No island code.
 
-**Gaps:** No codes found for Rarotonga or the Outer Islands. New Zealand reserved the MN series for the Cook Islands in 1985; this is a New Zealand series lock, not a Cook Islands region code.
+**Gaps:** No codes found for Rarotonga or the outer islands. In 1985 New Zealand reserved the MN series for the Cook Islands; this is a series blocked within the New Zealand system, not a Cook Islands regional code.
 
 ## Sources
 
@@ -21,6 +21,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cook_Islands
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_Zealand
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

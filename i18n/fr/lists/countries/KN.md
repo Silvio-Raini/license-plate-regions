@@ -1,20 +1,20 @@
 # Saint-Christophe-et-Niévès (KN)
 
-- Continent: Amérique du Nord
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`KN.json`](../../data/countries/KN.json)
-- Notes: [`KN.md`](../../notes/KN.md)
-- Sources: [`KN.md`](../../sources/KN.md)
+- Continent : Amérique du Nord
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`KN.json`](../../data/countries/KN.json)
+- Notes : [`KN.md`](../../notes/KN.md)
+- Sources : [`KN.md`](../../sources/KN.md)
 
 ## Informations complémentaires
 
 # Saint-Christophe-et-Niévès (KN)
 
-**Actuellement :** système commun. P désigne les véhicules privés, la deuxième lettre est une lettre de série.
+**Actuel :** Système commun. P désigne les véhicules privés ; la deuxième lettre indique la série.
 
-**Historique:** Aucun préfixe distinct de Nevis documenté.
+**Historique :** Aucun préfixe propre à Nevis n'est attesté.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saint_Kitts_and_Nevis
 - https://matriculasdelmundo.com/san-cristobal-nieves.html
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

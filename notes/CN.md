@@ -13,7 +13,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 ## Special cases
 - `青O`: assigned to the public since August 2010, first in Xining. dataonmap still lists the code as a police series.
 - `沪R`: the Chongming city page and the English Wikipedia give the island code; the Chinese list of civilian plates and dataonmap do not list it.
-- Chongqing: since 18 May 2017, `渝A`, `渝B` and `渝D` can be chosen throughout the city. According to the Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` stopped being assigned for new registrations around 2018. The English Wikipedia, by contrast, says these letters can also be freely chosen.
+- Chongqing: since 18 May 2017, `渝A`, `渝B` and `渝D` have been available for selection throughout the city. According to the Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` stopped being assigned for new registrations around 2018. The English Wikipedia, by contrast, says these letters can also be freely chosen.
 - `30`, `60` and `90` were reserved for Taiwan. The increment of plus 60 was ordered in 1983 for provinces and cities; not every province used up the series.
 
 ## Gaps

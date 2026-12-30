@@ -17,4 +17,4 @@ Los **códigos de oficina previstos**, como `AD` Adenta o `KM` Kumasi, pertenece
 - Códigos propios de las regiones de 2018, salvo Bono y Bono East.
 - Correspondencia completa de cada prefijo actual con una oficina de la DVLA. Solo se nombran las nueve oficinas de 2020.
 - `AB` y el `GN` histórico, solo en una de las dos listas históricas.
-- Matriculas del Mundo describe como ya vigente un sistema a partir de 2027. Esto contradice la suspensión y el hecho de que se sigan expidiendo placas con el año, y no se ha adoptado.
+- Matriculas del Mundo describe como ya vigente un sistema previsto a partir de 2027. Esto contradice la suspensión y el hecho de que se sigan expidiendo placas con el año, y no se ha adoptado.

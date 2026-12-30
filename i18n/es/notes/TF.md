@@ -2,7 +2,7 @@
 
 2 registros, ambos históricos: `K` y `KER`.
 
-**Actual:** Solo en Kerguelen (Port-aux-Français) hay vehículos con placa, y todos pertenecen a la administración de las TAAF. Formato desde 1996: dos dígitos para el año más los cuatro últimos dígitos del número de chasis, a menudo con eurobanda F, porque las placas proceden de La Réunion. Sin código regional. Un mensaje de 2024 en un foro sostiene que ya no se asigna ninguna placa nueva. No fue posible confirmarlo.
+**Actual:** Solo en Kerguelen (Port-aux-Français) hay vehículos con placa, y todos pertenecen a la administración de las TAAF. Formato desde 1996: dos dígitos para el año más los cuatro últimos dígitos del número de chasis, a menudo con eurobanda F, porque las placas proceden de La Réunion. Sin código regional. Un mensaje de 2024 en un foro opina que ya no se asigna ninguna placa nueva. No fue posible confirmarlo.
 
 **Histórico:**
 - `K 000`: finales de los años 1960/principios de los años 1970. K = Kerguelen.

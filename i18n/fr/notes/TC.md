@@ -6,4 +6,4 @@
 
 **Lacunes :**
 - Savoir si Grand Turk, North Caicos, Middle Caicos, Salt Cay et South Caicos impriment le nom de l'île en plus du motif.
-- Signification des symboles dans les coins dans la série datant d'environ 2000.
+- Signification des symboles dans les coins de la série datant d'environ 2000.

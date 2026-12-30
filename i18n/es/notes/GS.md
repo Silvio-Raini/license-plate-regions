@@ -1,6 +1,6 @@
 # Islas Georgia del Sur y Sandwich del Sur (GS)
 
-**Resultado:** `[]`. En las fuentes comprobadas no hay placas de matrícula y, por tanto, tampoco códigos regionales actuales o históricos.
+**Resultado:** `[]`. Según las fuentes comprobadas, no hay placas de matrícula y, por tanto, tampoco códigos regionales actuales o históricos.
 
 **Contexto:** Territorio británico de ultramar sin población permanente.
 

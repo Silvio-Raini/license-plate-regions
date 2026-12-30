@@ -1,7 +1,7 @@
 # Islas Salomón (SB)
 
 - Continente: Oceanía
-- Registros: 1 (0 activos, 1 inactivos)
+- Registros: 1 (0 activos, 1 inactivo)
 - Datos: [`SB.json`](../../data/countries/SB.json)
 - Notas: [`SB.md`](../../notes/SB.md)
 - Fuentes: [`SB.md`](../../sources/SB.md)
@@ -10,13 +10,13 @@
 
 # Islas Salomón (SB)
 
-**Actual:** Serie estatal MA-0000 desde 2014, luego MB-0000. Sin código de región. El lema de Wikipedia es "Las islas Hapi".
+**Actual:** Desde 2014, serie estatal MA-0000, seguida de MB-0000. Sin código regional. Wikipedia cita como lema «The Hapi Islands».
 
-**Histórico:** BSI para el Protectorado Británico de las Islas Salomón.
+**Histórico:** BSI para el protectorado de British Solomon Islands.
 
-**No registrado:** Prefijos SIG, diplomáticos y auxiliares. En Russell Island, la empresa privada Levers Property Ltd. firma sus propias placas con CP, T, L, MAN o ST. Esta no es una división administrativa estatal.
+**No registrado:** SIG, prefijos diplomáticos y de ayuda. En Russell Island, la empresa privada Levers Property Ltd. expedía sus propias placas con CP, T, L, MAN o ST. No se trata de una división administrativa estatal.
 
-**Lagunas:** La fecha de finalización de las placas BSI no se menciona en la fuente consultada. Entre la independencia de 1978 y 2014, las fuentes secundarias describen series numéricas y de una sola letra sin región.
+**Lagunas:** La fuente consultada no indica la fecha final de las placas BSI. Entre la independencia en 1978 y 2014, fuentes secundarias describen series numéricas y de una letra sin región.
 
 ## Fuentes
 
@@ -26,8 +26,8 @@
 - http://www.worldlicenseplates.com/world/PA_SOLO.html
 - https://matriculasdelmundo.com/en/solomon-islands.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BSI | prefix | letters | British Solomon Islands | Salomonen | no | Históricamente: BSI tenía las características del Protectorado Británico. Matrículas mundiales: BSI = Islas Salomón Británicas. El término exacto no está fechado allí. |
+| BSI | prefix | letters | British Solomon Islands | Salomonen | no | Histórico: las placas del protectorado británico llevaban BSI. worldlicenseplates: BSI = British Solomon Islands. Allí no se fecha el periodo exacto de vigencia. |

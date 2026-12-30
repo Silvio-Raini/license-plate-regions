@@ -10,11 +10,11 @@
 
 # Burundi (BI)
 
-**Current:** Civil license plates (`A 1111 A`, with flag and `BU` since 2009) are assigned centrally and do not show a province. The 1996 series digit pairs (`01` through `08`) are vehicle categories.
+**Current:** Civilian plates (`A 1111 A`, with flag and `BU` since 2009) are assigned centrally and show no province. The pairs of digits in the 1996 series (`01` to `08`) are vehicle categories.
 
-**Historically recorded:** `L` marked the southern part of Urundi. The `R/U L.9999` series began in the late 1950s in the Rwanda-Urundi Trust Territory and continued unchanged in the Kingdom of Burundi until the 1973 series. `X` was for Rwanda and is under RW. `Z` was the trailer series. From 1973 the standard series was `B.9999`; after exhaustion, `BD`, `BN`, `BR` followed as series letters, not as regions.
+**Historical codes recorded:** `L` indicated Urundi, the southern part of the territory. The `R/U L.9999` series began in the late 1950s in the Trust Territory of Ruanda-Urundi and continued unchanged in the Kingdom of Burundi until the 1973 series. `X` applied to Rwanda and is listed under RW. `Z` was the trailer series. From 1973 onwards the standard series was `B.9999`; once it was exhausted, `BD`, `BN`, `BR` followed as series letters, not as regions.
 
-**Gaps:** A provincial coding after 1973 is not documented in the sources retrieved.
+**Gaps:** No provincial coding after 1973 is documented in the sources retrieved.
 
 ## Sources
 
@@ -25,8 +25,8 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Burundi
 - https://globallicenseplates.com/en/countries/burundi/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| L | embedded | letters | Urundi | Burundi | no | Historical. From the end of the 1950s in the Rwanda-Urundi Trust Territory: Letter L marked the southern part of the country, Urundi. Format R/U L.9999. Source: rendszam.guru. |
+| L | embedded | letters | Urundi | Burundi | no | Historical. From the late 1950s onwards in the Trust Territory of Ruanda-Urundi: the letter L indicated Urundi, the southern part of the territory. Format R/U L.9999. Source: rendszam.guru. |

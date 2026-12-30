@@ -4,7 +4,7 @@
 
 **Códigos históricos registrados:** 19 letras departamentales de las placas municipales del interior, formato A 123456, aproximadamente 1982–2000. Asunción llevaba solo dígitos y el nombre del municipio, sin letra. Las letras O y P no aparecen en las listas adoptadas.
 
-**Canindeyú:** N, según coinciden Wikipedia en español, authorandbookinfo y OpenVan. Wikipedia en inglés indica P y escribe Boquerón como «Anchovy».
+**Canindeyú:** N, en lo que coinciden Wikipedia en español, authorandbookinfo y OpenVan. Wikipedia en inglés indica P y escribe Boquerón como «Anchovy».
 
 **S, T, U:** Las listas asignan S a Chaco, T a Nueva Asunción y U a Boquerón. Estos departamentos existieron durante el período 1973–1992. La Ley 71/1992 fusionó Chaco con Alto Paraguay y Nueva Asunción con Boquerón. El artículo de Wikipedia sobre placas de matrícula afirma que S se utilizó a partir de 1992 y corresponde al actual Boquerón; OpenVan asigna tanto S como U a Boquerón. No se ha aclarado qué letras siguieron realmente en uso después de 1992. Además, authorandbookinfo intercambia las capitales de Chaco y Nueva Asunción respecto de la historia territorial.
 

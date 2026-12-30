@@ -1,6 +1,6 @@
 # Croatie (HR)
 
-**Système actuel :** 34 districts d'immatriculation (NN 130/2017, liste du HAK). Format `ZG 123-AB`, code en tête (`prefix`). `parent_region` est le comté du chef-lieu du district ; les districts ne coïncident pas toujours avec les comtés. Les villes de chaque district figurent dans `notes` (les 128 villes ont toutes été attribuées).
+**Système actuel :** 34 districts d'immatriculation (NN 130/2017, liste du HAK). Format `ZG 123-AB`, code en tête (`prefix`). `parent_region` est le comté du chef-lieu du district ; les districts ne coïncident pas toujours avec les comtés. Les villes de chaque district figurent dans `notes` (les 128 villes sont toutes rattachées à un district).
 
 **Historique**
 - PS, SP, SI, KN, TK, DJK, ŽP : prédécesseurs datant de l'époque yougoslave ou du début des années 1990.

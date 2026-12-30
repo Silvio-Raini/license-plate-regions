@@ -10,9 +10,9 @@
 
 # Tonga (TO)
 
-**Current:** One letter and numbers. The letter denotes the type of vehicle (including C private cars, T taxi, P state vehicles), not the archipelago.
+**Current:** One letter and digits. The letter denotes the vehicle type (among others C private passenger cars, T taxi, P government vehicles), not the island group.
 
-**Not recorded:** Diplomatic prefixes AUST, EEC, NZ, UK, USA as well as HM, Q1 and PM.
+**Not recorded:** Diplomatic prefixes AUST, EEC, NZ, UK, USA, as well as HM, Q1 and PM.
 
 **Gaps:** No codes found for Tongatapu, Vavaʻu, Haʻapai or the Niuas.
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tonga
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

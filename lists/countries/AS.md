@@ -10,7 +10,7 @@
 
 # American Samoa (AS)
 
-**Current:** Numeric series 1234. No region code.
+**Current:** Numeric series 1234. No regional code.
 
 **Not recorded:** AC for agricultural vehicles and R for rental cars are vehicle types.
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_American_Samoa
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

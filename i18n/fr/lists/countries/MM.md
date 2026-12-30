@@ -1,41 +1,41 @@
-# Myanmar (Birmanie) (MM)
+# Myanmar (MM)
 
-- Continent: Asie
-- Entrées: 345 (345 actifs, 0 inactifs)
-- Données: [`MM.json`](../../data/countries/MM.json)
-- Notes: [`MM.md`](../../notes/MM.md)
-- Sources: [`MM.md`](../../sources/MM.md)
+- Continent : Asie
+- Entrées : 345 (345 actives, 0 inactive)
+- Données : [`MM.json`](../../data/countries/MM.json)
+- Notes : [`MM.md`](../../notes/MM.md)
+- Sources : [`MM.md`](../../sources/MM.md)
 
 ## Informations complémentaires
 
-# Myanmar (Birmanie) (MM)
+# Myanmar (MM)
 
 ## Système actuel
-Agrément de la Direction de l'Administration des Transports Routiers. Depuis le 1er juillet 2021, la ligne supérieure comprend un code de région à trois lettres, un trait d'union et le numéro de canton, par exemple YGN-38, suivis du numéro de série et de la désignation du véhicule. Les codes des régions latines sont valables depuis septembre 2013 ; de 2013 à 2021 sans numéro de commune. Il existe 15 codes de région : sept régions, sept États et Naypyidaw.
+L'immatriculation relève du Road Transport Administration Department. Depuis le 1.7.2021, la ligne supérieure comporte un code régional à trois lettres, un trait d'union et le numéro du township, par exemple YGN-38. En dessous figurent le numéro de série et la désignation du véhicule. Les codes régionaux en caractères latins sont en vigueur depuis septembre 2013 ; de 2013 à 2021, sans numéro de township. Il existe 15 codes régionaux : sept régions, sept États et Naypyidaw.
 
 ## Jeu de données
 - 15 codes régionaux, `position: prefix`, `code_type: letters`.
-- 330 codes de cantons (townships), plages selon Wikipédia et les listes de cantons : AYY 1–26, BGO 1–28, CHN 1–9, KYH 1–7, KCN 1–18, KYN 1–7, MGY 1–25, MDY 1–28, MON 1–10, NPW 1–8, RKE 1–17, SGG 1–37, SHN 1–55, TNI 1–10, YGN 1–45. `position: prefix`, `code_type: alphanumeric`.
-- `parent_region` des codes de région est « Myanmar » ; pour les codes de canton, la région ou l'état.
-- Naypyidaw : NPW. OpenVan nomme également NPT ; Wikipédia, les plaques d'immatriculation mondiales et les listes de cantons utilisent NPW.
+- 330 codes de township, plages selon Wikipédia et les listes de townships : AYY 1–26, BGO 1–28, CHN 1–9, KYH 1–7, KCN 1–18, KYN 1–7, MGY 1–25, MDY 1–28, MON 1–10, NPW 1–8, RKE 1–17, SGG 1–37, SHN 1–55, TNI 1–10, YGN 1–45. `position: prefix`, `code_type: alphanumeric`.
+- `parent_region` des codes régionaux est « Myanmar » ; pour les codes de township, c'est la région ou l'État.
+- Naypyidaw : NPW. OpenVan mentionne également NPT ; Wikipédia, globallicenseplates et les listes de townships utilisent NPW.
 
-## Corrections de la liste
-- BGO a été imprimé dans les listes de cantons en partie sous le nom de BG0.
-- MGY-16 Salin : les deux listes impriment MGY-15 ; le numéro atomique est 16, le code le plus proche MGY-17.
-- AYY-23 Myanaung : les deux listes impriment AYY32 ; le numéro atomique est 23, les voisins sont AYY-22 et AYY-24.
-- SHN-4 figure dans la liste sous la forme ခင်ချို. City Population nomme le canton Nawnghkio avec နောင်ချို. L'équivalence n'est pas attestée ; `region_name` reprend le code.
+## Corrections apportées aux listes
+- BGO a parfois été imprimé BG0 dans les listes de townships. La forme retenue est BGO.
+- MGY-16 Salin : les deux listes impriment MGY-15 ; le numéro d'ordre est 16 et le code suivant est MGY-17.
+- AYY-23 Myanaung : les deux listes impriment AYY32 ; le numéro d'ordre est 23 et les codes voisins sont AYY-22 et AYY-24.
+- SHN-4 figure dans la liste sous la forme ခင်ချို. City Population mentionne le township de Nawnghkio avec နောင်ချို. L'assimilation des deux n'est pas attestée ; `region_name` reprend le code.
 
 ## Non enregistré
-- Diplomates (CD), ONU, IO, séries religieuses RLG et corbillards HSE.
-- Plaques Wa-State commençant par W et ayant leur propre design.
-- lettres de série et couleurs de la classe du véhicule.
+- Diplomates (CD), UN, IO, séries religieuses RLG et corbillards HSE.
+- Plaques du Wa State, qui commencent par W et ont leur propre design.
+- Lettres de série et couleurs de la catégorie de véhicule.
 
 ## Lacunes
-- 1999–2013 : plaques en écriture birmane. OpenVan indique que le nom de la région figurait sur la plaque. Aucune liste complète des caractères utilisés sur les plaques de l'époque n'a été trouvée.
-- La liste des cantons du 1.7.2021 porte le titre de proposition. Les exemples de Wikipédia et la liste du 12.2.2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour celles-ci, seule la liste de 2021 existe.
-- YGN-6 Hlaingthaya : divisé en Est et Ouest depuis 2020. Les listes de plaques et le site du gouvernement de Yangon portent le nom indivis.
-- YGN-37 Seikkan : Wikipédia appelle la résolution 2020, et les listes de plaques et le site du gouvernement de Yangon continuent le nom.
-- Certains noms de cantons diffèrent de l'orthographe administrative de la liste des plaques ; les écarts sont en `notes`.
+- 1999–2013 : plaques en écriture birmane. Selon OpenVan, le nom de la région figurait sur la plaque. Aucune liste complète des caractères utilisés sur les plaques de l'époque n'a été trouvée.
+- La liste des townships du 1.7.2021 se présente, d'après son intitulé, comme une proposition. Les exemples de Wikipédia et la liste du 12.2.2023 concordent pour les autres régions. La liste de 2023 omet Shan et Tanintharyi ; pour ceux-ci, seule la liste de 2021 est disponible.
+- YGN-6 Hlaingthaya : divisé en East et West depuis 2020. Les listes de plaques et le site du gouvernement de Yangon donnent le nom non divisé. Il n'y a pas de codes de plaque distincts.
+- YGN-37 Seikkan : Wikipédia mentionne sa dissolution en 2020. Les listes de plaques et le site du gouvernement de Yangon donnent toujours le nom.
+- Dans la liste des plaques, certains noms de townships s'écartent de la graphie administrative ; les écarts figurent dans `notes`.
 
 ## Sources
 
@@ -52,25 +52,25 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 - https://en.wikipedia.org/wiki/Hlaingthaya_East_Township
 - https://en.wikipedia.org/wiki/Nawnghkio_Township
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AYY | prefix | letters | Ayeyarwady | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| BGO | prefix | letters | Bago | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| CHN | prefix | letters | Chin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| KYH | prefix | letters | Kayah | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| KCN | prefix | letters | Kachin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| KYN | prefix | letters | Kayin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| MGY | prefix | letters | Magway | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| MDY | prefix | letters | Mandalay | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| MON | prefix | letters | Mon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| NPW | prefix | letters | Naypyidaw | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| RKE | prefix | letters | Rakhine | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| SGG | prefix | letters | Sagaing | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| SHN | prefix | letters | Shan | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| TNI | prefix | letters | Tanintharyi | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
-| YGN | prefix | letters | Yangon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. Depuis septembre 2013 en écriture latine ; depuis le 1.7.2021, le numéro du canton suit. |
+| AYY | prefix | letters | Ayeyarwady | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| BGO | prefix | letters | Bago | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| CHN | prefix | letters | Chin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| KYH | prefix | letters | Kayah | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| KCN | prefix | letters | Kachin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| KYN | prefix | letters | Kayin | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| MGY | prefix | letters | Magway | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| MDY | prefix | letters | Mandalay | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| MON | prefix | letters | Mon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| NPW | prefix | letters | Naypyidaw | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| RKE | prefix | letters | Rakhine | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| SGG | prefix | letters | Sagaing | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| SHN | prefix | letters | Shan | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| TNI | prefix | letters | Tanintharyi | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
+| YGN | prefix | letters | Yangon | Myanmar | oui | Code régional à trois lettres sur la ligne supérieure. En écriture latine depuis septembre 2013 ; suivi du numéro du township depuis le 1.7.2021. |
 | KCN-1 | prefix | alphanumeric | Kawnglanghpu | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခေါင်လန်ဖူး. |
 | KCN-2 | prefix | alphanumeric | Sumprabum | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆွမ်ပရာဘွမ်. |
 | KCN-3 | prefix | alphanumeric | Nogmung | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နောင်မွန်း. |
@@ -90,7 +90,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | KCN-17 | prefix | alphanumeric | Waingmaw | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝိုင်းမော်. |
 | KCN-18 | prefix | alphanumeric | Injangyang | Kachin State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်ဂျန်းယန်. |
 | KYH-1 | prefix | alphanumeric | Hpasawng | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖားဆောင်း. |
-| KYH-2 | prefix | alphanumeric | Bawlakhe | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘောလခဲ့. Forme de la liste ဘောလခဲ့ ; nom administratif ဘောလခဲ. |
+| KYH-2 | prefix | alphanumeric | Bawlakhe | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဘောလခဲ့. Forme dans la liste : ဘောလခဲ့ ; nom administratif : ဘောလခဲ. |
 | KYH-3 | prefix | alphanumeric | Mese | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မယ်စဲ. |
 | KYH-4 | prefix | alphanumeric | Demoso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒီးမော့ဆို. |
 | KYH-5 | prefix | alphanumeric | Hpruso | Kayah State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဖရူဆို. |
@@ -202,7 +202,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | MGY-13 | prefix | alphanumeric | Myothit | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြို့သစ်. |
 | MGY-14 | prefix | alphanumeric | Yenangyaung | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရေနံချောင်း. |
 | MGY-15 | prefix | alphanumeric | Ngape | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ငဖဲ. |
-| MGY-16 | prefix | alphanumeric | Salin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စလင်း. Les deux listes indiquent le numéro d'ordre 16, mais impriment le code sous la forme MGY-15 ; l'entrée suivante est MGY-17. MGY-16 est retenu. |
+| MGY-16 | prefix | alphanumeric | Salin | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စလင်း. Les deux listes indiquent le numéro d'ordre 16, mais impriment le code sous la forme MGY-15 ; l'entrée suivante est MGY-17. La forme retenue est MGY-16. |
 | MGY-17 | prefix | alphanumeric | Sidoktaya | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စေတုတ္ထရာ. |
 | MGY-18 | prefix | alphanumeric | Pwintbyu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပွင့်ဖြူ. |
 | MGY-19 | prefix | alphanumeric | Minbu | Magway Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်းဘူး. |
@@ -224,10 +224,10 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | MDY-10 | prefix | alphanumeric | Madaya | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မတ္တရာ. |
 | MDY-11 | prefix | alphanumeric | Thabeikkyin | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သပိတ်ကျင်း. |
 | MDY-12 | prefix | alphanumeric | Chanmyathazi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချမ်းမြသာစည်. |
-| MDY-13 | prefix | alphanumeric | Chanayethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချမ်းအေးသာဇံ. Forme de la liste ချမ်းအေးသာဇံ ; nom administratif également ချမ်းအေးသာစံ. |
+| MDY-13 | prefix | alphanumeric | Chanayethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ချမ်းအေးသာဇံ. Forme dans la liste : ချမ်းအေးသာဇံ ; nom administratif également ချမ်းအေးသာစံ. |
 | MDY-14 | prefix | alphanumeric | Pyigyidagun | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပြည်ကြီးတံခွန်. |
 | MDY-15 | prefix | alphanumeric | Mahaaungmyay | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မဟာအောင်မြေ. |
-| MDY-16 | prefix | alphanumeric | Aungmyethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အောင်မြေသာဇံ. Forme de la liste အောင်မြေသာဇံ ; nom administratif également အောင်မြေသာစံ. |
+| MDY-16 | prefix | alphanumeric | Aungmyethazan | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အောင်မြေသာဇံ. Forme dans la liste : အောင်မြေသာဇံ ; nom administratif également အောင်မြေသာစံ. |
 | MDY-17 | prefix | alphanumeric | Patheingyi | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုသိမ်ကြီး. |
 | MDY-18 | prefix | alphanumeric | Amarapura | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အမရပူရ. |
 | MDY-19 | prefix | alphanumeric | Mahlaing | Mandalay Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မလှိုင်. |
@@ -272,7 +272,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | YGN-3 | prefix | alphanumeric | Mingaladon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်္ဂလာဒုံ. |
 | YGN-4 | prefix | alphanumeric | Hmawbi | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မှော်ဘီ. |
 | YGN-5 | prefix | alphanumeric | Shwepyithar | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရွှေပြည်သာ. |
-| YGN-6 | prefix | alphanumeric | Hlaingthaya | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှိုင်သာယာ. Wikipédia mentionne la scission le 27.1.2020 ; City Population répertorie East Hlaingtharya et West Hlaingtharya. Les listes des cantons de 2021 et 2023 et le site du gouvernement de Yangon continuent d'indiquer le nom non divisé. Des codes de plaque propres pour East et West ne sont pas attestés. |
+| YGN-6 | prefix | alphanumeric | Hlaingthaya | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှိုင်သာယာ. Wikipédia mentionne la division du 27.1.2020 ; City Population répertorie East Hlaingtharya et West Hlaingtharya. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon donnent toujours le nom non divisé. Aucun code de plaque distinct pour East et West n'est attesté. |
 | YGN-7 | prefix | alphanumeric | Hlegu | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လှည်းကူး. |
 | YGN-8 | prefix | alphanumeric | Insein | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်းစိန်. |
 | YGN-9 | prefix | alphanumeric | Tamwe | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တာမွေ. |
@@ -284,7 +284,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | YGN-15 | prefix | alphanumeric | Dawbon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒေါပုံ. |
 | YGN-16 | prefix | alphanumeric | Pazundaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပုဇွန်တောင်. |
 | YGN-17 | prefix | alphanumeric | Botahtaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗိုလ်တထောင်. |
-| YGN-18 | prefix | alphanumeric | Mingala Taungnyunt | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်္ဂလာတောင်ညွှန့်. Forme de la liste မင်္ဂလာတောင်ညွှန့်. |
+| YGN-18 | prefix | alphanumeric | Mingala Taungnyunt | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မင်္ဂလာတောင်ညွှန့်. Forme dans la liste : မင်္ဂလာတောင်ညွှန့်. |
 | YGN-19 | prefix | alphanumeric | North Okkalapa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြောက်ဥက္ကလာပ. |
 | YGN-20 | prefix | alphanumeric | Yankin | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ရန်ကင်း. |
 | YGN-21 | prefix | alphanumeric | Thaketa | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သာကေတ. |
@@ -303,7 +303,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | YGN-34 | prefix | alphanumeric | Kyauktada | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်တံတား. |
 | YGN-35 | prefix | alphanumeric | Kyimyindaing | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြည့်မြင်တိုင်. |
 | YGN-36 | prefix | alphanumeric | Sanchaung | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : စမ်းချောင်း. |
-| YGN-37 | prefix | alphanumeric | Seikkan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆိပ်ကမ်း. Wikipédia mentionne la dissolution en février 2020 et la répartition entre Botataung et Lanmadaw. Les listes des cantons de 2021 et 2023 et le site du gouvernement de Yangon continuent d'indiquer ဆိပ်ကမ်း. Il n'est pas attesté séparément que YGN-37 fasse encore l'objet de nouvelles émissions. |
+| YGN-37 | prefix | alphanumeric | Seikkan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဆိပ်ကမ်း. Wikipédia mentionne sa dissolution en février 2020 et son partage entre Botataung et Lanmadaw. Les listes de townships de 2021 et 2023 ainsi que le site du gouvernement de Yangon répertorient toujours ဆိပ်ကမ်း. Aucune attestation spécifique n'indique si YGN-37 est encore attribué. |
 | YGN-38 | prefix | alphanumeric | Dagon | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဒဂုံ. |
 | YGN-39 | prefix | alphanumeric | Pabedan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ပန်းဘဲတန်း. |
 | YGN-40 | prefix | alphanumeric | Bahan | Yangon Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဗဟန်း. |
@@ -315,7 +315,7 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | SHN-1 | prefix | alphanumeric | Kyaukme | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျောက်မဲ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-2 | prefix | alphanumeric | Namtu | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ္မတူ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-3 | prefix | alphanumeric | Namhsan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : နမ့်ဆန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| SHN-4 | prefix | alphanumeric | SHN-4 | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခင်ချို. City Population répertorie dans le district de Kyaukme le canton de Nawnghkio sous le nom နောင်ချို. Il manque une source assimilant ခင်ချို à Nawnghkio. C'est pourquoi region_name reprend le code. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
+| SHN-4 | prefix | alphanumeric | SHN-4 | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ခင်ချို. City Population répertorie dans le district de Kyaukme le township de Nawnghkio sous le nom နောင်ချို. Aucune source n'assimile ခင်ချို à Nawnghkio. C'est pourquoi region_name reprend le code. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-5 | prefix | alphanumeric | Mantong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မန်တုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-6 | prefix | alphanumeric | Hsipaw | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သီပေါ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-7 | prefix | alphanumeric | Kengtung | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကျိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
@@ -346,12 +346,12 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | SHN-32 | prefix | alphanumeric | Matman | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မက်မန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-33 | prefix | alphanumeric | Monghsat | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းဆတ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-34 | prefix | alphanumeric | Mongton | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းတုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| SHN-35 | prefix | alphanumeric | Kunlong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွမ်လုံ. Forme de la liste ကွမ်လုံ ; nom administratif ကွမ်းလုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
+| SHN-35 | prefix | alphanumeric | Kunlong | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကွမ်လုံ. Forme dans la liste : ကွမ်လုံ ; nom administratif : ကွမ်းလုံ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-36 | prefix | alphanumeric | Tangyan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : တန့်ယန်း. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-37 | prefix | alphanumeric | Mongyai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းရယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-38 | prefix | alphanumeric | Lashio | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လားရှိုး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-39 | prefix | alphanumeric | Hsenwi | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : သိန္နီ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
-| SHN-40 | prefix | alphanumeric | Mongnai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးနဲ့. Forme de la liste မိုးနဲ့ ; nom administratif မိုးနဲ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
+| SHN-40 | prefix | alphanumeric | Mongnai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုးနဲ့. Forme dans la liste : မိုးနဲ့ ; nom administratif : မိုးနဲ. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-41 | prefix | alphanumeric | Mongpan | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မိုင်းပန်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-42 | prefix | alphanumeric | Mawkmai | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မောက်မယ်. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
 | SHN-43 | prefix | alphanumeric | Langkho | Shan State | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လင်းခေး. Pour Shan et Tanintharyi, seule la liste du 1.7.2021 est disponible. |
@@ -386,10 +386,10 @@ Agrément de la Direction de l'Administration des Transports Routiers. Depuis le
 | AYY-17 | prefix | alphanumeric | Wakema | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဝါးခယ်မ. |
 | AYY-18 | prefix | alphanumeric | Einme | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အိမ်မဲ. |
 | AYY-19 | prefix | alphanumeric | Mawlamyinegyun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မော်လမြိုင်ကျွန်း. |
-| AYY-20 | prefix | alphanumeric | Labutta | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လပ္ပတ္တာ. Forme de la liste လပ္ပတ္တာ ; la seconde liste écrit လပ်ပတ်တာ ; nom administratif လပွတ္တာ. |
+| AYY-20 | prefix | alphanumeric | Labutta | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လပ္ပတ္တာ. Forme dans la liste : လပ္ပတ္တာ ; la seconde liste écrit လပ်ပတ်တာ ; nom administratif : လပွတ္တာ. |
 | AYY-21 | prefix | alphanumeric | Kyangin | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ကြံခင်း. |
 | AYY-22 | prefix | alphanumeric | Zalun | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဇလွန်. |
-| AYY-23 | prefix | alphanumeric | Myanaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြန်အောင်. Les deux listes indiquent le numéro d'ordre 23, mais impriment le code sous la forme AYY32 ; les entrées voisines sont AYY-22 et AYY-24. AYY-23 est retenu. |
+| AYY-23 | prefix | alphanumeric | Myanaung | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : မြန်အောင်. Les deux listes indiquent le numéro d'ordre 23, mais impriment le code sous la forme AYY32 ; les codes voisins sont AYY-22 et AYY-24. La forme retenue est AYY-23. |
 | AYY-24 | prefix | alphanumeric | Lemyethna | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : လေးမျက်နှာ. |
 | AYY-25 | prefix | alphanumeric | Hinthada | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : ဟင်္သာတ. |
 | AYY-26 | prefix | alphanumeric | Ingapu | Ayeyarwady Region | oui | Code du township sur la ligne supérieure depuis le 1.7.2021. Nom birman dans la liste : အင်္ဂပူ. |

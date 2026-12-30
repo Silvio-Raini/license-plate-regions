@@ -1,7 +1,7 @@
 # Wallis y Futuna (WF)
 
 - Continente: Oceanía
-- Registros: 2 (1 activos, 1 inactivos)
+- Registros: 2 (1 activo, 1 inactivo)
 - Datos: [`WF.json`](../../data/countries/WF.json)
 - Notas: [`WF.md`](../../notes/WF.md)
 - Fuentes: [`WF.md`](../../sources/WF.md)
@@ -10,13 +10,13 @@
 
 # Wallis y Futuna (WF)
 
-**Actual:** Dígitos y sufijo WF. No se encontraron códigos separados para Wallis y Futuna.
+**Actual:** Dígitos y sufijo WF. No se han encontrado códigos separados para Wallis y Futuna.
 
-**Histórico:** Hasta 1977, WF estaba al frente del número.
+**Histórico:** Hasta 1977, WF iba delante del número.
 
-**No registrado:** 1 Prefecto de WF, 2 Secretario General de WF, 100 Rey de Valais de WF. Estos son números oficiales.
+**No registrado:** 1 WF prefecto, 2 WF secretario general, 100 WF rey de Wallis. Son números vinculados a un cargo.
 
-**Lagunas:** No se documenta separación de islas.
+**Lagunas:** No está documentada ninguna distinción entre islas.
 
 ## Fuentes
 
@@ -26,9 +26,9 @@
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://francoplaque.fr/site_html/f_dom_f.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| WF | suffix | letters | Wallis-et-Futuna | Frankreich | sí | Serie normal actual: dígitos seguidos de WF. Desde el 2 de enero de 1977. Denota todo el territorio, no Wallis o Futuna por separado. |
-| WF | prefix | letters | Wallis-et-Futuna | Frankreich | no | Histórico: Prefijo WF desde septiembre de 1967 hasta el cambio del sufijo en 1977. francoplaque: WF 0101 a WF 0399, posteriormente WF 1000 a WF 1157. |
+| WF | suffix | letters | Wallis-et-Futuna | Frankreich | sí | Serie normal actual: dígitos seguidos de WF. Desde el 2 de enero de 1977. Identifica todo el territorio, no Wallis ni Futuna por separado. |
+| WF | prefix | letters | Wallis-et-Futuna | Frankreich | no | Histórico: prefijo WF desde septiembre de 1967 hasta el cambio al sufijo en 1977. Francoplaque: de WF 0101 a WF 0399, más tarde de WF 1000 a WF 1157. |

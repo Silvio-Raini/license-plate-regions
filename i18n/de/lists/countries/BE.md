@@ -23,7 +23,7 @@
 
 ## Quellen
 
-# Quellen BE (abgerufen am 30.12.2026)
+# Quellen BE (abgerufen 30.12.2026)
 
 - https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/een-voertuig-inschrijven/europese-nummerplaat (amtlich)
 - https://francoplaque.fr/site_html/ressources/B_HISTOR.pdf (Geschichte, Nummernblöcke je Provinz)

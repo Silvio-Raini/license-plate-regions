@@ -4,7 +4,7 @@
 
 **Por eso todos los registros llevan `is_active: false`:** los códigos de distrito del Reglamento 9/2009 siguen siendo válidos en los vehículos existentes. Según el §41e, todavía pueden expedirse las existencias restantes de placas antiguas; no es posible documentar para qué distritos ocurre realmente.
 
-**Contenido:** Todos los códigos de los 79 distritos del reglamento (Bratislava y Košice, cada una como ciudad) y los códigos eslovacos distintos del sistema checoslovaco de 1960–1997. Un mismo código en un mismo distrito aparece una sola vez, con una indicación en `notes`.
+**Contenido:** Todos los códigos de los 79 distritos del reglamento (Bratislava y Košice, cada una como ciudad) y los códigos eslovacos del sistema checoslovaco de 1960–1997 que difieren de ellos. Un mismo código en un mismo distrito aparece una sola vez, con una indicación en `notes`.
 
 **Casos especiales**
 - Los códigos de reserva (BC, BK, BD, BE, BI, KC, KI, LL, NI, NT, NC, PV, PS, TC, TE, TA, TB, ZI, ZL) están señalados como tales.

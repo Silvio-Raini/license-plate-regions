@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Isle of Man (IM)
+# IM (Isle of Man)
 
 3 Einträge, alle aktiv.
 

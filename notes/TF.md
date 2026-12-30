@@ -2,7 +2,7 @@
 
 2 records, both historical: `K` and `KER`.
 
-**Current:** Vehicles carry plates only on Kerguelen (Port-aux-Français); all belong to the TAAF administration. Format since 1996: two digits for the year plus the last four digits of the chassis number, often with an F Euroband, because the plates come from La Réunion. No regional code. A 2024 forum post claims that no new plates at all are issued anymore. This could not be confirmed.
+**Current:** Vehicles carry plates only on Kerguelen (Port-aux-Français); all belong to the TAAF administration. Format since 1996: two digits for the year plus the last four digits of the chassis number, often with an F Euroband, because the plates come from La Réunion. No regional code. A 2024 forum post takes the view that no new plates at all are issued anymore. This could not be confirmed.
 
 **Historical:**
 - `K 000`: late 1960s/early 1970s. K = Kerguelen.

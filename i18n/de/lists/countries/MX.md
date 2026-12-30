@@ -51,7 +51,7 @@
 
 ## Quellen
 
-# Quellen MX (abgerufen am 30.12.2026)
+# Quellen MX (abgerufen 30.12.2026)
 
 - https://dof.gob.mx/normasOficiales/6057/sct2a12_C/sct2a12_C.html
 - http://www.economia-noms.gob.mx/normas/noms/2010/001sct22016.pdf

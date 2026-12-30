@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Guernsey (GG)
+# GG (Guernsey)
 
 1 Eintrag, aktiv.
 

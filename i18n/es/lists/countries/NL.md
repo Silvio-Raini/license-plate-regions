@@ -10,65 +10,65 @@
 
 # Países Bajos (NL)
 
-**Sistema:** El RDW ha estado asignando combinaciones de letras y números (“códigos laterales”) a nivel nacional desde 1951. La placa de licencia pertenece al vehículo y no muestra su origen.
+**Sistema:** Desde 1951, el RDW asigna a escala nacional combinaciones de letras y dígitos («sidecodes»). La placa pertenece al vehículo y no indica ninguna procedencia.
 
-**Conjunto de datos:** 25 entradas, todas históricas.
+**Conjunto de datos:** 25 registros, todos históricos.
 
-- 15 placas provinciales de licencia 1906-1951 (últimas sustituidas por 1956), incluyendo series posteriores `GZ`, `GX`, `HZ`, `HX`.
-- 10 letras de área de placas de licencia temporal (1957/58–1998).
+- 15 placas provinciales 1906–1951 (las últimas sustituidas a más tardar en 1956), incluidas las series complementarias `GZ`, `GX`, `HZ`, `HX`.
+- 10 letras de zona de las placas temporales (1957/58–1998).
 
 ## Casos especiales
 
-- `A`, `E`, `H`, `K`, `L`, `N`, `P` significa algo diferente en los dos sistemas.
-- Placas temporales: Según Kentekenkennis, la división regional estaba en vigor desde 1957/58 hasta el cambio a letras mensuales en 1998. La Wikipedia alemana menciona 1958-1978; Kentekenkennis es utilizado (más detallado, con prueba de prescripción).
-- La posición de la letra de área cambió dependiendo del tipo de placa; El registro de datos dice `prefix`.
-- Las placas de licencia de un día de hoy utilizan letras similares para el **mes**, no para una región.
+- `A`, `E`, `H`, `K`, `L`, `N` y `P` tienen cada una un significado distinto en los dos sistemas.
+- Placas temporales: según Kentekenkennis, la división en zonas estuvo vigente desde 1957/58 hasta el cambio a letras mensuales en 1998. Wikipedia en alemán indica 1958–1978; se utiliza Kentekenkennis (fuente más detallada, con referencias a los reglamentos).
+- La posición de la letra de zona variaba según el tipo de placa; en el conjunto de datos figura `prefix`.
+- Las actuales placas de un día usan letras similares para el **mes**, no para una región.
 
-## Lagunas / deliberadamente no registrado
+## Lagunas / elementos no registrados deliberadamente
 
-- No geografico: `R` (Ministerio; Extranjeros y Neerlandeses que viven en el extranjero), `X` (Asignación de RDW central para placas temporales), `W`, `Z`, `CD`, militar.
-- 1898-1905: números nacionales sin letras.
-- Según la fuente, la división exacta de Flevoland para signos temporales no es cierta (sólo como referencia para `H`, `P`, `S`).
+- No geográfico: `R` (ministerio; extranjeros y neerlandeses residentes en el extranjero), `X` (exportación; en las placas temporales, asignación central por el RDW), `W`, `Z`, `CD`, ejército.
+- 1898–1905: números nacionales sin letras.
+- Según la fuente, el reparto exacto de Flevoland en las placas temporales no está confirmado (solo como observación en `H`, `P`, `S`).
 
 ## Fuentes
 
-# Fuentes NL (consultado el 30.12.2026)
+# Fuentes NL (consultadas el 30.12.2026)
 
-- https://kentekenkennis.nl/historie (letras comerciales 1906-1951)
-- https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (letras de registro de placas temporales)
+- https://kentekenkennis.nl/historie (letras provinciales 1906–1951)
+- https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (letras de zona de las placas temporales)
 - https://nl.wikipedia.org/wiki/Nederlands_kenteken
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Niederlande)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Netherlands
-- https://conam.info/kentekens/provincienummers (siguiendo series HZ, GZ, HX, GX)
+- https://conam.info/kentekens/provincienummers (series complementarias HZ, GZ, HX, GX)
 - https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/kentekenbewijzen-1898-1950 (oficial, archivo)
 - https://plates.gaja.hu/nl/temporary_codes_old.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Groningen | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| B | prefix | letters | Fryslân | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). Alemán: Frisia. |
-| D | prefix | letters | Drenthe | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| E | prefix | letters | Overijssel | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| G | prefix | letters | Noord-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| GZ | prefix | letters | Noord-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). Serie de seguimiento después de G, de 1933. |
-| GX | prefix | letters | Noord-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). Serie de seguimiento de GZ, de 1948. |
-| H | prefix | letters | Zuid-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| HZ | prefix | letters | Zuid-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). Serie de seguimiento después de H, de 1932. |
-| HX | prefix | letters | Zuid-Holland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). Serie de seguimiento después de HZ, de 1947. |
-| K | prefix | letters | Zeeland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| L | prefix | letters | Utrecht | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| M | prefix | letters | Gelderland | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| N | prefix | letters | Noord-Brabant | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| P | prefix | letters | Limburg | Niederlande | no | Matrícula provincial histórica 1906-1951 (reemplazada por última vez en 1956). |
-| A | prefix | letters | Fryslân | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| E | prefix | letters | Groningen und Drenthe | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| H | prefix | letters | Overijssel | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. Más tarde también Noordoostpolder. |
-| K | prefix | letters | Noord-Holland | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| L | prefix | letters | Zuid-Holland | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| N | prefix | letters | Zeeland | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| P | prefix | letters | Utrecht | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. Más tarde también el sur de Flevopolder. |
-| S | prefix | letters | Gelderland | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. Más tarde también el este de Flevopolder. |
-| T | prefix | letters | Noord-Brabant | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
-| V | prefix | letters | Limburg | Niederlande | no | Matrícula temporal histórica (voorlopig-/eendagskenteken), letra de área 1957/58–1998; Dependiendo del tipo de placa, frontal, posterior o central. |
+| A | prefix | letters | Groningen | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| B | prefix | letters | Fryslân | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). En alemán: Friesland. |
+| D | prefix | letters | Drenthe | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| E | prefix | letters | Overijssel | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| G | prefix | letters | Noord-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| GZ | prefix | letters | Noord-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). Serie siguiente después de G, desde 1933. |
+| GX | prefix | letters | Noord-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). Serie siguiente después de GZ, desde 1948. |
+| H | prefix | letters | Zuid-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| HZ | prefix | letters | Zuid-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). Serie siguiente después de H, desde 1932. |
+| HX | prefix | letters | Zuid-Holland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). Serie siguiente después de HZ, desde 1947. |
+| K | prefix | letters | Zeeland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| L | prefix | letters | Utrecht | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| M | prefix | letters | Gelderland | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| N | prefix | letters | Noord-Brabant | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| P | prefix | letters | Limburg | Niederlande | no | Placa provincial histórica 1906–1951 (las últimas sustituidas a más tardar en 1956). |
+| A | prefix | letters | Fryslân | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| E | prefix | letters | Groningen und Drenthe | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| H | prefix | letters | Overijssel | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. Más tarde, también Noordoostpolder. |
+| K | prefix | letters | Noord-Holland | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| L | prefix | letters | Zuid-Holland | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| N | prefix | letters | Zeeland | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| P | prefix | letters | Utrecht | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. Más tarde, también el Flevopolder meridional. |
+| S | prefix | letters | Gelderland | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. Más tarde, también el Flevopolder oriental. |
+| T | prefix | letters | Noord-Brabant | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |
+| V | prefix | letters | Limburg | Niederlande | no | Placa temporal histórica (voorlopig-/eendagskenteken), letra de zona 1957/58–1998; al principio, al final o en el centro según el tipo de placa. |

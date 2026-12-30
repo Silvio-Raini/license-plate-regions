@@ -4,4 +4,4 @@
 
 **Background:** Uninhabited Australian external territory and strict nature reserve with no roads. Vehicles may be driven there only with a permit.
 
-**Gaps:** No official statement found specifically on license plates on expedition vehicles.
+**Gaps:** No official statement specifically concerning license plates on expedition vehicles was found.

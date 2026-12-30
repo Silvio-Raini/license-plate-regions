@@ -10,11 +10,11 @@
 
 # Faroe Islands (FO)
 
-**Current:** own license plate (AB 123) with blue band “FO” since 1996. “FO” is the nationality symbol, not a region code, and is therefore not recorded.
+**Current:** since 1996, plates of their own (AB 123) with a blue “FO” band. “FO” is the nationality identifier, not a regional code, and is therefore not recorded.
 
-**Historical:** `FØ` (1949 to around 1976, written “Fø” from 1950) and `F` (around 1976–1995). Both apply to the entire Faroe Islands.
+**Historical:** `FØ` (1949 to about 1976, written “Fø” from 1950) and `F` (about 1976–1995). Both apply to the whole of the Faroe Islands.
 
-**Gaps:** No codes found below the total island level.
+**Gaps:** No codes found below the level of the islands as a whole.
 
 ## Sources
 
@@ -25,9 +25,9 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - https://da.wikipedia.org/wiki/Nummerplade
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| FØ | prefix | letters | Føroyar | Dänemark | no | Historical: 1949 to around 1976; written as “Fø” from 1950. |
-| F | prefix | letters | Føroyar | Dänemark | no | Historical: approx. 1976 to 1995. |
+| FØ | prefix | letters | Føroyar | Dänemark | no | Historical: 1949 to about 1976; written as “Fø” from 1950. |
+| F | prefix | letters | Føroyar | Dänemark | no | Historical: about 1976 to 1995. |

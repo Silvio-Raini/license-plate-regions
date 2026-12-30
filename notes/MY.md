@@ -1,7 +1,7 @@
 # Malaysia (MY)
 
 ## Current system
-Peninsula: state letter + series letters + number. Sarawak: `Q` + division letter. Sabah: `S` + division letter. Since May 2014, “borderless registration” applies: vehicles can be registered with any state code regardless of the place of residence.
+Peninsula: state letter + series letters + number. Sarawak: `Q` + division letter. Sabah: `S` + division letter. Since May 2014, “borderless registration” has been in effect: vehicles can be registered with any state code regardless of the place of residence.
 
 ## Dataset
 - Current codes of the Peninsula, Sarawak, Sabah and Labuan (being assigned as of 25.12.2026, according to jpj.my); exhausted series marked `is_active: false`.

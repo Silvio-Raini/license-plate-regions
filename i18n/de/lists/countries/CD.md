@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Kongo-Kinshasa (CD)
+# Demokratische Republik Kongo (CD)
 
 **Aktuell:** Seit April 2009 stehen zwei Ziffern im rechten Feld, getrennt durch einen senkrechten Strich. Das Feld ist kein blaues Band. Die Codes 01–26 gelten den 26 Provinzen. Wikipedia, globallicenseplates, OpenVan und Plate Atlas stimmen überein. rendszam.guru vertauscht 04 und 05: dort ist 04 Haut-Katanga und 05 Haut-Lomami. Übernommen ist die Mehrheitszuordnung 04 Haut-Lomami und 05 Haut-Katanga. rendszam.guru sagt, Motorräder dieser Serie trügen die Gebietsziffern nicht; das Format zeigt dort trotzdem zwei Ziffern am Anfang. Die Ziffernliste selbst steht nicht im abgerufenen Dekrettext.
 

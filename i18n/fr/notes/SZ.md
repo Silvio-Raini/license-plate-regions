@@ -12,4 +12,4 @@
 **Lacunes**
 - Les codes de district à deux lettres de la série jaune de 1980–2011 manquent.
 - NamWheels cite `HD`, `LD`, `MD` et `SD` comme codes de district ; `SD` y entre en conflit avec l'indicatif du pays. Non repris faute de deuxième source.
-- La présence éventuelle de `G` et `N` sur les plaques en usage depuis 2010 n'est pas attestée ; ces codes sont répertoriés comme historiques.
+- Aucune attestation n'indique si `G` et `N` figurent encore sur les plaques en usage depuis 2010 ; ces codes sont répertoriés comme historiques.

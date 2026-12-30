@@ -14,5 +14,5 @@ Depuis 2002, série nationale sans identifiant régional : cinq chiffres pour le
 - Plaques de l'ONU, 1999–2002 (UNAMET, UN).
 
 ## Lacunes
-- Aucune réglementation officielle faisant de OE un identifiant obligatoire n'était disponible ; il est attesté par la délivrance de 2022 et par des photos de plaques.
+- Aucune réglementation officielle faisant de OE un identifiant obligatoire n'était disponible ; ce code est attesté par la délivrance de 2022 et par des photos de plaques.
 - Il n'est pas confirmé séparément que OE continue d'être attribué après 2022 ; l'identifiant est considéré comme actif, car il s'agit de la série régionale en cours.

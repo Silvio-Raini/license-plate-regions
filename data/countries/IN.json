@@ -1024,7 +1024,7 @@
   {"country_code": "IN", "code": "ML 08", "position": "prefix", "code_type": "alphanumeric", "region_name": "Tura", "parent_region": "Meghalaya", "is_active": true, "notes": ""},
   {"country_code": "IN", "code": "ML 09", "position": "prefix", "code_type": "alphanumeric", "region_name": "Baghmara", "parent_region": "Meghalaya", "is_active": true, "notes": ""},
   {"country_code": "IN", "code": "ML 10", "position": "prefix", "code_type": "alphanumeric", "region_name": "Nongpoh", "parent_region": "Meghalaya", "is_active": true, "notes": ""},
-  {"country_code": "IN", "code": "ML 11", "position": "prefix", "code_type": "alphanumeric", "region_name": "Khliehriat", "parent_region": "Meghalaya", "is_active": true, "notes": "East Jaintia Hills. Not in the English Wikipedia list; trafficchallan refers to megtransport.gov.in, vehiclesdb to a source from the authorities."},
+  {"country_code": "IN", "code": "ML 11", "position": "prefix", "code_type": "alphanumeric", "region_name": "Khliehriat", "parent_region": "Meghalaya", "is_active": true, "notes": "East Jaintia Hills. Not in the English Wikipedia list; trafficchallan refers to megtransport.gov.in, vehiclesdb to an official source."},
   {"country_code": "IN", "code": "MN 01", "position": "prefix", "code_type": "alphanumeric", "region_name": "Imphal West", "parent_region": "Manipur", "is_active": true, "notes": ""},
   {"country_code": "IN", "code": "MN 02", "position": "prefix", "code_type": "alphanumeric", "region_name": "Churachandpur", "parent_region": "Manipur", "is_active": true, "notes": ""},
   {"country_code": "IN", "code": "MN 03", "position": "prefix", "code_type": "alphanumeric", "region_name": "Kangpokpi", "parent_region": "Manipur", "is_active": true, "notes": ""},

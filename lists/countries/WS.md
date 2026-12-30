@@ -10,9 +10,9 @@
 
 # Samoa (WS)
 
-**Current:** Numerical series, format 1234, slogan “Penina ole Pasefika”. No region code.
+**Current:** Numeric series, format 1234, slogan “Penina ole Pasefika”. No regional code.
 
-**Historical:** Older series also numerical. “Govt.” indicates government vehicles.
+**Historical:** Older series were also numeric. “Govt.” identifies government vehicles.
 
 **Gaps:** No island codes found for Upolu or Savaiʻi.
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Samoa
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

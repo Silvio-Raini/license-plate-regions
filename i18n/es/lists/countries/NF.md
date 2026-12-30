@@ -1,7 +1,7 @@
 # Isla Norfolk (NF)
 
 - Continente: Oceanía
-- Registros: 2 (1 activos, 1 inactivos)
+- Registros: 2 (1 activo, 1 inactivo)
 - Datos: [`NF.json`](../../data/countries/NF.json)
 - Notas: [`NF.md`](../../notes/NF.md)
 - Fuentes: [`NF.md`](../../sources/NF.md)
@@ -10,28 +10,28 @@
 
 # Isla Norfolk (NF)
 
-**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior dice `N·I` o `N.I`. Las fotos `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23/12/2026) y plate.gaja.hu confirman `N.I` / `N·I` en la serie desde 1960.
+**Actual:** Número de serie puramente numérico, negro sobre amarillo. En la parte superior figura `N·I` o `N.I`. Las fotos de `2·661`, `3•203` y `1•935` muestran la inscripción. matriculasdelmundo (23.12.2026) y plates.gaja.hu confirman `N.I` / `N·I` en la serie en uso desde 1960.
 
-**Conjunto de datos:** 2 entradas. `NI` es activo, `N/I` es histórico.
+**Conjunto de datos:** 2 registros. `NI` está activo; `N/I` es histórico.
 
 ## Histórico
 
-- Desde 1929 inicialmente las placas de números pintados a mano.
-- `NI` antes del número de la Segunda Guerra Mundial, también apilado (plates.gaja.hu).
+- A partir de 1929, al principio placas con dígitos pintadas a mano.
+- `NI` delante del número a partir de la Segunda Guerra Mundial, también con las letras superpuestas (plates.gaja.hu).
 - dna.nl: `NI` y `N/I` hasta marzo de 1960.
 
 ## No registrado
 
-- Señales de moto y remolque con un `C` líder: el `C` es un separador o símbolo tipo, la inscripción de área permanece `N·I`.
-- Administración `A` y `ADMR`, distribuidor `D`.
+- Placas de motocicleta y de remolque con una `C` inicial: la `C` es un carácter separador o de tipo de vehículo; la inscripción del territorio sigue siendo `N·I`.
+- Administración `A` y `ADMR`, concesionarios `D`.
 
 ## Lagunas
 
-- La Wikipedia en inglés describe la serie actual como puramente numérica y no menciona `N·I` en el texto de ejecución. La inscripción es probada por las fotos y las otras fuentes mencionadas.
+- Wikipedia en inglés describe la serie actual como puramente numérica y no menciona `N·I` en el cuerpo del texto. La inscripción está documentada mediante fotos y las demás fuentes citadas.
 
 ## Fuentes
 
-# Fuentes NF (consultado el 30.12.2026)
+# Fuentes NF (consultadas el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html
@@ -41,9 +41,9 @@
 - https://matriculasdelmundo.com/matriculatop/paises/norfolk.jpg
 - http://plates.lachs.net/col/nf/nf_1-935.jpg
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | sí | Actualmente marcado N·I o N.I en la parte superior de las placas amarillas; el número de secuencia en sí es puramente numérico. Históricamente desde la Segunda Guerra Mundial hasta marzo de 1960 también como prefijo antes del número, se escribe NI y apilado. prefijo de posición porque el esquema no reconoce una banda superior. |
-| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Históricamente hasta marzo de 1960, formato N/I antes del número. Sólo documentado en dna.nl. |
+| NI | prefix | letters | Norfolk Island | Norfolkinsel | sí | Actualmente figura como inscripción N·I o N.I en la parte superior de las placas amarillas; el número de serie en sí es puramente numérico. Históricamente, desde la Segunda Guerra Mundial hasta marzo de 1960, también se usó como prefijo delante del número, escrito NI o con las letras superpuestas. position prefix, porque el esquema no contempla una banda superior. |
+| N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Histórico, hasta marzo de 1960, formato N/I delante del número. Documentado solo en dna.nl. |

@@ -10,28 +10,28 @@
 
 # Bután (BT)
 
-**Actual:** Formato `XX-N-X0000`. Las primeras letras (BP, BT, BG) indican el tipo de vehículo, no la región. El número entre los guiones es el código de región (`embedded`). Dzongkha arriba indica el tipo de vehículo.
+**Actual:** Formato `XX-N-X0000`. Las primeras letras (BP, BT, BG) indican el tipo de vehículo y no la región. El dígito entre los guiones es el código regional (`embedded`). El texto en dzongkha de la parte superior designa el tipo de vehículo.
 
 ## Asignación
-La lista de distritos de Wikipedia en inglés (Jamtsho 2020), que adopta Plate Atlas, se aplica en el conjunto de datos:
+El conjunto de datos sigue la lista de distritos de la Wikipedia en inglés (Jamtsho 2020), que Plate Atlas adopta:
 - 1 Gasa, Haa, Paro, Punakha, Thimphu, Wangdue Phodrang
-- 2 chukha, terciopelo se
+- 2 Chukha, Samtse
 - 3 Bumthang, Dagana, Sarpang, Trongsa, Tsirang, Zhemgang
 - 4 Pemagatshel, Samdrup Jongkhar
 - 5 Lhuntse, Mongar, Trashigang, Trashiyangtse
 
-La BCTA nombra cinco oficinas regionales: Thimphu, Phuntsholing, Gelephu, Samdrupjongkhar, Mongar. Esto encaja en la división de cinco, pero no ocupa el número.
+La BCTA menciona cinco oficinas regionales: Thimphu, Phuntsholing, Gelephu, Samdrupjongkhar, Mongar. Esto concuerda con la división en cinco, pero no documenta el dígito.
 
 ## Contradicción
-Wikipedia en alemán, ROADPOL 2023 y Global License Plates solo nombran cuatro zonas: 1 Oeste, 2 Central, 3 Este o, para Global License Plates, Sur, 4 Sur o Este. Las matrículas nombran 1 Oeste, 2 Central, 3 Este, 4 Sur y dejan 5 abiertos. Estas fuentes contradicen la lista de distritos 2, 3 y 4.
+La Wikipedia en alemán, ROADPOL 2023 y Global License Plates solo mencionan cuatro zonas: 1 Oeste, 2 Centro, 3 Este (Sur en Global License Plates), 4 Sur (o, del mismo modo, Este). Matriculas indica 1 Oeste, 2 Centro, 3 Este, 4 Sur y deja 5 sin especificar. Estas fuentes contradicen la lista de distritos en 2, 3 y 4.
 
 ## Histórico
-Antes de 1995 aproximadamente: segunda letra W, C o E para Oeste, Centro, Este. No se documenta ninguna letra para el sur.
+Antes de 1995 aproximadamente: segunda letra W, C o E para Oeste, Centro, Este. No está documentada ninguna letra para el Sur.
 
 ## Lagunas
-- No se encontró ninguna tabla oficial de números. La asignación del distrito se basa en Wikipedia en inglés y Plate Atlas.
-- Una fotografía `BP-2-A7662` tomada en Thimphu no resuelve el recurso porque el lugar tomado no es el lugar de matriculación.
-- La Policía (RBP), la Guardia Real (RBG) y los Diplomáticos (CD) no tienen número de región y no están registrados.
+- No se ha encontrado ninguna tabla oficial de los dígitos. La asignación de los distritos se basa en la Wikipedia en inglés y en Plate Atlas.
+- Una foto de `BP-2-A7662` tomada cerca de Thimphu no resuelve la contradicción, porque el lugar donde se tomó no es el lugar de matriculación.
+- La policía (RBP), la Royal Bodyguard (RBG) y los diplomáticos (CD) no tienen dígito regional y no están registrados.
 
 ## Fuentes
 
@@ -48,15 +48,15 @@ Antes de 1995 aproximadamente: segunda letra W, C o E para Oeste, Centro, Este. 
 - https://kapo.tg.ch/public/upload/assets/139201/License%20plate%20Guide%20Asia%202023%20ENG%20ROADPOL.pdf
 - https://commons.wikimedia.org/wiki/File:License_plate_Bhutan_private._(BP_Bhutan_Private).jpg
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | embedded | numbers | Westbhutan: Gasa, Haa, Paro, Punakha, Thimphu, Wangdue Phodrang | Bhutan | sí | Número entre los guiones. Wikipedia en inglés (según Jamtsho 2020) y Plate Atlas asignan estos seis distritos; un ejemplo tomado en Thimphu lleva BP-1. Wikipedia en alemán, ROADPOL 2023, Matrículas y matrículas globales solo mencionan el número de Bután occidental, sin una lista de distritos. |
-| 2 | embedded | numbers | Chukha und Samtse | Bhutan | sí | Wikipedia en inglés y Atlas de placas. De manera diferente, Wikipedia alemana, ROADPOL, Global License Plates y Matriculas asignan el 2 al centro de Bután. Se tomó una fotografía BP-2-A7662 en Thimphu; el lugar de grabación no es el lugar de matriculación. |
-| 3 | embedded | numbers | Zentral- und Südbhutan: Bumthang, Dagana, Sarpang, Trongsa, Tsirang, Zhemgang | Bhutan | sí | Wikipedia en inglés y Atlas de placas. Diferente: Wikipedia alemana y ROADPOL nombran 3 Bután Oriental; Matrículas globales Sur de Bután; Matriculas del este de Bután y mapas 3 como la región oriental. |
-| 4 | embedded | numbers | Pemagatshel und Samdrup Jongkhar | Bhutan | sí | Wikipedia en inglés (allí Sandrup Jonkhar) y Plate Atlas. De otra manera: Wikipedia alemana y ROADPOL nombran 4 sur de Bután; Matrículas globales Bután oriental; Matrículas del sur de Bután. |
-| 5 | embedded | numbers | Ostbhutan: Lhuntse, Mongar, Trashigang, Trashiyangtse | Bhutan | sí | Wikipedia en inglés y Atlas de placas. Matriculas conoce el número 5, pero deja abierta la región. Wikipedia alemana, ROADPOL y las matrículas globales solo enumeran los números del 1 al 4. |
-| W | embedded | letters | Westbhutan | Bhutan | no | Histórico hasta aproximadamente 1995. Formatee tres letras más cuatro números: la primera letra B, la segunda la región y la tercera el tipo de vehículo (ejemplo BWP). Fuente: Matrículas del Mundo. La Wikipedia alemana confirma que los signos más antiguos muestran el origen de las letras sin nombrarlas. |
-| C | embedded | letters | Zentralbhutan | Bhutan | no | Histórico hasta aproximadamente 1995. Formatee tres letras más cuatro números: la primera letra B, la segunda la región y la tercera el tipo de vehículo (ejemplo BWP). Fuente: Matrículas del Mundo. La Wikipedia alemana confirma que los signos más antiguos muestran el origen de las letras sin nombrarlas. |
-| E | embedded | letters | Ostbhutan | Bhutan | no | Histórico hasta aproximadamente 1995. Formatee tres letras más cuatro números: la primera letra B, la segunda la región y la tercera el tipo de vehículo (ejemplo BWP). Fuente: Matrículas del Mundo. La Wikipedia alemana confirma que los signos más antiguos muestran el origen de las letras sin nombrarlas. |
+| 1 | embedded | numbers | Westbhutan: Gasa, Haa, Paro, Punakha, Thimphu, Wangdue Phodrang | Bhutan | sí | Dígito entre los guiones. La Wikipedia en inglés (según Jamtsho 2020) y Plate Atlas le asignan estos seis distritos; un ejemplar fotografiado en Thimphu lleva BP-1. La Wikipedia en alemán, ROADPOL 2023, Global License Plates y Matriculas identifican el dígito solo como el oeste de Bután, sin lista de distritos. |
+| 2 | embedded | numbers | Chukha und Samtse | Bhutan | sí | Wikipedia en inglés y Plate Atlas. En cambio, la Wikipedia en alemán, ROADPOL, Global License Plates y Matriculas asignan el 2 al centro de Bután. Una foto de BP-2-A7662 se tomó cerca de Thimphu; el lugar donde se tomó no es el lugar de matriculación. |
+| 3 | embedded | numbers | Zentral- und Südbhutan: Bumthang, Dagana, Sarpang, Trongsa, Tsirang, Zhemgang | Bhutan | sí | Wikipedia en inglés y Plate Atlas. Discrepancias: la Wikipedia en alemán y ROADPOL identifican el 3 como el este de Bután; Global License Plates, como el sur de Bután; Matriculas, como el este de Bután, y representa el 3 como región oriental. |
+| 4 | embedded | numbers | Pemagatshel und Samdrup Jongkhar | Bhutan | sí | Wikipedia en inglés (donde figura como Sandrup Jonkhar) y Plate Atlas. Discrepancias: la Wikipedia en alemán y ROADPOL identifican el 4 como el sur de Bután; Global License Plates, como el este de Bután; Matriculas, como el sur de Bután. |
+| 5 | embedded | numbers | Ostbhutan: Lhuntse, Mongar, Trashigang, Trashiyangtse | Bhutan | sí | Wikipedia en inglés y Plate Atlas. Matriculas recoge el dígito 5, pero deja la región sin especificar. La Wikipedia en alemán, ROADPOL y Global License Plates solo recogen los dígitos del 1 al 4. |
+| W | embedded | letters | Westbhutan | Bhutan | no | Histórico hasta alrededor de 1995. Formato de tres letras más cuatro dígitos: la primera letra es B, la segunda indica la región y la tercera el tipo de vehículo (ejemplo: BWP). Fuente: Matriculas del Mundo. La Wikipedia en alemán confirma que las placas antiguas indican la procedencia en las letras, sin especificar dichas letras. |
+| C | embedded | letters | Zentralbhutan | Bhutan | no | Histórico hasta alrededor de 1995. Formato de tres letras más cuatro dígitos: la primera letra es B, la segunda indica la región y la tercera el tipo de vehículo (ejemplo: BWP). Fuente: Matriculas del Mundo. La Wikipedia en alemán confirma que las placas antiguas indican la procedencia en las letras, sin especificar dichas letras. |
+| E | embedded | letters | Ostbhutan | Bhutan | no | Histórico hasta alrededor de 1995. Formato de tres letras más cuatro dígitos: la primera letra es B, la segunda indica la región y la tercera el tipo de vehículo (ejemplo: BWP). Fuente: Matriculas del Mundo. La Wikipedia en alemán confirma que las placas antiguas indican la procedencia en las letras, sin especificar dichas letras. |

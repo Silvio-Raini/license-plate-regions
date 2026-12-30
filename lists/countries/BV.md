@@ -10,11 +10,11 @@
 
 # Bouvet Island (BV)
 
-**Result:** `[]`. No license plates, no region codes.
+**Result:** `[]`. No plates, no regional codes.
 
-**Background:** Uninhabited Norwegian sideland, nature reserve since 1971, without roads. Only occasional research stays (Norvegia station).
+**Background:** Uninhabited Norwegian dependency, a nature reserve since 1971, with no roads. Only occasional research visits (Norvegia station).
 
-**Gaps:** No official Norwegian statement specifically regarding license plates found.
+**Gaps:** No official Norwegian statement specifically concerning license plates was found.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 - https://www.freight-academy.com/en/information/land/bv
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

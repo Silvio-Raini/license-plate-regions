@@ -4,7 +4,7 @@
 
 **Position:** The code is in a separate field on the right, not in a blue band. Hence `suffix`.
 
-**Historical, before 1992:** Plates ended with `CI` and a single provincial digit, for example `A 6774 CI3`. A complete, retrieved allocation of the digits 1 to 10 is lacking and is therefore not included.
+**Historical, before 1992:** Plates ended with `CI` and a single provincial digit, for example `A 6774 CI3`. A complete allocation of the digits 1 to 10 could not be retrieved and is therefore not included.
 
 **Not recorded:** `W`, `WW`, `IT`, diplomats.
 

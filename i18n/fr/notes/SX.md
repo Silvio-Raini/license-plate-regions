@@ -1,6 +1,6 @@
 # Saint-Martin (partie néerlandaise) (SX)
 
-**Actuel :** Les lettres identifient le type de véhicule (V commercial, TX taxi, D État, AB autobus). Aucun code insulaire vis-à-vis de Saint-Martin.
+**Actuel :** Les lettres identifient le type de véhicule (V commercial, TX taxi, D État, AB autobus). Aucun code insulaire permettant de faire la distinction avec Saint-Martin.
 
 **Historique :** Aucun code régional trouvé.
 

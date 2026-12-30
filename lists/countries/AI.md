@@ -10,9 +10,9 @@
 
 # Anguilla (AI)
 
-**Current:** Since 2007, the front letter indicates the vehicle type (P private). No parish.
+**Current:** Since 2007 the leading letter has indicated the vehicle type (P private). No parish is shown.
 
-**Historical:** Before 1967 prefix CN of the colony of St. Christopher and Nevis. From 1967 A for Anguilla, until 2007 before the number.
+**Historical:** Before 1967, prefix CN of the colony of St. Christopher and Nevis. From 1967, A for Anguilla, placed before the number until 2007.
 
 **Gaps:** No subdivision of the island.
 
@@ -25,9 +25,9 @@
 - https://matriculasdelmundo.com/en/anguilla.html
 - https://www.aahsanguilla.com/uploads/7/3/7/1/7371196/anguillas_judicial_system.pdf
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CN | prefix | letters | Anguilla | Vereinigtes Königreich | no | Historical before 1967: Mark of the colony of St. Christopher and Nevis. |
-| A | prefix | letters | Anguilla | Vereinigtes Königreich | no | For Anguilla since 1967; until 2007, A preceded the number. Since then, the front letter indicates the type of vehicle (P private). |
+| CN | prefix | letters | Anguilla | Vereinigtes Königreich | no | Historical, before 1967: plates of the colony of St. Christopher and Nevis. |
+| A | prefix | letters | Anguilla | Vereinigtes Königreich | no | For Anguilla since 1967; until 2007, A came before the number. Since then, the leading letter has indicated the vehicle type (P private). |

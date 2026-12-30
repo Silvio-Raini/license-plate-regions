@@ -1,22 +1,22 @@
 # Guyana (GY)
 
-- Continent: Amérique du Sud
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`GY.json`](../../data/countries/GY.json)
-- Notes: [`GY.md`](../../notes/GY.md)
-- Sources: [`GY.md`](../../sources/GY.md)
+- Continent : Amérique du Sud
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`GY.json`](../../data/countries/GY.json)
+- Notes : [`GY.md`](../../notes/GY.md)
+- Sources : [`GY.md`](../../sources/GY.md)
 
 ## Informations complémentaires
 
 # Guyana (GY)
 
-**Actuellement:** Pas de code régional. Blanc sur noir. La première lettre indique la classe de véhicule (P privé, H location de voiture/taxi, B bus, G marchandises, C moto, T remorque). Les lettres suivantes sont les séries chronologiques, pas la région. La Guyane française n'appartient pas ici; elle est enregistrée sous FR.
+**Actuel :** Aucun code régional. Blanc sur noir. La première lettre désigne la catégorie de véhicule (P privé, H voiture de location/taxi, B autobus, G marchandises, C deux-roues motorisé, T remorque). Les lettres suivantes indiquent la série chronologique, et non la région. La Guyane française n'a pas sa place ici ; elle est enregistrée sous FR.
 
-**Historique :** aucun code régional de plaque n'a été trouvé non plus pour la Guyane britannique. D'où `[]`.
+**Historique :** Aucun code régional de plaque n'a été trouvé non plus pour la Guyane britannique. D'où `[]`.
 
-**Cas particuliers:** Les diplomates `DPL`/`DC`, la Défense `DFB` et le pool d'État `CRG` ne sont pas géographiques.
+**Cas particuliers :** Les codes des diplomates `DPL`/`DC`, de la défense `DFB` et du parc automobile de l'État `CRG` ne sont pas géographiques.
 
-**Lacunes:** Il n'est pas documenté si les séries précédentes ont jamais montré un emplacement sur la plaque. Les lettres de série indiquent l'heure et non la région.
+**Lacunes :** Aucune attestation ne permet de savoir si des séries antérieures ont un jour affiché un lieu sur la plaque. Les lettres de série désignent la période, et non la région.
 
 ## Sources
 
@@ -27,6 +27,6 @@
 - https://matriculasdelmundo.com/guyana.html
 - https://plateatlas.org/compare/gy-vs-sr/
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

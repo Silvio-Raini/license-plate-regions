@@ -5,47 +5,47 @@
 
 ## Länderlisten
 
-- [Antigua und Barbuda (AG)](../countries/AG.md) — 0 einträge
-- [Anguilla (AI)](../countries/AI.md) — 2 einträge
-- [Aruba (AW)](../countries/AW.md) — 0 einträge
-- [Barbados (BB)](../countries/BB.md) — 11 einträge
-- [St. Barthélemy (BL)](../countries/BL.md) — 4 einträge
-- [Bermuda (BM)](../countries/BM.md) — 0 einträge
-- [Bonaire, Sint Eustatius und Saba (BQ)](../countries/BQ.md) — 3 einträge
-- [Bahamas (BS)](../countries/BS.md) — 35 einträge
-- [Belize (BZ)](../countries/BZ.md) — 15 einträge
-- [Kanada (CA)](../countries/CA.md) — 129 einträge
-- [Costa Rica (CR)](../countries/CR.md) — 8 einträge
-- [Kuba (CU)](../countries/CU.md) — 19 einträge
-- [Curaçao (CW)](../countries/CW.md) — 0 einträge
-- [Dominica (DM)](../countries/DM.md) — 0 einträge
-- [Dominikanische Republik (DO)](../countries/DO.md) — 1 einträge
-- [Grenada (GD)](../countries/GD.md) — 0 einträge
-- [Grönland (GL)](../countries/GL.md) — 57 einträge
-- [Guadeloupe (GP)](../countries/GP.md) — 2 einträge
-- [Guatemala (GT)](../countries/GT.md) — 0 einträge
-- [Honduras (HN)](../countries/HN.md) — 0 einträge
-- [Haiti (HT)](../countries/HT.md) — 10 einträge
-- [Jamaika (JM)](../countries/JM.md) — 23 einträge
-- [St. Kitts und Nevis (KN)](../countries/KN.md) — 0 einträge
-- [Kaimaninseln (KY)](../countries/KY.md) — 1 einträge
-- [St. Lucia (LC)](../countries/LC.md) — 0 einträge
-- [St. Martin (MF)](../countries/MF.md) — 6 einträge
-- [Martinique (MQ)](../countries/MQ.md) — 2 einträge
-- [Montserrat (MS)](../countries/MS.md) — 0 einträge
-- [Mexiko (MX)](../countries/MX.md) — 40445 einträge
-- [Nicaragua (NI)](../countries/NI.md) — 19 einträge
-- [Panama (PA)](../countries/PA.md) — 97 einträge
-- [St. Pierre und Miquelon (PM)](../countries/PM.md) — 3 einträge
-- [Puerto Rico (PR)](../countries/PR.md) — 0 einträge
-- [El Salvador (SV)](../countries/SV.md) — 0 einträge
-- [Sint Maarten (SX)](../countries/SX.md) — 0 einträge
-- [Turks- und Caicosinseln (TC)](../countries/TC.md) — 7 einträge
-- [Trinidad und Tobago (TT)](../countries/TT.md) — 0 einträge
-- [Vereinigte Staaten (US)](../countries/US.md) — 42121 einträge
-- [St. Vincent und die Grenadinen (VC)](../countries/VC.md) — 0 einträge
-- [Britische Jungferninseln (VG)](../countries/VG.md) — 1 einträge
-- [Amerikanische Jungferninseln (VI)](../countries/VI.md) — 4 einträge
+- [Antigua und Barbuda (AG)](../countries/AG.md) — 0 Einträge
+- [Anguilla (AI)](../countries/AI.md) — 2 Einträge
+- [Aruba (AW)](../countries/AW.md) — 0 Einträge
+- [Barbados (BB)](../countries/BB.md) — 11 Einträge
+- [St. Barthélemy (BL)](../countries/BL.md) — 4 Einträge
+- [Bermuda (BM)](../countries/BM.md) — 0 Einträge
+- [Bonaire, Sint Eustatius und Saba (BQ)](../countries/BQ.md) — 3 Einträge
+- [Bahamas (BS)](../countries/BS.md) — 35 Einträge
+- [Belize (BZ)](../countries/BZ.md) — 15 Einträge
+- [Kanada (CA)](../countries/CA.md) — 129 Einträge
+- [Costa Rica (CR)](../countries/CR.md) — 8 Einträge
+- [Kuba (CU)](../countries/CU.md) — 19 Einträge
+- [Curaçao (CW)](../countries/CW.md) — 0 Einträge
+- [Dominica (DM)](../countries/DM.md) — 0 Einträge
+- [Dominikanische Republik (DO)](../countries/DO.md) — 1 Einträge
+- [Grenada (GD)](../countries/GD.md) — 0 Einträge
+- [Grönland (GL)](../countries/GL.md) — 57 Einträge
+- [Guadeloupe (GP)](../countries/GP.md) — 2 Einträge
+- [Guatemala (GT)](../countries/GT.md) — 0 Einträge
+- [Honduras (HN)](../countries/HN.md) — 0 Einträge
+- [Haiti (HT)](../countries/HT.md) — 10 Einträge
+- [Jamaika (JM)](../countries/JM.md) — 23 Einträge
+- [St. Kitts und Nevis (KN)](../countries/KN.md) — 0 Einträge
+- [Kaimaninseln (KY)](../countries/KY.md) — 1 Einträge
+- [St. Lucia (LC)](../countries/LC.md) — 0 Einträge
+- [St. Martin (MF)](../countries/MF.md) — 6 Einträge
+- [Martinique (MQ)](../countries/MQ.md) — 2 Einträge
+- [Montserrat (MS)](../countries/MS.md) — 0 Einträge
+- [Mexiko (MX)](../countries/MX.md) — 40445 Einträge
+- [Nicaragua (NI)](../countries/NI.md) — 19 Einträge
+- [Panama (PA)](../countries/PA.md) — 97 Einträge
+- [St. Pierre und Miquelon (PM)](../countries/PM.md) — 3 Einträge
+- [Puerto Rico (PR)](../countries/PR.md) — 0 Einträge
+- [El Salvador (SV)](../countries/SV.md) — 0 Einträge
+- [Sint Maarten (SX)](../countries/SX.md) — 0 Einträge
+- [Turks- und Caicosinseln (TC)](../countries/TC.md) — 7 Einträge
+- [Trinidad und Tobago (TT)](../countries/TT.md) — 0 Einträge
+- [Vereinigte Staaten (US)](../countries/US.md) — 42121 Einträge
+- [St. Vincent und die Grenadinen (VC)](../countries/VC.md) — 0 Einträge
+- [Britische Jungferninseln (VG)](../countries/VG.md) — 1 Einträge
+- [Amerikanische Jungferninseln (VI)](../countries/VI.md) — 4 Einträge
 
 ## Weitere Informationen
 
@@ -99,7 +99,7 @@ Quellen: [BB](../../sources/BB.md)
 
 ### St. Barthélemy (BL)
 
-# St. Barthélemy (BL)
+# Saint-Barthélemy (BL)
 
 **Aktuell:** Seit 3. März 2008 eigene Serie aus Ziffern und Buchstaben, ohne Departementnummer. Seit 1. Juli 2009 Wappen statt Euroband. INSEE 977 steht nicht auf dem Schild.
 
@@ -127,7 +127,7 @@ Quellen: [BM](../../sources/BM.md)
 
 ### Bonaire, Sint Eustatius und Saba (BQ)
 
-# Bonaire, Sint Eustatius und Saba (BQ)
+# Karibische Niederlande (BQ)
 
 **Aktuell:** Personenwagen beginnen mit dem Inselbuchstaben: B Bonaire, E Sint Eustatius, S Saba. Der Inselname steht zusätzlich auf dem Schild.
 
@@ -450,7 +450,7 @@ Quellen: [LC](../../sources/LC.md)
 
 ### St. Martin (MF)
 
-# St. Martin (MF)
+# Saint-Martin (MF)
 
 **Aktuell:** Seit 8. Juni 2010 Format 0001-AAA mit Gebietslogo, ohne Nummer. INSEE 978 steht nicht auf dem Schild.
 
@@ -585,7 +585,7 @@ Quellen: [PA](../../sources/PA.md)
 
 ### St. Pierre und Miquelon (PM)
 
-# St. Pierre und Miquelon (PM)
+# Saint-Pierre und Miquelon (PM)
 
 3 Einträge: 1 aktiv (`SPM` als Präfix), 2 historisch (`SPM` als Suffix, `975`).
 
@@ -899,7 +899,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Belize (BZ)
 
-# Quellen BZ (abgerufen am 30.12.2026)
+# Quellen BZ (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize
 - https://globallicenseplates.com/en/countries/belize/region-codes/
@@ -956,7 +956,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Costa Rica (CR)
 
-# Quellen CR (abgerufen am 30.12.2026)
+# Quellen CR (abgerufen 30.12.2026)
 
 - https://www.ctp.go.cr/Archivos/Publicaciones/225/CTP-DE-PI-COM-026-2025-Indentificar%20placas%20reguladas.pdf
 - https://www.ctp.go.cr/publicaciones?publicacion=225
@@ -1037,7 +1037,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Guatemala (GT)
 
-# Quellen GT (abgerufen am 30.12.2026)
+# Quellen GT (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala
 - https://globallicenseplates.com/en/countries/guatemala/
@@ -1049,7 +1049,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Honduras (HN)
 
-# Quellen HN (abgerufen am 30.12.2026)
+# Quellen HN (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
 - https://globallicenseplates.com/en/countries/honduras/
@@ -1121,7 +1121,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Mexiko (MX)
 
-# Quellen MX (abgerufen am 30.12.2026)
+# Quellen MX (abgerufen 30.12.2026)
 
 - https://dof.gob.mx/normasOficiales/6057/sct2a12_C/sct2a12_C.html
 - http://www.economia-noms.gob.mx/normas/noms/2010/001sct22016.pdf
@@ -1139,7 +1139,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Nicaragua (NI)
 
-# Quellen NI (abgerufen am 30.12.2026)
+# Quellen NI (abgerufen 30.12.2026)
 
 - http://legislacion.asamblea.gob.ni/normaweb.nsf/d0c69e2c91d9955906256a400077164a/08c7dda585213ce7062570a10057e175?OpenDocument=
 - https://www.laprensani.com/2005/06/20/nacionales/1379792-gran-retraso-en-cambio-de-placas
@@ -1152,7 +1152,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### Panama (PA)
 
-# Quellen PA (abgerufen am 30.12.2026)
+# Quellen PA (abgerufen 30.12.2026)
 
 - https://www.telemetro.com/nacionales/2013/03/19/dejan-expedir-numericas-circulacion-alfanumericas/1887715.html
 - https://www.panamaamerica.com.pa/nacion/comienza-el-uso-de-letras-en-la-placa-vehicular-868832
@@ -1190,7 +1190,7 @@ Quellen: [VI](../../sources/VI.md)
 
 ### El Salvador (SV)
 
-# Quellen SV (abgerufen am 30.12.2026)
+# Quellen SV (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_El_Salvador
 - https://globallicenseplates.com/en/countries/el-salvador/
@@ -1631,13 +1631,13 @@ Quellen: [VI](../../sources/VI.md)
 | GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | ja | SIV seit 15. April 2009, Format AB-123-CD. Der Identifiant territorial ist Pflicht und frei wählbar, rechts im blauen Band. Das Schild folgt dem französischen System. Saint-Barthélemy und Saint-Martin trugen als Teil von Guadeloupe ebenfalls 971. Ihre eigenen Serien stehen unter BL und MF. |
 | GP | 971 | suffix | numbers | Guadeloupe | Frankreich | nein | Ab 1950 bis 13. Oktober 2009 am Ende der Nummer, zum Beispiel 1 A 971. Letzte Normalserie laut Francoplaque: 891 BAP 971. Seit Oktober 1996 durften 9 und 7 übereinander stehen. Auslaufend auf Fahrzeugen, die nicht auf das SIV umgeschrieben wurden. |
 | HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia-Schreibweise. |
-| HT | Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Artibonite | suffix | letters | Artibonite | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Beispiel: Ausgabe in Saint-Marc trug Artibonite. |
-| HT | Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Ouest | suffix | letters | Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Foto 2007: Plateshack schreibt „Quest“. |
-| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| HT | Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Grand Anse | suffix | letters | Grand Anse | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia schreibt Grand Anse; OpenVan Grand'Anse. |
 | HT | Nippes | suffix | letters | Nippes | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. OpenVan listet Nippes; die DGI begann 2008 in Miragoâne mit der Ausgabe. Wikipedia nennt Nippes nicht in der Namensliste. |
 | JM | A | prefix | letters | Kingston | Jamaika | nein | Historisch bis 1973, erster Buchstabe der Parish. Kingston, Saint Andrew und Manchester hatten mehrere Buchstaben. |

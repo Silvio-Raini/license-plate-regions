@@ -1,4 +1,4 @@
-# Åland Islands (AX)
+# Åland (AX)
 
 - Continent: Europe
 - Records: 4 (4 active, 0 inactive)
@@ -8,16 +8,16 @@
 
 ## Further information
 
-# Åland Islands (AX)
+# Åland (AX)
 
-**Current:** The regular license plates start with Å. `ÅL` for motor vehicles (since 2011 ÅL + five digits or ÅLx + four digits), `ÅS` for trailers, `ÅP` for test plates, `ÅF` for transfers.
+**Current:** Regular plates begin with Å. `ÅL` for motor vehicles (since 2011, ÅL + five digits or ÅLx + four digits), `ÅS` for trailers, `ÅP` for test plates, `ÅF` for vehicle transfers.
 
 **Special cases:**
-- The letters identify Åland as a whole (sometimes together with the type of vehicle). There are no sub-regions.
-- The nationality symbol “AX” (international since September 13, 2025) is not on the sign.
-- Custom license plates have 2-7 freely chosen characters and are not recorded.
+- The letters designate Åland as a whole (in some cases together with the vehicle type). There are no subregions.
+- The nationality sign “AX” (international since 13.9.2025) does not appear on the plate.
+- Personalized plates have 2–7 freely chosen characters and are not recorded.
 
-**Gaps:** Older series (ÅL black on white) are included in the code `ÅL`.
+**Gaps:** Older series (ÅL in black on white) are included under the code `ÅL`.
 
 ## Sources
 
@@ -32,11 +32,11 @@
 - https://www.kilpimuseo.fi/Historia.html
 - https://www.regeringen.ax/alandsk-lagstiftning/alex/199319
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ÅL | prefix | letters | Landskapet Åland | Finnland | yes | Motor vehicles (cars, motorcycles, mopeds, tractors); also the basis of the ÅLx series. |
-| ÅS | prefix | letters | Landskapet Åland | Finnland | yes | trailer (släpvagn). |
-| ÅP | prefix | letters | Landskapet Åland | Finnland | yes | Sample and dealer license plate, red font. |
-| ÅF | prefix | letters | Landskapet Åland | Finnland | yes | Temporary transfer license plates, red lettering. |
+| ÅL | prefix | letters | Landskapet Åland | Finnland | yes | Motor vehicles (passenger cars, motorcycles, mopeds, tractors); also the basis of the ÅLx series. |
+| ÅS | prefix | letters | Landskapet Åland | Finnland | yes | Trailers (släpvagn). |
+| ÅP | prefix | letters | Landskapet Åland | Finnland | yes | Test and dealer plates, red lettering. |
+| ÅF | prefix | letters | Landskapet Åland | Finnland | yes | Temporary transfer plates, red lettering. |

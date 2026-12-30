@@ -17,4 +17,4 @@
 - Separate codes for the 2018 regions, except Bono and Bono East.
 - Complete mapping of every current prefix to a DVLA office. Only the nine offices from 2020 are named.
 - `AB` and historical `GN` only in one of the two historical lists.
-- Matriculas del Mundo describes a system from 2027 as already in force. This contradicts the suspension and the continued issue of plates bearing the year, and was not adopted.
+- Matriculas del Mundo describes a system due from 2027 as already in force. This contradicts the suspension and the continued issue of plates bearing the year, and was not adopted.

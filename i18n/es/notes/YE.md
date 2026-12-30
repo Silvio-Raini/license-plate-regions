@@ -17,4 +17,4 @@ El formato nacional rige sobre todo en las zonas del norte bajo el Consejo Polí
 ## Lagunas
 - La guía de ROADPOL de 2023 solo enumera 19 códigos, con una asignación distinta (1 Saná, 2 Adén, 3 Taiz, etc.). Esta lista más antigua contradice a Wikipedia, OpenVan y globallicenseplates y no se ha recogido.
 - Una placa de 1987 de Saná (República Árabe de Yemen) llevaba el nombre de la ciudad. Falta una lista completa de nombres para Yemen del Norte y Yemen del Sur antes de 1993.
-- Que los códigos 11, 12, 20 y 22 se sigan asignando hoy en nuevas matriculaciones depende del control local, y no en todas las gobernaciones lo confirma una constancia reciente de expedición.
+- Que los códigos 11, 12, 20 y 22 se sigan asignando hoy en nuevas matriculaciones depende del control local y no está confirmado en todas las gobernaciones por una constancia reciente de expedición.

@@ -10,18 +10,18 @@
 
 # Kazakhstan (KZ)
 
-**Current:** Since the end of 2012, three-digit numerical code and letters, on the right in the separate field the two-digit region code (`suffix`). Two-line plates have the code at the bottom left. Codes 01-20 according to Order of the Ministry of Internal Affairs No. 484 dated July 9, 2026, in force from July 25, 2026.
+**Current:** Since late 2012, a three-digit numeric code and letters, with the two-digit regional code (`suffix`) in the separate field on the right. Two-line plates bear the code at the bottom left. Codes 01–20 according to Order No. 484 of the Ministry of Internal Affairs of 9 July 2026, in force from 25 July 2026.
 
 **Special cases:**
-- 18, 19 and 20 belong to the Abai, Zhetysu and Ulytau oblasts formed in 2022. Trakt.kz points out that after the November 2026 changes, the consolidated text of Order No. 1040 may again show the older directory with 18-20 as a reserve; Command #831 did not change the code directory. The list from No. 484 is relevant.
-- Code 18 was used in 2020–2022 for the temporary registration of EAEU vehicles. This use is not geographic and is not listed as a separate code.
-- Baikonur uses Russian code 94 and does not belong in this file.
-- Government, police, military and diplomats are left out.
+- 18, 19 and 20 belong to the Abai, Zhetysu and Ulytau oblasts, formed in 2022. Trakt.kz points out that, following the November 2026 amendments, the consolidated text of Order No. 1040 may again show the older list with 18–20 held in reserve; Order No. 831 did not change the list of codes. The list in No. 484 is authoritative.
+- In 2020–2022, code 18 was used for the temporary registration of EAEU vehicles. This use is not geographical and is not listed as a separate code.
+- Baikonur uses the Russian code 94 and does not belong in this file.
+- Government, police, military and diplomats are omitted.
 
 **Gaps / uncertainties:**
-- The decrees retrieved do not say which code residents of the new oblasts received between 2022 and July 2026.
-- The three-digit foreigner codes up to 2012 are only available in the Russian Wikipedia. 605 and 617 are each assigned to two regions.
-- Soviet abbreviations follow Russian and German Wikipedia. Abbreviations that differ from English Wikipedia (including ГУ, ЗК, КЩ, ЮК) are not included.
+- The retrieved decrees do not say which code residents of the new oblasts received between 2022 and July 2026.
+- The three-digit codes for foreigners used until 2012 appear only in the Russian Wikipedia. There, 605 and 617 are each assigned to two regions.
+- Soviet abbreviations follow the Russian and German Wikipedia. Divergent abbreviations in the English Wikipedia (including ГУ, ЗК, КЩ, ЮК) are not included.
 
 ## Sources
 
@@ -34,163 +34,163 @@
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | suffix | numbers | Astana | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. City of republican significance, capital. |
-| 02 | suffix | numbers | Almaty | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. City of republican significance. |
-| 03 | suffix | numbers | Akmola Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 04 | suffix | numbers | Aktobe Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 05 | suffix | numbers | Almaty Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast; administrative centre Konaev since 2022. |
-| 06 | suffix | numbers | Atyrau Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 07 | suffix | numbers | West Kazakhstan Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 08 | suffix | numbers | Zhambyl Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 09 | suffix | numbers | Karaganda Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 10 | suffix | numbers | Kostanay Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 11 | suffix | numbers | Kyzylorda Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 12 | suffix | numbers | Mangystau Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 13 | suffix | numbers | Turkistan Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast; South Kazakhstan until 2018, code 13 was kept. |
-| 14 | suffix | numbers | Pavlodar Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast. |
-| 17 | suffix | numbers | Shymkent | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. City of republican significance since 2018. |
-| 18 | suffix | numbers | Abai Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast, formed in 2022. Officially in the code list of Order No. 484 of 09.07.2026. Code 18 was used for a time in 2020–2022 for temporary registration of vehicles from the EAEU (EAWU); this use has ended and is not geographic. |
-| 19 | suffix | numbers | Zhetysu Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast, formed in 2022. Officially in the code list of Order No. 484 of 09.07.2026. |
-| 20 | suffix | numbers | Ulytau Region | Kasachstan | yes | Since the end of 2012. On one-line plates on the right in the separate field; on two-line plates bottom left below the flag and KZ. Oblast, formed in 2022. Officially in the code list of Order No. 484 of 09.07.2026. |
-| Z | prefix | letters | Astana | Kasachstan | no | Historical: 1993–2012 first letter. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| A | prefix | letters | Almaty | Kasachstan | no | Historical: 1993–2012 first letter. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| C | prefix | letters | Akmola Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| D | prefix | letters | Aktobe Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| B | prefix | letters | Almaty Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also names B as an old letter for Zhetysu Oblast, formed in 2022. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| E | prefix | letters | Atyrau Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| L | prefix | letters | West Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| H | prefix | letters | Zhambyl Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| M | prefix | letters | Karaganda Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also names M for the Ulytau Oblast, which was formed in 2022. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| P | prefix | letters | Kostanay Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| N | prefix | letters | Kyzylorda Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| R | prefix | letters | Mangystau Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| X | prefix | letters | South Kazakhstan Region | Kasachstan | no | Historical: 1993–2012; then Turkistan and Shymkent. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| S | prefix | letters | Pavlodar Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| T | prefix | letters | North Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| F | prefix | letters | East Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also names F for the Abai Oblast, which was formed in 2022. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| K | prefix | letters | Zhezkazgan Region | Kasachstan | no | Historical: 1993–1997; then Karaganda, today partly Ulytau. No longer forgiven. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| O | prefix | letters | Kokshetau Region | Kasachstan | no | Historical: 1993–1997; then Akmola and northern Kazakhstan. No longer forgiven. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| W | prefix | letters | Torgay Region | Kasachstan | no | Historical: 1993–1997; then Kostanay and Akmola. No longer forgiven. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| U | prefix | letters | Semipalatinsk Region | Kasachstan | no | Historical: 1993–1997; then East Kazakhstan, today partly Abai. No longer forgiven. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| V | prefix | letters | Taldykorgan Region | Kasachstan | no | Historical: 1993–1997; then Almaty area, today partly Zhetysu. No longer forgiven. Edition of the letter series ended with the change in 2012; Alt characters remained valid. |
-| АК | suffix | letters | Akmola Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; also Astana/Zelinograd. |
-| ЦЛ | suffix | letters | Akmola Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; also Astana/Zelinograd. |
-| АТ | suffix | letters | Almaty | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet, city of Alma-Ata. |
-| АП | suffix | letters | Almaty Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| АЮ | suffix | letters | Aktobe Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ГТ | suffix | letters | Atyrau Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ША | suffix | letters | Atyrau Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| УТ | suffix | letters | West Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ДЖ | suffix | letters | Zhambyl Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| КГ | suffix | letters | Karaganda Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| НЖ | suffix | letters | Kostanay Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| КЗ | suffix | letters | Kyzylorda Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| МШ | suffix | letters | Mangystau Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ЧМ | suffix | letters | South Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; later Turkistan and Shymkent. |
-| ПА | suffix | letters | Pavlodar Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| СК | suffix | letters | North Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ВА | suffix | letters | East Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ВК | suffix | letters | East Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ДК | suffix | letters | Zhezkazgan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; Russian Wikipedia assigns ДК to today's Ulytau Oblast. |
-| СП | suffix | letters | Semipalatinsk Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; Russian Wikipedia assigns СП to today's Abai Oblast. |
-| ТК | suffix | letters | Taldykorgan Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet; Russian Wikipedia assigns ТК to today's Zhetysu Oblast. |
-| КТ | suffix | letters | Kokshetau Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| ТГ | suffix | letters | Torgay Region | Kasachstan | no | Historical until 1993, Cyrillic abbreviation at the end of the plate. Soviet. |
-| 623 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 745 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 776 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 791 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 797 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 801 | embedded | numbers | Astana | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 603 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 703 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 704 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 705 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 706 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 707 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 708 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 709 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 710 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 711 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 712 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 713 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 714 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 715 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 716 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 762 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 763 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 764 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 765 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 766 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 767 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 768 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 769 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 777 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 779 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 780 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 781 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 782 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 783 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 784 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 786 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 808 | embedded | numbers | Almaty | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 621 | embedded | numbers | Akmola Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 605 | embedded | numbers | Aktobe Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 617 | embedded | numbers | Aktobe Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 774 | embedded | numbers | Aktobe Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 794 | embedded | numbers | Aktobe Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 805 | embedded | numbers | Aktobe Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 604 | embedded | numbers | Almaty Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 717 | embedded | numbers | Almaty Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 718 | embedded | numbers | Almaty Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 719 | embedded | numbers | Almaty Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 770 | embedded | numbers | Almaty Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 607 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 720 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 721 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 722 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 723 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 724 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 725 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 726 | embedded | numbers | Atyrau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 620 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 730 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 731 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 732 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 608 | embedded | numbers | Zhambyl Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 610 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 740 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 741 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 742 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 743 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 744 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 795 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 804 | embedded | numbers | Karaganda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 613 | embedded | numbers | Kostanay Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 806 | embedded | numbers | Kostanay Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 611 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 792 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 802 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 614 | embedded | numbers | Mangystau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 750 | embedded | numbers | Mangystau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 798 | embedded | numbers | Mangystau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 622 | embedded | numbers | South Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 757 | embedded | numbers | South Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 615 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 752 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 793 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 616 | embedded | numbers | North Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 617 | embedded | numbers | North Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. Contradiction: the same code is also in the table for Aktobe Region. |
-| 606 | embedded | numbers | East Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 778 | embedded | numbers | East Kazakhstan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 609 | embedded | numbers | Zhezkazgan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 612 | embedded | numbers | Kokshetau Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 619 | embedded | numbers | Torgay Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 618 | embedded | numbers | Taldykorgan Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. |
-| 605 | embedded | numbers | Abai Region | Kasachstan | no | Historically until 2012: three-digit region code on yellow plates of the H and P series (joint enterprises, foreign, export). Only Russian Wikipedia. Contradiction: the same code is also in the table for Aktobe Region. The 2026 table assigns 605 to Abai Oblast; From 1993 to 1997 the area belonged to Semipalatinsk, then to East Kazakhstan. 605 is also at Aktobe. |
+| 01 | suffix | numbers | Astana | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance, capital. |
+| 02 | suffix | numbers | Almaty | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance. |
+| 03 | suffix | numbers | Akmola Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 04 | suffix | numbers | Aktobe Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 05 | suffix | numbers | Almaty Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast; Konaev has been its administrative center since 2022. |
+| 06 | suffix | numbers | Atyrau Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 07 | suffix | numbers | West Kazakhstan Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 08 | suffix | numbers | Zhambyl Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 09 | suffix | numbers | Karaganda Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 10 | suffix | numbers | Kostanay Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 11 | suffix | numbers | Kyzylorda Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 12 | suffix | numbers | Mangystau Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 13 | suffix | numbers | Turkistan Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast; South Kazakhstan until 2018, and code 13 was retained. |
+| 14 | suffix | numbers | Pavlodar Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
+| 17 | suffix | numbers | Shymkent | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
+| 18 | suffix | numbers | Abai Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 09.07.2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
+| 19 | suffix | numbers | Zhetysu Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 09.07.2026. |
+| 20 | suffix | numbers | Ulytau Region | Kasachstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 09.07.2026. |
+| Z | prefix | letters | Astana | Kasachstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| A | prefix | letters | Almaty | Kasachstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| C | prefix | letters | Akmola Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| D | prefix | letters | Aktobe Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| B | prefix | letters | Almaty Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also gives B as the old letter for Zhetysu Oblast, formed in 2022. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| E | prefix | letters | Atyrau Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| L | prefix | letters | West Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| H | prefix | letters | Zhambyl Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| M | prefix | letters | Karaganda Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also gives M for Ulytau Oblast, formed in 2022. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| P | prefix | letters | Kostanay Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| N | prefix | letters | Kyzylorda Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| R | prefix | letters | Mangystau Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| X | prefix | letters | South Kazakhstan Region | Kasachstan | no | Historical: 1993–2012; thereafter Turkistan and Shymkent. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| S | prefix | letters | Pavlodar Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| T | prefix | letters | North Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| F | prefix | letters | East Kazakhstan Region | Kasachstan | no | Historical: 1993–2012. 24pdd.kz also gives F for Abai Oblast, formed in 2022. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| K | prefix | letters | Zhezkazgan Region | Kasachstan | no | Historical: 1993–1997; thereafter Karaganda, today partly Ulytau. No longer assigned. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| O | prefix | letters | Kokshetau Region | Kasachstan | no | Historical: 1993–1997; thereafter Akmola and North Kazakhstan. No longer assigned. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| W | prefix | letters | Torgay Region | Kasachstan | no | Historical: 1993–1997; thereafter Kostanay and Akmola. No longer assigned. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| U | prefix | letters | Semipalatinsk Region | Kasachstan | no | Historical: 1993–1997; thereafter East Kazakhstan, today partly Abai. No longer assigned. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| V | prefix | letters | Taldykorgan Region | Kasachstan | no | Historical: 1993–1997; thereafter Almaty Region, today partly Zhetysu. No longer assigned. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
+| АК | suffix | letters | Akmola Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; also Astana/Tselinograd. |
+| ЦЛ | suffix | letters | Akmola Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; also Astana/Tselinograd. |
+| АТ | suffix | letters | Almaty | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet, city of Alma-Ata. |
+| АП | suffix | letters | Almaty Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| АЮ | suffix | letters | Aktobe Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ГТ | suffix | letters | Atyrau Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ША | suffix | letters | Atyrau Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| УТ | suffix | letters | West Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ДЖ | suffix | letters | Zhambyl Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| КГ | suffix | letters | Karaganda Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| НЖ | suffix | letters | Kostanay Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| КЗ | suffix | letters | Kyzylorda Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| МШ | suffix | letters | Mangystau Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ЧМ | suffix | letters | South Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; later Turkistan and Shymkent. |
+| ПА | suffix | letters | Pavlodar Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| СК | suffix | letters | North Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ВА | suffix | letters | East Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ВК | suffix | letters | East Kazakhstan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ДК | suffix | letters | Zhezkazgan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; the Russian Wikipedia assigns ДК to the present-day Ulytau Oblast. |
+| СП | suffix | letters | Semipalatinsk Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; the Russian Wikipedia assigns СП to the present-day Abai Oblast. |
+| ТК | suffix | letters | Taldykorgan Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet; the Russian Wikipedia assigns ТК to the present-day Zhetysu Oblast. |
+| КТ | suffix | letters | Kokshetau Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| ТГ | suffix | letters | Torgay Region | Kasachstan | no | Historical until 1993, Cyrillic code at the end of the plate. Soviet. |
+| 623 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 745 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 776 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 791 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 797 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 801 | embedded | numbers | Astana | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 603 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 703 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 704 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 705 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 706 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 707 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 708 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 709 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 710 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 711 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 712 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 713 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 714 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 715 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 716 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 762 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 763 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 764 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 765 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 766 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 767 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 768 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 769 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 777 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 779 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 780 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 781 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 782 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 783 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 784 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 786 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 808 | embedded | numbers | Almaty | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 621 | embedded | numbers | Akmola Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 605 | embedded | numbers | Aktobe Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 617 | embedded | numbers | Aktobe Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 774 | embedded | numbers | Aktobe Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 794 | embedded | numbers | Aktobe Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 805 | embedded | numbers | Aktobe Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 604 | embedded | numbers | Almaty Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 717 | embedded | numbers | Almaty Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 718 | embedded | numbers | Almaty Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 719 | embedded | numbers | Almaty Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 770 | embedded | numbers | Almaty Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 607 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 720 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 721 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 722 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 723 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 724 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 725 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 726 | embedded | numbers | Atyrau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 620 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 730 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 731 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 732 | embedded | numbers | West Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 608 | embedded | numbers | Zhambyl Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 610 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 740 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 741 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 742 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 743 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 744 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 795 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 804 | embedded | numbers | Karaganda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 613 | embedded | numbers | Kostanay Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 806 | embedded | numbers | Kostanay Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 611 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 792 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 802 | embedded | numbers | Kyzylorda Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 614 | embedded | numbers | Mangystau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 750 | embedded | numbers | Mangystau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 798 | embedded | numbers | Mangystau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 622 | embedded | numbers | South Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 757 | embedded | numbers | South Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 615 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 752 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 793 | embedded | numbers | Pavlodar Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 616 | embedded | numbers | North Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 617 | embedded | numbers | North Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. Contradiction: the same code also appears in the table under Aktobe Region. |
+| 606 | embedded | numbers | East Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 778 | embedded | numbers | East Kazakhstan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 609 | embedded | numbers | Zhezkazgan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 612 | embedded | numbers | Kokshetau Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 619 | embedded | numbers | Torgay Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 618 | embedded | numbers | Taldykorgan Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. |
+| 605 | embedded | numbers | Abai Region | Kasachstan | no | Historical until 2012: three-digit regional code on yellow plates of the H and P series (joint ventures, foreigners, export). Russian Wikipedia only. Contradiction: the same code also appears in the table under Aktobe Region. The 2026 table assigns 605 to Abai Oblast; in 1993–1997 the territory belonged to Semipalatinsk, thereafter to East Kazakhstan. 605 also appears under Aktobe. |

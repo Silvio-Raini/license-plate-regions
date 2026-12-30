@@ -1,4 +1,4 @@
-# Antigua & Barbuda (AG)
+# Antigua and Barbuda (AG)
 
 - Continent: North America
 - Records: 0 (0 active, 0 inactive)
@@ -8,13 +8,13 @@
 
 ## Further information
 
-# Antigua & Barbuda (AG)
+# Antigua and Barbuda (AG)
 
-**Current:** First letter indicates the type of vehicle (A private, TX taxi, R rental, C commercial). At the top it says ANTIGUA BARBUDA, not a parish.
+**Current:** The first letter indicates the vehicle type (A private, TX taxi, R rental, C commercial). ANTIGUA BARBUDA appears at the top; no parish is shown.
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Antigua_and_Barbuda
 - https://matriculasdelmundo.com/antigua-y-barbuda.html
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

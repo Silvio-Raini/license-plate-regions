@@ -1,6 +1,6 @@
 # Solomon Islands (SB)
 
-**Current:** Since 2014, government series MA-0000, followed by MB-0000. No regional code. Wikipedia gives the slogan as “The Hapi Islands”.
+**Current:** Since 2014, state-issued series MA-0000, followed by MB-0000. No regional code. Wikipedia gives the slogan as “The Hapi Islands”.
 
 **Historical:** BSI for the British Solomon Islands protectorate.
 

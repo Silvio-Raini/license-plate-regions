@@ -8,7 +8,7 @@ Las placas ordinarias empiezan por el prefijo nacional `STP`, seguido de dos par
 
 ## Histórico
 
-Desde aproximadamente 1940, las placas llevaban `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas designan todo el territorio. En las fuentes consultadas no está documentado ningún código propio para Príncipe. Las placas gubernamentales de fondo rojo no son códigos regionales y no están registradas.
+A partir de 1940 aproximadamente, las placas llevaron `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas designan todo el territorio. En las fuentes consultadas no está documentado ningún código propio para Príncipe. Las placas gubernamentales de fondo rojo no son códigos regionales y no están registradas.
 
 ## Lagunas
 

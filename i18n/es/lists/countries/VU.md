@@ -10,11 +10,11 @@
 
 # Vanuatu (VU)
 
-**Actual:** Wikipedia nombra series numéricas y para diplomáticos el formato ABCD 1. Sin código de región.
+**Actual:** Wikipedia menciona series numéricas y, para diplomáticos, el formato ABCD 1. Sin código regional.
 
-**Histórico:** No se encontraron códigos regionales.
+**Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** No se ha recuperado ninguna lista oficial. La página de Wikipedia es corta; worldlicenseplates y plateshack se mencionan allí como fuentes, pero no se evaluaron completamente para Vanuatu.
+**Lagunas:** No se ha consultado ninguna lista oficial. La página de Wikipedia es breve; worldlicenseplates y plateshack se citan allí como fuentes, pero no se ha hecho además un análisis completo de ellas para Vanuatu.
 
 ## Fuentes
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Vanuatu
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

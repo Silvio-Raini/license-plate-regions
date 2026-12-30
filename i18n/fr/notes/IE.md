@@ -16,5 +16,5 @@
 - ZV peut aujourd'hui être choisi dans tout le pays pour les véhicules de plus de 30 ans (`is_active: true`).
 
 ## Non inclus
-- ZZ (immatriculation temporaire, sans lien géographique), plaques de garage (concessionnaire), CD.
+- ZZ (immatriculation temporaire, sans lien géographique), plaques de concessionnaire, CD.
 - Les codes d'Irlande du Nord figurent dans GB.json.

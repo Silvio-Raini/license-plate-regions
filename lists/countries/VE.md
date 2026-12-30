@@ -10,23 +10,23 @@
 
 # Venezuela (VE)
 
-**Current:** Since 2008 (Gaceta Oficial 38.944) the last letter is the local authority. The name is also below. 24 letters, all active. `W` is La Guaira (until 2019 Vargas). `Q` is not used as the state code. `Z` is serial character, not state.
+**Current:** Since 2008 (Gaceta Oficial 38.944), the last letter has indicated the territorial entity. The name also appears at the bottom. 24 letters, all active. `W` is La Guaira (Vargas until 2019). `Q` is not used as a state code. `Z` is a series character, not a state.
 
-**Historically recorded:**
-- 1982-2007 same letters as first letter. `A` then Distrito Federal, `W` from 1998 Vargas.
-- 1962–1981 a different letter assignment. Letters whose meanings changed in 1982 stand as historical objects in their own right. `A`–`F` retained the state; this is in the notes for entries 1982-2007.
+**Historical codes recorded:**
+- 1982–2007: the same letters used as the first letter. `A` was then Distrito Federal, `W` was Vargas from 1998.
+- 1962–1981: a different allocation of letters. Letters whose meaning changed in 1982 appear as separate historical objects. `A`–`F` kept the same state; this is mentioned in the notes of the 1982–2007 records.
 
 **Special cases:**
-- 1970–1971 the state letter came after a leading number. `prefix` remains in the data record; the discrepancy is in the notes of the entries from 1962-1981.
-- 1972-1974 only numbers, no state code.
-- Puerto Libre on Margarita: Plates ending in `O` (Nueva Esparta).
-- Dependencias Federales do not have their own letter.
+- In 1970–1971 the state letter followed a leading digit. The dataset retains `prefix`; the deviation is mentioned in the notes of the 1962–1981 records.
+- 1972–1974: digits only, no state code.
+- Puerto Libre on Margarita: plates end in `O` (Nueva Esparta).
+- The Dependencias Federales have no letter of their own.
 
 **Gaps:**
-- The complete table 1962–1981 is only available from worldlicenseplates. Danplate confirms `F` = Bolívar, dna.nl `A` = Caracas. Therefore, these entries are marked as only listed in their entirety there.
-- worldlicenseplates: 1984–1994 first letter `X` for new registrations nationwide, Amazon only from 1995. The Spanish Wikipedia puts `W`, `X` and `Y` in the 1990s. The exact start of `X` for Amazon remains unclear.
-- 1935–1954 states issued their own plates; a national code list is missing.
-- 1955–1961 national plates without state license plates.
+- The complete 1962–1981 table appears only on worldlicenseplates. Danplate confirms `F` = Bolívar, and dna.nl confirms `A` = Caracas. These records are therefore marked as being fully listed only there.
+- worldlicenseplates: in 1984–1994, `X` as the first letter for new registrations nationwide, and for Amazonas only from 1995. Spanish Wikipedia places `W`, `X` and `Y` in the 1990s. Exactly when `X` began to be used for Amazonas remains unclear.
+- In 1935–1954 the states issued their own plates; a national list of codes is lacking.
+- 1955–1961: national plates without a state identifier.
 
 ## Sources
 
@@ -42,40 +42,40 @@
 - http://dna.nl/venezuela.htm
 - https://danplate.webnode.cz/venezuela/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | suffix | letters | Distrito Capital | Venezuela | yes | Last letter since 2008. Previously Distrito Federal. The name of the local authority is also at the bottom of the plate. |
-| B | suffix | letters | Anzoátegui | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| C | suffix | letters | Apure | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| D | suffix | letters | Aragua | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| E | suffix | letters | Barinas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| F | suffix | letters | Bolívar | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| G | suffix | letters | Carabobo | Venezuela | yes | Last letter since 2008. Before 1982, G was not a state code. The state name is also at the bottom of the plate. |
-| H | suffix | letters | Cojedes | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| I | suffix | letters | Falcón | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| J | suffix | letters | Guárico | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| K | suffix | letters | Lara | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| L | suffix | letters | Mérida | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| M | suffix | letters | Miranda | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| N | suffix | letters | Monagas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| O | suffix | letters | Nueva Esparta | Venezuela | yes | Last letter since 2008. Also fixed ending of the Puerto Libre plates of Margarita. The state name is also at the bottom of the plate. |
-| P | suffix | letters | Portuguesa | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| R | suffix | letters | Sucre | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| S | suffix | letters | Táchira | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| T | suffix | letters | Trujillo | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| U | suffix | letters | Yaracuy | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| V | suffix | letters | Zulia | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| W | suffix | letters | La Guaira | Venezuela | yes | Last letter since 2008. Until 2019 Vargas; the letter remained. The state name is also at the bottom of the plate. |
-| X | suffix | letters | Amazonas | Venezuela | yes | Last letter since 2008. introduced in the 1990s; worldlicenseplates only calls Amazonas a general series X from 1995 and before that. The state name is also at the bottom of the plate. |
-| Y | suffix | letters | Delta Amacuro | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
-| A | prefix | letters | Distrito Federal | Venezuela | no | Historical. First letter 1982–2007. From 2008 Distrito Capital, letter unchanged. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
-| B | prefix | letters | Anzoátegui | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
-| C | prefix | letters | Apure | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
-| D | prefix | letters | Aragua | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
-| E | prefix | letters | Barinas | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
-| F | prefix | letters | Bolívar | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
+| A | suffix | letters | Distrito Capital | Venezuela | yes | Last letter since 2008. Previously Distrito Federal. The name of the territorial entity also appears at the bottom of the plate. |
+| B | suffix | letters | Anzoátegui | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| C | suffix | letters | Apure | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| D | suffix | letters | Aragua | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| E | suffix | letters | Barinas | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| F | suffix | letters | Bolívar | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| G | suffix | letters | Carabobo | Venezuela | yes | Last letter since 2008. Before 1982, G was not a state code. The name of the state also appears at the bottom of the plate. |
+| H | suffix | letters | Cojedes | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| I | suffix | letters | Falcón | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| J | suffix | letters | Guárico | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| K | suffix | letters | Lara | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| L | suffix | letters | Mérida | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| M | suffix | letters | Miranda | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| N | suffix | letters | Monagas | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| O | suffix | letters | Nueva Esparta | Venezuela | yes | Last letter since 2008. Also the fixed ending of the Puerto Libre plates of Margarita. The name of the state also appears at the bottom of the plate. |
+| P | suffix | letters | Portuguesa | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| R | suffix | letters | Sucre | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| S | suffix | letters | Táchira | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| T | suffix | letters | Trujillo | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| U | suffix | letters | Yaracuy | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| V | suffix | letters | Zulia | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| W | suffix | letters | La Guaira | Venezuela | yes | Last letter since 2008. Vargas until 2019; the letter was retained. The name of the state also appears at the bottom of the plate. |
+| X | suffix | letters | Amazonas | Venezuela | yes | Last letter since 2008. Introduced in the 1990s; worldlicenseplates lists Amazonas only from 1995 and a general X series before that. The name of the state also appears at the bottom of the plate. |
+| Y | suffix | letters | Delta Amacuro | Venezuela | yes | Last letter since 2008. The name of the state also appears at the bottom of the plate. |
+| A | prefix | letters | Distrito Federal | Venezuela | no | Historical. First letter 1982–2007. Distrito Capital from 2008, letter unchanged. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
+| B | prefix | letters | Anzoátegui | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
+| C | prefix | letters | Apure | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
+| D | prefix | letters | Aragua | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
+| E | prefix | letters | Barinas | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
+| F | prefix | letters | Bolívar | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. Same state as early as 1962–1981; in 1970–1971 the letter followed a digit, and in 1972–1974 there was no state code. |
 | G | prefix | letters | Carabobo | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
 | H | prefix | letters | Cojedes | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
 | I | prefix | letters | Falcón | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
@@ -91,23 +91,23 @@
 | T | prefix | letters | Trujillo | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
 | U | prefix | letters | Yaracuy | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
 | V | prefix | letters | Zulia | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
-| W | prefix | letters | Vargas | Venezuela | no | Historical. First letter from the founding of the state in 1998 to 2007. Renamed La Guaira in 2019. |
-| X | prefix | letters | Amazonas | Venezuela | no | Historical. First letter for Amazon; Beginning inconsistent in the sources (1990s and 1995). Until 2007. |
+| W | prefix | letters | Vargas | Venezuela | no | Historical. First letter from the creation of the state in 1998 until 2007. Renamed La Guaira in 2019. |
+| X | prefix | letters | Amazonas | Venezuela | no | Historical. First letter for Amazonas; sources disagree on the start (1990s or 1995). Until 2007. |
 | Y | prefix | letters | Delta Amacuro | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. |
-| H | prefix | letters | Carabobo | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| I | prefix | letters | Cojedes | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| J | prefix | letters | Falcón | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| K | prefix | letters | Guárico | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| L | prefix | letters | Lara | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| M | prefix | letters | Mérida | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| N | prefix | letters | Miranda | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| O | prefix | letters | Monagas | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| P | prefix | letters | Nueva Esparta | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| R | prefix | letters | Portuguesa | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| S | prefix | letters | Sucre | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| T | prefix | letters | Táchira | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| U | prefix | letters | Trujillo | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| V | prefix | letters | Yaracuy | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| X | prefix | letters | Zulia | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| Y | prefix | letters | Amazonas | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
-| Z | prefix | letters | Delta Amacuro | Venezuela | no | Historical 1962–1981. First letter; In 1970–1971 the state letter was after a number, in 1972–1974 there was no state code. The complete assignment is only listed at worldlicenseplates; F = Bolívar is also available at Danplate, A = Caracas at dna.nl. |
+| H | prefix | letters | Carabobo | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| I | prefix | letters | Cojedes | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| J | prefix | letters | Falcón | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| K | prefix | letters | Guárico | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| L | prefix | letters | Lara | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| M | prefix | letters | Mérida | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| N | prefix | letters | Miranda | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| O | prefix | letters | Monagas | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| P | prefix | letters | Nueva Esparta | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| R | prefix | letters | Portuguesa | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| S | prefix | letters | Sucre | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| T | prefix | letters | Táchira | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| U | prefix | letters | Trujillo | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| V | prefix | letters | Yaracuy | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| X | prefix | letters | Zulia | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| Y | prefix | letters | Amazonas | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |
+| Z | prefix | letters | Delta Amacuro | Venezuela | no | Historical 1962–1981. First letter; in 1970–1971 the state letter followed a digit, and in 1972–1974 there was no state code. The complete allocation is listed only on worldlicenseplates; F = Bolívar is additionally documented on Danplate and A = Caracas on dna.nl. |

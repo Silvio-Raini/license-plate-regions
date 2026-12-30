@@ -4,7 +4,7 @@
 
 **Position :** Le code figure dans un champ distinct à droite, et non dans une bande bleue. D'où `suffix`.
 
-**Historique, avant 1992 :** Les plaques se terminaient par `CI` et un chiffre provincial unique, par exemple `A 6774 CI3`. Faute d'une répartition complète et consultée des chiffres 1 à 10, celle-ci n'est pas incluse.
+**Historique, avant 1992 :** Les plaques se terminaient par `CI` et un seul chiffre provincial, par exemple `A 6774 CI3`. Faute d'une répartition complète et consultée des chiffres 1 à 10, celle-ci n'est pas incluse.
 
 **Non enregistré :** `W`, `WW`, `IT`, diplomates.
 

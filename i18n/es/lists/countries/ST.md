@@ -10,19 +10,19 @@
 
 # Santo Tomé y Príncipe (ST)
 
-**Resultado:** `[]`. Ni el sistema actual ni ningún sistema histórico utilizan códigos regionales.
+**Resultado:** `[]`. Ni el sistema actual ni ningún sistema histórico utiliza códigos regionales.
 
 ## Sistema actual
 
-Los signos ordinarios comienzan con el prefijo de país `STP`, seguido de dos pares de números y una o dos letras de serie, por ejemplo `STP-12-34AA`. Los signos más antiguos terminan después del segundo par de números (`STP-00-00`). Las letras de serie amplían el número de serie y no indican un distrito. El país está dividido en distritos y la región autónoma de Príncipe; No se encontró ningún código de matrícula independiente para esto. `STP` es el código de país, no un código de región.
+Las placas ordinarias empiezan por el prefijo nacional `STP`, seguido de dos pares de dígitos y una o dos letras de serie, por ejemplo `STP-12-34AA`. Las placas más antiguas terminan después del segundo par de dígitos (`STP-00-00`). Las letras de serie amplían el número de serie y no designan ningún distrito. El país se divide en distritos y en la región autónoma de Príncipe; no se ha encontrado ningún código de matrícula propio para ellos. `STP` es el identificador del país, no un código regional.
 
 ## Histórico
 
-Aproximadamente desde 1940, las placas llevaban `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas se refieren al área completa. En las fuentes recuperadas no se documenta un código separado para Príncipe. Las placas gubernamentales con fondo rojo no son códigos regionales y no están registrados.
+A partir de 1940 aproximadamente, las placas llevaron `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas designan todo el territorio. En las fuentes consultadas no está documentado ningún código propio para Príncipe. Las placas gubernamentales de fondo rojo no son códigos regionales y no están registradas.
 
 ## Lagunas
 
-No se encontró ninguna lista de códigos regionales. Si existía un código de distrito o isla a nivel local, no está documentado en las fuentes examinadas.
+No se ha encontrado ninguna lista de códigos regionales. Si, pese a ello, existió localmente un código de distrito o de isla, no está documentado en las fuentes revisadas.
 
 ## Fuentes
 
@@ -36,6 +36,6 @@ No se encontró ninguna lista de códigos regionales. Si existía un código de 
 - https://portalclassicos.com/foruns/threads/matr%C3%ADculas-das-antigas-col%C3%B3nias-portuguesas.20216/
 - https://pt.wikipedia.org/wiki/Matr%C3%ADculas_de_autom%C3%B3veis_em_Portugal
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

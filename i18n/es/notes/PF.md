@@ -4,6 +4,6 @@
 
 **Por qué falta P:** Las fuentes se contradicen. Una guía de viajes y textos derivados de ella interpretan P como «Privé», es decir, vehículos privados. Otro sitio web secundario interpreta P como Polynésie française. Francoplaque recoge P como distintivo de serie de la Collectivité, pero no define la letra. Como la interpretación geográfica no es inequívoca, P no está registrado como código regional.
 
-**No registrado:** Series administrativas D y E, W, WW, TT, IT, CC, CD.
+**No registrado:** D y E, series administrativas; W, WW, TT, IT, CC, CD.
 
 **Lagunas:** No se ha consultado ninguna definición oficial de la letra P. No se han encontrado identificadores insulares.

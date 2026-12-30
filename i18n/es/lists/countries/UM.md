@@ -1,4 +1,4 @@
-# Islas menores alejadas de EE. UU. (UM)
+# Islas Ultramarinas Menores de Estados Unidos (UM)
 
 - Continente: Oceanía
 - Registros: 4 (0 activos, 4 inactivos)
@@ -8,21 +8,21 @@
 
 ## Información adicional
 
-# Islas menores alejadas de EE. UU. (UM)
+# Islas Ultramarinas Menores de Estados Unidos (UM)
 
 4 registros, todos históricos: `WAKE`, `WAKE ISLAND`, `MIDWAY`, `MIDWAY ISLAND`.
 
-**Actual:** No hay una matrícula común de las nueve islas ni una entrada en US.json. No hay una emisión vigente documentada. El territorio comprende Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island y Navassa Island.
+**Actual:** No hay una placa común a las nueve islas ni ningún registro en US.json. No está documentado que se sigan expidiendo placas. El territorio comprende Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island y Navassa Island.
 
-**Wake Island:** Las matrículas de los años 1960 muestran `WAKE` a la izquierda e `ISLAND` a la derecha, cada una dispuesta en vertical. `ISLAND` por sí sola no identifica el lugar y por eso no es un registro propio. La matrícula de 1960 lleva `WAKE ISLAND` debajo del número. Las matrículas de alrededor de 1970 y 1973 llevan `WAKE` arriba e `ISLAND` abajo. Algunas matrículas muestran solo el número, por ejemplo `827` y la matrícula de motocicleta `498`. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el archivo se mantiene en UM.
+**Wake Island:** Las placas de los años 1960 muestran `WAKE` a la izquierda e `ISLAND` a la derecha, ambos en vertical. `ISLAND` por sí solo no identifica el lugar y, por tanto, no constituye un registro aparte. La placa de 1960 lleva `WAKE ISLAND` debajo del número. Las placas de alrededor de 1970 y de 1973 llevan `WAKE` arriba e `ISLAND` abajo. Algunas placas muestran solo el número, por ejemplo `827` y la placa de motocicleta `498`. Wikipedia: la expedición terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el archivo se mantiene en UM.
 
-**Midway Atoll:** Una matrícula de los años 1970 lleva `MIDWAY ISLAND` encima del número 10. Las matrículas de bicicleta llevan `MIDWAY` debajo del número. Una matrícula de los años 1970 muestra solo `.086.`. Wikipedia: la emisión terminó en los años 1980. Los recuerdos, entre ellos `MIDWAY BICYCLE SOUVENIR` y `NATIVE` / `MIDWAY ISLANDS`, no están registrados. `BSI` en una matrícula es, según el pie de la imagen, Base Services Inc y no un código de lugar.
+**Midway Atoll:** Una placa de los años 1970 lleva `MIDWAY ISLAND` encima del número 10. Las placas de bicicleta llevan `MIDWAY` debajo del número. Una placa de los años 1970 muestra solo `.086.`. Wikipedia: la expedición terminó en los años 1980. Las placas de recuerdo, entre ellas `MIDWAY BICYCLE SOUVENIR` y `NATIVE` / `MIDWAY ISLANDS`, no están registradas. Según el pie de foto, `BSI` en una placa corresponde a Base Services Inc y no es un código de lugar.
 
-**Johnston Atoll:** World License Plates y ALPCA no recogen matrículas auténticas. Los vehículos llevaban matrículas del gobierno de EE. UU. o matrículas del lugar de origen, a menudo Hawái.
+**Johnston Atoll:** World License Plates y la ALPCA no recogen placas auténticas. Los vehículos llevaban placas del gobierno de EE. UU. o placas de su lugar de origen, a menudo Hawái.
 
-**Sin matrículas documentadas:** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Navassa Island no tiene tráfico según el Departamento del Interior; Haití reclama la isla.
+**Sin placas documentadas:** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Según el Departamento del Interior, en Navassa Island no hay tráfico; Haití reclama la isla.
 
-**Lagunas:** Para Midway no hay una lista oficial de emisión; los nombres de lugar están documentados mediante fotos de matrículas con pie de imagen.
+**Lagunas:** No existe una lista oficial de expedición para Midway; los nombres de lugar están documentados mediante fotos de placas con pie de foto.
 
 ## Fuentes
 
@@ -48,11 +48,11 @@
 - https://www.doi.gov/oia/islands/navassa
 - https://marshallislandsjournal.com/us-time-wake/
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Histórico. En matrículas de los años 1960 a la izquierda, dispuesto en vertical, junto con ISLAND a la derecha. Alrededor de 1970 y 1973 encima del número. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el ISO sigue siendo UM. |
-| WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Nombre completo debajo del número, documentado en la matrícula de 1960 con P-302. Histórico. |
-| MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Debajo del número en matrículas de bicicleta de los años 1970. Wikipedia: emisión para automóviles, bicicletas y ciclomotores en los años 1970, fin en los años 1980. |
-| MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Encima del número, documentado en una matrícula de los años 1970 con el número 10. Arriba en la matrícula, registrado aquí como prefijo. |
+| WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Histórico. En las placas de los años 1960, a la izquierda, en vertical, junto con ISLAND a la derecha. Hacia 1970 y en 1973, arriba, encima del número. Wikipedia: la expedición terminó en los años 1970. Las Islas Marshall reclaman Wake Island; ISO sigue siendo UM. |
+| WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Nombre completo debajo del número, documentado en la placa de 1960 con P-302. Histórico. |
+| MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Debajo del número en placas de bicicleta de los años 1970. Wikipedia: expedición para turismos, bicicletas y ciclomotores en los años 1970; terminó en los años 1980. |
+| MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Encima del número, documentado en una placa de los años 1970 con el número 10. En la parte superior de la placa, registrado aquí como prefijo. |

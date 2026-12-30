@@ -1,20 +1,20 @@
 # Espagne (ES)
 
-- Continent: Europe
-- Entrées: 63 (0 actifs, 63 inactifs)
-- Données: [`ES.json`](../../data/countries/ES.json)
-- Notes: [`ES.md`](../../notes/ES.md)
-- Sources: [`ES.md`](../../sources/ES.md)
+- Continent : Europe
+- Entrées : 63 (0 active, 63 inactives)
+- Données : [`ES.json`](../../data/countries/ES.json)
+- Notes : [`ES.md`](../../notes/ES.md)
+- Sources : [`ES.md`](../../sources/ES.md)
 
 ## Informations complémentaires
 
 # Espagne (ES)
 
-**Actuellement:** Depuis le 18 septembre 2000, 0000 BBB à l'échelle nationale sans référence régionale. Aucun code de région actuel.
+**Actuel :** Depuis le 18.9.2000, 0000 BBB dans tout le pays, sans lien régional. Aucun code régional actuel.
 
-**Historique enregistré:** 52 abréviations provinciales (1900-2000 ; numéros jusqu'en 1971, puis M-0000-AA) et 11 abréviations précédemment remplacées.
+**Codes historiques enregistrés :** 52 codes provinciaux (1900–2000 ; numéros jusqu'en 1971, puis M-0000-AA) et 11 codes remplacés auparavant.
 
-**Non enregistré:** Abréviations coloniales, abréviations jamais émises ou uniquement planifiées (LR, AS, CB), identifiants non géographiques.
+**Non enregistré :** Codes coloniaux, codes jamais attribués ou seulement prévus (LR, AS, CB), plaques non géographiques.
 
 ## Sources
 
@@ -30,22 +30,22 @@
 - https://www.boe.es/datos/pdfs/BOE//1926/170/A01642-01654.pdf
 - https://www.ine.es/daco/daco42/codmun/cod_ccaa_provincia.htm
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| VI | prefix | letters | Araba/Álava | País Vasco | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Abréviation d'après Vitoria. |
+| VI | prefix | letters | Araba/Álava | País Vasco | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Code d'après Vitoria. |
 | AB | prefix | letters | Albacete | Castilla-La Mancha | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | A | prefix | letters | Alicante/Alacant | Comunitat Valenciana | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | AL | prefix | letters | Almería | Andalucía | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
-| O | prefix | letters | Asturias | Principado de Asturias | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Abréviation d'après Oviedo. |
+| O | prefix | letters | Asturias | Principado de Asturias | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Code d'après Oviedo. |
 | AV | prefix | letters | Ávila | Castilla y León | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | BA | prefix | letters | Badajoz | Extremadura | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | B | prefix | letters | Barcelona | Cataluña | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | BU | prefix | letters | Burgos | Castilla y León | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | CC | prefix | letters | Cáceres | Extremadura | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | CA | prefix | letters | Cádiz | Andalucía | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
-| S | prefix | letters | Cantabria | Cantabria | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Province de Santander (aujourd'hui Cantabrie). |
+| S | prefix | letters | Cantabria | Cantabria | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Province de Santander (aujourd'hui Cantabria). |
 | CS | prefix | letters | Castellón/Castelló | Comunitat Valenciana | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | CR | prefix | letters | Ciudad Real | Castilla-La Mancha | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | CO | prefix | letters | Córdoba | Andalucía | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
@@ -54,7 +54,7 @@
 | GI | prefix | letters | Girona | Cataluña | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Depuis 1992 ; auparavant GE. |
 | GR | prefix | letters | Granada | Andalucía | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | GU | prefix | letters | Guadalajara | Castilla-La Mancha | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
-| SS | prefix | letters | Gipuzkoa | País Vasco | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Abréviation d'après San Sebastián. |
+| SS | prefix | letters | Gipuzkoa | País Vasco | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Code d'après San Sebastián. |
 | H | prefix | letters | Huelva | Andalucía | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | HU | prefix | letters | Huesca | Aragón | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | IB | prefix | letters | Illes Balears | Illes Balears | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Depuis 1997 ; auparavant PM. |
@@ -70,7 +70,7 @@
 | P | prefix | letters | Palencia | Castilla y León | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | GC | prefix | letters | Las Palmas | Canarias | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | PO | prefix | letters | Pontevedra | Galicia | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
-| LO | prefix | letters | La Rioja | La Rioja | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Abréviation d'après Logroño. |
+| LO | prefix | letters | La Rioja | La Rioja | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). Code d'après Logroño. |
 | SA | prefix | letters | Salamanca | Castilla y León | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | TF | prefix | letters | Santa Cruz de Tenerife | Canarias | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | SG | prefix | letters | Segovia | Castilla y León | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
@@ -88,12 +88,12 @@
 | ML | prefix | letters | Melilla | Melilla | non | Historique jusqu'en septembre 2000 (depuis, système national 0000 BBB). |
 | GE | prefix | letters | Girona | Cataluña | non | Historique jusqu'en 1992 ; remplacé par GI. |
 | OR | prefix | letters | Ourense | Galicia | non | Historique jusqu'en 1998 ; remplacé par OU. |
-| PM | prefix | letters | Illes Balears | Illes Balears | non | Historique 1900–1918 et 1926–1997 (Palma de Majorque) ; remplacé par IB. |
+| PM | prefix | letters | Illes Balears | Illes Balears | non | Historique 1900–1918 et 1926–1997 (Palma de Mallorca) ; remplacé par IB. |
 | ALB | prefix | letters | Albacete | Castilla-La Mancha | non | Historique jusqu'en 1926 ; remplacé par AB. |
 | CAC | prefix | letters | Cáceres | Extremadura | non | Historique jusqu'en 1926 ; remplacé par CC. |
 | CAS | prefix | letters | Castellón/Castelló | Comunitat Valenciana | non | Historique jusqu'en 1926 ; remplacé par CS. |
 | SEG | prefix | letters | Segovia | Castilla y León | non | Historique jusqu'en 1926 ; remplacé par SG. |
 | TER | prefix | letters | Teruel | Aragón | non | Historique jusqu'en 1926 ; remplacé par TE. |
-| PA | prefix | letters | Navarra | Comunidad Foral de Navarra | non | Historique jusqu'en 1918 (Pampelune) ; remplacé par NA. |
+| PA | prefix | letters | Navarra | Comunidad Foral de Navarra | non | Historique jusqu'en 1918 (Pamplona) ; remplacé par NA. |
 | BA | prefix | letters | Illes Balears | Illes Balears | non | Historique 1918–1926 ; même code que Badajoz (Gaceta 1918). |
-| TE | prefix | letters | Santa Cruz de Tenerife | Canarias | non | Historique jusqu'en 1926 (province des Canaries) ; TE désigne aujourd'hui Teruel. |
+| TE | prefix | letters | Santa Cruz de Tenerife | Canarias | non | Historique jusqu'en 1926 (province de Canarias) ; TE désigne aujourd'hui Teruel. |

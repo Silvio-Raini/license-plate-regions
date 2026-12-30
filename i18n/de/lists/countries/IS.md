@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Island (IS)
+# IS (Island)
 
 27 Einträge, alle historisch.
 

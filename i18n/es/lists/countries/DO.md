@@ -1,7 +1,7 @@
 # República Dominicana (DO)
 
 - Continente: América del Norte
-- Registros: 1 (0 activos, 1 inactivos)
+- Registros: 1 (0 activos, 1 inactivo)
 - Datos: [`DO.json`](../../data/countries/DO.json)
 - Notas: [`DO.md`](../../notes/DO.md)
 - Fuentes: [`DO.md`](../../sources/DO.md)
@@ -10,13 +10,13 @@
 
 # República Dominicana (DO)
 
-**Actual:** Desde 2003 (Decreto 726-03), la primera letra indica el tipo de vehículo, no la provincia. Una ley de 2008 que exigía nombres y colores provinciales no se implementa en las placas de circulación.
+**Actual:** Desde 2003 (Decreto 726-03), la primera letra indica el tipo de vehículo y no la provincia. Una ley de 2008 que exigía los nombres y colores de las provincias no se ha aplicado en las placas en circulación.
 
-**Histórico:** 1996-2003, formato LA-B123. La segunda letra denotaba la Collecturía. Sólo B = Santo Domingo está documentado. La DGII citó como ejemplos a Los Mina, La Romana y Santiago, sin letras.
+**Histórico:** 1996–2003, formato LA-B123. La segunda letra indicaba la Collecturía. Solo está documentada B = Santo Domingo. La DGII citó como ejemplos Los Mina, La Romana y Santiago, sin letras.
 
-**Casos especiales:** ED y EM son matrículas estatales municipales y no están registradas.
+**Casos especiales:** ED y EM son placas estatales municipales y no están registradas.
 
-**Lagunas:** Lista completa de letras de las Collecturías 1996-2003. Series más antiguas anteriores a 1996 sin letras regionales documentadas.
+**Lagunas:** Lista completa de letras de las Collecturías 1996–2003. Series más antiguas, anteriores a 1996, sin letras regionales documentadas.
 
 ## Fuentes
 
@@ -28,8 +28,8 @@
 - http://plate-planet.com/bodypages/ca-domr.html
 - https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca3364-cmo-se-identifican-las-diferentes-placas-de-los-vehculos-que-circulan-en-el-pas/5f3c17608cd858ce879a590a
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | embedded | letters | Santo Domingo | Dominikanische Republik | no | Histórico 1996–2003, formato LA-B123: segunda letra según Placa Planeta Santo Domingo. Falta la lista completa de la colección. |
+| B | embedded | letters | Santo Domingo | Dominikanische Republik | no | Histórico 1996–2003, formato LA-B123: la segunda letra indica Santo Domingo según Plate Planet. Falta una lista completa de las Collecturías. |

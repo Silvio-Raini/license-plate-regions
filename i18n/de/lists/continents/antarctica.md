@@ -5,17 +5,17 @@
 
 ## Länderlisten
 
-- [Antarktis (AQ)](../countries/AQ.md) — 0 einträge
-- [Bouvetinsel (BV)](../countries/BV.md) — 0 einträge
-- [Südgeorgien und die Südlichen Sandwichinseln (GS)](../countries/GS.md) — 0 einträge
-- [Heard und McDonaldinseln (HM)](../countries/HM.md) — 0 einträge
-- [Französische Süd- und Antarktisgebiete (TF)](../countries/TF.md) — 2 einträge
+- [Antarktis (AQ)](../countries/AQ.md) — 0 Einträge
+- [Bouvetinsel (BV)](../countries/BV.md) — 0 Einträge
+- [Südgeorgien und die Südlichen Sandwichinseln (GS)](../countries/GS.md) — 0 Einträge
+- [Heard und McDonaldinseln (HM)](../countries/HM.md) — 0 Einträge
+- [Französische Süd- und Antarktisgebiete (TF)](../countries/TF.md) — 2 Einträge
 
 ## Weitere Informationen
 
 ### Antarktis (AQ)
 
-# Antarktis (AQ)
+# Antarktika (AQ)
 
 **Ergebnis:** `[]`. Es gibt keine Zulassungsbehörde, keine Kennzeichenpflicht und keine regionalen Codes. Fahrzeuge tragen keine Schilder, Flottennummern oder mitgebrachte Schilder ihres Heimatstaats. Solche Heimatcodes gehören in die Datei des jeweiligen Staats.
 

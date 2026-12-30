@@ -12,22 +12,22 @@
 
 ## System
 
-Current passenger vehicle plates are in the format ABC 123. The three letters are a continuous series and not a municipal code. Wikipedia, page on Puerto Rico, describes the series without community assignment. Global License Plates specifically states that the series letters do not name a community.
+Current passenger car plates use the format ABC 123. The three letters form a sequential series and are not a municipality code. Wikipedia's page on Puerto Rico describes the series without any link to municipalities. Global License Plates explicitly states that the series letters do not indicate a municipality.
 
-The US Territories Wikipedia page claims the format is coded by municipality, but does not provide a mapping table. This claim has not been accepted.
+Wikipedia's page on the US territories claims that the format is coded by municipality but provides no allocation table. This claim has not been adopted.
 
-## Entries
+## Records
 
-`PR.json` is empty. There is no documented community code on the standard plate.
+`PR.json` is empty. There is no documented municipality code on the standard plate.
 
 ## Not included
 
-- MUNICIPAL, ESTATAL, MOTORA, ARRASTRE and similar inscriptions indicate the type of vehicle or the authority, not a municipality.
-- licenseplates.cc shows an example MU31005 under “Municipal”. This is an authority plate, not a community list.
+- MUNICIPAL, ESTATAL, MOTORA, ARRASTRE and similar inscriptions identify the vehicle type or the authority, not a municipality.
+- licenseplates.cc shows an example, MU31005, under “Municipal”. This is a government plate, not a list of municipalities.
 
 ## Gaps
 
-- A historical community coding is neither documented by a table nor by an official list. The contradictory information on the territory page remains unclear.
+- Historical coding by municipality is documented neither by a table nor by an official list. The contradictory statement on the territories page remains unresolved.
 
 ## Sources
 
@@ -38,6 +38,6 @@ The US Territories Wikipedia page claims the format is coded by municipality, bu
 - https://globallicenseplates.com/en/countries/puerto-rico/
 - http://licenseplates.cc/PR
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

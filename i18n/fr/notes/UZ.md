@@ -1,6 +1,6 @@
 # Ouzbékistan (UZ)
 
-**Actuel :** Depuis le 1er octobre 2008, le code régional à deux chiffres figure à gauche (`prefix`). Chaque région dispose d'une plage. Un code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent.
+**Actuel :** Depuis le 1er octobre 2008, le code régional à deux chiffres figure à gauche (`prefix`). Chaque région dispose d'une plage. Le code suivant n'est ouvert que lorsque le code en cours est épuisé à au moins 90 pour cent.
 
 **Cas particuliers :**
 - goldenpages.uz (état en mai 2026) n'indique comme attribués que 01, 10, 20, 25, 30, 40, 50, 60, 70, 75, 80, 85, 90 et 95. Les autres codes des plages ont été affectés, mais aucune attribution n'est attestée ; ils sont marqués `is_active: false`.
@@ -9,6 +9,6 @@
 - Les plaques des plus hautes instances de l'État n'ont pas de code régional.
 
 **Lacunes / incertitudes :**
-- Aucune attestation n'indique si un code suivant a déjà été ouvert après mai 2026.
+- Faute d'attestation, on ignore si un code suivant a déjà été ouvert après mai 2026.
 - ТЯ en tant que deuxième série soviétique pour Tachkent ne figure que sur Wikipédia en allemand.
 - La fin de la série de 1998 varie selon les sources : 1er janvier 2011 pour Wikipédia en russe, 1er janvier 2013 pour goldenpages.uz.

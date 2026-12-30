@@ -12,4 +12,4 @@
 
 ## Lacunes
 
-Djibloho, créée en 2017 à partir de Wele-Nzas, n'a pas de code de plaque dans Wikipédia, OpenVan ni globallicenseplates. rendszam.guru indique DJ ; non inclus faute d'une seconde confirmation. Dans le système de 1980, aucune plaque n'était délivrée à Annobón selon rendszam.guru. matriculasdelmundo mentionne un ancien code GE ; seul rendszam.guru en donne une datation plus précise.
+Djibloho, créée en 2017 à partir de Wele-Nzas, n'a pas de code de plaque dans Wikipédia, OpenVan ni globallicenseplates. rendszam.guru indique DJ ; non inclus faute d'une seconde confirmation. Dans le système de 1980, aucune plaque n'était délivrée à Annobón selon rendszam.guru. matriculasdelmundo mentionne un code GE des premiers temps ; seul rendszam.guru en donne une datation plus précise.

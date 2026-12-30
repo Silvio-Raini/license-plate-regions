@@ -10,23 +10,23 @@
 
 # Botsuana (BW)
 
-**Actual:** A nivel nacional desde aproximadamente 1995 `B` + tres números + tres letras, sin referencia de ubicación. Por lo tanto, no hay códigos de región activos.
+**Actual:** Desde 1995 aproximadamente, `B` + tres dígitos + tres letras en todo el país, sin vínculo con ninguna localidad. Por eso no hay códigos regionales activos.
 
-**Histórico (todos `is_active: false`):**
-- Protectorado e independencia temprana: prefijos `BPA`–`BPL` para doce distritos.
-- Posteriormente hasta aproximadamente 1995: dos letras, la segunda designaba el lugar (`BA` Francistown a `BL` Mochudi). Authorandbookinfo.com menciona además `BM`, `BO`, `BP`, `BR`, `BS`, `BT` y `BZ`.
-- Desde 1984 en Gaborone una letra con sufijo; `D` para Gaborone está documentado en `BD 4762 D`.
+**Histórico (todos con `is_active: false`):**
+- Protectorado y primeros años de independencia: prefijos `BPA`–`BPL` para doce distritos.
+- Después, hasta 1995 aproximadamente: dos letras, la segunda de las cuales designaba la localidad (de `BA` Francistown a `BL` Mochudi). authorandbookinfo.com indica además `BM`, `BO`, `BP`, `BR`, `BS`, `BT` y `BZ`.
+- A partir de 1984, una letra como sufijo en Gaborone; `D` está documentada para Gaborone en `BD 4762 D`.
 
-**No registrado:** `BPX` y `BX` (Gobierno), `BDF` (Fuerzas Armadas), Diplomáticos.
+**No registrado:** `BPX` y `BX` (gobierno), `BDF` (fuerzas armadas), diplomáticos.
 
-**Lagunas:**
-- Los códigos adicionales `BM`–`BT` y `BZ` solo están disponibles en una fuente.
-- No se encontró una lista completa de 1984 letras de sufijo distintas de `D` para Gaborone.
-- Las fuentes se contradicen sobre si el sistema de distritos terminó en 1995 o 1996 (alrededor de 1995 o 1996).
+**Lagunas**
+- Los códigos adicionales `BM`–`BT` y `BZ` solo figuran en una fuente.
+- Aparte de `D` para Gaborone, no se encontró ninguna lista completa de las letras usadas como sufijo en 1984.
+- Las fuentes se contradicen sobre si el sistema de distritos terminó en 1995 o en 1996 (1995 aproximadamente y 1996, respectivamente).
 
 ## Fuentes
 
-# Fuentes BW (consultado el 30.12.2026)
+# Fuentes BW (consultadas el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Botswana)
@@ -38,38 +38,38 @@
 - http://plate-planet.com/bodypages/af-bots.html
 - https://grokipedia.com/page/vehicle_registration_plates_of_botswana
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BPA | prefix | letters | Francistown | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPB | prefix | letters | Serowe | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPC | prefix | letters | Tuli Block | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPD | prefix | letters | Gaborone | Botswana | no | Históricamente hasta alrededor de 1966. Protectorado de Bechuanalandia y más adelante después de la independencia en 1966. En ese momento también Gaberones. |
-| BPE | prefix | letters | Molepolole | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPF | prefix | letters | Lobatse | Botswana | no | Históricamente hasta alrededor de 1966. Protectorado de Bechuanalandia y continúa después de la independencia en 1966. Ortografía histórica también Lobatsi. |
-| BPG | prefix | letters | Kanye | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPH | prefix | letters | Tshabong | Botswana | no | Históricamente hasta alrededor de 1966. Protectorado de Bechuanalandia y continúa después de la independencia en 1966. La ortografía histórica también es Tsabong. |
-| BPI | prefix | letters | Ghanzi | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPJ | prefix | letters | Maun | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPK | prefix | letters | Kasane | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BPL | prefix | letters | Mochudi | Botswana | no | Histórico hasta aproximadamente 1966. Bechuanaland Protectorate y después de la independencia en 1966. |
-| BA | prefix | letters | Francistown | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BB | prefix | letters | Serowe | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BC | prefix | letters | Tuli Block | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BD | prefix | letters | Gaborone | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Desde 1984 en Gaborone también hay una letra de sufijo adicional, por ejemplo BD 4762 D; D indica Gaborone allí. |
-| BE | prefix | letters | Molepolole | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BF | prefix | letters | Lobatse | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BG | prefix | letters | Kanye | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BH | prefix | letters | Tshabong | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BI | prefix | letters | Ghanzi | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BJ | prefix | letters | Maun | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BK | prefix | letters | Kasane | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BL | prefix | letters | Mochudi | Botswana | no | Histórico, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra designaba el lugar de matriculación. |
-| BM | prefix | letters | Mahalapye | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BO | prefix | letters | Letlhakane | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BP | prefix | letters | Palapye | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BR | prefix | letters | Tlokweng-Ramotswa | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BS | prefix | letters | Selebi Phikwe | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BT | prefix | letters | Tutume | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
-| BZ | prefix | letters | Gaborone | Botswana | no | Históricamente, sistema posterior a la independencia hasta aproximadamente 1995. La segunda letra indicaba el lugar de matriculación. Solo documentado en Authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. Segundo código de Gaborone junto a BD. |
+| BPA | prefix | letters | Francistown | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPB | prefix | letters | Serowe | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPC | prefix | letters | Tuli Block | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPD | prefix | letters | Gaborone | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. En aquella época, también llamada Gaberones. |
+| BPE | prefix | letters | Molepolole | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPF | prefix | letters | Lobatse | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Lobatsi. |
+| BPG | prefix | letters | Kanye | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPH | prefix | letters | Tshabong | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. Otra grafía histórica: Tsabong. |
+| BPI | prefix | letters | Ghanzi | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPJ | prefix | letters | Maun | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPK | prefix | letters | Kasane | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BPL | prefix | letters | Mochudi | Botswana | no | Histórico hasta alrededor de 1966. Utilizado bajo el Bechuanaland Protectorate y mantenido después de la independencia en 1966. |
+| BA | prefix | letters | Francistown | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BB | prefix | letters | Serowe | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BC | prefix | letters | Tuli Block | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BD | prefix | letters | Gaborone | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. A partir de 1984, una letra adicional como sufijo en Gaborone, por ejemplo BD 4762 D; en ese ejemplo, la D designa Gaborone. |
+| BE | prefix | letters | Molepolole | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BF | prefix | letters | Lobatse | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BG | prefix | letters | Kanye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BH | prefix | letters | Tshabong | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BI | prefix | letters | Ghanzi | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BJ | prefix | letters | Maun | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BK | prefix | letters | Kasane | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BL | prefix | letters | Mochudi | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. |
+| BM | prefix | letters | Mahalapye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BO | prefix | letters | Letlhakane | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BP | prefix | letters | Palapye | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BR | prefix | letters | Tlokweng-Ramotswa | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BS | prefix | letters | Selebi Phikwe | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BT | prefix | letters | Tutume | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. |
+| BZ | prefix | letters | Gaborone | Botswana | no | Histórico, sistema posterior a la independencia hasta alrededor de 1995. La segunda letra indicaba el lugar de matriculación. Documentado solo en authorandbookinfo.com, no en la lista de códigos BP de Wikipedia. Segundo código de Gaborone, además de BD. |

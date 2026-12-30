@@ -10,11 +10,11 @@
 
 # Caribbean Netherlands (BQ)
 
-**Current:** Passenger cars begin with the island letter: B Bonaire, E Sint Eustatius, S Saba. The island name is also on the plate.
+**Current:** Passenger car plates begin with the island letter: B Bonaire, E Sint Eustatius, S Saba. The name of the island also appears on the plate.
 
-**Special cases:** AB, BF, D, H, MF, TX, V, Z and on Saba R or D indicate the vehicle type and are not recorded.
+**Special cases:** AB, BF, D, H, MF, TX, V, Z and, on Saba, R or D indicate the vehicle type and are not recorded.
 
-**Gaps:** No island codes below the three islands.
+**Gaps:** No island codes at a level below the three islands.
 
 ## Sources
 
@@ -24,10 +24,10 @@
 - https://plateatlas.org/countries/bq/
 - http://worldlicenseplates.com/world/CA_BONA.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Bonaire | Niederlande | yes | Passenger cars begin with B; remaining prefixes (AB, BF, D, H, MF, TX, V, Z) identify the vehicle type. |
-| E | prefix | letters | Sint Eustatius | Niederlande | yes | Passenger cars start with E. |
-| S | prefix | letters | Saba | Niederlande | yes | Passenger cars begin with S; R or D indicate the type of vehicle. |
+| B | prefix | letters | Bonaire | Niederlande | yes | Passenger car plates begin with B; the other prefixes (AB, BF, D, H, MF, TX, V, Z) indicate the vehicle type. |
+| E | prefix | letters | Sint Eustatius | Niederlande | yes | Passenger car plates begin with E. |
+| S | prefix | letters | Saba | Niederlande | yes | Passenger car plates begin with S; R or D indicates the vehicle type. |

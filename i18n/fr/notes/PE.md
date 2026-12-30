@@ -4,7 +4,7 @@
 
 **Codes historiques enregistrés :**
 - Deuxième lettre 1974–2009, `position: embedded` (26 lettres). La première lettre indiquait le type de véhicule.
-- `Y` à partir de 2010 figure en outre comme entrée historique pour l'ancienne zone d'Ayacucho, Huancavelica et Ica.
+- `Y` (à partir de 2010) figure en outre comme entrée historique pour l'ancienne zone d'Ayacucho, Huancavelica et Ica.
 
 **Cas particuliers :**
 - `E` désigne les plaques spéciales et n'est pas un code régional.
@@ -13,7 +13,7 @@
 - Le Loreto est partagé : Iquitos `L`, Yurimaguas `S`.
 
 **Lacunes :**
-- `G` (après `S`, Zona III) et `J` (après `W`, Zona VIII) n'ont été autorisées par la RD 0013-2026-MTC/18 que pour les motos, du 18.5. au 30.11.2026. On ne dispose d'aucune attestation indiquant si des plaques portant ces lettres ont été délivrées et si celles-ci restent valables à partir du 1.12.2026. L'annexe II continue de les classer en réserve. Non enregistrées.
+- `G` (après `S`, Zona III) et `J` (après `W`, Zona VIII) n'ont été autorisées par la RD 0013-2026-MTC/18 que pour les motos, du 18.5. au 30.11.2026. Aucune attestation ne permet de savoir si des plaques portant ces lettres ont été délivrées ni si celles-ci restent valables à partir du 1.12.2026. L'annexe II continue de les classer en réserve. Non enregistrées.
 - L'annexe du plan de 2008 (lettres différentes), dont les codes n'ont jamais été attribués, n'est pas enregistrée.
 - Sur la période 1924–1973, de nombreuses plaques portaient des noms de villes ; il manque une liste complète.
 - Aucune source indépendante du règlement ne confirme que `K` soit déjà utilisée aujourd'hui pour les nouvelles immatriculations de voitures particulières.

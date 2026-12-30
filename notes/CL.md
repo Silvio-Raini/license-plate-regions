@@ -13,4 +13,4 @@
 
 **Gaps:**
 - The English Wikipedia states that the series for light municipal trailers are distributed geographically by comuna. No complete list of series was found.
-- The sources examined contain no code table documenting whether a uniform regional code appeared on municipal plates before 1981. The comuna name served as the indication of place.
+- The sources examined contain no code table documenting whether a uniform regional code appeared on municipal plates before 1981. The comuna name served to indicate the location.

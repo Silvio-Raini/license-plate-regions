@@ -1,28 +1,28 @@
-# Islas Vírgenes de EE. UU. (VI)
+# Islas Vírgenes de los Estados Unidos (VI)
 
 - Continente: América del Norte
-- Registros: 4 (3 activos, 1 inactivos)
+- Registros: 4 (3 activos, 1 inactivo)
 - Datos: [`VI.json`](../../data/countries/VI.json)
 - Notas: [`VI.md`](../../notes/VI.md)
 - Fuentes: [`VI.md`](../../sources/VI.md)
 
 ## Información adicional
 
-# Islas Vírgenes de EE. UU. (VI)
+# Islas Vírgenes de los Estados Unidos (VI)
 
 ## Sistema
 
-La primera letra de la serie denota la isla. Formato actual: C AB 123, T AB 123 y J AB 123.
+La primera letra de la serie designa la isla. Formato actual: C AB 123, T AB 123 y J AB 123.
 
-- C: Saint Croix, activo desde 1939.
-- T: Saint Thomas, activo desde 1939. También Saint John hasta 1974.
-- J: Saint John, activo desde 1975.
+- C: Saint Croix, desde 1939, activo.
+- T: Saint Thomas, desde 1939, activo. Hasta 1974, también Saint John.
+- J: Saint John, desde 1975, activo.
 
-4 entradas: 3 activas, 1 histórica.
+4 registros: 3 activos, 1 histórico.
 
 ## Lagunas
 
-- Ninguno. Los códigos de isla se enumeran completos en la página de Wikipedia sobre la historia de la placa.
+- Ninguna. Los códigos de isla figuran completos en la página de Wikipedia sobre la historia de las placas.
 
 ## Fuentes
 
@@ -31,11 +31,11 @@ La primera letra de la serie denota la isla. Formato actual: C AB 123, T AB 123 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States_Virgin_Islands
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | sí | Código de isla desde 1939, vigente. Formato actual C AB 123. |
-| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | sí | Código de isla desde 1939. También San Juan hasta 1974; desde 1975 sólo Santo Tomás. Formato actual T AB 123. |
-| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | 1939-1974 San Juan compartió el código T con Santo Tomás. |
-| J | prefix | letters | Saint John | Amerikanische Jungferninseln | sí | Código de isla desde 1975, vigente. Formato actual J AB 123. |
+| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | sí | Código de isla desde 1939, actual. Formato actual: C AB 123. |
+| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | sí | Código de isla desde 1939. Hasta 1974, también Saint John; desde 1975, solo Saint Thomas. Formato actual: T AB 123. |
+| T | prefix | letters | Saint John | Amerikanische Jungferninseln | no | En el período 1939–1974, Saint John compartió el código T con Saint Thomas. |
+| J | prefix | letters | Saint John | Amerikanische Jungferninseln | sí | Código de isla desde 1975, actual. Formato actual: J AB 123. |

@@ -9,7 +9,7 @@
 **Not recorded:**
 - Special character sequences for vehicle type or authority (TX, OF, CD and others).
 - The place name written out in full on older plates, for example PANDO on plate 70-660 or MELO on plate E M-55411, and the municipio name below plates from Maldonado and, according to matriculasdelmundo, also from Rocha: not a code.
-- The DGI list “Códigos de Departamento y Localidad”. There Montevideo is V, but on plates it is S. Fray Bentos is FU there, while the plate example is JFB. Cerrillos is CA there, while licenseplatemania gives C as the second letter for Canelones. Pando is NA there, while a plate said to have been issued in Pando reads AGD 791. Juan Lacaze is MA there, while licenseplatemania gives F on older Colonia buses.
+- The DGI list “Códigos de Departamento y Localidad”. Montevideo is V there, but S on plates. Fray Bentos is FU there, while the plate example is JFB. Cerrillos is CA there, while licenseplatemania gives C as the second letter for Canelones. Pando is NA there, while a plate said to have been issued in Pando reads AGD 791. Juan Lacaze is MA there, while licenseplatemania gives F on older Colonia buses.
 - The electoral series of the municipios of Canelones (CAA, CDA and others) are series of the Credencial Cívica, not plate codes.
 
 **Gaps:**

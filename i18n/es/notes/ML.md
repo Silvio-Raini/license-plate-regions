@@ -4,11 +4,11 @@
 
 **Siglas regionales:** 20 códigos de `BKO` a `BGA`, idénticos en el Arrêté y en Wikipedia en francés.
 
-**Bamako:** arrondissements `A1` a `A7`. Un ejemplo del ministerio escribe `A03`. La grafía con cero de relleno no se incluye como código independiente.
+**Bamako:** arrondissements `A1` a `A7`. Un ejemplo del ministerio usa la grafía `A03`. La grafía con cero de relleno no se incluye como código independiente.
 
-**Cercles:** el Arrêté indica el rango `C01` a `C20`, pero ningún nombre. Un ejemplo da `KAY CO2`. Sin lista de nombres, no hay registros de cercles.
+**Cercles:** el Arrêté indica el rango de `C01` a `C20`, pero ningún nombre. Un ejemplo da `KAY CO2`. Sin lista de nombres, no hay registros de cercles.
 
-**Vélomoteurs:** dígito regional inicial, Bamako con `D`. Los dígitos 2 a 20 se asignan a los números de la tabla de la misma norma. El dígito 1 solo aparece como ejemplo sin nombre de región y por ello no figura como código actual de vélomoteur.
+**Vélomoteurs:** dígito regional inicial, Bamako con `D`. Los dígitos 2 a 20 están asociados a los números de la tabla de la misma norma. El dígito 1 solo aparece como ejemplo sin nombre de región y por ello no figura como código actual de vélomoteur.
 
 **Histórico:**
 - 1976–1999: dígito inicial en los coches. Lista completa de 1 Kayes a 7 Tombouctou en Author and Book Info. Matriculas del Mundo solo cita 2 Bamako y 7 Tombouctou. Cuando el dígito designa hoy otra región en los vélomoteurs, el significado histórico figura en las notas. Solo el dígito 1 se recoge como registro histórico independiente, porque no tiene un objeto vélomoteur actual.

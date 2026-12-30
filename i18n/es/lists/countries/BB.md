@@ -10,9 +10,9 @@
 
 # Barbados (BB)
 
-**Actual:** La primera letra es la Parroquia según la Ley de Tráfico Vial Cap. 295, Cuarto Anexo, Parte I. 9999 va seguido de una letra de serie (por ejemplo, MA, XF).
+**Actual:** La primera letra designa la parroquia, según el Road Traffic Act Cap. 295, Fourth Schedule, Part I. Después de 9999 se añade una letra de serie (p. ej., MA, XF).
 
-**Casos especiales:** B, BM, BT, C, H, HL, Z, ZM, ZR y letras similares indican el tipo de vehículo, no la parroquia, y no se registran. Tampoco se incluyen las matrículas gubernamentales, diplomáticas y oficiales.
+**Casos especiales:** B, BM, BT, C, H, HL, Z, ZM, ZR y otras letras similares indican el tipo de vehículo y no la parroquia; estos códigos no están registrados. Tampoco lo están las placas gubernamentales, diplomáticas y de titulares de cargos públicos.
 
 **Lagunas:** Ninguna.
 
@@ -24,18 +24,18 @@
 - https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/RoadTrafficCAP295.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Barbados
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Saint Andrew | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| E | prefix | letters | Saint Peter | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| G | prefix | letters | Saint George | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| J | prefix | letters | Saint John | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| L | prefix | letters | Saint Lucy | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| M | prefix | letters | Saint Michael | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| O | prefix | letters | Saint Joseph | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| P | prefix | letters | Saint Philip | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| S | prefix | letters | Saint James | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| T | prefix | letters | Saint Thomas | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| X | prefix | letters | Christ Church | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| A | prefix | letters | Saint Andrew | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| E | prefix | letters | Saint Peter | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| G | prefix | letters | Saint George | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| J | prefix | letters | Saint John | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| L | prefix | letters | Saint Lucy | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| M | prefix | letters | Saint Michael | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| O | prefix | letters | Saint Joseph | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| P | prefix | letters | Saint Philip | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| S | prefix | letters | Saint James | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| T | prefix | letters | Saint Thomas | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
+| X | prefix | letters | Christ Church | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |

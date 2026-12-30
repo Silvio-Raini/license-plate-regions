@@ -4,7 +4,7 @@
 
 **Actuel :** Depuis 2021, plaques orange portant à gauche le drapeau du Libéria, `LB` et le drapeau du comté. Les lettres initiales indiquent la catégorie du véhicule (`A` privé, `TX` taxi, `B` autobus), et non le comté. Jusqu'en 2021, les plaques portaient le drapeau du comté en haut.
 
-**Historique :** World License Plates cite, sur des plaques plus anciennes, les abréviations de comté `Mont` (Montserrado), `Bassa` (Grand Bassa) et `M'land` (Maryland). Il manque une liste complète des 15 comtés, l'emplacement exact et la période. Les trois abréviations n'ont donc pas été incluses en tant qu'entrées.
+**Historique :** World License Plates cite les abréviations de comté `Mont` (Montserrado), `Bassa` (Grand Bassa) et `M'land` (Maryland) sur des plaques plus anciennes. Il manque une liste complète des 15 comtés, l'emplacement exact et la période. Les trois abréviations n'ont donc pas été incluses en tant qu'entrées.
 
 **Période intermédiaire :** selon Matriculas del Mundo, en 2005–2010, les plaques privées commençaient par `PC`, sans code de comté dans le numéro de série.
 

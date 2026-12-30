@@ -18,6 +18,6 @@ The Moroccan codes `63`, `68`, `69`, `70`, `71` and `89`, as well as the old cod
 - `MA` as the national distinguishing sign.
 
 ## Gaps
-- The 1983–2000 city list comes essentially from a collector's list. The reading direction and a few examples (`1|5` Oujda, `1|7` Tangier, `45|2` Casablanca) are confirmed. Other city numbers besides `1` and `11`–`19` as well as `45` are not fully documented. Zone `9` is mentioned by French Wikipedia, but a city list for it is lacking.
+- The 1983–2000 city list comes essentially from a collector's list. The reading direction and a few examples (`1|5` Oujda, `1|7` Tangier, `45|2` Casablanca) are confirmed. City numbers other than `1`, `11`–`19` and `45` are not fully documented. Zone `9` is mentioned by French Wikipedia, but a city list for it is lacking.
 - The pre-1983 codes, one or two digits on the right, are found only in the same collector's list, with question marks and contradictory place indications. Not included.
 - `8` is described on a collector's website as Aïn Chock–Hay Hassani; the list in the regulation gives Hay Hassani. The list in the regulation is used.

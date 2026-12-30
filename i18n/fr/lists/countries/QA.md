@@ -1,25 +1,25 @@
 # Qatar (QA)
 
-- Continent: Asie
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`QA.json`](../../data/countries/QA.json)
-- Notes: [`QA.md`](../../notes/QA.md)
-- Sources: [`QA.md`](../../sources/QA.md)
+- Continent : Asie
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`QA.json`](../../data/countries/QA.json)
+- Notes : [`QA.md`](../../notes/QA.md)
+- Sources : [`QA.md`](../../sources/QA.md)
 
 ## Informations complémentaires
 
 # Qatar (QA)
 
 ## Système actuel
-Système national sans code de région. Depuis 2012 : plaque blanche, chiffres noirs, à gauche un champ rouge vin avec `QATAR`. Le numéro de série comporte jusqu'à six chiffres ; Les numéros à un chiffre sont réservés à la famille régnante. Depuis décembre 2025, une nouvelle série avec une lettre devant les chiffres (`Q`, plus tard `T` et `R` pour les véhicules privés) est en circulation. La lettre est une extension de série et non un symbole territorial.
+Système national sans code régional. Depuis 2012 : plaque blanche, chiffres noirs, à gauche un cartouche bordeaux portant `QATAR`. Le numéro de série compte jusqu'à six chiffres ; les numéros à un chiffre sont réservés à la famille régnante. Depuis décembre 2025, une nouvelle série comportant une lettre devant les chiffres est en cours (`Q`, puis `T` et `R` pour les véhicules privés). La lettre sert à étendre la série et n'est pas un signe territorial.
 
-Les séries plus anciennes (des années 1950, créées entre 1997 et 2011) ne montraient également que le nom du pays et un numéro. Les chiffres `01` en haut à gauche des plaques de 1997 à 2011 indiquent la classe du véhicule (Privé), et non une région.
+Les séries plus anciennes (à partir des années 1950, embouties en 1997–2011) ne comportaient elles aussi que le nom du pays et un numéro. Les chiffres `01` en haut à gauche des plaques de 1997–2011 indiquent la classe du véhicule (privé) et non une région.
 
 ## Jeu de données
-`[]`. Il n'y a aucune preuve d'un symbole de ville, de district ou de gouvernorat dans les sources consultées, ni aujourd'hui ni historiquement.
+`[]`. Aucun signe de ville, de district ou de gouvernorat n'est attesté dans les sources consultées, ni pour l'époque actuelle ni historiquement.
 
 ## Non enregistré
-- Classes de véhicules (`01`, taxi, moto), police, diplomatique (`CD`), numéros courts royaux.
+- Classes de véhicules (`01`, taxi, moto), police, diplomates (`CD`), numéros courts royaux.
 - Les nouvelles lettres de série `Q`/`T`/`R`.
 
 ## Sources
@@ -30,6 +30,6 @@ Les séries plus anciennes (des années 1950, créées entre 1997 et 2011) ne mo
 - https://globallicenseplates.com/en/countries/qatar/
 - https://www.olavsplates.com/qatar_slow.html
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

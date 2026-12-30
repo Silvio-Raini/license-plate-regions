@@ -2,7 +2,7 @@
 
 **Current:** Since 2010, two letters and up to four digits on Tarawa. The first letter indicates the Local Council, the second the vehicle class. Plates are often made by the vehicle owners themselves.
 
-**Recorded as active:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa, from one secondary source only.
+**Recorded as active:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa (from one secondary source only).
 
 **Historical:** three-letter Council codes and the colonial prefix GE.
 

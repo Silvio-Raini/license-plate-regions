@@ -10,13 +10,13 @@
 
 # Fiyi (FJ)
 
-**Actual:** La serie general AB 123 no tiene código de región. Desde abril de 2019, los taxis en Nadi y Lautoka llevan los prefijos ND y LK.
+**Actual:** La serie general AB 123 no tiene código regional. Desde abril de 2019, los taxis de Nadi y Lautoka llevan los prefijos ND y LK.
 
-**No registrado:** LT (taxi con licencia), LH, LM, LR y GI son tipos de vehículos o autoridades. Los colores azul, lima y naranja indican divisiones pero no son códigos.
+**No registrado:** LT (licensed taxi), LH, LM, LR y GI designan tipos de vehículo o de autoridad. Los colores azul, lima y naranja identifican divisiones, pero no son códigos.
 
 **Lagunas:**
-- Una guía de viajes escribe "LTK" para Lautoka. Fiji Sun y otra guía de taxis mencionan a LK. Se registra LK.
-- En las fuentes consultadas no se mencionan otros prefijos de ciudades de las zonas de taxi. La introducción debe ser a nivel nacional y gradual.
+- Una guía de viajes indica «LTK» para Lautoka. Fiji Sun y otra guía sobre taxis dan LK. Se ha registrado LK.
+- En las fuentes consultadas no se mencionaban otros prefijos de ciudad para las zonas de taxi. La implantación estaba prevista a escala nacional y de forma gradual.
 
 ## Fuentes
 
@@ -29,9 +29,9 @@
 - https://gofiji.net/useful-travel-tips-for-fiji-travellers-transport-edition/
 - https://fijipocketguide.com/10-things-you-need-to-know-about-taxis-in-fiji/
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera emisión ND0001 a ND0050. Placas azules de la División Oeste. |
-| LK | prefix | letters | Lautoka | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera emisión LK0001 a LK0050. Placas azules de la División Oeste. |
+| ND | prefix | letters | Nadi | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de ND0001 a ND0050. Placas azules de la Western Division. |
+| LK | prefix | letters | Lautoka | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera asignación: de LK0001 a LK0050. Placas azules de la Western Division. |

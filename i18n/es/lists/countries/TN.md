@@ -11,20 +11,20 @@
 # Túnez (TN)
 
 ## Sistema actual
-Serie nacional sin código de región: a la izquierda el número de serie, al medio `تونس`, a la derecha el número de secuencia hasta 9999. La serie aumenta a nivel nacional e indica aproximadamente el año de registro, no la ubicación. Emitido por la Agence Technique des Transports Terrestres.
+Serie de ámbito nacional sin código regional: a la izquierda el número de la serie, en el centro `تونس` y a la derecha el número correlativo hasta 9999. La serie avanza a escala nacional e indica aproximadamente el año de matriculación, no el lugar. Expedida por la Agence Technique des Transports Terrestres.
 
 ## Conjunto de datos
-`[]`. Ni el sistema actual ni las series históricas representan una gobernación o una ciudad.
+`[]`. Ni el sistema actual ni las series históricas indican una gobernación o una ciudad.
 
 ## Histórico
-Hasta la independencia, el formato era `X TU Y`, por ejemplo `2418 TU 8`. `TU` representaba Túnez, no una región. motors.tn fecha el inicio de la serie nacional a principios de la década de 1920.
+Hasta la independencia, el formato era `X TU Y`, por ejemplo `2418 TU 8`. `TU` correspondía a Túnez, no a una región. motors.tn sitúa el inicio de la serie nacional a comienzos de los años 1920.
 
 ## No registrado
-- Números de ministerio, militares, diplomáticos, `RS` o `ن ت`, concesionarios, agricultura, remolques, vehículos de dos ruedas.
-- `TU` como código de país.
+- Números de ministerios, ejército, diplomáticos, `RS` o `ن ت`, concesionarios, agricultura, remolques, vehículos de dos ruedas.
+- `TU` como identificador del país.
 
 ## Lagunas
-No se encontraron códigos geográficos. En este conjunto de datos no se incluye una lista completa de ministerios.
+No se han encontrado códigos geográficos. Una lista completa de ministerios queda fuera del ámbito de este conjunto de datos.
 
 ## Fuentes
 
@@ -37,6 +37,6 @@ No se encontraron códigos geográficos. En este conjunto de datos no se incluye
 - https://openvan.camp/fr/license-plates/tunisia
 - http://www.plate-planet.com/bodypages/af-tuni.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

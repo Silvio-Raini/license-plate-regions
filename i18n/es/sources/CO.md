@@ -29,7 +29,7 @@
 - https://www.camara.gov.co/una-placa-un-pais-1750/ (proyecto de ley archivado para abolir la leyenda de lugar)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Constancia por leyenda
+## Constancias de cada leyenda
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/

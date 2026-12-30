@@ -7,7 +7,7 @@ Depuis juillet 2017, numéros à huit chiffres sans code régional. Les deux der
 Les 110 entrées sont toutes historiques.
 - Mandat, de 1922 jusqu'au remplacement par `M` : `JM`, `JA`, `HA`, `SM`, `GZ`. La source historique spécialisée indique 1933, Wikipédia en hébreu 1936. `SM` et `GZ` se situent en tout ou partie dans des zones aujourd'hui rattachées aux territoires palestiniens ; les mêmes codes figurent dans `PS.json`.
 - 1949: `ים`, `ת`, `כ`, `נ`, `ג`.
-- Attribution de 1958 : débuts à deux chiffres `00`–`59` Tel Aviv, `60`–`69` Jérusalem, `70`–`99` Haïfa.
+- Attribution de 1958 : deux premiers chiffres `00`–`59` Tel Aviv, `60`–`69` Jérusalem, `70`–`99` Haïfa.
 
 ## Non enregistré
 - `M` du Mandat, police `מ`, armée `צ`, diplomates, numéros de la poste en tant que codes distincts.

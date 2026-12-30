@@ -1,23 +1,23 @@
 # Croatie (HR)
 
-- Continent: Europe
-- Entrées: 47 (34 actifs, 13 inactifs)
-- Données: [`HR.json`](../../data/countries/HR.json)
-- Notes: [`HR.md`](../../notes/HR.md)
-- Sources: [`HR.md`](../../sources/HR.md)
+- Continent : Europe
+- Entrées : 47 (34 actives, 13 inactives)
+- Données : [`HR.json`](../../data/countries/HR.json)
+- Notes : [`HR.md`](../../notes/HR.md)
+- Sources : [`HR.md`](../../sources/HR.md)
 
 ## Informations complémentaires
 
 # Croatie (HR)
 
-**Système actuel:** 34 districts d'immatriculation (NN 130/2017, liste HAK). Format `ZG 123-AB`, code à l'avant (`prefix`). `parent_region` est le comté du siège du district; les districts ne coïncident pas toujours avec les comtés. Les villes par district se trouvent à `notes` (les 128 villes sont assignées).
+**Système actuel :** 34 districts d'immatriculation (NN 130/2017, liste du HAK). Format `ZG 123-AB`, code en tête (`prefix`). `parent_region` est le comté du chef-lieu du district ; les districts ne coïncident pas toujours avec les comtés. Les villes de chaque district figurent dans `notes` (les 128 villes sont toutes rattachées à un district).
 
 **Historique**
-- PS, SP, SI, KN, TK, DJK, ŽP : prédécesseurs de l'époque yougoslave ou du début des années 1990.
-- KNN, GN, KE, OK, VN, MK : Republika Srpska Krajina (1992–1995, non reconnue internationalement). Les codes RSK BM et VU ne sont mentionnés que dans `notes` des entrées actives.
+- PS, SP, SI, KN, TK, DJK, ŽP : prédécesseurs datant de l'époque yougoslave ou du début des années 1990.
+- KNN, GN, KE, OK, VN, MK : Republika Srpska Krajina (1992–1995, non reconnue internationalement). Les codes RSK BM et VU ne sont mentionnés que dans le champ `notes` des entrées actives.
 
 **Contradictions et lacunes**
-- KE : les versions allemande et italienne de Wikipédia indiquent Korenica, plates.gaja.hu indique Kistanje.
+- KE : Wikipédia en allemand et Wikipédia en italien indiquent Korenica, plates.gaja.hu indique Kistanje.
 - MK (Markušica) est faiblement attesté (Wikipédia en allemand et une liste de codes sur francoplaque.fr).
 - Non inclus, car attestés par une seule source : GR (Gračac) et PE (Petrinja) dans la RSK (uniquement plates.gaja.hu), DS (Dugo Selo, 1987–1991, uniquement Wikipédia en italien).
 - ŽP est attesté par Wikipédia en allemand et en italien, mais pas officiellement.
@@ -26,12 +26,12 @@
 
 ## Sources
 
-# Sources HR (consulté le 30.12.2026)
+# Sources HR (Croatie), consultées le 30.12.2026
 
 ## Sources officielles
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html
 - https://www.hak.hr/datoteka/1284/popis-registarskih-oznaka-za-rh-dodatak.pdf
-- https://narodne-novine.nn.hr/clanci/sluzbeni/2006_07_86_2045.html (comitats et communes, avec annexes sous /dodatni/)
+- https://narodne-novine.nn.hr/clanci/sluzbeni/2006_07_86_2045.html (comtés et communes, avec annexes sous /dodatni/)
 - https://muzej-policije.gov.hr/zbirke-30/zbirka-osobnih-dokumenata-i-predmeta-koje-izdaje-mup/podzbirka-registarske-plocice/190
 
 ## Autres sources
@@ -53,12 +53,12 @@
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | oui | Villes du district d'immatriculation : Bjelovar, Čazma, Garešnica. |
-| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | oui | Villes du district d'immatriculation : Beli Manastir. Le même code a aussi été utilisé en 1992–1998 dans la Republika Srpska Krajina (design de plaque propre). |
+| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | oui | Villes du district d'immatriculation : Beli Manastir. Le même code a également été utilisé en 1992–1998 dans la Republika Srpska Krajina (avec un modèle de plaque propre). |
 | ČK | prefix | letters | Čakovec | Međimurska županija | oui | Villes du district d'immatriculation : Čakovec, Mursko Središće, Prelog. |
 | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | oui | Villes du district d'immatriculation : Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | DE | prefix | letters | Delnice | Primorsko-goranska županija | oui | Villes du district d'immatriculation : Čabar, Delnice. |
@@ -86,17 +86,17 @@
 | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | oui | Villes du district d'immatriculation : Drniš, Knin, Skradin, Šibenik, Vodice. |
 | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Otok, Vinkovci. |
 | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | oui | Villes du district d'immatriculation : Virovitica. |
-| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Ilok, Vukovar. Le même code a aussi été utilisé en 1992–1998 dans la Republika Srpska Krajina (design de plaque propre). |
+| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Ilok, Vukovar. Le même code a également été utilisé en 1992–1998 dans la Republika Srpska Krajina (avec un modèle de plaque propre). |
 | VŽ | prefix | letters | Varaždin | Varaždinska županija | oui | Villes du district d'immatriculation : Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | ZD | prefix | letters | Zadar | Zadarska županija | oui | Villes du district d'immatriculation : Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
-| ZG | prefix | letters | Zagreb | Grad Zagreb | oui | Villes du district d'immatriculation : Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. La zone s'étend au-delà de la ville de Zagreb dans la Zagrebačka županija. |
-| ŽU | prefix | letters | Županja | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Županja. En 1992–1993, ŽP a été utilisé pour Županja. |
-| PS | prefix | letters | Podravska Slatina | Virovitičko-podravska županija | non | Historique jusqu'en 2005 (ensuite SL) ; selon la liste du HAK, les plaques émises restent valables. |
-| SP | prefix | letters | Slavonska Požega | Požeško-slavonska županija | non | Historique jusqu'en 1991/1992 (ensuite PŽ). |
-| SI | prefix | letters | Sisak | Sisačko-moslavačka županija | non | Historique, abréviation yougoslave jusqu'en 1991/1992 (ensuite SK). |
-| KN | prefix | letters | Krapina | Krapinsko-zagorska županija | non | Historique, abréviation yougoslave jusqu'en 1991/1992 (ensuite KR). |
-| TK | prefix | letters | Titova Korenica | Ličko-senjska županija | non | Historique, abréviation yougoslave jusqu'en 1991 ; aujourd'hui dans la zone GS. |
-| DJK | prefix | letters | Đakovo | Osječko-baranjska županija | non | Historique, abréviation yougoslave (aujourd'hui DJ). |
+| ZG | prefix | letters | Zagreb | Grad Zagreb | oui | Villes du district d'immatriculation : Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. La zone s'étend au-delà de la ville de Zagreb, dans la Zagrebačka županija. |
+| ŽU | prefix | letters | Županja | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Županja. En 1992–1993, ŽP était utilisé pour Županja. |
+| PS | prefix | letters | Podravska Slatina | Virovitičko-podravska županija | non | Historique, jusqu'en 2005 (ensuite SL) ; selon la liste du HAK, les plaques délivrées restent valables. |
+| SP | prefix | letters | Slavonska Požega | Požeško-slavonska županija | non | Historique, jusqu'en 1991/1992 (ensuite PŽ). |
+| SI | prefix | letters | Sisak | Sisačko-moslavačka županija | non | Historique, code yougoslave jusqu'en 1991/1992 (ensuite SK). |
+| KN | prefix | letters | Krapina | Krapinsko-zagorska županija | non | Historique, code yougoslave jusqu'en 1991/1992 (ensuite KR). |
+| TK | prefix | letters | Titova Korenica | Ličko-senjska županija | non | Historique, code yougoslave jusqu'en 1991 ; aujourd'hui dans la zone GS. |
+| DJK | prefix | letters | Đakovo | Osječko-baranjska županija | non | Historique, code yougoslave (aujourd'hui DJ). |
 | ŽP | prefix | letters | Županja | Vukovarsko-srijemska županija | non | Historique 1992–1993 (ensuite ŽU). |
 | KNN | prefix | letters | Knin | Šibensko-kninska županija | non | Historique 1992–1995, Republika Srpska Krajina (non reconnue internationalement). |
 | GN | prefix | letters | Glina | Sisačko-moslavačka županija | non | Historique 1992–1995, Republika Srpska Krajina (non reconnue internationalement). |

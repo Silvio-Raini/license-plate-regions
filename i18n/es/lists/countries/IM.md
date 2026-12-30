@@ -8,13 +8,13 @@
 
 ## Información adicional
 
-# Isla de Man (IM)
+# IM (Isla de Man)
 
-3 entradas, todas activas.
+3 registros, todos activos.
 
-- No hay subregiones. MN, MAN y MANX caracterizan a la isla en su conjunto.
-- Formato estándar actual desde 1987: `BMN 123 A`. La primera y la última letra son letras seriales sin referencia a la ubicación y, por lo tanto, no se enumeran individualmente.
-- No incluye: MNA (matrícula de concesionario).
+- Sin subregiones. MN, MAN y MANX identifican la isla en su conjunto.
+- Formato estándar actual desde 1987: `BMN 123 A`. La primera y la última letra son letras de serie sin vinculación geográfica y, por ello, no se recogen individualmente.
+- No incluido: MNA (placa de concesionario).
 
 ## Fuentes
 
@@ -25,10 +25,10 @@
 - https://www.gov.im/categories/travel-traffic-and-motoring/drivers-and-vehicles/vehicle-registration-and-licensing/cherished-registration-numbers
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Isle_of_Man
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | sí | marca toda la isla. Actualmente, por ejemplo BMN 123 A (la letra antes de la MN es una letra de serie); formularios antiguos MN 1234 y 1234 MN. |
-| MAN | prefix | letters | Isle of Man | Isle of Man | sí | Marca toda la isla. Formas etc. MAN 1234, MAN 123 A, 1234 MAN; todavía disponible como una placa de licencia deseada. |
-| MANX | prefix | letters | Isle of Man | Isle of Man | sí | Marca toda la isla. MANX 1-999 o 1-999 MANX como su placa de licencia deseada. |
+| MN | embedded | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. Actualmente, p. ej., BMN 123 A (la letra anterior a MN es una letra de serie); formas más antiguas: MN 1234 y 1234 MN. |
+| MAN | prefix | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. Formas, entre otras: MAN 1234, MAN 123 A, 1234 MAN; sigue disponible como placa personalizada. |
+| MANX | prefix | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. MANX 1–999 o 1–999 MANX como placa personalizada. |

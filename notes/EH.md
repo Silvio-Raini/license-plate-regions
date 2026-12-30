@@ -27,5 +27,5 @@ The German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx 
 
 ## Gaps
 - The regional meaning of the Sahrawi digit pairs is not reliably documented.
-- Whether `89` is actually issued has not been checked against a regulation beyond Wikipedia lists and press roundups.
+- Beyond Wikipedia lists and press roundups, no regulation has been checked to confirm whether `89` is actually issued.
 - For the period before 1983, a collector's list gives `77` and `87` for Laâyoune. The list is incomplete and contradictory and has therefore not been adopted.

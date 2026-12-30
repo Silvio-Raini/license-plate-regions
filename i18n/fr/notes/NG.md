@@ -24,9 +24,9 @@ Codes réutilisés :
 Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et inclus : LA Lagos, ON Onitsha, BYA Jos, WD Ondo, ENC Enugu, OY et YY pour Oyo, BD et BB pour Bendel et Benin City respectivement, ainsi que D pour Ikorodu.
 
 ## Non enregistré
-- Plaques gouvernementales, militaires, de police, diplomatiques, consulaires et de garage (concessionnaire).
+- Plaques gouvernementales, militaires, de police, diplomatiques, consulaires et de concessionnaire.
 - Plaques personnalisées.
-- Les mentions BA et LA figurant dans un tableau de Wikipédia n'ont pas été retenues comme codes civils distincts ; dans le format actuel, l'État figure sur la plaque par son nom.
+- Les mentions BA et LA figurant dans un tableau de Wikipédia n'ont pas été retenues comme codes civils distincts ; dans le format actuel, l'État figure sur la plaque sous son nom.
 
 ## Lacunes
 - Il n'existe pas de liste complète des codes pour la période antérieure à 1992. Non retenus : OO, dont l'attribution à Abuja n'est que supposée ; Z, uniquement parce qu'un véhicule a été photographié à Zaria ; WAC, décrit comme une plaque d'Oyo mais non identifié comme code de localité ; OG…E pour Ake Abeokuta, car la lettre de région et la lettre de localité ne sont attestées qu'ensemble ; LAB, non identifié.

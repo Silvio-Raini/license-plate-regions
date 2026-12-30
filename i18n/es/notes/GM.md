@@ -6,4 +6,4 @@
 
 **No registrado:** `GNA` (ejército), diplomáticos, placas personalizadas.
 
-**Lagunas:** El año exacto en que los códigos de división fueron sustituidos por códigos regionales no está documentado de forma unánime (reforma administrativa de 2007 según la Wikipedia en alemán, reforma de las placas de 2019 según la Wikipedia en inglés).
+**Lagunas:** El año exacto en que los códigos de división fueron sustituidos por códigos regionales no está documentado de forma coherente (reforma administrativa de 2007 según la Wikipedia en alemán, reforma de las placas de 2019 según la Wikipedia en inglés).

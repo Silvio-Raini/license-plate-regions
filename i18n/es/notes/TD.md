@@ -1,6 +1,6 @@
 # Chad (TD)
 
-**Actual:** Desde 2001, los dos primeros dígitos representan la región, hoy provincia. La letra siguiente indica el tipo de vehículo, no es un código territorial. Códigos 01–18 desde 2001, 19–22 desde 2008. Wikipedia, globallicenseplates, OpenVan y rendszam.guru.
+**Actual:** Desde 2001, los dos primeros dígitos representan la región, hoy provincia. La letra siguiente indica el tipo de vehículo y no es un código territorial. Códigos 01–18 desde 2001, 19–22 desde 2008. Wikipedia, globallicenseplates, OpenVan y rendszam.guru.
 
 **Histórico:**
 - 1983–2001: prefijo visible formado por `T` de Tchad y el código de la prefectura, por ejemplo `TCB`. OpenVan y kingkong indican la forma completa; rendszam.guru solo enumera la parte correspondiente a la prefectura.

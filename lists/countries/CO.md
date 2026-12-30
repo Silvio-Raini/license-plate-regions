@@ -10,31 +10,31 @@
 
 # Colombia (CO)
 
-**Current:** Car plates carry three letters and three digits. The geographic indicator is the name of the municipio where the vehicle file is kept, embossed at the bottom (Ficha técnica MT-001). The Dirección General de Transporte abbreviates long names. Motorcycle plates instead carry COLOMBIA and no place name. Today the letter series is not reliably geographic.
+**Current:** Passenger car plates bear three letters and three digits. The geographic indication is the name of the municipio in which the vehicle file is held, embossed at the bottom (Ficha técnica MT-001). Long names are abbreviated by the Dirección General de Transporte. Motorcycle plates bear COLOMBIA instead and no place name. Today the letter series is not a reliable geographic indicator.
 
-The place legend still applies (as of December 2026). The bill “Una placa, un país” (137/2022C) to remove the municipio name was archived. In October 2026 the Ministry of Transport refers to the Ficha técnica MT-001.
+The place legend remains in effect (as of December 2026). The bill “Una placa, un país” (137/2022C), which sought to remove the municipio name, was shelved. In October 2026 the Ministry of Transport refers to the Ficha técnica MT-001.
 
-**Dataset:** 230 records for 217 municipios (including Bogotá and San Andrés), of which 213 are active and 17 inactive. 229 records come from the collectors' catalogue, one from Global License Plates.
+**Dataset:** 230 records for 217 municipios (including Bogotá and San Andrés); 213 of the records are active and 17 inactive. 229 records come from the collectors' catalog and one from Global License Plates.
 
-- **Origin:** Except for B/BMEJA, the plate text (`code`) comes from the PLACA column of the public collectors' catalogue of the Flickr group “placas”. Rows with plate text and at least one photo URL are included. The text is taken over unchanged; only leading and trailing spaces were removed. The catalogue entries are mostly dated 2008–2009, the most recent 2014.
-- **Verification:** The photos were not inspected. That the column reproduces the printed plate text is shown by abbreviations that differ from the place name (such as C. BOLIVAR, LA UNION V.) and by separate rows for several spellings of the same place. 42 of the 43 inscriptions on Global License Plates match exactly. The differing form B/BMEJA (catalogue: B/BERMEJA) is included as an additional variant for Barrancabermeja.
-- **Status of the list:** incomplete and unofficial. No complete, official list of the printed municipio legends and abbreviations was found.
-- **`position: suffix`:** The legend is a separate line below the combination of three letters and three digits and is not part of the combination itself. `code_type` is `letters`, even when the text contains dots or slashes.
-- **Names:** `region_name` is the city and `parent_region` the departamento from the catalogue, each in the official spelling of the DANE municipality list DIVIPOLA. Bogotá is a separate capital district (listed under Cundinamarca in the catalogue) and therefore has `parent_region` “Kolumbien”.
-- **Cleanup:** The two rows EL BORDO and PATIA (EL BORDO) with the same text EL BORDO are merged into one record for Patía. Rivera is listed under Tolima in the catalogue; according to DANE, a municipio of that name exists only in Huila, so it is assigned there. BARBOSA occurs in Antioquia and Santander and therefore appears twice in the list. ARMERO/GUAYABAL is included because Carros y Clásicos confirms that both names appear together on the plate.
+- **Origin:** With the exception of B/BMEJA, the plate text (`code`) comes from the PLACA column of the public collectors' catalog of the Flickr group “placas”. Rows containing plate text and at least one photo URL are included. The text has been adopted unchanged; only leading and trailing spaces were removed. The catalog entries are mostly dated 2008–2009; the most recent dates from 2014.
+- **Verification:** The photos were not examined. The abbreviations that differ from the place name (e.g. C. BOLIVAR, LA UNION V.) and the separate rows for multiple spellings of the same place show that the column reproduces the printed plate text. 42 of the 43 inscriptions on Global License Plates match exactly. The divergent form B/BMEJA (catalog: B/BERMEJA) is included as an additional variant for Barrancabermeja.
+- **Status of the list:** incomplete and not official. No complete official list of the printed municipio legends and abbreviations was found.
+- **`position: suffix`:** The legend appears on a separate line below the combination of three letters and three digits and does not form part of the combination itself. `code_type` is `letters`, even if the text contains dots or slashes.
+- **Names:** `region_name` is the city and `parent_region` the departamento given in the catalog, each in the official spelling of the DANE list of municipalities, DIVIPOLA. Bogotá is a separate capital district (listed under Cundinamarca in the catalog) and therefore has `parent_region` “Kolumbien”.
+- **Cleanup:** The two rows EL BORDO and PATIA (EL BORDO), which have the same text EL BORDO, have been merged into a single record for Patía. The catalog lists Rivera under Tolima; according to DANE, a municipio of that name exists only in Huila, so it has been placed there. BARBOSA occurs in Antioquia and Santander and therefore appears twice in the list. ARMERO/GUAYABAL has been adopted because Carros y Clásicos confirms that both names appear together on the plate.
 
 **Rule for `is_active`:**
-- The basis is the RUNT dataset of traffic offices (`tipo_actor = 'OT'`, retrieved in full with 7019 monthly reports, as of 14.10.2026). The RUNT data are used only for cross-checking and provide no plate text.
-- A municipio counts as active if at least one traffic office there certified in one of the months January to July 2026 (`certifico = 'SI'`). July 2026 is the last complete month; the incomplete months August and December 2026 do not count.
-- The 7 municipios without a match were checked individually. There were no name discrepancies in the matching. The deciding source was the RUNT vehicle fleet dataset (as of 22.12.2026): if it shows new registrations for 2026, the legend is active.
+- The basis is the RUNT dataset of traffic offices (`tipo_actor = 'OT'`, retrieved in full with 7019 monthly reports, as of 14.10.2026). The RUNT data serve only for cross-checking and do not provide any plate text.
+- A municipio is considered active if at least one traffic office there carried out certification in any of the months from January to July 2026 (`certifico = 'SI'`). July 2026 is the last complete month; the months with incomplete data, August and December 2026, are not counted.
+- The 7 municipios with no match were checked individually. The cross-check revealed no name discrepancies. The deciding factor was the RUNT dataset on the vehicle fleet (as of 22.12.2026): if it shows new registrations for 2026, the legend is active.
 - Additionally active as a result (3): MARIQUITA (Tolima, 4312 registrations), TULUA (Valle del Cauca, 4740), TUNJA (Boyacá, 6337).
-- Still inactive because no current traffic office for registrations is documented (4):
-  - AQUITANIA (Boyacá): no registrations in the vehicle fleet, no ITBOY traffic institute location.
-  - BARAYA (Huila): no registrations in the vehicle fleet; a private directory mentions the closure of the branch office in 2003.
-  - CAMPOALEGRE (Huila): The ITTC institute is listed but did not certify from January to July 2026; the vehicle fleet contains no registrations.
-  - LA UNION (Antioquia): last registrations in the vehicle fleet in 2004.
-- The basic rule still applies to the remaining municipios. ARANZAZU (Caldas) is the only one of them without new registrations in 2026 (last in 2024) and remains active.
-- Where there are several spellings for the same municipio, only the one with the most photo URLs in the catalogue is active (9 municipios). The remaining 11 are inactive: 10 forms documented less often in the catalogue and B/BMEJA, which appears only on Global License Plates. The catalogue date is unsuitable for this because it stands next to the uploader and does not document a year of issue. Which form is issued today is undocumented in all these cases:
+- Still inactive because no current traffic office handling registrations is documented (4):
+  - AQUITANIA (Boyacá): no registrations in the vehicle fleet, no office of the ITBOY traffic institute.
+  - BARAYA (Huila): no registrations in the vehicle fleet; a private directory reports that the branch office closed in 2003.
+  - CAMPOALEGRE (Huila): The ITTC institute is listed but carried out no certification from January to July 2026; the vehicle fleet contains no registrations.
+  - LA UNION (Antioquia): most recent registrations in the vehicle fleet date from 2004.
+- The basic rule continues to apply to the other municipios. ARANZAZU (Caldas) is the only one of them with no new registrations in 2026 (most recently in 2024) and remains active.
+- When there are several spellings for the same municipio, only the one with the most photo URLs in the catalog is active (9 municipios). The other 11 are inactive: 10 forms less frequently documented in the catalog and B/BMEJA, which appears only on Global License Plates. The catalog date is not suitable for this purpose, because it appears next to the uploader and does not document a year of issue. In all of these cases, there is no evidence of which form is issued today:
   - Barrancabermeja: active B/BERMEJA; inactive B/BMEJA
   - Ciudad Bolívar: active C. BOLIVAR; inactive CIUDAD BOLIVAR
   - Floridablanca: active FLORIDABLANCA; inactive FDA. BLANCA
@@ -44,25 +44,25 @@ The place legend still applies (as of December 2026). The bill “Una placa, un 
   - Socorro: active SOCORRO; inactive EL SOCORRO
   - Villa de Leyva: active VILLADELEYVA; inactive V. DE LEYVA
   - Villavicencio: active VILLAVICENCIO; inactive V/VICENCIO
-- Bogotá: BOGOTA D.C. is active; BOGOTA D.E. and STFE DE BOGOTA are historical according to the documented periods. Both also appear in the catalogue.
+- Bogotá: BOGOTA D.C. is active; BOGOTA D.E. and STFE DE BOGOTA are historical based on the documented periods. Both also appear in the catalog.
 
-**Omitted catalogue rows (17 of 247):**
+**Omitted catalog rows (17 of 247):**
 - Plate text without a photo URL (1): EL GUAMO (Guamo, Tolima).
 - Without plate text and without a photo URL (16): AMBORCO-PALERMO (HUILA), BOLIVAR (CAUCA), CAREPA (ANTIOQUIA), CONVENCION (NORTE DE SANTANDER), EL ALISAL (ARAUCA), LA MACARENA (META), LERIDA (TOLIMA), MAICAO (GUAJIRA), MALAMBO (ATLANTICO), PUERTO INIRIDA (GUAINIA), ROVIRA (TOLIMA), SAN JOSE DEL GUAVIARE (GUAVIARE), SAN VICENTE DEL CAGUAN (CAQUETA), SANTA ROSA DEL SUR (BOLIVAR), SARAVENA (ARAUCA), TARQUI (HUILA).
-- No row was omitted because of unclear or ambiguous plate text.
+- No row was omitted on account of unclear or ambiguous plate text.
 
 **Historical, cannot be recorded as a complete list:**
 - Before 1972, departamentos and municipios issued their own plates. 1967–1972: one letter for departamento capitals, two for municipal traffic offices. No complete list of letters.
-- 1972–1988, black plates: two stacked letters denoted the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero or old Caldas are documented by several sources. For public service, Carros y Clásicos names S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
-- From 1988, initially city-related starting series (including BAA Bogotá, MLA Medellín, CAA Cali). Later abandoned.
+- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For public service vehicles, Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
+- From 1988: initially, opening series that evoked the city (among others BAA Bogotá, MLA Medellín, CAA Cali). Later abandoned.
 - Bogotá legends: BOGOTA D.E. until 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. since 2000.
 
 **Gaps:**
-- A legend is missing for 79 of the 292 municipios that are active according to RUNT (certifying traffic office or new registrations in 2026). Newer spellings since about 2010 are hardly covered.
-- Whether a spelling marked as active is still issued in exactly that form today is not officially confirmed.
-- The collectors' list at authorandbookinfo.com is incomplete, contains blanks and alternative mappings, and was not used.
-- An El Tiempo article (2025) names further single letters, but marks them as never uniform or fully official, and was produced with AI assistance. Not used.
-- Cartagena plates can carry CARTAGENA above the series and COLOMBIA below; this is a design variant, not a second code list.
+- A legend is missing for 79 of the 292 municipios that are active according to RUNT (a traffic office carrying out certification, or new registrations in 2026). More recent spellings from about 2010 onward are scarcely recorded.
+- There is no official confirmation of whether a spelling marked as active is still issued in exactly that form today.
+- The collector's list on authorandbookinfo.com is incomplete, contains blanks and “or” mappings, and has not been adopted.
+- An article in El Tiempo (2025) names further individual letters, but describes them as never having been uniform or fully official, and was written with AI assistance. Not adopted.
+- Cartagena plates may bear CARTAGENA above the series and COLOMBIA at the bottom; this is a design variant, not a second list of codes.
 
 ## Sources
 
@@ -82,22 +82,22 @@ The place legend still applies (as of December 2026). The bill “Una placa, un 
 - http://authorandbookinfo.com/kingkong/where/co.htm
 - http://www.worldlicenseplates.com/world/SA_COLO.html
 
-## Collectors' catalogue and cross-checking
-- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (collectors' catalogue, plate text)
-- https://www.flickr.com/groups/placas/ (Flickr group for the catalogue)
+## Collectors' catalog and cross-checking
+- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (collectors' catalog, plate text)
+- https://www.flickr.com/groups/placas/ (Flickr group associated with the catalog)
 - https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (RUNT traffic offices, only for `is_active`)
-- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (RUNT vehicle fleet, new registrations 2026 in Mariquita, Tuluá and Tunja)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (RUNT vehicle fleet, new registrations in 2026 in Mariquita, Tuluá and Tunja)
 - https://simutsas.com/tarifas/ (Tuluá, 2026 fees for first registration)
 - https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, first registration)
 - https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, traffic office)
-- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (ITBOY locations, without Aquitania)
-- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, closure 2003)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (ITBOY offices, without Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, closure in 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, official names)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (archived bill to abolish the place legend)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (shelved bill to abolish the place legend)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
-## Evidence per legend
+## Evidence for each legend
 - ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
 - AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
 - AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/
@@ -329,237 +329,237 @@ The place legend still applies (as of December 2026). The bill “Una placa, un 
 - ZARZAL (Zarzal, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2553866665
 - ZIPAQUIRA (Zipaquirá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2537026231/
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ACACIAS | suffix | letters | Acacías | Meta | yes | Spelling from collectors' catalogue. |
-| AGUACHICA | suffix | letters | Aguachica | Cesar | yes | Spelling from collectors' catalogue. |
-| AGUADAS | suffix | letters | Aguadas | Caldas | yes | Spelling from collectors' catalogue. |
-| AGUAZUL | suffix | letters | Aguazul | Casanare | yes | Spelling from collectors' catalogue. |
-| ALVARADO | suffix | letters | Alvarado | Tolima | yes | Spelling from collectors' catalogue. |
-| ANDALUCIA | suffix | letters | Andalucía | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| ANDES | suffix | letters | Andes | Antioquia | yes | Spelling from collectors' catalogue. |
-| ANSERMA | suffix | letters | Anserma | Caldas | yes | Spelling from collectors' catalogue. |
-| APARTADO | suffix | letters | Apartadó | Antioquia | yes | Spelling from collectors' catalogue. |
-| AQUITANIA | suffix | letters | Aquitania | Boyacá | no | No current traffic office for registrations documented. Spelling from collectors' catalogue. |
-| ARACATACA | suffix | letters | Aracataca | Magdalena | yes | Spelling from collectors' catalogue. |
-| ARANZAZU | suffix | letters | Aranzazu | Caldas | yes | Spelling from collectors' catalogue. |
-| ARAUCA | suffix | letters | Arauca | Arauca | yes | Spelling from collectors' catalogue. |
-| ARJONA | suffix | letters | Arjona | Bolívar | yes | Spelling from collectors' catalogue. |
-| ARMENIA | suffix | letters | Armenia | Quindío | yes | Spelling from collectors' catalogue. |
-| ARMERO/GUAYABAL | suffix | letters | Armero | Tolima | yes | Spelling from collectors' catalogue. |
-| BARANOA | suffix | letters | Baranoa | Atlántico | yes | Spelling from collectors' catalogue. |
-| BARAYA | suffix | letters | Baraya | Huila | no | No current traffic office for registrations documented. Spelling from collectors' catalogue. |
-| BARBOSA | suffix | letters | Barbosa | Antioquia | yes | Same text in several departamentos. Spelling from collectors' catalogue. |
-| BARBOSA | suffix | letters | Barbosa | Santander | yes | Same text in several departamentos. Spelling from collectors' catalogue. |
-| B/BERMEJA | suffix | letters | Barrancabermeja | Santander | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| B/BMEJA | suffix | letters | Barrancabermeja | Santander | no | Further spelling, documented on Global License Plates; form issued today undocumented. |
-| BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | yes | Spelling from collectors' catalogue. |
-| BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | yes | Spelling from collectors' catalogue. |
-| BELLO | suffix | letters | Bello | Antioquia | yes | Spelling from collectors' catalogue. |
-| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | yes | Spelling from collectors' catalogue. |
-| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | no | Historical until 1991. Spelling from collectors' catalogue. |
-| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | no | Historical 1991–2000. Spelling from collectors' catalogue. |
-| BOSCONIA | suffix | letters | Bosconia | Cesar | yes | Spelling from collectors' catalogue. |
-| BUCARAMANGA | suffix | letters | Bucaramanga | Santander | yes | Spelling from collectors' catalogue. |
-| BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| BUESACO | suffix | letters | Buesaco | Nariño | yes | Spelling from collectors' catalogue. |
-| BUGA | suffix | letters | Guadalajara de Buga | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| CAICEDONIA | suffix | letters | Caicedonia | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| CALARCA | suffix | letters | Calarcá | Quindío | yes | Spelling from collectors' catalogue. |
-| CALDAS | suffix | letters | Caldas | Antioquia | yes | Spelling from collectors' catalogue. |
-| CALI | suffix | letters | Santiago de Cali | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| CAMPOALEGRE | suffix | letters | Campoalegre | Huila | no | No current traffic office for registrations documented. Spelling from collectors' catalogue. |
-| CALOTO | suffix | letters | Caloto | Cauca | yes | Spelling from collectors' catalogue. |
-| CANDELARIA | suffix | letters | Candelaria | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| CAQUEZA | suffix | letters | Cáqueza | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| CARMEN BOL. | suffix | letters | El Carmen de Bolívar | Bolívar | yes | Spelling from collectors' catalogue. |
-| CARTAGENA | suffix | letters | Cartagena de Indias | Bolívar | yes | Spelling from collectors' catalogue. |
-| CARTAGO | suffix | letters | Cartago | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| CAUCASIA | suffix | letters | Caucasia | Antioquia | yes | Spelling from collectors' catalogue. |
-| CERETE | suffix | letters | Cereté | Córdoba | yes | Spelling from collectors' catalogue. |
-| CHACHAGUI | suffix | letters | Chachagüí | Nariño | yes | Spelling from collectors' catalogue. |
-| CHAPARRAL | suffix | letters | Chaparral | Tolima | yes | Spelling from collectors' catalogue. |
-| CHARALA | suffix | letters | Charalá | Santander | yes | Spelling from collectors' catalogue. |
-| CHIA | suffix | letters | Chía | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| CHINCHINA | suffix | letters | Chinchiná | Caldas | yes | Spelling from collectors' catalogue. |
-| CHINU | suffix | letters | Chinú | Córdoba | yes | Spelling from collectors' catalogue. |
-| CHIQUINQUIRA | suffix | letters | Chiquinquirá | Boyacá | yes | Spelling from collectors' catalogue. |
-| CHOCONTA | suffix | letters | Chocontá | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| CIENAGA | suffix | letters | Ciénaga | Magdalena | yes | Spelling from collectors' catalogue. |
-| CIRCASIA | suffix | letters | Circasia | Quindío | yes | Spelling from collectors' catalogue. |
-| C. BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| CIUDAD BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| CLEMENCIA | suffix | letters | Clemencia | Bolívar | yes | Spelling from collectors' catalogue. |
-| CODAZZI | suffix | letters | Agustín Codazzi | Cesar | yes | Spelling from collectors' catalogue. |
-| COMBITA | suffix | letters | Cómbita | Boyacá | yes | Spelling from collectors' catalogue. |
-| COPACABANA | suffix | letters | Copacabana | Antioquia | yes | Spelling from collectors' catalogue. |
-| COROZAL | suffix | letters | Corozal | Sucre | yes | Spelling from collectors' catalogue. |
-| COTA | suffix | letters | Cota | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| CUCUTA | suffix | letters | San José de Cúcuta | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| DOSQUEBRADAS | suffix | letters | Dosquebradas | Risaralda | yes | Spelling from collectors' catalogue. |
-| DUITAMA | suffix | letters | Duitama | Boyacá | yes | Spelling from collectors' catalogue. |
-| EL BANCO | suffix | letters | El Banco | Magdalena | yes | Spelling from collectors' catalogue. |
-| EL BORDO | suffix | letters | Patía | Cauca | yes | Spelling from collectors' catalogue. |
-| EL CERRITO | suffix | letters | El Cerrito | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| EL ROSAL | suffix | letters | El Rosal | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| EL TAMBO | suffix | letters | El Tambo | Cauca | yes | Spelling from collectors' catalogue. |
-| EL ZULIA | suffix | letters | El Zulia | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| ENVIGADO | suffix | letters | Envigado | Antioquia | yes | Spelling from collectors' catalogue. |
-| ESPINAL | suffix | letters | Espinal | Tolima | yes | Spelling from collectors' catalogue. |
-| FACATATIVA | suffix | letters | Facatativá | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| FLORENCIA | suffix | letters | Florencia | Caquetá | yes | Spelling from collectors' catalogue. |
-| FLORIDA | suffix | letters | Florida | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| FDA. BLANCA | suffix | letters | Floridablanca | Santander | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| FLORIDABLANCA | suffix | letters | Floridablanca | Santander | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| FRESNO | suffix | letters | Fresno | Tolima | yes | Spelling from collectors' catalogue. |
-| FRONTINO | suffix | letters | Frontino | Antioquia | yes | Spelling from collectors' catalogue. |
-| FUNDACION | suffix | letters | Fundación | Magdalena | yes | Spelling from collectors' catalogue. |
-| FUNZA | suffix | letters | Funza | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| FUSAGASUGA | suffix | letters | Fusagasugá | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| GALAPA | suffix | letters | Galapa | Atlántico | yes | Spelling from collectors' catalogue. |
-| GARZON | suffix | letters | Garzón | Huila | yes | Spelling from collectors' catalogue. |
-| GIRARDOT | suffix | letters | Girardot | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| GIRARDOTA | suffix | letters | Girardota | Antioquia | yes | Spelling from collectors' catalogue. |
-| GIRON | suffix | letters | Girón | Santander | yes | Spelling from collectors' catalogue. |
-| GRANADA | suffix | letters | Granada | Meta | yes | Spelling from collectors' catalogue. |
-| GUACARI | suffix | letters | Guacarí | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| GUACHUCAL | suffix | letters | Guachucal | Nariño | yes | Spelling from collectors' catalogue. |
-| GUADALUPE | suffix | letters | Guadalupe | Huila | yes | Spelling from collectors' catalogue. |
-| GUAMAL | suffix | letters | Guamal | Meta | yes | Spelling from collectors' catalogue. |
-| GUAMO | suffix | letters | Guamo | Tolima | yes | Spelling from collectors' catalogue. |
-| GUARNE | suffix | letters | Guarne | Antioquia | yes | Spelling from collectors' catalogue. |
-| GUATEQUE | suffix | letters | Guateque | Boyacá | yes | Spelling from collectors' catalogue. |
-| HATONUEVO | suffix | letters | Hatonuevo | La Guajira | yes | Spelling from collectors' catalogue. |
-| HONDA | suffix | letters | Honda | Tolima | yes | Spelling from collectors' catalogue. |
-| IBAGUE | suffix | letters | Ibagué | Tolima | yes | Spelling from collectors' catalogue. |
-| IMUES | suffix | letters | Imués | Nariño | yes | Spelling from collectors' catalogue. |
-| IPIALES | suffix | letters | Ipiales | Nariño | yes | Spelling from collectors' catalogue. |
-| ISTMINA | suffix | letters | Istmina | Chocó | yes | Spelling from collectors' catalogue. |
-| ITAGUI | suffix | letters | Itagüí | Antioquia | yes | Spelling from collectors' catalogue. |
-| JAMUNDI | suffix | letters | Jamundí | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| LA CALERA | suffix | letters | La Calera | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| LA CEJA | suffix | letters | La Ceja | Antioquia | yes | Spelling from collectors' catalogue. |
-| LA DORADA | suffix | letters | La Dorada | Caldas | yes | Spelling from collectors' catalogue. |
-| LA ESTRELLA | suffix | letters | La Estrella | Antioquia | yes | Spelling from collectors' catalogue. |
-| LA PAZ | suffix | letters | La Paz | Cesar | yes | Spelling from collectors' catalogue. |
-| LA PLATA | suffix | letters | La Plata | Huila | yes | Spelling from collectors' catalogue. |
-| LA TEBAIDA | suffix | letters | La Tebaida | Quindío | yes | Spelling from collectors' catalogue. |
-| LA UNION | suffix | letters | La Unión | Antioquia | no | No current traffic office for registrations documented. Spelling from collectors' catalogue. |
-| LA UNION V. | suffix | letters | La Unión | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| LA VIRGINIA | suffix | letters | La Virginia | Risaralda | yes | Spelling from collectors' catalogue. |
-| LETICIA | suffix | letters | Leticia | Amazonas | yes | Spelling from collectors' catalogue. |
-| LIBANO | suffix | letters | Líbano | Tolima | yes | Spelling from collectors' catalogue. |
-| LORICA | suffix | letters | Lorica | Córdoba | yes | Spelling from collectors' catalogue. |
-| LOS PATIOS | suffix | letters | Los Patios | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| MAGANGUE | suffix | letters | Magangué | Bolívar | yes | Spelling from collectors' catalogue. |
-| MALAGA | suffix | letters | Málaga | Santander | yes | Spelling from collectors' catalogue. |
-| MANIZALES | suffix | letters | Manizales | Caldas | yes | Spelling from collectors' catalogue. |
-| MANZANARES | suffix | letters | Manzanares | Caldas | yes | Spelling from collectors' catalogue. |
-| MARINILLA | suffix | letters | Marinilla | Antioquia | yes | Spelling from collectors' catalogue. |
-| MARIQUITA | suffix | letters | San Sebastián de Mariquita | Tolima | yes | Spelling from collectors' catalogue. |
-| MEDELLIN | suffix | letters | Medellín | Antioquia | yes | Spelling from collectors' catalogue. |
-| MELGAR | suffix | letters | Melgar | Tolima | yes | Spelling from collectors' catalogue. |
-| MIRAFLORES | suffix | letters | Miraflores | Boyacá | yes | Spelling from collectors' catalogue. |
-| MIRANDA | suffix | letters | Miranda | Cauca | yes | Spelling from collectors' catalogue. |
-| MOCOA | suffix | letters | Mocoa | Putumayo | yes | Spelling from collectors' catalogue. |
-| MOMPOS | suffix | letters | Santa Cruz de Mompox | Bolívar | yes | Spelling from collectors' catalogue. |
-| MONIQUIRA | suffix | letters | Moniquirá | Boyacá | yes | Spelling from collectors' catalogue. |
-| MONTERIA | suffix | letters | Montería | Córdoba | yes | Spelling from collectors' catalogue. |
-| MOSQUERA | suffix | letters | Mosquera | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| NARINO N. | suffix | letters | Nariño | Nariño | yes | Spelling from collectors' catalogue. |
-| NEIVA | suffix | letters | Neiva | Huila | yes | Spelling from collectors' catalogue. |
-| NOBSA | suffix | letters | Nobsa | Boyacá | yes | Spelling from collectors' catalogue. |
-| OCAÑA | suffix | letters | Ocaña | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| ORITO | suffix | letters | Orito | Putumayo | yes | Spelling from collectors' catalogue. |
-| PACHO | suffix | letters | Pacho | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| PAIPA | suffix | letters | Paipa | Boyacá | yes | Spelling from collectors' catalogue. |
-| PALERMO | suffix | letters | Palermo | Huila | yes | Spelling from collectors' catalogue. |
-| PALMIRA | suffix | letters | Palmira | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| PAMPLONA | suffix | letters | Pamplona | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| PASTO | suffix | letters | Pasto | Nariño | yes | Spelling from collectors' catalogue. |
-| PAUJIL | suffix | letters | El Paujíl | Caquetá | yes | Spelling from collectors' catalogue. |
-| PEREIRA | suffix | letters | Pereira | Risaralda | yes | Spelling from collectors' catalogue. |
-| PIEDECUESTA | suffix | letters | Piedecuesta | Santander | yes | Spelling from collectors' catalogue. |
-| PIENDAMO | suffix | letters | Piendamó-Tunía | Cauca | yes | Spelling from collectors' catalogue. |
-| PITALITO | suffix | letters | Pitalito | Huila | yes | Spelling from collectors' catalogue. |
-| PLANETA RICA | suffix | letters | Planeta Rica | Córdoba | yes | Spelling from collectors' catalogue. |
-| PLATO | suffix | letters | Plato | Magdalena | yes | Spelling from collectors' catalogue. |
-| POPAYAN | suffix | letters | Popayán | Cauca | yes | Spelling from collectors' catalogue. |
-| PRADERA | suffix | letters | Pradera | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| PTO. ASIS | suffix | letters | Puerto Asís | Putumayo | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| PUERTO ASIS | suffix | letters | Puerto Asís | Putumayo | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| PUERTO BERRIO | suffix | letters | Puerto Berrío | Antioquia | yes | Spelling from collectors' catalogue. |
-| PTO. BOYACA | suffix | letters | Puerto Boyacá | Boyacá | yes | Spelling from collectors' catalogue. |
-| PTO. CARREÑO | suffix | letters | Puerto Carreño | Vichada | yes | Spelling from collectors' catalogue. |
-| PTO. COLOMBIA | suffix | letters | Puerto Colombia | Atlántico | yes | Spelling from collectors' catalogue. |
-| PTO TEJADA | suffix | letters | Puerto Tejada | Cauca | yes | Spelling from collectors' catalogue. |
-| PUPIALES | suffix | letters | Pupiales | Nariño | yes | Spelling from collectors' catalogue. |
-| PURIFICACION | suffix | letters | Purificación | Tolima | yes | Spelling from collectors' catalogue. |
-| QUIBDO | suffix | letters | Quibdó | Chocó | yes | Spelling from collectors' catalogue. |
-| QUIMBAYA | suffix | letters | Quimbaya | Quindío | yes | Spelling from collectors' catalogue. |
-| RAMIRIQUI | suffix | letters | Ramiriquí | Boyacá | yes | Spelling from collectors' catalogue. |
-| RESTREPO | suffix | letters | Restrepo | Meta | yes | Spelling from collectors' catalogue. |
-| RICAURTE | suffix | letters | Ricaurte | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| RIOHACHA | suffix | letters | Riohacha | La Guajira | yes | Spelling from collectors' catalogue. |
-| RIONEGRO | suffix | letters | Rionegro | Antioquia | yes | Spelling from collectors' catalogue. |
-| RIOSUCIO | suffix | letters | Riosucio | Caldas | yes | Spelling from collectors' catalogue. |
-| RIVERA | suffix | letters | Rivera | Huila | yes | Spelling from collectors' catalogue. |
-| ROLDANILLO | suffix | letters | Roldanillo | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| SABANAGRANDE | suffix | letters | Sabanagrande | Atlántico | yes | Spelling from collectors' catalogue. |
-| SABANETA | suffix | letters | Sabaneta | Antioquia | yes | Spelling from collectors' catalogue. |
-| SABOYA | suffix | letters | Saboyá | Boyacá | yes | Spelling from collectors' catalogue. |
-| SAHAGUN | suffix | letters | Sahagún | Córdoba | yes | Spelling from collectors' catalogue. |
-| SALAMINA | suffix | letters | Salamina | Caldas | yes | Spelling from collectors' catalogue. |
-| SAMANIEGO | suffix | letters | Samaniego | Nariño | yes | Spelling from collectors' catalogue. |
-| SAMPUES | suffix | letters | Sampués | Sucre | yes | Spelling from collectors' catalogue. |
-| EL SANTUARIO | suffix | letters | El Santuario | Antioquia | yes | Spelling from collectors' catalogue. |
-| S. ANDRES ISLA | suffix | letters | San Andrés | Archipiélago de San Andrés, Providencia y Santa Catalina | yes | Spelling from collectors' catalogue. |
-| SAN GIL | suffix | letters | San Gil | Santander | yes | Spelling from collectors' catalogue. |
-| SAN JUAN NEP | suffix | letters | San Juan Nepomuceno | Bolívar | yes | Spelling from collectors' catalogue. |
-| S. V. CHUCURI | suffix | letters | San Vicente de Chucurí | Santander | yes | Spelling from collectors' catalogue. |
-| SANDONA | suffix | letters | Sandoná | Nariño | yes | Spelling from collectors' catalogue. |
-| SANTA MARTA | suffix | letters | Santa Marta | Magdalena | yes | Spelling from collectors' catalogue. |
-| S. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| STA. R. CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| STA. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| STA R. DE CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| STA. ROSA OSOS | suffix | letters | Santa Rosa de Osos | Antioquia | yes | Spelling from collectors' catalogue. |
-| STA ROSA VTBO | suffix | letters | Santa Rosa de Viterbo | Boyacá | yes | Spelling from collectors' catalogue. |
-| STAFE DE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| STAFE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| S. QUILICHAO | suffix | letters | Santander de Quilichao | Cauca | yes | Spelling from collectors' catalogue. |
-| SEVILLA | suffix | letters | Sevilla | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| SINCELEJO | suffix | letters | Sincelejo | Sucre | yes | Spelling from collectors' catalogue. |
-| SOACHA | suffix | letters | Soacha | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| SOATA | suffix | letters | Soatá | Boyacá | yes | Spelling from collectors' catalogue. |
-| SOCORRO | suffix | letters | Socorro | Santander | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| EL SOCORRO | suffix | letters | Socorro | Santander | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| SOGAMOSO | suffix | letters | Sogamoso | Boyacá | yes | Spelling from collectors' catalogue. |
-| SOLEDAD | suffix | letters | Soledad | Atlántico | yes | Spelling from collectors' catalogue. |
-| SONSON | suffix | letters | Sonsón | Antioquia | yes | Spelling from collectors' catalogue. |
-| TIMANA | suffix | letters | Timaná | Huila | yes | Spelling from collectors' catalogue. |
-| TIMBIO | suffix | letters | Timbío | Cauca | yes | Spelling from collectors' catalogue. |
-| TULUA | suffix | letters | Tuluá | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| TUMACO | suffix | letters | San Andrés de Tumaco | Nariño | yes | Spelling from collectors' catalogue. |
-| TUNJA | suffix | letters | Tunja | Boyacá | yes | Spelling from collectors' catalogue. |
-| TUQUERRES | suffix | letters | Túquerres | Nariño | yes | Spelling from collectors' catalogue. |
-| TURBACO | suffix | letters | Turbaco | Bolívar | yes | Spelling from collectors' catalogue. |
-| TURBO | suffix | letters | Turbo | Antioquia | yes | Spelling from collectors' catalogue. |
-| UBATE | suffix | letters | Villa de San Diego de Ubaté | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| URRAO | suffix | letters | Urrao | Antioquia | yes | Spelling from collectors' catalogue. |
-| VALLEDUPAR | suffix | letters | Valledupar | Cesar | yes | Spelling from collectors' catalogue. |
-| VELEZ | suffix | letters | Vélez | Santander | yes | Spelling from collectors' catalogue. |
-| VILLADELEYVA | suffix | letters | Villa de Leyva | Boyacá | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| V. DE LEYVA | suffix | letters | Villa de Leyva | Boyacá | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| V. DEL ROSARIO | suffix | letters | Villa del Rosario | Norte de Santander | yes | Spelling from collectors' catalogue. |
-| VILLAMARIA | suffix | letters | Villamaría | Caldas | yes | Spelling from collectors' catalogue. |
-| V/VICENCIO | suffix | letters | Villavicencio | Meta | no | Spelling documented less often in the collectors' catalogue; form issued today undocumented. |
-| VILLAVICENCIO | suffix | letters | Villavicencio | Meta | yes | Spelling documented most often in the collectors' catalogue; form issued today undocumented. |
-| VILLETA | suffix | letters | Villeta | Cundinamarca | yes | Spelling from collectors' catalogue. |
-| YARUMAL | suffix | letters | Yarumal | Antioquia | yes | Spelling from collectors' catalogue. |
-| YOPAL | suffix | letters | Yopal | Casanare | yes | Spelling from collectors' catalogue. |
-| YUMBO | suffix | letters | Yumbo | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| ZARZAL | suffix | letters | Zarzal | Valle del Cauca | yes | Spelling from collectors' catalogue. |
-| ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | yes | Spelling from collectors' catalogue. |
+| ACACIAS | suffix | letters | Acacías | Meta | yes | Spelling from the collectors' catalog. |
+| AGUACHICA | suffix | letters | Aguachica | Cesar | yes | Spelling from the collectors' catalog. |
+| AGUADAS | suffix | letters | Aguadas | Caldas | yes | Spelling from the collectors' catalog. |
+| AGUAZUL | suffix | letters | Aguazul | Casanare | yes | Spelling from the collectors' catalog. |
+| ALVARADO | suffix | letters | Alvarado | Tolima | yes | Spelling from the collectors' catalog. |
+| ANDALUCIA | suffix | letters | Andalucía | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| ANDES | suffix | letters | Andes | Antioquia | yes | Spelling from the collectors' catalog. |
+| ANSERMA | suffix | letters | Anserma | Caldas | yes | Spelling from the collectors' catalog. |
+| APARTADO | suffix | letters | Apartadó | Antioquia | yes | Spelling from the collectors' catalog. |
+| AQUITANIA | suffix | letters | Aquitania | Boyacá | no | No current traffic office handling registrations is documented. Spelling from the collectors' catalog. |
+| ARACATACA | suffix | letters | Aracataca | Magdalena | yes | Spelling from the collectors' catalog. |
+| ARANZAZU | suffix | letters | Aranzazu | Caldas | yes | Spelling from the collectors' catalog. |
+| ARAUCA | suffix | letters | Arauca | Arauca | yes | Spelling from the collectors' catalog. |
+| ARJONA | suffix | letters | Arjona | Bolívar | yes | Spelling from the collectors' catalog. |
+| ARMENIA | suffix | letters | Armenia | Quindío | yes | Spelling from the collectors' catalog. |
+| ARMERO/GUAYABAL | suffix | letters | Armero | Tolima | yes | Spelling from the collectors' catalog. |
+| BARANOA | suffix | letters | Baranoa | Atlántico | yes | Spelling from the collectors' catalog. |
+| BARAYA | suffix | letters | Baraya | Huila | no | No current traffic office handling registrations is documented. Spelling from the collectors' catalog. |
+| BARBOSA | suffix | letters | Barbosa | Antioquia | yes | Same text in several departamentos. Spelling from the collectors' catalog. |
+| BARBOSA | suffix | letters | Barbosa | Santander | yes | Same text in several departamentos. Spelling from the collectors' catalog. |
+| B/BERMEJA | suffix | letters | Barrancabermeja | Santander | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| B/BMEJA | suffix | letters | Barrancabermeja | Santander | no | Another spelling, documented on Global License Plates; form issued today undocumented. |
+| BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | yes | Spelling from the collectors' catalog. |
+| BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | yes | Spelling from the collectors' catalog. |
+| BELLO | suffix | letters | Bello | Antioquia | yes | Spelling from the collectors' catalog. |
+| BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | yes | Spelling from the collectors' catalog. |
+| BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | no | Historical, until 1991. Spelling from the collectors' catalog. |
+| STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | no | Historical 1991–2000. Spelling from the collectors' catalog. |
+| BOSCONIA | suffix | letters | Bosconia | Cesar | yes | Spelling from the collectors' catalog. |
+| BUCARAMANGA | suffix | letters | Bucaramanga | Santander | yes | Spelling from the collectors' catalog. |
+| BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| BUESACO | suffix | letters | Buesaco | Nariño | yes | Spelling from the collectors' catalog. |
+| BUGA | suffix | letters | Guadalajara de Buga | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| CAICEDONIA | suffix | letters | Caicedonia | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| CALARCA | suffix | letters | Calarcá | Quindío | yes | Spelling from the collectors' catalog. |
+| CALDAS | suffix | letters | Caldas | Antioquia | yes | Spelling from the collectors' catalog. |
+| CALI | suffix | letters | Santiago de Cali | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| CAMPOALEGRE | suffix | letters | Campoalegre | Huila | no | No current traffic office handling registrations is documented. Spelling from the collectors' catalog. |
+| CALOTO | suffix | letters | Caloto | Cauca | yes | Spelling from the collectors' catalog. |
+| CANDELARIA | suffix | letters | Candelaria | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| CAQUEZA | suffix | letters | Cáqueza | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| CARMEN BOL. | suffix | letters | El Carmen de Bolívar | Bolívar | yes | Spelling from the collectors' catalog. |
+| CARTAGENA | suffix | letters | Cartagena de Indias | Bolívar | yes | Spelling from the collectors' catalog. |
+| CARTAGO | suffix | letters | Cartago | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| CAUCASIA | suffix | letters | Caucasia | Antioquia | yes | Spelling from the collectors' catalog. |
+| CERETE | suffix | letters | Cereté | Córdoba | yes | Spelling from the collectors' catalog. |
+| CHACHAGUI | suffix | letters | Chachagüí | Nariño | yes | Spelling from the collectors' catalog. |
+| CHAPARRAL | suffix | letters | Chaparral | Tolima | yes | Spelling from the collectors' catalog. |
+| CHARALA | suffix | letters | Charalá | Santander | yes | Spelling from the collectors' catalog. |
+| CHIA | suffix | letters | Chía | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| CHINCHINA | suffix | letters | Chinchiná | Caldas | yes | Spelling from the collectors' catalog. |
+| CHINU | suffix | letters | Chinú | Córdoba | yes | Spelling from the collectors' catalog. |
+| CHIQUINQUIRA | suffix | letters | Chiquinquirá | Boyacá | yes | Spelling from the collectors' catalog. |
+| CHOCONTA | suffix | letters | Chocontá | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| CIENAGA | suffix | letters | Ciénaga | Magdalena | yes | Spelling from the collectors' catalog. |
+| CIRCASIA | suffix | letters | Circasia | Quindío | yes | Spelling from the collectors' catalog. |
+| C. BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| CIUDAD BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| CLEMENCIA | suffix | letters | Clemencia | Bolívar | yes | Spelling from the collectors' catalog. |
+| CODAZZI | suffix | letters | Agustín Codazzi | Cesar | yes | Spelling from the collectors' catalog. |
+| COMBITA | suffix | letters | Cómbita | Boyacá | yes | Spelling from the collectors' catalog. |
+| COPACABANA | suffix | letters | Copacabana | Antioquia | yes | Spelling from the collectors' catalog. |
+| COROZAL | suffix | letters | Corozal | Sucre | yes | Spelling from the collectors' catalog. |
+| COTA | suffix | letters | Cota | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| CUCUTA | suffix | letters | San José de Cúcuta | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| DOSQUEBRADAS | suffix | letters | Dosquebradas | Risaralda | yes | Spelling from the collectors' catalog. |
+| DUITAMA | suffix | letters | Duitama | Boyacá | yes | Spelling from the collectors' catalog. |
+| EL BANCO | suffix | letters | El Banco | Magdalena | yes | Spelling from the collectors' catalog. |
+| EL BORDO | suffix | letters | Patía | Cauca | yes | Spelling from the collectors' catalog. |
+| EL CERRITO | suffix | letters | El Cerrito | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| EL ROSAL | suffix | letters | El Rosal | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| EL TAMBO | suffix | letters | El Tambo | Cauca | yes | Spelling from the collectors' catalog. |
+| EL ZULIA | suffix | letters | El Zulia | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| ENVIGADO | suffix | letters | Envigado | Antioquia | yes | Spelling from the collectors' catalog. |
+| ESPINAL | suffix | letters | Espinal | Tolima | yes | Spelling from the collectors' catalog. |
+| FACATATIVA | suffix | letters | Facatativá | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| FLORENCIA | suffix | letters | Florencia | Caquetá | yes | Spelling from the collectors' catalog. |
+| FLORIDA | suffix | letters | Florida | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| FDA. BLANCA | suffix | letters | Floridablanca | Santander | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| FLORIDABLANCA | suffix | letters | Floridablanca | Santander | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| FRESNO | suffix | letters | Fresno | Tolima | yes | Spelling from the collectors' catalog. |
+| FRONTINO | suffix | letters | Frontino | Antioquia | yes | Spelling from the collectors' catalog. |
+| FUNDACION | suffix | letters | Fundación | Magdalena | yes | Spelling from the collectors' catalog. |
+| FUNZA | suffix | letters | Funza | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| FUSAGASUGA | suffix | letters | Fusagasugá | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| GALAPA | suffix | letters | Galapa | Atlántico | yes | Spelling from the collectors' catalog. |
+| GARZON | suffix | letters | Garzón | Huila | yes | Spelling from the collectors' catalog. |
+| GIRARDOT | suffix | letters | Girardot | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| GIRARDOTA | suffix | letters | Girardota | Antioquia | yes | Spelling from the collectors' catalog. |
+| GIRON | suffix | letters | Girón | Santander | yes | Spelling from the collectors' catalog. |
+| GRANADA | suffix | letters | Granada | Meta | yes | Spelling from the collectors' catalog. |
+| GUACARI | suffix | letters | Guacarí | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| GUACHUCAL | suffix | letters | Guachucal | Nariño | yes | Spelling from the collectors' catalog. |
+| GUADALUPE | suffix | letters | Guadalupe | Huila | yes | Spelling from the collectors' catalog. |
+| GUAMAL | suffix | letters | Guamal | Meta | yes | Spelling from the collectors' catalog. |
+| GUAMO | suffix | letters | Guamo | Tolima | yes | Spelling from the collectors' catalog. |
+| GUARNE | suffix | letters | Guarne | Antioquia | yes | Spelling from the collectors' catalog. |
+| GUATEQUE | suffix | letters | Guateque | Boyacá | yes | Spelling from the collectors' catalog. |
+| HATONUEVO | suffix | letters | Hatonuevo | La Guajira | yes | Spelling from the collectors' catalog. |
+| HONDA | suffix | letters | Honda | Tolima | yes | Spelling from the collectors' catalog. |
+| IBAGUE | suffix | letters | Ibagué | Tolima | yes | Spelling from the collectors' catalog. |
+| IMUES | suffix | letters | Imués | Nariño | yes | Spelling from the collectors' catalog. |
+| IPIALES | suffix | letters | Ipiales | Nariño | yes | Spelling from the collectors' catalog. |
+| ISTMINA | suffix | letters | Istmina | Chocó | yes | Spelling from the collectors' catalog. |
+| ITAGUI | suffix | letters | Itagüí | Antioquia | yes | Spelling from the collectors' catalog. |
+| JAMUNDI | suffix | letters | Jamundí | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| LA CALERA | suffix | letters | La Calera | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| LA CEJA | suffix | letters | La Ceja | Antioquia | yes | Spelling from the collectors' catalog. |
+| LA DORADA | suffix | letters | La Dorada | Caldas | yes | Spelling from the collectors' catalog. |
+| LA ESTRELLA | suffix | letters | La Estrella | Antioquia | yes | Spelling from the collectors' catalog. |
+| LA PAZ | suffix | letters | La Paz | Cesar | yes | Spelling from the collectors' catalog. |
+| LA PLATA | suffix | letters | La Plata | Huila | yes | Spelling from the collectors' catalog. |
+| LA TEBAIDA | suffix | letters | La Tebaida | Quindío | yes | Spelling from the collectors' catalog. |
+| LA UNION | suffix | letters | La Unión | Antioquia | no | No current traffic office handling registrations is documented. Spelling from the collectors' catalog. |
+| LA UNION V. | suffix | letters | La Unión | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| LA VIRGINIA | suffix | letters | La Virginia | Risaralda | yes | Spelling from the collectors' catalog. |
+| LETICIA | suffix | letters | Leticia | Amazonas | yes | Spelling from the collectors' catalog. |
+| LIBANO | suffix | letters | Líbano | Tolima | yes | Spelling from the collectors' catalog. |
+| LORICA | suffix | letters | Lorica | Córdoba | yes | Spelling from the collectors' catalog. |
+| LOS PATIOS | suffix | letters | Los Patios | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| MAGANGUE | suffix | letters | Magangué | Bolívar | yes | Spelling from the collectors' catalog. |
+| MALAGA | suffix | letters | Málaga | Santander | yes | Spelling from the collectors' catalog. |
+| MANIZALES | suffix | letters | Manizales | Caldas | yes | Spelling from the collectors' catalog. |
+| MANZANARES | suffix | letters | Manzanares | Caldas | yes | Spelling from the collectors' catalog. |
+| MARINILLA | suffix | letters | Marinilla | Antioquia | yes | Spelling from the collectors' catalog. |
+| MARIQUITA | suffix | letters | San Sebastián de Mariquita | Tolima | yes | Spelling from the collectors' catalog. |
+| MEDELLIN | suffix | letters | Medellín | Antioquia | yes | Spelling from the collectors' catalog. |
+| MELGAR | suffix | letters | Melgar | Tolima | yes | Spelling from the collectors' catalog. |
+| MIRAFLORES | suffix | letters | Miraflores | Boyacá | yes | Spelling from the collectors' catalog. |
+| MIRANDA | suffix | letters | Miranda | Cauca | yes | Spelling from the collectors' catalog. |
+| MOCOA | suffix | letters | Mocoa | Putumayo | yes | Spelling from the collectors' catalog. |
+| MOMPOS | suffix | letters | Santa Cruz de Mompox | Bolívar | yes | Spelling from the collectors' catalog. |
+| MONIQUIRA | suffix | letters | Moniquirá | Boyacá | yes | Spelling from the collectors' catalog. |
+| MONTERIA | suffix | letters | Montería | Córdoba | yes | Spelling from the collectors' catalog. |
+| MOSQUERA | suffix | letters | Mosquera | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| NARINO N. | suffix | letters | Nariño | Nariño | yes | Spelling from the collectors' catalog. |
+| NEIVA | suffix | letters | Neiva | Huila | yes | Spelling from the collectors' catalog. |
+| NOBSA | suffix | letters | Nobsa | Boyacá | yes | Spelling from the collectors' catalog. |
+| OCAÑA | suffix | letters | Ocaña | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| ORITO | suffix | letters | Orito | Putumayo | yes | Spelling from the collectors' catalog. |
+| PACHO | suffix | letters | Pacho | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| PAIPA | suffix | letters | Paipa | Boyacá | yes | Spelling from the collectors' catalog. |
+| PALERMO | suffix | letters | Palermo | Huila | yes | Spelling from the collectors' catalog. |
+| PALMIRA | suffix | letters | Palmira | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| PAMPLONA | suffix | letters | Pamplona | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| PASTO | suffix | letters | Pasto | Nariño | yes | Spelling from the collectors' catalog. |
+| PAUJIL | suffix | letters | El Paujíl | Caquetá | yes | Spelling from the collectors' catalog. |
+| PEREIRA | suffix | letters | Pereira | Risaralda | yes | Spelling from the collectors' catalog. |
+| PIEDECUESTA | suffix | letters | Piedecuesta | Santander | yes | Spelling from the collectors' catalog. |
+| PIENDAMO | suffix | letters | Piendamó-Tunía | Cauca | yes | Spelling from the collectors' catalog. |
+| PITALITO | suffix | letters | Pitalito | Huila | yes | Spelling from the collectors' catalog. |
+| PLANETA RICA | suffix | letters | Planeta Rica | Córdoba | yes | Spelling from the collectors' catalog. |
+| PLATO | suffix | letters | Plato | Magdalena | yes | Spelling from the collectors' catalog. |
+| POPAYAN | suffix | letters | Popayán | Cauca | yes | Spelling from the collectors' catalog. |
+| PRADERA | suffix | letters | Pradera | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| PTO. ASIS | suffix | letters | Puerto Asís | Putumayo | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| PUERTO ASIS | suffix | letters | Puerto Asís | Putumayo | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| PUERTO BERRIO | suffix | letters | Puerto Berrío | Antioquia | yes | Spelling from the collectors' catalog. |
+| PTO. BOYACA | suffix | letters | Puerto Boyacá | Boyacá | yes | Spelling from the collectors' catalog. |
+| PTO. CARREÑO | suffix | letters | Puerto Carreño | Vichada | yes | Spelling from the collectors' catalog. |
+| PTO. COLOMBIA | suffix | letters | Puerto Colombia | Atlántico | yes | Spelling from the collectors' catalog. |
+| PTO TEJADA | suffix | letters | Puerto Tejada | Cauca | yes | Spelling from the collectors' catalog. |
+| PUPIALES | suffix | letters | Pupiales | Nariño | yes | Spelling from the collectors' catalog. |
+| PURIFICACION | suffix | letters | Purificación | Tolima | yes | Spelling from the collectors' catalog. |
+| QUIBDO | suffix | letters | Quibdó | Chocó | yes | Spelling from the collectors' catalog. |
+| QUIMBAYA | suffix | letters | Quimbaya | Quindío | yes | Spelling from the collectors' catalog. |
+| RAMIRIQUI | suffix | letters | Ramiriquí | Boyacá | yes | Spelling from the collectors' catalog. |
+| RESTREPO | suffix | letters | Restrepo | Meta | yes | Spelling from the collectors' catalog. |
+| RICAURTE | suffix | letters | Ricaurte | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| RIOHACHA | suffix | letters | Riohacha | La Guajira | yes | Spelling from the collectors' catalog. |
+| RIONEGRO | suffix | letters | Rionegro | Antioquia | yes | Spelling from the collectors' catalog. |
+| RIOSUCIO | suffix | letters | Riosucio | Caldas | yes | Spelling from the collectors' catalog. |
+| RIVERA | suffix | letters | Rivera | Huila | yes | Spelling from the collectors' catalog. |
+| ROLDANILLO | suffix | letters | Roldanillo | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| SABANAGRANDE | suffix | letters | Sabanagrande | Atlántico | yes | Spelling from the collectors' catalog. |
+| SABANETA | suffix | letters | Sabaneta | Antioquia | yes | Spelling from the collectors' catalog. |
+| SABOYA | suffix | letters | Saboyá | Boyacá | yes | Spelling from the collectors' catalog. |
+| SAHAGUN | suffix | letters | Sahagún | Córdoba | yes | Spelling from the collectors' catalog. |
+| SALAMINA | suffix | letters | Salamina | Caldas | yes | Spelling from the collectors' catalog. |
+| SAMANIEGO | suffix | letters | Samaniego | Nariño | yes | Spelling from the collectors' catalog. |
+| SAMPUES | suffix | letters | Sampués | Sucre | yes | Spelling from the collectors' catalog. |
+| EL SANTUARIO | suffix | letters | El Santuario | Antioquia | yes | Spelling from the collectors' catalog. |
+| S. ANDRES ISLA | suffix | letters | San Andrés | Archipiélago de San Andrés, Providencia y Santa Catalina | yes | Spelling from the collectors' catalog. |
+| SAN GIL | suffix | letters | San Gil | Santander | yes | Spelling from the collectors' catalog. |
+| SAN JUAN NEP | suffix | letters | San Juan Nepomuceno | Bolívar | yes | Spelling from the collectors' catalog. |
+| S. V. CHUCURI | suffix | letters | San Vicente de Chucurí | Santander | yes | Spelling from the collectors' catalog. |
+| SANDONA | suffix | letters | Sandoná | Nariño | yes | Spelling from the collectors' catalog. |
+| SANTA MARTA | suffix | letters | Santa Marta | Magdalena | yes | Spelling from the collectors' catalog. |
+| S. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| STA. R. CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| STA. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| STA R. DE CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| STA. ROSA OSOS | suffix | letters | Santa Rosa de Osos | Antioquia | yes | Spelling from the collectors' catalog. |
+| STA ROSA VTBO | suffix | letters | Santa Rosa de Viterbo | Boyacá | yes | Spelling from the collectors' catalog. |
+| STAFE DE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| STAFE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| S. QUILICHAO | suffix | letters | Santander de Quilichao | Cauca | yes | Spelling from the collectors' catalog. |
+| SEVILLA | suffix | letters | Sevilla | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| SINCELEJO | suffix | letters | Sincelejo | Sucre | yes | Spelling from the collectors' catalog. |
+| SOACHA | suffix | letters | Soacha | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| SOATA | suffix | letters | Soatá | Boyacá | yes | Spelling from the collectors' catalog. |
+| SOCORRO | suffix | letters | Socorro | Santander | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| EL SOCORRO | suffix | letters | Socorro | Santander | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| SOGAMOSO | suffix | letters | Sogamoso | Boyacá | yes | Spelling from the collectors' catalog. |
+| SOLEDAD | suffix | letters | Soledad | Atlántico | yes | Spelling from the collectors' catalog. |
+| SONSON | suffix | letters | Sonsón | Antioquia | yes | Spelling from the collectors' catalog. |
+| TIMANA | suffix | letters | Timaná | Huila | yes | Spelling from the collectors' catalog. |
+| TIMBIO | suffix | letters | Timbío | Cauca | yes | Spelling from the collectors' catalog. |
+| TULUA | suffix | letters | Tuluá | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| TUMACO | suffix | letters | San Andrés de Tumaco | Nariño | yes | Spelling from the collectors' catalog. |
+| TUNJA | suffix | letters | Tunja | Boyacá | yes | Spelling from the collectors' catalog. |
+| TUQUERRES | suffix | letters | Túquerres | Nariño | yes | Spelling from the collectors' catalog. |
+| TURBACO | suffix | letters | Turbaco | Bolívar | yes | Spelling from the collectors' catalog. |
+| TURBO | suffix | letters | Turbo | Antioquia | yes | Spelling from the collectors' catalog. |
+| UBATE | suffix | letters | Villa de San Diego de Ubaté | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| URRAO | suffix | letters | Urrao | Antioquia | yes | Spelling from the collectors' catalog. |
+| VALLEDUPAR | suffix | letters | Valledupar | Cesar | yes | Spelling from the collectors' catalog. |
+| VELEZ | suffix | letters | Vélez | Santander | yes | Spelling from the collectors' catalog. |
+| VILLADELEYVA | suffix | letters | Villa de Leyva | Boyacá | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| V. DE LEYVA | suffix | letters | Villa de Leyva | Boyacá | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| V. DEL ROSARIO | suffix | letters | Villa del Rosario | Norte de Santander | yes | Spelling from the collectors' catalog. |
+| VILLAMARIA | suffix | letters | Villamaría | Caldas | yes | Spelling from the collectors' catalog. |
+| V/VICENCIO | suffix | letters | Villavicencio | Meta | no | Spelling less frequently documented in the collectors' catalog; form issued today undocumented. |
+| VILLAVICENCIO | suffix | letters | Villavicencio | Meta | yes | Spelling most frequently documented in the collectors' catalog; form issued today undocumented. |
+| VILLETA | suffix | letters | Villeta | Cundinamarca | yes | Spelling from the collectors' catalog. |
+| YARUMAL | suffix | letters | Yarumal | Antioquia | yes | Spelling from the collectors' catalog. |
+| YOPAL | suffix | letters | Yopal | Casanare | yes | Spelling from the collectors' catalog. |
+| YUMBO | suffix | letters | Yumbo | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| ZARZAL | suffix | letters | Zarzal | Valle del Cauca | yes | Spelling from the collectors' catalog. |
+| ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | yes | Spelling from the collectors' catalog. |

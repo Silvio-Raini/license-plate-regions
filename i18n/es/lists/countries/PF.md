@@ -10,13 +10,13 @@
 
 # Polinesia Francesa (PF)
 
-**Actual:** De uno a seis dígitos, seguidos de P. Wikipedia y la descripción general en francés mencionan el formato sin explicar P como código de isla. No existen códigos de islas documentados para Tahití, Moorea o las Marquesas.
+**Actual:** De uno a seis dígitos seguidos de P. Wikipedia y el compendio en francés indican el formato sin explicar P como código insular. No hay códigos insulares documentados para Tahití, Moorea ni las Marquesas.
 
-**Por qué falta P:** Las fuentes se contradicen entre sí. Una guía de viajes y textos derivados leen P como “Privé” o vehículos privados. Otro secundario lee P como Polynésie française. Francoplaque utiliza P como identificador de serie de Collectivité, pero no define la letra. Debido a que la lectura geográfica no es clara, P no se registra como código de región.
+**Por qué falta P:** Las fuentes se contradicen. Una guía de viajes y textos derivados de ella interpretan P como «Privé», es decir, vehículos privados. Otro sitio web secundario interpreta P como Polynésie française. Francoplaque recoge P como distintivo de serie de la Collectivité, pero no define la letra. Como la interpretación geográfica no es inequívoca, P no está registrado como código regional.
 
-**No registrado:** Series administrativas D y E, W, WW, TT, IT, CC, CD.
+**No registrado:** D y E, series administrativas; W, WW, TT, IT, CC, CD.
 
-**Lagunas:** No se ha recuperado la definición oficial de la letra P. No se encontraron identificadores de isla.
+**Lagunas:** No se ha consultado ninguna definición oficial de la letra P. No se han encontrado identificadores insulares.
 
 ## Fuentes
 
@@ -28,6 +28,6 @@
 - https://matriculasdelmundo.com/en/french-polynesia.html
 - https://francoplaque.fr/site_html/f_dom_f.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

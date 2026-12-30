@@ -11,25 +11,25 @@
 # Sudán (SD)
 
 ## Sistema actual
-Placas bilingües desde 2009. A la izquierda hay un número y el código del estado, árabe arriba y latín abajo, y el número de secuencia a la derecha. El código de estado no está al principio, por lo tanto `embedded`. El número anterior no se explica en las fuentes.
+Placas bilingües desde 2009. A la izquierda figuran un dígito y el código del estado, en árabe arriba y en caracteres latinos debajo; a la derecha, el número de serie. El código del estado no está justo al principio, de ahí `embedded`. Las fuentes no explican el dígito que lo precede.
 
 ## Conjunto de datos
-5 entradas, todas activas:
-- `KH` y `خ`: Jartum. Documentada varias veces, Wikipedia menciona específicamente este par.
-- `G`: Al Jazirah, latín en láminas de la serie de 2009.
-- `RS` y `ب ح`: Estado del Mar Rojo.
+5 registros, todos activos:
+- `KH` y `خ`: Jartum. Documentado varias veces; Wikipedia menciona expresamente este par.
+- `G`: Al Jazirah, en caracteres latinos en las placas de la serie de 2009.
+- `RS` y `ب ح`: estado del Mar Rojo.
 
 ## No registrado
-- Gobierno, Policía, Ejército, Diplomáticos, ONU, `GOV`, `C.D.`
-- Indique las abreviaturas ISO, como `SD-KH`. Estos no son códigos de placa.
+- Gobierno, policía, ejército, diplomáticos, ONU, `GOV`, `C.D.`
+- Los códigos ISO de los estados, como `SD-KH`. No son códigos de placa.
 
 ## Lagunas
-- No se encontró una lista oficial completa de códigos estatales para los 18 estados. No incluido porque solo hay evidencia incierta o contradictoria:
-- `NS`: Global License Plates nombra el Estado del Norte, un software de reconocimiento nombra el Río Nilo, otro sitio nombra lugares contradictorios.
-- `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: mencionado sólo como una observación de un software, sin una segunda atribución publicada.
-- `ك` para Kassala: solo una página de coleccionista.
-- Las letras provinciales árabes más antiguas anteriores a 2009 se describen como un sistema, pero, aparte de `خ`, no están etiquetadas. Una lista sin nombres de letras legibles, entre otros, Bahr al-Ghazal, Nilo Azul, Ecuatoria Oriental, Gezira, Jonglei, Lagos, Alto Nilo y Ecuatoria Occidental. Las provincias del sur forman parte de las SS desde 2011.
-- Desde 1958, Plate Atlas proporciona códigos de letras para Jartum, el Nilo Azul y el Mar Rojo, sin los caracteres propiamente dichos.
+- No se encontró ninguna lista oficial completa de los códigos de estado de los 18 estados. No incluidos, porque solo hay constancia incierta o contradictoria:
+  - `NS`: Global License Plates indica Northern State, un programa de reconocimiento indica River Nile y otro sitio indica lugares contradictorios.
+  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: mencionados solo como observaciones de un programa informático, sin una segunda asignación publicada.
+  - `ك` para Kassala: solo un sitio de coleccionista.
+- Las letras árabes de provincia más antiguas, anteriores a 2009, se describen como sistema, pero, salvo `خ`, su inscripción no está documentada. Una lista sin letras legibles menciona, entre otras, Bahr al-Ghazal, Blue Nile, Eastern Equatoria, Gezira, Jonglei, Lakes, Upper Nile y Western Equatoria. Las provincias del sur pertenecen a SS desde 2011.
+- Plate Atlas menciona códigos de letras para Jartum, Blue Nile y Red Sea a partir de 1958, sin indicar los caracteres en sí.
 
 ## Fuentes
 
@@ -46,12 +46,12 @@ Placas bilingües desde 2009. A la izquierda hay un número y el código del est
 - http://www.authorandbookinfo.com/kingkong/where/sud.htm
 - http://www.worldlicenseplates.com/world/AF_SUDA.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| KH | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado latino en el campo izquierdo, debajo del árabe خ. Delante hay un número cuyo significado las fuentes no explican. |
-| خ | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado árabe en el campo izquierdo, encima del latín KH. Los signos más antiguos puramente árabes también llevaban خ de Jartum. |
-| G | embedded | letters | Al Jazirah | Sudan | sí | Desde 2009. Código de estado latino para Al Jazirah, documentado por worldlicenseplates y Plate Atlas. La letra árabe correspondiente no se reproduce como inscripción de placa en estas fuentes. |
-| RS | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado latino para el estado del Mar Rojo. Una placa fotografiada dice ب ح en árabe encima. |
-| ب ح | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado árabe encima del RS latino, en la placa con espacio entre las letras. |
+| KH | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado en caracteres latinos en el campo izquierdo, debajo del خ árabe. Lo precede un dígito cuyo significado no explican las fuentes. |
+| خ | embedded | letters | Khartoum | Sudan | sí | Desde 2009. Código de estado en árabe en el campo izquierdo, encima del KH en caracteres latinos. En placas más antiguas escritas solo en árabe también figuraba خ para Jartum. |
+| G | embedded | letters | Al Jazirah | Sudan | sí | Desde 2009. Código de estado en caracteres latinos para Al Jazirah, documentado por worldlicenseplates y Plate Atlas. Estas fuentes no reproducen la letra árabe correspondiente como inscripción de la placa. |
+| RS | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado en caracteres latinos para el estado del Mar Rojo. En una placa fotografiada, encima figura ب ح en árabe. |
+| ب ح | embedded | letters | Red Sea | Sudan | sí | Desde 2009. Código de estado en árabe encima del RS en caracteres latinos, con un espacio entre las letras en la placa. |

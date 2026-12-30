@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Irland (IE)
+# IE (Irland)
 
 91 Einträge: 31 aktiv, 60 historisch.
 

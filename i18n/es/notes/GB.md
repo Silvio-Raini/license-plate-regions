@@ -21,4 +21,4 @@
 ## No incluido / lagunas
 - Códigos británicos de los sistemas anteriores a 2001 (sin fecha, sufijo, prefijo) que siguen apareciendo en vehículos antiguos. El encargo indicaba el sistema actual; pueden entregarse más adelante.
 - Códigos especiales sin vinculación geográfica: XA–XF (exportación), Q, LTZ como serie propia, QNI.
-- Se ha informado de TP07, pero no está documentado y falta.
+- Se ha informado de la existencia de TP07, pero no está documentado y falta.

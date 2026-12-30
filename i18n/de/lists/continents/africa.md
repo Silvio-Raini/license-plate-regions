@@ -5,65 +5,65 @@
 
 ## Länderlisten
 
-- [Angola (AO)](../countries/AO.md) — 57 einträge
-- [Burkina Faso (BF)](../countries/BF.md) — 46 einträge
-- [Burundi (BI)](../countries/BI.md) — 1 einträge
-- [Benin (BJ)](../countries/BJ.md) — 0 einträge
-- [Botsuana (BW)](../countries/BW.md) — 31 einträge
-- [Kongo-Kinshasa (CD)](../countries/CD.md) — 94 einträge
-- [Zentralafrikanische Republik (CF)](../countries/CF.md) — 25 einträge
-- [Kongo-Brazzaville (CG)](../countries/CG.md) — 26 einträge
-- [Côte d’Ivoire (CI)](../countries/CI.md) — 10 einträge
-- [Kamerun (CM)](../countries/CM.md) — 17 einträge
-- [Cabo Verde (CV)](../countries/CV.md) — 11 einträge
-- [Dschibuti (DJ)](../countries/DJ.md) — 0 einträge
-- [Algerien (DZ)](../countries/DZ.md) — 104 einträge
-- [Ägypten (EG)](../countries/EG.md) — 25 einträge
-- [Westsahara (EH)](../countries/EH.md) — 11 einträge
-- [Eritrea (ER)](../countries/ER.md) — 4 einträge
-- [Äthiopien (ET)](../countries/ET.md) — 34 einträge
-- [Gabun (GA)](../countries/GA.md) — 24 einträge
-- [Ghana (GH)](../countries/GH.md) — 84 einträge
-- [Gambia (GM)](../countries/GM.md) — 12 einträge
-- [Guinea (GN)](../countries/GN.md) — 19 einträge
-- [Äquatorialguinea (GQ)](../countries/GQ.md) — 20 einträge
-- [Guinea-Bissau (GW)](../countries/GW.md) — 4 einträge
-- [Britisches Territorium im Indischen Ozean (IO)](../countries/IO.md) — 4 einträge
-- [Kenia (KE)](../countries/KE.md) — 70 einträge
-- [Komoren (KM)](../countries/KM.md) — 10 einträge
-- [Liberia (LR)](../countries/LR.md) — 0 einträge
-- [Lesotho (LS)](../countries/LS.md) — 29 einträge
-- [Libyen (LY)](../countries/LY.md) — 67 einträge
-- [Marokko (MA)](../countries/MA.md) — 143 einträge
-- [Madagaskar (MG)](../countries/MG.md) — 8 einträge
-- [Mali (ML)](../countries/ML.md) — 57 einträge
-- [Mauretanien (MR)](../countries/MR.md) — 13 einträge
-- [Mauritius (MU)](../countries/MU.md) — 3 einträge
-- [Malawi (MW)](../countries/MW.md) — 45 einträge
-- [Mosambik (MZ)](../countries/MZ.md) — 32 einträge
-- [Namibia (NA)](../countries/NA.md) — 79 einträge
-- [Niger (NE)](../countries/NE.md) — 16 einträge
-- [Nigeria (NG)](../countries/NG.md) — 838 einträge
-- [Réunion (RE)](../countries/RE.md) — 2 einträge
-- [Ruanda (RW)](../countries/RW.md) — 12 einträge
-- [Seychellen (SC)](../countries/SC.md) — 0 einträge
-- [Sudan (SD)](../countries/SD.md) — 5 einträge
-- [St. Helena (SH)](../countries/SH.md) — 2 einträge
-- [Sierra Leone (SL)](../countries/SL.md) — 16 einträge
-- [Senegal (SN)](../countries/SN.md) — 22 einträge
-- [Somalia (SO)](../countries/SO.md) — 12 einträge
-- [Südsudan (SS)](../countries/SS.md) — 16 einträge
-- [São Tomé und Príncipe (ST)](../countries/ST.md) — 0 einträge
-- [Eswatini (SZ)](../countries/SZ.md) — 6 einträge
-- [Tschad (TD)](../countries/TD.md) — 55 einträge
-- [Togo (TG)](../countries/TG.md) — 0 einträge
-- [Tunesien (TN)](../countries/TN.md) — 0 einträge
-- [Tansania (TZ)](../countries/TZ.md) — 43 einträge
-- [Uganda (UG)](../countries/UG.md) — 39 einträge
-- [Mayotte (YT)](../countries/YT.md) — 3 einträge
-- [Südafrika (ZA)](../countries/ZA.md) — 562 einträge
-- [Sambia (ZM)](../countries/ZM.md) — 60 einträge
-- [Simbabwe (ZW)](../countries/ZW.md) — 13 einträge
+- [Angola (AO)](../countries/AO.md) — 57 Einträge
+- [Burkina Faso (BF)](../countries/BF.md) — 46 Einträge
+- [Burundi (BI)](../countries/BI.md) — 1 Einträge
+- [Benin (BJ)](../countries/BJ.md) — 0 Einträge
+- [Botsuana (BW)](../countries/BW.md) — 31 Einträge
+- [Kongo-Kinshasa (CD)](../countries/CD.md) — 94 Einträge
+- [Zentralafrikanische Republik (CF)](../countries/CF.md) — 25 Einträge
+- [Kongo-Brazzaville (CG)](../countries/CG.md) — 26 Einträge
+- [Côte d’Ivoire (CI)](../countries/CI.md) — 10 Einträge
+- [Kamerun (CM)](../countries/CM.md) — 17 Einträge
+- [Cabo Verde (CV)](../countries/CV.md) — 11 Einträge
+- [Dschibuti (DJ)](../countries/DJ.md) — 0 Einträge
+- [Algerien (DZ)](../countries/DZ.md) — 104 Einträge
+- [Ägypten (EG)](../countries/EG.md) — 25 Einträge
+- [Westsahara (EH)](../countries/EH.md) — 11 Einträge
+- [Eritrea (ER)](../countries/ER.md) — 4 Einträge
+- [Äthiopien (ET)](../countries/ET.md) — 34 Einträge
+- [Gabun (GA)](../countries/GA.md) — 24 Einträge
+- [Ghana (GH)](../countries/GH.md) — 84 Einträge
+- [Gambia (GM)](../countries/GM.md) — 12 Einträge
+- [Guinea (GN)](../countries/GN.md) — 19 Einträge
+- [Äquatorialguinea (GQ)](../countries/GQ.md) — 20 Einträge
+- [Guinea-Bissau (GW)](../countries/GW.md) — 4 Einträge
+- [Britisches Territorium im Indischen Ozean (IO)](../countries/IO.md) — 4 Einträge
+- [Kenia (KE)](../countries/KE.md) — 70 Einträge
+- [Komoren (KM)](../countries/KM.md) — 10 Einträge
+- [Liberia (LR)](../countries/LR.md) — 0 Einträge
+- [Lesotho (LS)](../countries/LS.md) — 29 Einträge
+- [Libyen (LY)](../countries/LY.md) — 67 Einträge
+- [Marokko (MA)](../countries/MA.md) — 143 Einträge
+- [Madagaskar (MG)](../countries/MG.md) — 8 Einträge
+- [Mali (ML)](../countries/ML.md) — 57 Einträge
+- [Mauretanien (MR)](../countries/MR.md) — 13 Einträge
+- [Mauritius (MU)](../countries/MU.md) — 3 Einträge
+- [Malawi (MW)](../countries/MW.md) — 45 Einträge
+- [Mosambik (MZ)](../countries/MZ.md) — 32 Einträge
+- [Namibia (NA)](../countries/NA.md) — 79 Einträge
+- [Niger (NE)](../countries/NE.md) — 16 Einträge
+- [Nigeria (NG)](../countries/NG.md) — 838 Einträge
+- [Réunion (RE)](../countries/RE.md) — 2 Einträge
+- [Ruanda (RW)](../countries/RW.md) — 12 Einträge
+- [Seychellen (SC)](../countries/SC.md) — 0 Einträge
+- [Sudan (SD)](../countries/SD.md) — 5 Einträge
+- [St. Helena (SH)](../countries/SH.md) — 2 Einträge
+- [Sierra Leone (SL)](../countries/SL.md) — 16 Einträge
+- [Senegal (SN)](../countries/SN.md) — 22 Einträge
+- [Somalia (SO)](../countries/SO.md) — 12 Einträge
+- [Südsudan (SS)](../countries/SS.md) — 16 Einträge
+- [São Tomé und Príncipe (ST)](../countries/ST.md) — 0 Einträge
+- [Eswatini (SZ)](../countries/SZ.md) — 6 Einträge
+- [Tschad (TD)](../countries/TD.md) — 55 Einträge
+- [Togo (TG)](../countries/TG.md) — 0 Einträge
+- [Tunesien (TN)](../countries/TN.md) — 0 Einträge
+- [Tansania (TZ)](../countries/TZ.md) — 43 Einträge
+- [Uganda (UG)](../countries/UG.md) — 39 Einträge
+- [Mayotte (YT)](../countries/YT.md) — 3 Einträge
+- [Südafrika (ZA)](../countries/ZA.md) — 562 Einträge
+- [Sambia (ZM)](../countries/ZM.md) — 60 Einträge
+- [Simbabwe (ZW)](../countries/ZW.md) — 13 Einträge
 
 ## Weitere Informationen
 
@@ -136,7 +136,7 @@ Quellen: [BJ](../../sources/BJ.md)
 
 ### Botsuana (BW)
 
-# Botsuana (BW)
+# Botswana (BW)
 
 **Aktuell:** Seit etwa 1995 landesweit `B` + drei Ziffern + drei Buchstaben, ohne Ortsbezug. Deshalb keine aktiven Regionalcodes.
 
@@ -156,7 +156,7 @@ Quellen: [BW](../../sources/BW.md)
 
 ### Kongo-Kinshasa (CD)
 
-# Kongo-Kinshasa (CD)
+# Demokratische Republik Kongo (CD)
 
 **Aktuell:** Seit April 2009 stehen zwei Ziffern im rechten Feld, getrennt durch einen senkrechten Strich. Das Feld ist kein blaues Band. Die Codes 01–26 gelten den 26 Provinzen. Wikipedia, globallicenseplates, OpenVan und Plate Atlas stimmen überein. rendszam.guru vertauscht 04 und 05: dort ist 04 Haut-Katanga und 05 Haut-Lomami. Übernommen ist die Mehrheitszuordnung 04 Haut-Lomami und 05 Haut-Katanga. rendszam.guru sagt, Motorräder dieser Serie trügen die Gebietsziffern nicht; das Format zeigt dort trotzdem zwei Ziffern am Anfang. Die Ziffernliste selbst steht nicht im abgerufenen Dekrettext.
 
@@ -195,7 +195,7 @@ Quellen: [CF](../../sources/CF.md)
 
 ### Kongo-Brazzaville (CG)
 
-# Kongo-Brazzaville (CG)
+# Republik Kongo (CG)
 
 **Aktuell:** Die letzte Zahl oder die letzten zwei Ziffern sind der Gebietscode. Die Zuordnung 1–14 gilt seit 1982 und steht so bei Wikipedia, OpenVan und rendszam.guru. Die Codes mischen Départements und Städte und folgen einer älteren Gliederung.
 
@@ -211,7 +211,7 @@ Quellen: [CG](../../sources/CG.md)
 
 ### Côte d’Ivoire (CI)
 
-# Côte d’Ivoire (CI)
+# Côte d'Ivoire (CI)
 
 **Aktuell:** Seit 1. Juni 2023 Format `AA-123-AA`. Rechts steht `CI`, darunter der zweistellige Zonencode. Die amtliche Tabelle von Service Public nennt zehn Zonen, benannt nach der Hauptstadt der Zone: 01 Abidjan bis 10 Odienné. Dieselben Codes standen seit 1992 am Ende der blauen Schilder.
 
@@ -875,9 +875,9 @@ Seit 2009 zweisprachige Schilder. Links stehen eine Ziffer und der Staatscode, a
 
 ## Lücken
 - Eine vollständige amtliche Liste der Staatscodes aller 18 Bundesstaaten wurde nicht gefunden. Nicht aufgenommen, weil nur unsicher oder widersprüchlich belegt:
-- `NS`: Global License Plates nennt Northern State, eine Erkennungssoftware nennt River Nile, eine weitere Seite nennt widersprüchliche Orte.
-- `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: nur als Beobachtung einer Software genannt, ohne zweite veröffentlichte Zuordnung.
-- `ك` für Kassala: nur eine Sammlerseite.
+  - `NS`: Global License Plates nennt Northern State, eine Erkennungssoftware nennt River Nile, eine weitere Seite nennt widersprüchliche Orte.
+  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: nur als Beobachtung einer Software genannt, ohne zweite veröffentlichte Zuordnung.
+  - `ك` für Kassala: nur eine Sammlerseite.
 - Ältere arabische Provinzbuchstaben vor 2009 sind als System beschrieben, aber außer `خ` nicht mit der Aufschrift belegt. Eine Liste ohne lesbare Buchstaben nennt unter anderem Bahr al-Ghazal, Blue Nile, Eastern Equatoria, Gezira, Jonglei, Lakes, Upper Nile und Western Equatoria. Die Südprovinzen gehören seit 2011 zu SS.
 - Plate Atlas nennt ab 1958 Buchstabencodes für Khartum, Blue Nile und Red Sea, ohne die Zeichen selbst.
 
@@ -885,7 +885,7 @@ Quellen: [SD](../../sources/SD.md)
 
 ### St. Helena (SH)
 
-# St. Helena (SH)
+# St. Helena, Ascension und Tristan da Cunha (SH)
 
 **Aktuell:** Drei getrennte Register innerhalb eines Überseegebiets.
 - Saint Helena: gewöhnliche Schilder nur mit Ziffern, ohne Inselcode.
@@ -1227,7 +1227,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Botsuana (BW)
 
-# Quellen BW (abgerufen am 30.12.2026)
+# Quellen BW (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Botswana)
@@ -1549,7 +1549,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Lesotho (LS)
 
-# Quellen LS (abgerufen am 30.12.2026)
+# Quellen LS (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lesotho
 - https://globallicenseplates.com/en/countries/lesotho/
@@ -1642,6 +1642,8 @@ Quellen: [ZW](../../sources/ZW.md)
 - https://rendszam.guru/data/uk/be/np/codes.html
 - https://rendszam.guru/data/uk/be/np/index.html
 - Second Schedule, Road Traffic (Registration and Licensing) Regulations, abgerufener Verordnungstext
+- https://portal.trade.gov.mw/upload/files/Malawi%20Road%20Traffic%20Act-%20MoTPW.pdf
+- https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
 
@@ -1661,7 +1663,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Namibia (NA)
 
-# Quellen NA (abgerufen am 30.12.2026)
+# Quellen NA (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
@@ -1688,7 +1690,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Nigeria (NG)
 
-# Quellen NG
+# Quellen NG (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nigeria
 - https://en.wikipedia.org/wiki/Local_government_areas_of_Nigeria
@@ -1895,7 +1897,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Eswatini (SZ)
 
-# Quellen SZ (abgerufen am 30.12.2026)
+# Quellen SZ (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
@@ -1989,7 +1991,7 @@ Quellen: [ZW](../../sources/ZW.md)
 
 ### Südafrika (ZA)
 
-# Quellen ZA (abgerufen am 30.12.2026)
+# Quellen ZA (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
@@ -2021,6 +2023,7 @@ Quellen: [ZW](../../sources/ZW.md)
 - https://rendszam.guru/data/uk/be/nr/codes.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Zambia
 - Roads and Road Traffic Act, Third Schedule, abgerufener Gesetzestext
+- https://www.parliament.gov.zm/sites/default/files/documents/acts/Roads%20and%20Road%20Traffic%20Act.pdf
 
 ### Simbabwe (ZW)
 

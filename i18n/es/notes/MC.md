@@ -4,4 +4,4 @@
 
 **Histórico:** Sistema propio desde 1928. Antes, sistema francés con la letra de distrito de Marsella (M, V); estos códigos figuran en FR.json.
 
-Sin códigos regionales propios, por eso `[]`.
+No tiene códigos regionales propios, de ahí `[]`.

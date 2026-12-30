@@ -1,23 +1,23 @@
-# Îles Åland (AX)
+# Åland (AX)
 
-- Continent: Europe
-- Entrées: 4 (4 actifs, 0 inactifs)
-- Données: [`AX.json`](../../data/countries/AX.json)
-- Notes: [`AX.md`](../../notes/AX.md)
-- Sources: [`AX.md`](../../sources/AX.md)
+- Continent : Europe
+- Entrées : 4 (4 actives, 0 inactive)
+- Données : [`AX.json`](../../data/countries/AX.json)
+- Notes : [`AX.md`](../../notes/AX.md)
+- Sources : [`AX.md`](../../sources/AX.md)
 
 ## Informations complémentaires
 
-# Îles Åland (AX)
+# Åland (AX)
 
-**Actuellement:** Les plaques d'immatriculation normales commencent par Å. `ÅL` pour les véhicules automobiles (depuis 2011 ÅL + cinq chiffres ou ÅLx + quatre chiffres), `ÅS` pour les remorques, `ÅP` pour les plaques d'essai, `ÅF` pour les transferts.
+**Actuel :** Les plaques ordinaires commencent par Å. `ÅL` pour les véhicules à moteur (depuis 2011, ÅL + cinq chiffres ou ÅLx + quatre chiffres), `ÅS` pour les remorques, `ÅP` pour les plaques d'essai, `ÅF` pour les transits temporaires de véhicules.
 
-**Cas particuliers:**
-- Les lettres identifient Åland dans son ensemble (parfois avec le type de véhicule). Il n'y a pas de sous-régions.
-- Le symbole de nationalité « AX » (international depuis le 13 septembre 2025) ne figure pas sur la plaque.
-- Les plaques d'immatriculation personnalisées comportent 2 à 7 caractères librement choisis et ne sont pas enregistrées.
+**Cas particuliers :**
+- Les lettres désignent Åland dans son ensemble (dans certains cas avec le type de véhicule). Il n'existe pas de sous-régions.
+- Le signe distinctif national « AX » (international depuis le 13.9.2025) ne figure pas sur la plaque.
+- Les plaques personnalisées comportent 2–7 caractères librement choisis et ne sont pas enregistrées.
 
-**Lacunes:** Les anciennes séries (ÅL noir sur blanc) sont incluses dans le code `ÅL`.
+**Lacunes :** Les séries plus anciennes (ÅL en noir sur blanc) sont comprises dans le code `ÅL`.
 
 ## Sources
 
@@ -32,11 +32,11 @@
 - https://www.kilpimuseo.fi/Historia.html
 - https://www.regeringen.ax/alandsk-lagstiftning/alex/199319
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ÅL | prefix | letters | Landskapet Åland | Finnland | oui | Véhicules automobiles (voitures, motocyclettes, cyclomoteurs, tracteurs) ; également la base de la série ÅLx. |
-| ÅS | prefix | letters | Landskapet Åland | Finnland | oui | remorque (släpvagn). |
-| ÅP | prefix | letters | Landskapet Åland | Finnland | oui | Échantillon et plaque d'immatriculation du concessionnaire, police rouge. |
-| ÅF | prefix | letters | Landskapet Åland | Finnland | oui | Plaques d'immatriculation à transfert temporaire, lettrage rouge. |
+| ÅL | prefix | letters | Landskapet Åland | Finnland | oui | Véhicules à moteur (voitures particulières, motos, cyclomoteurs, tracteurs) ; sert aussi de base aux séries ÅLx. |
+| ÅS | prefix | letters | Landskapet Åland | Finnland | oui | Remorques (släpvagn). |
+| ÅP | prefix | letters | Landskapet Åland | Finnland | oui | Plaques d'essai et plaques de concessionnaire, caractères rouges. |
+| ÅF | prefix | letters | Landskapet Åland | Finnland | oui | Plaques de transit temporaire, caractères rouges. |

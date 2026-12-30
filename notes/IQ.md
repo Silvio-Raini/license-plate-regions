@@ -15,4 +15,4 @@ Format `GG X #####`: two digits for the governorate, one Latin series letter, up
 
 ## Gaps
 - The traffic directorate's graphic of May 2022 gives `30` for Najaf and `31` for Wasit. Najaf plates issued in June 2024 show `28`. For Wasit, Wikipedia and globallicenseplates give `29`; no photo of a Wasit plate with `29` or `31` has been examined. The dataset gives `29`.
-- No historical Arabic name used on plates for Halabja is documented.
+- No historical Arabic plate name is documented for Halabja.

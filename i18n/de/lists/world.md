@@ -15,256 +15,256 @@
 
 ## Länderlisten
 
-- [Andorra (AD)](countries/AD.md) — 0 einträge
-- [Vereinigte Arabische Emirate (AE)](countries/AE.md) — 17 einträge
-- [Afghanistan (AF)](countries/AF.md) — 69 einträge
-- [Antigua und Barbuda (AG)](countries/AG.md) — 0 einträge
-- [Anguilla (AI)](countries/AI.md) — 2 einträge
-- [Albanien (AL)](countries/AL.md) — 36 einträge
-- [Armenien (AM)](countries/AM.md) — 63 einträge
-- [Angola (AO)](countries/AO.md) — 57 einträge
-- [Antarktis (AQ)](countries/AQ.md) — 0 einträge
-- [Argentinien (AR)](countries/AR.md) — 24 einträge
-- [Amerikanisch-Samoa (AS)](countries/AS.md) — 0 einträge
-- [Österreich (AT)](countries/AT.md) — 114 einträge
-- [Australien (AU)](countries/AU.md) — 529 einträge
-- [Aruba (AW)](countries/AW.md) — 0 einträge
-- [Ålandinseln (AX)](countries/AX.md) — 4 einträge
-- [Aserbaidschan (AZ)](countries/AZ.md) — 78 einträge
-- [Bosnien und Herzegowina (BA)](countries/BA.md) — 45 einträge
-- [Barbados (BB)](countries/BB.md) — 11 einträge
-- [Bangladesch (BD)](countries/BD.md) — 72 einträge
-- [Belgien (BE)](countries/BE.md) — 0 einträge
-- [Burkina Faso (BF)](countries/BF.md) — 46 einträge
-- [Bulgarien (BG)](countries/BG.md) — 182 einträge
-- [Bahrain (BH)](countries/BH.md) — 0 einträge
-- [Burundi (BI)](countries/BI.md) — 1 einträge
-- [Benin (BJ)](countries/BJ.md) — 0 einträge
-- [St. Barthélemy (BL)](countries/BL.md) — 4 einträge
-- [Bermuda (BM)](countries/BM.md) — 0 einträge
-- [Brunei Darussalam (BN)](countries/BN.md) — 2 einträge
-- [Bolivien (BO)](countries/BO.md) — 9 einträge
-- [Bonaire, Sint Eustatius und Saba (BQ)](countries/BQ.md) — 3 einträge
-- [Brasilien (BR)](countries/BR.md) — 20055 einträge
-- [Bahamas (BS)](countries/BS.md) — 35 einträge
-- [Bhutan (BT)](countries/BT.md) — 8 einträge
-- [Bouvetinsel (BV)](countries/BV.md) — 0 einträge
-- [Botsuana (BW)](countries/BW.md) — 31 einträge
-- [Belarus (BY)](countries/BY.md) — 47 einträge
-- [Belize (BZ)](countries/BZ.md) — 15 einträge
-- [Kanada (CA)](countries/CA.md) — 129 einträge
-- [Kokosinseln (CC)](countries/CC.md) — 3 einträge
-- [Kongo-Kinshasa (CD)](countries/CD.md) — 94 einträge
-- [Zentralafrikanische Republik (CF)](countries/CF.md) — 25 einträge
-- [Kongo-Brazzaville (CG)](countries/CG.md) — 26 einträge
-- [Schweiz (CH)](countries/CH.md) — 26 einträge
-- [Côte d’Ivoire (CI)](countries/CI.md) — 10 einträge
-- [Cookinseln (CK)](countries/CK.md) — 0 einträge
-- [Chile (CL)](countries/CL.md) — 23 einträge
-- [Kamerun (CM)](countries/CM.md) — 17 einträge
-- [China (CN)](countries/CN.md) — 547 einträge
-- [Kolumbien (CO)](countries/CO.md) — 230 einträge
-- [Costa Rica (CR)](countries/CR.md) — 8 einträge
-- [Kuba (CU)](countries/CU.md) — 19 einträge
-- [Cabo Verde (CV)](countries/CV.md) — 11 einträge
-- [Curaçao (CW)](countries/CW.md) — 0 einträge
-- [Weihnachtsinsel (CX)](countries/CX.md) — 3 einträge
-- [Zypern (CY)](countries/CY.md) — 6 einträge
-- [Tschechien (CZ)](countries/CZ.md) — 154 einträge
-- [Deutschland (DE)](countries/DE.md) — 769 einträge
-- [Dschibuti (DJ)](countries/DJ.md) — 0 einträge
-- [Dänemark (DK)](countries/DK.md) — 135 einträge
-- [Dominica (DM)](countries/DM.md) — 0 einträge
-- [Dominikanische Republik (DO)](countries/DO.md) — 1 einträge
-- [Algerien (DZ)](countries/DZ.md) — 104 einträge
-- [Ecuador (EC)](countries/EC.md) — 24 einträge
-- [Estland (EE)](countries/EE.md) — 32 einträge
-- [Ägypten (EG)](countries/EG.md) — 25 einträge
-- [Westsahara (EH)](countries/EH.md) — 11 einträge
-- [Eritrea (ER)](countries/ER.md) — 4 einträge
-- [Spanien (ES)](countries/ES.md) — 63 einträge
-- [Äthiopien (ET)](countries/ET.md) — 34 einträge
-- [Finnland (FI)](countries/FI.md) — 23 einträge
-- [Fidschi (FJ)](countries/FJ.md) — 2 einträge
-- [Falklandinseln (FK)](countries/FK.md) — 0 einträge
-- [Mikronesien (FM)](countries/FM.md) — 0 einträge
-- [Färöer (FO)](countries/FO.md) — 2 einträge
-- [Frankreich (FR)](countries/FR.md) — 600 einträge
-- [Gabun (GA)](countries/GA.md) — 24 einträge
-- [Vereinigtes Königreich (GB)](countries/GB.md) — 471 einträge
-- [Grenada (GD)](countries/GD.md) — 0 einträge
-- [Georgien (GE)](countries/GE.md) — 13 einträge
-- [Französisch-Guayana (GF)](countries/GF.md) — 2 einträge
-- [Guernsey (GG)](countries/GG.md) — 1 einträge
-- [Ghana (GH)](countries/GH.md) — 84 einträge
-- [Gibraltar (GI)](countries/GI.md) — 1 einträge
-- [Grönland (GL)](countries/GL.md) — 57 einträge
-- [Gambia (GM)](countries/GM.md) — 12 einträge
-- [Guinea (GN)](countries/GN.md) — 19 einträge
-- [Guadeloupe (GP)](countries/GP.md) — 2 einträge
-- [Äquatorialguinea (GQ)](countries/GQ.md) — 20 einträge
-- [Griechenland (GR)](countries/GR.md) — 408 einträge
-- [Südgeorgien und die Südlichen Sandwichinseln (GS)](countries/GS.md) — 0 einträge
-- [Guatemala (GT)](countries/GT.md) — 0 einträge
-- [Guam (GU)](countries/GU.md) — 56 einträge
-- [Guinea-Bissau (GW)](countries/GW.md) — 4 einträge
-- [Guyana (GY)](countries/GY.md) — 0 einträge
-- [Sonderverwaltungsregion Hongkong (HK)](countries/HK.md) — 2 einträge
-- [Heard und McDonaldinseln (HM)](countries/HM.md) — 0 einträge
-- [Honduras (HN)](countries/HN.md) — 0 einträge
-- [Kroatien (HR)](countries/HR.md) — 47 einträge
-- [Haiti (HT)](countries/HT.md) — 10 einträge
-- [Ungarn (HU)](countries/HU.md) — 529 einträge
-- [Indonesien (ID)](countries/ID.md) — 1377 einträge
-- [Irland (IE)](countries/IE.md) — 91 einträge
-- [Israel (IL)](countries/IL.md) — 110 einträge
-- [Isle of Man (IM)](countries/IM.md) — 3 einträge
-- [Indien (IN)](countries/IN.md) — 1793 einträge
-- [Britisches Territorium im Indischen Ozean (IO)](countries/IO.md) — 4 einträge
-- [Irak (IQ)](countries/IQ.md) — 39 einträge
-- [Iran (IR)](countries/IR.md) — 1316 einträge
-- [Island (IS)](countries/IS.md) — 27 einträge
-- [Italien (IT)](countries/IT.md) — 340 einträge
-- [Jersey (JE)](countries/JE.md) — 2 einträge
-- [Jamaika (JM)](countries/JM.md) — 23 einträge
-- [Jordanien (JO)](countries/JO.md) — 2 einträge
-- [Japan (JP)](countries/JP.md) — 191 einträge
-- [Kenia (KE)](countries/KE.md) — 70 einträge
-- [Kirgisistan (KG)](countries/KG.md) — 31 einträge
-- [Kambodscha (KH)](countries/KH.md) — 51 einträge
-- [Kiribati (KI)](countries/KI.md) — 14 einträge
-- [Komoren (KM)](countries/KM.md) — 10 einträge
-- [St. Kitts und Nevis (KN)](countries/KN.md) — 0 einträge
-- [Nordkorea (KP)](countries/KP.md) — 21 einträge
-- [Südkorea (KR)](countries/KR.md) — 289 einträge
-- [Kuwait (KW)](countries/KW.md) — 6 einträge
-- [Kaimaninseln (KY)](countries/KY.md) — 1 einträge
-- [Kasachstan (KZ)](countries/KZ.md) — 156 einträge
-- [Laos (LA)](countries/LA.md) — 19 einträge
-- [Libanon (LB)](countries/LB.md) — 9 einträge
-- [St. Lucia (LC)](countries/LC.md) — 0 einträge
-- [Liechtenstein (LI)](countries/LI.md) — 0 einträge
-- [Sri Lanka (LK)](countries/LK.md) — 10 einträge
-- [Liberia (LR)](countries/LR.md) — 0 einträge
-- [Lesotho (LS)](countries/LS.md) — 29 einträge
-- [Litauen (LT)](countries/LT.md) — 55 einträge
-- [Luxemburg (LU)](countries/LU.md) — 0 einträge
-- [Lettland (LV)](countries/LV.md) — 0 einträge
-- [Libyen (LY)](countries/LY.md) — 67 einträge
-- [Marokko (MA)](countries/MA.md) — 143 einträge
-- [Monaco (MC)](countries/MC.md) — 0 einträge
-- [Republik Moldau (MD)](countries/MD.md) — 59 einträge
-- [Montenegro (ME)](countries/ME.md) — 27 einträge
-- [St. Martin (MF)](countries/MF.md) — 6 einträge
-- [Madagaskar (MG)](countries/MG.md) — 8 einträge
-- [Marshallinseln (MH)](countries/MH.md) — 1 einträge
-- [Nordmazedonien (MK)](countries/MK.md) — 36 einträge
-- [Mali (ML)](countries/ML.md) — 57 einträge
-- [Myanmar (MM)](countries/MM.md) — 345 einträge
-- [Mongolei (MN)](countries/MN.md) — 32 einträge
-- [Sonderverwaltungsregion Macau (MO)](countries/MO.md) — 2 einträge
-- [Nördliche Marianen (MP)](countries/MP.md) — 0 einträge
-- [Martinique (MQ)](countries/MQ.md) — 2 einträge
-- [Mauretanien (MR)](countries/MR.md) — 13 einträge
-- [Montserrat (MS)](countries/MS.md) — 0 einträge
-- [Malta (MT)](countries/MT.md) — 2 einträge
-- [Mauritius (MU)](countries/MU.md) — 3 einträge
-- [Malediven (MV)](countries/MV.md) — 1 einträge
-- [Malawi (MW)](countries/MW.md) — 45 einträge
-- [Mexiko (MX)](countries/MX.md) — 40445 einträge
-- [Malaysia (MY)](countries/MY.md) — 99 einträge
-- [Mosambik (MZ)](countries/MZ.md) — 32 einträge
-- [Namibia (NA)](countries/NA.md) — 79 einträge
-- [Neukaledonien (NC)](countries/NC.md) — 1 einträge
-- [Niger (NE)](countries/NE.md) — 16 einträge
-- [Norfolkinsel (NF)](countries/NF.md) — 2 einträge
-- [Nigeria (NG)](countries/NG.md) — 838 einträge
-- [Nicaragua (NI)](countries/NI.md) — 19 einträge
-- [Niederlande (NL)](countries/NL.md) — 25 einträge
-- [Norwegen (NO)](countries/NO.md) — 444 einträge
-- [Nepal (NP)](countries/NP.md) — 30 einträge
-- [Nauru (NR)](countries/NR.md) — 0 einträge
-- [Niue (NU)](countries/NU.md) — 0 einträge
-- [Neuseeland (NZ)](countries/NZ.md) — 178 einträge
-- [Oman (OM)](countries/OM.md) — 8 einträge
-- [Panama (PA)](countries/PA.md) — 97 einträge
-- [Peru (PE)](countries/PE.md) — 46 einträge
-- [Französisch-Polynesien (PF)](countries/PF.md) — 0 einträge
-- [Papua-Neuguinea (PG)](countries/PG.md) — 21 einträge
-- [Philippinen (PH)](countries/PH.md) — 77 einträge
-- [Pakistan (PK)](countries/PK.md) — 22 einträge
-- [Polen (PL)](countries/PL.md) — 1094 einträge
-- [St. Pierre und Miquelon (PM)](countries/PM.md) — 3 einträge
-- [Pitcairninseln (PN)](countries/PN.md) — 0 einträge
-- [Puerto Rico (PR)](countries/PR.md) — 0 einträge
-- [Palästinensische Autonomiegebiete (PS)](countries/PS.md) — 35 einträge
-- [Portugal (PT)](countries/PT.md) — 732 einträge
-- [Palau (PW)](countries/PW.md) — 16 einträge
-- [Paraguay (PY)](countries/PY.md) — 19 einträge
-- [Katar (QA)](countries/QA.md) — 0 einträge
-- [Réunion (RE)](countries/RE.md) — 2 einträge
-- [Rumänien (RO)](countries/RO.md) — 155 einträge
-- [Serbien (RS)](countries/RS.md) — 83 einträge
-- [Russland (RU)](countries/RU.md) — 173 einträge
-- [Ruanda (RW)](countries/RW.md) — 12 einträge
-- [Saudi-Arabien (SA)](countries/SA.md) — 2 einträge
-- [Salomonen (SB)](countries/SB.md) — 1 einträge
-- [Seychellen (SC)](countries/SC.md) — 0 einträge
-- [Sudan (SD)](countries/SD.md) — 5 einträge
-- [Schweden (SE)](countries/SE.md) — 44 einträge
-- [Singapur (SG)](countries/SG.md) — 2 einträge
-- [St. Helena (SH)](countries/SH.md) — 2 einträge
-- [Slowenien (SI)](countries/SI.md) — 11 einträge
-- [Spitzbergen und Jan Mayen (SJ)](countries/SJ.md) — 3 einträge
-- [Slowakei (SK)](countries/SK.md) — 113 einträge
-- [Sierra Leone (SL)](countries/SL.md) — 16 einträge
-- [San Marino (SM)](countries/SM.md) — 0 einträge
-- [Senegal (SN)](countries/SN.md) — 22 einträge
-- [Somalia (SO)](countries/SO.md) — 12 einträge
-- [Suriname (SR)](countries/SR.md) — 0 einträge
-- [Südsudan (SS)](countries/SS.md) — 16 einträge
-- [São Tomé und Príncipe (ST)](countries/ST.md) — 0 einträge
-- [El Salvador (SV)](countries/SV.md) — 0 einträge
-- [Sint Maarten (SX)](countries/SX.md) — 0 einträge
-- [Syrien (SY)](countries/SY.md) — 43 einträge
-- [Eswatini (SZ)](countries/SZ.md) — 6 einträge
-- [Turks- und Caicosinseln (TC)](countries/TC.md) — 7 einträge
-- [Tschad (TD)](countries/TD.md) — 55 einträge
-- [Französische Süd- und Antarktisgebiete (TF)](countries/TF.md) — 2 einträge
-- [Togo (TG)](countries/TG.md) — 0 einträge
-- [Thailand (TH)](countries/TH.md) — 158 einträge
-- [Tadschikistan (TJ)](countries/TJ.md) — 21 einträge
-- [Tokelau (TK)](countries/TK.md) — 0 einträge
-- [Timor-Leste (TL)](countries/TL.md) — 4 einträge
-- [Turkmenistan (TM)](countries/TM.md) — 14 einträge
-- [Tunesien (TN)](countries/TN.md) — 0 einträge
-- [Tonga (TO)](countries/TO.md) — 0 einträge
-- [Türkei (TR)](countries/TR.md) — 81 einträge
-- [Trinidad und Tobago (TT)](countries/TT.md) — 0 einträge
-- [Tuvalu (TV)](countries/TV.md) — 9 einträge
-- [Taiwan (TW)](countries/TW.md) — 26 einträge
-- [Tansania (TZ)](countries/TZ.md) — 43 einträge
-- [Ukraine (UA)](countries/UA.md) — 142 einträge
-- [Uganda (UG)](countries/UG.md) — 39 einträge
-- [Amerikanische Überseeinseln (UM)](countries/UM.md) — 4 einträge
-- [Vereinigte Staaten (US)](countries/US.md) — 42121 einträge
-- [Uruguay (UY)](countries/UY.md) — 35 einträge
-- [Usbekistan (UZ)](countries/UZ.md) — 129 einträge
-- [Vatikanstadt (VA)](countries/VA.md) — 0 einträge
-- [St. Vincent und die Grenadinen (VC)](countries/VC.md) — 0 einträge
-- [Venezuela (VE)](countries/VE.md) — 65 einträge
-- [Britische Jungferninseln (VG)](countries/VG.md) — 1 einträge
-- [Amerikanische Jungferninseln (VI)](countries/VI.md) — 4 einträge
-- [Vietnam (VN)](countries/VN.md) — 112 einträge
-- [Vanuatu (VU)](countries/VU.md) — 0 einträge
-- [Wallis und Futuna (WF)](countries/WF.md) — 2 einträge
-- [Samoa (WS)](countries/WS.md) — 0 einträge
-- [Kosovo (XK)](countries/XK.md) — 17 einträge
-- [Jemen (YE)](countries/YE.md) — 33 einträge
-- [Mayotte (YT)](countries/YT.md) — 3 einträge
-- [Südafrika (ZA)](countries/ZA.md) — 562 einträge
-- [Sambia (ZM)](countries/ZM.md) — 60 einträge
-- [Simbabwe (ZW)](countries/ZW.md) — 13 einträge
+- [Andorra (AD)](countries/AD.md) — 0 Einträge
+- [Vereinigte Arabische Emirate (AE)](countries/AE.md) — 17 Einträge
+- [Afghanistan (AF)](countries/AF.md) — 69 Einträge
+- [Antigua und Barbuda (AG)](countries/AG.md) — 0 Einträge
+- [Anguilla (AI)](countries/AI.md) — 2 Einträge
+- [Albanien (AL)](countries/AL.md) — 36 Einträge
+- [Armenien (AM)](countries/AM.md) — 63 Einträge
+- [Angola (AO)](countries/AO.md) — 57 Einträge
+- [Antarktis (AQ)](countries/AQ.md) — 0 Einträge
+- [Argentinien (AR)](countries/AR.md) — 24 Einträge
+- [Amerikanisch-Samoa (AS)](countries/AS.md) — 0 Einträge
+- [Österreich (AT)](countries/AT.md) — 114 Einträge
+- [Australien (AU)](countries/AU.md) — 529 Einträge
+- [Aruba (AW)](countries/AW.md) — 0 Einträge
+- [Ålandinseln (AX)](countries/AX.md) — 4 Einträge
+- [Aserbaidschan (AZ)](countries/AZ.md) — 78 Einträge
+- [Bosnien und Herzegowina (BA)](countries/BA.md) — 45 Einträge
+- [Barbados (BB)](countries/BB.md) — 11 Einträge
+- [Bangladesch (BD)](countries/BD.md) — 72 Einträge
+- [Belgien (BE)](countries/BE.md) — 0 Einträge
+- [Burkina Faso (BF)](countries/BF.md) — 46 Einträge
+- [Bulgarien (BG)](countries/BG.md) — 182 Einträge
+- [Bahrain (BH)](countries/BH.md) — 0 Einträge
+- [Burundi (BI)](countries/BI.md) — 1 Einträge
+- [Benin (BJ)](countries/BJ.md) — 0 Einträge
+- [St. Barthélemy (BL)](countries/BL.md) — 4 Einträge
+- [Bermuda (BM)](countries/BM.md) — 0 Einträge
+- [Brunei Darussalam (BN)](countries/BN.md) — 2 Einträge
+- [Bolivien (BO)](countries/BO.md) — 9 Einträge
+- [Bonaire, Sint Eustatius und Saba (BQ)](countries/BQ.md) — 3 Einträge
+- [Brasilien (BR)](countries/BR.md) — 20055 Einträge
+- [Bahamas (BS)](countries/BS.md) — 35 Einträge
+- [Bhutan (BT)](countries/BT.md) — 8 Einträge
+- [Bouvetinsel (BV)](countries/BV.md) — 0 Einträge
+- [Botsuana (BW)](countries/BW.md) — 31 Einträge
+- [Belarus (BY)](countries/BY.md) — 47 Einträge
+- [Belize (BZ)](countries/BZ.md) — 15 Einträge
+- [Kanada (CA)](countries/CA.md) — 129 Einträge
+- [Kokosinseln (CC)](countries/CC.md) — 3 Einträge
+- [Kongo-Kinshasa (CD)](countries/CD.md) — 94 Einträge
+- [Zentralafrikanische Republik (CF)](countries/CF.md) — 25 Einträge
+- [Kongo-Brazzaville (CG)](countries/CG.md) — 26 Einträge
+- [Schweiz (CH)](countries/CH.md) — 26 Einträge
+- [Côte d’Ivoire (CI)](countries/CI.md) — 10 Einträge
+- [Cookinseln (CK)](countries/CK.md) — 0 Einträge
+- [Chile (CL)](countries/CL.md) — 23 Einträge
+- [Kamerun (CM)](countries/CM.md) — 17 Einträge
+- [China (CN)](countries/CN.md) — 547 Einträge
+- [Kolumbien (CO)](countries/CO.md) — 230 Einträge
+- [Costa Rica (CR)](countries/CR.md) — 8 Einträge
+- [Kuba (CU)](countries/CU.md) — 19 Einträge
+- [Cabo Verde (CV)](countries/CV.md) — 11 Einträge
+- [Curaçao (CW)](countries/CW.md) — 0 Einträge
+- [Weihnachtsinsel (CX)](countries/CX.md) — 3 Einträge
+- [Zypern (CY)](countries/CY.md) — 6 Einträge
+- [Tschechien (CZ)](countries/CZ.md) — 154 Einträge
+- [Deutschland (DE)](countries/DE.md) — 769 Einträge
+- [Dschibuti (DJ)](countries/DJ.md) — 0 Einträge
+- [Dänemark (DK)](countries/DK.md) — 135 Einträge
+- [Dominica (DM)](countries/DM.md) — 0 Einträge
+- [Dominikanische Republik (DO)](countries/DO.md) — 1 Einträge
+- [Algerien (DZ)](countries/DZ.md) — 104 Einträge
+- [Ecuador (EC)](countries/EC.md) — 24 Einträge
+- [Estland (EE)](countries/EE.md) — 32 Einträge
+- [Ägypten (EG)](countries/EG.md) — 25 Einträge
+- [Westsahara (EH)](countries/EH.md) — 11 Einträge
+- [Eritrea (ER)](countries/ER.md) — 4 Einträge
+- [Spanien (ES)](countries/ES.md) — 63 Einträge
+- [Äthiopien (ET)](countries/ET.md) — 34 Einträge
+- [Finnland (FI)](countries/FI.md) — 23 Einträge
+- [Fidschi (FJ)](countries/FJ.md) — 2 Einträge
+- [Falklandinseln (FK)](countries/FK.md) — 0 Einträge
+- [Mikronesien (FM)](countries/FM.md) — 0 Einträge
+- [Färöer (FO)](countries/FO.md) — 2 Einträge
+- [Frankreich (FR)](countries/FR.md) — 600 Einträge
+- [Gabun (GA)](countries/GA.md) — 24 Einträge
+- [Vereinigtes Königreich (GB)](countries/GB.md) — 471 Einträge
+- [Grenada (GD)](countries/GD.md) — 0 Einträge
+- [Georgien (GE)](countries/GE.md) — 13 Einträge
+- [Französisch-Guayana (GF)](countries/GF.md) — 2 Einträge
+- [Guernsey (GG)](countries/GG.md) — 1 Einträge
+- [Ghana (GH)](countries/GH.md) — 84 Einträge
+- [Gibraltar (GI)](countries/GI.md) — 1 Einträge
+- [Grönland (GL)](countries/GL.md) — 57 Einträge
+- [Gambia (GM)](countries/GM.md) — 12 Einträge
+- [Guinea (GN)](countries/GN.md) — 19 Einträge
+- [Guadeloupe (GP)](countries/GP.md) — 2 Einträge
+- [Äquatorialguinea (GQ)](countries/GQ.md) — 20 Einträge
+- [Griechenland (GR)](countries/GR.md) — 408 Einträge
+- [Südgeorgien und die Südlichen Sandwichinseln (GS)](countries/GS.md) — 0 Einträge
+- [Guatemala (GT)](countries/GT.md) — 0 Einträge
+- [Guam (GU)](countries/GU.md) — 56 Einträge
+- [Guinea-Bissau (GW)](countries/GW.md) — 4 Einträge
+- [Guyana (GY)](countries/GY.md) — 0 Einträge
+- [Sonderverwaltungsregion Hongkong (HK)](countries/HK.md) — 2 Einträge
+- [Heard und McDonaldinseln (HM)](countries/HM.md) — 0 Einträge
+- [Honduras (HN)](countries/HN.md) — 0 Einträge
+- [Kroatien (HR)](countries/HR.md) — 47 Einträge
+- [Haiti (HT)](countries/HT.md) — 10 Einträge
+- [Ungarn (HU)](countries/HU.md) — 529 Einträge
+- [Indonesien (ID)](countries/ID.md) — 1377 Einträge
+- [Irland (IE)](countries/IE.md) — 91 Einträge
+- [Israel (IL)](countries/IL.md) — 110 Einträge
+- [Isle of Man (IM)](countries/IM.md) — 3 Einträge
+- [Indien (IN)](countries/IN.md) — 1793 Einträge
+- [Britisches Territorium im Indischen Ozean (IO)](countries/IO.md) — 4 Einträge
+- [Irak (IQ)](countries/IQ.md) — 39 Einträge
+- [Iran (IR)](countries/IR.md) — 1316 Einträge
+- [Island (IS)](countries/IS.md) — 27 Einträge
+- [Italien (IT)](countries/IT.md) — 340 Einträge
+- [Jersey (JE)](countries/JE.md) — 2 Einträge
+- [Jamaika (JM)](countries/JM.md) — 23 Einträge
+- [Jordanien (JO)](countries/JO.md) — 2 Einträge
+- [Japan (JP)](countries/JP.md) — 191 Einträge
+- [Kenia (KE)](countries/KE.md) — 70 Einträge
+- [Kirgisistan (KG)](countries/KG.md) — 31 Einträge
+- [Kambodscha (KH)](countries/KH.md) — 51 Einträge
+- [Kiribati (KI)](countries/KI.md) — 14 Einträge
+- [Komoren (KM)](countries/KM.md) — 10 Einträge
+- [St. Kitts und Nevis (KN)](countries/KN.md) — 0 Einträge
+- [Nordkorea (KP)](countries/KP.md) — 21 Einträge
+- [Südkorea (KR)](countries/KR.md) — 289 Einträge
+- [Kuwait (KW)](countries/KW.md) — 6 Einträge
+- [Kaimaninseln (KY)](countries/KY.md) — 1 Einträge
+- [Kasachstan (KZ)](countries/KZ.md) — 156 Einträge
+- [Laos (LA)](countries/LA.md) — 19 Einträge
+- [Libanon (LB)](countries/LB.md) — 9 Einträge
+- [St. Lucia (LC)](countries/LC.md) — 0 Einträge
+- [Liechtenstein (LI)](countries/LI.md) — 0 Einträge
+- [Sri Lanka (LK)](countries/LK.md) — 10 Einträge
+- [Liberia (LR)](countries/LR.md) — 0 Einträge
+- [Lesotho (LS)](countries/LS.md) — 29 Einträge
+- [Litauen (LT)](countries/LT.md) — 55 Einträge
+- [Luxemburg (LU)](countries/LU.md) — 0 Einträge
+- [Lettland (LV)](countries/LV.md) — 0 Einträge
+- [Libyen (LY)](countries/LY.md) — 67 Einträge
+- [Marokko (MA)](countries/MA.md) — 143 Einträge
+- [Monaco (MC)](countries/MC.md) — 0 Einträge
+- [Republik Moldau (MD)](countries/MD.md) — 59 Einträge
+- [Montenegro (ME)](countries/ME.md) — 27 Einträge
+- [St. Martin (MF)](countries/MF.md) — 6 Einträge
+- [Madagaskar (MG)](countries/MG.md) — 8 Einträge
+- [Marshallinseln (MH)](countries/MH.md) — 1 Einträge
+- [Nordmazedonien (MK)](countries/MK.md) — 36 Einträge
+- [Mali (ML)](countries/ML.md) — 57 Einträge
+- [Myanmar (MM)](countries/MM.md) — 345 Einträge
+- [Mongolei (MN)](countries/MN.md) — 32 Einträge
+- [Sonderverwaltungsregion Macau (MO)](countries/MO.md) — 2 Einträge
+- [Nördliche Marianen (MP)](countries/MP.md) — 0 Einträge
+- [Martinique (MQ)](countries/MQ.md) — 2 Einträge
+- [Mauretanien (MR)](countries/MR.md) — 13 Einträge
+- [Montserrat (MS)](countries/MS.md) — 0 Einträge
+- [Malta (MT)](countries/MT.md) — 2 Einträge
+- [Mauritius (MU)](countries/MU.md) — 3 Einträge
+- [Malediven (MV)](countries/MV.md) — 1 Einträge
+- [Malawi (MW)](countries/MW.md) — 45 Einträge
+- [Mexiko (MX)](countries/MX.md) — 40445 Einträge
+- [Malaysia (MY)](countries/MY.md) — 99 Einträge
+- [Mosambik (MZ)](countries/MZ.md) — 32 Einträge
+- [Namibia (NA)](countries/NA.md) — 79 Einträge
+- [Neukaledonien (NC)](countries/NC.md) — 1 Einträge
+- [Niger (NE)](countries/NE.md) — 16 Einträge
+- [Norfolkinsel (NF)](countries/NF.md) — 2 Einträge
+- [Nigeria (NG)](countries/NG.md) — 838 Einträge
+- [Nicaragua (NI)](countries/NI.md) — 19 Einträge
+- [Niederlande (NL)](countries/NL.md) — 25 Einträge
+- [Norwegen (NO)](countries/NO.md) — 444 Einträge
+- [Nepal (NP)](countries/NP.md) — 30 Einträge
+- [Nauru (NR)](countries/NR.md) — 0 Einträge
+- [Niue (NU)](countries/NU.md) — 0 Einträge
+- [Neuseeland (NZ)](countries/NZ.md) — 178 Einträge
+- [Oman (OM)](countries/OM.md) — 8 Einträge
+- [Panama (PA)](countries/PA.md) — 97 Einträge
+- [Peru (PE)](countries/PE.md) — 46 Einträge
+- [Französisch-Polynesien (PF)](countries/PF.md) — 0 Einträge
+- [Papua-Neuguinea (PG)](countries/PG.md) — 21 Einträge
+- [Philippinen (PH)](countries/PH.md) — 77 Einträge
+- [Pakistan (PK)](countries/PK.md) — 22 Einträge
+- [Polen (PL)](countries/PL.md) — 1094 Einträge
+- [St. Pierre und Miquelon (PM)](countries/PM.md) — 3 Einträge
+- [Pitcairninseln (PN)](countries/PN.md) — 0 Einträge
+- [Puerto Rico (PR)](countries/PR.md) — 0 Einträge
+- [Palästinensische Autonomiegebiete (PS)](countries/PS.md) — 35 Einträge
+- [Portugal (PT)](countries/PT.md) — 732 Einträge
+- [Palau (PW)](countries/PW.md) — 16 Einträge
+- [Paraguay (PY)](countries/PY.md) — 19 Einträge
+- [Katar (QA)](countries/QA.md) — 0 Einträge
+- [Réunion (RE)](countries/RE.md) — 2 Einträge
+- [Rumänien (RO)](countries/RO.md) — 155 Einträge
+- [Serbien (RS)](countries/RS.md) — 83 Einträge
+- [Russland (RU)](countries/RU.md) — 173 Einträge
+- [Ruanda (RW)](countries/RW.md) — 12 Einträge
+- [Saudi-Arabien (SA)](countries/SA.md) — 2 Einträge
+- [Salomonen (SB)](countries/SB.md) — 1 Einträge
+- [Seychellen (SC)](countries/SC.md) — 0 Einträge
+- [Sudan (SD)](countries/SD.md) — 5 Einträge
+- [Schweden (SE)](countries/SE.md) — 44 Einträge
+- [Singapur (SG)](countries/SG.md) — 2 Einträge
+- [St. Helena (SH)](countries/SH.md) — 2 Einträge
+- [Slowenien (SI)](countries/SI.md) — 11 Einträge
+- [Spitzbergen und Jan Mayen (SJ)](countries/SJ.md) — 3 Einträge
+- [Slowakei (SK)](countries/SK.md) — 113 Einträge
+- [Sierra Leone (SL)](countries/SL.md) — 16 Einträge
+- [San Marino (SM)](countries/SM.md) — 0 Einträge
+- [Senegal (SN)](countries/SN.md) — 22 Einträge
+- [Somalia (SO)](countries/SO.md) — 12 Einträge
+- [Suriname (SR)](countries/SR.md) — 0 Einträge
+- [Südsudan (SS)](countries/SS.md) — 16 Einträge
+- [São Tomé und Príncipe (ST)](countries/ST.md) — 0 Einträge
+- [El Salvador (SV)](countries/SV.md) — 0 Einträge
+- [Sint Maarten (SX)](countries/SX.md) — 0 Einträge
+- [Syrien (SY)](countries/SY.md) — 43 Einträge
+- [Eswatini (SZ)](countries/SZ.md) — 6 Einträge
+- [Turks- und Caicosinseln (TC)](countries/TC.md) — 7 Einträge
+- [Tschad (TD)](countries/TD.md) — 55 Einträge
+- [Französische Süd- und Antarktisgebiete (TF)](countries/TF.md) — 2 Einträge
+- [Togo (TG)](countries/TG.md) — 0 Einträge
+- [Thailand (TH)](countries/TH.md) — 158 Einträge
+- [Tadschikistan (TJ)](countries/TJ.md) — 21 Einträge
+- [Tokelau (TK)](countries/TK.md) — 0 Einträge
+- [Timor-Leste (TL)](countries/TL.md) — 4 Einträge
+- [Turkmenistan (TM)](countries/TM.md) — 14 Einträge
+- [Tunesien (TN)](countries/TN.md) — 0 Einträge
+- [Tonga (TO)](countries/TO.md) — 0 Einträge
+- [Türkei (TR)](countries/TR.md) — 81 Einträge
+- [Trinidad und Tobago (TT)](countries/TT.md) — 0 Einträge
+- [Tuvalu (TV)](countries/TV.md) — 9 Einträge
+- [Taiwan (TW)](countries/TW.md) — 26 Einträge
+- [Tansania (TZ)](countries/TZ.md) — 43 Einträge
+- [Ukraine (UA)](countries/UA.md) — 142 Einträge
+- [Uganda (UG)](countries/UG.md) — 39 Einträge
+- [Amerikanische Überseeinseln (UM)](countries/UM.md) — 4 Einträge
+- [Vereinigte Staaten (US)](countries/US.md) — 42121 Einträge
+- [Uruguay (UY)](countries/UY.md) — 35 Einträge
+- [Usbekistan (UZ)](countries/UZ.md) — 129 Einträge
+- [Vatikanstadt (VA)](countries/VA.md) — 0 Einträge
+- [St. Vincent und die Grenadinen (VC)](countries/VC.md) — 0 Einträge
+- [Venezuela (VE)](countries/VE.md) — 65 Einträge
+- [Britische Jungferninseln (VG)](countries/VG.md) — 1 Einträge
+- [Amerikanische Jungferninseln (VI)](countries/VI.md) — 4 Einträge
+- [Vietnam (VN)](countries/VN.md) — 112 Einträge
+- [Vanuatu (VU)](countries/VU.md) — 0 Einträge
+- [Wallis und Futuna (WF)](countries/WF.md) — 2 Einträge
+- [Samoa (WS)](countries/WS.md) — 0 Einträge
+- [Kosovo (XK)](countries/XK.md) — 17 Einträge
+- [Jemen (YE)](countries/YE.md) — 33 Einträge
+- [Mayotte (YT)](countries/YT.md) — 3 Einträge
+- [Südafrika (ZA)](countries/ZA.md) — 562 Einträge
+- [Sambia (ZM)](countries/ZM.md) — 60 Einträge
+- [Simbabwe (ZW)](countries/ZW.md) — 13 Einträge
 
 ## Abdeckung
 
@@ -413,7 +413,7 @@ Lei 14/24 schuf Icolo e Bengo, Moxico Leste und Cuando und machte aus dem Rest v
 
 ### Antarktis (AQ)
 
-# Antarktis (AQ)
+# Antarktika (AQ)
 
 **Ergebnis:** `[]`. Es gibt keine Zulassungsbehörde, keine Kennzeichenpflicht und keine regionalen Codes. Fahrzeuge tragen keine Schilder, Flottennummern oder mitgebrachte Schilder ihres Heimatstaats. Solche Heimatcodes gehören in die Datei des jeweiligen Staats.
 
@@ -552,7 +552,7 @@ Für Stationen weiterer Staaten (z. B. Russland, China, Italien, Indien) wurde n
 
 ### Ålandinseln (AX)
 
-# Ålandinseln (AX)
+# Åland (AX)
 
 **Aktuell:** Die regulären Kennzeichen beginnen mit Å. `ÅL` für Kraftfahrzeuge (seit 2011 ÅL + fünf Ziffern oder ÅLx + vier Ziffern), `ÅS` für Anhänger, `ÅP` für Probeschilder, `ÅF` für Überführungen.
 
@@ -738,7 +738,7 @@ Frühere Serien (geprägt, arabisch, später zweisprachig 1993–2010) zeigen in
 
 ### St. Barthélemy (BL)
 
-# St. Barthélemy (BL)
+# Saint-Barthélemy (BL)
 
 **Aktuell:** Seit 3. März 2008 eigene Serie aus Ziffern und Buchstaben, ohne Departementnummer. Seit 1. Juli 2009 Wappen statt Euroband. INSEE 977 steht nicht auf dem Schild.
 
@@ -762,7 +762,7 @@ Frühere Serien (geprägt, arabisch, später zweisprachig 1993–2010) zeigen in
 
 ### Brunei Darussalam (BN)
 
-# Brunei Darussalam (BN)
+# Brunei (BN)
 
 ## Aktuelles System
 Ein bis drei Buchstaben und bis zu vier Ziffern (seit 2009 dreistellige Serien ab `BAA`). Seit 2006 hat der erste Buchstabe keinen Regionalbezug mehr.
@@ -795,7 +795,7 @@ Nur die beiden belegten historischen Ämterbuchstaben `B` und `K`, beide `is_act
 
 ### Bonaire, Sint Eustatius und Saba (BQ)
 
-# Bonaire, Sint Eustatius und Saba (BQ)
+# Karibische Niederlande (BQ)
 
 **Aktuell:** Personenwagen beginnen mit dem Inselbuchstaben: B Bonaire, E Sint Eustatius, S Saba. Der Inselname steht zusätzlich auf dem Schild.
 
@@ -884,7 +884,7 @@ Vor etwa 1995: zweiter Buchstabe W, C oder E für West, Zentral, Ost. Kein Buchs
 
 ### Botsuana (BW)
 
-# Botsuana (BW)
+# Botswana (BW)
 
 **Aktuell:** Seit etwa 1995 landesweit `B` + drei Ziffern + drei Buchstaben, ohne Ortsbezug. Deshalb keine aktiven Regionalcodes.
 
@@ -992,7 +992,7 @@ Vor etwa 1995: zweiter Buchstabe W, C oder E für West, Zentral, Ost. Kein Buchs
 
 ### Kongo-Kinshasa (CD)
 
-# Kongo-Kinshasa (CD)
+# Demokratische Republik Kongo (CD)
 
 **Aktuell:** Seit April 2009 stehen zwei Ziffern im rechten Feld, getrennt durch einen senkrechten Strich. Das Feld ist kein blaues Band. Die Codes 01–26 gelten den 26 Provinzen. Wikipedia, globallicenseplates, OpenVan und Plate Atlas stimmen überein. rendszam.guru vertauscht 04 und 05: dort ist 04 Haut-Katanga und 05 Haut-Lomami. Übernommen ist die Mehrheitszuordnung 04 Haut-Lomami und 05 Haut-Katanga. rendszam.guru sagt, Motorräder dieser Serie trügen die Gebietsziffern nicht; das Format zeigt dort trotzdem zwei Ziffern am Anfang. Die Ziffernliste selbst steht nicht im abgerufenen Dekrettext.
 
@@ -1027,7 +1027,7 @@ Für die Präfekturen Mambéré, Lim-Pendé und Ouham-Fafa sowie eine eigene Pr�
 
 ### Kongo-Brazzaville (CG)
 
-# Kongo-Brazzaville (CG)
+# Republik Kongo (CG)
 
 **Aktuell:** Die letzte Zahl oder die letzten zwei Ziffern sind der Gebietscode. Die Zuordnung 1–14 gilt seit 1982 und steht so bei Wikipedia, OpenVan und rendszam.guru. Die Codes mischen Départements und Städte und folgen einer älteren Gliederung.
 
@@ -1060,7 +1060,7 @@ rendszam.guru listet für 1960–1982 zusätzlich 15 Léfini, 16 Mossaka, 17 N'K
 
 ### Côte d’Ivoire (CI)
 
-# Côte d’Ivoire (CI)
+# Côte d'Ivoire (CI)
 
 **Aktuell:** Seit 1. Juni 2023 Format `AA-123-AA`. Rechts steht `CI`, darunter der zweistellige Zonencode. Die amtliche Tabelle von Service Public nennt zehn Zonen, benannt nach der Hauptstadt der Zone: 01 Abidjan bis 10 Odienné. Dieselben Codes standen seit 1992 am Ende der blauen Schilder.
 
@@ -1605,7 +1605,7 @@ Deutsche Wikipedia und die sahrauischen Wikipedia-Seiten beschreiben das Format 
 
 ### Mikronesien (FM)
 
-# Mikronesien (FM)
+# Föderierte Staaten von Mikronesien (FM)
 
 **Aktuell:** Chuuk, Kosrae, Pohnpei und Yap geben eigene Schilder aus. Die deutsche Wikipedia sagt, in der Regel stehe der Name des Staates auf dem Schild. Die genaue gedruckte Schreibweise ist für die vier Staaten in den abgerufenen Seiten nicht einheitlich zitiert. Deshalb kein Code-Objekt.
 
@@ -1664,7 +1664,7 @@ rendszam.guru kennt für Nyanga, Ogooué-Ivindo und Ogooué-Lolo im System von 1
 
 ### Vereinigtes Königreich (GB)
 
-# Vereinigtes Königreich (GB)
+# GB (Großbritannien und Nordirland)
 
 471 Einträge: 441 aktiv, 30 historisch.
 
@@ -1730,7 +1730,7 @@ rendszam.guru kennt für Nyanga, Ogooué-Ivindo und Ogooué-Lolo im System von 1
 
 ### Guernsey (GG)
 
-# Guernsey (GG)
+# GG (Guernsey)
 
 1 Eintrag, aktiv.
 
@@ -1763,7 +1763,7 @@ rendszam.guru kennt für Nyanga, Ogooué-Ivindo und Ogooué-Lolo im System von 1
 
 ### Gibraltar (GI)
 
-# Gibraltar (GI)
+# GI (Gibraltar)
 
 1 Eintrag, aktiv.
 
@@ -1955,7 +1955,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, Polizei, Militär, Feuerwehr, Küstenwache, Dipl
 
 ### Sonderverwaltungsregion Hongkong (HK)
 
-# Sonderverwaltungsregion Hongkong (HK)
+# Hongkong (HK)
 
 ## Aktuelles System
 Eigenes System der Transportabteilung, unabhängig von Festlandchina und Macau. Gewöhnliche Kennzeichen: zwei Buchstaben und eine Zahl, fortlaufend für das ganze Gebiet. Die Buchstaben bezeichnen keine Bezirke. Hongkong ist seit 1997 Sonderverwaltungszone der Volksrepublik China.
@@ -2080,7 +2080,7 @@ In den meisten Gebieten kennzeichnet der erste Serienbuchstabe den Kreis (`posit
 
 ### Irland (IE)
 
-# Irland (IE)
+# IE (Irland)
 
 91 Einträge: 31 aktiv, 60 historisch.
 
@@ -2124,7 +2124,7 @@ Alle 110 Einträge sind historisch.
 
 ### Isle of Man (IM)
 
-# Isle of Man (IM)
+# IM (Isle of Man)
 
 3 Einträge, alle aktiv.
 
@@ -2221,7 +2221,7 @@ Format `GG X #####`: zwei Ziffern für das Gouvernement, ein lateinischer Serien
 
 ### Island (IS)
 
-# Island (IS)
+# IS (Island)
 
 27 Einträge, alle historisch.
 
@@ -2251,7 +2251,7 @@ Format `GG X #####`: zwei Ziffern für das Gouvernement, ein lateinischer Serien
 
 ### Jersey (JE)
 
-# Jersey (JE)
+# JE (Jersey)
 
 2 Einträge, beide aktiv.
 
@@ -2770,7 +2770,7 @@ Seit 2015 nationales Format `ABC 123` ohne Regionalbezug (Norm heute SM 122:2024
 
 ### St. Martin (MF)
 
-# St. Martin (MF)
+# Saint-Martin (MF)
 
 **Aktuell:** Seit 8. Juni 2010 Format 0001-AAA mit Gebietslogo, ohne Nummer. INSEE 978 steht nicht auf dem Schild.
 
@@ -2887,7 +2887,7 @@ Zulassung durch die Road Transport Administration Department. Seit dem 1.7.2021 
 
 ### Sonderverwaltungsregion Macau (MO)
 
-# Sonderverwaltungsregion Macau (MO)
+# Macau (MO)
 
 ## Aktuelles System
 Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
@@ -3493,7 +3493,7 @@ Azad Jammu und Kashmir sowie Gilgit-Baltistan werden von Pakistan verwaltet. Der
 
 ### St. Pierre und Miquelon (PM)
 
-# St. Pierre und Miquelon (PM)
+# Saint-Pierre und Miquelon (PM)
 
 3 Einträge: 1 aktiv (`SPM` als Präfix), 2 historisch (`SPM` als Suffix, `975`).
 
@@ -3540,7 +3540,7 @@ Die Wikipedia-Seite zu den US-Territorien behauptet, das Format sei nach Gemeind
 
 ### Palästinensische Autonomiegebiete (PS)
 
-# Palästinensische Autonomiegebiete (PS)
+# Palästina (PS)
 
 ## Aktuelles System
 Zwei Systeme. Im Westjordanland seit Juli 2018 fünf Ziffern und ein Schlussbuchstabe für die Zulassungsdirektion. Im Gazastreifen seit 2012 Nummern, die mit `3` beginnen. Westjordanland, Ostjerusalem und Gazastreifen sind völkerrechtlich umstritten. Die palästinensische Zulassung gilt für palästinensische Bewohner; israelische gelbe Schilder in denselben Gebieten stehen in der Datei für Israel.
@@ -3781,9 +3781,9 @@ Seit 2009 zweisprachige Schilder. Links stehen eine Ziffer und der Staatscode, a
 
 ## Lücken
 - Eine vollständige amtliche Liste der Staatscodes aller 18 Bundesstaaten wurde nicht gefunden. Nicht aufgenommen, weil nur unsicher oder widersprüchlich belegt:
-- `NS`: Global License Plates nennt Northern State, eine Erkennungssoftware nennt River Nile, eine weitere Seite nennt widersprüchliche Orte.
-- `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: nur als Beobachtung einer Software genannt, ohne zweite veröffentlichte Zuordnung.
-- `ك` für Kassala: nur eine Sammlerseite.
+  - `NS`: Global License Plates nennt Northern State, eine Erkennungssoftware nennt River Nile, eine weitere Seite nennt widersprüchliche Orte.
+  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: nur als Beobachtung einer Software genannt, ohne zweite veröffentlichte Zuordnung.
+  - `ك` für Kassala: nur eine Sammlerseite.
 - Ältere arabische Provinzbuchstaben vor 2009 sind als System beschrieben, aber außer `خ` nicht mit der Aufschrift belegt. Eine Liste ohne lesbare Buchstaben nennt unter anderem Bahr al-Ghazal, Blue Nile, Eastern Equatoria, Gezira, Jonglei, Lakes, Upper Nile und Western Equatoria. Die Südprovinzen gehören seit 2011 zu SS.
 - Plate Atlas nennt ab 1958 Buchstabencodes für Khartum, Blue Nile und Red Sea, ohne die Zeichen selbst.
 
@@ -3821,7 +3821,7 @@ Nationales System ohne Regionalbezug: Der erste Buchstabe bezeichnet die Fahrzeu
 
 ### St. Helena (SH)
 
-# St. Helena (SH)
+# St. Helena, Ascension und Tristan da Cunha (SH)
 
 **Aktuell:** Drei getrennte Register innerhalb eines Überseegebiets.
 - Saint Helena: gewöhnliche Schilder nur mit Ziffern, ohne Inselcode.
@@ -4475,14 +4475,14 @@ Staaten ohne eigenen Eintrag in der JSON-Datei haben weder aktuelle noch histori
 **Lücken:**
 - In den Departamentos des Inneren kennzeichnen zweite und teils dritte Buchstaben Municipios oder Orte. Eine vollständige, kennzeichenbezogene Liste wurde auch bei der Nachsuche nicht gefunden. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino und Olav listen nur die Departamentsbuchstaben, Maldonado ausgenommen.
 - Belegt sind nur Beispiele und Teillisten. Sie sind nicht übernommen, weil die Listen der übrigen Orte fehlen:
-- Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
-- licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
-- authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
-- plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
-- licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
-- Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
-- Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
-- licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
+  - Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
+  - licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
+  - authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
+  - plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
+  - licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
+  - Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
+  - Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
+  - licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
 - Ob Rocha heute ebenfalls den zweiten Buchstaben für Municipios nutzt, ist nicht belegt. matriculasdelmundo nennt nur die Namensleiste. Ein Foto einer Rocha-Leiste mit Municipio-Namen wurde nicht gefunden.
 - Die ältere Liste von authorandbookinfo setzt Maldonado 4 auf Piriápolis und lässt Aiguá, Garzón und Solís weg. Die spätere Tabelle der portugiesischen Wikipedia und die englische Wikipedia setzen 4 auf Aiguá, 7 auf Piriápolis und 8 auf Solís. Übernommen ist die spätere Tabelle.
 
@@ -4794,7 +4794,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Armenien (AM)
 
-# Quellen AM
+# Quellen AM (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia
 - https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%A1%D5%BE%D5%BF%D5%B8%D5%B4%D5%B8%D5%A2%D5%AB%D5%AC%D5%A1%D5%B5%D5%AB%D5%B6_%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%D5%A1%D5%B6%D5%AB%D5%B7%D5%A5%D6%80
@@ -4870,7 +4870,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Österreich (AT)
 
-# Quellen AT (abgerufen am 30.12.2026)
+# Quellen AT (abgerufen 30.12.2026)
 
 - KDV 1967, § 26 und Anlage 5d (RIS, amtlich): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
@@ -4880,7 +4880,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Australien (AU)
 
-# Quellen AU (abgerufen am 30.12.2026)
+# Quellen AU (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Australia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Australian_Capital_Territory
@@ -4936,7 +4936,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Aserbaidschan (AZ)
 
-# Quellen AZ
+# Quellen AZ (abgerufen Dezember 2026)
 
 - https://dyp.gov.az/index.php?preview%2Faz%2Fcontent%2F210%2F= (Auszug aus der Websuche)
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0
@@ -4951,7 +4951,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Bosnien und Herzegowina (BA)
 
-# Quellen BA (abgerufen am 30.12.2026)
+# Quellen BA (Bosnien und Herzegowina), abgerufen am 30.12.2026
 
 ## Weitere Quellen
 - https://plates.gaja.hu/bih/hb/codes.html
@@ -4994,7 +4994,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Belgien (BE)
 
-# Quellen BE (abgerufen am 30.12.2026)
+# Quellen BE (abgerufen 30.12.2026)
 
 - https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/een-voertuig-inschrijven/europese-nummerplaat (amtlich)
 - https://francoplaque.fr/site_html/ressources/B_HISTOR.pdf (Geschichte, Nummernblöcke je Provinz)
@@ -5169,7 +5169,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Botsuana (BW)
 
-# Quellen BW (abgerufen am 30.12.2026)
+# Quellen BW (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Botswana)
@@ -5183,7 +5183,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Belarus (BY)
 
-# Quellen BY
+# Quellen BY (abgerufen Dezember 2026)
 
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B8
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belarus)
@@ -5195,7 +5195,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Belize (BZ)
 
-# Quellen BZ (abgerufen am 30.12.2026)
+# Quellen BZ (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize
 - https://globallicenseplates.com/en/countries/belize/region-codes/
@@ -5252,7 +5252,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Kokosinseln (CC)
 
-# Quellen CC (abgerufen am 30.12.2026)
+# Quellen CC (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
@@ -5330,7 +5330,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Schweiz (CH)
 
-# Quellen CH (abgerufen am 30.12.2026)
+# Quellen CH (abgerufen 30.12.2026)
 
 - VZV, Art. 84 (Fedlex, amtlich, Stand 1.1.2026): https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de?version=20260101
 - https://www.regbl.admin.ch/webdoc/eCH-0206-2-0/index_cantonAbbreviationType.html
@@ -5662,7 +5662,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Costa Rica (CR)
 
-# Quellen CR (abgerufen am 30.12.2026)
+# Quellen CR (abgerufen 30.12.2026)
 
 - https://www.ctp.go.cr/Archivos/Publicaciones/225/CTP-DE-PI-COM-026-2025-Indentificar%20placas%20reguladas.pdf
 - https://www.ctp.go.cr/publicaciones?publicacion=225
@@ -5699,7 +5699,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Weihnachtsinsel (CX)
 
-# Quellen CX (abgerufen am 30.12.2026)
+# Quellen CX (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
 - https://matriculasdelmundo.com/navidad.html
@@ -5718,7 +5718,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Tschechien (CZ)
 
-# Quellen CZ (abgerufen am 30.12.2026)
+# Quellen CZ (abgerufen 30.12.2026)
 
 - Verordnung 343/2014 Sb., §26 und §28 (amtlicher Text): https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku
@@ -6057,7 +6057,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Georgien (GE)
 
-# Quellen GE
+# Quellen GE (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
 - https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A0%E1%83%94%E1%83%92%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98
@@ -6201,7 +6201,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Guatemala (GT)
 
-# Quellen GT (abgerufen am 30.12.2026)
+# Quellen GT (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala
 - https://globallicenseplates.com/en/countries/guatemala/
@@ -6258,7 +6258,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Honduras (HN)
 
-# Quellen HN (abgerufen am 30.12.2026)
+# Quellen HN (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
 - https://globallicenseplates.com/en/countries/honduras/
@@ -6266,7 +6266,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Kroatien (HR)
 
-# Quellen HR (abgerufen am 30.12.2026)
+# Quellen HR (Kroatien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html
@@ -6306,7 +6306,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Ungarn (HU)
 
-# Quellen HU (abgerufen am 30.12.2026)
+# Quellen HU (abgerufen 30.12.2026)
 
 - https://hu.wikipedia.org/wiki/Magyarországi_forgalmi_rendszámok
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hungary
@@ -6724,7 +6724,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Liechtenstein (LI)
 
-# Quellen LI (abgerufen am 30.12.2026)
+# Quellen LI (abgerufen 30.12.2026)
 
 - https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein
@@ -6751,7 +6751,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Lesotho (LS)
 
-# Quellen LS (abgerufen am 30.12.2026)
+# Quellen LS (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lesotho
 - https://globallicenseplates.com/en/countries/lesotho/
@@ -6778,7 +6778,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Luxemburg (LU)
 
-# Quellen LU (abgerufen am 30.12.2026)
+# Quellen LU (abgerufen 30.12.2026)
 
 - https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/numero-immatriculation.html (amtlich)
 - https://snca.public.lu/dam-assets/publications/imm/Aspect-des-plaques.pdf (amtlich)
@@ -6852,7 +6852,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Montenegro (ME)
 
-# Quellen ME (abgerufen am 30.12.2026)
+# Quellen ME (Montenegro), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://www.nabavke.com/tdoc-cejn/documents/112418-2026-04-09-15-00-Pravilnik_o_registraciji_motornih_i.pdf
@@ -6899,7 +6899,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Nordmazedonien (MK)
 
-# Quellen MK (abgerufen am 30.12.2026)
+# Quellen MK (Nordmazedonien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf
@@ -7035,12 +7035,14 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 - https://rendszam.guru/data/uk/be/np/codes.html
 - https://rendszam.guru/data/uk/be/np/index.html
 - Second Schedule, Road Traffic (Registration and Licensing) Regulations, abgerufener Verordnungstext
+- https://portal.trade.gov.mw/upload/files/Malawi%20Road%20Traffic%20Act-%20MoTPW.pdf
+- https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
 
 ### Mexiko (MX)
 
-# Quellen MX (abgerufen am 30.12.2026)
+# Quellen MX (abgerufen 30.12.2026)
 
 - https://dof.gob.mx/normasOficiales/6057/sct2a12_C/sct2a12_C.html
 - http://www.economia-noms.gob.mx/normas/noms/2010/001sct22016.pdf
@@ -7084,7 +7086,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Namibia (NA)
 
-# Quellen NA (abgerufen am 30.12.2026)
+# Quellen NA (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
@@ -7121,7 +7123,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Norfolkinsel (NF)
 
-# Quellen NF (abgerufen am 30.12.2026)
+# Quellen NF (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norfolk_Island
 - https://matriculasdelmundo.com/norfolk.html
@@ -7133,7 +7135,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Nigeria (NG)
 
-# Quellen NG
+# Quellen NG (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nigeria
 - https://en.wikipedia.org/wiki/Local_government_areas_of_Nigeria
@@ -7217,7 +7219,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Nicaragua (NI)
 
-# Quellen NI (abgerufen am 30.12.2026)
+# Quellen NI (abgerufen 30.12.2026)
 
 - http://legislacion.asamblea.gob.ni/normaweb.nsf/d0c69e2c91d9955906256a400077164a/08c7dda585213ce7062570a10057e175?OpenDocument=
 - https://www.laprensani.com/2005/06/20/nacionales/1379792-gran-retraso-en-cambio-de-placas
@@ -7230,7 +7232,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Niederlande (NL)
 
-# Quellen NL (abgerufen am 30.12.2026)
+# Quellen NL (abgerufen 30.12.2026)
 
 - https://kentekenkennis.nl/historie (Provinzbuchstaben 1906–1951)
 - https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (Gebietsbuchstaben temporärer Schilder)
@@ -7310,7 +7312,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Panama (PA)
 
-# Quellen PA (abgerufen am 30.12.2026)
+# Quellen PA (abgerufen 30.12.2026)
 
 - https://www.telemetro.com/nacionales/2013/03/19/dejan-expedir-numericas-circulacion-alfanumericas/1887715.html
 - https://www.panamaamerica.com.pa/nacion/comienza-el-uso-de-letras-en-la-placa-vehicular-868832
@@ -7384,7 +7386,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Polen (PL)
 
-# Quellen PL (abgerufen am 30.12.2026)
+# Quellen PL (abgerufen 30.12.2026)
 
 - Verordnung Dz.U. 2024 poz. 1709, Anlage 13 (amtlich): https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Änderung 2025 poz. 939: https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf
@@ -7504,7 +7506,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Serbien (RS)
 
-# Quellen RS (abgerufen am 30.12.2026)
+# Quellen RS (Serbien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://reg.pravno-informacioni-sistem.rs/api/Attachment/prilozi/438541/prilog1.html
@@ -7524,7 +7526,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Russland (RU)
 
-# Quellen RU
+# Quellen RU (abgerufen Dezember 2026)
 
 - https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8
 - https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B4%D1%8B_%D1%81%D1%83%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8
@@ -7631,7 +7633,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Slowenien (SI)
 
-# Quellen SI (abgerufen am 30.12.2026)
+# Quellen SI (Slowenien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -7663,7 +7665,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Slowakei (SK)
 
-# Quellen SK (abgerufen am 30.12.2026)
+# Quellen SK (abgerufen 30.12.2026)
 
 - Verordnung 9/2009 Z. z., Bezirkstabelle (amtlich): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
 - Fassung mit §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
@@ -7766,7 +7768,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### El Salvador (SV)
 
-# Quellen SV (abgerufen am 30.12.2026)
+# Quellen SV (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_El_Salvador
 - https://globallicenseplates.com/en/countries/el-salvador/
@@ -7795,7 +7797,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Eswatini (SZ)
 
-# Quellen SZ (abgerufen am 30.12.2026)
+# Quellen SZ (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
@@ -7921,7 +7923,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Türkei (TR)
 
-# Quellen TR
+# Quellen TR (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
@@ -7975,7 +7977,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Ukraine (UA)
 
-# Quellen UA
+# Quellen UA (abgerufen Dezember 2026)
 
 - https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%D0%BD%D1%96_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ukraine)
@@ -8268,7 +8270,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Kosovo (XK)
 
-# Quellen XK (abgerufen am 30.12.2026)
+# Quellen XK (Kosovo), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf
@@ -8311,7 +8313,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 
 ### Südafrika (ZA)
 
-# Quellen ZA (abgerufen am 30.12.2026)
+# Quellen ZA (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
@@ -8343,6 +8345,7 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 - https://rendszam.guru/data/uk/be/nr/codes.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Zambia
 - Roads and Road Traffic Act, Third Schedule, abgerufener Gesetzestext
+- https://www.parliament.gov.zm/sites/default/files/documents/acts/Roads%20and%20Road%20Traffic%20Act.pdf
 
 ### Simbabwe (ZW)
 
@@ -34302,13 +34305,13 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 | HR | VN | prefix | letters | Vojnić | Karlovačka županija | nein | Historisch 1992–1995, Republika Srpska Krajina (international nicht anerkannt). |
 | HR | MK | prefix | letters | Markušica | Vukovarsko-srijemska županija | nein | Historisch, Republika Srpska Krajina, 1990er Jahre (international nicht anerkannt). |
 | HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia-Schreibweise. |
-| HT | Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Nord | suffix | letters | Nord | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Artibonite | suffix | letters | Artibonite | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Beispiel: Ausgabe in Saint-Marc trug Artibonite. |
-| HT | Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Centre | suffix | letters | Centre | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Ouest | suffix | letters | Ouest | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Foto 2007: Plateshack schreibt „Quest“. |
-| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
+| HT | Sud | suffix | letters | Sud | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen.  |
 | HT | Grand Anse | suffix | letters | Grand Anse | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia schreibt Grand Anse; OpenVan Grand'Anse. |
 | HT | Nippes | suffix | letters | Nippes | Haiti | nein | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. OpenVan listet Nippes; die DGI begann 2008 in Miragoâne mit der Ausgabe. Wikipedia nennt Nippes nicht in der Namensliste. |
 | HU | I | prefix | letters | Budapest I. kerület | Budapest székesfőváros | nein | Historisch 1910–1921: römische Zahl = Budapester Stadtbezirk, gefolgt von Ziffern. |

@@ -20,7 +20,7 @@
 
 ## Quellen
 
-# Quellen SV (abgerufen am 30.12.2026)
+# Quellen SV (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_El_Salvador
 - https://globallicenseplates.com/en/countries/el-salvador/

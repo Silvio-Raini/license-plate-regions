@@ -9,6 +9,6 @@
 
 **Lagunas / incertidumbres:**
 - El código 20 para Sughd solo aparece en la Wikipedia en ruso y en catálogos que la citan. No está confirmado que se esté asignando actualmente.
-- La Wikipedia en alemán indica 05–16 para los distritos de subordinación republicana. Esto contradice la versión inglesa, rusa y tayika y no se ha adoptado.
+- La Wikipedia en alemán indica 05–16 para los distritos de subordinación republicana. Esto contradice las versiones inglesa, rusa y tayika y no se ha adoptado.
 - Una nota al pie de la Wikipedia en ruso según la cual en 2017 solo se asignaron 05, 07 y 08 ha quedado superada por fuentes posteriores.
 - No está documentado por separado si hoy se asignan tanto el 02 como el 06 para nuevas matriculaciones.

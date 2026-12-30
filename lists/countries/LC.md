@@ -10,11 +10,11 @@
 
 # St. Lucia (LC)
 
-**Current:** The first letters indicate the type of vehicle (P private, TX taxi, M minibus, SLG state).
+**Current:** The first letters indicate the vehicle type (P private, TX taxi, M minibus, SLG government).
 
-**Historical:** No region codes found.
+**Historical:** No regional codes found.
 
-**Gaps:** None. Therefore `[]`.
+**Gaps:** None. Hence `[]`.
 
 ## Sources
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saint_Lucia
 - https://matriculasdelmundo.com/santalucia.html
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

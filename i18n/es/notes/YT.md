@@ -8,4 +8,4 @@
 
 **No registrado:** `W`, `WW`, `WAE`, `WAL`, `976D`. La `D` de `1 D MTE` corresponde a la administración y Francoplaque la marca como pendiente de confirmación.
 
-**Lagunas:** La secuencia de `1 MTE` a `99 MTE` solo se menciona como pendiente de confirmación. Antes de 1976 no hay ninguna serie de placas documentada. El logotipo que figura hoy encima de `976` no se ha comprobado aquí con una lista oficial. No hay identificador municipal.
+**Lagunas:** La secuencia de `1 MTE` a `99 MTE` solo se menciona como pendiente de confirmación. Antes de 1976 no hay ninguna serie de placas documentada. Aquí no se ha comprobado con una lista oficial qué logotipo figura hoy encima de `976`. No hay identificador municipal.

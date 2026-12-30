@@ -1,27 +1,27 @@
 # Slovénie (SI)
 
-- Continent: Europe
-- Entrées: 11 (11 actifs, 0 inactifs)
-- Données: [`SI.json`](../../data/countries/SI.json)
-- Notes: [`SI.md`](../../notes/SI.md)
-- Sources: [`SI.md`](../../sources/SI.md)
+- Continent : Europe
+- Entrées : 11 (11 actives, 0 inactive)
+- Données : [`SI.json`](../../data/countries/SI.json)
+- Notes : [`SI.md`](../../notes/SI.md)
+- Sources : [`SI.md`](../../sources/SI.md)
 
 ## Informations complémentaires
 
 # Slovénie (SI)
 
-**Système actuel:** 11 zones d'enregistrement (Pravilnik PRAV10486, Priloga IV). L'indicatif régional à deux chiffres se trouve au début (`prefix`). Derrière se trouvent les armoiries de la commune, qui indiquent l'unité administrative (upravna enota).
+**Système actuel :** 11 zones d'immatriculation (Pravilnik PRAV10486, Priloga IV). Le code de zone à deux lettres figure au début (`prefix`). Viennent ensuite les armoiries de la commune, qui indiquent l'unité administrative (upravna enota).
 
-**Particularités:**
-- Les armoiries communales constituent un élément local supplémentaire. Il ne s'agit pas d'un code et n'est donc pas enregistré comme une entrée distincte ; les unités administratives sont dans `notes`.
-- Selon Wikipédia slovène, vous pouvez choisir l'une des 11 zones si vous souhaitez des plaques d'immatriculation.
-- Les plaques d'immatriculation militaires et policières ne sont pas enregistrées.
+**Particularités**
+- Les armoiries communales constituent un indice de localisation supplémentaire. Elles ne sont pas un code et ne sont donc pas enregistrées dans une entrée distincte ; les unités administratives figurent dans `notes`.
+- Selon Wikipédia en slovène, il est possible de choisir n'importe laquelle des 11 zones pour une plaque personnalisée.
+- Les plaques militaires et de police ne sont pas enregistrées.
 
-**Lacunes:** Aucune entrée historique. Tous les codes de la période yougoslave continueront à être émis.
+**Lacunes :** Aucune entrée historique. Tous les codes de l'époque yougoslave continuent d'être attribués.
 
 ## Sources
 
-# Sources SI (consulté le 30.12.2026)
+# Sources SI (Slovénie), consultées le 30.12.2026
 
 ## Sources officielles
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -35,9 +35,9 @@
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | CE | prefix | letters | Celje | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Celje, Laško, Mozirje, Slovenske Konjice, Šentjur, Šmarje pri Jelšah, Velenje, Žalec. Les armoiries communales placées après le code indiquent l'unité administrative. |
 | KP | prefix | letters | Koper | Slowenien | oui | Zone d'immatriculation ; unités administratives (upravne enote) : Izola, Koper, Piran, Sežana, Ilirska Bistrica. Les armoiries communales placées après le code indiquent l'unité administrative. |

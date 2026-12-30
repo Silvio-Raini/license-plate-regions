@@ -8,13 +8,13 @@
 
 ## Further information
 
-# Guernsey (GG)
+# GG (Guernsey)
 
-1 entry, active.
+1 record, active.
 
-- Guernsey itself: only numbers (up to five digits), no region code.
-- Alderney: `AY 1234`. The official Alderney site does not mention the prefix; evidenced by Wikipedia and collector sites.
-- Sark and Herm do not allow motor vehicles other than tractors; no abbreviation.
+- Guernsey itself: digits only (up to five), no regional code.
+- Alderney: `AY 1234`. The official Alderney website does not mention the prefix; documented by Wikipedia and collectors' websites.
+- Sark and Herm allow no motor vehicles other than tractors; no code.
 
 ## Sources
 
@@ -27,8 +27,8 @@
 - https://alderney.gov.gg/article/179111/Vehicle-ownership
 - https://www.gov.gg/RegistrationNumbers
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | yes | Alderney Island; AY plus up to four digits. Guernsey itself only uses numbers. |
+| AY | prefix | letters | Alderney | Bailiwick of Guernsey | yes | Island of Alderney; AY plus up to four digits. Guernsey itself uses digits only. |

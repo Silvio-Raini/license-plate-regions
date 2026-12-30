@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Vereinigtes Königreich (GB)
+# GB (Großbritannien und Nordirland)
 
 471 Einträge: 441 aktiv, 30 historisch.
 

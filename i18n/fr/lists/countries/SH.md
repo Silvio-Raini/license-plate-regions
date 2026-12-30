@@ -1,23 +1,23 @@
-# Sainte-Hélène (SH)
+# Sainte-Hélène, Ascension et Tristan da Cunha (SH)
 
-- Continent: Afrique
-- Entrées: 2 (2 actifs, 0 inactifs)
-- Données: [`SH.json`](../../data/countries/SH.json)
-- Notes: [`SH.md`](../../notes/SH.md)
-- Sources: [`SH.md`](../../sources/SH.md)
+- Continent : Afrique
+- Entrées : 2 (2 actives, 0 inactive)
+- Données : [`SH.json`](../../data/countries/SH.json)
+- Notes : [`SH.md`](../../notes/SH.md)
+- Sources : [`SH.md`](../../sources/SH.md)
 
 ## Informations complémentaires
 
-# Sainte-Hélène (SH)
+# Sainte-Hélène, Ascension et Tristan da Cunha (SH)
 
-**Actuellement:** Trois registres distincts sur un territoire d'outre-mer.
-- Sainte-Hélène : plaques ordinaires avec uniquement des chiffres, pas de code d'île.
+**Actuel :** Trois registres distincts au sein d'un même territoire d'outre-mer.
+- Saint Helena : plaques ordinaires composées uniquement de chiffres, sans code d'île.
 - Ascension : préfixe `A`.
-- Tristan da Cunha : Préfixe `TDC` ou `T.D.C.` depuis 1969. La forme non ponctuée est dans le jeu de données ; la notation pointée est le même identifiant.
+- Tristan da Cunha : préfixe `TDC` ou `T.D.C.` depuis 1969. Le jeu de données retient la forme sans points ; la graphie avec points correspond au même identifiant.
 
-**Non enregistré:** `SHG` (Gouvernement de Sainte-Hélène), Couronne du Gouverneur.
+**Non enregistré :** `SHG` (gouvernement de Saint Helena), couronne du gouverneur.
 
-**Lacunes:** Les pages consultées ne précisent pas si les anciennes séries ont été diffusées sur Ascension ou Tristan sans ces préfixes.
+**Lacunes :** Aucune attestation dans les pages consultées quant à l'existence de séries plus anciennes sans ces préfixes à Ascension ou à Tristan.
 
 ## Sources
 
@@ -27,9 +27,9 @@
 - https://olavsplates.com/tristan_da_cunha_abroad.html
 - https://globallicenseplates.com/en/countries/saint-helena/
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe des plaques ordinaires de l'Ascension, suivi de chiffres. Saint Helena elle-même n'utilise que des chiffres, sans lettre insulaire. |
-| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe depuis 1969, également sous la graphie T.D.C. Jusqu'à trois chiffres. Une seule série pour toute l'île. |
+| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe des plaques ordinaires d'Ascension, suivi de chiffres. Saint Helena elle-même n'utilise que des chiffres, sans lettre d'île. |
+| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe depuis 1969, également écrit T.D.C. Jusqu'à trois chiffres. Une seule série pour toute l'île. |

@@ -1,14 +1,14 @@
 # Île de Man (IM)
 
-- Continent: Europe
-- Entrées: 3 (3 actifs, 0 inactifs)
-- Données: [`IM.json`](../../data/countries/IM.json)
-- Notes: [`IM.md`](../../notes/IM.md)
-- Sources: [`IM.md`](../../sources/IM.md)
+- Continent : Europe
+- Entrées : 3 (3 actives, 0 inactive)
+- Données : [`IM.json`](../../data/countries/IM.json)
+- Notes : [`IM.md`](../../notes/IM.md)
+- Sources : [`IM.md`](../../sources/IM.md)
 
 ## Informations complémentaires
 
-# Île de Man (IM)
+# IM (Île de Man)
 
 3 entrées, toutes actives.
 
@@ -25,10 +25,10 @@
 - https://www.gov.im/categories/travel-traffic-and-motoring/drivers-and-vehicles/vehicle-registration-and-licensing/cherished-registration-numbers
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Isle_of_Man
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Actuellement p. ex. BMN 123 A (la lettre avant MN est une lettre de série) ; formes plus anciennes MN 1234 et 1234 MN. |
-| MAN | prefix | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Formes, entre autres, MAN 1234, MAN 123 A, 1234 MAN ; toujours disponible comme plaque personnalisée. |
+| MN | embedded | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Actuellement, p. ex. BMN 123 A (la lettre précédant MN est une lettre de série) ; formes plus anciennes : MN 1234 et 1234 MN. |
+| MAN | prefix | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Formes, entre autres : MAN 1234, MAN 123 A, 1234 MAN ; toujours disponible comme plaque personnalisée. |
 | MANX | prefix | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. MANX 1–999 ou 1–999 MANX comme plaque personnalisée. |

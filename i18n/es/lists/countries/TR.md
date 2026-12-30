@@ -10,23 +10,23 @@
 
 # Turquía (TR)
 
-**Sistema:** `34 ABC 123`. Los primeros dos dígitos son el número de provincia (01-81), posición `prefix`.
+**Sistema:** `34 ABC 123`. Los dos primeros dígitos son el número de provincia (01-81), posición `prefix`.
 
-**Particularidades:**
-- 01-67 siguen el alfabeto, 68-81 son provincias fundadas posteriormente.
-- Los bloques de letras para distritos individuales no se registran como códigos separados.
+**Particularidades**
+- Los números 01-67 siguen el orden alfabético; 68-81 corresponden a provincias creadas posteriormente.
+- Los bloques de letras asignados a distritos concretos no están registrados como códigos independientes.
 
-**Lagunas:** ninguno en los códigos provinciales. Se excluyen deliberadamente las matrículas especiales (autoridades, diplomáticos, militares).
+**Lagunas:** ninguna en los códigos de provincia. Las placas especiales (organismos públicos, diplomáticos, militares) se han omitido deliberadamente.
 
 ## Fuentes
 
-# Fuentes TR
+# Fuentes TR (consultadas en diciembre de 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@
 | 30 | prefix | numbers | Hakkâri | Türkei | sí |  |
 | 31 | prefix | numbers | Hatay | Türkei | sí |  |
 | 32 | prefix | numbers | Isparta | Türkei | sí |  |
-| 33 | prefix | numbers | Mersin | Türkei | sí | La provincia se llamó İçel hasta 2002. |
+| 33 | prefix | numbers | Mersin | Türkei | sí | La provincia se llamó İçel hasta 2002 |
 | 34 | prefix | numbers | İstanbul | Türkei | sí |  |
 | 35 | prefix | numbers | İzmir | Türkei | sí |  |
 | 36 | prefix | numbers | Kars | Türkei | sí |  |
@@ -75,7 +75,7 @@
 | 43 | prefix | numbers | Kütahya | Türkei | sí |  |
 | 44 | prefix | numbers | Malatya | Türkei | sí |  |
 | 45 | prefix | numbers | Manisa | Türkei | sí |  |
-| 46 | prefix | numbers | Kahramanmaraş | Türkei | sí | La provincia se llamó Maraş hasta 1973. |
+| 46 | prefix | numbers | Kahramanmaraş | Türkei | sí | La provincia se llamó Maraş hasta 1973 |
 | 47 | prefix | numbers | Mardin | Türkei | sí |  |
 | 48 | prefix | numbers | Muğla | Türkei | sí |  |
 | 49 | prefix | numbers | Muş | Türkei | sí |  |
@@ -92,7 +92,7 @@
 | 60 | prefix | numbers | Tokat | Türkei | sí |  |
 | 61 | prefix | numbers | Trabzon | Türkei | sí |  |
 | 62 | prefix | numbers | Tunceli | Türkei | sí |  |
-| 63 | prefix | numbers | Şanlıurfa | Türkei | sí | La provincia se llamó Urfa hasta 1984. |
+| 63 | prefix | numbers | Şanlıurfa | Türkei | sí | La provincia se llamó Urfa hasta 1984 |
 | 64 | prefix | numbers | Uşak | Türkei | sí |  |
 | 65 | prefix | numbers | Van | Türkei | sí |  |
 | 66 | prefix | numbers | Yozgat | Türkei | sí |  |

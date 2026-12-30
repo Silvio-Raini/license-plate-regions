@@ -10,35 +10,35 @@
 
 # Sáhara Occidental (EH)
 
-## Ubicación
-El Sáhara Occidental tiene el código ISO EH y es controvertido. Marruecos gestiona la mayor parte y emite allí placas marroquíes. La República Árabe Saharaui Democrática reclama la zona y emite sus propias placas. Los códigos marroquíes se incluyen en el conjunto de datos con esta referencia porque se utilizan en las señales de esta zona. Los mismos códigos no volverán a aparecer en `MA.json`.
+## Situación
+El Sáhara Occidental tiene el código ISO EH y es un territorio en disputa. Marruecos administra la mayor parte y expide allí placas marroquíes. La República Árabe Saharaui Democrática reclama el territorio y expide sus propias placas. Los códigos marroquíes figuran en el conjunto de datos con esta indicación porque se utilizan en placas de este territorio. Estos mismos códigos no se repiten en `MA.json`.
 
 ## Conjunto de datos
-11 entradas: 6 activas, 5 históricas.
+11 registros: 6 activos, 5 históricos.
 
-Activo, marroquí, código a la derecha:
-- `63` Es-Semara, `68` El Aaiún, `69` Boujdour, `70` Oued Ed-Dahab, `71` Aousserd.
-- `89` Lagouira: en listas de Wikipedia, pero no en el apéndice de 2010.
+Activos, marroquíes, código a la derecha:
+- `63` Es-Semara, `68` Laâyoune, `69` Boujdour, `70` Oued Ed-Dahab, `71` Aousserd.
+- `89` Lagouira: figura en listas de Wikipedia, pero no en el anexo de 2010.
 
-Histórico de adquisiciones:
-- `1|8` Laâyoune y `2|8` Dakhla, sistema marroquí 1983-2000.
+Histórico:
+- `1|8` Laâyoune y `2|8` Dakhla, sistema marroquí 1983–2000.
 - `SH` 1961–1976, `SHA` 1951–1961, `AOE` hasta 1951.
 
-`88` Tarfaya está en el archivo MA. Tarfaya no forma parte del Sáhara Occidental. Tampoco `64` Guelmim, `65` Tan-Tan, `67` Assa-Zag y `87` Sidi Ifni, incluso si los sitios de placa individuales los asignan al Sáhara Occidental.
+`88` Tarfaya figura en el archivo MA. Tarfaya no pertenece al Sáhara Occidental. Tampoco `64` Guelmim, `65` Tan-Tan, `67` Assa-Zag ni `87` Sidi Ifni, aunque algunos sitios web sobre placas los incluyan en el Sáhara Occidental.
 
-## placas saharauis
-Desde 1976, las placas privadas tienen el prefijo `SH` y las placas gubernamentales `GSH`, seguidos de números. `SH` es el código de país de las placas saharauis y al mismo tiempo el código provincial histórico español. `SH` no aparece como una entrada activa separada porque identifica el área completa y no una subregión.
+## Placas saharauis
+Desde 1976, las placas privadas llevan el prefijo `SH` y las gubernamentales `GSH`, seguidos de dígitos. Aquí `SH` es el identificador nacional de las placas saharauis y, a la vez, el código provincial español histórico. `SH` no figura como registro activo independiente porque identifica todo el territorio y no una subregión.
 
-Las páginas de Wikipedia en alemán y Wikipedia en saharaui describen el formato `SH xx xxxx`, pero no dicen que los dos primeros dígitos sean una región. Sólo matriculasdelmundo menciona `40` para Laâyoune y pone signos de interrogación en `10` y `30`. Por lo tanto, estos números no están incluidos.
+Wikipedia en alemán y las páginas saharauis de Wikipedia describen el formato `SH xx xxxx`, pero no dicen que los dos primeros dígitos representen una región. Solo matriculasdelmundo indica `40` para Laâyoune y el propio sitio pone signos de interrogación junto a `10` y `30`. Por eso estos dígitos no están incluidos.
 
 ## No registrado
 - `GSH`, placas militares del Polisario, `MIN` de la MINURSO.
-- `EH` como óvalo internacional. worldlicenseplates no nombra un óvalo internacional.
+- `EH` como óvalo internacional. worldlicenseplates no menciona ningún óvalo internacional.
 
 ## Lagunas
-- No se ha demostrado de forma fiable el significado regional de los pares de números saharauis.
-- No se ha verificado si `89` se emite realmente con respecto a ninguna regulación fuera de las listas de Wikipedia y resúmenes de prensa.
-- Antes de 1983, una lista de coleccionistas menciona `77` y `87` para El Aaiún. La lista es incompleta y contradictoria y, por tanto, no se incluye.
+- El significado regional de los pares de dígitos saharauis no está documentado de forma fiable.
+- Al margen de las listas de Wikipedia y los resúmenes de prensa, no se ha comprobado en ningún reglamento si el `89` se asigna realmente.
+- Para el período anterior a 1983, una lista de coleccionista indica `77` y `87` para Laâyoune. La lista es incompleta y contradictoria, por lo que no se ha incorporado.
 
 ## Fuentes
 
@@ -58,18 +58,18 @@ Las páginas de Wikipedia en alemán y Wikipedia en saharaui describen el format
 - https://www.boe.es/buscar/doc.php?id=BOE-A-1976-3108
 - http://www.authorandbookinfo.com/kingkong/where/ma.htm
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 63 | suffix | numbers | Es-Semara | Laâyoune-Sakia El Hamra | sí | Código de la prefectura marroquí desde 2000, a la derecha de la placa. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 68 | suffix | numbers | Laâyoune | Laâyoune-Sakia El Hamra | sí | Código de la prefectura marroquí desde 2000, a la derecha de la placa. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 69 | suffix | numbers | Boujdour | Laâyoune-Sakia El Hamra | sí | Código de la prefectura marroquí desde 2000, a la derecha de la placa. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 70 | suffix | numbers | Oued Ed-Dahab | Dakhla-Oued Ed-Dahab | sí | Código de la prefectura marroquí desde 2000, a la derecha de la placa. Ciudad capital Dajla. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 71 | suffix | numbers | Aousserd | Dakhla-Oued Ed-Dahab | sí | Código de la prefectura marroquí desde 2000, a la derecha de la placa. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 89 | suffix | numbers | Lagouira | Dakhla-Oued Ed-Dahab | sí | Mencionado en la Wikipedia en francés y español, así como en listas secundarias. Falta el código en el Apéndice 9 del Reglamento 2711-10 de 2010, que termina en 88. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 1\|8 | suffix | alphanumeric | Laâyoune | Zone 8 | no | Histórico 1983 a 2000, sistema marroquí: Ciudad número 1, Zona 8. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| 2\|8 | suffix | alphanumeric | Dakhla | Zone 8 | no | Histórico 1983 a 2000, sistema marroquí: Ciudad número 2, Zona 8. Emitido por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama la zona. |
-| SH | prefix | letters | Sahara español | Westsahara | no | Histórico 1961 a 1976: código provincial español. Derogada como matrícula nacional española el 11 de mayo de 1976. |
-| SHA | prefix | letters | Sahara español | Westsahara | no | Histórico 1951 a 1961: Código español para el Sáhara Español, sucesor del AOE y antecesor del SH. |
-| AOE | prefix | letters | África Occidental Española | Westsahara | no | Históricamente hasta 1951: código español para el África Occidental Española. También incluía Ifni, no sólo el posterior Sáhara Occidental. Luego reemplazado por I o SHA. Ifni está en el archivo MA. |
+| 63 | suffix | numbers | Es-Semara | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 68 | suffix | numbers | Laâyoune | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 69 | suffix | numbers | Boujdour | Laâyoune-Sakia El Hamra | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 70 | suffix | numbers | Oued Ed-Dahab | Dakhla-Oued Ed-Dahab | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Capital: Dakhla. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 71 | suffix | numbers | Aousserd | Dakhla-Oued Ed-Dahab | sí | Código marroquí de prefectura desde 2000, a la derecha de la placa. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 89 | suffix | numbers | Lagouira | Dakhla-Oued Ed-Dahab | sí | Mencionado en Wikipedia en francés y en español, así como en listas secundarias. El código no figura en el anexo 9 del Reglamento 2711-10 de 2010, que termina en el 88. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 1\|8 | suffix | alphanumeric | Laâyoune | Zone 8 | no | Histórico, de 1983 a 2000, sistema marroquí: número de ciudad 1, zona 8. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| 2\|8 | suffix | alphanumeric | Dakhla | Zone 8 | no | Histórico, de 1983 a 2000, sistema marroquí: número de ciudad 2, zona 8. Asignado por Marruecos. El Sáhara Occidental es un territorio en disputa; Marruecos administra la mayor parte y la República Árabe Saharaui Democrática reclama el territorio. |
+| SH | prefix | letters | Sahara español | Westsahara | no | Histórico, de 1961 a 1976: código provincial español. Suprimido el 11 de mayo de 1976 como placa nacional española. |
+| SHA | prefix | letters | Sahara español | Westsahara | no | Histórico, de 1951 a 1961: código español del Sáhara Español, sucesor de AOE y predecesor de SH. |
+| AOE | prefix | letters | África Occidental Española | Westsahara | no | Histórico, hasta 1951: código español del África Occidental Española. Abarcaba también Ifni, no solo el posterior Sáhara Occidental. Sustituido después por I y SHA, respectivamente. Ifni figura en el archivo MA. |

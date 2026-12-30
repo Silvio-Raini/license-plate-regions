@@ -3,7 +3,7 @@
 ## Système actuel
 Système national sans code régional. Depuis 2010 : un champ avec le drapeau, le nom du pays en caractères arabes et latins (`البحرين` / `BAHRAIN`) et un numéro de série purement numérique comptant jusqu'à six chiffres. Il n'y a ni préfixe alphabétique ni indication de ville, de gouvernorat ou de bureau d'immatriculation. Selon le guide ROADPOL, le premier chiffre de certaines séries désigne la catégorie du véhicule et non un territoire.
 
-Dans les attestations consultées, les séries antérieures (embouties, en arabe, puis bilingues, 1993–2010) ne portent elles aussi que le numéro et le nom du pays. Olav qualifie la série 1993–2010 de « No coding ».
+Dans les attestations consultées, les séries antérieures (embouties, en arabe, puis bilingues, 1993–2010) portent elles aussi uniquement le numéro et le nom du pays. Olav qualifie la série 1993–2010 de « No coding ».
 
 ## Jeu de données
 `[]`.

@@ -1,6 +1,6 @@
 [
   {"country_code": "BS", "code": "AD", "position": "prefix", "code_type": "letters", "region_name": "New Providence", "parent_region": "Bahamas", "is_active": true, "notes": "Premier préfixe de New Providence depuis octobre 2016 ; d'autres lettres selon les besoins."},
-  {"country_code": "BS", "code": "AH", "position": "prefix", "code_type": "letters", "region_name": "New Providence", "parent_region": "Bahamas", "is_active": true, "notes": "En 2017, retrait des plaques AH dans les bureaux Stadium et Carmichael Road à New Providence."},
+  {"country_code": "BS", "code": "AH", "position": "prefix", "code_type": "letters", "region_name": "New Providence", "parent_region": "Bahamas", "is_active": true, "notes": "En 2017, plaques AH à venir chercher dans les bureaux Stadium et Carmichael Road à New Providence."},
   {"country_code": "BS", "code": "AJ", "position": "prefix", "code_type": "letters", "region_name": "New Providence", "parent_region": "Bahamas", "is_active": true, "notes": "Exemple attesté : AJ 6766 avec l'inscription NEW PROVIDENCE."},
   {"country_code": "BS", "code": "AB", "position": "prefix", "code_type": "letters", "region_name": "Abaco", "parent_region": "Bahamas", "is_active": true, "notes": "Officiellement Abaco depuis 2016."},
   {"country_code": "BS", "code": "AN", "position": "prefix", "code_type": "letters", "region_name": "Andros", "parent_region": "Bahamas", "is_active": true, "notes": "Officiellement Andros depuis 2016."},

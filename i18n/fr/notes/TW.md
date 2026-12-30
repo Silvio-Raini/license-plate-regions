@@ -6,7 +6,7 @@ Depuis le 1er janvier 2007, les nouvelles plaques d'immatriculation ne portent a
 ## Jeu de données
 Toutes les entrées sont historiques (`is_active: false`) :
 - 1921–1946 : codes des préfectures de la période coloniale japonaise.
-- D'environ juin 1946 à avril 1947 : caractère provincial `臺` à la fin de la plaque.
+- De juin 1946 environ à avril 1947 : caractère provincial `臺` à la fin de la plaque.
 - 1949–1975 : codes provinciaux `15` (Taïwan), `14` (Fujian, pour Kinmen et Matsu), `70` (Taipei).
 - 1975–1978: `省`, `市`, `金`.
 - 1984–1995 : en-têtes des bureaux d'immatriculation.
@@ -18,5 +18,5 @@ Toutes les entrées sont historiques (`is_active: false`) :
 - Militaires, diplomates et caractères spéciaux (`使`, `外`, `軍`).
 
 ## Lacunes
-- Les codes de compétence à deux chiffres de la période transitoire 1946–1949 ne sont pas attestés.
+- Les codes de compétence à deux caractères de la période transitoire 1946–1949 ne sont pas attestés.
 - Quant à savoir si les en-têtes de la série de 1984 figuraient exactement sous la graphie 台北市, etc., ou seulement sous la forme du nom du bureau, on s'en tient à Wikipédia en chinois ; les photos des différentes variantes n'ont pas été vérifiées une à une.

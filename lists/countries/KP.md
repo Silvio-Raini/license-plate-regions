@@ -10,16 +10,16 @@
 
 # North Korea (KP)
 
-**Current:** The plate begins with the abbreviation of the province or city (13 codes), followed by numbers. Private yellow, state blue (since 2016/17, before that white). Official vehicles can have no region.
+**Current:** The plate begins with the abbreviation of the province or city (13 codes), followed by digits. Private plates are yellow, state plates blue (since 2016/17, white before that). Vehicles of officials may be without a region.
 
-**Controversial:** Codes are provided for seven southern provinces. These areas belong to the Republic of Korea under international law; an output is not documented (`is_active: false`).
+**Disputed:** Codes are provided for seven southern provinces. Under international law these territories belong to the Republic of Korea; there is no documented evidence that they have been issued (`is_active: false`).
 
-**Special case:** 금강산 in Kumgang-san Tourism Zone.
+**Special case:** 금강산 in the Kumgang-san tourist zone.
 
 **Gaps / uncertainties:**
-- There is no official, publicly accessible source. The information comes from reference books and photo collections.
-- The southern codes are based primarily on the English Wikipedia.
-- Old plates with ㄱ, military and foreigner plates (외) are non-geographic and omitted.
+- There is no publicly accessible official source. The information comes from reference works and photo collections.
+- The southern codes are based mainly on the English Wikipedia.
+- Old plates with ㄱ, military plates and plates for foreigners (외) are not geographical and have been omitted.
 
 ## Sources
 
@@ -35,7 +35,7 @@
 - https://ko.wikipedia.org/wiki/조선민주주의인민공화국의_차량_번호판
 - https://www.rfa.org/korean/in_focus/food_international_org/carplate-12272016082707.html
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,18 +45,18 @@
 | 자강 | prefix | letters | Chagang-do | Nordkorea | yes |  |
 | 황남 | prefix | letters | Hwanghae-namdo | Nordkorea | yes | South Hwanghae. |
 | 황북 | prefix | letters | Hwanghae-bukto | Nordkorea | yes | North Hwanghae. |
-| 강원 | prefix | letters | Kangwon-do | Nordkorea | yes | Northern part of the divided Kangwon Province. |
+| 강원 | prefix | letters | Kangwon-do | Nordkorea | yes | Northern part of the divided province of Kangwon. |
 | 함남 | prefix | letters | Hamgyong-namdo | Nordkorea | yes | South Hamgyong. |
 | 함북 | prefix | letters | Hamgyong-bukto | Nordkorea | yes | North Hamgyong. |
 | 량강 | prefix | letters | Ryanggang-do | Nordkorea | yes |  |
-| 라선 | prefix | letters | Rason | Nordkorea | yes | Special city, until 2000 Rajin-Sonbong. |
+| 라선 | prefix | letters | Rason | Nordkorea | yes | Special city, called Rajin-Sonbong until 2000. |
 | 남포 | prefix | letters | Nampo | Nordkorea | yes | Special city. |
 | 개성 | prefix | letters | Kaesong | Nordkorea | yes | Special city. |
-| 경기 | prefix | letters | Kyonggi-do | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 충남 | prefix | letters | Chungchong-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 충북 | prefix | letters | Chungchong-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 경남 | prefix | letters | Kyongsang-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Special tourism zone plate, white lettering on green; Tourism suspended. |
+| 경기 | prefix | letters | Kyonggi-do | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 충남 | prefix | letters | Chungchong-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 충북 | prefix | letters | Chungchong-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 경남 | prefix | letters | Kyongsang-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
+| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Special plate of the tourist zone, white lettering on green; tourism suspended. |

@@ -5,7 +5,7 @@
 **Historical:** From 1984 onwards, the series ended with the prefecture code. The older, differing codes AC, HM, HS, KB, NM and OP are documented by kingkong and OpenVan. rendszam.guru also confirms HS and KB.
 
 **Conflicts:**
-- From 1992 onwards, rendszam.guru has KE instead of KG and SM instead of SE, and lists NM as still valid. The current lists contradict this. KE and SM have not been carried over into the JSON list. NM is recorded as no longer active.
+- rendszam.guru gives KE instead of KG and SM instead of SE from 1992 onwards, and lists NM as still valid. The current lists contradict this. KE and SM have not been carried over into the JSON list. NM is recorded as no longer active.
 - AC, HM and OP appear as older codes on kingkong and OpenVan; rendszam.guru already gives UA, HB and UP for 1984.
 - rendszam.guru describes a `TT 99 AAA` format for 2019. Wikipedia and globallicenseplates continue to describe `LL CCC LL` with the prefecture at the end. The current list of codes follows the latter sources.
 

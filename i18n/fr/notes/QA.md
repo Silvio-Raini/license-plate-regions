@@ -1,7 +1,7 @@
 # Qatar (QA)
 
 ## Système actuel
-Système national sans code régional. Depuis 2012 : plaque blanche, chiffres noirs, à gauche un champ bordeaux portant `QATAR`. Le numéro de série compte jusqu'à six chiffres ; les numéros à un chiffre sont réservés à la famille régnante. Depuis décembre 2025, une nouvelle série comportant une lettre devant les chiffres est en cours (`Q`, puis `T` et `R` pour les véhicules privés). La lettre sert à étendre la série et n'est pas un signe territorial.
+Système national sans code régional. Depuis 2012 : plaque blanche, chiffres noirs, à gauche un cartouche bordeaux portant `QATAR`. Le numéro de série compte jusqu'à six chiffres ; les numéros à un chiffre sont réservés à la famille régnante. Depuis décembre 2025, une nouvelle série comportant une lettre devant les chiffres est en cours (`Q`, puis `T` et `R` pour les véhicules privés). La lettre sert à étendre la série et n'est pas un signe territorial.
 
 Les séries plus anciennes (à partir des années 1950, embouties en 1997–2011) ne comportaient elles aussi que le nom du pays et un numéro. Les chiffres `01` en haut à gauche des plaques de 1997–2011 indiquent la classe du véhicule (privé) et non une région.
 

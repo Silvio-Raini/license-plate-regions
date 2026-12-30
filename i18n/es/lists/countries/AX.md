@@ -1,4 +1,4 @@
-# Islas Åland (AX)
+# Åland (AX)
 
 - Continente: Europa
 - Registros: 4 (4 activos, 0 inactivos)
@@ -8,16 +8,16 @@
 
 ## Información adicional
 
-# Islas Åland (AX)
+# Åland (AX)
 
-**Actual:** Las matrículas normales comienzan con Å. `ÅL` para vehículos de motor (desde 2011 ÅL + cinco dígitos o ÅLx + cuatro dígitos), `ÅS` para remolques, `ÅP` para placas de prueba, `ÅF` para transferencias.
+**Actual:** Las placas ordinarias empiezan por Å. `ÅL` para vehículos de motor (desde 2011, ÅL + cinco dígitos o ÅLx + cuatro dígitos), `ÅS` para remolques, `ÅP` para placas de prueba, `ÅF` para traslados.
 
 **Casos especiales:**
-- Las letras identifican Åland en su conjunto (a veces junto con el tipo de vehículo). No hay subregiones.
-- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en la placa.
-- Las matrículas personalizadas tienen entre 2 y 7 caracteres elegidos libremente y no están grabadas.
+- Las letras identifican a Åland en su conjunto (en parte, junto con el tipo de vehículo). No hay subregiones.
+- El distintivo de nacionalidad «AX» (internacional desde el 13.9.2025) no figura en la placa.
+- Las placas personalizadas tienen 2–7 caracteres elegidos libremente y no están registradas.
 
-**Lagunas:** Las series más antiguas (ÅL negro sobre blanco) se incluyen en el código `ÅL`.
+**Lagunas:** Las series más antiguas (ÅL en negro sobre blanco) están incluidas en el código `ÅL`.
 
 ## Fuentes
 
@@ -32,11 +32,11 @@
 - https://www.kilpimuseo.fi/Historia.html
 - https://www.regeringen.ax/alandsk-lagstiftning/alex/199319
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ÅL | prefix | letters | Landskapet Åland | Finnland | sí | Vehículos de motor (coches, motocicletas, ciclomotores, tractores); también la base de la serie ÅLx. |
-| ÅS | prefix | letters | Landskapet Åland | Finnland | sí | remolque (släpvagn). |
-| ÅP | prefix | letters | Landskapet Åland | Finnland | sí | Matrícula de muestra y de distribuidor, fuente roja. |
-| ÅF | prefix | letters | Landskapet Åland | Finnland | sí | Placas de transferencia temporal, letras rojas. |
+| ÅL | prefix | letters | Landskapet Åland | Finnland | sí | Vehículos de motor (turismos, motocicletas, ciclomotores, tractores); también es la base de las series ÅLx. |
+| ÅS | prefix | letters | Landskapet Åland | Finnland | sí | Remolques (släpvagn). |
+| ÅP | prefix | letters | Landskapet Åland | Finnland | sí | Placas de prueba y de concesionario, caracteres rojos. |
+| ÅF | prefix | letters | Landskapet Åland | Finnland | sí | Placas temporales de traslado, caracteres rojos. |

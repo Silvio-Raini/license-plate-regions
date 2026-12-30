@@ -11,21 +11,21 @@
 # Iraq (IQ)
 
 ## Current system
-Format `GG X #####`: two digits for the governorate, one Latin serial letter, up to five digits, Western digits. Issued in the Kurdistan Region since April 2022, in the rest of Iraq since June 2024. Kurdistan plates also carry `KR` under `IRQ`.
+Format `GG X #####`: two digits for the governorate, one Latin series letter, up to five digits, Western numerals. Issued in the Kurdistan Region since April 2022 and in the rest of Iraq since June 2024. Kurdistan plates additionally bear `KR` below `IRQ`.
 
 ## Dataset
 - 19 governorate codes `11`–`29`, active.
 - `KR` as an additional regional identifier.
-- 19 historical Arabic governorate names, `is_active: false`. `التعميم` is the former plate name of Kirkuk.
+- 19 historical Arabic governorate names, `is_active: false`. `التعميم` is the former name used on plates for Kirkuk.
 
 ## Not recorded
 - Government, police, military and diplomatic plates.
-- Serial letters.
-- Kurdish forms of names: the ROADPOL guide lists them, the plates shown show the Arabic form.
+- Series letters.
+- Kurdish forms of the names: the ROADPOL guide lists them, but the plates pictured show the Arabic form.
 
 ## Gaps
-- The traffic directorate's graphic from May 2022 names Najaf `30` and Wasit `31`. Issued Najaf plates from June 2024 show `28`. For Wasit, Wikipedia and globallicenseplates mention `29`; a photo of a wasit plate with `29` or `31` was not seen. The data record says `29`.
-- There is no historical Arabic plate name for Halabja.
+- The traffic directorate's graphic of May 2022 gives `30` for Najaf and `31` for Wasit. Najaf plates issued in June 2024 show `28`. For Wasit, Wikipedia and globallicenseplates give `29`; no photo of a Wasit plate with `29` or `31` has been examined. The dataset gives `29`.
+- No historical Arabic plate name is documented for Halabja.
 
 ## Sources
 
@@ -41,46 +41,46 @@ Format `GG X #####`: two digits for the governorate, one Latin serial letter, up
 - https://www.carzonee.iq/en/guides/iraq-number-plates-governorate-codes
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | prefix | numbers | Baghdad | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: بغداد. |
-| 12 | prefix | numbers | Nineveh | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: نينوى. |
-| 13 | prefix | numbers | Maysan | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: ميسان. |
-| 14 | prefix | numbers | Basra | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: البصرة. |
-| 15 | prefix | numbers | Al Anbar | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: الأنبار. |
-| 16 | prefix | numbers | Al-Qadisiyyah | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: القادسية. |
-| 17 | prefix | numbers | Muthanna | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: المثنى. |
-| 18 | prefix | numbers | Babil | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: بابل. |
-| 19 | prefix | numbers | Karbala | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: كربلاء. |
-| 20 | prefix | numbers | Diyala | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: ديالى. |
-| 21 | prefix | numbers | Sulaymaniyah | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic governorate name: السليمانية. KR also appears on the left strip. |
-| 22 | prefix | numbers | Erbil | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic governorate name: أربيل. KR also appears on the left strip. |
-| 23 | prefix | numbers | Halabja | Irak | yes | In the Kurdistan Region since April 2022. Arabic governorate name: حلبجة. The left strip also has KR written on it. Own code for the first time; There is no evidence of an older Arabic plate name for Halabja. |
-| 24 | prefix | numbers | Duhok | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic governorate name: دهوك. KR also appears on the left strip. |
-| 25 | prefix | numbers | Kirkuk | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: كركوك. |
-| 26 | prefix | numbers | Saladin | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: صلاح الدين. |
-| 27 | prefix | numbers | Dhi Qar | Irak | yes | Since June 2024 in federal Iraq. Arabic governorate name: ذي قار. |
-| 28 | prefix | numbers | Najaf | Irak | yes | In federal Iraq since June 2024. Arabic governorate name: النجف. A photo from the Iraqi News Agency from June 2024 shows issued plates 28 A 91581. The traffic directorate graphic from 2022 stated 30 for Najaf. |
-| 29 | prefix | numbers | Wasit | Irak | yes | In federal Iraq since June 2024. Arabic governorate name: واسط. Wikipedia and globallicenseplates list 29. The 2022 Transportation Directorate graphic listed Wasit as 31. Carzone did not find a photo of a Wasit plate confirming 29 or 31 until October 2026. |
-| KR | prefix | letters | Kurdistan Region | Irak | yes | Small KR under IRQ on the left strip of plates from Sulaymaniyah, Erbil, Halabja and Dohuk. The Kurdistan Region is an autonomous region within Iraq. |
-| الأنبار | suffix | letters | Al Anbar | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| أربيل | suffix | letters | Erbil | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. The Kurdistan plates shown show the Arabic form. Kurdish forms of names are mentioned in a list; a photo of a plate with Kurdish writing was not seen here. |
-| بابل | suffix | letters | Babil | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| بغداد | suffix | letters | Baghdad | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| البصرة | suffix | letters | Basra | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| دهوك | suffix | letters | Duhok | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. The Kurdistan plates shown show the Arabic form. Kurdish forms of names are mentioned in a list; a photo of a plate with Kurdish writing was not seen here. |
-| ذي قار | suffix | letters | Dhi Qar | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| ديالى | suffix | letters | Diyala | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| كربلاء | suffix | letters | Karbala | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| كركوك | suffix | letters | Kirkuk | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| ميسان | suffix | letters | Maysan | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| المثنى | suffix | letters | Muthanna | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| النجف | suffix | letters | Najaf | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| نينوى | suffix | letters | Nineveh | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| القادسية | suffix | letters | Al-Qadisiyyah | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| صلاح الدين | suffix | letters | Saladin | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
-| السليمانية | suffix | letters | Sulaymaniyah | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. The Kurdistan plates shown show the Arabic form. Kurdish forms of names are mentioned in a list; a photo of a plate with Kurdish writing was not seen here. |
-| التعميم | suffix | letters | Kirkuk | Irak | no | Historical: former name of Kirkuk Governorate on plates in the series from 2008, still listed in the 2023 ROADPOL guide. Later it says كركوك. |
-| واسط | suffix | letters | Wasit | Irak | no | Historical: Governorate name on the lower plate section of the series from 2008, in the rest of Iraq until 2024, in Kurdistan on the older format until 2022. Previous series showed the same name elsewhere. Older plates may still be in circulation. |
+| 11 | prefix | numbers | Baghdad | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: بغداد. |
+| 12 | prefix | numbers | Nineveh | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: نينوى. |
+| 13 | prefix | numbers | Maysan | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: ميسان. |
+| 14 | prefix | numbers | Basra | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: البصرة. |
+| 15 | prefix | numbers | Al Anbar | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: الأنبار. |
+| 16 | prefix | numbers | Al-Qadisiyyah | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: القادسية. |
+| 17 | prefix | numbers | Muthanna | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: المثنى. |
+| 18 | prefix | numbers | Babil | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: بابل. |
+| 19 | prefix | numbers | Karbala | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: كربلاء. |
+| 20 | prefix | numbers | Diyala | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: ديالى. |
+| 21 | prefix | numbers | Sulaymaniyah | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic name of the governorate: السليمانية. The left-hand strip also bears KR. |
+| 22 | prefix | numbers | Erbil | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic name of the governorate: أربيل. The left-hand strip also bears KR. |
+| 23 | prefix | numbers | Halabja | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic name of the governorate: حلبجة. The left-hand strip also bears KR. Has its own code for the first time; no earlier Arabic plate name is documented for Halabja. |
+| 24 | prefix | numbers | Duhok | Irak | yes | Since April 2022 in the Kurdistan Region. Arabic name of the governorate: دهوك. The left-hand strip also bears KR. |
+| 25 | prefix | numbers | Kirkuk | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: كركوك. |
+| 26 | prefix | numbers | Saladin | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: صلاح الدين. |
+| 27 | prefix | numbers | Dhi Qar | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: ذي قار. |
+| 28 | prefix | numbers | Najaf | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: النجف. A June 2024 photo from the Iraqi news agency shows issued plates 28 A 91581. The traffic directorate's 2022 graphic gave 30 for Najaf. |
+| 29 | prefix | numbers | Wasit | Irak | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: واسط. Wikipedia and globallicenseplates give 29. The traffic directorate's 2022 graphic gave 31 for Wasit. As of October 2026, Carzone had found no photo of a Wasit plate confirming 29 or 31. |
+| KR | prefix | letters | Kurdistan Region | Irak | yes | Small KR below IRQ on the left-hand strip of plates from Sulaimaniyya, Erbil, Halabja and Dohuk. The Kurdistan Region is an autonomous territory within Iraq. |
+| الأنبار | suffix | letters | Al Anbar | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| أربيل | suffix | letters | Erbil | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. The Kurdistan plates pictured show the Arabic form. Kurdish forms of the names are given in one list; no photo of a plate in Kurdish script has been examined here. |
+| بابل | suffix | letters | Babil | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| بغداد | suffix | letters | Baghdad | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| البصرة | suffix | letters | Basra | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| دهوك | suffix | letters | Duhok | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. The Kurdistan plates pictured show the Arabic form. Kurdish forms of the names are given in one list; no photo of a plate in Kurdish script has been examined here. |
+| ذي قار | suffix | letters | Dhi Qar | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| ديالى | suffix | letters | Diyala | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| كربلاء | suffix | letters | Karbala | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| كركوك | suffix | letters | Kirkuk | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| ميسان | suffix | letters | Maysan | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| المثنى | suffix | letters | Muthanna | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| النجف | suffix | letters | Najaf | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| نينوى | suffix | letters | Nineveh | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| القادسية | suffix | letters | Al-Qadisiyyah | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| صلاح الدين | suffix | letters | Saladin | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |
+| السليمانية | suffix | letters | Sulaymaniyah | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. The Kurdistan plates pictured show the Arabic form. Kurdish forms of the names are given in one list; no photo of a plate in Kurdish script has been examined here. |
+| التعميم | suffix | letters | Kirkuk | Irak | no | Historical: former name of Kirkuk Governorate on plates of the series introduced in 2008, still listed in the 2023 ROADPOL guide. Later plates bear كركوك. |
+| واسط | suffix | letters | Wasit | Irak | no | Historical: governorate name in the lower section of the plate in the series introduced in 2008; until 2024 in the rest of Iraq, until 2022 on the older format in Kurdistan. Earlier series showed the same name in a different position. Older plates may still be in circulation. |

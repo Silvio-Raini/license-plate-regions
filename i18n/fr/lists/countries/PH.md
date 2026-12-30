@@ -1,38 +1,38 @@
 # Philippines (PH)
 
-- Continent: Asie
-- Entrées: 77 (67 actifs, 10 inactifs)
-- Données: [`PH.json`](../../data/countries/PH.json)
-- Notes: [`PH.md`](../../notes/PH.md)
-- Sources: [`PH.md`](../../sources/PH.md)
+- Continent : Asie
+- Entrées : 77 (67 actives, 10 inactives)
+- Données : [`PH.json`](../../data/countries/PH.json)
+- Notes : [`PH.md`](../../notes/PH.md)
+- Sources : [`PH.md`](../../sources/PH.md)
 
 ## Informations complémentaires
 
 # Philippines (PH)
 
 ## Système actuel
-Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Sur les motos, c'est la première lettre, quel que soit son emplacement. Metro Manila utilise N, P, Q, T, U et X. S est le code gouvernemental et non un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales porte la même lettre de région.
+Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Pour les motos, c'est la première lettre, quelle que soit sa position. Metro Manila utilise N, P, Q, T, U et X. S désigne le gouvernement et n'est pas un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales porte la même lettre régionale.
 
 ## Jeu de données
-- Lettres de la région actuelle vérifiées par rapport à Wikipedia anglais et AutoIndustriya (2023). Sur les motos, la lettre de région est la première lettre, même si elle n'est pas à l'avant.
+- Lettres régionales actuelles, vérifiées par rapport à Wikipédia en anglais et à AutoIndustriya (2023). Pour les motos, la lettre régionale est la première lettre, même si elle ne se trouve pas au début.
 
-- Significations historiques des mêmes lettres comme objets séparés avec `is_active: false`.
+- Significations historiques des mêmes lettres sous forme d'objets distincts avec `is_active: false`.
 - Plaques gouvernementales : deuxième lettre, `position: embedded`.
-- Mentions légales de la série 2014, dans la mesure où elles sont lisibles sur les photos : `NCR` et `REGION 12`.
-- Début à deux chiffres du numéro de dossier MV, qui servait parfois de numéro temporaire.
-- Indicatif régional `1` pour Manille, 1933-1960.
+- Inscriptions de la série 2014, dans la mesure où elles sont lisibles sur des photos : `NCR` et `REGION 12`.
+- Deux premiers chiffres du numéro de dossier MV, qui ont servi pendant un temps de numéro provisoire.
+- Code territorial `1` pour Manille, 1933–1960.
 
 ## Non enregistré
-- S comme lettre gouvernementale, numéros diplomatiques, numéros de protocole, bandes de couleur des plaques de moto depuis 2020 (pas une ficelle).
-- Lettres de classe de véhicule des deuxième et troisième chiffres.
-- Autocollants de conduction.
+- S comme lettre gouvernementale, numéros diplomatiques, numéros protocolaires, bandes de couleur des plaques de moto depuis 2020 (aucune suite de caractères).
+- Lettres de catégorie de véhicule en deuxième et troisième position.
+- Conduction stickers.
 
 ## Lacunes
-- La série 2014 a imprimé la région ci-dessous ; Seules NCR et REGION 12 sont documentées photographiquement. L'orthographe exacte des autres régions (par exemple RÉGION 1, CAR, RÉGION 4A) n'a pas été vérifiée sur une photo de plaque et n'est donc pas incluse.
-- La liste complète des indicatifs régionaux 1933-1960 est manquante ; Seule Manille = 1 est attestée.
-- Les noms de lieux au bas des plaques jusqu'en 1976 et les préfixes de lieux tels que PS pour Pasay ne sont pas entièrement documentés.
-- Les sources formulent différemment si W s'applique actuellement également aux voitures dans le centre de Luzon. AutoIndustriya (2023) mentionne W aux côtés de C et R pour la région 3 ; le Wikipedia anglais décrit la nouvelle allocation pour les motos. L'inscription est active, la classe de véhicule reste ouverte.
-- Pour les motos, la lettre de région n'est pas toujours au début (formats comme 123ABC). Les entrées sont répertoriées comme `prefix` car le format de voiture ABC 1234 a la lettre à l'avant ; Wikipédia dit que sur les motos, la première lettre compte quelle que soit sa position.
+- La série 2014 portait la région imprimée en bas ; seuls NCR et REGION 12 sont attestés par des photos. La graphie exacte des autres régions (par exemple REGION 1, CAR, REGION 4A) n'a pas été vérifiée sur une photo de plaque et n'est donc pas incluse.
+- La liste complète des codes territoriaux de 1933–1960 manque ; seul Manille = 1 est attesté.
+- Les noms de lieux figurant en bas des plaques jusqu'en 1976 et les préfixes de lieux comme PS pour Pasay ne sont pas entièrement attestés.
+- Les sources s'expriment différemment sur la question de savoir si W s'applique actuellement aussi aux voitures particulières dans la région de Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R pour la région 3 ; Wikipédia en anglais décrit la nouvelle attribution pour les motos. L'entrée est active, la catégorie de véhicule reste indéterminée.
+- Sur les motos, la lettre régionale ne se trouve pas toujours au début (formats comme 123ABC). Les entrées sont classées comme `prefix` parce que le format ABC 1234 des voitures particulières place la lettre au début ; selon Wikipédia, pour les motos, c'est la première lettre qui compte, quelle que soit sa position.
 
 ## Sources
 
@@ -46,37 +46,37 @@ Depuis la série 2018, la première lettre des voitures particulières indique l
 - https://commons.wikimedia.org/wiki/File:Private_vheicle_plates_of_the_Philippines_(2015_Series).jpg
 - https://commons.wikimedia.org/wiki/File:2014_Philippines_Plate.png
 
-## Codes
+## Codes d'immatriculation
 
-| Code | Position | Type | Région | Région parente | Actif | Notes |
+| Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2018, uniquement des motos ; les voitures particulières de la région d'Ilocos utilisent I. |
-| A | prefix | letters | Ilocos Region und Cordillera Administrative Region | Philippinen | non | Historique 1981–2014 comme première lettre. |
+| A | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2018, motos uniquement ; les voitures particulières de la région d'Ilocos utilisent I. |
+| A | prefix | letters | Ilocos Region und Cordillera Administrative Region | Philippinen | non | Historique, 1981–2014, comme première lettre. |
 | B | prefix | letters | Cagayan Valley | Philippinen | oui | Depuis 1981. |
 | C | prefix | letters | Central Luzon | Philippinen | oui | 1981–2003 et de nouveau depuis 2016/2018. |
-| D | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018 ; auparavant partie de Southern Tagalog. |
-| D | prefix | letters | Calabarzon und Mimaropa | Philippinen | non | Historique 1981–1999 : Southern Tagalog non divisé. |
+| D | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018 ; faisait auparavant partie de Southern Tagalog. |
+| D | prefix | letters | Calabarzon und Mimaropa | Philippinen | non | Historique, 1981–1999 : Southern Tagalog non divisé. |
 | E | prefix | letters | Bicol Region | Philippinen | oui | Depuis 1981. |
 | F | prefix | letters | Western Visayas | Philippinen | oui | Depuis 1981. Negros Occidental reste sous F ; la Negros Island Region, rétablie en 2024, n'a pas de code propre. |
 | G | prefix | letters | Central Visayas | Philippinen | oui | 1981–2004 et de nouveau depuis 2016/2018. Negros Oriental et Siquijor restent sous G. |
 | H | prefix | letters | Eastern Visayas | Philippinen | oui | Depuis 1981. |
-| I | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2016/2018, surtout des voitures particulières. |
-| J | prefix | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | oui | Depuis 1981. Le Bangsamoro (BARMM) n'a pas de code propre et utilise J. |
+| I | prefix | letters | Ilocos Region | Philippinen | oui | Depuis 2016/2018, principalement des voitures particulières. |
+| J | prefix | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | oui | Depuis 1981. Bangsamoro (BARMM) n'a pas de code propre et utilise J. |
 | K | prefix | letters | Northern Mindanao | Philippinen | oui | Depuis 1981. |
-| L | prefix | letters | Davao Region | Philippinen | oui | Depuis 2016/2018, uniquement Davao ; Caraga a Z. |
+| L | prefix | letters | Davao Region | Philippinen | oui | Depuis 2016/2018, Davao uniquement ; Caraga a Z. |
 | L | prefix | letters | Davao Region und Caraga | Philippinen | non | Historique 1981–2014. |
 | M | prefix | letters | Soccsksargen | Philippinen | oui | Depuis 1981. |
 | N | prefix | letters | Metro Manila | Philippinen | oui | National Capital Region. 1981–1985, 2009–2010 et depuis 2016/2018. |
-| O | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018, surtout des motos, après que les séries D se sont raréfiées. |
+| O | prefix | letters | Calabarzon | Philippinen | oui | Depuis 2016/2018, principalement des motos, les séries D ayant commencé à manquer. |
 | P | prefix | letters | Metro Manila | Philippinen | oui | 1985–1991, 2010–2011 et depuis 2016/2018. |
-| Q | prefix | letters | Metro Manila | Philippinen | oui | Depuis 2016/2018. Dans la série de 1981, Q n'était pas une lettre régionale. |
+| Q | prefix | letters | Metro Manila | Philippinen | oui | Depuis 2016/2018. Dans la série 1981, Q n'était pas une lettre régionale. |
 | R | prefix | letters | Central Luzon | Philippinen | oui | Depuis 2003. |
 | T | prefix | letters | Metro Manila | Philippinen | oui | 1991–1995, 2011–2012 et depuis 2016/2018. |
 | U | prefix | letters | Metro Manila | Philippinen | oui | 1995–1997, 2012–2013 et depuis 2016/2018. |
 | V | prefix | letters | Mimaropa | Philippinen | oui | Depuis 2016/2018. |
 | V | prefix | letters | Calabarzon und Mimaropa | Philippinen | non | Historique 1999–2014. |
-| W | prefix | letters | Central Luzon | Philippinen | oui | Actuellement Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R ; la Wikipédia en anglais décrit la réattribution pour les motos à bande bleue. |
-| W | prefix | letters | Metro Manila | Philippinen | non | Historique 1997–2001 et 2013–2014. |
+| W | prefix | letters | Central Luzon | Philippinen | oui | Actuellement Central Luzon. AutoIndustriya (2023) mentionne W à côté de C et R ; Wikipédia en anglais décrit la nouvelle attribution pour les motos à bande bleue. |
+| W | prefix | letters | Metro Manila | Philippinen | non | Historique, 1997–2001 et 2013–2014. |
 | X | prefix | letters | Metro Manila | Philippinen | oui | 2001–2005 et depuis 2016/2018. |
 | Y | prefix | letters | Cordillera Administrative Region | Philippinen | oui | Depuis 2016/2018. |
 | Y | prefix | letters | Central Visayas | Philippinen | non | Historique 2004–2014. |
@@ -107,23 +107,23 @@ Depuis la série 2018, la première lettre des voitures particulières indique l
 | X | embedded | letters | Metro Manila | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
 | Y | embedded | letters | Cordillera Administrative Region | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
 | Z | embedded | letters | Caraga | Philippinen | oui | Depuis 2024, deuxième lettre sur les plaques gouvernementales ; première lettre S. |
-| NCR | suffix | letters | Metro Manila | Philippinen | non | Historique, série 2014 : code régional sous le numéro. Photo ZKY 932 et TGM 803. |
+| NCR | suffix | letters | Metro Manila | Philippinen | non | Historique, série 2014 : code régional sous le numéro. Photos ZKY 932 et TGM 803. |
 | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | non | Historique, série 2014 : inscription sous le numéro. Photo ABV 1463. |
-| 01 | prefix | numbers | Ilocos Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 02 | prefix | numbers | Cagayan Valley | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 03 | prefix | numbers | Central Luzon | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 04 | prefix | numbers | Calabarzon und Mimaropa | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 05 | prefix | numbers | Bicol Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 06 | prefix | numbers | Western Visayas und Negros Occidental | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 07 | prefix | numbers | Central Visayas, Negros Oriental und Siquijor | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 08 | prefix | numbers | Eastern Visayas | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 09 | prefix | numbers | Zamboanga Peninsula | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 10 | prefix | numbers | Northern Mindanao | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 11 | prefix | numbers | Davao Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 12 | prefix | numbers | Soccsksargen | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 13 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 14 | prefix | numbers | Cordillera Administrative Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 15 | prefix | numbers | Caraga | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 17 | prefix | numbers | Bangsamoro | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 18 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV à côté de 13 ; temporairement utilisé comme numéro provisoire des véhicules utilitaires publics. |
-| 1 | prefix | numbers | Manila | Philippinen | non | Historique 1933–1960 : code territorial. Manille a supprimé le 1 à partir de 1942. |
+| 01 | prefix | numbers | Ilocos Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 02 | prefix | numbers | Cagayan Valley | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 03 | prefix | numbers | Central Luzon | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 04 | prefix | numbers | Calabarzon und Mimaropa | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 05 | prefix | numbers | Bicol Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 06 | prefix | numbers | Western Visayas und Negros Occidental | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 07 | prefix | numbers | Central Visayas, Negros Oriental und Siquijor | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 08 | prefix | numbers | Eastern Visayas | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 09 | prefix | numbers | Zamboanga Peninsula | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 10 | prefix | numbers | Northern Mindanao | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 11 | prefix | numbers | Davao Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 12 | prefix | numbers | Soccsksargen | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 13 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 14 | prefix | numbers | Cordillera Administrative Region | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 15 | prefix | numbers | Caraga | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 17 | prefix | numbers | Bangsamoro | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 18 | prefix | numbers | Metro Manila | Philippinen | oui | Deux premiers chiffres du numéro de dossier MV, en plus de 13 ; utilisés pendant un temps comme numéro provisoire des véhicules de transport public. |
+| 1 | prefix | numbers | Manila | Philippinen | non | Historique, 1933–1960 : code territorial. Manille a supprimé le 1 à partir de 1942. |

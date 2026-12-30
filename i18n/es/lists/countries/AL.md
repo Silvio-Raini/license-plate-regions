@@ -11,13 +11,13 @@
 # Albania (AL)
 
 ## Sistema actual
-Desde el 16 de febrero de 2011 formato nacional `AB 123 CD` sin referencia regional. La banda azul derecha estaba destinada a la abreviatura del año y la región, pero en la práctica permanece vacía. Por eso no hay abreviaturas activas.
+Desde el 16.02.2011, formato nacional `AB 123 CD` sin vinculación regional. La franja azul de la derecha estaba prevista para el año y un código regional, pero en la práctica queda vacía. Por eso no hay códigos activos.
 
 ## Conjunto de datos
-36 abreviaturas de distrito (rreth) del formato 1993-2011 (`LL NNNN L`), todas `is_active: false`. `parent_region` es el Qark (prefectura) actual al que pertenecía el distrito.
+36 códigos de distrito (rreth) del formato de 1993–2011 (`LL NNNN L`), todos `is_active: false`. `parent_region` es el actual qark (prefectura) al que pertenecía el distrito.
 
 ## Lagunas
-- Las matrículas anteriores a 1993 (iniciales del distrito de la época comunista) no están documentadas ni registradas.
+- Las placas anteriores a 1993 (iniciales de distrito de la época comunista) no están documentadas ni registradas.
 
 ## Fuentes
 
@@ -30,43 +30,43 @@ Desde el 16 de febrero de 2011 formato nacional `AB 123 CD` sin referencia regio
 - https://plateatlas.org/countries/al/
 - https://globallicenseplates.com/en/countries/albania/
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BC | prefix | letters | Tropojë | Qarku Kukës | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| BR | prefix | letters | Berat | Qarku Berat | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| BZ | prefix | letters | Bulqizë | Qarku Dibër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| DI | prefix | letters | Dibër | Qarku Dibër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| DL | prefix | letters | Delvinë | Qarku Vlorë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| DR | prefix | letters | Durrës | Qarku Durrës | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| DV | prefix | letters | Devoll | Qarku Korçë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| EL | prefix | letters | Elbasan | Qarku Elbasan | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| ER | prefix | letters | Kolonjë | Qarku Korçë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| FR | prefix | letters | Fier | Qarku Fier | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| GJ | prefix | letters | Gjirokastër | Qarku Gjirokastër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| GR | prefix | letters | Gramsh | Qarku Elbasan | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| HS | prefix | letters | Has | Qarku Kukës | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| KJ | prefix | letters | Kavajë | Qarku Tiranë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| KO | prefix | letters | Korçë | Qarku Korçë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| KR | prefix | letters | Krujë | Qarku Durrës | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| KU | prefix | letters | Kukës | Qarku Kukës | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| KV | prefix | letters | Kuçovë | Qarku Berat | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| LA | prefix | letters | Kurbin | Qarku Lezhë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| LB | prefix | letters | Librazhd | Qarku Elbasan | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| LE | prefix | letters | Lezhë | Qarku Lezhë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| LU | prefix | letters | Lushnjë | Qarku Fier | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| MA | prefix | letters | Malësi e Madhe | Qarku Shkodër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| MK | prefix | letters | Mallakastër | Qarku Fier | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| MR | prefix | letters | Mirditë | Qarku Lezhë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| MT | prefix | letters | Mat | Qarku Dibër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| PE | prefix | letters | Peqin | Qarku Elbasan | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| PG | prefix | letters | Pogradec | Qarku Korçë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| PR | prefix | letters | Përmet | Qarku Gjirokastër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| PU | prefix | letters | Pukë | Qarku Shkodër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| SH | prefix | letters | Shkodër | Qarku Shkodër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| SK | prefix | letters | Skrapar | Qarku Berat | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| SR | prefix | letters | Sarandë | Qarku Vlorë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| TP | prefix | letters | Tepelenë | Qarku Gjirokastër | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| TR | prefix | letters | Tiranë | Qarku Tiranë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
-| VL | prefix | letters | Vlorë | Qarku Vlorë | no | Abreviatura del distrito (rreth) en formato de matrícula 1993–2011; ya no está disponible desde el 16 de febrero de 2011, las placas antiguas siguen siendo válidas. |
+| BC | prefix | letters | Tropojë | Qarku Kukës | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| BR | prefix | letters | Berat | Qarku Berat | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| BZ | prefix | letters | Bulqizë | Qarku Dibër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| DI | prefix | letters | Dibër | Qarku Dibër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| DL | prefix | letters | Delvinë | Qarku Vlorë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| DR | prefix | letters | Durrës | Qarku Durrës | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| DV | prefix | letters | Devoll | Qarku Korçë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| EL | prefix | letters | Elbasan | Qarku Elbasan | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| ER | prefix | letters | Kolonjë | Qarku Korçë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| FR | prefix | letters | Fier | Qarku Fier | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| GJ | prefix | letters | Gjirokastër | Qarku Gjirokastër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| GR | prefix | letters | Gramsh | Qarku Elbasan | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| HS | prefix | letters | Has | Qarku Kukës | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| KJ | prefix | letters | Kavajë | Qarku Tiranë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| KO | prefix | letters | Korçë | Qarku Korçë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| KR | prefix | letters | Krujë | Qarku Durrës | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| KU | prefix | letters | Kukës | Qarku Kukës | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| KV | prefix | letters | Kuçovë | Qarku Berat | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| LA | prefix | letters | Kurbin | Qarku Lezhë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| LB | prefix | letters | Librazhd | Qarku Elbasan | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| LE | prefix | letters | Lezhë | Qarku Lezhë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| LU | prefix | letters | Lushnjë | Qarku Fier | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| MA | prefix | letters | Malësi e Madhe | Qarku Shkodër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| MK | prefix | letters | Mallakastër | Qarku Fier | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| MR | prefix | letters | Mirditë | Qarku Lezhë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| MT | prefix | letters | Mat | Qarku Dibër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| PE | prefix | letters | Peqin | Qarku Elbasan | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| PG | prefix | letters | Pogradec | Qarku Korçë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| PR | prefix | letters | Përmet | Qarku Gjirokastër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| PU | prefix | letters | Pukë | Qarku Shkodër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| SH | prefix | letters | Shkodër | Qarku Shkodër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| SK | prefix | letters | Skrapar | Qarku Berat | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| SR | prefix | letters | Sarandë | Qarku Vlorë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| TP | prefix | letters | Tepelenë | Qarku Gjirokastër | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| TR | prefix | letters | Tiranë | Qarku Tiranë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |
+| VL | prefix | letters | Vlorë | Qarku Vlorë | no | Código de distrito (rreth) en el formato de placa de 1993–2011; ya no se asigna desde el 16.02.2011, las placas antiguas siguen vigentes. |

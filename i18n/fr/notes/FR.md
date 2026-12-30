@@ -8,10 +8,10 @@
 - 1901–1928 : lettres des districts miniers (arrondissements minéralogiques).
 
 **Cas particuliers et lacunes :**
-- `MN` et `MS` manquent : le tableau les donne comme attribués (59), Francoplaque comme non utilisés en raison des ovales de nationalité.
+- `MN` et `MS` manquent : le tableau les donne comme affectés (59), Francoplaque comme non utilisés en raison des ovales de nationalité.
 - Le tableau imprime « TU » avec un décalage d'une colonne (sous TV). Interprété comme dans fr.wiki et la légende : TU réservé, TV = Seine.
 - L'indication attribué/jamais attribué provient des couleurs des cellules du tableau.
-- À partir de 1922/23, les blocs par département au sein des séries de district (p. ex. Y10–Y20 Aisne) ne sont attestés que par quelques exemples et ne sont pas enregistrés.
+- Les blocs par département au sein des séries de district à partir de 1922/23 (p. ex. Y10–Y20 Aisne) ne sont attestés que par quelques exemples et ne sont pas enregistrés.
 - Séries spéciales du temps de guerre (remorques, tracteurs, cyclomoteurs) non enregistrées séparément.
 - Non enregistré : départements algériens, AL/MA/TU, VI (plaques allemandes en Alsace-Lorraine), 69D/69M (absents des plaques).
 - Les territoires d'outre-mer dotés de leur propre code ISO (PM, BL, MF, NC, PF, WF) ne font pas partie de cette mission.

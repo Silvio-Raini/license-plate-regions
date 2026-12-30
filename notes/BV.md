@@ -4,4 +4,4 @@
 
 **Background:** Uninhabited Norwegian dependency, a nature reserve since 1971, with no roads. Only occasional research visits (Norvegia station).
 
-**Gaps:** No official Norwegian statement found specifically on license plates.
+**Gaps:** No official Norwegian statement specifically concerning license plates was found.

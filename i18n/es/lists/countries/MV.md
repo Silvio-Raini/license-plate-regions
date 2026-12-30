@@ -1,7 +1,7 @@
 # Maldivas (MV)
 
 - Continente: Asia
-- Registros: 1 (1 activos, 0 inactivos)
+- Registros: 1 (1 activo, 0 inactivos)
 - Datos: [`MV.json`](../../data/countries/MV.json)
 - Notas: [`MV.md`](../../notes/MV.md)
 - Fuentes: [`MV.md`](../../sources/MV.md)
@@ -10,23 +10,23 @@
 
 # Maldivas (MV)
 
-**Actual:** Placa de dos líneas desde 2003. Línea superior: letra de serie, tipo de vehículo (por ejemplo B1), letra de serie. Línea de base: letra de clase (P, C, T, G, S, D) y número.
+**Actual:** Placa de dos líneas desde 2003. Línea superior: letra de serie, tipo de vehículo (por ejemplo, B1), letra de serie. Línea inferior: letra de clase (P, C, T, G, S, D) y número.
 
-## Region code
-Un código geográfico es controvertido.
-- Olav's Plates describe la letra en la parte superior izquierda como el código de la isla en fotos de diciembre 2004 y equipara A con Malé.
-- ROADPOL 2023 presenta la misma letra que el código de la isla: A Malé, S Addu; B y C permanecen abiertos allí con marcas de preguntas.
-- Inglés Wikipedia, alemán Wikipedia y Matriculas del Mundo describen las letras como una serie o tipo de vehículo. Matriculas específicamente afirma que Maldivas no utiliza un código de región.
+## Código regional
+La existencia de un código geográfico es objeto de controversia.
+- A partir de fotos de diciembre de 2004, Olav's Plates describe la letra superior izquierda como código de isla y equipara A con Malé.
+- ROADPOL 2023 señala la misma letra como código de isla: A Malé, S Addu; B y C quedan allí sin determinar, con un signo de interrogación.
+- Wikipedia en inglés, Wikipedia en alemán y Matriculas del Mundo describen las letras como serie o tipo de vehículo. Matriculas afirma expresamente que las Maldivas no usan código regional.
 
-En el conjunto de datos, sólo A significa Hombre porque dos fuentes de placa lo leen de esa manera. S para Addu sólo se utiliza en ROADPOL y no se incluye. B y C no se resuelven en ninguna parte.
+El conjunto de datos solo contiene A para Malé, porque dos fuentes sobre placas lo interpretan así. S para Addu solo está documentado en ROADPOL y no se ha incluido. B y C no aparecen descifrados en ninguna parte.
 
 ## No geográfico
-A0, A1, B0, B1, B2, C0, C1, C2 y las letras de clase en la línea inferior indican tipo o uso del vehículo.
+A0, A1, B0, B1, B2, C0, C1, C2 y las letras de clase de la línea inferior designan el tipo de vehículo o su uso.
 
 ## Lagunas
-- No hay una isla completa o lista de atolones para placas de coche.
-- Las letras de atolón latino utilizadas para el registro de barcos no se transfieren a placas de coche.
-- Si la letra superior izquierda todavía se refiere a la isla hoy o es sólo una serie queda por ver.
+- No hay ninguna lista completa de islas o atolones para las placas de automóviles.
+- Las letras latinas de los atolones usadas en la matriculación de embarcaciones no se han trasladado a las placas de automóviles.
+- Sigue sin aclararse si la letra superior izquierda designa todavía hoy la isla o es solo una serie.
 
 ## Fuentes
 
@@ -41,8 +41,8 @@ A0, A1, B0, B1, B2, C0, C1, C2 y las letras de clase en la línea inferior indic
 - https://commons.wikimedia.org/wiki/File:Maldives-black_license_plate.jpg
 - http://www.plateshack.com/y2k/Maldives/maldivesy2k.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Malé | Malediven | sí | Primera letra en la parte superior izquierda. Olav's Plates (fotos de diciembre de 2004) y ROADPOL 2023 dicen A como Malé. Wikipedia y Matriculas en inglés y alemán describen la misma letra como un carácter de serie y no mencionan un código de región. Dos fotografías de Commons del área de Malé muestran AB1A. La última letra de la línea superior y la letra de la línea inferior son la serie y la clase de vehículo, respectivamente, no la isla. |
+| A | prefix | letters | Malé | Malediven | sí | Primera letra, arriba a la izquierda. Olav's Plates (fotos de diciembre de 2004) y ROADPOL 2023 interpretan A como Malé. Wikipedia en inglés y en alemán, así como Matriculas, describen la misma letra como carácter de serie y no mencionan ningún código regional. Dos fotos de Commons de la zona de Malé muestran AB1A. La última letra de la línea superior y la letra de la línea inferior corresponden respectivamente a la serie y a la clase de vehículo, no a la isla. |

@@ -1,7 +1,7 @@
 # Hong Kong (HK)
 
 ## Système actuel
-Système propre au département des Transports, indépendant de la Chine continentale et de Macao. Plaques ordinaires : deux lettres et un nombre, attribués consécutivement pour l'ensemble du territoire. Les lettres ne désignent pas de districts. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997.
+Système autonome géré par le département des Transports, indépendant de la Chine continentale et de Macao. Plaques ordinaires : deux lettres et un nombre, attribués consécutivement pour l'ensemble du territoire. Les lettres ne désignent pas de districts. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997.
 
 ## Jeu de données
 - `DB` : préfixe géographique du permis de véhicule de village à Discovery Bay.

@@ -4,4 +4,4 @@
 
 **Historique :** Aucun code régional de plaque n'a été trouvé. D'où `[]`.
 
-**Lacunes :** Les numéros de véhicules plus anciens et les plaques purement numériques ne sont pas attestés comme codes régionaux. La liste historique des catégories n'a pas été entièrement vérifiée auprès d'une source officielle et n'est de toute façon pas géographique. Les districts selon la norme ISO 3166-2 ne sont pas des codes de plaque.
+**Lacunes :** Les numéros de véhicules plus anciens et les plaques purement numériques ne sont pas attestés comme codes régionaux. La liste historique des catégories n'a pas été entièrement recoupée avec une source officielle et n'est de toute façon pas géographique. Les districts selon la norme ISO 3166-2 ne sont pas des codes de plaque.

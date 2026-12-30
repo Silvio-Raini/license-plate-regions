@@ -10,22 +10,22 @@
 
 # Argentina (AR)
 
-**Actual:** ABC 123 a nivel nacional desde 1995, Mercosur AB 123 CD desde abril de 2016. Sin códigos de región para nuevos registros. Mendoza se convirtió el 1 de diciembre de 1994, el resto del país el 1 de enero de 1995.
+**Actual:** ABC 123 en todo el país desde 1995, Mercosur AB 123 CD desde abril de 2016. Sin códigos regionales en las nuevas matriculaciones. Mendoza hizo el cambio ya el 1.12.1994 y el resto del país el 1.1.1995.
 
-**Histórico registrado:** 24 letras provinciales o distritales del sistema RNPA. Capital Federal comenzó el 1 de junio de 1964, le siguieron las provincias hasta 1969. Las mismas letras aparecieron en el lado izquierdo de las placas de motocicletas encima de la Sigla RNPA de 1991 a 2010. Las letras I y O no fueron asignadas.
+**Códigos históricos registrados:** 24 letras provinciales o de distrito del sistema RNPA. La Capital Federal empezó el 1.6.1964 y las provincias se fueron sumando hasta 1969. En el periodo 1991–2010, las mismas letras figuraban a la izquierda en las placas de motocicleta, encima de la sigla RNPA. Las letras I y O no se asignaron.
 
-**V:** Tierra del Fuego, Antártida e Islas del Atlántico Sur. Territorio Nacional hasta 1990, luego provincia. La letra quedó como V.
+**V:** Tierra del Fuego, Antártida e Islas del Atlántico Sur. Territorio Nacional hasta 1990 y después provincia. La letra siguió siendo V.
 
 **No registrado:**
-- Escribió nombres de lugares y provincias en las placas municipales antes de la estandarización (alrededor de 1905-1969). Sin códigos.
-- Patente con inscripción “Provincia Patagonia” (1956): fuente del coleccionista, sin código de región para los efectos de este listado.
-- Millones de dígitos en B y C: no hay regiones separadas.
-- Calcomanías provinciales no oficiales en matrículas del año 1995.
-- Matrículas diplomáticas, gubernamentales, mercantiles y de transporte.
+- Nombres de localidades y provincias escritos completos en placas municipales anteriores a la unificación (aproximadamente 1905–1969). No son códigos.
+- Patentes con la inscripción «Provincia Patagonia» (1956): fuente de coleccionista, sin código regional en el sentido de esta lista.
+- Dígitos de los millones debajo de B y C: no corresponden a regiones distintas.
+- Pegatinas provinciales no oficiales en placas a partir de 1995.
+- Placas diplomáticas, de autoridades, de concesionario y de transporte.
 
 **Lagunas:**
-- La Wikipedia en español sólo menciona la Sigla RNPA en las matrículas de motocicletas del año 1991, no la letra provincial. Wikipedia en inglés, licenseplatemania y Olav's Plates documentan la letra hasta 2010.
-- worldlicenseplates.com asigna incorrectamente Y a Tucumán; el resto de listas marcadas pusieron Y para Jujuy y T para Tucumán.
+- Para las placas de motocicleta a partir de 1991, Wikipedia en español solo menciona la sigla RNPA, no la letra provincial. Wikipedia en inglés, licenseplatemania y Olav’s Plates documentan la letra hasta 2010.
+- worldlicenseplates.com asigna erróneamente Y a Tucumán; las demás listas revisadas dan Y para Jujuy y T para Tucumán.
 
 ## Fuentes
 
@@ -43,31 +43,31 @@
 - http://www.authorandbookinfo.com/kingkong/where/ra.htm
 - http://www.worldlicenseplates.com/world/SA_ARGE.html
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Salta | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| B | prefix | letters | Buenos Aires | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. A partir del millón, el número del millón se colocaba debajo de la letra (B1, B2). |
-| C | prefix | letters | Ciudad Autónoma de Buenos Aires | Argentinien | no | Históricamente 1964-1994 (turismos), luego Capital Federal. A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. A partir del millón, el número del millón se colocó debajo de la letra (C1). |
-| D | prefix | letters | San Luis | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| E | prefix | letters | Entre Ríos | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| F | prefix | letters | La Rioja | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| G | prefix | letters | Santiago del Estero | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| H | prefix | letters | Chaco | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| J | prefix | letters | San Juan | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| K | prefix | letters | Catamarca | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| L | prefix | letters | La Pampa | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| M | prefix | letters | Mendoza | Argentinien | no | Histórico 1964 al 30 de noviembre de 1994 (auto); Mendoza pasó al sistema sin letras provinciales el 1 de diciembre de 1994. A la izquierda arriba de RNPA en placa de motocicleta 1991-2010. |
-| N | prefix | letters | Misiones | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| P | prefix | letters | Formosa | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| Q | prefix | letters | Neuquén | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| R | prefix | letters | Río Negro | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| S | prefix | letters | Santa Fe | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| T | prefix | letters | Tucumán | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| U | prefix | letters | Chubut | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| V | prefix | letters | Tierra del Fuego, Antártida e Islas del Atlántico Sur | Argentinien | no | Histórico 1964-1994 (automóviles). Territorio Nacional del mismo nombre hasta la provincialización en 1990. Izquierdo arriba de RNPA en la placa de motocicleta 1991-2010. |
-| W | prefix | letters | Corrientes | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| X | prefix | letters | Córdoba | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| Y | prefix | letters | Jujuy | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
-| Z | prefix | letters | Santa Cruz | Argentinien | no | Histórico 1964-1994 (automóviles). A la izquierda encima de RNPA en la matrícula de motocicleta 1991-2010. |
+| A | prefix | letters | Salta | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| B | prefix | letters | Buenos Aires | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. A partir de un millón, el dígito de los millones figuraba debajo de la letra (B1, B2). |
+| C | prefix | letters | Ciudad Autónoma de Buenos Aires | Argentinien | no | Histórico 1964–1994 (turismos), entonces Capital Federal. En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. A partir de un millón, el dígito de los millones figuraba debajo de la letra (C1). |
+| D | prefix | letters | San Luis | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| E | prefix | letters | Entre Ríos | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| F | prefix | letters | La Rioja | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| G | prefix | letters | Santiago del Estero | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| H | prefix | letters | Chaco | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| J | prefix | letters | San Juan | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| K | prefix | letters | Catamarca | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| L | prefix | letters | La Pampa | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| M | prefix | letters | Mendoza | Argentinien | no | Histórico de 1964 al 30.11.1994 (turismos); Mendoza pasó al sistema sin letras provinciales ya el 1.12.1994. En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| N | prefix | letters | Misiones | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| P | prefix | letters | Formosa | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| Q | prefix | letters | Neuquén | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| R | prefix | letters | Río Negro | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| S | prefix | letters | Santa Fe | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| T | prefix | letters | Tucumán | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| U | prefix | letters | Chubut | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| V | prefix | letters | Tierra del Fuego, Antártida e Islas del Atlántico Sur | Argentinien | no | Histórico 1964–1994 (turismos). Territorio Nacional del mismo nombre hasta su provincialización en 1990. En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| W | prefix | letters | Corrientes | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| X | prefix | letters | Córdoba | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| Y | prefix | letters | Jujuy | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |
+| Z | prefix | letters | Santa Cruz | Argentinien | no | Histórico 1964–1994 (turismos). En las placas de motocicleta en 1991–2010, a la izquierda encima de RNPA. |

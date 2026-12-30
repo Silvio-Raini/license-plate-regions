@@ -5,7 +5,7 @@
 **Histórico:**
 - Antes de 1980: `SD` más dígitos, sin distrito.
 - 1980–2011: `SD` + tres dígitos + dos letras. Wikipedia en inglés afirma que las letras finales designaban al principio el distrito y que más tarde se asignaron al azar. Los pares de letras concretos de esta etapa no están documentados.
-- Para el período hasta 2010, dna.nl menciona las letras finales `G` (Hhohho, aproximadamente 1994–2010) y `N` (Manzini, aproximadamente 1996–2010), así como `H`, `L`, `M`, `S`. Según esta fuente, `K` y `T` fueron adjudicadas, pero no se utilizaron.
+- Para el período que se extiende hasta 2010, dna.nl menciona las letras finales `G` (Hhohho, aproximadamente 1994–2010) y `N` (Manzini, aproximadamente 1996–2010), así como `H`, `L`, `M`, `S`. Según esta fuente, `K` y `T` fueron asignadas, pero no se utilizaron.
 
 **No registrado:** `GSD`/`GTS` (gobierno), diplomáticos, placas reales, placas personalizadas con `SD` al final.
 

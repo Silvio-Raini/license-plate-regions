@@ -8,7 +8,7 @@
 
 ## Weitere Informationen
 
-# Jersey (JE)
+# JE (Jersey)
 
 2 Einträge, beide aktiv.
 

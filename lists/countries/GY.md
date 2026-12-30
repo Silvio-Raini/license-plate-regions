@@ -10,13 +10,13 @@
 
 # Guyana (GY)
 
-**Current:** No region codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters are the time series, not the region. French Guiana does not belong here; it is recorded under FR.
+**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under FR.
 
-**Historical:** No regional license plate codes were found for British Guiana either. Therefore `[]`.
+**Historical:** No regional plate codes were found for British Guiana either. Hence `[]`.
 
-**Special cases:** Diplomats `DPL`/`DC`, Defense `DFB` and State Pool `CRG` are not geographical.
+**Special cases:** Diplomats `DPL`/`DC`, defence `DFB` and the state vehicle pool `CRG` are not geographical.
 
-**Gaps:** It is not documented whether previous series ever showed a location on the plate. The serial letters indicate the time and not the region.
+**Gaps:** Whether earlier series ever showed a place on the plate is not documented. The series letters denote the period, not the region.
 
 ## Sources
 
@@ -27,6 +27,6 @@
 - https://matriculasdelmundo.com/guyana.html
 - https://plateatlas.org/compare/gy-vs-sr/
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

@@ -8,13 +8,13 @@
 
 ## Further information
 
-# Isle of Man (IM)
+# IM (Isle of Man)
 
-3 entries, all active.
+3 records, all active.
 
-- No sub-regions. MN, MAN and MANX characterize the island as a whole.
-- Current standard format since 1987: `BMN 123 A`. The first and last letters are serial letters with no reference to location and are therefore not listed individually.
-- Not included: MNA (dealer license plate).
+- No subregions. MN, MAN and MANX identify the island as a whole.
+- Current standard format since 1987: `BMN 123 A`. The first and last letters are series letters with no link to a location and are therefore not listed individually.
+- Not included: MNA (dealer plate).
 
 ## Sources
 
@@ -25,10 +25,10 @@
 - https://www.gov.im/categories/travel-traffic-and-motoring/drivers-and-vehicles/vehicle-registration-and-licensing/cherished-registration-numbers
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Isle_of_Man
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Currently e.g. BMN 123 A (the letter before MN is a serial letter); older forms MN 1234 and 1234 MN. |
-| MAN | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Shapes etc. MAN 1234, MAN 123 A, 1234 MAN; still available as a personalized license plate. |
-| MANX | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. MANX 1-999 or 1-999 MANX as your personalized license plate. |
+| MN | embedded | letters | Isle of Man | Isle of Man | yes | Identifies the whole island. Currently e.g. BMN 123 A (the letter before MN is a series letter); older forms MN 1234 and 1234 MN. |
+| MAN | prefix | letters | Isle of Man | Isle of Man | yes | Identifies the whole island. Forms include MAN 1234, MAN 123 A, 1234 MAN; still available as a personalized plate. |
+| MANX | prefix | letters | Isle of Man | Isle of Man | yes | Identifies the whole island. MANX 1–999 or 1–999 MANX as a personalized plate. |

@@ -11,14 +11,14 @@
 # Cyprus (CY)
 
 ## Current system
-Format `AAA 123` without regional reference. Northern Cyprus also has no geographical abbreviations.
+Format `AAA 123` with no regional link. Northern Cyprus has no geographical codes either.
 
 ## Dataset
-Only the district letters before 1930 (N, LL, F, L, P, K), all `is_active: false`.
+Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 ## Gaps and special cases
-- The formats 1930–1956 (`N1234`, `A123`) and from 1956 are ongoing series with no proven regional reference.
-- SBAA (British bases) and UN markings are not geographical or do not belong to CY and are missing.
+- The formats of 1930–1956 (`N1234`, `A123`) and from 1956 onwards are consecutive series with no documented regional link.
+- SBAA (British bases) and UN plates are non-geographical or do not belong to CY, and are omitted.
 
 ## Sources
 
@@ -27,13 +27,13 @@ Only the district letters before 1930 (N, LL, F, L, P, K), all `is_active: false
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cyprus
 - https://el.wikipedia.org/wiki/Πινακίδες_κυκλοφορίας_οχημάτων_της_Κύπρου
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| N | prefix | letters | Lefkosia | Zypern | no | Historically until 1930: district letter before the number (001–999). |
-| LL | prefix | letters | Lemesos | Zypern | no | Historically until 1930: district letter before the number (001–999). |
-| F | prefix | letters | Ammochostos | Zypern | no | Historically until 1930: district letter before the number (001–999). |
-| L | prefix | letters | Larnaka | Zypern | no | Historically until 1930: district letter before the number (001–999). |
-| P | prefix | letters | Pafos | Zypern | no | Historically until 1930: district letter before the number (001–999). |
-| K | prefix | letters | Keryneia | Zypern | no | Historically until 1930: district letter before the number (001–999). |
+| N | prefix | letters | Lefkosia | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| LL | prefix | letters | Lemesos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| F | prefix | letters | Ammochostos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| L | prefix | letters | Larnaka | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| P | prefix | letters | Pafos | Zypern | no | Historical, until 1930: district letter before the number (001–999). |
+| K | prefix | letters | Keryneia | Zypern | no | Historical, until 1930: district letter before the number (001–999). |

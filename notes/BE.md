@@ -1,6 +1,6 @@
 # Belgium (BE)
 
-**System:** Since November 2010 `1-ABC-123` or `2-ABC-123` (ruby red on white). The leading digit only counts the series. Assigned nationwide by the DIV and tied to the holder. Neither the region, the province nor the municipality can be identified.
+**System:** Since November 2010 `1-ABC-123` or `2-ABC-123` (ruby red on white). The leading digit merely numbers the series. Assigned nationwide by the DIV and tied to the holder. Neither the region, the province nor the municipality can be identified.
 
 **Dataset:** empty (`[]`). There were no regional codes on the plate in the past either.
 

@@ -1,4 +1,4 @@
-# Trinidad & Tobago (TT)
+# Trinidad and Tobago (TT)
 
 - Continent: North America
 - Records: 0 (0 active, 0 inactive)
@@ -8,13 +8,13 @@
 
 ## Further information
 
-# Trinidad & Tobago (TT)
+# Trinidad and Tobago (TT)
 
-**Current:** Uniform system. The first letter indicates the type of vehicle (P private, H rental/taxi, R rental car, T goods, D dealer, V visitor, X work equipment), not Tobago.
+**Current:** Uniform system. The first letter identifies the vehicle type (P private, H hire/taxi, R rental car, T goods, D dealer, V visitor, X work equipment), not Tobago.
 
-**Historical:** No island or region codes found.
+**Historical:** No island or regional codes found.
 
-**Gaps:** No documented region codes. Therefore `[]`.
+**Gaps:** No documented regional codes. Hence `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Trinidad_and_Tobago
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

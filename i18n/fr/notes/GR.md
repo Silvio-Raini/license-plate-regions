@@ -5,7 +5,7 @@ Depuis 1984, `LLL-NNNN` ; les deux premières lettres désignent l'ancien nomos 
 
 ## Actif et inactif
 - Sont inactives 31 séries que greeklicenseplates.blogspot (état vers 2014/15) indique comme épuisées. Toutes les autres séries attribuées sont considérées comme actives.
-- Les séries qui étaient alors encore des séries futures sont actives, avec une mention dans `notes`. Il n'a pas été vérifié si elles ont été attribuées depuis.
+- Les séries qui étaient alors encore des séries futures sont actives, avec une mention dans `notes`. Il n'a pas été vérifié si elles sont désormais délivrées.
 - D'autres séries ont pu être épuisées depuis 2015 (en particulier en Attique et à Thessalonique) ; aucun relevé officiel à jour n'a été trouvé.
 - KOH et KOK étaient des attributions temporaires vers 2004/2005.
 
@@ -24,4 +24,4 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomat
 - el.wikipedia classe également MX sous Lesbos et HT sous Irakleio. Aucune des deux attributions n'a été retenue (MX uniquement Evros, HT Xanthi).
 - La période 1956–1972 repose uniquement sur el.wikipedia.
 - Il manque une liste complète des initiales de villes de 1954–1956 et des codes de villes sur les taxis avant 1954.
-- Les attributions temporaires de blocs de numéros particuliers à d'autres régions (nombreuses, surtout en 2003–2005) ne sont pas enregistrées.
+- Les attributions temporaires de certains blocs de numéros à d'autres régions (nombreuses, surtout en 2003–2005) ne sont pas enregistrées.

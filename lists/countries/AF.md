@@ -10,34 +10,34 @@
 
 # Afghanistan (AF)
 
-**Current:** Bilingual plates since 2004. At the top left is the province name in Persian-Arabic script, at the bottom left is the three-digit Latin code. Both are recorded, so two entries per province. Then number and vehicle class.
+**Current:** Bilingual plates since 2004. The province name in Perso-Arabic script appears at the top left and the three-letter Latin code at the bottom left. Both are recorded, giving two records per province. These are followed by the number and the vehicle class.
 
 ## Latin codes
-The table on the English Wikipedia for the license plate article is relevant. Where German Wikipedia, Matriculas and the “Plate code” column of the “Provinces of Afghanistan” page differ, the different code is in `notes`, not as a second entry:
-- Badghis BDS versus BDG
-- Bamyan BMN to BAM
-- Faryab FRB versus FYB
-- Ghazni GZN versus GAZ
-- Kapisa KAP versus KPS
-- Sar-e Pol SPL versus SRP
+The authoritative source is the table in the English Wikipedia article on license plates. Where the German Wikipedia, Matriculas and the “Plate code” column of the “Provinces of Afghanistan” page differ, the variant code is given in `notes` rather than as a second record:
+- Badghis: BDS versus BDG
+- Bamyan: BMN versus BAM
+- Faryab: FRB versus FYB
+- Ghazni: GZN versus GAZ
+- Kapisa: KAP versus KPS
+- Sar-e Pol: SPL versus SRP
 
-Sign images confirm KBL with کابل and ZBL with زابل. The provincial table lists KRD for Kandahar and ZAB for Zabul; The license plate sources name KDR and ZBL.
+Images of plates confirm KBL with کابل and ZBL with زابل. The province table gives KRD for Kandahar and ZAB for Zabul; the license plate sources give KDR and ZBL.
 
-`MZR` for Mazar-i-Sharif is only available on Plate Atlas and is recorded with `is_active: false`.
+`MZR` for Mazar-i-Sharif appears only in Plate Atlas and is included with `is_active: false`.
 
-## names
-Helmand is listed in the plate tables as هملند. Panjshir as پنجیشیر. Faryab in the English Wikipedia فاریاب, in German Wikipedia and at Matriculas فریاب.
+## Names
+Helmand appears in the plate tables as هملند, and Panjshir as پنجیشیر. Faryab is فاریاب in the English Wikipedia and فریاب in the German Wikipedia and in Matriculas.
 
 ## Historical
-Before 2004, plates only showed Persian script and the province name spelled out. A complete historical list of names has not been found. The Commons photo of an older Ghor plate is too small to safely read the spelling.
+Before 2004, plates showed only Persian script and the province name written out in full. No complete historical list of names was found. The Commons photo of an older Ghor plate is too small for the spelling to be read with certainty.
 
-## Not geographical
-Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL and UN. The cross-border plates from Herat since January 2026 do not carry a provincial code.
+## Non-geographic
+Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL and UN. The cross-border plates from Herat in use since January 2026 carry no province code.
 
 ## Gaps
 - No photo found for the six disputed Latin codes.
-- ROADPOL Middle East 2023 deviates from several codes, leaving Daykundi, Jowzjan, Nuristan and Sar-e Pol open. These variants are not included as separate codes.
-- Pashto spellings, if they differ from the Persian form, are not individually documented.
+- ROADPOL Middle East 2023 differs on several codes and leaves Daykundi, Jowzjan, Nuristan and Sar-e Pol unspecified. These variants are not included as separate codes.
+- Pashto spellings, where they differ from the Persian form, are not documented individually.
 
 ## Sources
 
@@ -59,76 +59,76 @@ Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL and UN. The cross-border plates fro
 - https://commons.wikimedia.org/wiki/File:DSCN2390licenseplateafghanistan.jpg
 - License Plate Guide Middle East 2023, ROADPOL
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| بدخشان | prefix | letters | Badakhshan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: BDN. Spelling according to English Wikipedia. |
-| BDN | prefix | letters | Badakhshan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name بدخشان. |
-| بادغیس | prefix | letters | Badghis | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: BDS. Spelling according to English Wikipedia. Differently, German Wikipedia, Matriculas and the English Wikipedia's provincial table call BDG. BDG is also the ISO code AF-BDG. |
-| BDS | prefix | letters | Badghis | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name بادغیس. Differently, German Wikipedia, Matriculas and the English Wikipedia's provincial table call BDG. BDG is also the ISO code AF-BDG. |
-| بغلان | prefix | letters | Baghlan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: BAG. Spelling according to English Wikipedia. |
-| BAG | prefix | letters | Baghlan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name بغلان. |
-| بلخ | prefix | letters | Balkh | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: BLH. Spelling according to English Wikipedia. |
-| BLH | prefix | letters | Balkh | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name بلخ. |
-| بامیان | prefix | letters | Bamyan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: BMN. Spelling according to English Wikipedia. German Wikipedia, Matriculas and the provincial table call BAM differently. BAM is also the ISO code AF-BAM. |
-| BMN | prefix | letters | Bamyan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name بامیان. German Wikipedia, Matriculas and the provincial table call BAM differently. BAM is also the ISO code AF-BAM. |
-| دایکندی | prefix | letters | Daykundi | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: DYK. Spelling according to English Wikipedia. ROADPOL 2023 lists Daykundi as unknown. |
-| DYK | prefix | letters | Daykundi | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name دایکندی. ROADPOL 2023 lists Daykundi as unknown. |
-| فراه | prefix | letters | Farah | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: FRH. Spelling according to English Wikipedia. |
-| FRH | prefix | letters | Farah | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name فراه. |
-| فاریاب | prefix | letters | Faryab | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: FRB. Spelling according to English Wikipedia. German Wikipedia, Matriculas and the provincial table mention FYB differently. German Wikipedia and Matriculas write the province name فریاب. |
-| FRB | prefix | letters | Faryab | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name فاریاب. German Wikipedia, Matriculas and the provincial table mention FYB differently. German Wikipedia and Matriculas write the province name فریاب. |
-| غزنی | prefix | letters | Ghazni | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: GZN. Spelling according to English Wikipedia. German Wikipedia, Matriculas and the provincial table mention GAZ differently. |
-| GZN | prefix | letters | Ghazni | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name غزنی. German Wikipedia, Matriculas and the provincial table mention GAZ differently. |
-| غور | prefix | letters | Ghor | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: GHR. Spelling according to English Wikipedia. |
-| GHR | prefix | letters | Ghor | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name غور. |
-| هملند | prefix | letters | Helmand | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: HEL. Spelling according to English Wikipedia. The plate tables write هملند; the usual spelling is هلمند. ROADPOL also mentions HMD. |
-| HEL | prefix | letters | Helmand | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name هملند. The plate tables write هملند; the usual spelling is هلمند. ROADPOL also mentions HMD. |
-| هرات | prefix | letters | Herat | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: HRT. Spelling according to English Wikipedia. |
-| HRT | prefix | letters | Herat | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name هرات. |
-| جوزجان | prefix | letters | Jowzjan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: JZJ. Spelling according to English Wikipedia. ROADPOL 2023 lists Jowzjan as unknown. |
-| JZJ | prefix | letters | Jowzjan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name جوزجان. ROADPOL 2023 lists Jowzjan as unknown. |
-| کابل | prefix | letters | Kabul | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KBL. Spelling according to English Wikipedia. A photo of a Kabul plate says کابل and KBL. |
-| KBL | prefix | letters | Kabul | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name کابل. A photo of a Kabul plate says کابل and KBL. |
-| کندهار | prefix | letters | Kandahar | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KDR. Spelling according to English Wikipedia. The English Wikipedia's province table lists KRD; the license plate articles and matriculas call KDR. |
-| KDR | prefix | letters | Kandahar | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name کندهار. The English Wikipedia's province table lists KRD; the license plate articles and matriculas call KDR. |
-| کپیسا | prefix | letters | Kapisa | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KAP. Spelling according to English Wikipedia. German Wikipedia, Matriculas and the provincial table mention KPS differently. |
-| KAP | prefix | letters | Kapisa | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name کپیسا. German Wikipedia, Matriculas and the provincial table mention KPS differently. |
-| خوست | prefix | letters | Khost | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KST. Spelling according to English Wikipedia. |
-| KST | prefix | letters | Khost | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name خوست. |
-| کونر | prefix | letters | Kunar | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KNR. Spelling according to English Wikipedia. |
-| KNR | prefix | letters | Kunar | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name کونر. |
-| کندوز | prefix | letters | Kunduz | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: KDZ. Spelling according to English Wikipedia. |
-| KDZ | prefix | letters | Kunduz | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name کندوز. |
-| لغمان | prefix | letters | Laghman | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: LGM. Spelling according to English Wikipedia. ROADPOL 2023 calls LGN. |
-| LGM | prefix | letters | Laghman | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name لغمان. ROADPOL 2023 calls LGN. |
-| لوگر | prefix | letters | Logar | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: LGR. Spelling according to English Wikipedia. ROADPOL 2023 calls LOG. |
-| LGR | prefix | letters | Logar | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name لوگر. ROADPOL 2023 calls LOG. |
-| ننگرهار | prefix | letters | Nangarhar | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: NGR. Spelling according to English Wikipedia. |
-| NGR | prefix | letters | Nangarhar | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name ننگرهار. |
-| نیمروز | prefix | letters | Nimruz | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: NRZ. Spelling according to English Wikipedia. ROADPOL 2023 calls NMZ. |
-| NRZ | prefix | letters | Nimruz | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name نیمروز. ROADPOL 2023 calls NMZ. |
-| نورستان | prefix | letters | Nuristan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: NUR. Spelling according to English Wikipedia. ROADPOL 2023 lists Nuristan as unknown. |
-| NUR | prefix | letters | Nuristan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name نورستان. ROADPOL 2023 lists Nuristan as unknown. |
-| پکتیا | prefix | letters | Paktia | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: PAK. Spelling according to English Wikipedia. ROADPOL 2023 calls PKY. |
-| PAK | prefix | letters | Paktia | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name پکتیا. ROADPOL 2023 calls PKY. |
-| پکتیکا | prefix | letters | Paktika | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: PKT. Spelling according to English Wikipedia. |
-| PKT | prefix | letters | Paktika | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name پکتیکا. |
-| پنجیشیر | prefix | letters | Panjshir | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: PJR. Spelling according to English Wikipedia. The plate tables write پنجیشیر. |
-| PJR | prefix | letters | Panjshir | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name پنجیشیر. The plate tables write پنجیشیر. |
-| پروان | prefix | letters | Parwan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: PRN. Spelling according to English Wikipedia. |
-| PRN | prefix | letters | Parwan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name پروان. |
-| سمنگان | prefix | letters | Samangan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: SAM. Spelling according to English Wikipedia. ROADPOL 2023 calls SGN. |
-| SAM | prefix | letters | Samangan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name سمنگان. ROADPOL 2023 calls SGN. |
-| سرپل | prefix | letters | Sar-e Pol | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: SPL. Spelling according to English Wikipedia. German Wikipedia, Matriculas and the provincial table mention SRP differently. ROADPOL 2023 lists Sar-e Pol as unknown. |
-| SPL | prefix | letters | Sar-e Pol | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name سرپل. German Wikipedia, Matriculas and the provincial table mention SRP differently. ROADPOL 2023 lists Sar-e Pol as unknown. |
-| تخار | prefix | letters | Takhar | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: TAK. Spelling according to English Wikipedia. |
-| TAK | prefix | letters | Takhar | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name تخار. |
-| اروزگان | prefix | letters | Urozgan | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: ORZ. Spelling according to English Wikipedia. |
-| ORZ | prefix | letters | Urozgan | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name اروزگان. |
-| وردک | prefix | letters | Wardak | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: WDK. Spelling according to English Wikipedia. |
-| WDK | prefix | letters | Wardak | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name وردک. |
-| زابل | prefix | letters | Zabul | Afghanistan | yes | Province name in Persian-Arabic script at the top left, system since 2004. Latin code below: ZBL. Spelling according to English Wikipedia. A plate picture shows زابل and ZBL. The English Wikipedia's province table calls ZAB. |
-| ZBL | prefix | letters | Zabul | Afghanistan | yes | Three-digit Latin code at the bottom left, system since 2004. Above it is the province name زابل. A plate picture shows زابل and ZBL. The English Wikipedia's province table calls ZAB. |
-| MZR | prefix | letters | Mazar-i-Sharif | Balkh | no | Only Plate Atlas mentions MZR as the city code on plates from the series from 2004 alongside BLH. The trademark articles on Wikipedia and Matriculas do not contain MZR. There is no evidence of an ongoing assignment. |
+| بدخشان | prefix | letters | Badakhshan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: BDN. Spelling according to the English Wikipedia. |
+| BDN | prefix | letters | Badakhshan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name بدخشان appears above it. |
+| بادغیس | prefix | letters | Badghis | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: BDS. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table of the English Wikipedia give BDG. BDG is also the ISO code AF-BDG. |
+| BDS | prefix | letters | Badghis | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name بادغیس appears above it. By contrast, the German Wikipedia, Matriculas and the province table of the English Wikipedia give BDG. BDG is also the ISO code AF-BDG. |
+| بغلان | prefix | letters | Baghlan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: BAG. Spelling according to the English Wikipedia. |
+| BAG | prefix | letters | Baghlan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name بغلان appears above it. |
+| بلخ | prefix | letters | Balkh | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: BLH. Spelling according to the English Wikipedia. |
+| BLH | prefix | letters | Balkh | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name بلخ appears above it. |
+| بامیان | prefix | letters | Bamyan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: BMN. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table give BAM. BAM is also the ISO code AF-BAM. |
+| BMN | prefix | letters | Bamyan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name بامیان appears above it. By contrast, the German Wikipedia, Matriculas and the province table give BAM. BAM is also the ISO code AF-BAM. |
+| دایکندی | prefix | letters | Daykundi | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: DYK. Spelling according to the English Wikipedia. ROADPOL 2023 lists Daykundi as unknown. |
+| DYK | prefix | letters | Daykundi | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name دایکندی appears above it. ROADPOL 2023 lists Daykundi as unknown. |
+| فراه | prefix | letters | Farah | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: FRH. Spelling according to the English Wikipedia. |
+| FRH | prefix | letters | Farah | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name فراه appears above it. |
+| فاریاب | prefix | letters | Faryab | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: FRB. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table give FYB. The German Wikipedia and Matriculas spell the province name فریاب. |
+| FRB | prefix | letters | Faryab | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name فاریاب appears above it. By contrast, the German Wikipedia, Matriculas and the province table give FYB. The German Wikipedia and Matriculas spell the province name فریاب. |
+| غزنی | prefix | letters | Ghazni | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: GZN. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table give GAZ. |
+| GZN | prefix | letters | Ghazni | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name غزنی appears above it. By contrast, the German Wikipedia, Matriculas and the province table give GAZ. |
+| غور | prefix | letters | Ghor | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: GHR. Spelling according to the English Wikipedia. |
+| GHR | prefix | letters | Ghor | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name غور appears above it. |
+| هملند | prefix | letters | Helmand | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: HEL. Spelling according to the English Wikipedia. The plate tables spell it هملند; the usual spelling is هلمند. ROADPOL additionally gives HMD. |
+| HEL | prefix | letters | Helmand | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name هملند appears above it. The plate tables spell it هملند; the usual spelling is هلمند. ROADPOL additionally gives HMD. |
+| هرات | prefix | letters | Herat | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: HRT. Spelling according to the English Wikipedia. |
+| HRT | prefix | letters | Herat | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name هرات appears above it. |
+| جوزجان | prefix | letters | Jowzjan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: JZJ. Spelling according to the English Wikipedia. ROADPOL 2023 lists Jowzjan as unknown. |
+| JZJ | prefix | letters | Jowzjan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name جوزجان appears above it. ROADPOL 2023 lists Jowzjan as unknown. |
+| کابل | prefix | letters | Kabul | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KBL. Spelling according to the English Wikipedia. A photo of a Kabul plate shows کابل and KBL. |
+| KBL | prefix | letters | Kabul | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name کابل appears above it. A photo of a Kabul plate shows کابل and KBL. |
+| کندهار | prefix | letters | Kandahar | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KDR. Spelling according to the English Wikipedia. The province table of the English Wikipedia gives KRD; the license plate articles and Matriculas give KDR. |
+| KDR | prefix | letters | Kandahar | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name کندهار appears above it. The province table of the English Wikipedia gives KRD; the license plate articles and Matriculas give KDR. |
+| کپیسا | prefix | letters | Kapisa | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KAP. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table give KPS. |
+| KAP | prefix | letters | Kapisa | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name کپیسا appears above it. By contrast, the German Wikipedia, Matriculas and the province table give KPS. |
+| خوست | prefix | letters | Khost | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KST. Spelling according to the English Wikipedia. |
+| KST | prefix | letters | Khost | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name خوست appears above it. |
+| کونر | prefix | letters | Kunar | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KNR. Spelling according to the English Wikipedia. |
+| KNR | prefix | letters | Kunar | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name کونر appears above it. |
+| کندوز | prefix | letters | Kunduz | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: KDZ. Spelling according to the English Wikipedia. |
+| KDZ | prefix | letters | Kunduz | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name کندوز appears above it. |
+| لغمان | prefix | letters | Laghman | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: LGM. Spelling according to the English Wikipedia. ROADPOL 2023 gives LGN. |
+| LGM | prefix | letters | Laghman | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name لغمان appears above it. ROADPOL 2023 gives LGN. |
+| لوگر | prefix | letters | Logar | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: LGR. Spelling according to the English Wikipedia. ROADPOL 2023 gives LOG. |
+| LGR | prefix | letters | Logar | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name لوگر appears above it. ROADPOL 2023 gives LOG. |
+| ننگرهار | prefix | letters | Nangarhar | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: NGR. Spelling according to the English Wikipedia. |
+| NGR | prefix | letters | Nangarhar | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name ننگرهار appears above it. |
+| نیمروز | prefix | letters | Nimruz | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: NRZ. Spelling according to the English Wikipedia. ROADPOL 2023 gives NMZ. |
+| NRZ | prefix | letters | Nimruz | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name نیمروز appears above it. ROADPOL 2023 gives NMZ. |
+| نورستان | prefix | letters | Nuristan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: NUR. Spelling according to the English Wikipedia. ROADPOL 2023 lists Nuristan as unknown. |
+| NUR | prefix | letters | Nuristan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name نورستان appears above it. ROADPOL 2023 lists Nuristan as unknown. |
+| پکتیا | prefix | letters | Paktia | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: PAK. Spelling according to the English Wikipedia. ROADPOL 2023 gives PKY. |
+| PAK | prefix | letters | Paktia | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name پکتیا appears above it. ROADPOL 2023 gives PKY. |
+| پکتیکا | prefix | letters | Paktika | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: PKT. Spelling according to the English Wikipedia. |
+| PKT | prefix | letters | Paktika | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name پکتیکا appears above it. |
+| پنجیشیر | prefix | letters | Panjshir | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: PJR. Spelling according to the English Wikipedia. The plate tables spell it پنجیشیر. |
+| PJR | prefix | letters | Panjshir | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name پنجیشیر appears above it. The plate tables spell it پنجیشیر. |
+| پروان | prefix | letters | Parwan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: PRN. Spelling according to the English Wikipedia. |
+| PRN | prefix | letters | Parwan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name پروان appears above it. |
+| سمنگان | prefix | letters | Samangan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: SAM. Spelling according to the English Wikipedia. ROADPOL 2023 gives SGN. |
+| SAM | prefix | letters | Samangan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name سمنگان appears above it. ROADPOL 2023 gives SGN. |
+| سرپل | prefix | letters | Sar-e Pol | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: SPL. Spelling according to the English Wikipedia. By contrast, the German Wikipedia, Matriculas and the province table give SRP. ROADPOL 2023 lists Sar-e Pol as unknown. |
+| SPL | prefix | letters | Sar-e Pol | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name سرپل appears above it. By contrast, the German Wikipedia, Matriculas and the province table give SRP. ROADPOL 2023 lists Sar-e Pol as unknown. |
+| تخار | prefix | letters | Takhar | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: TAK. Spelling according to the English Wikipedia. |
+| TAK | prefix | letters | Takhar | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name تخار appears above it. |
+| اروزگان | prefix | letters | Urozgan | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: ORZ. Spelling according to the English Wikipedia. |
+| ORZ | prefix | letters | Urozgan | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name اروزگان appears above it. |
+| وردک | prefix | letters | Wardak | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: WDK. Spelling according to the English Wikipedia. |
+| WDK | prefix | letters | Wardak | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name وردک appears above it. |
+| زابل | prefix | letters | Zabul | Afghanistan | yes | Province name in Perso-Arabic script at top left, system in use since 2004. Latin code below: ZBL. Spelling according to the English Wikipedia. An image of a plate shows زابل and ZBL. The province table of the English Wikipedia gives ZAB. |
+| ZBL | prefix | letters | Zabul | Afghanistan | yes | Three-letter Latin code at bottom left, system in use since 2004. The province name زابل appears above it. An image of a plate shows زابل and ZBL. The province table of the English Wikipedia gives ZAB. |
+| MZR | prefix | letters | Mazar-i-Sharif | Balkh | no | Only Plate Atlas gives MZR as a city code alongside BLH on plates of the series in use since 2004. The Wikipedia license plate articles and Matriculas do not list MZR. Ongoing assignment is not documented. |

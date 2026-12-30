@@ -6,7 +6,7 @@
 
 ## Systems
 
-- ACT: general prefix `Y`, abbreviation `ACT`. Jervis Bay: slogan `Jervis Bay Territory`, series `YJJ` after `YZO`. The 2025 provision requires `Y`, two further letters and the slogan, but does not mention `YJJ`.
+- ACT: general prefix `Y`, abbreviation `ACT`. Jervis Bay: slogan `Jervis Bay Territory`, series `YJJ` after `YZO`. The 2025 determination requires `Y`, two further letters and the slogan, but does not mention `YJJ`.
 - NSW: `NEW SOUTH WALES`, Slimline `NSW`. From 1912, `N.S.W.`
 - Queensland: `QUEENSLAND`, `QLD`. Prefix `Q` in 1921–1955. In 1914–1921, police districts from `A` Brisbane to `R` Dalby and Redcliffe. The State Library does not list `S`.
 - South Australia: `SA` since 1 January 1931; since October 2008, series letter `S` and inscription `SOUTH AUSTRALIA`.
@@ -19,7 +19,7 @@
 
 ## Western Australia, historical and optional
 
-- dna.nl lists historical Shire codes only from A to GU. Later codes and Road Board abbreviations come from the Carnamah index, insofar as the prefix appears on the authority's sample plates. The index is a registration list based on observation, not an official allocation. Obvious errors in the index have been omitted.
+- dna.nl lists historical Shire codes only from A to GU. Codes after that and Road Board abbreviations come from the Carnamah index, insofar as the prefix appears on the authority's sample plates. The index is a registration list based on observation, not an official allocation. Obvious errors in the index have been omitted.
 - Optional Town and Shire plates, in the format with the number on the left and the locality code on the right, taken from the warego.au catalogue. The authority confirms the existence of such plates but does not publish a list of codes. Consequently, continued new issue has not been confirmed individually for each optional code.
 - Wikipedia: `BD`, `BH`, `CMT`, `TA` and `TB` no longer issued. The official list still includes the first four. `TB` is absent from it.
 

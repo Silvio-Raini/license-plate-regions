@@ -26,7 +26,7 @@
 - https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture en 2003)
 - https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
 - https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, noms officiels)
-- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi classé sans suite visant à abolir la légende de lieu)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi archivé visant à abolir la légende de lieu)
 - https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
 
 ## Attestations par légende

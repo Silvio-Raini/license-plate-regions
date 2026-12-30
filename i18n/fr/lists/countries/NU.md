@@ -1,18 +1,18 @@
 # Niue (NU)
 
-- Continent: Océanie
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`NU.json`](../../data/countries/NU.json)
-- Notes: [`NU.md`](../../notes/NU.md)
-- Sources: [`NU.md`](../../sources/NU.md)
+- Continent : Océanie
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`NU.json`](../../data/countries/NU.json)
+- Notes : [`NU.md`](../../notes/NU.md)
+- Sources : [`NU.md`](../../sources/NU.md)
 
 ## Informations complémentaires
 
 # Niue (NU)
 
-**Actuellement:** Série numérique 1234. Aucun code de région.
+**Actuel :** Série numérique 1234. Aucun code régional.
 
-**Lacunes:** Aucun code de région historique trouvé.
+**Lacunes :** Aucun code régional historique trouvé.
 
 ## Sources
 
@@ -20,6 +20,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niue
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

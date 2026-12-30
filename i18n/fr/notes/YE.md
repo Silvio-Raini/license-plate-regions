@@ -17,4 +17,4 @@ Le format national s'applique surtout dans les territoires du nord placés sous 
 ## Lacunes
 - Le guide ROADPOL de 2023 ne répertorie que 19 codes, attribués différemment (1 Sanaa, 2 Aden, 3 Taëz, etc.). Cette liste plus ancienne contredit Wikipédia, OpenVan et globallicenseplates et n'a pas été retenue.
 - Une plaque de 1987 provenant de Sanaa (République arabe du Yémen) portait le nom de la ville. On ne dispose pas de liste complète des noms pour le Yémen du Nord et le Yémen du Sud avant 1993.
-- Le fait que les codes 11, 12, 20 et 22 soient encore attribués aujourd'hui pour de nouvelles immatriculations dépend du contrôle local et n'est pas confirmé, pour chaque gouvernorat, par une attestation récente de délivrance.
+- Pour les codes 11, 12, 20 et 22, la poursuite de l'attribution pour de nouvelles immatriculations dépend aujourd'hui du contrôle local et n'est pas confirmée pour tous les gouvernorats par une attestation récente de délivrance.

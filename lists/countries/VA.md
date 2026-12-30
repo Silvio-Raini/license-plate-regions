@@ -10,9 +10,9 @@
 
 # Vatican City (VA)
 
-**Current:** SCV (state vehicles) and CV (private vehicles) with numbers. These are vehicle categories, not regions.
+**Current:** SCV (state vehicles) and CV (private vehicles) with digits. These are vehicle categories, not regions.
 
-**Historical:** Since 1930 “S.C.V.”. Never region codes, hence `[]`.
+**Historical:** “S.C.V.” since 1930. Never any regional codes, hence `[]`.
 
 ## Sources
 
@@ -21,6 +21,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Vatican_City
 - https://it.wikipedia.org/wiki/Targhe_d%27immatricolazione_della_Citt%C3%A0_del_Vaticano
 
-## Codes
+## License plate codes
 
 No regional codes are recorded for this jurisdiction.

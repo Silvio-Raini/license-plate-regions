@@ -10,11 +10,11 @@
 
 # Santa Lucía (LC)
 
-**Actual:** Las primeras letras indican el tipo de vehículo (P privado, taxi TX, minibús M, estatal SLG).
+**Actual:** Las primeras letras indican el tipo de vehículo (P particular, TX taxi, M minibús, SLG Estado).
 
-**Histórico:** No se encontraron códigos de región.
+**Histórico:** No se han encontrado códigos regionales.
 
-**Lagunas:** Ninguna. Por lo tanto `[]`.
+**Lagunas:** Ninguna. Por eso `[]`.
 
 ## Fuentes
 
@@ -23,6 +23,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saint_Lucia
 - https://matriculasdelmundo.com/santalucia.html
 
-## Códigos
+## Códigos de matrícula
 
 No hay códigos regionales registrados para este territorio.

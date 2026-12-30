@@ -6,7 +6,7 @@ National series `SSD` since December 2017, with no state code. `SSD` is the coun
 ## Dataset
 16 historical records, all `is_active: false`. The state series were in use from about 2005 and were declared invalid in November 2017. From 13 December 2017, only `SSD` is recognized.
 
-More reliably documented by the repeal reports: `CE`, `EE`, `SSJS`, `UNS`, `NBGS`, `WS`.
+More reliably documented by the reports on the cancellation: `CE`, `EE`, `SSJS`, `UNS`, `NBGS`, `WS`.
 Announced in 2008: `SSLS`, `SSCES`.
 Only Italian Wikipedia gives the two-letter codes `JO`, `LA`, `NB`, `UN`, `US`, `WA`, `WB`, `WE`. They are included and marked in the notes as documented by a single source only.
 
@@ -15,7 +15,7 @@ Only Italian Wikipedia gives the two-letter codes `JO`, `LA`, `NB`, `UN`, `US`, 
 - `NS` (New Sudan): political code from the wartime period, not a state code.
 
 ## Gaps
-- `WS` is documented as a repealed series, but the state is not. Not assigned to Warrap or Western Equatoria.
+- `WS` is documented as a cancelled series, but the state is not. Not assigned to Warrap or Western Equatoria.
 - Sudan Tribune wrote in 2011 that Central Equatoria began with `EC`. All later sources give `CE`. `EC` not included.
 - Whether all ten states actually used the form `SS` plus code announced in 2008 is not documented for every state.
 - According to reports, the 28 states of 2015 did not receive series of their own; the police rejected plates bearing the new state names.

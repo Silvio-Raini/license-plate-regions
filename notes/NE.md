@@ -1,6 +1,6 @@
 # Niger (NE)
 
-**Current, documented contradictorily:**
+**Current, conflicting evidence:**
 - English, French and German Wikipedia: format `1A2345` since 2005, the first digit is the region. These digits are listed as active.
 - Matriculas del Mundo: since July 2017, format of two letters and four digits, with a grey field on the right bearing the regional letters `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. These letters are also listed as active, with a note on the lack of confirmation from Wikipedia.
 

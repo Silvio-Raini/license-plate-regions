@@ -11,21 +11,21 @@
 # Timor-Leste (TL)
 
 ## Current system
-Since 2002, national series without region code: Passenger cars five digits (e.g. 24•180), including TL or formerly TLS. Motorcycles one series letter and four numbers. Government G, Diplomat CD, Rent TR – non-geographic.
+Since 2002, a national series without a regional identifier: five digits for passenger cars (e.g. 24•180), with TL or formerly TLS below. Motorcycles have one series letter and four digits. Government G, diplomats CD, rental TR – not geographic.
 
 ## Dataset
-- `OE`: only current regional abbreviation, exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports the issuance of original plates on 19.10.2022; the abbreviation OE itself appears in the photo of the issuance (OE·30·002 TL, motorcycle OE·0001) and in the German Wikipedia.
-- `DF`: historical Indonesian abbreviation 1976–1999. The annexation was not recognized under international law.
-- `T` and `TP`: Colonial period until 1975.
+- `OE`: the only current regional code, for the exclave of Oe-Cusse Ambeno (RAEOA). TATOLI reports that genuine plates were issued on 19.10.2022; the code OE itself appears in the photo of that issue (OE·30·002 TL, motorcycle OE·0001) and on German Wikipedia.
+- `DF`: historical Indonesian code, 1976–1999. The annexation was not recognized under international law.
+- `T` and `TP`: colonial period until 1975.
 
 ## Not recorded
-- TL/TLS as country code, not as region.
-- Green plates of the ZEESM Secretariat (inscription ZEESM TL) and other official, military and diplomatic plates.
-- UN plates 1999–2002 (UNAMET, UN).
+- TL/TLS as a country identifier, not as a region.
+- Green plates of the ZEESM Secretariat (inscription ZEESM TL) and the remaining official, military and diplomatic plates.
+- UN plates, 1999–2002 (UNAMET, UN).
 
 ## Gaps
-- There was no official regulation specifying OE as a mandatory identifier; evidenced by the 2022 issuance and plate photos.
-- It has not been separately confirmed whether OE will continue to be assigned after 2022; the identifier is considered active because it is the current regional series.
+- No official regulation establishing OE as a mandatory identifier was available; it is documented by the 2022 issue and by photos of plates.
+- Whether OE has continued to be assigned after 2022 has not been separately confirmed; the identifier is treated as active because it is the current regional series.
 
 ## Sources
 
@@ -36,11 +36,11 @@ Since 2002, national series without region code: Passenger cars five digits (e.g
 - https://tatoli.tl/2022/10/19/autoridade-raeoa-abertura-distribuisaun-xapa-matrikula-orijinal/
 - https://commons.wikimedia.org/wiki/File:2022-10-19_KFZ-Kennzeichen_aus_Oe-Cusse_Ambeno.jpg
 
-## Codes
+## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| OE | prefix | letters | Oe-Cusse Ambeno | Osttimor | yes | Issue of original plates in Oe-Cusse from October 19, 2022. Abbreviation OE according to plate photo and German Wikipedia; Car OE·##·###, motorcycle OE·####, including TL. |
-| DF | prefix | letters | Timor Timur | Indonesien | no | Historical 1976–1999: Indonesian provincial abbreviation during the occupation. The annexation was not internationally recognized; the area is now Timor-Leste. |
-| T | prefix | letters | Timor | Portugal | no | Historical until 1975: Colonial plate Portuguese Timor, format T-##-##. |
-| TP | prefix | letters | Timor Português | Portugal | no | Historically until 1975: alternative colonial identifier next to T. |
+| OE | prefix | letters | Oe-Cusse Ambeno | Osttimor | yes | Genuine plates issued in Oe-Cusse from 19.10.2022. Code OE according to a plate photo and German Wikipedia; passenger car OE·##·###, motorcycle OE·####, with TL below. |
+| DF | prefix | letters | Timor Timur | Indonesien | no | Historical, 1976–1999: Indonesian provincial code during the occupation. The annexation was not internationally recognized; the territory is now Timor-Leste. |
+| T | prefix | letters | Timor | Portugal | no | Historical, until 1975: colonial plate of Portuguese Timor, format T-##-##. |
+| TP | prefix | letters | Timor Português | Portugal | no | Historical, until 1975: alternative colonial identifier used alongside T. |

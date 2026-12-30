@@ -5,52 +5,52 @@
 
 ## Länderlisten
 
-- [Vereinigte Arabische Emirate (AE)](../countries/AE.md) — 17 einträge
-- [Afghanistan (AF)](../countries/AF.md) — 69 einträge
-- [Bangladesch (BD)](../countries/BD.md) — 72 einträge
-- [Bahrain (BH)](../countries/BH.md) — 0 einträge
-- [Brunei Darussalam (BN)](../countries/BN.md) — 2 einträge
-- [Bhutan (BT)](../countries/BT.md) — 8 einträge
-- [China (CN)](../countries/CN.md) — 547 einträge
-- [Sonderverwaltungsregion Hongkong (HK)](../countries/HK.md) — 2 einträge
-- [Indonesien (ID)](../countries/ID.md) — 1377 einträge
-- [Israel (IL)](../countries/IL.md) — 110 einträge
-- [Indien (IN)](../countries/IN.md) — 1793 einträge
-- [Irak (IQ)](../countries/IQ.md) — 39 einträge
-- [Iran (IR)](../countries/IR.md) — 1316 einträge
-- [Jordanien (JO)](../countries/JO.md) — 2 einträge
-- [Japan (JP)](../countries/JP.md) — 191 einträge
-- [Kirgisistan (KG)](../countries/KG.md) — 31 einträge
-- [Kambodscha (KH)](../countries/KH.md) — 51 einträge
-- [Nordkorea (KP)](../countries/KP.md) — 21 einträge
-- [Südkorea (KR)](../countries/KR.md) — 289 einträge
-- [Kuwait (KW)](../countries/KW.md) — 6 einträge
-- [Kasachstan (KZ)](../countries/KZ.md) — 156 einträge
-- [Laos (LA)](../countries/LA.md) — 19 einträge
-- [Libanon (LB)](../countries/LB.md) — 9 einträge
-- [Sri Lanka (LK)](../countries/LK.md) — 10 einträge
-- [Myanmar (MM)](../countries/MM.md) — 345 einträge
-- [Mongolei (MN)](../countries/MN.md) — 32 einträge
-- [Sonderverwaltungsregion Macau (MO)](../countries/MO.md) — 2 einträge
-- [Malediven (MV)](../countries/MV.md) — 1 einträge
-- [Malaysia (MY)](../countries/MY.md) — 99 einträge
-- [Nepal (NP)](../countries/NP.md) — 30 einträge
-- [Oman (OM)](../countries/OM.md) — 8 einträge
-- [Philippinen (PH)](../countries/PH.md) — 77 einträge
-- [Pakistan (PK)](../countries/PK.md) — 22 einträge
-- [Palästinensische Autonomiegebiete (PS)](../countries/PS.md) — 35 einträge
-- [Katar (QA)](../countries/QA.md) — 0 einträge
-- [Saudi-Arabien (SA)](../countries/SA.md) — 2 einträge
-- [Singapur (SG)](../countries/SG.md) — 2 einträge
-- [Syrien (SY)](../countries/SY.md) — 43 einträge
-- [Thailand (TH)](../countries/TH.md) — 158 einträge
-- [Tadschikistan (TJ)](../countries/TJ.md) — 21 einträge
-- [Timor-Leste (TL)](../countries/TL.md) — 4 einträge
-- [Turkmenistan (TM)](../countries/TM.md) — 14 einträge
-- [Taiwan (TW)](../countries/TW.md) — 26 einträge
-- [Usbekistan (UZ)](../countries/UZ.md) — 129 einträge
-- [Vietnam (VN)](../countries/VN.md) — 112 einträge
-- [Jemen (YE)](../countries/YE.md) — 33 einträge
+- [Vereinigte Arabische Emirate (AE)](../countries/AE.md) — 17 Einträge
+- [Afghanistan (AF)](../countries/AF.md) — 69 Einträge
+- [Bangladesch (BD)](../countries/BD.md) — 72 Einträge
+- [Bahrain (BH)](../countries/BH.md) — 0 Einträge
+- [Brunei Darussalam (BN)](../countries/BN.md) — 2 Einträge
+- [Bhutan (BT)](../countries/BT.md) — 8 Einträge
+- [China (CN)](../countries/CN.md) — 547 Einträge
+- [Sonderverwaltungsregion Hongkong (HK)](../countries/HK.md) — 2 Einträge
+- [Indonesien (ID)](../countries/ID.md) — 1377 Einträge
+- [Israel (IL)](../countries/IL.md) — 110 Einträge
+- [Indien (IN)](../countries/IN.md) — 1793 Einträge
+- [Irak (IQ)](../countries/IQ.md) — 39 Einträge
+- [Iran (IR)](../countries/IR.md) — 1316 Einträge
+- [Jordanien (JO)](../countries/JO.md) — 2 Einträge
+- [Japan (JP)](../countries/JP.md) — 191 Einträge
+- [Kirgisistan (KG)](../countries/KG.md) — 31 Einträge
+- [Kambodscha (KH)](../countries/KH.md) — 51 Einträge
+- [Nordkorea (KP)](../countries/KP.md) — 21 Einträge
+- [Südkorea (KR)](../countries/KR.md) — 289 Einträge
+- [Kuwait (KW)](../countries/KW.md) — 6 Einträge
+- [Kasachstan (KZ)](../countries/KZ.md) — 156 Einträge
+- [Laos (LA)](../countries/LA.md) — 19 Einträge
+- [Libanon (LB)](../countries/LB.md) — 9 Einträge
+- [Sri Lanka (LK)](../countries/LK.md) — 10 Einträge
+- [Myanmar (MM)](../countries/MM.md) — 345 Einträge
+- [Mongolei (MN)](../countries/MN.md) — 32 Einträge
+- [Sonderverwaltungsregion Macau (MO)](../countries/MO.md) — 2 Einträge
+- [Malediven (MV)](../countries/MV.md) — 1 Einträge
+- [Malaysia (MY)](../countries/MY.md) — 99 Einträge
+- [Nepal (NP)](../countries/NP.md) — 30 Einträge
+- [Oman (OM)](../countries/OM.md) — 8 Einträge
+- [Philippinen (PH)](../countries/PH.md) — 77 Einträge
+- [Pakistan (PK)](../countries/PK.md) — 22 Einträge
+- [Palästinensische Autonomiegebiete (PS)](../countries/PS.md) — 35 Einträge
+- [Katar (QA)](../countries/QA.md) — 0 Einträge
+- [Saudi-Arabien (SA)](../countries/SA.md) — 2 Einträge
+- [Singapur (SG)](../countries/SG.md) — 2 Einträge
+- [Syrien (SY)](../countries/SY.md) — 43 Einträge
+- [Thailand (TH)](../countries/TH.md) — 158 Einträge
+- [Tadschikistan (TJ)](../countries/TJ.md) — 21 Einträge
+- [Timor-Leste (TL)](../countries/TL.md) — 4 Einträge
+- [Turkmenistan (TM)](../countries/TM.md) — 14 Einträge
+- [Taiwan (TW)](../countries/TW.md) — 26 Einträge
+- [Usbekistan (UZ)](../countries/UZ.md) — 129 Einträge
+- [Vietnam (VN)](../countries/VN.md) — 112 Einträge
+- [Jemen (YE)](../countries/YE.md) — 33 Einträge
 
 ## Weitere Informationen
 
@@ -167,7 +167,7 @@ Quellen: [BH](../../sources/BH.md)
 
 ### Brunei Darussalam (BN)
 
-# Brunei Darussalam (BN)
+# Brunei (BN)
 
 ## Aktuelles System
 Ein bis drei Buchstaben und bis zu vier Ziffern (seit 2009 dreistellige Serien ab `BAA`). Seit 2006 hat der erste Buchstabe keinen Regionalbezug mehr.
@@ -241,7 +241,7 @@ Quellen: [CN](../../sources/CN.md)
 
 ### Sonderverwaltungsregion Hongkong (HK)
 
-# Sonderverwaltungsregion Hongkong (HK)
+# Hongkong (HK)
 
 ## Aktuelles System
 Eigenes System der Transportabteilung, unabhängig von Festlandchina und Macau. Gewöhnliche Kennzeichen: zwei Buchstaben und eine Zahl, fortlaufend für das ganze Gebiet. Die Buchstaben bezeichnen keine Bezirke. Hongkong ist seit 1997 Sonderverwaltungszone der Volksrepublik China.
@@ -686,7 +686,7 @@ Quellen: [MN](../../sources/MN.md)
 
 ### Sonderverwaltungsregion Macau (MO)
 
-# Sonderverwaltungsregion Macau (MO)
+# Macau (MO)
 
 ## Aktuelles System
 Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
@@ -861,7 +861,7 @@ Quellen: [PK](../../sources/PK.md)
 
 ### Palästinensische Autonomiegebiete (PS)
 
-# Palästinensische Autonomiegebiete (PS)
+# Palästina (PS)
 
 ## Aktuelles System
 Zwei Systeme. Im Westjordanland seit Juli 2018 fünf Ziffern und ein Schlussbuchstabe für die Zulassungsdirektion. Im Gazastreifen seit 2012 Nummern, die mit `3` beginnen. Westjordanland, Ostjerusalem und Gazastreifen sind völkerrechtlich umstritten. Die palästinensische Zulassung gilt für palästinensische Bewohner; israelische gelbe Schilder in denselben Gebieten stehen in der Datei für Israel.

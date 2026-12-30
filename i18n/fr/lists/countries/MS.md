@@ -1,20 +1,20 @@
 # Montserrat (MS)
 
-- Continent: Amérique du Nord
-- Entrées: 0 (0 actifs, 0 inactifs)
-- Données: [`MS.json`](../../data/countries/MS.json)
-- Notes: [`MS.md`](../../notes/MS.md)
-- Sources: [`MS.md`](../../sources/MS.md)
+- Continent : Amérique du Nord
+- Entrées : 0 (0 active, 0 inactive)
+- Données : [`MS.json`](../../data/countries/MS.json)
+- Notes : [`MS.md`](../../notes/MS.md)
+- Sources : [`MS.md`](../../sources/MS.md)
 
 ## Informations complémentaires
 
 # Montserrat (MS)
 
-**Actuellement:** La première lettre indique le type de véhicule (M privé, R location, H taxi).
+**Actuel :** La première lettre indique le type de véhicule (M privé, R location, H taxi).
 
-**Historique:** Aucun code paroissial trouvé.
+**Historique :** Aucun code de paroisse trouvé.
 
-**Lacunes:** Aucune. Donc `[]`.
+**Lacunes :** Aucune. D'où `[]`.
 
 ## Sources
 
@@ -22,6 +22,6 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
-## Codes
+## Codes d'immatriculation
 
 Aucun code régional n'est enregistré pour ce territoire.

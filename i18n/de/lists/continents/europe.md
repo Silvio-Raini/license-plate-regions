@@ -5,63 +5,63 @@
 
 ## Länderlisten
 
-- [Andorra (AD)](../countries/AD.md) — 0 einträge
-- [Albanien (AL)](../countries/AL.md) — 36 einträge
-- [Armenien (AM)](../countries/AM.md) — 63 einträge
-- [Österreich (AT)](../countries/AT.md) — 114 einträge
-- [Ålandinseln (AX)](../countries/AX.md) — 4 einträge
-- [Aserbaidschan (AZ)](../countries/AZ.md) — 78 einträge
-- [Bosnien und Herzegowina (BA)](../countries/BA.md) — 45 einträge
-- [Belgien (BE)](../countries/BE.md) — 0 einträge
-- [Bulgarien (BG)](../countries/BG.md) — 182 einträge
-- [Belarus (BY)](../countries/BY.md) — 47 einträge
-- [Schweiz (CH)](../countries/CH.md) — 26 einträge
-- [Zypern (CY)](../countries/CY.md) — 6 einträge
-- [Tschechien (CZ)](../countries/CZ.md) — 154 einträge
-- [Deutschland (DE)](../countries/DE.md) — 769 einträge
-- [Dänemark (DK)](../countries/DK.md) — 135 einträge
-- [Estland (EE)](../countries/EE.md) — 32 einträge
-- [Spanien (ES)](../countries/ES.md) — 63 einträge
-- [Finnland (FI)](../countries/FI.md) — 23 einträge
-- [Färöer (FO)](../countries/FO.md) — 2 einträge
-- [Frankreich (FR)](../countries/FR.md) — 600 einträge
-- [Vereinigtes Königreich (GB)](../countries/GB.md) — 471 einträge
-- [Georgien (GE)](../countries/GE.md) — 13 einträge
-- [Guernsey (GG)](../countries/GG.md) — 1 einträge
-- [Gibraltar (GI)](../countries/GI.md) — 1 einträge
-- [Griechenland (GR)](../countries/GR.md) — 408 einträge
-- [Kroatien (HR)](../countries/HR.md) — 47 einträge
-- [Ungarn (HU)](../countries/HU.md) — 529 einträge
-- [Irland (IE)](../countries/IE.md) — 91 einträge
-- [Isle of Man (IM)](../countries/IM.md) — 3 einträge
-- [Island (IS)](../countries/IS.md) — 27 einträge
-- [Italien (IT)](../countries/IT.md) — 340 einträge
-- [Jersey (JE)](../countries/JE.md) — 2 einträge
-- [Liechtenstein (LI)](../countries/LI.md) — 0 einträge
-- [Litauen (LT)](../countries/LT.md) — 55 einträge
-- [Luxemburg (LU)](../countries/LU.md) — 0 einträge
-- [Lettland (LV)](../countries/LV.md) — 0 einträge
-- [Monaco (MC)](../countries/MC.md) — 0 einträge
-- [Republik Moldau (MD)](../countries/MD.md) — 59 einträge
-- [Montenegro (ME)](../countries/ME.md) — 27 einträge
-- [Nordmazedonien (MK)](../countries/MK.md) — 36 einträge
-- [Malta (MT)](../countries/MT.md) — 2 einträge
-- [Niederlande (NL)](../countries/NL.md) — 25 einträge
-- [Norwegen (NO)](../countries/NO.md) — 444 einträge
-- [Polen (PL)](../countries/PL.md) — 1094 einträge
-- [Portugal (PT)](../countries/PT.md) — 732 einträge
-- [Rumänien (RO)](../countries/RO.md) — 155 einträge
-- [Serbien (RS)](../countries/RS.md) — 83 einträge
-- [Russland (RU)](../countries/RU.md) — 173 einträge
-- [Schweden (SE)](../countries/SE.md) — 44 einträge
-- [Slowenien (SI)](../countries/SI.md) — 11 einträge
-- [Spitzbergen und Jan Mayen (SJ)](../countries/SJ.md) — 3 einträge
-- [Slowakei (SK)](../countries/SK.md) — 113 einträge
-- [San Marino (SM)](../countries/SM.md) — 0 einträge
-- [Türkei (TR)](../countries/TR.md) — 81 einträge
-- [Ukraine (UA)](../countries/UA.md) — 142 einträge
-- [Vatikanstadt (VA)](../countries/VA.md) — 0 einträge
-- [Kosovo (XK)](../countries/XK.md) — 17 einträge
+- [Andorra (AD)](../countries/AD.md) — 0 Einträge
+- [Albanien (AL)](../countries/AL.md) — 36 Einträge
+- [Armenien (AM)](../countries/AM.md) — 63 Einträge
+- [Österreich (AT)](../countries/AT.md) — 114 Einträge
+- [Ålandinseln (AX)](../countries/AX.md) — 4 Einträge
+- [Aserbaidschan (AZ)](../countries/AZ.md) — 78 Einträge
+- [Bosnien und Herzegowina (BA)](../countries/BA.md) — 45 Einträge
+- [Belgien (BE)](../countries/BE.md) — 0 Einträge
+- [Bulgarien (BG)](../countries/BG.md) — 182 Einträge
+- [Belarus (BY)](../countries/BY.md) — 47 Einträge
+- [Schweiz (CH)](../countries/CH.md) — 26 Einträge
+- [Zypern (CY)](../countries/CY.md) — 6 Einträge
+- [Tschechien (CZ)](../countries/CZ.md) — 154 Einträge
+- [Deutschland (DE)](../countries/DE.md) — 769 Einträge
+- [Dänemark (DK)](../countries/DK.md) — 135 Einträge
+- [Estland (EE)](../countries/EE.md) — 32 Einträge
+- [Spanien (ES)](../countries/ES.md) — 63 Einträge
+- [Finnland (FI)](../countries/FI.md) — 23 Einträge
+- [Färöer (FO)](../countries/FO.md) — 2 Einträge
+- [Frankreich (FR)](../countries/FR.md) — 600 Einträge
+- [Vereinigtes Königreich (GB)](../countries/GB.md) — 471 Einträge
+- [Georgien (GE)](../countries/GE.md) — 13 Einträge
+- [Guernsey (GG)](../countries/GG.md) — 1 Einträge
+- [Gibraltar (GI)](../countries/GI.md) — 1 Einträge
+- [Griechenland (GR)](../countries/GR.md) — 408 Einträge
+- [Kroatien (HR)](../countries/HR.md) — 47 Einträge
+- [Ungarn (HU)](../countries/HU.md) — 529 Einträge
+- [Irland (IE)](../countries/IE.md) — 91 Einträge
+- [Isle of Man (IM)](../countries/IM.md) — 3 Einträge
+- [Island (IS)](../countries/IS.md) — 27 Einträge
+- [Italien (IT)](../countries/IT.md) — 340 Einträge
+- [Jersey (JE)](../countries/JE.md) — 2 Einträge
+- [Liechtenstein (LI)](../countries/LI.md) — 0 Einträge
+- [Litauen (LT)](../countries/LT.md) — 55 Einträge
+- [Luxemburg (LU)](../countries/LU.md) — 0 Einträge
+- [Lettland (LV)](../countries/LV.md) — 0 Einträge
+- [Monaco (MC)](../countries/MC.md) — 0 Einträge
+- [Republik Moldau (MD)](../countries/MD.md) — 59 Einträge
+- [Montenegro (ME)](../countries/ME.md) — 27 Einträge
+- [Nordmazedonien (MK)](../countries/MK.md) — 36 Einträge
+- [Malta (MT)](../countries/MT.md) — 2 Einträge
+- [Niederlande (NL)](../countries/NL.md) — 25 Einträge
+- [Norwegen (NO)](../countries/NO.md) — 444 Einträge
+- [Polen (PL)](../countries/PL.md) — 1094 Einträge
+- [Portugal (PT)](../countries/PT.md) — 732 Einträge
+- [Rumänien (RO)](../countries/RO.md) — 155 Einträge
+- [Serbien (RS)](../countries/RS.md) — 83 Einträge
+- [Russland (RU)](../countries/RU.md) — 173 Einträge
+- [Schweden (SE)](../countries/SE.md) — 44 Einträge
+- [Slowenien (SI)](../countries/SI.md) — 11 Einträge
+- [Spitzbergen und Jan Mayen (SJ)](../countries/SJ.md) — 3 Einträge
+- [Slowakei (SK)](../countries/SK.md) — 113 Einträge
+- [San Marino (SM)](../countries/SM.md) — 0 Einträge
+- [Türkei (TR)](../countries/TR.md) — 81 Einträge
+- [Ukraine (UA)](../countries/UA.md) — 142 Einträge
+- [Vatikanstadt (VA)](../countries/VA.md) — 0 Einträge
+- [Kosovo (XK)](../countries/XK.md) — 17 Einträge
 
 ## Weitere Informationen
 
@@ -134,7 +134,7 @@ Quellen: [AT](../../sources/AT.md)
 
 ### Ålandinseln (AX)
 
-# Ålandinseln (AX)
+# Åland (AX)
 
 **Aktuell:** Die regulären Kennzeichen beginnen mit Å. `ÅL` für Kraftfahrzeuge (seit 2011 ÅL + fünf Ziffern oder ÅLx + vier Ziffern), `ÅS` für Anhänger, `ÅP` für Probeschilder, `ÅF` für Überführungen.
 
@@ -460,7 +460,7 @@ Quellen: [FR](../../sources/FR.md)
 
 ### Vereinigtes Königreich (GB)
 
-# Vereinigtes Königreich (GB)
+# GB (Großbritannien und Nordirland)
 
 471 Einträge: 441 aktiv, 30 historisch.
 
@@ -506,7 +506,7 @@ Quellen: [GE](../../sources/GE.md)
 
 ### Guernsey (GG)
 
-# Guernsey (GG)
+# GG (Guernsey)
 
 1 Eintrag, aktiv.
 
@@ -518,7 +518,7 @@ Quellen: [GG](../../sources/GG.md)
 
 ### Gibraltar (GI)
 
-# Gibraltar (GI)
+# GI (Gibraltar)
 
 1 Eintrag, aktiv.
 
@@ -606,7 +606,7 @@ Quellen: [HU](../../sources/HU.md)
 
 ### Irland (IE)
 
-# Irland (IE)
+# IE (Irland)
 
 91 Einträge: 31 aktiv, 60 historisch.
 
@@ -631,7 +631,7 @@ Quellen: [IE](../../sources/IE.md)
 
 ### Isle of Man (IM)
 
-# Isle of Man (IM)
+# IM (Isle of Man)
 
 3 Einträge, alle aktiv.
 
@@ -643,7 +643,7 @@ Quellen: [IM](../../sources/IM.md)
 
 ### Island (IS)
 
-# Island (IS)
+# IS (Island)
 
 27 Einträge, alle historisch.
 
@@ -677,7 +677,7 @@ Quellen: [IT](../../sources/IT.md)
 
 ### Jersey (JE)
 
-# Jersey (JE)
+# JE (Jersey)
 
 2 Einträge, beide aktiv.
 
@@ -1171,7 +1171,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Armenien (AM)
 
-# Quellen AM
+# Quellen AM (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia
 - https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%A1%D5%BE%D5%BF%D5%B8%D5%B4%D5%B8%D5%A2%D5%AB%D5%AC%D5%A1%D5%B5%D5%AB%D5%B6_%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%D5%A1%D5%B6%D5%AB%D5%B7%D5%A5%D6%80
@@ -1181,7 +1181,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Österreich (AT)
 
-# Quellen AT (abgerufen am 30.12.2026)
+# Quellen AT (abgerufen 30.12.2026)
 
 - KDV 1967, § 26 und Anlage 5d (RIS, amtlich): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
@@ -1204,7 +1204,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Aserbaidschan (AZ)
 
-# Quellen AZ
+# Quellen AZ (abgerufen Dezember 2026)
 
 - https://dyp.gov.az/index.php?preview%2Faz%2Fcontent%2F210%2F= (Auszug aus der Websuche)
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0
@@ -1219,7 +1219,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Bosnien und Herzegowina (BA)
 
-# Quellen BA (abgerufen am 30.12.2026)
+# Quellen BA (Bosnien und Herzegowina), abgerufen am 30.12.2026
 
 ## Weitere Quellen
 - https://plates.gaja.hu/bih/hb/codes.html
@@ -1242,7 +1242,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Belgien (BE)
 
-# Quellen BE (abgerufen am 30.12.2026)
+# Quellen BE (abgerufen 30.12.2026)
 
 - https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/een-voertuig-inschrijven/europese-nummerplaat (amtlich)
 - https://francoplaque.fr/site_html/ressources/B_HISTOR.pdf (Geschichte, Nummernblöcke je Provinz)
@@ -1265,7 +1265,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Belarus (BY)
 
-# Quellen BY
+# Quellen BY (abgerufen Dezember 2026)
 
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B8
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belarus)
@@ -1277,7 +1277,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Schweiz (CH)
 
-# Quellen CH (abgerufen am 30.12.2026)
+# Quellen CH (abgerufen 30.12.2026)
 
 - VZV, Art. 84 (Fedlex, amtlich, Stand 1.1.2026): https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de?version=20260101
 - https://www.regbl.admin.ch/webdoc/eCH-0206-2-0/index_cantonAbbreviationType.html
@@ -1293,7 +1293,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Tschechien (CZ)
 
-# Quellen CZ (abgerufen am 30.12.2026)
+# Quellen CZ (abgerufen 30.12.2026)
 
 - Verordnung 343/2014 Sb., §26 und §28 (amtlicher Text): https://www.zakonyprolidi.cz/cs/2014-343
 - https://cs.wikipedia.org/wiki/Státní_poznávací_značky_v_Česku
@@ -1460,7 +1460,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Georgien (GE)
 
-# Quellen GE
+# Quellen GE (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
 - https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A0%E1%83%94%E1%83%92%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98
@@ -1513,7 +1513,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Kroatien (HR)
 
-# Quellen HR (abgerufen am 30.12.2026)
+# Quellen HR (Kroatien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_12_130_2993.html
@@ -1542,7 +1542,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Ungarn (HU)
 
-# Quellen HU (abgerufen am 30.12.2026)
+# Quellen HU (abgerufen 30.12.2026)
 
 - https://hu.wikipedia.org/wiki/Magyarországi_forgalmi_rendszámok
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hungary
@@ -1665,7 +1665,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Liechtenstein (LI)
 
-# Quellen LI (abgerufen am 30.12.2026)
+# Quellen LI (abgerufen 30.12.2026)
 
 - https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein
@@ -1683,7 +1683,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Luxemburg (LU)
 
-# Quellen LU (abgerufen am 30.12.2026)
+# Quellen LU (abgerufen 30.12.2026)
 
 - https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/numero-immatriculation.html (amtlich)
 - https://snca.public.lu/dam-assets/publications/imm/Aspect-des-plaques.pdf (amtlich)
@@ -1728,7 +1728,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Montenegro (ME)
 
-# Quellen ME (abgerufen am 30.12.2026)
+# Quellen ME (Montenegro), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://www.nabavke.com/tdoc-cejn/documents/112418-2026-04-09-15-00-Pravilnik_o_registraciji_motornih_i.pdf
@@ -1749,7 +1749,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Nordmazedonien (MK)
 
-# Quellen MK (abgerufen am 30.12.2026)
+# Quellen MK (Nordmazedonien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf
@@ -1775,7 +1775,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Niederlande (NL)
 
-# Quellen NL (abgerufen am 30.12.2026)
+# Quellen NL (abgerufen 30.12.2026)
 
 - https://kentekenkennis.nl/historie (Provinzbuchstaben 1906–1951)
 - https://kentekenkennis.nl/overige/voorlopig-eendags-kenteken (Gebietsbuchstaben temporärer Schilder)
@@ -1802,7 +1802,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Polen (PL)
 
-# Quellen PL (abgerufen am 30.12.2026)
+# Quellen PL (abgerufen 30.12.2026)
 
 - Verordnung Dz.U. 2024 poz. 1709, Anlage 13 (amtlich): https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html
 - Änderung 2025 poz. 939: https://api.sejm.gov.pl/eli/acts/DU/2025/939/text.pdf
@@ -1842,7 +1842,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Serbien (RS)
 
-# Quellen RS (abgerufen am 30.12.2026)
+# Quellen RS (Serbien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://reg.pravno-informacioni-sistem.rs/api/Attachment/prilozi/438541/prilog1.html
@@ -1862,7 +1862,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Russland (RU)
 
-# Quellen RU
+# Quellen RU (abgerufen Dezember 2026)
 
 - https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8
 - https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B4%D1%8B_%D1%81%D1%83%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8
@@ -1895,7 +1895,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Slowenien (SI)
 
-# Quellen SI (abgerufen am 30.12.2026)
+# Quellen SI (Slowenien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://pisrs.si/pregledPredpisa?id=PRAV10486
@@ -1927,7 +1927,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Slowakei (SK)
 
-# Quellen SK (abgerufen am 30.12.2026)
+# Quellen SK (abgerufen 30.12.2026)
 
 - Verordnung 9/2009 Z. z., Bezirkstabelle (amtlich): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
 - Fassung mit §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html
@@ -1947,7 +1947,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Türkei (TR)
 
-# Quellen TR
+# Quellen TR (abgerufen Dezember 2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
@@ -1955,7 +1955,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Ukraine (UA)
 
-# Quellen UA
+# Quellen UA (abgerufen Dezember 2026)
 
 - https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%D0%BD%D1%96_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ukraine)
@@ -1979,7 +1979,7 @@ Quellen: [XK](../../sources/XK.md)
 
 ### Kosovo (XK)
 
-# Quellen XK (abgerufen am 30.12.2026)
+# Quellen XK (Kosovo), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12440/UDH%C3%8BZIMI%20ADMINISTRATIV%20%28MPB%29%20NR.%2001-2026%20P%C3%8BR%20P%C3%8BRMBAJT%C3%8BN%20DHE%20FORM%C3%8BN%20E%20TARGAVE%20T%C3%8B%20REGJISTRIMIT.pdf

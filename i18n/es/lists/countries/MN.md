@@ -10,17 +10,17 @@
 
 # Mongolia (MN)
 
-**Actual:** cuatro números y tres letras cirílicas. Las dos primeras letras nombre aimag, capital o distrito (`position: suffix`); la tercera es una serie.
+**Actual:** cuatro dígitos y tres letras cirílicas. Las dos primeras letras indican el aimag, la capital o el distrito (`position: suffix`); la tercera corresponde a una serie.
 
 **Casos especiales:**
-- Ulán Bator tiene cinco abreviaturas; Baganuur (БР) y Nalaikh (НА) tienen las suyas propias; la ciudad de Sükhbaatar (СБ) se distingue de la provincia (СҮ).
-- El proyecto de norma MNS 4410:2026 (consulta hasta el 25 de julio de 2026) establece las placas de licencia sin referencia regional; los números antiguos permanecieron válidos. No hay evidencia de entrada en vigor. Las regulaciones de matriculación de septiembre de 2026 todavía se refieren a MNS 4410:2002.
-- En Ulaanbaatar está en marcha un cambio político en diciembre de 2026; las propias abreviaturas no las afectan.
+- Ulaanbaatar tiene cinco códigos, y Baganuur (БР) y Nalaikh (НА) tienen los suyos propios; la ciudad de Sükhbaatar (СБ) se distingue de la provincia (СҮ).
+- El proyecto de norma MNS 4410:2026 (consulta hasta el 25.07.2026) prevé placas sin referencia regional; los números antiguos seguirían siendo válidos. No hay constancia de que haya entrado en vigor. El reglamento de matriculación de septiembre de 2026 todavía remite a MNS 4410:2002.
+- En diciembre de 2026 está en marcha un cambio de política en torno a la asignación en Ulaanbaatar; no afecta a los códigos en sí.
 
 **Lagunas / incertidumbres:**
-- ГО, ЧО, ЭТ: documentados solo por la Wikipedia en alemán.
-- БР, НА, СБ y УН/УА/УЕ/УК se encuentran desaparecidos de la Wikipedia de Mongolia; documentado por Wikipedia en inglés y alemán y catálogos de matrícula.
-- Se omiten las abreviaturas militares y de las tropas fronterizas (ЦАБ, ХЦА) y las de diplomáticos (ДК).
+- ГО, ЧО, ЭТ: documentados solo por Wikipedia en alemán.
+- БР, НА, СБ y УН/УА/УЕ/УК no figuran en Wikipedia en mongol; documentados por Wikipedia en inglés y en alemán o por catálogos de placas de matrícula.
+- Se omiten los códigos militares y de las tropas fronterizas (ЦАБ, ХЦА) y los diplomáticos (ДК).
 
 ## Fuentes
 
@@ -36,17 +36,17 @@
 - https://legalinfo.mn/mn/detail?lawId=17438933784542&showType=1
 - https://www.egov.mn/mn/article/niisleld-avtomashiny-dugaar-olgoltyg-hyazgaarlasan-zhurmyg-cuclah-uurgiig-zam-teevriin-saidad-ogloo
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| УБ | suffix | letters | Ulaanbaatar | Mongolei | sí | Las dos primeras letras del grupo de tres; sin Baganuur y Nalaikh. |
-| УН | suffix | letters | Ulaanbaatar | Mongolei | sí | Las dos primeras letras del grupo de tres; sin Baganuur y Nalaikh. |
-| УА | suffix | letters | Ulaanbaatar | Mongolei | sí | Las dos primeras letras del grupo de tres; sin Baganuur y Nalaikh. |
-| УЕ | suffix | letters | Ulaanbaatar | Mongolei | sí | Las dos primeras letras del grupo de tres; sin Baganuur y Nalaikh. |
-| УК | suffix | letters | Ulaanbaatar | Mongolei | sí | Las dos primeras letras del grupo de tres; sin Baganuur y Nalaikh. |
-| БР | suffix | letters | Baganuur | Ulaanbaatar | sí | Afueras de la capital. |
-| НА | suffix | letters | Nalaikh | Ulaanbaatar | sí | Afueras de la capital. |
+| УБ | suffix | letters | Ulaanbaatar | Mongolei | sí | Dos primeras letras del grupo de tres; sin Baganuur ni Nalaikh. |
+| УН | suffix | letters | Ulaanbaatar | Mongolei | sí | Dos primeras letras del grupo de tres; sin Baganuur ni Nalaikh. |
+| УА | suffix | letters | Ulaanbaatar | Mongolei | sí | Dos primeras letras del grupo de tres; sin Baganuur ni Nalaikh. |
+| УЕ | suffix | letters | Ulaanbaatar | Mongolei | sí | Dos primeras letras del grupo de tres; sin Baganuur ni Nalaikh. |
+| УК | suffix | letters | Ulaanbaatar | Mongolei | sí | Dos primeras letras del grupo de tres; sin Baganuur ni Nalaikh. |
+| БР | suffix | letters | Baganuur | Ulaanbaatar | sí | Distrito periférico de la capital. |
+| НА | suffix | letters | Nalaikh | Ulaanbaatar | sí | Distrito periférico de la capital. |
 | АР | suffix | letters | Arkhangai | Mongolei | sí |  |
 | БН | suffix | letters | Bayankhongor | Mongolei | sí |  |
 | БӨ | suffix | letters | Bayan-Ölgii | Mongolei | sí |  |
@@ -63,12 +63,12 @@
 | ӨМ | suffix | letters | Ömnögovi | Mongolei | sí |  |
 | СЭ | suffix | letters | Selenge | Mongolei | sí | Sin la ciudad de Sükhbaatar. |
 | СБ | suffix | letters | Sükhbaatar (Stadt) | Selenge | sí | Capital provincial de Selenge. |
-| СҮ | suffix | letters | Sükhbaatar | Mongolei | sí | Provincia de Sukhbaatar. |
+| СҮ | suffix | letters | Sükhbaatar | Mongolei | sí | Provincia de Sükhbaatar. |
 | ТӨ | suffix | letters | Töv | Mongolei | sí |  |
 | УВ | suffix | letters | Uvs | Mongolei | sí |  |
 | ХО | suffix | letters | Khovd | Mongolei | sí |  |
 | ХӨ | suffix | letters | Khövsgöl | Mongolei | sí |  |
 | ХЭ | suffix | letters | Khentii | Mongolei | sí |  |
-| ГО | suffix | letters | Govi-Altai | Mongolei | no | Histórico: faltante en las listas actuales; sólo documentado por de.wikipedia. Hoy ГА. |
-| ЧО | suffix | letters | Choibalsan (Stadt) | Dornod | no | Histórico: faltante en las listas actuales; sólo documentado por de.wikipedia. |
-| ЭТ | suffix | letters | Erdenet (Stadt) | Orkhon | no | Histórico: faltante en las listas actuales; sólo documentado por de.wikipedia. |
+| ГО | suffix | letters | Govi-Altai | Mongolei | no | Histórico: no figura en las listas actuales; documentado solo por de.wikipedia. Actualmente ГА. |
+| ЧО | suffix | letters | Choibalsan (Stadt) | Dornod | no | Histórico: no figura en las listas actuales; documentado solo por de.wikipedia. |
+| ЭТ | suffix | letters | Erdenet (Stadt) | Orkhon | no | Histórico: no figura en las listas actuales; documentado solo por de.wikipedia. |

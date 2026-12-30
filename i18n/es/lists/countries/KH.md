@@ -1,7 +1,7 @@
 # Camboya (KH)
 
 - Continente: Asia
-- Registros: 51 (50 activos, 1 inactivos)
+- Registros: 51 (50 activos, 1 inactivo)
 - Datos: [`KH.json`](../../data/countries/KH.json)
 - Notas: [`KH.md`](../../notes/KH.md)
 - Fuentes: [`KH.md`](../../sources/KH.md)
@@ -11,30 +11,30 @@
 # Camboya (KH)
 
 ## Sistema actual
-Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos veces: jemer en la línea superior e inglés en letras mayúsculas en la línea inferior. En el medio se encuentra la clase de vehículo (primer dígito), una o dos letras latinas y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
+Desde el 1.4.2004, las placas llevan el nombre de la provincia dos veces: en jemer en la línea superior y en inglés, en mayúsculas, en la línea inferior. Entre ambas figuran la clase de vehículo (primer dígito), una o dos letras latinas de serie y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
 
 ## Conjunto de datos
-- 25 nombres jemeres, `position: prefix` (línea superior; los valores permitidos no tienen su propia parte superior).
+- 25 nombres en jemer, `position: prefix` (línea superior; los valores permitidos no incluyen uno específico para «arriba»).
 - 25 nombres en inglés, `position: suffix` (línea inferior).
-- 1 abreviatura histórica: ភព de Phnom Penh, placas 1994–2004.
-- `parent_region` es "Camboya".
+- 1 abreviatura histórica: ភព para Phnom Penh, placas de 1994–2004.
+- `parent_region` es «Kambodscha».
 
 ## Grafías en la placa
 - Banteay Meanchey: ប.មានជ័យ (abreviado).
 - Oddar Meanchey: ឧ.មានជ័យ (abreviado).
-- Pailin: ប៉ែលិន en la placa; el nombre administrativo suele escribirse ប៉ៃលិន.
+- Pailin: ប៉ែលិន en la placa; el nombre administrativo se escribe a menudo ប៉ៃលិន.
 - Kandal: កណ្ដាល.
-- Inglés sin acento: KRATIE, TAKEO.
+- En inglés sin tilde: KRATIE, TAKEO.
 
 ## No registrado
-- Placas estatales រដ្ឋ-01 a រដ្ឋ-61 (autoridades y administraciones provinciales).
-- Policía (នគរបាល), Realeza, CD, ONG y OI.
-- Número de serie y letras de la clase de vehículo.
+- Placas estatales de រដ្ឋ-01 a រដ្ឋ-61 (autoridades y administraciones provinciales).
+- Policía (នគរបាល), casa real, CD, ONG y OI.
+- Dígito de serie y letras de la clase de vehículo.
 
 ## Lagunas
-- 1994–2004: sólo está documentada la abreviatura ភព de Phnom Penh. No se encontró una lista completa de las abreviaturas provinciales en ese momento.
-- 1990-1994: los dos primeros caracteres jemeres identificaron la provincia; los caracteres en sí no están completamente documentados. Para los extranjeros, el PP se utilizaba en Phnom Penh; falta una lista completa.
-- plateatlas enumera los nombres administrativos completos (por ejemplo, បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y dice que aún no hay comparación de fotos. tenido lugar. Las formas de las placas están tomadas de la tabla de Wikipedia y fotografías adicionales de Phnom Penh, Siem Reap y Kandal.
+- 1994–2004: solo está documentada la abreviatura ភព para Phnom Penh. No se encontró ninguna lista completa de las abreviaturas de provincia de aquella época.
+- 1990–1994: los dos primeros caracteres jemeres indicaban la provincia; los caracteres en sí no están documentados por completo. Para los extranjeros se usaba PP para Phnom Penh; falta una lista completa.
+- plateatlas recoge los nombres administrativos completos (p. ej. បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y reconoce él mismo que aún no se han cotejado con fotos. Se han adoptado las formas usadas en las placas según la tabla de Wikipedia, respaldadas además por fotos en el caso de Phnom Penh, Siem Reap y Kandal.
 
 ## Fuentes
 
@@ -53,58 +53,58 @@ Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos vec
 - https://commons.wikimedia.org/wiki/File:Motorcycle_license_plate_Cambodia_01.jpg
 - https://commons.wikimedia.org/wiki/Category:License_plates_of_Cambodia
 
-## Códigos
+## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ប.មានជ័យ | prefix | letters | Banteay Meanchey | Kambodscha | sí | Nombre jemer en la parte superior de la placa, abreviado; Nombre administrativo បន្ទាយមានជ័យ. Nombre en inglés a continuación. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| BANTEAY MEANCHEY | suffix | letters | Banteay Meanchey | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| បាត់ដំបង | prefix | letters | Battambang | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| BATTAMBANG | suffix | letters | Battambang | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កំពង់ចាម | prefix | letters | Kampong Cham | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KAMPONG CHAM | suffix | letters | Kampong Cham | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កំពង់ឆ្នាំង | prefix | letters | Kampong Chhnang | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KAMPONG CHHNANG | suffix | letters | Kampong Chhnang | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កំពង់ស្ពឺ | prefix | letters | Kampong Speu | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KAMPONG SPEU | suffix | letters | Kampong Speu | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កំពង់ធំ | prefix | letters | Kampong Thom | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KAMPONG THOM | suffix | letters | Kampong Thom | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កំពត | prefix | letters | Kampot | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KAMPOT | suffix | letters | Kampot | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កណ្ដាល | prefix | letters | Kandal | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La foto de la matrícula de una motocicleta confirma ambas grafías. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KANDAL | suffix | letters | Kandal | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កែប | prefix | letters | Kep | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KEP | suffix | letters | Kep | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| កោះកុង | prefix | letters | Koh Kong | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KOH KONG | suffix | letters | Koh Kong | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ក្រចេះ | prefix | letters | Kratié | Kambodscha | sí | Nombre jemer encima de la placa; Nombre en inglés a continuación sin acento. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| KRATIE | suffix | letters | Kratié | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| មណ្ឌលគិរី | prefix | letters | Mondulkiri | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| MONDULKIRI | suffix | letters | Mondulkiri | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ឧ.មានជ័យ | prefix | letters | Oddar Meanchey | Kambodscha | sí | Nombre jemer en la parte superior de la placa, abreviado; Nombre administrativo ឧត្តរមានជ័យ. Nombre en inglés a continuación. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| ODDAR MEANCHEY | suffix | letters | Oddar Meanchey | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ប៉ែលិន | prefix | letters | Pailin | Kambodscha | sí | Nombre jemer en la parte superior de la placa con esta ortografía; Nombre administrativo a menudo ប៉ៃលិន. Nombre en inglés a continuación. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PAILIN | suffix | letters | Pailin | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ភ្នំពេញ | prefix | letters | Phnom Penh | Kambodscha | sí | Capital. Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Confirmado en fotos. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PHNOM PENH | suffix | letters | Phnom Penh | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ព្រះវិហារ | prefix | letters | Preah Vihear | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La zona fronteriza alrededor del templo de Preah Vihear se disputa entre Camboya y Tailandia; la propia provincia es administrada por Camboya. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PREAH VIHEAR | suffix | letters | Preah Vihear | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ព្រះសីហនុ | prefix | letters | Preah Sihanouk | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. También llamada Sihanoukville. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PREAH SIHANOUK | suffix | letters | Preah Sihanouk | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ព្រៃវែង | prefix | letters | Prey Veng | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PREY VENG | suffix | letters | Prey Veng | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ពោធិ៍សាត់ | prefix | letters | Pursat | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| PURSAT | suffix | letters | Pursat | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| រតនគិរី | prefix | letters | Ratanakiri | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| RATANAKIRI | suffix | letters | Ratanakiri | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| សៀមរាប | prefix | letters | Siem Reap | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La foto de la matrícula de un coche confirma ambas grafías. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| SIEM REAP | suffix | letters | Siem Reap | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ស្ទឹងត្រែង | prefix | letters | Stung Treng | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| STUNG TRENG | suffix | letters | Stung Treng | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ស្វាយរៀង | prefix | letters | Svay Rieng | Kambodscha | sí | Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| SVAY RIENG | suffix | letters | Svay Rieng | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| តាកែវ | prefix | letters | Takéo | Kambodscha | sí | Nombre jemer encima de la placa; Nombre en inglés a continuación sin acento. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| TAKEO | suffix | letters | Takéo | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ត្បូងឃ្មុំ | prefix | letters | Tboung Khmum | Kambodscha | sí | Provincia desde la secesión de Kampong Cham en 2013. Nombre jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Prefijo de posición porque los valores permitidos no tienen su propio tope; el nombre está en la línea superior. |
-| TBOUNG KHMUM | suffix | letters | Tboung Khmum | Kambodscha | sí | Nombre de la provincia en inglés en mayúsculas en la línea inferior. Posición del sufijo análoga a los nombres bajo el número. |
-| ភព | suffix | letters | Phnom Penh | Kambodscha | no | Abreviatura histórica de Phnom Penh en las placas de 1994 a 2004, detrás del número; el siguiente número indica la clase de vehículo. Los signos más antiguos podrían seguir siendo válidos. |
+| ប.មានជ័យ | prefix | letters | Banteay Meanchey | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, abreviado; nombre administrativo បន្ទាយមានជ័យ. Nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| BANTEAY MEANCHEY | suffix | letters | Banteay Meanchey | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| បាត់ដំបង | prefix | letters | Battambang | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| BATTAMBANG | suffix | letters | Battambang | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កំពង់ចាម | prefix | letters | Kampong Cham | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KAMPONG CHAM | suffix | letters | Kampong Cham | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កំពង់ឆ្នាំង | prefix | letters | Kampong Chhnang | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KAMPONG CHHNANG | suffix | letters | Kampong Chhnang | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កំពង់ស្ពឺ | prefix | letters | Kampong Speu | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KAMPONG SPEU | suffix | letters | Kampong Speu | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កំពង់ធំ | prefix | letters | Kampong Thom | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KAMPONG THOM | suffix | letters | Kampong Thom | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កំពត | prefix | letters | Kampot | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KAMPOT | suffix | letters | Kampot | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កណ្ដាល | prefix | letters | Kandal | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La foto de una placa de motocicleta confirma ambas grafías. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KANDAL | suffix | letters | Kandal | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កែប | prefix | letters | Kep | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KEP | suffix | letters | Kep | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| កោះកុង | prefix | letters | Koh Kong | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KOH KONG | suffix | letters | Koh Kong | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ក្រចេះ | prefix | letters | Kratié | Kambodscha | sí | Nombre en jemer en la parte superior de la placa; nombre en inglés en la parte inferior, sin tilde. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| KRATIE | suffix | letters | Kratié | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| មណ្ឌលគិរី | prefix | letters | Mondulkiri | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| MONDULKIRI | suffix | letters | Mondulkiri | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ឧ.មានជ័យ | prefix | letters | Oddar Meanchey | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, abreviado; nombre administrativo ឧត្តរមានជ័យ. Nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| ODDAR MEANCHEY | suffix | letters | Oddar Meanchey | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ប៉ែលិន | prefix | letters | Pailin | Kambodscha | sí | Nombre en jemer en la parte superior de la placa con esta grafía; nombre administrativo a menudo ប៉ៃលិន. Nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PAILIN | suffix | letters | Pailin | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ភ្នំពេញ | prefix | letters | Phnom Penh | Kambodscha | sí | Capital. Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Confirmado en fotos. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PHNOM PENH | suffix | letters | Phnom Penh | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ព្រះវិហារ | prefix | letters | Preah Vihear | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La zona fronteriza en torno al templo de Preah Vihear es objeto de disputa entre Camboya y Tailandia; la provincia en sí está administrada por Camboya. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PREAH VIHEAR | suffix | letters | Preah Vihear | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ព្រះសីហនុ | prefix | letters | Preah Sihanouk | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. También conocida como Sihanoukville. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PREAH SIHANOUK | suffix | letters | Preah Sihanouk | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ព្រៃវែង | prefix | letters | Prey Veng | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PREY VENG | suffix | letters | Prey Veng | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ពោធិ៍សាត់ | prefix | letters | Pursat | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| PURSAT | suffix | letters | Pursat | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| រតនគិរី | prefix | letters | Ratanakiri | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| RATANAKIRI | suffix | letters | Ratanakiri | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| សៀមរាប | prefix | letters | Siem Reap | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. La foto de una placa de turismo confirma ambas grafías. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| SIEM REAP | suffix | letters | Siem Reap | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ស្ទឹងត្រែង | prefix | letters | Stung Treng | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| STUNG TRENG | suffix | letters | Stung Treng | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ស្វាយរៀង | prefix | letters | Svay Rieng | Kambodscha | sí | Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| SVAY RIENG | suffix | letters | Svay Rieng | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| តាកែវ | prefix | letters | Takéo | Kambodscha | sí | Nombre en jemer en la parte superior de la placa; nombre en inglés en la parte inferior, sin tilde. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| TAKEO | suffix | letters | Takéo | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ត្បូងឃ្មុំ | prefix | letters | Tboung Khmum | Kambodscha | sí | Provincia desde su separación de Kampong Cham en 2013. Nombre en jemer en la parte superior de la placa, nombre en inglés en la parte inferior. Position prefix, porque los valores permitidos no incluyen uno específico para «arriba»; el nombre figura en la línea superior. |
+| TBOUNG KHMUM | suffix | letters | Tboung Khmum | Kambodscha | sí | Nombre de la provincia en inglés, en mayúsculas, en la línea inferior. Position suffix, por analogía con los nombres situados debajo del número. |
+| ភព | suffix | letters | Phnom Penh | Kambodscha | no | Abreviatura histórica de Phnom Penh en las placas de 1994–2004, detrás del número; el dígito siguiente indicaba la clase de vehículo. Las placas más antiguas podían seguir siendo válidas. |

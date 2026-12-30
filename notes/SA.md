@@ -3,7 +3,7 @@
 ## Current system
 Since 2006, a national system with no regional code. Up to four digits and three letters from a fixed set of 17 Arabic letters, in each case accompanied by a Latin transliteration and Western digits. The stripe bearing the coat of arms and `KSA` indicates the vehicle class, not the place. The plates are manufactured centrally.
 
-From 1972 onwards, the sources give only `السعودية` or, later, `السعودية` together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
+From 1972 onwards, the sources no longer give anything but `السعودية` or, later, `السعودية` together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
 
 ## Dataset
 Two historically documented city names, both `is_active: false`:

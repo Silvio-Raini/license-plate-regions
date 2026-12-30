@@ -6,4 +6,4 @@
 
 **Cas particuliers :** Les codes des diplomates `DPL`/`DC`, de la défense `DFB` et du parc automobile de l'État `CRG` ne sont pas géographiques.
 
-**Lacunes :** On ne dispose d'aucune attestation indiquant si des séries antérieures ont jamais affiché un lieu sur la plaque. Les lettres de série désignent la période, et non la région.
+**Lacunes :** Aucune attestation ne permet de savoir si des séries antérieures ont un jour affiché un lieu sur la plaque. Les lettres de série désignent la période, et non la région.
