@@ -10,4 +10,4 @@
 - Vollständige aktuelle Präfixliste der Family Islands (Eleuthera, Exuma, Cat Island und weitere) ist amtlich nicht veröffentlicht.
 - Weitere New-Providence-Präfixe außer AD, AH und AJ nicht einzeln belegt.
 - Genaue Schildschreibweise der Inseln, die OpenVan nicht nennt.
-- Ob aktuelle Schilder noch NASSAU tragen.
+- NASSAU ist in der Serie ab 2016 nicht belegt, dort steht NEW PROVIDENCE; einzelne ältere Schilder mit NASSAU waren 2024 noch in Gebrauch.

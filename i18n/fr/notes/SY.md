@@ -6,7 +6,7 @@ Depuis le 1er octobre 2024, série nationale à sept chiffres sans nom de gouver
 ## Jeu de données
 Les 43 entrées sont toutes historiques (`is_active: false`).
 - 14 noms de gouvernorats de la série de 1997. Graphie d'après ROADPOL et globallicenseplates. Wikipédia en anglais écrit certains noms avec un yeh persan.
-- `IDL` et `ALP` du Gouvernement de salut syrien. Le Gouvernement de salut a été intégré le 10 décembre 2024.
+- `IDL` et `ALP` du Gouvernement de salut syrien. Le Gouvernement de salut a été intégré au gouvernement de transition de Damas le 10 décembre 2024.
 - 15 codes du Gouvernement intérimaire syrien. Placé sous l'autorité de Damas le 30 janvier 2025. Le territoire était sous occupation turque ; au regard du droit international, il relève de la Syrie. Des plaques ont encore été observées en août 2026.
 - Codes de l'Administration autonome du Nord et de l'Est de la Syrie. L'autorité chargée des transports à Hassaké a suspendu la délivrance des plaques le 31 août 2026.
 

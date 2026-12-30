@@ -20,7 +20,7 @@
 **Contradicciones en las fuentes**
 - totalcar.hu interpreta los dos dígitos de 1922 como el año de asignación; otras dos fuentes, como bloques de distrito. Se han adoptado los bloques de distrito.
 - 80–94: una fuente asigna el bloque a Budapest y otra a los alrededores.
-- VK (Újvidék) en lugar de un VI duplicado; NF (Sepsiszentgyörgy, autobús) en lugar de MP; se ha omitido CY para los alrededores de Budapest (probablemente CU). Faltan AQ y BQ, que solo se deducen de indicaciones de rangos.
+- VK (Újvidék) en lugar de un VI duplicado; NF (Sepsiszentgyörgy, autobús) en lugar de MP; se ha omitido CY para los alrededores de Budapest (probablemente un error por CU). Faltan AQ y BQ, que solo se deducen de indicaciones de rangos.
 - El uso posterior de series C y J para Budapest consta en `notes`, sin un segundo registro.
 
 **Lagunas**
@@ -41,6 +41,9 @@
 - https://web.archive.org/web/2023id_/https://telex.hu/eszkombajn/2022/06/27/magyarorszag-rendszam-tortenelem-rudnay-bela-1901-1958
 - https://web.archive.org/web/2016id_/http://totalcar.hu/magazin/szerelem/rendsz02/
 - https://www.origo.hu/auto/20180517-a-magyar-rendszamok-tortenete.html
+- https://en.wikipedia.org/wiki/Northern_Transylvania
+- https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories
+- https://avalon.law.yale.edu/wwii/hungary.asp
 
 ## Códigos de matrícula
 
@@ -220,31 +223,31 @@
 | FA | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: motocicleta. |
 | VA | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: motocicleta. |
 | VV | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: turismo. |
-| CA | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CB | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CD | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CE | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CF | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CG | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CH | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CK | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CM | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CN | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CR | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CS | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CT | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CU | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| CI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| CL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| CO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| CP | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| DD | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| DG | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| DH | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| DI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| DL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| DO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| CA | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CB | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CD | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CE | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CF | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CG | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CH | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CK | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CM | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CN | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CR | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CS | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CT | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CU | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| CI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| CL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| CO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| CP | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| DD | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| DG | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| DH | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| DI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| DL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| DO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | DA | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | DB | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | DC | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -255,16 +258,16 @@
 | DN | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | DR | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | DS | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| EF | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| EG | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| EI | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| EN | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| EP | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| EW | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| FR | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| FT | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| FV | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| FX | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| EF | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| EG | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| EI | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| EN | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| EP | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| EW | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| FR | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| FT | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| FV | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| FX | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HA | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HB | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HC | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -295,16 +298,16 @@
 | RI | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | RL | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | RM | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| JA | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JB | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JC | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JD | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JE | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JK | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JM | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JN | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JR | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| JS | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
+| JA | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JB | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JC | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JD | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JE | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JK | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JM | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JN | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JR | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| JS | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
 | KA | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | KB | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | KC | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -335,16 +338,16 @@
 | TM | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | TN | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | TO | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| GF | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| GG | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| GN | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| GO | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| GP | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| GR | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| GS | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| GT | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| GU | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| GV | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| GF | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| GG | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| GN | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| GO | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| GP | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| GR | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| GS | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| GT | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| GU | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| GV | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | CV | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): turismo. |
 | CX | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión. |
 | CY | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): vehículo especial. |
@@ -355,16 +358,16 @@
 | EO | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión comercial (parada pública). |
 | ET | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión comercial (desde la cochera). |
 | OZ | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): motocicleta. |
-| DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
-| GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
+| DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
 | MA | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | MB | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | MC | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -375,16 +378,16 @@
 | MO | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | MR | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | MS | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | ZA | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | ZB | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | ZC | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -395,16 +398,16 @@
 | ZO | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | ZS | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | ZU | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| KM | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| KW | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| LF | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| LG | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| LH | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| LL | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| LS | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| LT | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| LX | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| LY | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| KM | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| KW | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| LF | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| LG | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| LH | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| LL | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| LS | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| LT | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| LX | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| LY | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | UA | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | UB | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | UC | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -425,16 +428,16 @@
 | PK | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | PS | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | PT | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | NA | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | NB | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | NC | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -445,26 +448,26 @@
 | NK | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | NL | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | NO | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| VM | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): turismo. |
-| VN | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión. |
-| VO | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): vehículo especial. |
-| VP | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| VR | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| VS | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (parada pública). |
-| VT | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (desde la cochera). |
-| VU | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): autobús. |
-| VX | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (parada pública). |
-| VY | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (desde la cochera). |
-| NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| VM | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): turismo. |
+| VN | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión. |
+| VO | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): vehículo especial. |
+| VP | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| VR | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| VS | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (parada pública). |
+| VT | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (desde la cochera). |
+| VU | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): autobús. |
+| VX | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (parada pública). |
+| VY | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (desde la cochera). |
+| NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | SA | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | SB | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | SC | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -505,16 +508,16 @@
 | OM | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | OP | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | OS | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | EA | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | EB | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | EC | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -545,16 +548,16 @@
 | FO | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | FP | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | FS | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| PN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| PO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| PP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| PU | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| RP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| SF | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| SL | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| SN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| SO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| SR | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| PN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| PO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| PP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| PU | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| RP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| SF | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| SL | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| SN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| SO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| SR | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | MV | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): taxi (parada pública). |
 | MX | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): taxi (desde la cochera). |
 | MY | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): autobús. |
@@ -565,13 +568,13 @@
 | TS | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): motocicleta. |
 | TU | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): motocicleta. |
 | ZF | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): camión comercial (desde la cochera). |
-| VB | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): turismo. |
-| VC | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión. |
-| VD | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): vehículo especial. |
-| VE | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| VF | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| VG | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (parada pública). |
-| VH | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (desde la cochera). |
-| VI | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): autobús. |
-| VK | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (parada pública). |
-| VL | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (desde la cochera). |
+| VB | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): turismo. |
+| VC | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión. |
+| VD | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): vehículo especial. |
+| VE | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| VF | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| VG | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (parada pública). |
+| VH | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (desde la cochera). |
+| VI | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): autobús. |
+| VK | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (parada pública). |
+| VL | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (desde la cochera). |

@@ -6,6 +6,6 @@
 
 **Historisch:** Vor 2005 stand die Regionsziffer am Ende. Ein Objekt pro Ziffer; die ältere Suffix-Position steht in den Notizen.
 
-**Nicht erfasst:** Militär, Diplomaten, `ARN` der Staatsverwaltung. Die Regionsziffer auf Verwaltungsschildern ist dieselbe wie im Zivilystem.
+**Nicht erfasst:** Militär, Diplomaten, `ARN` der Staatsverwaltung. Die Regionsziffer auf Verwaltungsschildern ist dieselbe wie im Zivilsystem.
 
 **Lücken:** Ob die Ziffernserie 2005 nach 2017 noch neu ausgegeben wird, ist nicht geklärt. Eine amtliche Verordnung zu den Buchstabencodes wurde nicht abgerufen. AOF-Gebietscodes für Niger sind auf den abgerufenen Seiten nicht als Liste belegt.

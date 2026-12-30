@@ -47,12 +47,13 @@ Azad Jammu and Kashmir, as well as Gilgit-Baltistan, are administered by Pakista
 - https://excise.balochistan.gov.pk/wp-content/uploads/2025/08/Numberplate-search1.html
 - https://mtmis.com.pk/mtmis-gilgit-baltistan/
 - https://toolsforpakistanies.com/autotax/code/ajk/
+- https://tribune.com.pk/story/2260176/universal-vehicle-registration-numbers-launched-in-punjab
 
 ## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A nationwide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
+| PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A province-wide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
 | Sindh | prefix | letters | Sindh | Pakistan | yes | Wikipedia: “Sindh” appears at the top. ROADPOL 2023, by contrast, places the name at the bottom edge. The series letters are not district codes. |
 | Balochistan | prefix | letters | Balochistan | Pakistan | yes | Province name at the top. Below it is the name of the issuing city. Wikipedia and ROADPOL 2023. |
 | Khyber Pakhtunkhwa | prefix | letters | Khyber Pakhtunkhwa | Pakistan | yes | Wikipedia and ROADPOL: the province name appears at the top of car plates. A ROADPOL caption shows it in capital letters. |

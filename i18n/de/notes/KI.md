@@ -2,7 +2,7 @@
 
 **Aktuell:** Seit 2010 auf Tarawa zwei Buchstaben und bis zu vier Ziffern. Der erste Buchstabe nennt den Local Council, der zweite die Fahrzeugklasse. Schilder werden oft vom Halter selbst gefertigt.
 
-**Erfasst aktiv:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa nur aus einer Sekundärquelle.
+**Erfasst aktiv:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa (nur aus einer Sekundärquelle).
 
 **Historisch:** dreistellige Council-Kürzel und das Kolonialpräfix GE.
 

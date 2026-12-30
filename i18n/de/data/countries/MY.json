@@ -3,7 +3,7 @@
   {"country_code": "MY", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Selangor", "parent_region": "Malaysia", "is_active": true, "notes": "Auch in Kuala Lumpur vor 1974 zugelassene Fahrzeuge führen B."},
   {"country_code": "MY", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Pahang", "parent_region": "Malaysia", "is_active": true, "notes": "Seit 1948 (vorher P)."},
   {"country_code": "MY", "code": "D", "position": "prefix", "code_type": "letters", "region_name": "Kelantan", "parent_region": "Malaysia", "is_active": true, "notes": ""},
-  {"country_code": "MY", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Putrajaya", "parent_region": "Malaysia", "is_active": true, "notes": "Seit 2016; Serien werden jährlich neu ausgegeben."},
+  {"country_code": "MY", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Putrajaya", "parent_region": "Malaysia", "is_active": true, "notes": "Seit 2016; jährlich werden neue Serien ausgegeben."},
   {"country_code": "MY", "code": "J", "position": "prefix", "code_type": "letters", "region_name": "Johor", "parent_region": "Malaysia", "is_active": true, "notes": "Seit Juni 2026 erweitertes Format mit Buchstabe am Ende (J 1 J)."},
   {"country_code": "MY", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Kedah", "parent_region": "Malaysia", "is_active": true, "notes": ""},
   {"country_code": "MY", "code": "L", "position": "prefix", "code_type": "letters", "region_name": "Labuan", "parent_region": "Malaysia", "is_active": true, "notes": "Bis 1963 und erneut seit Mitte der 1990er Jahre."},

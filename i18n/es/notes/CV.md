@@ -8,4 +8,4 @@
 
 **No registrado:** `FA` fuerzas armadas, `CD` diplomáticos, `CMP` municipio de Praia, `PR CV` presidente, `G` al final de las placas gubernamentales.
 
-**Lagunas:** Author and Book Info marca `BR` y `MA` como inciertos. No se ha consultado ninguna lista oficial de islas de la autoridad de transporte.
+**Lagunas:** La lista de coleccionista «Where's That Vehicle Come From?» marca `BR` y `MA` como inciertos. No se ha consultado ninguna lista oficial de islas de la autoridad de transporte.

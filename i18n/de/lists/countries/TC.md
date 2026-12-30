@@ -35,7 +35,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | nein | Historischer Territoriumspräfix, unter anderem 1978 und auf älteren Miet- und Nutzfahrzeugschildern. |
 | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: Kaktus. |
-| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: Strand; Beispielschild 19532 nennt den Inselnamen.. |
+| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: Strand; Beispielschild 19532 nennt den Inselnamen. |
 | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: grüne Felder. |
 | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: Korbflechtarbeit. |
 | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | ja | Seit Dezember 2022 inselspezifisches Schild; Motiv links: Salinen. |

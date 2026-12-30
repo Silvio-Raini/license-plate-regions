@@ -12,7 +12,7 @@ Depuis la série de 1992 (à l'échelle nationale à partir de 1994, norme GA 36
 
 ## Cas particuliers
 - `青O` : attribué au public depuis août 2010, d'abord à Xining. dataonmap répertorie encore ce code comme série de la police.
-- `沪R` : la page de la ville de Chongming et Wikipédia en anglais mentionnent ce code insulaire ; la liste chinoise des plaques civiles et dataonmap ne le répertorient pas.
+- `沪R` : la page de la ville de Chongming et Wikipédia en anglais mentionnent ce code insulaire ; l'article de Wikipédia en chinois sur les plaques civiles et dataonmap ne le répertorient pas.
 - Chongqing : depuis le 18 mai 2017, `渝A`, `渝B` et `渝D` peuvent être choisis dans toute la ville. Selon Wikipédia en chinois, `渝C`, `渝F`, `渝G` et `渝H` ont cessé d'être attribués vers 2018. Wikipédia en anglais indique au contraire que ces lettres peuvent elles aussi être choisies librement.
 - `30`, `60` et `90` étaient réservés à Taïwan. La majoration de plus 60 a été prescrite en 1983 pour les provinces et les villes ; toutes les provinces n'ont pas épuisé la série.
 

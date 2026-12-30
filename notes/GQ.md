@@ -13,3 +13,5 @@
 ## Gaps
 
 Djibloho, formed from Wele-Nzas in 2017, has no plate code in Wikipedia, OpenVan or globallicenseplates. rendszam.guru gives DJ; not included for lack of a second confirmation. According to rendszam.guru, no plates were issued on Annobón under the 1980 system. matriculasdelmundo mentions an early code GE; only rendszam.guru gives a more precise date.
+
+- **Unresolved:** Start of TEG. According to Spanish Wikipedia, TEG was introduced by an order of 30 September 1929; according to rendszam.guru, it replaced GE only in the mid-1930s. The order of 30 September 1929 published in the Gaceta de Madrid concerns only driving licences and names no code.

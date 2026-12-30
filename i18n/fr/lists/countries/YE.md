@@ -46,8 +46,8 @@ Le format national s'applique surtout dans les territoires du nord placés sous 
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ١ | prefix | numbers | Sanaa City | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 1. Capitale. Format national, toujours attribué dans les territoires qui utilisent ce système. |
-| ٢ | prefix | numbers | Sanaa Governorate | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 2. Gouvernorat de Sanaa. Olav confirme que 2 correspond au gouvernorat de Sana'a. |
+| ١ | prefix | numbers | Ville de Sanaa | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 1. Capitale. Format national, toujours attribué dans les territoires qui utilisent ce système. |
+| ٢ | prefix | numbers | Gouvernorat de Sanaa | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 2. Gouvernorat de Sanaa. Olav confirme que 2 correspond au gouvernorat de Sana'a. |
 | ٣ | prefix | numbers | Aden | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 3. Code numérique. Depuis 2021, Aden délivre ses propres plaques portant عدن/Aden ; le code numérique n'y est pratiquement plus utilisé. Fait partie de la République du Yémen au regard du droit international ; les plaques sont délivrées par l'administration dominée par le Conseil de transition du Sud. |
 | ٤ | prefix | numbers | Taiz | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 4. Code numérique. La police de la circulation de Taëz délivre de facto des plaques transitoires portant تعز au lieu du code numérique national. |
 | ٥ | prefix | numbers | Hadhramaut | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 5. Code numérique. L'Hadramaout délivre ses propres plaques portant حضرموت et la lettre H. |
@@ -65,12 +65,12 @@ Le format national s'applique surtout dans les territoires du nord placés sous 
 | ١٧ | prefix | numbers | Al Mahrah | Yémen | non | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 17. Code numérique. Plaques distinctes portant المهرة et la lettre M. |
 | ١٨ | prefix | numbers | Al Jawf | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 18. Format national. |
 | ١٩ | prefix | numbers | Amran | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 19. Format national. |
-| ٢٠ | prefix | numbers | Dhale | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 20. Format national. |
+| ٢٠ | prefix | numbers | Dhale | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 20. Format national, dans la mesure où il y est encore délivré. |
 | ٢١ | prefix | numbers | Raymah | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 21. Format national. |
 | ٢٢ | prefix | numbers | Socotra | Yémen | oui | Chiffres arabes orientaux sur la plaque ; équivalent occidental : 22. Socotra. Format national, dans la mesure où il y est encore délivré. |
 | عدن | prefix | letters | Aden | Yémen | oui | Sur les plaques d'Aden depuis 2021, avec le mot anglais Aden. Remplace le code numérique 3. Délivré par l'administration d'Aden placée sous l'autorité du Conseil de transition du Sud ; République du Yémen au regard du droit international. |
 | Aden | prefix | letters | Aden | Yémen | oui | Nom anglais sur les plaques d'Aden depuis 2021. |
-| تعز | embedded | letters | Taiz | Yémen | oui | Sur les plaques transitoires de la police de la circulation de Taëz, à côté de مؤقت. Format délivré de facto, et non nouvelle plaque nationale. |
+| تعز | embedded | letters | Taiz | Yémen | oui | Sur les plaques transitoires de la police de la circulation de Taëz, à côté de مؤقت. Format délivré de facto par le gouvernorat, et non un nouveau format national. |
 | حضرموت | embedded | letters | Hadhramaut | Yémen | oui | Nom du gouvernorat sur les plaques propres à l'Hadramaout. |
 | H | prefix | letters | Hadhramaut | Yémen | oui | Lettre sur la bande gauche des plaques de l'Hadramaout. La couleur de la bande indique la catégorie du véhicule. |
 | شبوة | embedded | letters | Shabwah | Yémen | oui | Sur les plaques propres à Chabwa depuis février 2020. |

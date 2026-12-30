@@ -45,7 +45,7 @@ Acht historische Distriktcodes der Serie ab 1986, alle `is_active: false`. Quell
 | A | embedded | letters | Muscat | Oman | nein | Historisch Serie ab 1986 bis 2001, alte Schilder bis Ende Februar 2002 gültig: Distriktcode in der Mitte. Muscat. |
 | B | embedded | letters | Batinah | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Al Batinah, Hauptort Suhar. |
 | D | embedded | letters | Dhakhiliya | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Ad Dakhiliyah, Hauptort Nizwa. Die englische Wikipedia-Liste nennt D nicht; Moens 1998 und die deutsche Wikipedia nennen es. |
-| DH | embedded | letters | Dhahira | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Ad Dhahirah bzw. Buraimi. |
+| DH | embedded | letters | Dhahira | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Ad Dhahirah; die deutsche Wikipedia nennt dazu das Gouvernement Buraimi. |
 | J | embedded | letters | Dhofar | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Junubiyah/Dhofar, Hauptort Salalah. |
 | M | embedded | letters | Musandam | Oman | nein | Historisch bis 2001: Distriktcode in der Mitte. Musandam, Hauptort Khasab. |
 | MCT | embedded | letters | Muscat Capital Town | Muscat | nein | Historisch bis 2001: eigener Code für das Hauptstadtgebiet neben A für Muscat. |

@@ -13,7 +13,7 @@
 ## Current system
 Since 2006, a national system with no regional code. Up to four digits and three letters from a fixed set of 17 Arabic letters, in each case accompanied by a Latin transliteration and Western digits. The stripe bearing the coat of arms and `KSA` indicates the vehicle class, not the place. The plates are manufactured centrally.
 
-From 1972 onwards, the sources no longer give anything but `السعودية` or, later, `السعودية` together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
+From 1972 onwards, the sources give only `السعودية`, which also appears later together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
 
 ## Dataset
 Two historically documented city names, both `is_active: false`:
@@ -54,4 +54,4 @@ The Arabic Wikipedia says that from 1955 onwards plates bore the name of the iss
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | جدة | prefix | letters | Jeddah | Saudi Arabia | no | Historical: city name on the left of a cast plate; on the right, the class designation خاص and the number ٩٠٥. The Arabic Wikipedia gives, from 1955 onwards, the name of the issuing city; from 1972 onwards only السعودية appears. |
-| الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the numbers ١١٨٥. Collectors date such cast plates to 1955–1962. |
+| الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the number ١١٨٥. Collectors date such cast plates to 1955–1962. |

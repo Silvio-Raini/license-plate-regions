@@ -16,7 +16,7 @@
 
 **Non enregistré :** Chiffres de catégorie, gouvernement, police, armée, diplomates, `B.A.E`.
 
-**Lacunes :** rendszam.guru indique le code AOI `MA` pour Massaoua, mais précise que, selon certaines sources, il n'aurait jamais été attribué. Il n'est donc pas inclus. Seul Wikipédia, et non la page de rendszam.guru consacrée à la colonie, indique si la forme abrégée `ER` figurait déjà sur des plaques civiles avant 1936. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.
+**Lacunes :** rendszam.guru indique le code AOI `MA` pour Massaoua, mais précise que, selon certaines sources, il n'aurait jamais été attribué. Il n'est donc pas inclus. Seul Wikipédia, et non la page de rendszam.guru consacrée à la colonie, indique que la forme abrégée `ER` figurait déjà sur des plaques civiles ordinaires avant 1936. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.
 
 ## Sources
 
@@ -39,5 +39,5 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | ERITREA | prefix | letters | Érythrée | Érythrée | non | Historique. Colonie italienne, nom écrit en toutes lettres au début de la plaque. Wikipédia en anglais indique ERITREA, puis ER. rendszam.guru décrit la graphie Eritrea pour la colonie jusqu'en 1936. Source : Wikipédia Érythrée et Éthiopie ; rendszam.guru, Colonia Eritrea. |
 | ER | prefix | letters | Érythrée | Érythrée | non | Historique. Afrique orientale italienne 1936–1941, gouvernorat d'Érythrée, format avec un champ AOI. La même abréviation ER figure aujourd'hui sur les plaques comme identifiant national et n'est pas un code régional. Source : rendszam.guru, tableau des codes AOI ; Wikipédia. |
-| አሥ· | prefix | letters | Érythrée | Érythrée | non | Historique. Code en guèze suivi d'un point. Introduit en 1942 sous l'administration militaire britannique et utilisé, selon rendszam.guru, jusque dans les années 1980. À partir de 1952, l'Érythrée était une région éthiopienne ; le code figure donc sous ER, et non sous ET. Source : rendszam.guru, administration militaire britannique et tableaux des codes éthiopiens. |
+| አሥ· | prefix | letters | Érythrée | Érythrée | non | Historique. Code en guèze suivi d'un point. Introduit en 1942 sous l'administration militaire britannique et utilisé, selon rendszam.guru, jusque dans les années 1980. À partir de 1952, l'Érythrée était une région éthiopienne ; le code figure néanmoins sous ER, et non sous ET. Source : rendszam.guru, administration militaire britannique et tableaux des codes éthiopiens. |
 | አሥ | prefix | letters | Érythrée | Éthiopie | non | Historique. Le même marquage pour l'Érythrée, sans le point final. Le tableau du Derg indique que le point est absent de la série de 1983. Ce n'est pas le même code que አሥ·. Source : rendszam.guru, tableau des codes du Derg. |

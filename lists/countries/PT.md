@@ -78,22 +78,22 @@
 | HO | prefix | letters | Horta | Açores | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
 | MA | prefix | letters | Funchal | Madeira | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
 | MD | prefix | letters | Funchal | Madeira | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
-| ZA | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZB | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZC | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZD | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZE | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZF | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZG | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZH | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZI | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZL | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZM | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZN | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZO | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| ZP | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| EV | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| EM | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZA | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZB | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZC | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZD | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZE | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZF | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZG | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZH | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZI | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZL | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZM | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZN | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZO | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| ZP | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| EV | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| EM | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
 | AA | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |
 | AB | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |
 | AC | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |

@@ -16,7 +16,7 @@ Zulassung durch das Ministerium für öffentliche Sicherheit. Die ersten zwei Zi
 - Reservierte, nie vergebene Codes 42, 44, 45, 46, 87, 91, 96.
 
 ## Lücken
-- Französische Kolonialzeit: dreistellige Ortscodes (XXX1111); eine vollständige Liste fand sich nicht.
+- Französische Kolonialzeit: Regionalcodes aus einem oder zwei Buchstaben; eine vollständige Liste fand sich nicht.
 - 1978–1984: Kennzeichen mit Ziffern und drei Buchstaben des Stadtnamens; eine vollständige Liste der Buchstabencodes fand sich nicht.
-- Ob 48 vor der Gründung von Đắk Nông (2004) bereits Bình Thuận bezeichnete, und ob 27 vor der Gründung von Điện Biên zu Lai Châu gehörte, ist nur in einer älteren Sammelquelle angedeutet und nicht übernommen.
-- Die Angabe, 40 sei vor 2014 ein Code von Hà Tây gewesen, widerspricht der amtlichen Zuordnung von 33 zu Hà Tây und wurde nicht übernommen.
+- Ob 48 vor der Gründung von Đắk Nông (2004) bereits Bình Thuận bezeichnete, und ob 27 vor der Gründung von Điện Biên zu Lai Châu gehörte, ist nur in einer älteren Sammlerliste angedeutet und nicht übernommen.
+- Die Angabe, der seit 2014 Hà Nội zugeteilte Code 40 sei früher ein Code von Hà Tây gewesen, widerspricht der amtlichen Zuordnung von 33 zu Hà Tây und wurde nicht übernommen.

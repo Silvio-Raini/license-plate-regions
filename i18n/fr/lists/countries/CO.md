@@ -53,7 +53,7 @@ La légende de lieu reste en vigueur (état en décembre 2026). Le projet de loi
 
 **Historique, impossible à enregistrer sous forme de liste complète :**
 - Avant 1972, les departamentos et les municipios délivraient leurs propres plaques. 1967–1972 : une lettre pour les capitales de departamento, deux pour les bureaux municipaux de la circulation. Aucune liste complète des lettres.
-- 1972–1988, plaques noires : deux lettres superposées désignaient la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero, ou l'ancien Caldas, sont attestés à plusieurs reprises. Pour les véhicules de service public, Carros y Clásicos cite S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Il ne s'agit pas d'une table de correspondance complète.
+- 1972–1988, plaques noires : deux lettres superposées désignaient la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero, ou l'ancien Caldas, sont attestés à plusieurs reprises. Pour les véhicules de transport commercial de personnes et de marchandises (servicio público), Carros y Clásicos cite S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Il ne s'agit pas d'une table de correspondance complète.
 - À partir de 1988, d'abord des séries initiales évoquant la ville (entre autres BAA Bogotá, MLA Medellín, CAA Cali). Abandonnées par la suite.
 - Légendes de Bogotá : BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. depuis 2000.
 

@@ -1,5 +1,5 @@
 [
-  {"country_code": "FI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finnland", "is_active": false, "notes": "Historisch: Provinzbuchstabe 1915–1989. Erster Kennbuchstabe der Stadt Helsinki."},
+  {"country_code": "FI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finnland", "is_active": false, "notes": "Historisch: Provinzbuchstabe 1922–1989. Erster Kennbuchstabe der Stadt Helsinki, dort bereits ab 1915 auf städtischen Schildern verwendet."},
   {"country_code": "FI", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finnland", "is_active": false, "notes": "Historisch: Provinzbuchstabe ca. 1952–1989."},
   {"country_code": "FI", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finnland", "is_active": false, "notes": "Historisch: Provinzbuchstabe Anfang der 1960er Jahre. Selten (Serien CA, CB, CE); CC/CD waren Diplomaten vorbehalten."},
   {"country_code": "FI", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Turun ja Porin lääni", "parent_region": "Finnland", "is_active": false, "notes": "Historisch: Provinzbuchstabe ca. 1954–1989."},

@@ -19,7 +19,7 @@
 - De 1955 a 1996 aproximadamente: formato `Axx-00-00`. Wikipedia en portugués y Viegas interpretan las dos letras que siguen a la A como una zona. rendszam.guru interpreta la A y la segunda letra como la oficina de matriculación; la fuente excluye K, Q y W como segunda letra. En ambas interpretaciones, BB corresponde a Benguela.
 - Antes de 1955: letra inicial; está documentada la L para Luanda.
 
-**No registrado:** CD, CC, GG, GP, CTT, OP y SP. Los códigos de motocicleta corresponden a municipios; el decreto solo cita el ejemplo VNA. No se encontró una lista completa de municipios, por lo que no se incluyó ninguna muestra de ellos.
+**No registrado:** CD, CC, GG, GP, CTT, OP y SP. Los códigos de motocicleta corresponden a municipios; el decreto solo cita el ejemplo VNA. No se encontró una lista completa de los códigos de municipios, por lo que tampoco se incluyó ninguna muestra.
 
 ## Lagunas
 

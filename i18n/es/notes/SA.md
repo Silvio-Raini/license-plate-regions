@@ -3,7 +3,7 @@
 ## Sistema actual
 Desde 2006, sistema nacional sin código regional. Hasta cuatro dígitos y tres letras de un conjunto fijo de 17 letras árabes, acompañados en cada caso de una transliteración latina y de dígitos occidentales. La franja con el escudo y `KSA` indica la clase de vehículo y no el lugar. Las placas se fabrican de forma centralizada.
 
-A partir de 1972, las fuentes ya solo mencionan `السعودية` o, más tarde, `السعودية` junto con el número; la serie a partir de alrededor de 1978 es puramente numérica y, a partir de 1996, lleva letras árabes sin nombres de lugares.
+A partir de 1972, las fuentes ya solo mencionan `السعودية`, que también aparece más tarde junto con el número; la serie a partir de alrededor de 1978 es puramente numérica y, a partir de 1996, lleva letras árabes sin nombres de lugares.
 
 ## Conjunto de datos
 Dos nombres de ciudades documentados históricamente, ambos `is_active: false`:

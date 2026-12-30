@@ -31,5 +31,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | Santa Elena, Ascensión y Tristán de Acuña | sí | Prefijo de las placas ordinarias de Ascension, seguido de dígitos. La propia Saint Helena usa solo dígitos, sin letra de isla. |
+| A | prefix | letters | Isla Ascensión | Santa Elena, Ascensión y Tristán de Acuña | sí | Prefijo de las placas ordinarias de Ascension, seguido de dígitos. La propia Saint Helena usa solo dígitos, sin letra de isla. |
 | TDC | prefix | letters | Tristan da Cunha | Santa Elena, Ascensión y Tristán de Acuña | sí | Prefijo desde 1969, también escrito T.D.C. Hasta tres dígitos. Una sola serie para toda la isla. |

@@ -9,7 +9,7 @@
 - 1955 bis etwa 1996: Format `Axx-00-00`. Die portugiesische Wikipedia und Viegas lesen die zwei Buchstaben nach A als Zone. rendszam.guru liest A und den zweiten Buchstaben als Registrierungsbüro; als zweiten Buchstaben schließt die Quelle K, Q und W aus. BB liegt in beiden Lesarten bei Benguela.
 - Vor 1955: Anfangsbuchstabe, belegt ist L für Luanda.
 
-**Nicht erfasst:** CD, CC, GG, GP, CTT, OP und SP. Motorradcodes sind Gemeinden; das Dekret nennt nur das Beispiel VNA. Eine vollständige Gemeindeliste wurde nicht gefunden und deshalb nicht als Stichprobe aufgenommen.
+**Nicht erfasst:** CD, CC, GG, GP, CTT, OP und SP. Motorradcodes sind Gemeinden; das Dekret nennt nur das Beispiel VNA. Eine vollständige Liste der Gemeinde-Codes wurde nicht gefunden; deshalb wurde auch keine Stichprobe aufgenommen.
 
 ## Lücken
 

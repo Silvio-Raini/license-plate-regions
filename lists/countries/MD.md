@@ -20,7 +20,7 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 
 ## Contradictions and gaps
 - Ceadîr-Lunga: en.wikipedia and ru.ruwiki give CG, ro.wikipedia CE. CG has been adopted.
-- The 1999–2002 attributions for DB (special administrative unit) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
+- The attributions for DB (special administrative unit 1999–2002) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
 - The Soviet series (e.g. МД, МВ) applied throughout the republic and are not recorded.
 - Romanian interwar codes for territory that is now Moldovan (Bț, Chș, Ch, Oh, Sor, Tgh) are in `RO.json`.
 
@@ -37,6 +37,7 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova
 
 ## License plate codes
 
@@ -87,7 +88,7 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 | ST | prefix | letters | Strășeni | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | SV | prefix | letters | Ștefan Vodă | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | TG | prefix | letters | Județul Tighina | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. 1999–2003. |
-| TG | prefix | letters | Bender | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 2002–2015 for the city of Bender (according to ru.ruwiki). Territory on the left bank of the Dniester (Transnistria); Moldovan plates rarely issued there. |
+| TG | prefix | letters | Bender | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 2002–2015 for the city of Bender (according to ru.ruwiki). City on the right bank of the Dniester under Transnistrian control; Moldovan plates rarely issued there. |
 | TL | prefix | letters | Telenești | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | TR | prefix | letters | Taraclia | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 1999–2003 also Județul Taraclia. |
 | TS | prefix | letters | Tiraspol | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. Territory on the left bank of the Dniester (Transnistria); Moldovan plates rarely issued there. |

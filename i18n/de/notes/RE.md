@@ -8,4 +8,4 @@
 
 **Nicht erfasst:** `974D`, beobachtetes `974R`, `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` wurde in der Serie übersprungen und ist kein Regionalcode.
 
-**Lücken:** Ein Gesetzentwurf bis November 2000 sah `97A` und `97B` für eine Teilung vor. Diese Codes wurden nicht ausgegeben. Keine Gemeindekennung gefunden. Vor 1950 kein Départementcode belegt.
+**Lücken:** Bis November 2000 sah ein Gesetzentwurf die Teilung in zwei Départements vor. Francoplaque vermutet, dass dafür `97A` und `97B` verwendet worden wären. Diese Codes wurden nicht ausgegeben. Keine Gemeindekennung gefunden. Vor 1950 kein Départementcode belegt.

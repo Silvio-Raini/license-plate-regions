@@ -9,3 +9,4 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova

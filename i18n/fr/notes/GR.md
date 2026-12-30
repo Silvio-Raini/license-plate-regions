@@ -17,7 +17,7 @@ AO au format `AO 000 00`. Les deux derniers chiffres désignent le titulaire (01
 - 1956–1972 : lettres de district dans le bandeau supérieur, conservées en caractères grecs (`embedded`).
 
 ## Non enregistré (non géographique)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomates, offshore (EY 1972–84), État (KY 1972–84), séries spéciales pour camions.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomates, véhicules exonérés de taxes de sociétés offshore (EY 1972–84), État (KY 1972–84), séries spéciales pour camions.
 
 ## Contradictions et lacunes
 - ZE, ZI, ZO : Athènes selon Wikipédia, Thessalonique selon le blog ; Athènes a été retenue.

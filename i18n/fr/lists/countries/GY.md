@@ -10,7 +10,7 @@
 
 # Guyana (GY)
 
-**Actuel :** Aucun code régional. Blanc sur noir. La première lettre désigne la catégorie de véhicule (P privé, H voiture de location/taxi, B autobus, G marchandises, C deux-roues motorisé, T remorque). Les lettres suivantes indiquent la série chronologique, et non la région. La Guyane française n'a pas sa place ici ; elle est enregistrée sous FR.
+**Actuel :** Aucun code régional. Blanc sur noir. La première lettre désigne la catégorie de véhicule (P privé, H voiture de location/taxi, B autobus, G marchandises, C deux-roues motorisé, T remorque). Les lettres suivantes indiquent la série chronologique, et non la région. La Guyane française n'a pas sa place ici ; elle est enregistrée sous GF et FR.
 
 **Historique :** Aucun code régional de plaque n'a été trouvé non plus pour la Guyane britannique. D'où `[]`.
 

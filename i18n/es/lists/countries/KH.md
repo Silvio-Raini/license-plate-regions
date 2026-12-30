@@ -29,7 +29,7 @@ Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos vec
 ## No registrado
 - Placas estatales de រដ្ឋ-01 a រដ្ឋ-61 (autoridades y administraciones provinciales).
 - Policía (នគរបាល), casa real, CD, ONG y OI.
-- Dígito de serie y letras de la clase de vehículo.
+- Dígito de la clase de vehículo y letras de serie.
 
 ## Lagunas
 - 1994–2004: solo está documentada la abreviatura ភព para Phnom Penh. No se encontró ninguna lista completa de las abreviaturas de provincia de aquella época.

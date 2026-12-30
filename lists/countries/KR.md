@@ -47,23 +47,23 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
-| 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Since 1 July 2012. Also on motorcycle plates, without a district name. |
-| 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
-| 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
-| 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
-| 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
+| 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
+| 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles. Since 1 July 2012. Also on motorcycle plates, without a district name. |
+| 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
+| 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
+| 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
+| 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
 | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |

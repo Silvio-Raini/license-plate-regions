@@ -1,7 +1,7 @@
 # Inde (IN)
 
 - Continent : Asie
-- Entrées : 1 793 (1 349 actives, 444 inactives)
+- Entrées : 1 789 (1 349 actives, 440 inactives)
 - Données : [`IN.json`](../../data/countries/IN.json)
 - Notes : [`IN.md`](../../notes/IN.md)
 - Sources : [`IN.md`](../../sources/IN.md)
@@ -31,7 +31,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 - Madhya Pradesh : Wikipédia ne répertorie ni `MP 23`–`MP 27` ni `MP 29` ni `MP 55`–`MP 59`.
 - Les sous-codes de l'Himachal de la forme `HP 08AA` sont inclus, car Wikipédia les répertorie comme des codes de bureau distincts.
 - Les codes de district complets à trois lettres antérieurs à 1989 manquent, sauf pour le Rajasthan et le Kerala.
-- Il n'est pas attesté individuellement que chaque numéro de bureau de l'Odisha créé après 2012 ait encore été attribué sous `OR` ; les codes `OR` suivent l'indication selon laquelle seules les lettres ont été changées lors du passage à `OD`.
+- Lors du passage de `OR` à `OD` le 1er septembre 2012, l'Odisha comptait 31 régions RTO. Les bureaux portant les numéros 32 à 35 n'ont été créés que plus tard ; les codes `OR 32` à `OR 35` ne figurent que dans des listes non officielles et n'ont jamais été attribués ; ils ne sont donc pas enregistrés.
 - Le Jammu-et-Cachemire, le Ladakh et l'Arunachal Pradesh sont contestés ; la remarque figure dans `notes`.
 
 ## Sources
@@ -59,6 +59,10 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 - https://www.policybazaar.com/rto/uttarakhand/dehradun/
 - https://parivahansewa-in.com/rto/rto-office-dehradun/
 - https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto
+- https://timesofindia.indiatimes.com/city/bhubaneswar/new-number-plates-in-odisha-from-today/articleshow/16099553.cms
+- https://www.newindianexpress.com/states/odisha/2012/Sep/01/vehicle-registration-number-od-to-replace-or-from-today-402096.html
+- https://sambadenglish.com/second-rto-office-inaugurated-city/
+- https://www.telegraphindia.com/odisha/transport-office-to-get-new-address-second-rto-to-be-inaugurated-on-jan-17/cid/225186
 
 ## Codes d'immatriculation
 
@@ -66,10 +70,10 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | --- | --- | --- | --- | --- | --- | --- |
 | AA | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | AB | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| AD | prefix | letters | Andhra State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| AD | prefix | letters | État d'Andhra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | AI | prefix | letters | Andhra Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| AJ | prefix | letters | Ajmer State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| AN | prefix | letters | Andaman and Nicobar Islands | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| AJ | prefix | letters | État d'Ajmer | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| AN | prefix | letters | Îles Andaman-et-Nicobar | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
 | AP | prefix | letters | Andhra Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | AR | prefix | letters | Arunachal Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. L'Arunachal Pradesh est administré par l'Inde ; la Chine revendique le territoire. |
 | AS | prefix | letters | Assam | Inde | oui | Code d'État depuis le 1er juillet 1989. |
@@ -78,46 +82,46 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | BH | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | BI | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | BL | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay ; exception à la règle de la lettre initiale uniforme. |
-| BM | prefix | letters | Bombay Province / Bombay State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay. |
+| BM | prefix | letters | Province de Bombay / État de Bombay | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Ville de Bombay. |
 | BP | prefix | letters | Bihar | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | BR | prefix | letters | Bihar | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| BY | prefix | letters | Bombay Province / Bombay State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Reste de l'État, hors ville de Bombay. |
+| BY | prefix | letters | Province de Bombay / État de Bombay | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Reste de l'État, hors ville de Bombay. |
 | CA | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | CG | prefix | letters | Chhattisgarh | Inde | oui | Code d'État depuis 2000, après la partition du Madhya Pradesh. |
-| CG | prefix | letters | Coorg State | Inde | non | Code provincial historique antérieur à 1989 pour Coorg. Depuis 2000, CG est le code du Chhattisgarh. |
+| CG | prefix | letters | État de Coorg | Inde | non | Code provincial historique antérieur à 1989 pour Coorg. Depuis 2000, CG est le code du Chhattisgarh. |
 | CH | prefix | letters | Chandigarh | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
 | CK | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | CM | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | CN | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| CP | prefix | letters | Central Provinces | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Est resté en usage par la suite, également au Madhya Pradesh. |
+| CP | prefix | letters | Provinces centrales | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. Est resté en usage par la suite, également au Madhya Pradesh. |
 | CR | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | CT | prefix | letters | Karnataka | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | DA | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | DB | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| DD | prefix | letters | Dadra and Nagar Haveli and Daman and Diu | Inde | oui | Depuis le 26 janvier 2020, code du territoire de l'Union fusionné ; auparavant Daman et Diu. |
+| DD | prefix | letters | Dadra et Nagar Haveli et Daman et Diu | Inde | oui | Depuis le 26 janvier 2020, code du territoire de l'Union fusionné ; auparavant Daman et Diu. |
 | DD | prefix | letters | Delhi | Inde | non | Retiré. |
 | DE | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | DH | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | DI | prefix | letters | Delhi | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | DL | prefix | letters | Delhi | Inde | oui | Code du National Capital Territory depuis le 1er juillet 1989. Le numéro de bureau s'écrit sans zéro initial. |
-| DM | prefix | letters | Daman and Diu | Inde | non | Retiré. |
-| DN | prefix | letters | Dadra and Nagar Haveli | Inde | non | Historique, du 1er juillet 1989 au 25 janvier 2020 ; remplacé par DD après la fusion. |
+| DM | prefix | letters | Daman et Diu | Inde | non | Retiré. |
+| DN | prefix | letters | Dadra et Nagar Haveli | Inde | non | Historique, du 1er juillet 1989 au 25 janvier 2020 ; remplacé par DD après la fusion. |
 | DN | prefix | letters | Delhi | Inde | non | Retiré. |
 | GA | prefix | letters | Goa | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | GA | prefix | letters | Gujarat | Inde | non | Code historique du Gujarat antérieur à 1989. Aujourd'hui, GA est le code de Goa. |
 | GB | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | GC | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| GD | prefix | letters | Goa, Daman and Diu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| GD | prefix | letters | Goa, Daman et Diu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | GJ | prefix | letters | Gujarat | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | GR | prefix | letters | Gujarat | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| HD | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| HD | prefix | letters | État d'Hyderabad | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | HN | prefix | letters | Haryana | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | HP | prefix | letters | Himachal Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | HR | prefix | letters | Haryana | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| HT | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| HY | prefix | letters | Hyderabad State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| HT | prefix | letters | État d'Hyderabad | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| HY | prefix | letters | État d'Hyderabad | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | JH | prefix | letters | Jharkhand | Inde | oui | Code d'État depuis 2001. |
-| JK | prefix | letters | Jammu and Kashmir | Inde | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK | prefix | letters | Jammu-et-Cachemire | Inde | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
 | KA | prefix | letters | Karnataka | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | KB | prefix | letters | Kerala | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | KBE | prefix | letters | Ernakulam | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
@@ -144,7 +148,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | KET | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | KEV | prefix | letters | Thiruvananthapuram | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | KEZ | prefix | letters | Kozhikode | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
-| KH | prefix | letters | Kutch State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| KH | prefix | letters | État de Kutch | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | KL | prefix | letters | Kerala | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | KLA | prefix | letters | Alappuzha | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
 | KLB | prefix | letters | Pathanamthitta | Kerala | non | Code historique à trois lettres du Kerala antérieur à 1989 ; la troisième lettre désignait le district. |
@@ -195,8 +199,8 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | LD | prefix | letters | Lakshadweep | Inde | oui | Code du territoire de l'Union depuis le 1er juillet 1989. |
 | MA | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MB | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| MD | prefix | letters | Madras State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| ME | prefix | letters | Mysore State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| MD | prefix | letters | État de Madras | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| ME | prefix | letters | État de Mysore | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MF | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MG | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MH | prefix | letters | Maharashtra | Inde | oui | Code d'État depuis le 1er juillet 1989. |
@@ -209,18 +213,18 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | MO | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MP | prefix | letters | Madhya Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | MR | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| MS | prefix | letters | Madras State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| MS | prefix | letters | État de Madras | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MT | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MU | prefix | letters | Madhya Bharat / Madhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MV | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MW | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MX | prefix | letters | Maharashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| MY | prefix | letters | Mysore State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| MY | prefix | letters | État de Mysore | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | MZ | prefix | letters | Maharashtra | Inde | non | Code historique du Maharashtra antérieur à 1989. Aujourd'hui, MZ est le code du Mizoram. |
 | MZ | prefix | letters | Mizoram | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | NL | prefix | letters | Nagaland | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | OD | prefix | letters | Odisha | Inde | oui | Code d'État depuis le 1er septembre 2012, remplace OR. |
-| OR | prefix | letters | Orissa | Inde | non | Historique, du 1er juillet 1989 au 30 août 2012 ; le nom de l'État et le code sont devenus Odisha/OD. |
+| OR | prefix | letters | Orissa | Inde | non | Historique, du 1er juillet 1989 au 31 août 2012 ; le nom de l'État et le code sont devenus Odisha/OD. |
 | PB | prefix | letters | Punjab | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | PC | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | PJ | prefix | letters | Punjab | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
@@ -240,7 +244,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RJI | prefix | letters | Churu | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Churu (aujourd'hui RJ 10). |
 | RJJ | prefix | letters | Dungarpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Dungarpur (aujourd'hui RJ 12). |
 | RJK | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RJL | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RJL | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RJM | prefix | letters | Jaisalmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaisalmer (aujourd'hui RJ 15). |
 | RJN | prefix | letters | Jalore | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jalore (aujourd'hui RJ 16). |
 | RJO | prefix | letters | Jhalawar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jhalawar (aujourd'hui RJ 17). |
@@ -256,28 +260,28 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RJZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
 | RN | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | RNA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
-| RNB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNB | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNC | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RND | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RNE | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RNG | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RNH | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RNI | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RND | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNE | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNG | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNH | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNI | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNJ | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RNK | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RNL | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNL | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNM | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RNN | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RNO | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
-| RNP | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNP | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNQ | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RNR | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
 | RNS | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RNT | prefix | letters | Dholpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Dholpur (aujourd'hui RJ 11). |
 | RNU | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RNV | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNV | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNW | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
-| RNX | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RNX | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RNY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | RNZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
 | RP | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
@@ -285,33 +289,33 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RPB | prefix | letters | Banswara | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Banswara (aujourd'hui RJ 03). |
 | RPC | prefix | letters | Pali | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Pali (aujourd'hui RJ 22). |
 | RPD | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
-| RPE | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RPE | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RPF | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
-| RPH | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RPH | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RPI | prefix | letters | Churu | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Churu (aujourd'hui RJ 10). |
-| RPI | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RPI | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RPJ | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | RPK | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RPL | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RPM | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
 | RPN | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
 | RPO | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
-| RPP | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RPP | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RPZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
 | RR | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | RRA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
-| RRB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RRB | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RRB | prefix | letters | Sikar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sikar (aujourd'hui RJ 23). |
 | RRC | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
 | RRD | prefix | letters | Bharatpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bharatpur (aujourd'hui RJ 05). |
 | RRE | prefix | letters | Bhilwara | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bhilwara (aujourd'hui RJ 06). |
 | RRF | prefix | letters | Bikaner | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bikaner (aujourd'hui RJ 07). |
-| RRG | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RRG | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RRH | prefix | letters | Chittorgarh | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Chittorgarh (aujourd'hui RJ 09). |
 | RRJ | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | RRK | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RRL | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RRM | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RRL | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RRM | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RRN | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RRP | prefix | letters | Jhunjhunu | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jhunjhunu (aujourd'hui RJ 18). |
 | RRQ | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
@@ -323,19 +327,19 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RRZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
 | RS | prefix | letters | Rajasthan | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | RSA | prefix | letters | Alwar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Alwar (aujourd'hui RJ 02). |
-| RSB | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RSB | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RSB | prefix | letters | Sikar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sikar (aujourd'hui RJ 23). |
 | RSC | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
 | RSD | prefix | letters | Bharatpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bharatpur (aujourd'hui RJ 05). |
 | RSE | prefix | letters | Bhilwara | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bhilwara (aujourd'hui RJ 06). |
 | RSF | prefix | letters | Bikaner | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Bikaner (aujourd'hui RJ 07). |
-| RSG | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RSG | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RSH | prefix | letters | Chittorgarh | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Chittorgarh (aujourd'hui RJ 09). |
 | RSI | prefix | letters | Churu | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Churu (aujourd'hui RJ 10). |
 | RSJ | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | RSK | prefix | letters | Sri Ganganagar | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Sri Ganganagar (aujourd'hui RJ 13). |
-| RSL | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
-| RSM | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RSL | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| RSM | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | RSN | prefix | letters | Jodhpur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jodhpur (aujourd'hui RJ 19). |
 | RSO | prefix | letters | Kota | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Kota (aujourd'hui RJ 20). |
 | RSP | prefix | letters | Jhunjhunu | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jhunjhunu (aujourd'hui RJ 18). |
@@ -348,7 +352,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RSY | prefix | letters | Udaipur | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Udaipur (aujourd'hui RJ 27). |
 | RSZ | prefix | letters | Ajmer | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Ajmer (aujourd'hui RJ 01). |
 | SK | prefix | letters | Sikkim | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| SS | prefix | letters | Saurashtra State | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| SS | prefix | letters | État de Saurashtra | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | TA | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | TC | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | TC | prefix | letters | Travancore / Travancore-Cochin | Inde | non | Code historique jusqu'en 1956. TC apparaît également comme code historique du Tamil Nadu. |
@@ -357,34 +361,34 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TL | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | TM | prefix | letters | Tamil Nadu | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | TN | prefix | letters | Tamil Nadu | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| TPG | prefix | letters | Jaipur (South) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
+| TPG | prefix | letters | Jaipur (Sud) | Rajasthan | non | Code historique à trois lettres antérieur à 1989, attribué à Jaipur (South) (aujourd'hui RJ 14). |
 | TR | prefix | letters | Tripura | Inde | oui | Code d'État depuis le 1er juillet 1989. |
 | TS | prefix | letters | Tamil Nadu | Inde | non | Code historique du Tamil Nadu antérieur à 1989. De 2014 à 2024, TS était le code du Telangana. |
 | TS | prefix | letters | Telangana | Inde | non | Historique, du 18 juin 2014 au 14 mars 2024 ; les nouvelles immatriculations portent de nouveau TG. Les numéros de bureau sont restés les mêmes. |
-| UA | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique des United Provinces ou de l'Uttar Pradesh, antérieur à 1989. De 2000 à 2007, UA était le code de l'Uttaranchal. |
+| UA | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique des United Provinces ou de l'Uttar Pradesh, antérieur à 1989. De 2000 à 2007, UA était le code de l'Uttaranchal. |
 | UA | prefix | letters | Uttaranchal | Inde | non | Historique, du 22 novembre 2000 au 31 octobre 2007 ; remplacé par UK après le changement de nom. |
-| UG | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| UH | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| UG | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| UH | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | UK | prefix | letters | Uttarakhand | Inde | oui | Code d'État depuis le 1er novembre 2007, remplace UA. |
 | UP | prefix | letters | Uttar Pradesh | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| UR | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| US | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| UT | prefix | letters | United Provinces / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| UR | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| US | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| UT | prefix | letters | Provinces unies / Uttar Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | VP | prefix | letters | Vindhya Pradesh | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| WB | prefix | letters | West Bengal | Inde | oui | Code d'État depuis le 1er juillet 1989. |
-| WG | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| WM | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| WN | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| WR | prefix | letters | West Bengal | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| WB | prefix | letters | Bengale-Occidental | Inde | oui | Code d'État depuis le 1er juillet 1989. |
+| WG | prefix | letters | Bengale-Occidental | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| WM | prefix | letters | Bengale-Occidental | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| WN | prefix | letters | Bengale-Occidental | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
+| WR | prefix | letters | Bengale-Occidental | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
 | ZR | prefix | letters | Mizoram | Inde | non | Code historique à deux lettres antérieur au 1er juillet 1989. |
-| AN 01 | prefix | alphanumeric | Port Blair | Andaman and Nicobar Islands | oui | Regional Transport Office de Port Blair (Sri Vijaya Puram), Andaman du Sud. La liste des districts RTO de Wikipédia en anglais ne mentionne pas Andaman ; attesté par Wikipédia en hindi et Coverfox. |
-| AN 02 | prefix | alphanumeric | Car Nicobar | Andaman and Nicobar Islands | oui | District de Nicobar. Figure dans des répertoires (Coverfox, vehiclesdb) ; Wikipédia en hindi ne mentionne que AN 01. |
+| AN 01 | prefix | alphanumeric | Port Blair | Îles Andaman-et-Nicobar | oui | Regional Transport Office de Port Blair (Sri Vijaya Puram), Andaman du Sud. La liste des districts RTO de Wikipédia en anglais ne mentionne pas Andaman ; attesté par Wikipédia en hindi et Coverfox. |
+| AN 02 | prefix | alphanumeric | Car Nicobar | Îles Andaman-et-Nicobar | oui | District de Nicobar. Figure dans des répertoires (Coverfox, vehiclesdb) ; Wikipédia en hindi ne mentionne que AN 01. |
 | AP 01 | prefix | alphanumeric | Adilabad | Andhra Pradesh | non | Historique dans l'Andhra Pradesh non divisé jusqu'en 2014 ; le territoire se trouve aujourd'hui au Telangana. |
 | AP 02 | prefix | alphanumeric | Ananthapur | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 03 | prefix | alphanumeric | Chittoor | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 04 | prefix | alphanumeric | Kadapa | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
-| AP 05 | prefix | alphanumeric | East Godavari | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
-| AP 06 | prefix | alphanumeric | East Godavari | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
+| AP 05 | prefix | alphanumeric | Godavari oriental | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
+| AP 06 | prefix | alphanumeric | Godavari oriental | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 07 | prefix | alphanumeric | Guntur | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 08 | prefix | alphanumeric | Guntur | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 09 | prefix | alphanumeric | Hyderabad | Andhra Pradesh | non | Historique dans l'Andhra Pradesh non divisé jusqu'en 2014 ; le territoire se trouve aujourd'hui au Telangana. |
@@ -415,8 +419,8 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | AP 34 | prefix | alphanumeric | Visakhapatnam | Andhra Pradesh | non | Historiquement réservé à Visakhapatnam ; Wikipédia : seuls quelques véhicules ont reçu ces numéros. Aucune nouvelle immatriculation depuis 2019. |
 | AP 35 | prefix | alphanumeric | Vizianagaram | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 36 | prefix | alphanumeric | Warangal | Andhra Pradesh | non | Historique dans l'Andhra Pradesh non divisé jusqu'en 2014 ; le territoire se trouve aujourd'hui au Telangana. |
-| AP 37 | prefix | alphanumeric | West Godavari | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
-| AP 38 | prefix | alphanumeric | West Godavari | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
+| AP 37 | prefix | alphanumeric | Godavari occidental | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
+| AP 38 | prefix | alphanumeric | Godavari occidental | Andhra Pradesh | non | Historique jusqu'en 2019 ou, selon le cas, jusqu'à la partition de 2014 ; aucune nouvelle immatriculation sous ce code de district. |
 | AP 39 | prefix | alphanumeric | Andhra Pradesh | Andhra Pradesh | oui | Depuis février 2019, code valable dans tout l'État pour les nouvelles immatriculations ; l'Andhra Pradesh n'attribue plus de numéros par district. |
 | AP 40 | prefix | alphanumeric | Andhra Pradesh | Andhra Pradesh | oui | Autre série valable dans tout l'État depuis 2023. Wikipédia mentionne son introduction ; l'attribution aux bureaux est la même que pour AP 39. |
 | AR 01 | prefix | alphanumeric | Itanagar | Arunachal Pradesh | oui | L'Arunachal Pradesh est administré par l'Inde ; la Chine revendique le territoire. |
@@ -540,24 +544,24 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | CH 02 | prefix | alphanumeric | Chandigarh | Chandigarh | oui |  |
 | CH 03 | prefix | alphanumeric | Chandigarh | Chandigarh | oui |  |
 | CH 04 | prefix | alphanumeric | Chandigarh | Chandigarh | oui |  |
-| DD 01 | prefix | alphanumeric | Silvassa | Dadra and Nagar Haveli and Daman and Diu | oui | Successeur de DN 09 après la fusion des territoires de l'Union. |
-| DD 02 | prefix | alphanumeric | Diu | Dadra and Nagar Haveli and Daman and Diu | oui |  |
-| DD 03 | prefix | alphanumeric | Daman | Dadra and Nagar Haveli and Daman and Diu | oui |  |
+| DD 01 | prefix | alphanumeric | Silvassa | Dadra et Nagar Haveli et Daman et Diu | oui | Successeur de DN 09 après la fusion des territoires de l'Union. |
+| DD 02 | prefix | alphanumeric | Diu | Dadra et Nagar Haveli et Daman et Diu | oui |  |
+| DD 03 | prefix | alphanumeric | Daman | Dadra et Nagar Haveli et Daman et Diu | oui |  |
 | DL 1 | prefix | alphanumeric | Mall Road, Vishwavidyalaya | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 10 | prefix | alphanumeric | Raja Garden | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
-| DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. Également DL-8CE à DL-8CX, DL-8SAA à DL-8SAY |
-| DL 12 | prefix | alphanumeric | DTC Depot, Vasant Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
-| DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. Également DL-7C (jusqu'à 8705), DL-7CH (à partir de 0632), DL-7CG, DL-7CF (à partir de 3543), DL-7S à DL-7SQ, DL-7SY (jusqu'à 7773), DL-7SAF (jusqu'à 5122), DL-7SAG, DL-7SAY (jusqu'à 1494) |
+| DL 11 | prefix | alphanumeric | Dépôt DTC, Rohini | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. Également DL-8CE à DL-8CX, DL-8SAA à DL-8SAY. |
+| DL 12 | prefix | alphanumeric | Dépôt DTC, Vasant Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
+| DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. Également DL-7C (jusqu'à 8705), DL-7CH (à partir de 0632), DL-7CG, DL-7CF (à partir de 3543), DL-7S à DL-7SQ, DL-7SY (jusqu'à 7773), DL-7SAF (jusqu'à 5122), DL-7SAG, DL-7SAY (jusqu'à 1494). |
 | DL 14 | prefix | alphanumeric | Surajmal Vihar | Delhi | oui | East Delhi District-II, même zone que DL 13. Attesté par le répertoire des transports de Delhi (vehiclesdb, service des transports) et trafficchallan ; la liste de Wikipédia en anglais s'arrête à DL 13. |
-| DL 2 | prefix | alphanumeric | Indraprastha Depot | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
+| DL 2 | prefix | alphanumeric | Dépôt d'Indraprastha | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 3 | prefix | alphanumeric | DDA Market, Sheikh Sarai | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 4 | prefix | alphanumeric | Janakpuri | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 5 | prefix | alphanumeric | Loni Road, Shahdara | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 6 | prefix | alphanumeric | ISBT Sarai Kale Khan | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
-| DL 7 | prefix | alphanumeric | DTC Depot, Mayur Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
-| DL 8 | prefix | alphanumeric | DTC Depot, Wazirpur | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
+| DL 7 | prefix | alphanumeric | Dépôt DTC, Mayur Vihar | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
+| DL 8 | prefix | alphanumeric | Dépôt DTC, Wazirpur | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
 | DL 9 | prefix | alphanumeric | Sector-10, Dwarka | Delhi | oui | Delhi écrit le numéro de bureau sans zéro initial. |
-| DN 09 | prefix | alphanumeric | Silvassa | Dadra and Nagar Haveli | non | Historique jusqu'à la fusion de 2020 ; successeur DD 01. |
+| DN 09 | prefix | alphanumeric | Silvassa | Dadra et Nagar Haveli | non | Historique jusqu'à la fusion de 2020 ; successeur DD 01. |
 | GA 01 | prefix | alphanumeric | Panaji | Goa | non | N'est plus utilisé. |
 | GA 02 | prefix | alphanumeric | Margao | Goa | non | N'est plus utilisé. |
 | GA 03 | prefix | alphanumeric | Mapusa | Goa | oui |  |
@@ -570,51 +574,51 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | GA 10 | prefix | alphanumeric | Canacona | Goa | oui |  |
 | GA 11 | prefix | alphanumeric | Pernem | Goa | oui |  |
 | GA 12 | prefix | alphanumeric | Dharbandora | Goa | oui |  |
-| GJ 01 | prefix | alphanumeric | Ahmedabad (West), Subhash Bridge | Gujarat | oui |  |
+| GJ 01 | prefix | alphanumeric | Ahmedabad (Ouest), Subhash Bridge | Gujarat | oui |  |
 | GJ 02 | prefix | alphanumeric | Mehsana | Gujarat | oui |  |
 | GJ 03 | prefix | alphanumeric | Rajkot | Gujarat | oui |  |
 | GJ 04 | prefix | alphanumeric | Bhavnagar | Gujarat | oui |  |
 | GJ 05 | prefix | alphanumeric | Surat | Gujarat | oui |  |
 | GJ 06 | prefix | alphanumeric | Vadodara | Gujarat | oui |  |
-| GJ 07 | prefix | alphanumeric | Nadiad, Kheda District | Gujarat | oui |  |
-| GJ 08 | prefix | alphanumeric | Palanpur, Banaskantha District | Gujarat | oui |  |
-| GJ 09 | prefix | alphanumeric | Himmatnagar, Sabarkantha District | Gujarat | oui |  |
+| GJ 07 | prefix | alphanumeric | Nadiad, district de Kheda | Gujarat | oui |  |
+| GJ 08 | prefix | alphanumeric | Palanpur, district de Banaskantha | Gujarat | oui |  |
+| GJ 09 | prefix | alphanumeric | Himmatnagar, district de Sabarkantha | Gujarat | oui |  |
 | GJ 10 | prefix | alphanumeric | Jamnagar | Gujarat | oui |  |
 | GJ 11 | prefix | alphanumeric | Junagadh | Gujarat | oui |  |
-| GJ 12 | prefix | alphanumeric | Bhuj, Kutch District (West) | Gujarat | oui |  |
+| GJ 12 | prefix | alphanumeric | Bhuj, district de Kutch (Ouest) | Gujarat | oui |  |
 | GJ 13 | prefix | alphanumeric | Surendranagar | Gujarat | oui |  |
 | GJ 14 | prefix | alphanumeric | Amreli | Gujarat | oui |  |
 | GJ 15 | prefix | alphanumeric | Valsad | Gujarat | oui |  |
 | GJ 16 | prefix | alphanumeric | Bharuch | Gujarat | oui |  |
-| GJ 17 | prefix | alphanumeric | Godhra, Panchmahal District | Gujarat | oui |  |
+| GJ 17 | prefix | alphanumeric | Godhra, district de Panchmahal | Gujarat | oui |  |
 | GJ 18 | prefix | alphanumeric | Gandhinagar | Gujarat | oui |  |
-| GJ 19 | prefix | alphanumeric | Bardoli, Surat District (East) | Gujarat | oui |  |
+| GJ 19 | prefix | alphanumeric | Bardoli, district de Surat (Est) | Gujarat | oui |  |
 | GJ 20 | prefix | alphanumeric | Dahod | Gujarat | oui |  |
 | GJ 21 | prefix | alphanumeric | Navsari | Gujarat | oui |  |
-| GJ 22 | prefix | alphanumeric | Rajpipla, Narmada District | Gujarat | oui |  |
+| GJ 22 | prefix | alphanumeric | Rajpipla, district de Narmada | Gujarat | oui |  |
 | GJ 23 | prefix | alphanumeric | Anand | Gujarat | oui |  |
 | GJ 24 | prefix | alphanumeric | Patan | Gujarat | oui |  |
 | GJ 25 | prefix | alphanumeric | Porbandar | Gujarat | oui |  |
-| GJ 26 | prefix | alphanumeric | Vyara, Tapi District | Gujarat | oui |  |
-| GJ 27 | prefix | alphanumeric | Ahmedabad (East), Vastral | Gujarat | oui |  |
-| GJ 30 | prefix | alphanumeric | Ahwa, Dang District | Gujarat | oui |  |
-| GJ 31 | prefix | alphanumeric | Modasa, Aravalli District | Gujarat | oui |  |
-| GJ 32 | prefix | alphanumeric | Veraval, Gir Somnath District | Gujarat | oui |  |
+| GJ 26 | prefix | alphanumeric | Vyara, district de Tapi | Gujarat | oui |  |
+| GJ 27 | prefix | alphanumeric | Ahmedabad (Est), Vastral | Gujarat | oui |  |
+| GJ 30 | prefix | alphanumeric | Ahwa, district de Dang | Gujarat | oui |  |
+| GJ 31 | prefix | alphanumeric | Modasa, district d'Aravalli | Gujarat | oui |  |
+| GJ 32 | prefix | alphanumeric | Veraval, district de Gir Somnath | Gujarat | oui |  |
 | GJ 33 | prefix | alphanumeric | Botad | Gujarat | oui |  |
 | GJ 34 | prefix | alphanumeric | Chhota Udaipur | Gujarat | oui |  |
-| GJ 35 | prefix | alphanumeric | Lunawada, Mahisagar District | Gujarat | oui |  |
+| GJ 35 | prefix | alphanumeric | Lunawada, district de Mahisagar | Gujarat | oui |  |
 | GJ 36 | prefix | alphanumeric | Morbi | Gujarat | oui |  |
-| GJ 37 | prefix | alphanumeric | Khambhaliya, Devbhoomi Dwarka District | Gujarat | oui |  |
-| GJ 38 | prefix | alphanumeric | Bavla, Ahmedabad District (Rural) | Gujarat | oui |  |
-| GJ 39 | prefix | alphanumeric | Anjar, Kutch District (East) | Gujarat | oui |  |
+| GJ 37 | prefix | alphanumeric | Khambhaliya, district de Devbhoomi Dwarka | Gujarat | oui |  |
+| GJ 38 | prefix | alphanumeric | Bavla, district d'Ahmedabad (rural) | Gujarat | oui |  |
+| GJ 39 | prefix | alphanumeric | Anjar, district de Kutch (Est) | Gujarat | oui |  |
 | GJ 40 | prefix | alphanumeric | Tharad | Gujarat | oui |  |
 | HP 01 | prefix | alphanumeric | Himachal Pradesh | Himachal Pradesh | oui | Série valable dans tout l'État pour les autocars de tourisme et les taxis. |
 | HP 02 | prefix | alphanumeric | Himachal Pradesh | Himachal Pradesh | oui | Série valable dans tout l'État pour les autocars de tourisme et les taxis. |
-| HP 03 | prefix | alphanumeric | Shimla (Urban) | Himachal Pradesh | oui |  |
+| HP 03 | prefix | alphanumeric | Shimla (urbain) | Himachal Pradesh | oui |  |
 | HP 04 | prefix | alphanumeric | Kangra, Dharamsala | Himachal Pradesh | oui |  |
 | HP 05 | prefix | alphanumeric | Mandi | Himachal Pradesh | oui |  |
 | HP 06 | prefix | alphanumeric | Rampur Bushahr | Himachal Pradesh | oui |  |
-| HP 07 | prefix | alphanumeric | Shimla (Urban) | Himachal Pradesh | oui |  |
+| HP 07 | prefix | alphanumeric | Shimla (urbain) | Himachal Pradesh | oui |  |
 | HP 08 | prefix | alphanumeric | Chaupal | Himachal Pradesh | oui |  |
 | HP 08AA | prefix | alphanumeric | Kupvi | Himachal Pradesh | oui |  |
 | HP 09 | prefix | alphanumeric | Theog | Himachal Pradesh | oui |  |
@@ -656,7 +660,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HP 40 | prefix | alphanumeric | Kangra | Himachal Pradesh | oui |  |
 | HP 41 | prefix | alphanumeric | Kaza | Himachal Pradesh | oui |  |
 | HP 42 | prefix | alphanumeric | Keylong | Himachal Pradesh | oui |  |
-| HP 43 | prefix | alphanumeric | Udaipur, Lahaul and Spiti | Himachal Pradesh | oui |  |
+| HP 43 | prefix | alphanumeric | Udaipur, Lahaul et Spiti | Himachal Pradesh | oui |  |
 | HP 44 | prefix | alphanumeric | Churah, Chamba | Himachal Pradesh | oui |  |
 | HP 45 | prefix | alphanumeric | Pangi | Himachal Pradesh | oui |  |
 | HP 46 | prefix | alphanumeric | Bharmour | Himachal Pradesh | oui |  |
@@ -664,8 +668,8 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HP 48 | prefix | alphanumeric | Chamba | Himachal Pradesh | oui |  |
 | HP 49 | prefix | alphanumeric | Banjar | Himachal Pradesh | oui |  |
 | HP 50 | prefix | alphanumeric | Shimla | Himachal Pradesh | oui |  |
-| HP 51 | prefix | alphanumeric | Shimla (Rural) | Himachal Pradesh | oui |  |
-| HP 52 | prefix | alphanumeric | Shimla (Rural) | Himachal Pradesh | oui |  |
+| HP 51 | prefix | alphanumeric | Shimla (rural) | Himachal Pradesh | oui |  |
+| HP 52 | prefix | alphanumeric | Shimla (rural) | Himachal Pradesh | oui |  |
 | HP 52AA | prefix | alphanumeric | Sunni Shimla | Himachal Pradesh | oui |  |
 | HP 53 | prefix | alphanumeric | Baijnath | Himachal Pradesh | oui |  |
 | HP 54 | prefix | alphanumeric | Jawali | Himachal Pradesh | oui |  |
@@ -741,10 +745,10 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HR 23 | prefix | alphanumeric | Tohana, Jakhal Mandi | Haryana | oui |  |
 | HR 24 | prefix | alphanumeric | Sirsa | Haryana | oui |  |
 | HR 25 | prefix | alphanumeric | Mandi Dabwali | Haryana | oui |  |
-| HR 26 | prefix | alphanumeric | Gurugram (Gurugram North) | Haryana | oui |  |
+| HR 26 | prefix | alphanumeric | Gurugram (Gurugram Nord) | Haryana | oui |  |
 | HR 27 | prefix | alphanumeric | Nuh | Haryana | oui |  |
 | HR 28 | prefix | alphanumeric | Ferozepur Jhirka | Haryana | oui |  |
-| HR 29 | prefix | alphanumeric | Ballabgarh (Faridabad South) | Haryana | oui |  |
+| HR 29 | prefix | alphanumeric | Ballabgarh (Faridabad Sud) | Haryana | oui |  |
 | HR 30 | prefix | alphanumeric | Palwal | Haryana | oui |  |
 | HR 31 | prefix | alphanumeric | Jind | Haryana | oui |  |
 | HR 32 | prefix | alphanumeric | Narwana | Haryana | oui |  |
@@ -766,7 +770,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HR 48 | prefix | alphanumeric | Tosham | Haryana | oui |  |
 | HR 49 | prefix | alphanumeric | Kalka | Haryana | oui |  |
 | HR 50 | prefix | alphanumeric | Hodal | Haryana | oui |  |
-| HR 51 | prefix | alphanumeric | Faridabad (Faridabad North) | Haryana | oui |  |
+| HR 51 | prefix | alphanumeric | Faridabad (Faridabad Nord) | Haryana | oui |  |
 | HR 52 | prefix | alphanumeric | Hathin | Haryana | oui |  |
 | HR 53 | prefix | alphanumeric | Adampur | Haryana | oui |  |
 | HR 54 | prefix | alphanumeric | Barara | Haryana | oui |  |
@@ -801,7 +805,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HR 84 | prefix | alphanumeric | Charkhi Dadri | Haryana | oui |  |
 | HR 85 | prefix | alphanumeric | Ambala Cantt | Haryana | oui |  |
 | HR 86 | prefix | alphanumeric | Narnaund | Haryana | oui |  |
-| HR 87 | prefix | alphanumeric | Badkhal (Faridabad West) | Haryana | oui |  |
+| HR 87 | prefix | alphanumeric | Badkhal (Faridabad Ouest) | Haryana | oui |  |
 | HR 88 | prefix | alphanumeric | Badhra | Haryana | oui |  |
 | HR 89 | prefix | alphanumeric | Badli | Haryana | oui |  |
 | HR 90 | prefix | alphanumeric | Uchana | Haryana | oui |  |
@@ -812,7 +816,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | HR 95 | prefix | alphanumeric | Sampla | Haryana | oui |  |
 | HR 96 | prefix | alphanumeric | Taoru | Haryana | oui |  |
 | HR 97 | prefix | alphanumeric | Ladwa | Haryana | oui |  |
-| HR 98 | prefix | alphanumeric | Badshahpur (Gurugram South) | Haryana | oui |  |
+| HR 98 | prefix | alphanumeric | Badshahpur (Gurugram Sud) | Haryana | oui |  |
 | JH 01 | prefix | alphanumeric | Ranchi | Jharkhand | oui |  |
 | JH 02 | prefix | alphanumeric | Hazaribagh | Jharkhand | oui |  |
 | JH 03 | prefix | alphanumeric | Daltonganj | Jharkhand | oui |  |
@@ -837,36 +841,36 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | JH 22 | prefix | alphanumeric | Seraikela Kharsawan | Jharkhand | oui |  |
 | JH 23 | prefix | alphanumeric | Khunti | Jharkhand | oui |  |
 | JH 24 | prefix | alphanumeric | Ramgarh | Jharkhand | oui |  |
-| JK 01 | prefix | alphanumeric | Srinagar | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 02 | prefix | alphanumeric | Jammu | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 03 | prefix | alphanumeric | Anantnag | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 04 | prefix | alphanumeric | Budgam | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 05 | prefix | alphanumeric | Baramulla | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 06 | prefix | alphanumeric | Doda | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 07 | prefix | alphanumeric | Kargil | Jammu and Kashmir | non | Historique jusqu'à la création du territoire de l'Union du Ladakh ; successeur LA 01. Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 08 | prefix | alphanumeric | Lakhanpur, Kathua | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 09 | prefix | alphanumeric | Kupwara | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 10 | prefix | alphanumeric | Leh | Jammu and Kashmir | non | Historique jusqu'à la création du territoire de l'Union du Ladakh ; successeur LA 02. Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 11 | prefix | alphanumeric | Rajouri | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 12 | prefix | alphanumeric | Poonch | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 13 | prefix | alphanumeric | Pulwama | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 14 | prefix | alphanumeric | Udhampur | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 15 | prefix | alphanumeric | Bandipora | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 16 | prefix | alphanumeric | Ganderbal | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 17 | prefix | alphanumeric | Kishtwar | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 18 | prefix | alphanumeric | Kulgam | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 19 | prefix | alphanumeric | Ramban | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 20 | prefix | alphanumeric | Reasi | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 21 | prefix | alphanumeric | Samba | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| JK 22 | prefix | alphanumeric | Shopian | Jammu and Kashmir | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
-| KA 01 | prefix | alphanumeric | Bengaluru Central, HSR Layout (Previously located in Koramangala) | Karnataka | oui |  |
-| KA 02 | prefix | alphanumeric | Bengaluru West, Rajajinagar | Karnataka | oui |  |
-| KA 03 | prefix | alphanumeric | Bengaluru East, Kasturinagar (Previously located in Indiranagar) | Karnataka | oui |  |
-| KA 04 | prefix | alphanumeric | Bengaluru North, Yeshwantpur | Karnataka | oui |  |
-| KA 05 | prefix | alphanumeric | Bengaluru South, Jayaprakash Nagara (Previously located in Jayanagar) | Karnataka | oui |  |
+| JK 01 | prefix | alphanumeric | Srinagar | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 02 | prefix | alphanumeric | Jammu | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 03 | prefix | alphanumeric | Anantnag | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 04 | prefix | alphanumeric | Budgam | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 05 | prefix | alphanumeric | Baramulla | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 06 | prefix | alphanumeric | Doda | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 07 | prefix | alphanumeric | Kargil | Jammu-et-Cachemire | non | Historique jusqu'à la création du territoire de l'Union du Ladakh ; successeur LA 01. Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 08 | prefix | alphanumeric | Lakhanpur, Kathua | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 09 | prefix | alphanumeric | Kupwara | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 10 | prefix | alphanumeric | Leh | Jammu-et-Cachemire | non | Historique jusqu'à la création du territoire de l'Union du Ladakh ; successeur LA 02. Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 11 | prefix | alphanumeric | Rajouri | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 12 | prefix | alphanumeric | Poonch | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 13 | prefix | alphanumeric | Pulwama | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 14 | prefix | alphanumeric | Udhampur | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 15 | prefix | alphanumeric | Bandipora | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 16 | prefix | alphanumeric | Ganderbal | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 17 | prefix | alphanumeric | Kishtwar | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 18 | prefix | alphanumeric | Kulgam | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 19 | prefix | alphanumeric | Ramban | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 20 | prefix | alphanumeric | Reasi | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 21 | prefix | alphanumeric | Samba | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| JK 22 | prefix | alphanumeric | Shopian | Jammu-et-Cachemire | oui | Le Jammu-et-Cachemire est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
+| KA 01 | prefix | alphanumeric | Bengaluru Centre, HSR Layout (anciennement situé à Koramangala) | Karnataka | oui |  |
+| KA 02 | prefix | alphanumeric | Bengaluru Ouest, Rajajinagar | Karnataka | oui |  |
+| KA 03 | prefix | alphanumeric | Bengaluru Est, Kasturinagar (anciennement situé à Indiranagar) | Karnataka | oui |  |
+| KA 04 | prefix | alphanumeric | Bengaluru Nord, Yeshwantpur | Karnataka | oui |  |
+| KA 05 | prefix | alphanumeric | Bengaluru Sud, Jayaprakash Nagara (anciennement situé à Jayanagar) | Karnataka | oui |  |
 | KA 06 | prefix | alphanumeric | Tumakuru | Karnataka | oui |  |
 | KA 07 | prefix | alphanumeric | Kolar | Karnataka | oui |  |
-| KA 08 | prefix | alphanumeric | Kolar (KGF region) | Karnataka | oui |  |
+| KA 08 | prefix | alphanumeric | Kolar (région de KGF) | Karnataka | oui |  |
 | KA 10 | prefix | alphanumeric | Chamarajanagar | Karnataka | oui |  |
 | KA 11 | prefix | alphanumeric | Mandya | Karnataka | oui |  |
 | KA 12 | prefix | alphanumeric | Madikeri | Karnataka | oui |  |
@@ -898,118 +902,118 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | KA 38 | prefix | alphanumeric | Bidar | Karnataka | oui |  |
 | KA 39 | prefix | alphanumeric | Bhalki | Karnataka | oui |  |
 | KA 40 | prefix | alphanumeric | Chikkaballapura | Karnataka | oui |  |
-| KA 41 | prefix | alphanumeric | Jnana Bharathi (Bengaluru Western Suburbs) | Karnataka | oui |  |
+| KA 41 | prefix | alphanumeric | Jnana Bharathi (banlieue ouest de Bengaluru) | Karnataka | oui |  |
 | KA 42 | prefix | alphanumeric | Ramanagara | Karnataka | oui |  |
 | KA 43 | prefix | alphanumeric | Devanahalli | Karnataka | oui |  |
 | KA 44 | prefix | alphanumeric | Tiptur | Karnataka | oui |  |
 | KA 45 | prefix | alphanumeric | Hunsur | Karnataka | oui |  |
-| KA 46 | prefix | alphanumeric | Sakleshpura, Hassan District | Karnataka | oui |  |
-| KA 47 | prefix | alphanumeric | Honnavar, Uttara Kannada District | Karnataka | oui |  |
-| KA 48 | prefix | alphanumeric | Jamkhandi, Bagalkote District | Karnataka | oui |  |
-| KA 49 | prefix | alphanumeric | Gokak, Belagavi District | Karnataka | oui |  |
-| KA 50 | prefix | alphanumeric | Yelahanka, Bengaluru (Bengaluru Northern Suburbs) | Karnataka | oui |  |
-| KA 51 | prefix | alphanumeric | Electronic City, Bengaluru (Bengaluru Southern Suburbs) | Karnataka | oui |  |
-| KA 52 | prefix | alphanumeric | Nelamangala, Bengaluru Rural District | Karnataka | oui |  |
-| KA 53 | prefix | alphanumeric | Krishnarajapuram, Bengaluru (Bengaluru Eastern Suburbs) | Karnataka | oui |  |
-| KA 54 | prefix | alphanumeric | Nagamangala, Mandya District | Karnataka | oui |  |
-| KA 55 | prefix | alphanumeric | Mysuru East | Karnataka | oui |  |
-| KA 56 | prefix | alphanumeric | Basavakalyan, Bidar District | Karnataka | oui |  |
-| KA 57 | prefix | alphanumeric | Shantinagara, KSRTC and BMTC buses | Karnataka | oui |  |
-| KA 59 | prefix | alphanumeric | Chandapura, Bengaluru Urban District | Karnataka | oui |  |
-| KA 63 | prefix | alphanumeric | Dharwad East | Karnataka | oui |  |
-| KA 64 | prefix | alphanumeric | Madhugiri, Tumkur District | Karnataka | oui |  |
-| KA 65 | prefix | alphanumeric | Dandeli, Uttara Kannada District | Karnataka | oui |  |
-| KA 66 | prefix | alphanumeric | Tarikere, Chikkamagaluru District | Karnataka | oui |  |
-| KA 67 | prefix | alphanumeric | Chintamani, Chikkaballapura District | Karnataka | oui |  |
-| KA 68 | prefix | alphanumeric | Ranebennur, Haveri District | Karnataka | oui |  |
-| KA 69 | prefix | alphanumeric | Ramdurg, Belagavi District | Karnataka | oui |  |
-| KA 70 | prefix | alphanumeric | Bantwal, Dakshina Kannada District | Karnataka | oui |  |
-| KA 71 | prefix | alphanumeric | Athani, Belagavi District | Karnataka | oui |  |
+| KA 46 | prefix | alphanumeric | Sakleshpura, district de Hassan | Karnataka | oui |  |
+| KA 47 | prefix | alphanumeric | Honnavar, district d'Uttara Kannada | Karnataka | oui |  |
+| KA 48 | prefix | alphanumeric | Jamkhandi, district de Bagalkote | Karnataka | oui |  |
+| KA 49 | prefix | alphanumeric | Gokak, district de Belagavi | Karnataka | oui |  |
+| KA 50 | prefix | alphanumeric | Yelahanka, Bengaluru (banlieue nord de Bengaluru) | Karnataka | oui |  |
+| KA 51 | prefix | alphanumeric | Electronic City, Bengaluru (banlieue sud de Bengaluru) | Karnataka | oui |  |
+| KA 52 | prefix | alphanumeric | Nelamangala, district de Bengaluru Rural | Karnataka | oui |  |
+| KA 53 | prefix | alphanumeric | Krishnarajapuram, Bengaluru (banlieue est de Bengaluru) | Karnataka | oui |  |
+| KA 54 | prefix | alphanumeric | Nagamangala, district de Mandya | Karnataka | oui |  |
+| KA 55 | prefix | alphanumeric | Mysuru Est | Karnataka | oui |  |
+| KA 56 | prefix | alphanumeric | Basavakalyan, district de Bidar | Karnataka | oui |  |
+| KA 57 | prefix | alphanumeric | Shantinagara, bus de la KSRTC et de la BMTC | Karnataka | oui |  |
+| KA 59 | prefix | alphanumeric | Chandapura, district de Bengaluru Urban | Karnataka | oui |  |
+| KA 63 | prefix | alphanumeric | Dharwad Est | Karnataka | oui |  |
+| KA 64 | prefix | alphanumeric | Madhugiri, district de Tumkur | Karnataka | oui |  |
+| KA 65 | prefix | alphanumeric | Dandeli, district d'Uttara Kannada | Karnataka | oui |  |
+| KA 66 | prefix | alphanumeric | Tarikere, district de Chikkamagaluru | Karnataka | oui |  |
+| KA 67 | prefix | alphanumeric | Chintamani, district de Chikkaballapura | Karnataka | oui |  |
+| KA 68 | prefix | alphanumeric | Ranebennur, district de Haveri | Karnataka | oui |  |
+| KA 69 | prefix | alphanumeric | Ramdurg, district de Belagavi | Karnataka | oui |  |
+| KA 70 | prefix | alphanumeric | Bantwal, district de Dakshina Kannada | Karnataka | oui |  |
+| KA 71 | prefix | alphanumeric | Athani, district de Belagavi | Karnataka | oui |  |
 | KL 01 | prefix | alphanumeric | Thiruvananthapuram | Kerala | oui |  |
 | KL 02 | prefix | alphanumeric | Kollam | Kerala | oui |  |
 | KL 03 | prefix | alphanumeric | Pathanamthitta | Kerala | oui |  |
 | KL 04 | prefix | alphanumeric | Alappuzha | Kerala | oui |  |
 | KL 05 | prefix | alphanumeric | Kottayam | Kerala | oui |  |
 | KL 06 | prefix | alphanumeric | Idukki | Kerala | oui |  |
-| KL 07 | prefix | alphanumeric | Kochi, Ernakulam District. | Kerala | oui |  |
+| KL 07 | prefix | alphanumeric | Kochi, district d'Ernakulam | Kerala | oui |  |
 | KL 08 | prefix | alphanumeric | Thrissur | Kerala | oui |  |
 | KL 09 | prefix | alphanumeric | Palakkad | Kerala | oui |  |
-| KL 10 | prefix | alphanumeric | Malappuram (part of Ernad, Perintalmanna & Tirur Taluks) | Kerala | oui |  |
+| KL 10 | prefix | alphanumeric | Malappuram (partie des taluks d'Ernad, de Perintalmanna et de Tirur) | Kerala | oui |  |
 | KL 11 | prefix | alphanumeric | Kozhikode | Kerala | oui |  |
-| KL 12 | prefix | alphanumeric | Kalpetta, Wayanad District | Kerala | oui |  |
+| KL 12 | prefix | alphanumeric | Kalpetta, district de Wayanad | Kerala | oui |  |
 | KL 13 | prefix | alphanumeric | Kannur | Kerala | oui |  |
 | KL 14 | prefix | alphanumeric | Kasaragod | Kerala | oui |  |
-| KL 16 | prefix | alphanumeric | Attingal, Thiruvananthapuram District | Kerala | oui |  |
-| KL 17 | prefix | alphanumeric | Muvattupuzha, Ernakulam District | Kerala | oui |  |
-| KL 18 | prefix | alphanumeric | Vadakara, Kozhikode District | Kerala | oui |  |
-| KL 19 | prefix | alphanumeric | Parassala, Thiruvananthapuram District | Kerala | oui |  |
-| KL 20 | prefix | alphanumeric | Neyyattinkara, Thiruvananthapuram District | Kerala | oui |  |
-| KL 21 | prefix | alphanumeric | Nedumangad, Thiruvananthapuram District | Kerala | oui |  |
+| KL 16 | prefix | alphanumeric | Attingal, district de Thiruvananthapuram | Kerala | oui |  |
+| KL 17 | prefix | alphanumeric | Muvattupuzha, district d'Ernakulam | Kerala | oui |  |
+| KL 18 | prefix | alphanumeric | Vadakara, district de Kozhikode | Kerala | oui |  |
+| KL 19 | prefix | alphanumeric | Parassala, district de Thiruvananthapuram | Kerala | oui |  |
+| KL 20 | prefix | alphanumeric | Neyyattinkara, district de Thiruvananthapuram | Kerala | oui |  |
+| KL 21 | prefix | alphanumeric | Nedumangad, district de Thiruvananthapuram | Kerala | oui |  |
 | KL 22 | prefix | alphanumeric | Kazhakkoottam, Thiruvananthapuram | Kerala | oui |  |
-| KL 23 | prefix | alphanumeric | Karunagappalli, Kollam District | Kerala | oui |  |
-| KL 24 | prefix | alphanumeric | Kottarakkara, Kollam District | Kerala | oui |  |
-| KL 25 | prefix | alphanumeric | Punalur, Kollam District | Kerala | oui |  |
-| KL 26 | prefix | alphanumeric | Adoor, Pathanamthitta District | Kerala | oui |  |
-| KL 27 | prefix | alphanumeric | Tiruvalla, Pathanamthitta District | Kerala | oui |  |
-| KL 28 | prefix | alphanumeric | Mallappally, Pathanamthitta District | Kerala | oui |  |
-| KL 29 | prefix | alphanumeric | Kayamkulam, Alappuzha District | Kerala | oui |  |
-| KL 30 | prefix | alphanumeric | Chengannur, Alappuzha District | Kerala | oui |  |
-| KL 31 | prefix | alphanumeric | Mavelikkara, Alappuzha District | Kerala | oui |  |
-| KL 32 | prefix | alphanumeric | Cherthala, Alappuzha District | Kerala | oui |  |
-| KL 33 | prefix | alphanumeric | Changanassery, Kottayam District | Kerala | oui |  |
-| KL 34 | prefix | alphanumeric | Kanjirapalli, Kottayam District | Kerala | oui |  |
-| KL 35 | prefix | alphanumeric | Pala, Kottayam District | Kerala | oui |  |
-| KL 36 | prefix | alphanumeric | Vaikom, Kottayam District | Kerala | oui |  |
-| KL 37 | prefix | alphanumeric | Vandiperiyar, Idukki District | Kerala | oui |  |
-| KL 38 | prefix | alphanumeric | Thodupuzha, Idukki District | Kerala | oui |  |
-| KL 39 | prefix | alphanumeric | Thripunithura, Ernakulam District | Kerala | oui |  |
-| KL 40 | prefix | alphanumeric | Perumbavoor, Ernakulam District | Kerala | oui |  |
-| KL 41 | prefix | alphanumeric | Aluva, Ernakulam District | Kerala | oui |  |
-| KL 42 | prefix | alphanumeric | North Paravur, Ernakulam District | Kerala | oui |  |
-| KL 43 | prefix | alphanumeric | Fort Kochi & Mattancherry, Ernakulam District | Kerala | oui |  |
-| KL 44 | prefix | alphanumeric | Kothamangalam, Ernakulam District | Kerala | oui |  |
-| KL 45 | prefix | alphanumeric | Irinjalakuda, Thrissur District | Kerala | oui |  |
-| KL 46 | prefix | alphanumeric | Guruvayur, Thrissur District | Kerala | oui |  |
-| KL 47 | prefix | alphanumeric | Kodungallur, Thrissur District | Kerala | oui |  |
-| KL 48 | prefix | alphanumeric | Wadakkancherry, Thrissur District | Kerala | oui |  |
-| KL 49 | prefix | alphanumeric | Alathur, Palakkad District | Kerala | oui |  |
-| KL 50 | prefix | alphanumeric | Mannarkkad, Palakkad District | Kerala | oui |  |
-| KL 51 | prefix | alphanumeric | Ottapalam, Palakkad District | Kerala | oui |  |
-| KL 52 | prefix | alphanumeric | Pattambi, Palakkad District | Kerala | oui |  |
-| KL 53 | prefix | alphanumeric | Perinthalmanna, Malappuram District | Kerala | oui |  |
-| KL 54 | prefix | alphanumeric | Ponnani, Malappuram District | Kerala | oui |  |
-| KL 55 | prefix | alphanumeric | Tirur, Malappuram District | Kerala | oui |  |
-| KL 56 | prefix | alphanumeric | Koyilandy, Kozhikode District | Kerala | oui |  |
-| KL 57 | prefix | alphanumeric | Koduvally, Kozhikode District | Kerala | oui |  |
-| KL 58 | prefix | alphanumeric | Thalassery, Kannur District | Kerala | oui |  |
-| KL 59 | prefix | alphanumeric | Taliparamba, Kannur District | Kerala | oui |  |
-| KL 60 | prefix | alphanumeric | Kanhangad, Kasargod District | Kerala | oui |  |
-| KL 61 | prefix | alphanumeric | Kunnathur, Kollam District | Kerala | oui |  |
-| KL 62 | prefix | alphanumeric | Ranni, Pathanamthitta District | Kerala | oui |  |
-| KL 63 | prefix | alphanumeric | Angamaly, Ernakulam District | Kerala | oui |  |
-| KL 64 | prefix | alphanumeric | Chalakkudy, Thrissur District | Kerala | oui |  |
-| KL 65 | prefix | alphanumeric | Tirurangadi, Malappuram District | Kerala | oui |  |
-| KL 66 | prefix | alphanumeric | Kuttanad, Alappuzha District | Kerala | oui |  |
-| KL 67 | prefix | alphanumeric | Uzhavoor, Kottayam District | Kerala | oui |  |
-| KL 68 | prefix | alphanumeric | Devikulam, Idukki District | Kerala | oui |  |
-| KL 69 | prefix | alphanumeric | Udumbanchola, Idukki District | Kerala | oui |  |
-| KL 70 | prefix | alphanumeric | Chittur, Palakkad District | Kerala | oui |  |
-| KL 71 | prefix | alphanumeric | Nilambur, Malappuram District | Kerala | oui |  |
-| KL 72 | prefix | alphanumeric | Mananthavady, Wayanad District | Kerala | oui |  |
-| KL 73 | prefix | alphanumeric | Sulthan Bathery, Wayanad District | Kerala | oui |  |
-| KL 74 | prefix | alphanumeric | Kattakada, Thiruvananthapuram District | Kerala | oui |  |
-| KL 75 | prefix | alphanumeric | Thriprayar, Thrissur District | Kerala | oui |  |
-| KL 76 | prefix | alphanumeric | Nanmanda, Kozhikode District | Kerala | oui |  |
-| KL 77 | prefix | alphanumeric | Perambra, Kozhikode District | Kerala | oui |  |
-| KL 78 | prefix | alphanumeric | Iritty, Kannur District | Kerala | oui |  |
-| KL 79 | prefix | alphanumeric | Vellarikundu, Kasargod District | Kerala | oui |  |
-| KL 80 | prefix | alphanumeric | Pathanapuram, Kollam District | Kerala | oui |  |
-| KL 81 | prefix | alphanumeric | Varkala, Thiruvananthapuram District | Kerala | oui |  |
-| KL 82 | prefix | alphanumeric | Chadayamangalam, Kollam District | Kerala | oui |  |
-| KL 83 | prefix | alphanumeric | Konni, Pathanamthitta District | Kerala | oui |  |
-| KL 84 | prefix | alphanumeric | Kondotty, Malappuram District | Kerala | oui |  |
-| KL 85 | prefix | alphanumeric | Ramanattukara-Feroke, Kozhikode District | Kerala | oui |  |
-| KL 86 | prefix | alphanumeric | Payyannur, Kannur District | Kerala | oui |  |
+| KL 23 | prefix | alphanumeric | Karunagappalli, district de Kollam | Kerala | oui |  |
+| KL 24 | prefix | alphanumeric | Kottarakkara, district de Kollam | Kerala | oui |  |
+| KL 25 | prefix | alphanumeric | Punalur, district de Kollam | Kerala | oui |  |
+| KL 26 | prefix | alphanumeric | Adoor, district de Pathanamthitta | Kerala | oui |  |
+| KL 27 | prefix | alphanumeric | Tiruvalla, district de Pathanamthitta | Kerala | oui |  |
+| KL 28 | prefix | alphanumeric | Mallappally, district de Pathanamthitta | Kerala | oui |  |
+| KL 29 | prefix | alphanumeric | Kayamkulam, district d'Alappuzha | Kerala | oui |  |
+| KL 30 | prefix | alphanumeric | Chengannur, district d'Alappuzha | Kerala | oui |  |
+| KL 31 | prefix | alphanumeric | Mavelikkara, district d'Alappuzha | Kerala | oui |  |
+| KL 32 | prefix | alphanumeric | Cherthala, district d'Alappuzha | Kerala | oui |  |
+| KL 33 | prefix | alphanumeric | Changanassery, district de Kottayam | Kerala | oui |  |
+| KL 34 | prefix | alphanumeric | Kanjirapalli, district de Kottayam | Kerala | oui |  |
+| KL 35 | prefix | alphanumeric | Pala, district de Kottayam | Kerala | oui |  |
+| KL 36 | prefix | alphanumeric | Vaikom, district de Kottayam | Kerala | oui |  |
+| KL 37 | prefix | alphanumeric | Vandiperiyar, district d'Idukki | Kerala | oui |  |
+| KL 38 | prefix | alphanumeric | Thodupuzha, district d'Idukki | Kerala | oui |  |
+| KL 39 | prefix | alphanumeric | Thripunithura, district d'Ernakulam | Kerala | oui |  |
+| KL 40 | prefix | alphanumeric | Perumbavoor, district d'Ernakulam | Kerala | oui |  |
+| KL 41 | prefix | alphanumeric | Aluva, district d'Ernakulam | Kerala | oui |  |
+| KL 42 | prefix | alphanumeric | North Paravur, district d'Ernakulam | Kerala | oui |  |
+| KL 43 | prefix | alphanumeric | Fort Kochi et Mattancherry, district d'Ernakulam | Kerala | oui |  |
+| KL 44 | prefix | alphanumeric | Kothamangalam, district d'Ernakulam | Kerala | oui |  |
+| KL 45 | prefix | alphanumeric | Irinjalakuda, district de Thrissur | Kerala | oui |  |
+| KL 46 | prefix | alphanumeric | Guruvayur, district de Thrissur | Kerala | oui |  |
+| KL 47 | prefix | alphanumeric | Kodungallur, district de Thrissur | Kerala | oui |  |
+| KL 48 | prefix | alphanumeric | Wadakkancherry, district de Thrissur | Kerala | oui |  |
+| KL 49 | prefix | alphanumeric | Alathur, district de Palakkad | Kerala | oui |  |
+| KL 50 | prefix | alphanumeric | Mannarkkad, district de Palakkad | Kerala | oui |  |
+| KL 51 | prefix | alphanumeric | Ottapalam, district de Palakkad | Kerala | oui |  |
+| KL 52 | prefix | alphanumeric | Pattambi, district de Palakkad | Kerala | oui |  |
+| KL 53 | prefix | alphanumeric | Perinthalmanna, district de Malappuram | Kerala | oui |  |
+| KL 54 | prefix | alphanumeric | Ponnani, district de Malappuram | Kerala | oui |  |
+| KL 55 | prefix | alphanumeric | Tirur, district de Malappuram | Kerala | oui |  |
+| KL 56 | prefix | alphanumeric | Koyilandy, district de Kozhikode | Kerala | oui |  |
+| KL 57 | prefix | alphanumeric | Koduvally, district de Kozhikode | Kerala | oui |  |
+| KL 58 | prefix | alphanumeric | Thalassery, district de Kannur | Kerala | oui |  |
+| KL 59 | prefix | alphanumeric | Taliparamba, district de Kannur | Kerala | oui |  |
+| KL 60 | prefix | alphanumeric | Kanhangad, district de Kasargod | Kerala | oui |  |
+| KL 61 | prefix | alphanumeric | Kunnathur, district de Kollam | Kerala | oui |  |
+| KL 62 | prefix | alphanumeric | Ranni, district de Pathanamthitta | Kerala | oui |  |
+| KL 63 | prefix | alphanumeric | Angamaly, district d'Ernakulam | Kerala | oui |  |
+| KL 64 | prefix | alphanumeric | Chalakkudy, district de Thrissur | Kerala | oui |  |
+| KL 65 | prefix | alphanumeric | Tirurangadi, district de Malappuram | Kerala | oui |  |
+| KL 66 | prefix | alphanumeric | Kuttanad, district d'Alappuzha | Kerala | oui |  |
+| KL 67 | prefix | alphanumeric | Uzhavoor, district de Kottayam | Kerala | oui |  |
+| KL 68 | prefix | alphanumeric | Devikulam, district d'Idukki | Kerala | oui |  |
+| KL 69 | prefix | alphanumeric | Udumbanchola, district d'Idukki | Kerala | oui |  |
+| KL 70 | prefix | alphanumeric | Chittur, district de Palakkad | Kerala | oui |  |
+| KL 71 | prefix | alphanumeric | Nilambur, district de Malappuram | Kerala | oui |  |
+| KL 72 | prefix | alphanumeric | Mananthavady, district de Wayanad | Kerala | oui |  |
+| KL 73 | prefix | alphanumeric | Sulthan Bathery, district de Wayanad | Kerala | oui |  |
+| KL 74 | prefix | alphanumeric | Kattakada, district de Thiruvananthapuram | Kerala | oui |  |
+| KL 75 | prefix | alphanumeric | Thriprayar, district de Thrissur | Kerala | oui |  |
+| KL 76 | prefix | alphanumeric | Nanmanda, district de Kozhikode | Kerala | oui |  |
+| KL 77 | prefix | alphanumeric | Perambra, district de Kozhikode | Kerala | oui |  |
+| KL 78 | prefix | alphanumeric | Iritty, district de Kannur | Kerala | oui |  |
+| KL 79 | prefix | alphanumeric | Vellarikundu, district de Kasargod | Kerala | oui |  |
+| KL 80 | prefix | alphanumeric | Pathanapuram, district de Kollam | Kerala | oui |  |
+| KL 81 | prefix | alphanumeric | Varkala, district de Thiruvananthapuram | Kerala | oui |  |
+| KL 82 | prefix | alphanumeric | Chadayamangalam, district de Kollam | Kerala | oui |  |
+| KL 83 | prefix | alphanumeric | Konni, district de Pathanamthitta | Kerala | oui |  |
+| KL 84 | prefix | alphanumeric | Kondotty, district de Malappuram | Kerala | oui |  |
+| KL 85 | prefix | alphanumeric | Ramanattukara-Feroke, district de Kozhikode | Kerala | oui |  |
+| KL 86 | prefix | alphanumeric | Payyannur, district de Kannur | Kerala | oui |  |
 | LA 01 | prefix | alphanumeric | Kargil, Padum et Dras | Ladakh | oui | Auparavant JK 07 pour Kargil. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
 | LA 02 | prefix | alphanumeric | Leh, Nyoma, Diskit et Khalatse | Ladakh | oui | Auparavant JK 10 pour Leh. Le Ladakh est administré par l'Inde en tant que territoire de l'Union ; le Pakistan et la Chine revendiquent des parties du territoire. |
 | LD 01 | prefix | alphanumeric | Kavaratti | Lakshadweep | oui |  |
@@ -1021,9 +1025,9 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | LD 07 | prefix | alphanumeric | Kalpeni | Lakshadweep | oui |  |
 | LD 08 | prefix | alphanumeric | Kalpeni | Lakshadweep | oui |  |
 | LD 09 | prefix | alphanumeric | Minicoy | Lakshadweep | oui |  |
-| MH 01 | prefix | alphanumeric | Mumbai Central (Tardeo) | Maharashtra | oui |  |
-| MH 02 | prefix | alphanumeric | Mumbai West (Andheri) | Maharashtra | oui |  |
-| MH 03 | prefix | alphanumeric | Mumbai East (Wadala) | Maharashtra | oui |  |
+| MH 01 | prefix | alphanumeric | Mumbai Centre (Tardeo) | Maharashtra | oui |  |
+| MH 02 | prefix | alphanumeric | Mumbai Ouest (Andheri) | Maharashtra | oui |  |
+| MH 03 | prefix | alphanumeric | Mumbai Est (Wadala) | Maharashtra | oui |  |
 | MH 04 | prefix | alphanumeric | Thane | Maharashtra | oui |  |
 | MH 05 | prefix | alphanumeric | Kalyan | Maharashtra | oui |  |
 | MH 06 | prefix | alphanumeric | Raigad | Maharashtra | oui |  |
@@ -1051,7 +1055,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | MH 28 | prefix | alphanumeric | Buldhana | Maharashtra | oui |  |
 | MH 29 | prefix | alphanumeric | Yavatmal | Maharashtra | oui |  |
 | MH 30 | prefix | alphanumeric | Akola | Maharashtra | oui |  |
-| MH 31 | prefix | alphanumeric | Nagpur West | Maharashtra | oui |  |
+| MH 31 | prefix | alphanumeric | Nagpur Ouest | Maharashtra | oui |  |
 | MH 32 | prefix | alphanumeric | Wardha | Maharashtra | oui |  |
 | MH 33 | prefix | alphanumeric | Gadchiroli | Maharashtra | oui |  |
 | MH 34 | prefix | alphanumeric | Chandrapur | Maharashtra | oui |  |
@@ -1060,16 +1064,16 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | MH 37 | prefix | alphanumeric | Washim | Maharashtra | oui |  |
 | MH 38 | prefix | alphanumeric | Hingoli | Maharashtra | oui |  |
 | MH 39 | prefix | alphanumeric | Nandurbar | Maharashtra | oui |  |
-| MH 40 | prefix | alphanumeric | Nagpur Rural | Maharashtra | oui |  |
+| MH 40 | prefix | alphanumeric | Nagpur rural | Maharashtra | oui |  |
 | MH 41 | prefix | alphanumeric | Malegaon | Maharashtra | oui |  |
 | MH 42 | prefix | alphanumeric | Baramati | Maharashtra | oui |  |
 | MH 43 | prefix | alphanumeric | Navi Mumbai | Maharashtra | oui |  |
 | MH 44 | prefix | alphanumeric | Ambajogai | Maharashtra | oui |  |
 | MH 45 | prefix | alphanumeric | Akluj | Maharashtra | oui |  |
 | MH 46 | prefix | alphanumeric | Panvel | Maharashtra | oui |  |
-| MH 47 | prefix | alphanumeric | Mumbai North (Borivali) | Maharashtra | oui |  |
+| MH 47 | prefix | alphanumeric | Mumbai Nord (Borivali) | Maharashtra | oui |  |
 | MH 48 | prefix | alphanumeric | Vasai | Maharashtra | oui |  |
-| MH 49 | prefix | alphanumeric | Nagpur East | Maharashtra | oui |  |
+| MH 49 | prefix | alphanumeric | Nagpur Est | Maharashtra | oui |  |
 | MH 50 | prefix | alphanumeric | Karad | Maharashtra | oui |  |
 | MH 51 | prefix | alphanumeric | Ichalkaranji | Maharashtra | oui |  |
 | MH 52 | prefix | alphanumeric | Chalisgaon | Maharashtra | oui |  |
@@ -1081,7 +1085,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | MH 58 | prefix | alphanumeric | Mira-Bhayandar | Maharashtra | oui |  |
 | MH 59 | prefix | alphanumeric | Jat | Maharashtra | oui |  |
 | MH 60 | prefix | alphanumeric | Palghar | Maharashtra | oui |  |
-| MH 61 | prefix | alphanumeric | Pune (New) | Maharashtra | oui |  |
+| MH 61 | prefix | alphanumeric | Pune (nouveau) | Maharashtra | oui |  |
 | ML 04 | prefix | alphanumeric | Jowai | Meghalaya | oui |  |
 | ML 05 | prefix | alphanumeric | Shillong | Meghalaya | oui |  |
 | ML 06 | prefix | alphanumeric | Nongstoin | Meghalaya | oui |  |
@@ -1090,12 +1094,12 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | ML 09 | prefix | alphanumeric | Baghmara | Meghalaya | oui |  |
 | ML 10 | prefix | alphanumeric | Nongpoh | Meghalaya | oui |  |
 | ML 11 | prefix | alphanumeric | Khliehriat | Meghalaya | oui | East Jaintia Hills. Absent de la liste de Wikipédia en anglais ; trafficchallan renvoie à megtransport.gov.in, vehiclesdb à une source administrative. |
-| MN 01 | prefix | alphanumeric | Imphal West | Manipur | oui |  |
+| MN 01 | prefix | alphanumeric | Imphal Ouest | Manipur | oui |  |
 | MN 02 | prefix | alphanumeric | Churachandpur | Manipur | oui |  |
 | MN 03 | prefix | alphanumeric | Kangpokpi | Manipur | oui |  |
 | MN 04 | prefix | alphanumeric | Thoubal | Manipur | oui |  |
 | MN 05 | prefix | alphanumeric | Bishnupur | Manipur | oui |  |
-| MN 06 | prefix | alphanumeric | Imphal East | Manipur | oui |  |
+| MN 06 | prefix | alphanumeric | Imphal Est | Manipur | oui |  |
 | MN 07 | prefix | alphanumeric | Ukhrul | Manipur | oui |  |
 | MN 08 | prefix | alphanumeric | Senapati | Manipur | oui |  |
 | MP 04 | prefix | alphanumeric | Bhopal | Madhya Pradesh | oui |  |
@@ -1162,13 +1166,13 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | MZ 07 | prefix | alphanumeric | Lawngtlai | Mizoram | oui |  |
 | MZ 08 | prefix | alphanumeric | Mamit | Mizoram | oui |  |
 | NL 01 | prefix | alphanumeric | Kohima | Nagaland | oui |  |
-| NL 02 | prefix | alphanumeric | Mokokchung District | Nagaland | oui |  |
-| NL 03 | prefix | alphanumeric | Tuensang District | Nagaland | oui |  |
-| NL 04 | prefix | alphanumeric | Mon District | Nagaland | oui |  |
-| NL 05 | prefix | alphanumeric | Wokha District | Nagaland | oui |  |
-| NL 06 | prefix | alphanumeric | Zünheboto District | Nagaland | oui |  |
-| NL 07 | prefix | alphanumeric | Chümoukedima District Dimapur District Niuland District | Nagaland | oui |  |
-| NL 08 | prefix | alphanumeric | Phek District | Nagaland | oui |  |
+| NL 02 | prefix | alphanumeric | District de Mokokchung | Nagaland | oui |  |
+| NL 03 | prefix | alphanumeric | District de Tuensang | Nagaland | oui |  |
+| NL 04 | prefix | alphanumeric | District de Mon | Nagaland | oui |  |
+| NL 05 | prefix | alphanumeric | District de Wokha | Nagaland | oui |  |
+| NL 06 | prefix | alphanumeric | District de Zünheboto | Nagaland | oui |  |
+| NL 07 | prefix | alphanumeric | District de Chümoukedima, district de Dimapur, district de Niuland | Nagaland | oui |  |
+| NL 08 | prefix | alphanumeric | District de Phek | Nagaland | oui |  |
 | OD 01 | prefix | alphanumeric | Balasore | Odisha | oui |  |
 | OD 02 | prefix | alphanumeric | Bhubaneswar | Odisha | oui |  |
 | OD 03 | prefix | alphanumeric | Bolangir | Odisha | oui |  |
@@ -1235,10 +1239,6 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | OR 29 | prefix | alphanumeric | Kendrapara | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
 | OR 30 | prefix | alphanumeric | Malkangiri | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
 | OR 31 | prefix | alphanumeric | Subarnapur | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
-| OR 32 | prefix | alphanumeric | Bhanjanagar | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
-| OR 33 | prefix | alphanumeric | Bhubaneswar-II | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
-| OR 34 | prefix | alphanumeric | Jajpur | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
-| OR 35 | prefix | alphanumeric | Talcher | Odisha | non | Historique jusqu'au 31 août 2012 ; le numéro de bureau est resté le même lors du passage de OR à OD. |
 | PB 02 | prefix | alphanumeric | Amritsar (1) | Punjab | oui |  |
 | PB 03 | prefix | alphanumeric | Bathinda | Punjab | oui |  |
 | PB 04 | prefix | alphanumeric | Faridkot | Punjab | oui |  |
@@ -1247,7 +1247,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | PB 07 | prefix | alphanumeric | Hoshiarpur | Punjab | oui |  |
 | PB 08 | prefix | alphanumeric | Jalandhar (1) | Punjab | oui |  |
 | PB 09 | prefix | alphanumeric | Kapurthala | Punjab | oui |  |
-| PB 10 | prefix | alphanumeric | Ludhiana (West) | Punjab | oui |  |
+| PB 10 | prefix | alphanumeric | Ludhiana (Ouest) | Punjab | oui |  |
 | PB 11 | prefix | alphanumeric | Patiala | Punjab | oui |  |
 | PB 12 | prefix | alphanumeric | Rupnagar | Punjab | oui |  |
 | PB 13 | prefix | alphanumeric | Sangrur | Punjab | oui |  |
@@ -1328,7 +1328,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | PB 88 | prefix | alphanumeric | Bhikhiwind | Punjab | oui |  |
 | PB 89 | prefix | alphanumeric | Amritsar (2) | Punjab | oui |  |
 | PB 90 | prefix | alphanumeric | Jalandhar (2) | Punjab | oui |  |
-| PB 91 | prefix | alphanumeric | Ludhiana (East) | Punjab | oui |  |
+| PB 91 | prefix | alphanumeric | Ludhiana (Est) | Punjab | oui |  |
 | PB 92 | prefix | alphanumeric | Amargarh | Punjab | oui |  |
 | PB 93 | prefix | alphanumeric | Lopoke | Punjab | oui |  |
 | PB 99 | prefix | alphanumeric | Dinanagar | Punjab | oui |  |
@@ -1350,7 +1350,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RJ 11 | prefix | alphanumeric | Dholpur | Rajasthan | oui |  |
 | RJ 12 | prefix | alphanumeric | Dungarpur | Rajasthan | oui |  |
 | RJ 13 | prefix | alphanumeric | Sri Ganganagar | Rajasthan | oui |  |
-| RJ 14 | prefix | alphanumeric | Jaipur (South) | Rajasthan | oui |  |
+| RJ 14 | prefix | alphanumeric | Jaipur (Sud) | Rajasthan | oui |  |
 | RJ 15 | prefix | alphanumeric | Jaisalmer | Rajasthan | oui |  |
 | RJ 16 | prefix | alphanumeric | Jalore | Rajasthan | oui |  |
 | RJ 17 | prefix | alphanumeric | Jhalawar | Rajasthan | oui |  |
@@ -1381,7 +1381,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RJ 42 | prefix | alphanumeric | Kishangarh | Rajasthan | oui |  |
 | RJ 43 | prefix | alphanumeric | Phalodi | Rajasthan | oui |  |
 | RJ 44 | prefix | alphanumeric | Sujangarh | Rajasthan | oui |  |
-| RJ 45 | prefix | alphanumeric | Jaipur (North) | Rajasthan | oui |  |
+| RJ 45 | prefix | alphanumeric | Jaipur (Nord) | Rajasthan | oui |  |
 | RJ 46 | prefix | alphanumeric | Bhinmal | Rajasthan | oui |  |
 | RJ 47 | prefix | alphanumeric | Dudu | Rajasthan | oui |  |
 | RJ 48 | prefix | alphanumeric | Kekri | Rajasthan | oui |  |
@@ -1396,7 +1396,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | RJ 57 | prefix | alphanumeric | Sumerpur | Rajasthan | oui |  |
 | RJ 58 | prefix | alphanumeric | Salumbar | Rajasthan | oui |  |
 | RJ 59 | prefix | alphanumeric | Shahpura | Rajasthan | oui |  |
-| RJ 60 | prefix | alphanumeric | Jaipur(Additional) | Rajasthan | oui |  |
+| RJ 60 | prefix | alphanumeric | Jaipur (supplémentaire) | Rajasthan | oui |  |
 | SK 01 | prefix | alphanumeric | Gangtok | Sikkim | oui |  |
 | SK 02 | prefix | alphanumeric | Gyalshing | Sikkim | oui |  |
 | SK 03 | prefix | alphanumeric | Mangan | Sikkim | oui |  |
@@ -1413,7 +1413,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TG 06 | prefix | alphanumeric | Mahbubnagar | Telangana | oui |  |
 | TG 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | oui |  |
 | TG 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | oui |  |
-| TG 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | oui |  |
+| TG 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | oui |  |
 | TG 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | oui |  |
 | TG 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | oui |  |
 | TG 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | oui |  |
@@ -1442,15 +1442,15 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TG 36 | prefix | alphanumeric | Siddipet | Telangana | oui |  |
 | TG 37 | prefix | alphanumeric | Mulugu | Telangana | oui |  |
 | TG 38 | prefix | alphanumeric | Narayanpet | Telangana | oui |  |
-| TN 01 | prefix | alphanumeric | Chennai (Central): Ayanavaram | Tamil Nadu | oui |  |
-| TN 02 | prefix | alphanumeric | Chennai (North West): Anna Nagar | Tamil Nadu | oui |  |
-| TN 03 | prefix | alphanumeric | Chennai (North East): Tondiarpet | Tamil Nadu | oui |  |
-| TN 04 | prefix | alphanumeric | Chennai (East): Royapuram | Tamil Nadu | oui |  |
-| TN 05 | prefix | alphanumeric | Chennai (North): Kolathur | Tamil Nadu | oui |  |
-| TN 06 | prefix | alphanumeric | Chennai (South East): Mandavelli | Tamil Nadu | oui |  |
-| TN 07 | prefix | alphanumeric | Chennai (South): Adyar | Tamil Nadu | oui |  |
-| TN 09 | prefix | alphanumeric | Chennai (West): K. K. Nagar | Tamil Nadu | oui |  |
-| TN 10 | prefix | alphanumeric | Chennai (South West): Virugambakkam | Tamil Nadu | oui |  |
+| TN 01 | prefix | alphanumeric | Chennai (Centre) : Ayanavaram | Tamil Nadu | oui |  |
+| TN 02 | prefix | alphanumeric | Chennai (Nord-Ouest) : Anna Nagar | Tamil Nadu | oui |  |
+| TN 03 | prefix | alphanumeric | Chennai (Nord-Est) : Tondiarpet | Tamil Nadu | oui |  |
+| TN 04 | prefix | alphanumeric | Chennai (Est) : Royapuram | Tamil Nadu | oui |  |
+| TN 05 | prefix | alphanumeric | Chennai (Nord) : Kolathur | Tamil Nadu | oui |  |
+| TN 06 | prefix | alphanumeric | Chennai (Sud-Est) : Mandavelli | Tamil Nadu | oui |  |
+| TN 07 | prefix | alphanumeric | Chennai (Sud) : Adyar | Tamil Nadu | oui |  |
+| TN 09 | prefix | alphanumeric | Chennai (Ouest) : K. K. Nagar | Tamil Nadu | oui |  |
+| TN 10 | prefix | alphanumeric | Chennai (Sud-Ouest) : Virugambakkam | Tamil Nadu | oui |  |
 | TN 11 | prefix | alphanumeric | Tambaram | Tamil Nadu | oui |  |
 | TN 12 | prefix | alphanumeric | Poonamallee | Tamil Nadu | oui |  |
 | TN 13 | prefix | alphanumeric | Ambattur | Tamil Nadu | oui |  |
@@ -1473,36 +1473,36 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 24 | prefix | alphanumeric | Krishnagiri | Tamil Nadu | oui |  |
 | TN 25 | prefix | alphanumeric | Thiruvannamalai | Tamil Nadu | oui |  |
 | TN 27 | prefix | alphanumeric | Salem | Tamil Nadu | non | N'est plus utilisé. |
-| TN 28 | prefix | alphanumeric | Namakkal (North) | Tamil Nadu | oui |  |
+| TN 28 | prefix | alphanumeric | Namakkal (Nord) | Tamil Nadu | oui |  |
 | TN 28Z | prefix | alphanumeric | Rasipuram | Tamil Nadu | oui |  |
 | TN 29 | prefix | alphanumeric | Dharmapuri | Tamil Nadu | oui |  |
 | TN 29W | prefix | alphanumeric | Palacode | Tamil Nadu | oui |  |
 | TN 29Z | prefix | alphanumeric | Harur | Tamil Nadu | oui |  |
-| TN 30 | prefix | alphanumeric | Salem (West) | Tamil Nadu | oui |  |
+| TN 30 | prefix | alphanumeric | Salem (Ouest) | Tamil Nadu | oui |  |
 | TN 30W | prefix | alphanumeric | Omalur | Tamil Nadu | oui |  |
 | TN 31 | prefix | alphanumeric | Cuddalore | Tamil Nadu | oui |  |
 | TN 31Y | prefix | alphanumeric | Neyveli | Tamil Nadu | oui |  |
 | TN 31Z | prefix | alphanumeric | Panruti | Tamil Nadu | oui |  |
 | TN 32 | prefix | alphanumeric | Villupuram | Tamil Nadu | oui |  |
-| TN 33 | prefix | alphanumeric | Erode (East) | Tamil Nadu | oui |  |
+| TN 33 | prefix | alphanumeric | Erode (Est) | Tamil Nadu | oui |  |
 | TN 34 | prefix | alphanumeric | Tiruchengode | Tamil Nadu | oui |  |
 | TN 34M | prefix | alphanumeric | Kumarapalayam | Tamil Nadu | oui |  |
 | TN 36 | prefix | alphanumeric | Gobichettipalayam | Tamil Nadu | oui |  |
 | TN 36W | prefix | alphanumeric | Bhavani | Tamil Nadu | oui |  |
 | TN 36Z | prefix | alphanumeric | Sathyamangalam | Tamil Nadu | oui |  |
-| TN 37 | prefix | alphanumeric | Coimbatore (South) | Tamil Nadu | oui |  |
+| TN 37 | prefix | alphanumeric | Coimbatore (Sud) | Tamil Nadu | oui |  |
 | TN 37Z | prefix | alphanumeric | Sulur | Tamil Nadu | oui |  |
-| TN 38 | prefix | alphanumeric | Coimbatore (North) | Tamil Nadu | oui |  |
-| TN 39 | prefix | alphanumeric | Tirupur (North) | Tamil Nadu | oui |  |
+| TN 38 | prefix | alphanumeric | Coimbatore (Nord) | Tamil Nadu | oui |  |
+| TN 39 | prefix | alphanumeric | Tirupur (Nord) | Tamil Nadu | oui |  |
 | TN 39Z | prefix | alphanumeric | Avinashi | Tamil Nadu | oui |  |
 | TN 40 | prefix | alphanumeric | Mettupalayam | Tamil Nadu | oui |  |
 | TN 41 | prefix | alphanumeric | Pollachi | Tamil Nadu | oui |  |
 | TN 41W | prefix | alphanumeric | Valparai | Tamil Nadu | oui |  |
-| TN 42 | prefix | alphanumeric | Tirupur (South) | Tamil Nadu | oui |  |
+| TN 42 | prefix | alphanumeric | Tirupur (Sud) | Tamil Nadu | oui |  |
 | TN 42Y | prefix | alphanumeric | Kangayam | Tamil Nadu | oui |  |
 | TN 43 | prefix | alphanumeric | Ooty | Tamil Nadu | oui |  |
 | TN 43Z | prefix | alphanumeric | Gudalur | Tamil Nadu | oui |  |
-| TN 45 | prefix | alphanumeric | Tiruchirapalli (West) | Tamil Nadu | oui |  |
+| TN 45 | prefix | alphanumeric | Tiruchirapalli (Ouest) | Tamil Nadu | oui |  |
 | TN 45Z | prefix | alphanumeric | Manapparai | Tamil Nadu | oui |  |
 | TN 46 | prefix | alphanumeric | Perambalur | Tamil Nadu | oui |  |
 | TN 47 | prefix | alphanumeric | Karur | Tamil Nadu | oui |  |
@@ -1520,7 +1520,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 50Z | prefix | alphanumeric | Mannargudi | Tamil Nadu | oui |  |
 | TN 51 | prefix | alphanumeric | Nagapattinam | Tamil Nadu | oui |  |
 | TN 52 | prefix | alphanumeric | Sankagiri | Tamil Nadu | oui |  |
-| TN 54 | prefix | alphanumeric | Salem (East) | Tamil Nadu | oui |  |
+| TN 54 | prefix | alphanumeric | Salem (Est) | Tamil Nadu | oui |  |
 | TN 55 | prefix | alphanumeric | Pudukottai | Tamil Nadu | oui |  |
 | TN 55BQ | prefix | alphanumeric | Alangudi | Tamil Nadu | oui |  |
 | TN 55Y | prefix | alphanumeric | Iluppur | Tamil Nadu | oui |  |
@@ -1529,10 +1529,10 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 57 | prefix | alphanumeric | Dindigul | Tamil Nadu | oui |  |
 | TN 57V | prefix | alphanumeric | Vedasandur | Tamil Nadu | oui |  |
 | TN 57W | prefix | alphanumeric | Batlagundu | Tamil Nadu | oui |  |
-| TN 58 | prefix | alphanumeric | Madurai (South) | Tamil Nadu | oui |  |
+| TN 58 | prefix | alphanumeric | Madurai (Sud) | Tamil Nadu | oui |  |
 | TN 58Y | prefix | alphanumeric | Usilampatti | Tamil Nadu | oui |  |
 | TN 58Z | prefix | alphanumeric | Thirumangalam | Tamil Nadu | oui |  |
-| TN 59 | prefix | alphanumeric | Madurai (North) | Tamil Nadu | oui |  |
+| TN 59 | prefix | alphanumeric | Madurai (Nord) | Tamil Nadu | oui |  |
 | TN 59V | prefix | alphanumeric | Vadipatti | Tamil Nadu | oui |  |
 | TN 59Z | prefix | alphanumeric | Melur | Tamil Nadu | oui |  |
 | TN 60 | prefix | alphanumeric | Theni | Tamil Nadu | oui |  |
@@ -1540,10 +1540,10 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 61 | prefix | alphanumeric | Ariyalur | Tamil Nadu | oui |  |
 | TN 63 | prefix | alphanumeric | Sivaganga | Tamil Nadu | oui |  |
 | TN 63Z | prefix | alphanumeric | Karaikudi | Tamil Nadu | oui |  |
-| TN 64 | prefix | alphanumeric | Madurai (Central) | Tamil Nadu | oui |  |
+| TN 64 | prefix | alphanumeric | Madurai (Centre) | Tamil Nadu | oui |  |
 | TN 65 | prefix | alphanumeric | Ramanathapuram | Tamil Nadu | oui |  |
 | TN 65Z | prefix | alphanumeric | Paramakudi | Tamil Nadu | oui |  |
-| TN 66 | prefix | alphanumeric | Coimbatore (Central) | Tamil Nadu | oui |  |
+| TN 66 | prefix | alphanumeric | Coimbatore (Centre) | Tamil Nadu | oui |  |
 | TN 67 | prefix | alphanumeric | Virudhunagar | Tamil Nadu | oui |  |
 | TN 67W | prefix | alphanumeric | Aruppukottai | Tamil Nadu | oui |  |
 | TN 68 | prefix | alphanumeric | Kumbakonam | Tamil Nadu | oui |  |
@@ -1562,7 +1562,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 78 | prefix | alphanumeric | Dharapuram | Tamil Nadu | oui |  |
 | TN 78M | prefix | alphanumeric | Udumalpet | Tamil Nadu | oui |  |
 | TN 79 | prefix | alphanumeric | Sankarankovil | Tamil Nadu | oui |  |
-| TN 81 | prefix | alphanumeric | Tiruchirapalli (East) | Tamil Nadu | oui |  |
+| TN 81 | prefix | alphanumeric | Tiruchirapalli (Est) | Tamil Nadu | oui |  |
 | TN 81Z | prefix | alphanumeric | Thiruverumbur | Tamil Nadu | oui |  |
 | TN 82 | prefix | alphanumeric | Mayiladuthurai | Tamil Nadu | oui |  |
 | TN 82Z | prefix | alphanumeric | Sirkazhi | Tamil Nadu | oui |  |
@@ -1572,11 +1572,11 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 84 | prefix | alphanumeric | Srivilliputhur | Tamil Nadu | oui |  |
 | TN 84U | prefix | alphanumeric | Rajapalayam | Tamil Nadu | oui |  |
 | TN 85 | prefix | alphanumeric | Kundrathur | Tamil Nadu | oui |  |
-| TN 86 | prefix | alphanumeric | Erode (West) | Tamil Nadu | oui |  |
+| TN 86 | prefix | alphanumeric | Erode (Ouest) | Tamil Nadu | oui |  |
 | TN 87 | prefix | alphanumeric | Sriperumbudur | Tamil Nadu | oui |  |
-| TN 88 | prefix | alphanumeric | Namakkal (South) | Tamil Nadu | oui |  |
+| TN 88 | prefix | alphanumeric | Namakkal (Sud) | Tamil Nadu | oui |  |
 | TN 88Z | prefix | alphanumeric | Paramathi Velur | Tamil Nadu | oui |  |
-| TN 90 | prefix | alphanumeric | Salem (South) | Tamil Nadu | oui |  |
+| TN 90 | prefix | alphanumeric | Salem (Sud) | Tamil Nadu | oui |  |
 | TN 91 | prefix | alphanumeric | Chidambaram | Tamil Nadu | oui |  |
 | TN 91Z | prefix | alphanumeric | Virudhachalam | Tamil Nadu | oui |  |
 | TN 92 | prefix | alphanumeric | Thiruchendur | Tamil Nadu | oui |  |
@@ -1587,7 +1587,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TN 96 | prefix | alphanumeric | Kovilpatti | Tamil Nadu | oui |  |
 | TN 97 | prefix | alphanumeric | Arani | Tamil Nadu | oui |  |
 | TN 97Z | prefix | alphanumeric | Cheyyar | Tamil Nadu | oui |  |
-| TN 99 | prefix | alphanumeric | Coimbatore (West) | Tamil Nadu | oui |  |
+| TN 99 | prefix | alphanumeric | Coimbatore (Ouest) | Tamil Nadu | oui |  |
 | TR 01 | prefix | alphanumeric | Agartala | Tripura | oui |  |
 | TR 02 | prefix | alphanumeric | Kailasahar | Tripura | oui |  |
 | TR 03 | prefix | alphanumeric | Udaipur | Tripura | oui |  |
@@ -1604,7 +1604,7 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 06. Les plaques TS existantes restent valables. |
 | TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 07. Les plaques TS existantes restent valables. |
 | TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 08. Les plaques TS existantes restent valables. |
-| TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 09. Les plaques TS existantes restent valables. |
+| TS 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 09. Les plaques TS existantes restent valables. |
 | TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 10. Les plaques TS existantes restent valables. |
 | TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 11. Les plaques TS existantes restent valables. |
 | TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | non | Historique jusqu'au 14 mars 2024 ; même numéro de bureau que TG 12. Les plaques TS existantes restent valables. |
@@ -1758,102 +1758,102 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 | UP 94 | prefix | alphanumeric | Lalitpur | Uttar Pradesh | oui |  |
 | UP 95 | prefix | alphanumeric | Mahoba | Uttar Pradesh | oui |  |
 | UP 96 | prefix | alphanumeric | Chitrakoot Dham | Uttar Pradesh | oui |  |
-| WB 01 | prefix | alphanumeric | Beltala (two Wheelers) | West Bengal | oui |  |
-| WB 02 | prefix | alphanumeric | Beltala (four Wheelers private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 03 | prefix | alphanumeric | Beltala (commercial goods carriages) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 04 | prefix | alphanumeric | Beltala (commercial passenger vehicles) | West Bengal | oui |  |
-| WB 05 | prefix | alphanumeric | Kasba (commercial vehicles) | West Bengal | oui |  |
-| WB 06 | prefix | alphanumeric | Kasba (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 07 | prefix | alphanumeric | Salt Lake (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 08 | prefix | alphanumeric | Salt Lake (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 09 | prefix | alphanumeric | Behala (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 10 | prefix | alphanumeric | Behala (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 11 | prefix | alphanumeric | Howrah (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 12 | prefix | alphanumeric | Howrah (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 13 | prefix | alphanumeric | Uluberia (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 14 | prefix | alphanumeric | Uluberia (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 15 | prefix | alphanumeric | Chinsurah (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 16 | prefix | alphanumeric | Chinsurah (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 17 | prefix | alphanumeric | Serampore (commercial vehicles) | West Bengal | oui |  |
-| WB 18 | prefix | alphanumeric | Serampore (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 19 | prefix | alphanumeric | Alipore (commercial vehicles) | West Bengal | oui |  |
-| WB 20 | prefix | alphanumeric | Alipore (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 21 | prefix | alphanumeric | Basirhat (commercial vehicles) | West Bengal | oui |  |
-| WB 22 | prefix | alphanumeric | Basirhat (private vehicles) | West Bengal | oui |  |
-| WB 23 | prefix | alphanumeric | Barrackpore (commercial vehicles) | West Bengal | oui |  |
-| WB 24 | prefix | alphanumeric | Barrackpore (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 25 | prefix | alphanumeric | Barasat (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 26 | prefix | alphanumeric | Barasat (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 27 | prefix | alphanumeric | Bangaon (commercial vehicles) | West Bengal | oui |  |
-| WB 28 | prefix | alphanumeric | Bangaon (private vehicles) | West Bengal | oui |  |
-| WB 29 | prefix | alphanumeric | Tamluk (commercial vehicles) | West Bengal | oui |  |
-| WB 30 | prefix | alphanumeric | Tamluk (private vehicles) | West Bengal | oui |  |
-| WB 31 | prefix | alphanumeric | Contai (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 32 | prefix | alphanumeric | Contai (private vehicles) | West Bengal | oui |  |
-| WB 33 | prefix | alphanumeric | Medinipur (commercial vehicles) | West Bengal | oui |  |
-| WB 34 | prefix | alphanumeric | Medinipur (private vehicles) | West Bengal | oui |  |
-| WB 35 | prefix | alphanumeric | Kharagpur (commercial vehicles) | West Bengal | oui |  |
-| WB 36 | prefix | alphanumeric | Kharagpur (private vehicles) | West Bengal | oui |  |
-| WB 37 | prefix | alphanumeric | Asansol (commercial vehicles) | West Bengal | oui |  |
-| WB 38 | prefix | alphanumeric | Asansol (private vehicles) | West Bengal | oui |  |
-| WB 39 | prefix | alphanumeric | Durgapur (commercial vehicles), also SBSTC buses are registered here. | West Bengal | oui |  |
-| WB 40 | prefix | alphanumeric | Durgapur (private vehicles) | West Bengal | oui |  |
-| WB 41 | prefix | alphanumeric | Bardhaman (commercial vehicles) | West Bengal | oui |  |
-| WB 42 | prefix | alphanumeric | Bardhaman (private vehicles) | West Bengal | oui |  |
-| WB 43 | prefix | alphanumeric | Kalna (commercial vehicles) | West Bengal | oui |  |
-| WB 44 | prefix | alphanumeric | Kalna (private vehicles) | West Bengal | oui |  |
-| WB 45 | prefix | alphanumeric | Rampurhat (commercial vehicles) | West Bengal | oui |  |
-| WB 46 | prefix | alphanumeric | Rampurhat (private vehicles) | West Bengal | oui |  |
-| WB 47 | prefix | alphanumeric | Bolpur (commercial vehicles) | West Bengal | oui |  |
-| WB 48 | prefix | alphanumeric | Bolpur (private vehicles) | West Bengal | oui |  |
-| WB 49 | prefix | alphanumeric | Jhargram (commercial vehicles) | West Bengal | oui |  |
-| WB 50 | prefix | alphanumeric | Jhargram (private vehicles) | West Bengal | oui |  |
-| WB 51 | prefix | alphanumeric | Krishnanagar (commercial vehicles) | West Bengal | oui |  |
-| WB 52 | prefix | alphanumeric | Krishnanagar (private vehicles) | West Bengal | oui |  |
-| WB 53 | prefix | alphanumeric | Birbhum (commercial vehicles) | West Bengal | oui |  |
-| WB 54 | prefix | alphanumeric | Birbhum (private vehicles) | West Bengal | oui |  |
-| WB 55 | prefix | alphanumeric | Purulia (commercial vehicles) | West Bengal | oui |  |
-| WB 56 | prefix | alphanumeric | Purulia (private vehicles) | West Bengal | oui |  |
-| WB 57 | prefix | alphanumeric | Murshidabad (commercial vehicles) | West Bengal | oui |  |
-| WB 58 | prefix | alphanumeric | Murshidabad (private vehicles) | West Bengal | oui |  |
-| WB 59 | prefix | alphanumeric | Raiganj (commercial vehicles) | West Bengal | oui |  |
-| WB 60 | prefix | alphanumeric | Raiganj (private vehicles) | West Bengal | oui |  |
-| WB 61 | prefix | alphanumeric | Balurghat (commercial vehicles) | West Bengal | oui |  |
-| WB 62 | prefix | alphanumeric | Balurghat (private vehicles) | West Bengal | oui |  |
-| WB 63 | prefix | alphanumeric | Cooch Behar (commercial vehicles), also NBSTC buses are registered here. | West Bengal | oui |  |
-| WB 64 | prefix | alphanumeric | Cooch Behar (private vehicles) | West Bengal | oui |  |
-| WB 65 | prefix | alphanumeric | Malda City (commercial vehicles) | West Bengal | oui |  |
-| WB 66 | prefix | alphanumeric | Malda City (private vehicles) | West Bengal | oui |  |
-| WB 67 | prefix | alphanumeric | Bankura (commercial vehicles) | West Bengal | oui |  |
-| WB 68 | prefix | alphanumeric | Bankura (private vehicles) | West Bengal | oui |  |
-| WB 69 | prefix | alphanumeric | Alipurduar (commercial vehicles) | West Bengal | oui |  |
-| WB 70 | prefix | alphanumeric | Alipurduar (private vehicles) | West Bengal | oui |  |
-| WB 71 | prefix | alphanumeric | Jalpaiguri (commercial vehicles) | West Bengal | oui |  |
-| WB 72 | prefix | alphanumeric | Jalpaiguri (private vehicles) | West Bengal | oui |  |
-| WB 73 | prefix | alphanumeric | Siliguri (commercial vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 74 | prefix | alphanumeric | Siliguri (private vehicles) | West Bengal | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
-| WB 75 | prefix | alphanumeric | Katwa (private and commercial vehicles) | West Bengal | oui |  |
-| WB 76 | prefix | alphanumeric | Darjeeling (commercial vehicles) | West Bengal | oui |  |
-| WB 77 | prefix | alphanumeric | Darjeeling (private vehicles) | West Bengal | oui |  |
-| WB 78 | prefix | alphanumeric | Kalimpong (commercial vehicles) | West Bengal | oui |  |
-| WB 79 | prefix | alphanumeric | Kalimpong (private vehicles) | West Bengal | oui |  |
-| WB 80 | prefix | alphanumeric | Manbazar (private and commercial vehicles) | West Bengal | oui |  |
-| WB 81 | prefix | alphanumeric | Raghunathpur (commercial vehicles) | West Bengal | oui |  |
-| WB 82 | prefix | alphanumeric | Raghunathpur (private vehicles) | West Bengal | oui |  |
-| WB 83 | prefix | alphanumeric | Chanchal (commercial vehicles) | West Bengal | oui |  |
-| WB 84 | prefix | alphanumeric | Chanchal (private vehicles) | West Bengal | oui |  |
-| WB 85 | prefix | alphanumeric | Mathabhanga (commercial vehicles) | West Bengal | oui |  |
-| WB 86 | prefix | alphanumeric | Mathabhanga (private vehicles) | West Bengal | oui |  |
-| WB 87 | prefix | alphanumeric | Bishnupur (commercial vehicles) | West Bengal | oui |  |
-| WB 88 | prefix | alphanumeric | Bishnupur (private vehicles) | West Bengal | oui |  |
-| WB 89 | prefix | alphanumeric | Kalyani (commercial vehicles) | West Bengal | oui |  |
-| WB 90 | prefix | alphanumeric | Kalyani (private vehicles) | West Bengal | oui |  |
-| WB 91 | prefix | alphanumeric | Islampur (commercial vehicles) | West Bengal | oui |  |
-| WB 92 | prefix | alphanumeric | Islampur (private vehicles) | West Bengal | oui |  |
-| WB 93 | prefix | alphanumeric | Jangipur (commercial vehicles) | West Bengal | oui |  |
-| WB 94 | prefix | alphanumeric | Jangipur (private vehicles) | West Bengal | oui |  |
-| WB 95 | prefix | alphanumeric | Baruipur (commercial vehicles) | West Bengal | oui |  |
-| WB 96 | prefix | alphanumeric | Baruipur (private vehicles) | West Bengal | oui |  |
-| WB 97 | prefix | alphanumeric | Diamond Harbour (commercial vehicles) | West Bengal | oui |  |
-| WB 98 | prefix | alphanumeric | Canning (All vehicles) | West Bengal | oui |  |
-| WB 99 | prefix | alphanumeric | Kandi (Private and Commercial vehicles) | West Bengal | oui |  |
+| WB 01 | prefix | alphanumeric | Beltala (deux-roues) | Bengale-Occidental | oui |  |
+| WB 02 | prefix | alphanumeric | Beltala (véhicules privés à quatre roues) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 03 | prefix | alphanumeric | Beltala (véhicules commerciaux de transport de marchandises) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 04 | prefix | alphanumeric | Beltala (véhicules commerciaux de transport de passagers) | Bengale-Occidental | oui |  |
+| WB 05 | prefix | alphanumeric | Kasba (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 06 | prefix | alphanumeric | Kasba (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 07 | prefix | alphanumeric | Salt Lake (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 08 | prefix | alphanumeric | Salt Lake (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 09 | prefix | alphanumeric | Behala (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 10 | prefix | alphanumeric | Behala (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 11 | prefix | alphanumeric | Howrah (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 12 | prefix | alphanumeric | Howrah (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 13 | prefix | alphanumeric | Uluberia (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 14 | prefix | alphanumeric | Uluberia (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 15 | prefix | alphanumeric | Chinsurah (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 16 | prefix | alphanumeric | Chinsurah (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 17 | prefix | alphanumeric | Serampore (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 18 | prefix | alphanumeric | Serampore (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 19 | prefix | alphanumeric | Alipore (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 20 | prefix | alphanumeric | Alipore (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 21 | prefix | alphanumeric | Basirhat (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 22 | prefix | alphanumeric | Basirhat (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 23 | prefix | alphanumeric | Barrackpore (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 24 | prefix | alphanumeric | Barrackpore (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 25 | prefix | alphanumeric | Barasat (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 26 | prefix | alphanumeric | Barasat (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 27 | prefix | alphanumeric | Bangaon (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 28 | prefix | alphanumeric | Bangaon (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 29 | prefix | alphanumeric | Tamluk (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 30 | prefix | alphanumeric | Tamluk (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 31 | prefix | alphanumeric | Contai (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 32 | prefix | alphanumeric | Contai (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 33 | prefix | alphanumeric | Medinipur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 34 | prefix | alphanumeric | Medinipur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 35 | prefix | alphanumeric | Kharagpur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 36 | prefix | alphanumeric | Kharagpur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 37 | prefix | alphanumeric | Asansol (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 38 | prefix | alphanumeric | Asansol (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 39 | prefix | alphanumeric | Durgapur (véhicules commerciaux) ; les bus de la SBSTC y sont également immatriculés. | Bengale-Occidental | oui |  |
+| WB 40 | prefix | alphanumeric | Durgapur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 41 | prefix | alphanumeric | Bardhaman (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 42 | prefix | alphanumeric | Bardhaman (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 43 | prefix | alphanumeric | Kalna (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 44 | prefix | alphanumeric | Kalna (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 45 | prefix | alphanumeric | Rampurhat (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 46 | prefix | alphanumeric | Rampurhat (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 47 | prefix | alphanumeric | Bolpur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 48 | prefix | alphanumeric | Bolpur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 49 | prefix | alphanumeric | Jhargram (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 50 | prefix | alphanumeric | Jhargram (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 51 | prefix | alphanumeric | Krishnanagar (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 52 | prefix | alphanumeric | Krishnanagar (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 53 | prefix | alphanumeric | Birbhum (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 54 | prefix | alphanumeric | Birbhum (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 55 | prefix | alphanumeric | Purulia (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 56 | prefix | alphanumeric | Purulia (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 57 | prefix | alphanumeric | Murshidabad (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 58 | prefix | alphanumeric | Murshidabad (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 59 | prefix | alphanumeric | Raiganj (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 60 | prefix | alphanumeric | Raiganj (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 61 | prefix | alphanumeric | Balurghat (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 62 | prefix | alphanumeric | Balurghat (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 63 | prefix | alphanumeric | Cooch Behar (véhicules commerciaux) ; les bus de la NBSTC y sont également immatriculés. | Bengale-Occidental | oui |  |
+| WB 64 | prefix | alphanumeric | Cooch Behar (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 65 | prefix | alphanumeric | Ville de Malda (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 66 | prefix | alphanumeric | Ville de Malda (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 67 | prefix | alphanumeric | Bankura (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 68 | prefix | alphanumeric | Bankura (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 69 | prefix | alphanumeric | Alipurduar (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 70 | prefix | alphanumeric | Alipurduar (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 71 | prefix | alphanumeric | Jalpaiguri (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 72 | prefix | alphanumeric | Jalpaiguri (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 73 | prefix | alphanumeric | Siliguri (véhicules commerciaux) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 74 | prefix | alphanumeric | Siliguri (véhicules privés) | Bengale-Occidental | non | Retiré ; la liste de Wikipédia signale l'abandon ou le remplacement de cette série. |
+| WB 75 | prefix | alphanumeric | Katwa (véhicules privés et commerciaux) | Bengale-Occidental | oui |  |
+| WB 76 | prefix | alphanumeric | Darjeeling (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 77 | prefix | alphanumeric | Darjeeling (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 78 | prefix | alphanumeric | Kalimpong (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 79 | prefix | alphanumeric | Kalimpong (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 80 | prefix | alphanumeric | Manbazar (véhicules privés et commerciaux) | Bengale-Occidental | oui |  |
+| WB 81 | prefix | alphanumeric | Raghunathpur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 82 | prefix | alphanumeric | Raghunathpur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 83 | prefix | alphanumeric | Chanchal (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 84 | prefix | alphanumeric | Chanchal (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 85 | prefix | alphanumeric | Mathabhanga (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 86 | prefix | alphanumeric | Mathabhanga (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 87 | prefix | alphanumeric | Bishnupur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 88 | prefix | alphanumeric | Bishnupur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 89 | prefix | alphanumeric | Kalyani (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 90 | prefix | alphanumeric | Kalyani (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 91 | prefix | alphanumeric | Islampur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 92 | prefix | alphanumeric | Islampur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 93 | prefix | alphanumeric | Jangipur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 94 | prefix | alphanumeric | Jangipur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 95 | prefix | alphanumeric | Baruipur (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 96 | prefix | alphanumeric | Baruipur (véhicules privés) | Bengale-Occidental | oui |  |
+| WB 97 | prefix | alphanumeric | Diamond Harbour (véhicules commerciaux) | Bengale-Occidental | oui |  |
+| WB 98 | prefix | alphanumeric | Canning (tous véhicules) | Bengale-Occidental | oui |  |
+| WB 99 | prefix | alphanumeric | Kandi (véhicules privés et commerciaux) | Bengale-Occidental | oui |  |

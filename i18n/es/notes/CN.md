@@ -12,7 +12,7 @@ Desde la serie de 1992 (en todo el país a partir de 1994, norma GA 36), el prim
 
 ## Casos especiales
 - `青O`: se asigna al público desde agosto de 2010, primero en Xining. dataonmap sigue recogiendo el código como serie de la policía.
-- `沪R`: la página de la ciudad de Chongming y la Wikipedia en inglés mencionan el código insular; la lista china de placas civiles y dataonmap no lo recogen.
+- `沪R`: la página de la ciudad de Chongming y la Wikipedia en inglés mencionan el código insular; el artículo de la Wikipedia en chino sobre placas civiles y dataonmap no lo recogen.
 - Chongqing: desde el 18 de mayo de 2017, `渝A`, `渝B` y `渝D` pueden elegirse en toda la ciudad. Según la Wikipedia en chino, `渝C`, `渝F`, `渝G` y `渝H` dejaron de asignarse hacia 2018. La Wikipedia en inglés, en cambio, indica que estas letras también pueden elegirse libremente.
 - `30`, `60` y `90` estaban reservados para Taiwán. El incremento de más 60 se ordenó en 1983 para provincias y ciudades; no todas las provincias agotaron la serie.
 

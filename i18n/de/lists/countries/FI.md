@@ -38,7 +38,7 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe 1915–1989. Erster Kennbuchstabe der Stadt Helsinki. |
+| A | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe 1922–1989. Erster Kennbuchstabe der Stadt Helsinki, dort bereits ab 1915 auf städtischen Schildern verwendet. |
 | B | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe ca. 1952–1989. |
 | C | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe Anfang der 1960er Jahre. Selten (Serien CA, CB, CE); CC/CD waren Diplomaten vorbehalten. |
 | E | prefix | letters | Turun ja Porin lääni | Finnland | nein | Historisch: Provinzbuchstabe ca. 1954–1989. |

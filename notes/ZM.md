@@ -4,6 +4,6 @@
 
 **Historical:** Northern Rhodesia and the 1964 series, prefix codes of the registration offices. Where the 1964 page gives only the province, the more precise name from the Northern Rhodesian table is used. From 1975 the same letter may have a different meaning; the records are distinguished by period and note.
 
-**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code confuse the third serial letter with the district.
+**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code treat the first letter, which is a serial letter, as part of the district code.
 
 **Gaps:** `EF`, `EV` and `EZ` appear in the tables without area names and have been omitted. `BG` and `MB` are mentioned, but with no meaning given. The English Wikipedia page contains no list of codes.

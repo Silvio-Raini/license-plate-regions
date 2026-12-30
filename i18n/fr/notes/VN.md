@@ -16,7 +16,7 @@ L'immatriculation relève du ministère de la Sécurité publique. Les deux prem
 - Codes réservés et jamais attribués : 42, 44, 45, 46, 87, 91, 96.
 
 ## Lacunes
-- Période coloniale française : codes de localité à trois lettres (XXX1111) ; aucune liste complète n'a été trouvée.
+- Période coloniale française : codes régionaux à une ou deux lettres ; aucune liste complète n'a été trouvée.
 - 1978–1984 : plaques comportant des chiffres et trois lettres du nom de la ville ; aucune liste complète des codes alphabétiques n'a été trouvée.
-- L'hypothèse selon laquelle le 48 désignait déjà Bình Thuận avant la création de Đắk Nông (2004) et le 27 appartenait à Lai Châu avant la création de Điện Biên n'est qu'évoquée dans une source compilée plus ancienne et n'a pas été retenue.
-- L'indication selon laquelle le 40 aurait été un code de Hà Tây avant 2014 contredit l'attribution officielle du 33 à Hà Tây et n'a pas été retenue.
+- L'hypothèse selon laquelle le 48 désignait déjà Bình Thuận avant la création de Đắk Nông (2004) et le 27 appartenait à Lai Châu avant la création de Điện Biên n'est qu'évoquée dans une liste de collectionneur plus ancienne et n'a pas été retenue.
+- L'indication selon laquelle le code 40, attribué à Hà Nội depuis 2014, aurait auparavant été un code de Hà Tây contredit l'attribution officielle du 33 à Hà Tây et n'a pas été retenue.

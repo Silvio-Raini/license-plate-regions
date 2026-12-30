@@ -1,7 +1,7 @@
 # Philippines (PH)
 
 ## Système actuel
-Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Pour les motos, c'est la première lettre, quelle que soit sa position. Metro Manila utilise N, P, Q, T, U et X. S désigne le gouvernement et n'est pas un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales porte la même lettre régionale.
+Depuis la série 2018, la première lettre des voitures particulières indique la région de première immatriculation. Pour les motos, c'est la première lettre, quelle que soit sa position. Metro Manila utilise N, P, Q, T, U et X. S désigne le gouvernement et n'est pas un code régional. Depuis 2024, la deuxième lettre des plaques gouvernementales indique la région, avec les mêmes lettres régionales.
 
 ## Jeu de données
 - Lettres régionales actuelles, vérifiées par rapport à Wikipédia en anglais et à AutoIndustriya (2023). Pour les motos, la lettre régionale est la première lettre, même si elle ne se trouve pas au début.

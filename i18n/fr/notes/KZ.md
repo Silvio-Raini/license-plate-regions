@@ -9,6 +9,6 @@
 - Le gouvernement, la police, l'armée et les diplomates sont omis.
 
 **Lacunes / incertitudes :**
-- Les décrets consultés ne précisent pas quel code les habitants des nouveaux oblasts ont reçu entre 2022 et juillet 2026.
+- Selon le ministère de l'Intérieur (cité par zakon.kz), les codes 18–20 sont attribués dans les nouveaux oblasts depuis septembre 2022 ; parmi les décrets consultés, ils n'apparaissent qu'avec l'arrêté n° 484 du 9 juillet 2026.
 - Les codes à trois chiffres pour étrangers utilisés jusqu'en 2012 ne figurent que dans Wikipédia en russe. 605 et 617 y sont chacun attribués à deux régions.
 - Les abréviations soviétiques suivent Wikipédia en russe et en allemand. Les abréviations divergentes de Wikipédia en anglais (entre autres ГУ, ЗК, КЩ, ЮК) ne sont pas incluses.

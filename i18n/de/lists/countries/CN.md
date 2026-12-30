@@ -22,7 +22,7 @@ Seit der Serie von 1992 (landesweit ab 1994, Standard GA 36): erstes Zeichen ist
 
 ## Sonderfälle
 - `青O`: seit August 2010 öffentlich vergeben, zuerst in Xining. dataonmap führt den Code noch als Polizeiserie.
-- `沪R`: Stadtseite Chongming und englische Wikipedia nennen den Inselcode; die chinesische Liste der Zivilkennzeichen und dataonmap führen ihn nicht.
+- `沪R`: Stadtseite Chongming und englische Wikipedia nennen den Inselcode; der Artikel der chinesischen Wikipedia über Zivilkennzeichen und dataonmap führen ihn nicht.
 - Chongqing: seit 18. Mai 2017 sind `渝A`, `渝B` und `渝D` stadtweit wählbar. `渝C`, `渝F`, `渝G` und `渝H` sind laut chinesischer Wikipedia um 2018 nicht mehr neu vergeben worden. Die englische Wikipedia nennt dagegen eine freie Wahl auch dieser Buchstaben.
 - `30`, `60` und `90` waren für Taiwan reserviert. Der Zuschlag plus 60 wurde 1983 für Provinzen und Städte angeordnet; nicht jede Provinz hat die Serie ausgeschöpft.
 
@@ -93,7 +93,7 @@ Seit der Serie von 1992 (landesweit ab 1994, Standard GA 36): erstes Zeichen ist
 | 沪L | prefix | letters | Shanghai | China | ja | Stadtgebiet Shanghai. |
 | 沪M | prefix | letters | Shanghai | China | ja | Stadtgebiet Shanghai. |
 | 沪N | prefix | letters | Shanghai | China | ja | Stadtgebiet Shanghai. |
-| 沪R | prefix | letters | Chongming | Shanghai | ja | Chongming, Changxing und Hengsha; Fahrzeuge dürfen die drei Inseln nicht verlassen. Die Stadtseite von Chongming und die englische Wikipedia nennen den Code; die chinesische Wikipedia der Zivilkennzeichen und dataonmap führen ihn in der Shanghai-Liste nicht. Einzelne Berichte nennen die Serie als auslaufend. |
+| 沪R | prefix | letters | Chongming | Shanghai | ja | Chongming, Changxing und Hengsha; Fahrzeuge dürfen die drei Inseln nicht verlassen. Die Stadtseite von Chongming und die englische Wikipedia nennen den Code; der Artikel der chinesischen Wikipedia über Zivilkennzeichen und dataonmap führen ihn in der Shanghai-Liste nicht. Einzelne Berichte nennen die Serie als auslaufend. |
 | 沪C·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | ja | Motorradserie der drei Inseln; Fahrt außerhalb der Inseln verboten. Seit 1987, erste Stelle der Laufnummer R. |
 | 沪D·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | ja | Motorradserie der drei Inseln; Fahrt außerhalb der Inseln verboten. |
 | 沪E·R | prefix | letters | Chongming, Changxing und Hengsha | Shanghai | ja | Motorradserie der drei Inseln; Fahrt außerhalb der Inseln verboten. |
@@ -474,7 +474,7 @@ Seit der Serie von 1992 (landesweit ab 1994, Standard GA 36): erstes Zeichen ist
 | 新N | prefix | letters | Aksu | Xinjiang | ja | Auch Aral. |
 | 新P | prefix | letters | Kizilsu | Xinjiang | ja |  |
 | 新Q | prefix | letters | Kashgar | Xinjiang | ja | Ohne Kargilik; auch Tumxuk und Caohu. |
-| 新R | prefix | letters | Hotan | Xinjiang | ja | Auch Kargilik. Die Stadtseite von Kunyu, die chinesische Wikipedia der Zivilkennzeichen und dataonmap ordnen Kunyu 新R zu; die englische Wikipedia nennt 新S, siehe Lücken. |
+| 新R | prefix | letters | Hotan | Xinjiang | ja | Auch Kargilik. Die Stadtseite von Kunyu, der Artikel der chinesischen Wikipedia über Zivilkennzeichen und dataonmap ordnen Kunyu 新R zu; die englische Wikipedia nennt 新S, siehe Lücken. |
 | 琼C·XS | prefix | letters | Sansha | Hainan | ja | Eigener Nummernbereich für Sansha innerhalb der Serie 琼C. Sansha liegt im Südchinesischen Meer; der Gebietsanspruch der Volksrepublik China ist international umstritten. |
 | 港 | suffix | letters | Hongkong | Guangdong | ja | Schlusszeichen auf dem Festland-Zusatzschild 粤Z für Fahrzeuge aus Hongkong. Hongkong ist Sonderverwaltungszone der Volksrepublik China. |
 | 澳 | suffix | letters | Macau | Guangdong | ja | Schlusszeichen auf dem Festland-Zusatzschild 粤Z für Fahrzeuge aus Macau. Macau ist Sonderverwaltungszone der Volksrepublik China. |

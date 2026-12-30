@@ -13,5 +13,5 @@ The 14 zones were dissolved in 2015. Old plates begin with the zone code in Deva
 ## Gaps
 - A complete list of the transport office numbers on the Devanagari provincial plate is lacking. Only the example ०१ for Bagmati is documented.
 - Abbreviations for the other six provinces on the pattern of बा.प्र. are not documented.
-- Numbered province names such as प्रदेश १ from the period before the provinces were named are not documented as a plate list and are not included.
+- For numbered province names such as प्रदेश १ from the period before the provinces were named, no list of the forms used on plates is documented; they are not included.
 - Whether Devanagari provincial plates are still issued for new registrations in 2026 depends on the reported court decision.

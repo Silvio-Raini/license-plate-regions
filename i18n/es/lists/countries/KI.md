@@ -42,12 +42,12 @@
 | XMS | prefix | letters | Kiritimati | Kiribati | no | Histórico. Wikipedia en alemán: XMS antes de 2010, X desde 2010. Otra fuente secundaria indica XMA. |
 | XMA | prefix | letters | Kiritimati | Kiribati | no | Histórico. Solo matriculasdelmundo: XMA para Christmas Island. Wikipedia en alemán da XMS. Se han registrado ambas formas porque las fuentes se contradicen. |
 | BAN | prefix | letters | Banaba | Kiribati | no | Histórico. Solo matriculasdelmundo. worldlicenseplates recoge Banaba como un grupo de placas aparte, pero no da ningún código. |
-| ETC | prefix | letters | North Tarawa | Kiribati | no | Histórico. Solo matriculasdelmundo. Según esa fuente, primera letra E desde 2010. |
-| FTC | prefix | letters | Phoenix Islands | Kiribati | no | Histórico. Solo matriculasdelmundo, que lo atribuye a las Phoenix Islands. Con independencia de ello, FTC está documentado para Funafuti, en Tuvalu. Por ello, su atribución a Kiribati es incierta. |
-| KMA | prefix | letters | Line Islands | Kiribati | no | Histórico. Solo matriculasdelmundo. |
+| ETC | prefix | letters | Tarawa Norte | Kiribati | no | Histórico. Solo matriculasdelmundo. Según esa fuente, primera letra E desde 2010. |
+| FTC | prefix | letters | Islas Fénix | Kiribati | no | Histórico. Solo matriculasdelmundo, que lo atribuye a las Phoenix Islands. Con independencia de ello, FTC está documentado para Funafuti, en Tuvalu. Por ello, su atribución a Kiribati es incierta. |
+| KMA | prefix | letters | Islas de la Línea | Kiribati | no | Histórico. Solo matriculasdelmundo. |
 | NON | prefix | letters | Nonouti | Kiribati | no | Histórico. Solo matriculasdelmundo. |
-| GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | no | Histórico. Histórico: las placas coloniales empezaban por GE. Se aplicaba a la colonia común, a la que también pertenecían las posteriores islas Ellice. |
+| GE | prefix | letters | Islas Gilbert y Ellice | Kiribati | no | Histórico. Histórico: las placas coloniales empezaban por GE. Se aplicaba a la colonia común, a la que también pertenecían las islas Ellice (el futuro Tuvalu). |
 | B | prefix | letters | Betio Town Council | Kiribati | sí | Actual. Primera letra desde 2010. La segunda letra indica la clase de vehículo. |
 | T | prefix | letters | Teinainano Urban Council | Kiribati | sí | Actual. South Tarawa. Primera letra desde 2010. |
 | X | prefix | letters | Kiritimati | Kiribati | sí | Actual. Primera letra desde 2010 según Wikipedia en alemán. |
-| E | prefix | letters | North Tarawa | Kiribati | sí | Actual. matriculasdelmundo: E desde 2010. Wikipedia en alemán no recoge E. |
+| E | prefix | letters | Tarawa Norte | Kiribati | sí | Actual. matriculasdelmundo: E desde 2010. Wikipedia en alemán no recoge E. |

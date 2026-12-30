@@ -14,7 +14,7 @@
 
 ## Aktuelles System
 
-Gewöhnliche Schilder beginnen mit dem Landespräfix `STP`, gefolgt von zwei Ziffernpaaren und einer oder zwei Serienbuchstaben, zum Beispiel `STP-12-34AA`. Ältere Schilder enden nach dem zweiten Ziffernpaar (`STP-00-00`). Die Serienbuchstaben verlängern die laufende Nummer und bezeichnen keinen Distrikt. Das Land gliedert sich in Distrikte und die autonome Region Príncipe; dafür wurde kein eigener Kennzeichencode gefunden. `STP` ist die Landeskennung, kein Regionalcode.
+Gewöhnliche Schilder beginnen mit dem Landespräfix `STP`, gefolgt von zwei Ziffernpaaren und einem oder zwei Serienbuchstaben, zum Beispiel `STP-12-34AA`. Ältere Schilder enden nach dem zweiten Ziffernpaar (`STP-00-00`). Die Serienbuchstaben verlängern die laufende Nummer und bezeichnen keinen Distrikt. Das Land gliedert sich in Distrikte und die autonome Region Príncipe; dafür wurde kein eigener Kennzeichencode gefunden. `STP` ist die Landeskennung, kein Regionalcode.
 
 ## Historisch
 

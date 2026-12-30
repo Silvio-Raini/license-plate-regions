@@ -9,7 +9,7 @@
 
 **Nicht erfasst:**
 - Behördenkürzel AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. Das sind Ministerien und Staatsbetriebe, keine Regionen.
-- Diplomatenserien CC, DC, FC, CCC, DCC, Krone CR und das schildlose Fahrzeug des Generalgouverneurs.
+- Diplomatenserien CC, DC, FC, CCC, DCC, Präfix CR (Crown) und das schildlose Fahrzeug des Generalgouverneurs.
 - MN wurde 1985 in der nationalen Serie übersprungen, weil die Kombination für die Cookinseln reserviert war. Das ist kein neuseeländischer Regionalcode. Malvern County Council hatte 1924 das Kürzel MN; das ist ein eigener historischer Eintrag.
 
 **Lücken:**

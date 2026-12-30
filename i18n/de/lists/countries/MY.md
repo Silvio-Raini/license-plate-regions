@@ -48,7 +48,7 @@ Halbinsel: Staatsbuchstabe + Serienbuchstaben + Nummer. Sarawak: `Q` + Divisions
 | B | prefix | letters | Selangor | Malaysia | ja | Auch in Kuala Lumpur vor 1974 zugelassene Fahrzeuge führen B. |
 | C | prefix | letters | Pahang | Malaysia | ja | Seit 1948 (vorher P). |
 | D | prefix | letters | Kelantan | Malaysia | ja |  |
-| F | prefix | letters | Putrajaya | Malaysia | ja | Seit 2016; Serien werden jährlich neu ausgegeben. |
+| F | prefix | letters | Putrajaya | Malaysia | ja | Seit 2016; jährlich werden neue Serien ausgegeben. |
 | J | prefix | letters | Johor | Malaysia | ja | Seit Juni 2026 erweitertes Format mit Buchstabe am Ende (J 1 J). |
 | K | prefix | letters | Kedah | Malaysia | ja |  |
 | L | prefix | letters | Labuan | Malaysia | ja | Bis 1963 und erneut seit Mitte der 1990er Jahre. |

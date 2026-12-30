@@ -151,7 +151,7 @@ Sources: [BQ](../../sources/BQ.md)
 - No complete current list of prefixes for the Family Islands (Eleuthera, Exuma, Cat Island and others) has been officially published.
 - New Providence prefixes other than AD, AH and AJ are not individually documented.
 - Exact spelling on plates for the islands not listed by OpenVan.
-- Whether current plates still bear NASSAU.
+- NASSAU is not documented in the series issued since 2016, which bears NEW PROVIDENCE; a few older plates with NASSAU were still in use in 2024.
 
 Sources: [BS](../../sources/BS.md)
 
@@ -183,13 +183,13 @@ Sources: [BZ](../../sources/BZ.md)
 
 129 records, all historical. No current geographic codes.
 
-**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential nationwide. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
+**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential within each province or territory. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
 
 **Historical codes recorded:**
 - Nova Scotia 1931–1952: first digit 2–9 = county group. 1952 plates remained valid until 1956; new plates from 1953 onward began with 10.
 - New Brunswick 1931–1936: letter prefix = issuing office. The prefixes were dropped in 1937; after that, offices were supplied with number blocks.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange on 31 March 2021. Passenger car plates never had county codes.
+- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange deadline on 31 March 2021. Passenger car plates never had county codes.
 - Yukon 1976–1981: first letter = place of issue.
 - British Columbia: overflow prefixes 1941–1948, letters of the Totem series 1952–1954, first letter 1970–1972.
 - Alberta 1965: first letter J, K, L.
@@ -282,11 +282,11 @@ Sources: [DM](../../sources/DM.md)
 
 **Current:** Since 2003 (Decreto 726-03), the first letter has indicated the vehicle type, not the province. A 2008 law requiring province names and province colors has not been implemented on the plates in current use.
 
-**Historical:** 1996–2003, format LA-B123. The second letter indicated the Collecturía. Only B = Santo Domingo is documented. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
+**Historical:** 1996–2003, format LA-B123. The second letter indicated the Colecturía. Only B = Santo Domingo is documented. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
 
-**Special cases:** ED and EM are municipal government plates and are not recorded.
+**Special cases:** ED and EM are tax-exempt state plates for vehicles of municipal administrations and are not recorded.
 
-**Gaps:** Complete list of letters for the Collecturías 1996–2003. Older series before 1996 without documented regional letters.
+**Gaps:** Complete list of letters for the Colecturías 1996–2003. Older series before 1996 without documented regional letters.
 
 Sources: [DO](../../sources/DO.md)
 
@@ -316,7 +316,7 @@ Sources: [GD](../../sources/GD.md)
 
 **Not recorded:** `UA` (tax-exempt airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
-**Gaps and contradictions, therefore not included:**
+**Gaps and contradictions (not included, except `12`):**
 - `12`: early lists (authorandbookinfo, nrpl.dk) give Qullissat; dna.nl and the ROADPOL guide give Ilulissat. The record follows the early district list and notes the later assignment.
 - `20`: dna.nl and the ROADPOL guide give both Qaqortoq and Nuuk; a collector's list on nrpl.dk gives Kangerlussuaq.
 - `21`: dna.nl and ROADPOL give Nanortalik; the collector's list gives Nuuk.
@@ -378,7 +378,7 @@ Sources: [GT](../../sources/GT.md)
 
 ## Gaps
 
-- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. No official list without regional codes was found.
+- Global License Plates describes the systems from 1976 onwards, the English Wikipedia from 1999 onwards. No official list without regional codes was found.
 - Sources for the period before 1976 are lacking.
 
 Sources: [HN](../../sources/HN.md)
@@ -747,7 +747,7 @@ States without a record of their own in the JSON file have neither current nor h
 
 ### Historical systems
 
-- Nebraska 1951: letter codes, then numbers again. Stacked 5/9 for Sarpy and 2/1 for Scotts Bluff.
+- Nebraska: letter codes in 1951, then numbers again. Later, stacked county numbers: 5/9 for Sarpy (from the 1972–75 base until 2001) and 2/1 for Scotts Bluff (1976–83 only).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: letter codes, ranges expanded in full.
 - New Jersey 1926–1938: single letters; 1939–1958: two-letter blocks.
 - New Mexico: numbers 1947–1974, then the county name on the upper sticker until after 1996. Cibola was not created until 1981.
@@ -761,7 +761,7 @@ States without a record of their own in the JSON file have neither current nor h
 - In Oklahoma, Tennessee and South Dakota, the same number can refer to different counties depending on the period. Each period is given in `notes`.
 - New Jersey 1939: allaboutlicenseplates and the Moini list differ on several block boundaries. Both assignments are included and marked in `notes`.
 - South Dakota: Wikipedia lists Shannon / Oglala Lakota. allaboutlicenseplates dates the renaming to 2023 and gives the additional codes HG, LC and UO for 1976–1980.
-- Oklahoma stickers: Wikipedia says county abbreviations have appeared on the sticker since 2010 and have not been issued since 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
+- Oklahoma stickers: According to Wikipedia, county abbreviations appeared on the sticker from 2010; they stopped being issued in 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
 - Tennessee: Wikipedia dates the later number blocks to 1976–1983 and 1983–1988, allaboutlicenseplates to 1977–1983 and 1984–1988. The numbers themselves match; the Wikipedia years are used.
 - New York: in the Wikipedia table, CTT appears under both Cattaraugus and St. Lawrence.
 
@@ -896,6 +896,7 @@ Sources: [VI](../../sources/VI.md)
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ### Belize (BZ)
 
@@ -905,6 +906,7 @@ Sources: [VI](../../sources/VI.md)
 - https://globallicenseplates.com/en/countries/belize/region-codes/
 - https://www.dna.nl/belize.htm
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://commons.wikimedia.org/wiki/File:BELIZE_c.2010_-TWIN_TOWNS_LICENSE_PLATE_-SAN_IGNACIO_and_SANTA_ELENA_-_Flickr_-_woody1778a.jpg
 
 ### Canada (CA)
 
@@ -999,6 +1001,7 @@ Sources: [VI](../../sources/VI.md)
 - https://www.diariolibre.com/actualidad/ciudad/el-significado-oculto-de-la-placa-de-su-vehiculo-YF4034076
 - http://plate-planet.com/bodypages/ca-domr.html
 - https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca3364-cmo-se-identifican-las-diferentes-placas-de-los-vehculos-que-circulan-en-el-pas/5f3c17608cd858ce879a590a
+- https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca2031-qu-son-las-placas-exoneradas-estatales/5f3c17668cd858ce879ba760
 
 ### Grenada (GD)
 
@@ -1271,6 +1274,7 @@ Sources: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montana
 - https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Vereinigte_Staaten)
+- https://www.staradvertiser.com/2023/10/01/hawaii-news/kokua-line/kokua-line-will-rainbow-license-plate-be-extended/
 
 ## Part 2
 
@@ -1318,6 +1322,9 @@ Sources: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming
 - https://dot.state.wy.us/home/titles_plates_registration/prefixes.html
 - https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1677/1681/1683
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Passenger
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Branch+Offices
+- https://dlr.sd.gov/lmic/lb/2025/lbart_dec2025_population.aspx
 
 ### St. Vincent and the Grenadines (VC)
 
@@ -1358,7 +1365,7 @@ Sources: [VI](../../sources/VI.md)
 | BB | T | prefix | letters | Saint Thomas | Barbados | yes | Parish letter at the beginning; after 9999, a series letter is added (e.g. MA, XF). |
 | BB | X | prefix | letters | Christ Church | Barbados | yes | Parish letter at the beginning; after 9999, a series letter is added (e.g. MA, XF). |
 | BL | 971 | suffix | numbers | Saint-Barthélemy | France | no | Historical: department code of Guadeloupe until 29 February 2008. From 1962 to 16 June 1978, 971 came first. |
-| BL | SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In isolated cases SB followed 971. |
+| BL | SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In the later format, SB followed 971 in isolated cases. |
 | BL | ZY | embedded | letters | Saint-Barthélemy | France | no | Historical, 15 May 1995 to 2007; series from 11 ZY 971 to 9999 ZY 971. |
 | BL | ZYA | embedded | letters | Saint-Barthélemy | France | no | Historical, 30 April 2007 to 29 February 2008; last series with 971. |
 | BQ | B | prefix | letters | Bonaire | Netherlands | yes | Passenger car plates begin with B; the other prefixes (AB, BF, D, H, MF, TX, V, Z) indicate the vehicle type. |
@@ -1410,7 +1417,7 @@ Sources: [VI](../../sources/VI.md)
 | BZ | BMP | prefix | letters | Belmopan | Cayo | yes | Locality code of the capital, stacked on the left. |
 | BZ | BVO | prefix | letters | Benque Viejo del Carmen | Cayo | yes | Locality code, stacked on the left. |
 | BZ | SI | prefix | letters | San Ignacio | Cayo | yes | On the Twin Towns plate, shared with Santa Elena, SI is on the left and SE on the right. |
-| BZ | SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is to the right of SI. Documented as a separate code only together with SI. |
+| BZ | SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is on the right edge, after the number. Documented as a separate code only together with SI. |
 | BZ | DGA | prefix | letters | Dangriga | Stann Creek | yes | Locality code, also on the optional graphic plate. |
 | BZ | PG | prefix | letters | Punta Gorda | Toledo | yes | Locality code, also on the optional graphic plate. |
 | BZ | CRZ | prefix | letters | Corozal | Belize | no | Historical. Only dna.nl gives CRZ as the old Corozal code alongside the present-day CZL. No second source. |
@@ -1538,12 +1545,12 @@ Sources: [VI](../../sources/VI.md)
 | CA | F | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
 | CA | G | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
 | CA | H | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
-| CA | J | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter mainly for the Lower Mainland. Later J blocks were distributed from New Westminster or nationwide. |
+| CA | J | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter mainly for the Lower Mainland. Later J blocks were distributed from New Westminster or province-wide. |
 | CA | K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Historical 1970–1972: first letter for Okanagan and the Kootenays. As an exception, Cranbrook received the BKA block. |
-| CA | J | prefix | letters | Southern Alberta | Alberta | no | Historical 1965: first letter of the JA–JZ series for southern Alberta. A 1965 Canadian Press report confirms J for southern Alberta. It is not documented whether the meaning was the same in 1968 and 1971. |
-| CA | K | prefix | letters | Calgary | Alberta | no | Historical 1965: first letter of the KA–KZ series for Calgary. A 1965 Canadian Press report confirms K for Calgary. It is not documented whether the meaning was the same in 1968 and 1971. |
-| CA | L | prefix | letters | Edmonton | Alberta | no | Historical 1965: first letter of the LA–LZ series for Edmonton. A 1965 Canadian Press report confirms L for Edmonton. It is not documented whether the meaning was the same in 1968 and 1971. |
-| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, student and special transport: prefix before B, e.g. SJB. Taxi: after the T, e.g. TSJ, embedded in that position. SEETAXI: after SE, e.g. SEA. Private ABC-123 plates carry no province code. |
+| CA | J | prefix | letters | Southern Alberta | Alberta | no | Historical 1965: first letter of the JA–JZ series for southern Alberta. A 1965 Canadian Press report confirms J for southern Alberta. It is not documented whether J had the same meaning in 1968 and 1971. |
+| CA | K | prefix | letters | Calgary | Alberta | no | Historical 1965: first letter of the KA–KZ series for Calgary. A 1965 Canadian Press report confirms K for Calgary. It is not documented whether K had the same meaning in 1968 and 1971. |
+| CA | L | prefix | letters | Edmonton | Alberta | no | Historical 1965: first letter of the LA–LZ series for Edmonton. A 1965 Canadian Press report confirms L for Edmonton. It is not documented whether L had the same meaning in 1968 and 1971. |
+| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, student and special transport: prefix before B, e.g. SJB. Taxi: after the T, e.g. TSJ, embedded in that position. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
 | CR | A | prefix | letters | Alajuela | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B, e.g. AB. Taxi: after T. SEETAXI: after SE, e.g. SEA. Private ABC-123 plates carry no province code. |
 | CR | C | prefix | letters | Cartago | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B. Taxi: after T. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
 | CR | H | prefix | letters | Heredia | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B. Taxi: after T. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
@@ -1570,7 +1577,7 @@ Sources: [VI](../../sources/VI.md)
 | CU | Z | embedded | letters | Matanzas | Cuba | no | Historical 1974–1978: private vehicles ZA–ZZ. |
 | CU | L | embedded | letters | Las Villas | Cuba | no | Historical 1974–1978: state vehicles LA–LZ. |
 | CU | Y | embedded | letters | Camagüey | Cuba | no | Historical 1974–1978: private vehicles YA–YZ. |
-| DO | B | embedded | letters | Santo Domingo | Dominican Republic | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Collecturías is lacking. |
+| DO | B | embedded | letters | Santo Domingo | Dominican Republic | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Colecturías is lacking. |
 | GL | 01 | embedded | numbers | Nanortalik | Kommune Kujalleq | no | Historical: police district, two-digit number after G (1968–1976) or GR (from 1976). District marking ended in 2016. |
 | GL | 02 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Historical: police district. Old Danish name: Julianehåb. District marking ended in 2016. |
 | GL | 03 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Historical: police district. Older spelling: Narssaq. District marking ended in 2016. |
@@ -1884,23 +1891,23 @@ Sources: [VI](../../sources/VI.md)
 | MX | Z | suffix | letters | Zacatecas | México | no | Historical, used as a suffix in 1962–63. The same abbreviations were used as prefixes again in 1964–65. Series observed by Turnbull. A single collector source. The Distrito Federal remained purely numeric. |
 | MX | A | prefix | letters | Aguascalientes | México | no | Historical, 1940–1953, passenger cars. Observed in 1940 and 1942–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | B | prefix | letters | Baja California | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | C | prefix | letters | Coahuila | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1942, 1943, 1945 and 1947–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | C | prefix | letters | Coahuila | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1942, 1943, 1945 and 1947–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | D | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940–1949, among other years. From 1951 the DF again used purely numeric passenger car series. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | E | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940, 1943, 1945 and 1947, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | F | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940, 1941, 1943, 1944, 1947 and 1950, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Observed for both states in 1947–1950, among other years. The origin of an individual plate often cannot be determined. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | H | prefix | letters | Hidalgo | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941 and 1949–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | H | prefix | letters | Hidalgo | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941 and 1949–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | J | prefix | letters | Jalisco | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1947 and 1950–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | K | prefix | letters | Chihuahua | México | no | Historical, 1940–1953, passenger cars. Observed in 1941–1953, among other years. Only assumed for 1940; this assumption has not been adopted. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | L | prefix | letters | Nuevo León | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941, 1946–1950, 1952 and 1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | M | prefix | letters | Estado de México | México | no | Historical, 1940–1953, passenger cars. Observed in 1941, 1943–1945, 1947–1951 and 1953, among other years. Only assumed for 1940. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | N | prefix | letters | Nayarit | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1946 and 1949–1950, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | K | prefix | letters | Chihuahua | México | no | Historical, 1940–1953, passenger cars. Observed in 1941–1953. Only assumed for 1940; this assumption has not been adopted. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | L | prefix | letters | Nuevo León | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941, 1946–1950, 1952 and 1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | M | prefix | letters | Estado de México | México | no | Historical, 1940–1953, passenger cars. Observed in 1941, 1943–1945, 1947–1951 and 1953. Only assumed for 1940. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | N | prefix | letters | Nayarit | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1946 and 1949–1950. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | O | prefix | letters | Oaxaca | México | no | Historical, 1940–1953, passenger cars. Observed in 1947 and 1950–1951, as well as 1953. Not sighted for 1940–1946. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Both states have been observed with P, Puebla in the low number range and San Luis Potosí in the high one. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Querétaro observed in 1951–1952, Quintana Roo in 1952 with Q10-033. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | S | prefix | letters | Sonora | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1943 and 1947–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | S | prefix | letters | Sonora | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1943 and 1947–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | T | prefix | letters | Tamaulipas | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | U | prefix | letters | Durango | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1953, among other years. Only assumed for 1940–1941. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | U | prefix | letters | Durango | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1953. Only assumed for 1940–1941. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | V | prefix | letters | Chiapas / Veracruz | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Chiapas observed in 1949, Veracruz in 1948 and 1951. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | X | prefix | letters | Sinaloa | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1946 and 1949–1951, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Morelos, Colima, Yucatán and Campeche have been observed with Y in certain years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
@@ -49538,25 +49545,25 @@ Sources: [VI](../../sources/VI.md)
 | US | K | prefix | letters | Kauaʻi County | Hawaii | yes | Current: initial letter K. |
 | US | M | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. |
 | US | L | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. L since 1951. |
-| US | A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
+| US | A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
 | US | O | embedded | letters | City and County of Honolulu | Hawaii | no | 1940: Honolulu used O as the second letter and the numbers 5000–9999. |
 | US | H | embedded | letters | Hawaiʻi County | Hawaii | no | 1940: Hawaiʻi County used H and the numbers 2000–2999. The current prefix record is separate. |
 | US | M | embedded | letters | Maui County | Hawaii | no | 1940: Maui County used M and the numbers 3000–3999. |
@@ -61125,26 +61132,26 @@ Sources: [VI](../../sources/VI.md)
 | US | LT | prefix | letters | Ocean County | New Jersey | no | LT for Ocean County 1952–1958 according to allaboutlicenseplates. |
 | US | ZV | prefix | letters | Cape May County | New Jersey | no | ZV for Cape May County 1939–1945 according to allaboutlicenseplates. Moini lists ZV–ZZ for Cape May in 1939. |
 | US | ZV | prefix | letters | Cumberland County | New Jersey | no | ZV for Cumberland County 1949–1958 according to allaboutlicenseplates. |
-| US | AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
+| US | AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
 | US | LU | prefix | letters | Mercer County | New Jersey | no | Moini 1939: LA–LU for Mercer. allaboutlicenseplates: LU–LZ for Ocean. |
 | US | SI | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
 | US | SJ | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
-| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
+| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
 | US | WS | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
 | US | YA | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
 | US | YB | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
@@ -84336,7 +84343,7 @@ Sources: [VI](../../sources/VI.md)
 | US | 65 | prefix | numbers | Oglala Lakota County | South Dakota | yes | County number 1956–1975 and again since 1987; current. Wikipedia lists Shannon / Oglala Lakota; allaboutlicenseplates gives 2023 for the renaming. |
 | US | SN | prefix | letters | Oglala Lakota County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | US | Shannon | prefix | letters | Oglala Lakota County | South Dakota | no | County name on a sticker at the top, 1981–1986. The sticker period predates the renaming; Wikipedia gives Shannon. |
-| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975 and again since 1987; historical. County until 1983, then absorbed into Jackson County. |
+| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975; historical. County until 1983, then absorbed into Jackson County. The number was dropped when county numbers were reintroduced in 1987. |
 | US | WB | prefix | letters | Washabaugh County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | US | 67 | prefix | numbers | Todd County | South Dakota | yes | County number 1956–1975 and again since 1987; current. |
 | US | TD | prefix | letters | Todd County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |

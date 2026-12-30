@@ -4,6 +4,6 @@
 
 **Historisch:** Nordrhodesien und die Serie 1964, Präfixcodes der Zulassungsstellen. Wo die Seite von 1964 nur die Provinz nennt, gilt der genauere Name der nordrhodesischen Tabelle. Derselbe Buchstabe kann ab 1975 etwas anderes bedeuten; die Einträge sind durch Zeitraum und Notiz getrennt.
 
-**Nicht erfasst:** `ZP`, `PS`, `NRG`, `AB`, Anhänger-`T`, Diplomaten. Amateurlisten, die `AA` Lusaka oder `AB` Lusaka Rural als eigenen Code lesen, verwechseln den dritten Serienbuchstaben mit dem Bezirk.
+**Nicht erfasst:** `ZP`, `PS`, `NRG`, `AB`, Anhänger-`T`, Diplomaten. Amateurlisten, die `AA` Lusaka oder `AB` Lusaka Rural als eigenen Code lesen, zählen den ersten Buchstaben, einen Serienbuchstaben, zum Bezirkscode.
 
 **Lücken:** `EF`, `EV` und `EZ` stehen in den Tabellen ohne Gebietsnamen und sind weggelassen. `BG` und `MB` sind erwähnt, aber ohne Bedeutung. Die englische Wikipedia-Seite enthält keine Codeliste.

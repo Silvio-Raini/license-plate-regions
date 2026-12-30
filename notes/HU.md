@@ -10,7 +10,7 @@
 **Contradictions in the sources**
 - totalcar.hu interprets the two digits of 1922 as the year of issue; two other sources interpret them as district blocks. The district blocks have been adopted.
 - 80–94: one source assigns the block to Budapest, another to the surrounding area.
-- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably CU). AQ and BQ, which are derived solely from stated ranges, are absent.
+- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably an error for CU). AQ and BQ, which are derived solely from stated ranges, are absent.
 - The later use of C and J series for Budapest is noted in `notes`, without a second record.
 
 **Gaps**

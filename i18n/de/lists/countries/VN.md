@@ -26,10 +26,10 @@ Zulassung durch das Ministerium für öffentliche Sicherheit. Die ersten zwei Zi
 - Reservierte, nie vergebene Codes 42, 44, 45, 46, 87, 91, 96.
 
 ## Lücken
-- Französische Kolonialzeit: dreistellige Ortscodes (XXX1111); eine vollständige Liste fand sich nicht.
+- Französische Kolonialzeit: Regionalcodes aus einem oder zwei Buchstaben; eine vollständige Liste fand sich nicht.
 - 1978–1984: Kennzeichen mit Ziffern und drei Buchstaben des Stadtnamens; eine vollständige Liste der Buchstabencodes fand sich nicht.
-- Ob 48 vor der Gründung von Đắk Nông (2004) bereits Bình Thuận bezeichnete, und ob 27 vor der Gründung von Điện Biên zu Lai Châu gehörte, ist nur in einer älteren Sammelquelle angedeutet und nicht übernommen.
-- Die Angabe, 40 sei vor 2014 ein Code von Hà Tây gewesen, widerspricht der amtlichen Zuordnung von 33 zu Hà Tây und wurde nicht übernommen.
+- Ob 48 vor der Gründung von Đắk Nông (2004) bereits Bình Thuận bezeichnete, und ob 27 vor der Gründung von Điện Biên zu Lai Châu gehörte, ist nur in einer älteren Sammlerliste angedeutet und nicht übernommen.
+- Die Angabe, der seit 2014 Hà Nội zugeteilte Code 40 sei früher ein Code von Hà Tây gewesen, widerspricht der amtlichen Zuordnung von 33 zu Hà Tây und wurde nicht übernommen.
 
 ## Quellen
 
@@ -49,6 +49,10 @@ Zulassung durch das Ministerium für öffentliche Sicherheit. Die ersten zwei Zi
 - https://dulieuphapluat.vn/cong-cu/bien-so-xe/so-48.html
 - https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/bien-so-xe-tp-hue-sau-sap-nhap-nam-2025-ra-sao-chinh-thuc-bien-so-xe-tp-hue-tu-ngay-0172025-ky-tu-g-228222.html
 - https://www.csgt.vn/tintuc/dang-ky-xe-nhu-the-nao-sau-ngay-172025.html
+- https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/o-to-va-viec-luu-thong-o-to-o-dong-duong-dau-the-ky-20.htm
+- http://www.worldlicenseplates.com/world/AS_FRIC.html
+- https://rendszam.guru/data/f/ecf/if/index.html
+- https://vnexpress.net/bien-so-oto-xe-may-ha-noi-them-dau-40-2996673.html
 
 ## Kennzeichen
 

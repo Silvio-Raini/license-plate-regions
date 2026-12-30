@@ -16,7 +16,7 @@
 
 ## Lagunas
 
-- La Wikipedia en inglés y Global License Plates describen los sistemas a partir de 1976 y de 1999, respectivamente. No se ha encontrado ninguna lista oficial sin códigos regionales.
+- Global License Plates describe los sistemas a partir de 1976 y la Wikipedia en inglés, a partir de 1999. No se ha encontrado ninguna lista oficial sin códigos regionales.
 - Faltan fuentes para el periodo anterior a 1976.
 
 ## Fuentes

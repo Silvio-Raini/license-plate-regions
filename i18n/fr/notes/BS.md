@@ -10,4 +10,4 @@
 - Aucune liste complète et actuelle des préfixes des Family Islands (Eleuthera, Exuma, Cat Island et autres) n'a été publiée officiellement.
 - En dehors d'AD, AH et AJ, les autres préfixes de New Providence ne sont pas attestés individuellement.
 - Graphie exacte, sur les plaques, du nom des îles que ne cite pas OpenVan.
-- Savoir si les plaques actuelles portent encore NASSAU.
+- NASSAU n'est pas attesté dans la série attribuée depuis 2016, qui porte NEW PROVIDENCE ; quelques plaques plus anciennes portant NASSAU étaient encore utilisées en 2024.

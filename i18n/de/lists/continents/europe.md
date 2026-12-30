@@ -302,7 +302,7 @@ Quellen: [CY](../../sources/CY.md)
 
 **Sonderfälle**
 - Prag steht historisch nur als `A` (Serien AB–AZ, nicht einzeln aufgeschlüsselt); Kleinkrafträder `P`.
-- FI, OM: zugeteilt, aber nie verwendet. KR: laut feudal.cz nur in der Erstzuteilung. US: laut englischer Wikipedia nie ausgegeben. Alle stehen mit Hinweis in `notes`.
+- FI, OM: zugeteilt, aber nie verwendet. KR: laut feudal.cz nur in der Erstzuteilung. US: laut englischer Wikipedia nie ausgegeben. Alle vier sind im Datensatz enthalten, jeweils mit Hinweis im Feld `notes`.
 - Gottwaldov (GT, GV) heißt seit 1990 wieder Zlín (ZL).
 
 **Lücken**
@@ -326,7 +326,7 @@ Quellen: [CZ](../../sources/CZ.md)
 
 769 Zeichen: 714 aktiv, 55 nicht aktiv.
 
-- Nicht aktiv: 52 auslaufende Zeichen sowie OVP, UER und WBG (laut KBA festgelegt, aber nicht ausgegeben).
+- Nicht aktiv: 52 laut KBA auslaufende Zeichen sowie OVP, UER und WBG (laut KBA festgelegt, aber nicht ausgegeben; OVP und UER laufen dadurch faktisch ebenfalls aus).
 - 28 aktive Zeichen laufen zusätzlich in einem früheren Kreis aus (z. B. AM, C, L, HZ). Das steht in `notes`.
 
 ## Modellierung
@@ -350,7 +350,7 @@ Quellen: [CZ](../../sources/CZ.md)
 
 ## Lücken
 
-- Die neueste KBA-Liste (Stand 05.12.2026) war nicht abrufbar. Verwendet wurde der Text der Ausgabe vom 16.04.2026; nur der Abschnitt A wurde mit der Fassung vom 05.12.2026 verglichen (identisch).
+- Die neueste KBA-Liste (Stand 05.12.2026) war nicht vollständig abrufbar. Verwendet wurde der Text der Ausgabe vom 16.04.2026; nur der Abschnitt A wurde mit der Fassung vom 05.12.2026 verglichen (identisch).
 - Daten zu Wiedereinführung und Aufhebung sowie "Abgeleitet von" stammen nur aus Wikipedia.
 
 Quellen: [DE](../../sources/DE.md)
@@ -389,7 +389,7 @@ Quellen: [DK](../../sources/DK.md)
 
 **Lücken / Unsicherheiten:**
 - Ob die Kreiscodes nach 1996 formal weiterliefen, beschreiben die Quellen uneinheitlich.
-- Nicht erfasst: Ortsnamenschilder 1920–1928, sowjetische Republikcodes (ER, ЭT, ЕА/ЭС usw.), deutsche Besatzungsschilder (Est, RO), Militär (K).
+- Nicht erfasst: Ortsnamenschilder 1920–1928, sowjetische Republikcodes (ER, ЭТ, ЕА/ЭС usw.), deutsche Besatzungsschilder (Est, RO), Militär (K).
 
 Quellen: [EE](../../sources/EE.md)
 
@@ -549,7 +549,7 @@ AO mit Format `AO 000 00`. Die letzten zwei Ziffern bezeichnen den Halter (01–
 - 1956–1972 Bezirksbuchstaben im oberen Balken, in griechischer Schrift belassen (`embedded`).
 
 ## Nicht erfasst (nicht geografisch)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, Polizei, Militär, Feuerwehr, Küstenwache, Diplomaten, offshore (EY 1972–84), Staat (KY 1972–84), Lkw-Sonderreihen.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, Polizei, Militär, Feuerwehr, Küstenwache, Diplomaten, steuerbefreite Fahrzeuge von Offshore-Gesellschaften (EY 1972–84), Staat (KY 1972–84), Lkw-Sonderreihen.
 
 ## Widersprüche und Lücken
 - ZE, ZI, ZO: Wikipedia Athen, Blog Thessaloniki; übernommen ist Athen.
@@ -594,7 +594,7 @@ Quellen: [HR](../../sources/HR.md)
 **Widersprüche in den Quellen**
 - totalcar.hu deutet die zwei Ziffern von 1922 als Ausgabejahr; zwei andere Quellen als Bezirksblöcke. Die Bezirksblöcke wurden übernommen.
 - 80–94: eine Quelle ordnet den Block Budapest zu, eine dem Umland.
-- VK (Újvidék) statt eines doppelten VI; NF (Sepsiszentgyörgy, Bus) statt MP; CY für das Budapester Umland weggelassen (wohl CU). AQ und BQ, die nur aus Bereichsangaben folgen, fehlen.
+- VK (Újvidék) statt eines doppelten VI; NF (Sepsiszentgyörgy, Bus) statt MP; CY für das Budapester Umland weggelassen (vermutlich ein Fehler für CU). AQ und BQ, die nur aus Bereichsangaben folgen, fehlen.
 - Die spätere Verwendung von C- und J-Serien für Budapest steht in `notes`, ohne zweiten Eintrag.
 
 **Lücken**
@@ -798,7 +798,7 @@ Seit 2015 nationales Format `ABC 123` ohne Regionalbezug (Norm heute SM 122:2024
 
 ## Widersprüche und Lücken
 - Ceadîr-Lunga: en.wikipedia und ru.ruwiki CG, ro.wikipedia CE. Übernommen ist CG.
-- Zuordnungen 1999–2002 für DB (Sonderverwaltungseinheit) und TG (Stadt Bender 2002–2015) stützen sich vor allem auf ru.ruwiki.
+- Zuordnungen für DB (Sonderverwaltungseinheit 1999–2002) und TG (Stadt Bender 2002–2015) stützen sich vor allem auf ru.ruwiki.
 - Die Sowjetserien (z. B. МД, МВ) galten republikweit und sind nicht erfasst.
 - Rumänische Zwischenkriegskürzel für heute moldauisches Gebiet (Bț, Chș, Ch, Oh, Sor, Tgh) stehen in `RO.json`.
 
@@ -968,7 +968,7 @@ Quellen: [RO](../../sources/RO.md)
 
 **Historisch:** TU (Titovo Užice), KK (Kikinda). SV stand bis 1992 für Svetozarevo und steht heute für Svilajnac; das ist nur in `notes` vermerkt. Die alten Kosovo-Kürzel DJ, TM, PJ stehen in XK.
 
-**Besonderheiten:** Auf Anhängerkennzeichen steht der Code am Ende. Die Datensätze enthalten nur die normale Position `prefix`.
+**Besonderheiten:** Auf Anhängerkennzeichen steht der Code am Ende. Die Einträge enthalten nur die normale Position `prefix`.
 
 **Lücken**
 - TVS (Titov Vrbas, angeblich 1991 wenige Tage) ist in Wikipedia ohne Beleg und nicht aufgenommen.
@@ -1539,6 +1539,8 @@ Quellen: [XK](../../sources/XK.md)
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ### Ungarn (HU)
 
@@ -1553,6 +1555,9 @@ Quellen: [XK](../../sources/XK.md)
 - https://web.archive.org/web/2023id_/https://telex.hu/eszkombajn/2022/06/27/magyarorszag-rendszam-tortenelem-rudnay-bela-1901-1958
 - https://web.archive.org/web/2016id_/http://totalcar.hu/magazin/szerelem/rendsz02/
 - https://www.origo.hu/auto/20180517-a-magyar-rendszamok-tortenete.html
+- https://en.wikipedia.org/wiki/Northern_Transylvania
+- https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories
+- https://avalon.law.yale.edu/wwii/hungary.asp
 
 ### Irland (IE)
 
@@ -1725,6 +1730,7 @@ Quellen: [XK](../../sources/XK.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova
 
 ### Montenegro (ME)
 
@@ -1969,6 +1975,8 @@ Quellen: [XK](../../sources/XK.md)
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (amtliche Quelle, nicht abrufbar)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ### Vatikanstadt (VA)
 
@@ -3753,7 +3761,7 @@ Quellen: [XK](../../sources/XK.md)
 | ES | PA | prefix | letters | Navarra | Comunidad Foral de Navarra | nein | Historisch bis 1918 (Pamplona); ersetzt durch NA. |
 | ES | BA | prefix | letters | Illes Balears | Illes Balears | nein | Historisch 1918–1926; derselbe Code wie Badajoz (Gaceta 1918). |
 | ES | TE | prefix | letters | Santa Cruz de Tenerife | Canarias | nein | Historisch bis 1926 (Provinz Canarias); TE steht heute für Teruel. |
-| FI | A | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe 1915–1989. Erster Kennbuchstabe der Stadt Helsinki. |
+| FI | A | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe 1922–1989. Erster Kennbuchstabe der Stadt Helsinki, dort bereits ab 1915 auf städtischen Schildern verwendet. |
 | FI | B | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe ca. 1952–1989. |
 | FI | C | prefix | letters | Helsingin kaupunki | Finnland | nein | Historisch: Provinzbuchstabe Anfang der 1960er Jahre. Selten (Serien CA, CB, CE); CC/CD waren Diplomaten vorbehalten. |
 | FI | E | prefix | letters | Turun ja Porin lääni | Finnland | nein | Historisch: Provinzbuchstabe ca. 1954–1989. |
@@ -4849,19 +4857,19 @@ Quellen: [XK](../../sources/XK.md)
 | GB | XI | embedded | letters | Belfast | Northern Ireland | nein | Nordirland, Format z. B. AXI 1234. Auslaufend: Serie abgeschlossen (Ausgabe 1921–1993), nur Bestand und Übertragungen. |
 | GB | XZ | embedded | letters | County Armagh | Northern Ireland | ja | Nordirland, Format z. B. AXZ 1234. Serie wird aktuell ausgegeben. |
 | GB | YZ | embedded | letters | County Londonderry | Northern Ireland | ja | Nordirland, Format z. B. AYZ 1234. Serie wird aktuell ausgegeben. |
-| GE | A | prefix | letters | Tbilisi | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Völkerrechtlich Teil Georgiens; russisch besetzt, abtrünnige Behörden geben eigene Kennzeichen aus. Die georgischsprachige Wikipedia nennt abweichend G statt C |
-| GE | D | prefix | letters | Kutaisi | Imereti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | E | prefix | letters | Rustavi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Nur durch eine Quelle belegt |
-| GE | M | prefix | letters | Guria | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Nur durch eine Quelle belegt |
-| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | O | prefix | letters | Gori | Shida Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | R | prefix | letters | Telavi | Kakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
+| GE | A | prefix | letters | Tbilisi | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Völkerrechtlich Teil Georgiens; russisch besetzt, abtrünnige Behörden geben eigene Kennzeichen aus. Die georgischsprachige Wikipedia nennt abweichend G statt C. |
+| GE | D | prefix | letters | Kutaisi | Imereti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | E | prefix | letters | Rustavi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Nur durch eine Quelle belegt. |
+| GE | M | prefix | letters | Guria | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Nur durch eine Quelle belegt. |
+| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | O | prefix | letters | Gori | Shida Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | R | prefix | letters | Telavi | Kakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
 | GG | AY | prefix | letters | Alderney | Bailiwick of Guernsey | ja | Insel Alderney; AY plus bis zu vier Ziffern. Guernsey selbst nutzt nur Ziffern. |
 | GI | G | prefix | letters | Gibraltar | Gibraltar | ja | Kennzeichnet ganz Gibraltar; seit 10/2001 Format G 1234 A, auch Wunschkennzeichen mit G. Daneben gibt es Wunschkennzeichen ohne G. |
 | GR | YA | prefix | letters | Athina | Attiki | nein | Auslaufend: Serie laut greeklicenseplates (Stand ca. 2014/15) ausgeschöpft; alte Schilder gültig. Auch Zweibuchstaben-System 1972–1984 (Format XX-0000), Büro-Nr. 1. |
@@ -5273,7 +5281,7 @@ Quellen: [XK](../../sources/XK.md)
 | GR | Τ | embedded | letters | Trikala | Thessalia | nein | Historisch 1956–1972: Bezirksbuchstabe (griechische Schrift) im oberen Balken über einer reinen Nummer. |
 | GR | Τρ | embedded | letters | Tripoli | Peloponnisos | nein | Historisch 1956–1972: Bezirksbuchstabe (griechische Schrift) im oberen Balken über einer reinen Nummer. |
 | HR | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | ja | Städte im Zulassungsbezirk: Bjelovar, Čazma, Garešnica. |
-| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | ja | Städte im Zulassungsbezirk: Beli Manastir. Derselbe Code wurde 1992–1998 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign). |
+| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | ja | Städte im Zulassungsbezirk: Beli Manastir. Derselbe Code wurde 1992–1995 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign); diese Schilder blieben hier bis zur Einführung kroatischer Kennzeichen 1997 in Gebrauch. |
 | HR | ČK | prefix | letters | Čakovec | Međimurska županija | ja | Städte im Zulassungsbezirk: Čakovec, Mursko Središće, Prelog. |
 | HR | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | ja | Städte im Zulassungsbezirk: Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | HR | DE | prefix | letters | Delnice | Primorsko-goranska županija | ja | Städte im Zulassungsbezirk: Čabar, Delnice. |
@@ -5301,7 +5309,7 @@ Quellen: [XK](../../sources/XK.md)
 | HR | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | ja | Städte im Zulassungsbezirk: Drniš, Knin, Skradin, Šibenik, Vodice. |
 | HR | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Otok, Vinkovci. |
 | HR | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | ja | Städte im Zulassungsbezirk: Virovitica. |
-| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Ilok, Vukovar. Derselbe Code wurde 1992–1998 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign). |
+| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Ilok, Vukovar. Derselbe Code wurde 1992–1995 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign); diese Schilder blieben hier bis zur Einführung kroatischer Kennzeichen 1997 in Gebrauch. |
 | HR | VŽ | prefix | letters | Varaždin | Varaždinska županija | ja | Städte im Zulassungsbezirk: Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | HR | ZD | prefix | letters | Zadar | Zadarska županija | ja | Städte im Zulassungsbezirk: Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | HR | ZG | prefix | letters | Zagreb | Grad Zagreb | ja | Städte im Zulassungsbezirk: Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. Das Gebiet reicht über die Stadt Zagreb hinaus in die Zagrebačka županija. |
@@ -5493,31 +5501,31 @@ Quellen: [XK](../../sources/XK.md)
 | HU | FA | prefix | letters | Budapest | Ungarn | nein | Historisch 1933–1945: Motorrad. |
 | HU | VA | prefix | letters | Budapest | Ungarn | nein | Historisch 1933–1945: Motorrad. |
 | HU | VV | prefix | letters | Budapest | Ungarn | nein | Historisch 1933–1945: Pkw. |
-| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (öffentlicher Standplatz). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (ab Betriebshof). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (öffentlicher Standplatz). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (ab Betriebshof). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | DA | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | DB | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | DC | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5528,16 +5536,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | DN | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | DR | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | DS | prefix | letters | debreceni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | EF | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | EG | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | EI | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | EN | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | EP | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | EW | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | FR | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | FT | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | FV | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | FX | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | EF | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | EG | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | EI | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | EN | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | EP | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | EW | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | FR | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | FT | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | FV | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | FX | prefix | letters | dési gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | HA | prefix | letters | egri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | HB | prefix | letters | egri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | HC | prefix | letters | egri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5568,16 +5576,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | RI | prefix | letters | győri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | RL | prefix | letters | győri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | RM | prefix | letters | győri gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | JA | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JB | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JC | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JD | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JE | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JK | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (öffentlicher Standplatz). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JM | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (ab Betriebshof). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JN | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JR | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
-| HU | JS | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). Laut Übersichtstabelle von magyarjarmu.hu auch bzw. später für Budapest verwendet. |
+| HU | JA | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JB | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JC | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JD | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JE | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Motorrad. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JK | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (öffentlicher Standplatz). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JM | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Taxi (ab Betriebshof). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JN | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JR | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
+| HU | JS | prefix | letters | jászberényi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). Laut späterer Übersichtstabelle von magyarjarmu.hu Budapest zugeordnet. |
 | HU | KA | prefix | letters | kaposvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | KB | prefix | letters | kaposvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | KC | prefix | letters | kaposvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5608,16 +5616,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | TM | prefix | letters | kecskeméti gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | TN | prefix | letters | kecskeméti gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | TO | prefix | letters | kecskeméti gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | CV | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): Pkw. |
 | HU | CX | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): Lkw. |
 | HU | CY | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): Sonderfahrzeug. |
@@ -5628,16 +5636,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | EO | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | ET | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): gewerblicher Lkw (ab Betriebshof). |
 | HU | OZ | prefix | letters | komáromi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, Stadt heute zwischen Ungarn und Slowakei geteilt): Motorrad. |
-| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
-| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
 | HU | MA | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | MB | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | MC | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5648,16 +5656,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | MO | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | MR | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | MS | prefix | letters | miskolci gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | ZA | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | ZB | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | ZC | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5668,16 +5676,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | ZO | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | ZS | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | ZU | prefix | letters | nagykanizsai gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | UA | prefix | letters | nyíregyházi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | UB | prefix | letters | nyíregyházi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | UC | prefix | letters | nyíregyházi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5698,16 +5706,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | PK | prefix | letters | pécsi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | PS | prefix | letters | pécsi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | PT | prefix | letters | pécsi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | NA | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | NB | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | NC | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5718,26 +5726,26 @@ Quellen: [XK](../../sources/XK.md)
 | HU | NK | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | NL | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | NO | prefix | letters | soproni gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | VM | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Pkw. |
-| HU | VN | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Lkw. |
-| HU | VO | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Sonderfahrzeug. |
-| HU | VP | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
-| HU | VR | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
-| HU | VS | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Taxi (öffentlicher Standplatz). |
-| HU | VT | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Taxi (ab Betriebshof). |
-| HU | VU | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Bus. |
-| HU | VX | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | VY | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (ab Betriebshof). |
-| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | VM | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Pkw. |
+| HU | VN | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Lkw. |
+| HU | VO | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Sonderfahrzeug. |
+| HU | VP | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
+| HU | VR | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
+| HU | VS | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Taxi (öffentlicher Standplatz). |
+| HU | VT | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Taxi (ab Betriebshof). |
+| HU | VU | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Bus. |
+| HU | VX | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | VY | prefix | letters | szabadkai gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (ab Betriebshof). |
+| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | SA | prefix | letters | szegedi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | SB | prefix | letters | szegedi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | SC | prefix | letters | szegedi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5778,16 +5786,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | OM | prefix | letters | szombathelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | OP | prefix | letters | szombathelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | OS | prefix | letters | szombathelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | EA | prefix | letters | székesfehérvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Pkw. |
 | HU | EB | prefix | letters | székesfehérvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Lkw. |
 | HU | EC | prefix | letters | székesfehérvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Sonderfahrzeug. |
@@ -5818,16 +5826,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | FO | prefix | letters | veszprémi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: Bus. |
 | HU | FP | prefix | letters | veszprémi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (öffentlicher Standplatz). |
 | HU | FS | prefix | letters | veszprémi gépjárműkerület | Ungarn | nein | Historisch 1933–1945: gewerblicher Lkw (ab Betriebshof). |
-| HU | PN | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
-| HU | PO | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
-| HU | PP | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
-| HU | PU | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | RP | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
-| HU | SF | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
-| HU | SL | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
-| HU | SN | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): Bus. |
-| HU | SO | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | SR | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
+| HU | PN | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Pkw. |
+| HU | PO | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Lkw. |
+| HU | PP | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Sonderfahrzeug. |
+| HU | PU | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | RP | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Motorrad. |
+| HU | SF | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (öffentlicher Standplatz). |
+| HU | SL | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Taxi (ab Betriebshof). |
+| HU | SN | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): Bus. |
+| HU | SO | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | SR | prefix | letters | zilahi gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1940–1945 wieder bei Ungarn, heute Rumänien): gewerblicher Lkw (ab Betriebshof). |
 | HU | MV | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): Taxi (öffentlicher Standplatz). |
 | HU | MX | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): Taxi (ab Betriebshof). |
 | HU | MY | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): Bus. |
@@ -5838,16 +5846,16 @@ Quellen: [XK](../../sources/XK.md)
 | HU | TS | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): Motorrad. |
 | HU | TU | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): Motorrad. |
 | HU | ZF | prefix | letters | érsekújvári gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Slowakei): gewerblicher Lkw (ab Betriebshof). |
-| HU | VB | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Pkw. |
-| HU | VC | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Lkw. |
-| HU | VD | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Sonderfahrzeug. |
-| HU | VE | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
-| HU | VF | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
-| HU | VG | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Taxi (öffentlicher Standplatz). |
-| HU | VH | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Taxi (ab Betriebshof). |
-| HU | VI | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): Bus. |
-| HU | VK | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (öffentlicher Standplatz). |
-| HU | VL | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1938–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (ab Betriebshof). |
+| HU | VB | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Pkw. |
+| HU | VC | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Lkw. |
+| HU | VD | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Sonderfahrzeug. |
+| HU | VE | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
+| HU | VF | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Motorrad. |
+| HU | VG | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Taxi (öffentlicher Standplatz). |
+| HU | VH | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Taxi (ab Betriebshof). |
+| HU | VI | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): Bus. |
+| HU | VK | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (öffentlicher Standplatz). |
+| HU | VL | prefix | letters | újvidéki gépjárműkerület | Ungarn | nein | Historisch 1933–1945 (Gebiet 1941–1945 wieder bei Ungarn, heute Serbien): gewerblicher Lkw (ab Betriebshof). |
 | IE | C | embedded | letters | Cork | Munster | ja | Aktuelles System (z. B. 261-C-123), Schild trägt „Corcaigh“. City und County. |
 | IE | CE | embedded | letters | County Clare | Munster | ja | Aktuelles System (z. B. 261-CE-123), Schild trägt „An Clár“. |
 | IE | CN | embedded | letters | County Cavan | Ulster | ja | Aktuelles System (z. B. 261-CN-123), Schild trägt „An Cabhán“. |
@@ -6411,7 +6419,7 @@ Quellen: [XK](../../sources/XK.md)
 | MD | ST | prefix | letters | Strășeni | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | MD | SV | prefix | letters | Ștefan Vodă | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | MD | TG | prefix | letters | Județul Tighina | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 1999–2003. |
-| MD | TG | prefix | letters | Bender | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 2002–2015 für die Stadt Bender (laut ru.ruwiki). Gebiet links des Dnister (Transnistrien); moldauische Kennzeichen dort selten ausgegeben. |
+| MD | TG | prefix | letters | Bender | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 2002–2015 für die Stadt Bender (laut ru.ruwiki). Stadt am rechten Ufer des Dnister unter Kontrolle Transnistriens; moldauische Kennzeichen dort selten ausgegeben. |
 | MD | TL | prefix | letters | Telenești | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | MD | TR | prefix | letters | Taraclia | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 1999–2003 auch Județul Taraclia. |
 | MD | TS | prefix | letters | Tiraspol | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. Gebiet links des Dnister (Transnistrien); moldauische Kennzeichen dort selten ausgegeben. |
@@ -6453,37 +6461,37 @@ Quellen: [XK](../../sources/XK.md)
 | ME | IG | prefix | letters | Ivangrad | Montenegro | nein | Historisch bis 1992 (Stadt heißt wieder Berane, Code BA). |
 | ME | TG | prefix | letters | Titograd | Montenegro | nein | Historisch bis 1992 (Stadt heißt wieder Podgorica, Code PG). |
 | MK | BE | prefix | letters | Berovo | Nordmazedonien | ja | Eingeführt 2013. |
-| MK | BT | prefix | letters | Bitola | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Mogila, Novaci. |
+| MK | BT | prefix | letters | Bitola | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Mogila, Novaci. |
 | MK | DB | prefix | letters | Debar | Nordmazedonien | ja | Eingeführt 2015. Zuständig auch für: Centar Župa. |
 | MK | DE | prefix | letters | Delčevo | Nordmazedonien | ja | Eingeführt 2013. |
 | MK | DH | prefix | letters | Demir Hisar | Nordmazedonien | ja | Eingeführt 2019. |
 | MK | DK | prefix | letters | Demir Kapija | Nordmazedonien | ja | Eingeführt 2015. |
 | MK | GE | prefix | letters | Gevgelija | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Bogdanci, Dojran. |
-| MK | GV | prefix | letters | Gostivar | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Vrapčište, Mavrovo i Rostuše. |
+| MK | GV | prefix | letters | Gostivar | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Vrapčište, Mavrovo i Rostuše. |
 | MK | KA | prefix | letters | Kavadarci | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Rosoman. |
 | MK | KI | prefix | letters | Kičevo | Nordmazedonien | ja | Eingeführt 2012. |
 | MK | KO | prefix | letters | Kočani | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Zrnovci, Češinovo-Obleševo. |
 | MK | KP | prefix | letters | Kriva Palanka | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Rankovce. |
 | MK | KR | prefix | letters | Kratovo | Nordmazedonien | ja | Eingeführt 2015. |
 | MK | KS | prefix | letters | Kruševo | Nordmazedonien | ja | Eingeführt 2019. |
-| MK | KU | prefix | letters | Kumanovo | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Lipkovo, Staro Nagoričane. |
+| MK | KU | prefix | letters | Kumanovo | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Lipkovo, Staro Nagoričane. |
 | MK | MB | prefix | letters | Makedonski Brod | Nordmazedonien | ja | Eingeführt 2015. Zuständig auch für: Plasnica. |
 | MK | MK | prefix | letters | Makedonska Kamenica | Nordmazedonien | ja | Eingeführt 2015. |
 | MK | NE | prefix | letters | Negotino | Nordmazedonien | ja | Eingeführt 2013. |
-| MK | OH | prefix | letters | Ohrid | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Debrca. |
+| MK | OH | prefix | letters | Ohrid | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Debrca. |
 | MK | PE | prefix | letters | Pehčevo | Nordmazedonien | ja | Eingeführt 2020. Bis 2020 gehörte Pehčevo zum Gebiet BE. |
-| MK | PP | prefix | letters | Prilep | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Dolneni, Krivogaštani. |
+| MK | PP | prefix | letters | Prilep | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Dolneni, Krivogaštani. |
 | MK | PS | prefix | letters | Probištip | Nordmazedonien | ja | Eingeführt 2015. |
 | MK | RA | prefix | letters | Radoviš | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Konče. |
 | MK | RE | prefix | letters | Resen | Nordmazedonien | ja | Eingeführt 2013. |
-| MK | SK | prefix | letters | Skopje | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| MK | SK | prefix | letters | Skopje | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | MK | SN | prefix | letters | Sveti Nikole | Nordmazedonien | ja | Eingeführt 2013. Zuständig auch für: Lozovo. |
-| MK | SR | prefix | letters | Strumica | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Bosilovo, Vasilevo, Novo Selo. |
+| MK | SR | prefix | letters | Strumica | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Bosilovo, Vasilevo, Novo Selo. |
 | MK | ST | prefix | letters | Štip | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Karbinci. Ersetzte 2012 den Code ŠT. |
 | MK | SU | prefix | letters | Struga | Nordmazedonien | ja | Eingeführt 2012. |
-| MK | TE | prefix | letters | Tetovo | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| MK | TE | prefix | letters | Tetovo | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | MK | VA | prefix | letters | Valandovo | Nordmazedonien | ja | Eingeführt 2015. |
-| MK | VE | prefix | letters | Veles | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Gradsko, Čaška. |
+| MK | VE | prefix | letters | Veles | Nordmazedonien | ja | Ersetzte etwa 1996/1999 den Code TV (Jahr unsicher). Zuständig auch für: Gradsko, Čaška. |
 | MK | VI | prefix | letters | Vinica | Nordmazedonien | ja | Eingeführt 2013. |
 | MK | VV | prefix | letters | Vevčani | Nordmazedonien | ja | Eingeführt 2013. |
 | MK | ŠT | prefix | letters | Štip | Nordmazedonien | nein | Historisch bis 2012 (ersetzt durch ST). |
@@ -8086,22 +8094,22 @@ Quellen: [XK](../../sources/XK.md)
 | PT | HO | prefix | letters | Horta | Açores | nein | Historisch 1962–1992: Serie AA-00-00 der Inselverwaltung. |
 | PT | MA | prefix | letters | Funchal | Madeira | nein | Historisch 1962–1992: Serie AA-00-00 der Inselverwaltung. |
 | PT | MD | prefix | letters | Funchal | Madeira | nein | Historisch 1962–1992: Serie AA-00-00 der Inselverwaltung. |
-| PT | ZA | prefix | letters | Braga | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZB | prefix | letters | Braga | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZC | prefix | letters | Vila Real | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZD | prefix | letters | Vila Real | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZE | prefix | letters | Aveiro | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZF | prefix | letters | Aveiro | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZG | prefix | letters | Guarda | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZH | prefix | letters | Guarda | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZI | prefix | letters | Santarém | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZL | prefix | letters | Santarém | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZM | prefix | letters | Setúbal | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZN | prefix | letters | Setúbal | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZO | prefix | letters | Faro | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | ZP | prefix | letters | Faro | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | EV | prefix | letters | Évora | Portugal | nein | Historisch (1970er-Jahre): für Automobile der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
-| PT | EM | prefix | letters | Évora | Portugal | nein | Historisch (1970er-Jahre): für Motorräder der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZA | prefix | letters | Braga | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZB | prefix | letters | Braga | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZC | prefix | letters | Vila Real | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZD | prefix | letters | Vila Real | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZE | prefix | letters | Aveiro | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZF | prefix | letters | Aveiro | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZG | prefix | letters | Guarda | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZH | prefix | letters | Guarda | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZI | prefix | letters | Santarém | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZL | prefix | letters | Santarém | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZM | prefix | letters | Setúbal | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZN | prefix | letters | Setúbal | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZO | prefix | letters | Faro | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | ZP | prefix | letters | Faro | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | EV | prefix | letters | Évora | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Automobilen bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
+| PT | EM | prefix | letters | Évora | Portugal | nein | Historisch (1970er-Jahre): für die Zulassung von Motorrädern bei der regionalen Zulassungsstelle reserviert; laut pt.wiki meist nicht als Zonenkennung genutzt. |
 | PT | AA | prefix | letters | Zona de Lisboa | Portugal | nein | Historisch: ab 1937 für die Zone reservierte Serie (AA-00-00); Zonentrennung Anfang der 1980er aufgehoben, nicht jede Serie wurde vorher ausgegeben. |
 | PT | AB | prefix | letters | Zona de Lisboa | Portugal | nein | Historisch: ab 1937 für die Zone reservierte Serie (AA-00-00); Zonentrennung Anfang der 1980er aufgehoben, nicht jede Serie wurde vorher ausgegeben. |
 | PT | AC | prefix | letters | Zona de Lisboa | Portugal | nein | Historisch: ab 1937 für die Zone reservierte Serie (AA-00-00); Zonentrennung Anfang der 1980er aufgehoben, nicht jede Serie wurde vorher ausgegeben. |
@@ -9449,10 +9457,10 @@ Quellen: [XK](../../sources/XK.md)
 | TR | 80 | prefix | numbers | Osmaniye | Türkei | ja |  |
 | TR | 81 | prefix | numbers | Düzce | Türkei | ja |  |
 | UA | AK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Seit 2021; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Seit 2021 per MVS-Erlass 166 amtlich vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | TK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | MK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute auf Überführungs-, Wunsch- und Polizeikennzeichen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute amtlich für Überführungs-, Wunsch- und Polizeikennzeichen vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | AB | prefix | letters | Vinnytska oblast | Ukraine | ja |  |
 | UA | KB | prefix | letters | Vinnytska oblast | Ukraine | ja |  |
 | UA | IM | prefix | letters | Vinnytska oblast | Ukraine | ja | Seit 2023 |
@@ -9583,7 +9591,7 @@ Quellen: [XK](../../sources/XK.md)
 | UA | IH | prefix | letters | Sevastopol | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | OH | prefix | letters | Sevastopol | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | PH | prefix | letters | Sevastopol | Ukraine | nein | Laut Registerauswertung (NAGLYAD) nie ausgegeben; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| UA | 27 | prefix | numbers | Sevastopol | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute auf Überführungs-, Wunsch- und Polizeikennzeichen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| UA | 27 | prefix | numbers | Sevastopol | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute amtlich für Überführungs-, Wunsch- und Polizeikennzeichen vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | UA | MM | prefix | letters | Vinnytska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch IM ersetzt |
 | UA | OK | prefix | letters | Vinnytska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch PI ersetzt |
 | UA | ME | prefix | letters | Kyivska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch EE ersetzt |

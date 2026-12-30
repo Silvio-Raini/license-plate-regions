@@ -6,5 +6,5 @@
 
 ## Gaps
 
-- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. No official list without regional codes was found.
+- Global License Plates describes the systems from 1976 onwards, the English Wikipedia from 1999 onwards. No official list without regional codes was found.
 - Sources for the period before 1976 are lacking.

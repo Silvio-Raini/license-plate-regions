@@ -16,7 +16,7 @@
 
 **Época colonial:** La letra `G` identificaba a la Guinea Portuguesa en su conjunto, no a una región interna. No incluida.
 
-**Lagunas:** correspondencia actual de las letras; periodo en que estuvieron vigentes `CA`/`E`/`N`/`S`; nombres oficiales portugueses de las regiones en las placas antiguas.
+**Lagunas:** correspondencia actual de las letras; periodo en que estuvieron vigentes `CA`/`E`/`N`/`S`; nombres oficiales portugueses de las regiones que designaban estos códigos.
 
 ## Fuentes
 
@@ -33,6 +33,6 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | CA | suffix | letters | Bissau | Guinea-Bisáu | no | Histórico: Author and Book Info, Centro Autónomo Bissau. La Wikipedia en alemán dice que desde 1989 dos letras representan la región, pero no da ninguna lista. |
-| E | suffix | letters | Leste | Guinea-Bisáu | no | Histórico: una letra final E para el Este, con capital en Bafatá según la lista de coleccionista. Denominación administrativa portuguesa en la fuente: East. |
+| E | suffix | letters | Leste | Guinea-Bisáu | no | Histórico: una letra final E para el Este, con capital en Bafatá según la lista de coleccionista. Denominación en la fuente en inglés: East. |
 | N | suffix | letters | Norte | Guinea-Bisáu | no | Histórico: letra final N para el Norte, con capital en Teixeira Pinto según la lista de coleccionista. |
 | S | suffix | letters | Sul | Guinea-Bisáu | no | Histórico: letra final S para el Sur, con capital en Bolama según la lista de coleccionista. |

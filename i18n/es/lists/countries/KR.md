@@ -47,23 +47,23 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 서울 | prefix | letters | Seoul | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 부산 | prefix | letters | Busan | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 대구 | prefix | letters | Daegu | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 인천 | prefix | letters | Incheon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 광주 | prefix | letters | Gwangju | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. Forma parte de Jeonnam-Gwangju desde el 1 de julio de 2026; el anuncio oficial sobre placas mantiene 광주. |
-| 대전 | prefix | letters | Daejeon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 울산 | prefix | letters | Ulsan | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 세종 | prefix | letters | Sejong | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. Desde el 1 de julio de 2012. También en placas de motocicleta, sin nombre de distrito. |
-| 경기 | prefix | letters | Gyeonggi-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 강원 | prefix | letters | Gangwon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. Oficialmente, provincia autónoma especial de Gangwon desde 2023. |
-| 충북 | prefix | letters | Chungcheongbuk-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 충남 | prefix | letters | Chungcheongnam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 전북 | prefix | letters | Jeonbuk | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. Oficialmente, provincia autónoma especial de Jeonbuk desde 2024. |
-| 전남 | prefix | letters | Jeollanam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. Forma parte de Jeonnam-Gwangju desde el 1 de julio de 2026; el anuncio oficial sobre placas mantiene 전남. |
-| 경북 | prefix | letters | Gyeongsangbuk-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 경남 | prefix | letters | Gyeongsangnam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
-| 제주 | prefix | letters | Jeju | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en vehículos privados antiguos hasta 2003. |
+| 서울 | prefix | letters | Seoul | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 부산 | prefix | letters | Busan | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 대구 | prefix | letters | Daegu | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 인천 | prefix | letters | Incheon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 광주 | prefix | letters | Gwangju | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. Forma parte de Jeonnam-Gwangju desde el 1 de julio de 2026; el anuncio oficial sobre placas mantiene 광주. |
+| 대전 | prefix | letters | Daejeon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 울산 | prefix | letters | Ulsan | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 세종 | prefix | letters | Sejong | Corea del Sur | sí | Placas amarillas de vehículos comerciales. Desde el 1 de julio de 2012. También en placas de motocicleta, sin nombre de distrito. |
+| 경기 | prefix | letters | Gyeonggi-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 강원 | prefix | letters | Gangwon | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. Oficialmente, provincia autónoma especial de Gangwon desde 2023. |
+| 충북 | prefix | letters | Chungcheongbuk-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 충남 | prefix | letters | Chungcheongnam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 전북 | prefix | letters | Jeonbuk | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. Oficialmente, provincia autónoma especial de Jeonbuk desde 2024. |
+| 전남 | prefix | letters | Jeollanam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. Forma parte de Jeonnam-Gwangju desde el 1 de julio de 2026; el anuncio oficial sobre placas mantiene 전남. |
+| 경북 | prefix | letters | Gyeongsangbuk-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 경남 | prefix | letters | Gyeongsangnam-do | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
+| 제주 | prefix | letters | Jeju | Corea del Sur | sí | Placas amarillas de vehículos comerciales; también en las placas de vehículos privados expedidas hasta 2003. |
 | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | no | Solo motocicletas. En proceso de retirada: desde el 20 de marzo de 2026, solo en casos excepcionales, cuando el nuevo formato no es adecuado. |
 | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | no | Solo motocicletas. En proceso de retirada: desde el 20 de marzo de 2026, solo en casos excepcionales, cuando el nuevo formato no es adecuado. |
 | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | no | Solo motocicletas. En proceso de retirada: desde el 20 de marzo de 2026, solo en casos excepcionales, cuando el nuevo formato no es adecuado. |

@@ -29,8 +29,8 @@ Antes de 1992 existían códigos regionales y municipales. Están documentados e
 - Las indicaciones BA y LA de una tabla de Wikipedia no se han adoptado como códigos civiles propios; en el formato actual, el estado figura en la placa con su nombre.
 
 ## Lagunas
-- No existe una lista completa de códigos para el periodo anterior a 1992. No adoptados: OO, cuya atribución a Abuja es solo una suposición; Z, únicamente porque se fotografió un vehículo en Zaria; WAC, descrito como placa de Oyo pero no identificado como código de localidad; OG…E para Ake Abeokuta, porque la letra de región y la de localidad solo están documentadas juntas; LAB, sin identificar.
+- No existe una lista completa de códigos para el periodo anterior a 1992. No adoptados: OO, cuya atribución a Abuja es solo una suposición; Z, documentado solo por la foto de un vehículo en Zaria; WAC, descrito como placa de Oyo pero no identificado como código de localidad; OG…E para Ake Abeokuta, porque la letra de región y la de localidad solo están documentadas juntas; LAB, sin identificar.
 - Códigos de la lista de 2010 no adoptados porque la indicación del lugar es ambigua: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - La lista de 2010 asigna KAA a Oka o Akoko South y KAK a Ikare o Akoko North East. Listas posteriores de Ondo asignan KAA a Ikare y KAK a Oka. Se ha adoptado como actual la asignación posterior; un posible cambio de significado anterior no figura por separado como registro histórico.
-- Sobre si EKD y DWN se siguieron asignando después de 2011, solo hay constancia en listas de 2020 y no en una lista oficial de sustituciones. Figuran como históricos porque los directorios de 2025 y 2026 indican AKA y SGD.
+- La asignación continuada de EKD y DWN después de 2011 solo está documentada en listas de 2020 y no en una lista oficial de sustituciones. Figuran como históricos porque los directorios de 2025 y 2026 indican AKA y SGD.
 - No fue posible consultar ninguna lista oficial completa del FRSC con los códigos LGA.

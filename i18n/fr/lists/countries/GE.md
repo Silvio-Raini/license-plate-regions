@@ -43,16 +43,16 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Tbilisi | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| B | prefix | letters | Acharis Avtonomiuri Respublika | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard ; fait partie de la Géorgie selon le droit international ; sous occupation russe ; les autorités séparatistes délivrent leurs propres plaques. Wikipédia en géorgien diverge et indique G au lieu de C |
-| D | prefix | letters | Kutaisi | Imereti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| E | prefix | letters | Rustavi | Kvemo Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard ; attesté par une seule source |
-| M | prefix | letters | Guria | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard ; attesté par une seule source |
-| N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| O | prefix | letters | Gori | Shida Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| R | prefix | letters | Telavi | Kakheti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
-| S | prefix | letters | Bolnisi | Kvemo Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard |
+| A | prefix | letters | Tbilisi | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| B | prefix | letters | Acharis Avtonomiuri Respublika | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. Fait partie de la Géorgie selon le droit international ; sous occupation russe ; les autorités séparatistes délivrent leurs propres plaques. Wikipédia en géorgien diverge et indique G au lieu de C. |
+| D | prefix | letters | Kutaisi | Imereti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| E | prefix | letters | Rustavi | Kvemo Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. Attesté par une seule source. |
+| M | prefix | letters | Guria | Géorgie | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. Attesté par une seule source. |
+| N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| O | prefix | letters | Gori | Shida Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| R | prefix | letters | Telavi | Kakheti | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |
+| S | prefix | letters | Bolnisi | Kvemo Kartli | non | Historique : première lettre du format AAA-123 à partir de 1993 ; rattachement régional abandonné en 2004 au plus tard. |

@@ -17,7 +17,7 @@ AO in the format `AO 000 00`. The last two digits denote the holder (01–20 mon
 - 1956–1972 district letters in the upper bar, kept in Greek script (`embedded`).
 
 ## Not recorded (not geographic)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, diplomats, offshore (EY 1972–84), state (KY 1972–84), special series for trucks.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, diplomats, tax-exempt vehicles of offshore companies (EY 1972–84), state (KY 1972–84), special series for trucks.
 
 ## Contradictions and gaps
 - ZE, ZI, ZO: Wikipedia gives Athens, the blog Thessaloniki; Athens has been adopted.

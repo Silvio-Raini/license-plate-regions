@@ -29,7 +29,7 @@ Since 1 April 2004, plates have carried the province name twice: in Khmer on the
 ## Not recorded
 - State plates រដ្ឋ-01 to រដ្ឋ-61 (authorities and provincial administrations).
 - Police (នគរបាល), royal household, CD, ONG and OI.
-- Series digit and letters of the vehicle class.
+- Vehicle class digit and series letters.
 
 ## Gaps
 - 1994–2004: only the abbreviation ភព for Phnom Penh is documented. No complete list of the province abbreviations of that time was found.

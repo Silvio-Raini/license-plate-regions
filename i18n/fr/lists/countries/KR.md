@@ -47,23 +47,23 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 서울 | prefix | letters | Seoul | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 부산 | prefix | letters | Busan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 대구 | prefix | letters | Daegu | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 인천 | prefix | letters | Incheon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 광주 | prefix | letters | Gwangju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 광주. |
-| 대전 | prefix | letters | Daejeon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 울산 | prefix | letters | Ulsan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 세종 | prefix | letters | Sejong | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Depuis le 1er juillet 2012. Également sur les plaques de moto, sans nom de district. |
-| 경기 | prefix | letters | Gyeonggi-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 강원 | prefix | letters | Gangwon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Gangwon depuis 2023. |
-| 충북 | prefix | letters | Chungcheongbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 충남 | prefix | letters | Chungcheongnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 전북 | prefix | letters | Jeonbuk | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Officiellement province autonome spéciale de Jeonbuk depuis 2024. |
-| 전남 | prefix | letters | Jeollanam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 전남. |
-| 경북 | prefix | letters | Gyeongsangbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 경남 | prefix | letters | Gyeongsangnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
-| 제주 | prefix | letters | Jeju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur d'anciens véhicules privés jusqu'en 2003. |
+| 서울 | prefix | letters | Seoul | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 부산 | prefix | letters | Busan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 대구 | prefix | letters | Daegu | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 인천 | prefix | letters | Incheon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 광주 | prefix | letters | Gwangju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 광주. |
+| 대전 | prefix | letters | Daejeon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 울산 | prefix | letters | Ulsan | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 세종 | prefix | letters | Sejong | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux. Depuis le 1er juillet 2012. Également sur les plaques de moto, sans nom de district. |
+| 경기 | prefix | letters | Gyeonggi-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 강원 | prefix | letters | Gangwon | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. Officiellement province autonome spéciale de Gangwon depuis 2023. |
+| 충북 | prefix | letters | Chungcheongbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 충남 | prefix | letters | Chungcheongnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 전북 | prefix | letters | Jeonbuk | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. Officiellement province autonome spéciale de Jeonbuk depuis 2024. |
+| 전남 | prefix | letters | Jeollanam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. Fait partie de Jeonnam-Gwangju depuis le 1er juillet 2026 ; l'avis officiel relatif aux plaques conserve 전남. |
+| 경북 | prefix | letters | Gyeongsangbuk-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 경남 | prefix | letters | Gyeongsangnam-do | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
+| 제주 | prefix | letters | Jeju | Corée du Sud | oui | Plaques jaunes des véhicules commerciaux ; également sur les plaques de véhicules privés délivrées jusqu'en 2003. |
 | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
 | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |
 | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | non | Motos uniquement. En voie de retrait : depuis le 20 mars 2026, uniquement à titre exceptionnel, lorsque le nouveau format ne convient pas. |

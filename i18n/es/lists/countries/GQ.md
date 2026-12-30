@@ -24,6 +24,8 @@
 
 Djibloho, creada en 2017 a partir de Wele-Nzas, no tiene código de placa en Wikipedia, OpenVan ni globallicenseplates. rendszam.guru indica DJ; no se ha incluido por falta de una segunda confirmación. Según rendszam.guru, en el sistema de 1980 no se expedían placas en Annobón. matriculasdelmundo menciona un código GE de época temprana; solo rendszam.guru ofrece una datación más precisa.
 
+- **Sin aclarar:** Inicio de TEG. Según la Wikipedia en español, TEG se introdujo mediante una orden del 30 de septiembre de 1929; según rendszam.guru, no sustituyó a GE hasta mediados de los años 1930. La orden del 30 de septiembre de 1929 publicada en la Gaceta de Madrid trata solo de permisos de conducir y no menciona ningún código.
+
 ## Fuentes
 
 # Fuentes GQ

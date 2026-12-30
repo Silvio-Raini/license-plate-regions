@@ -4,11 +4,11 @@ Regional codes on vehicle license plates, listed by country, by continent and wo
 
 Primary language: **English**. Translations: [Deutsch](README.de.md), [Français](README.fr.md), [Español](README.es.md).
 
-The fields `code`, `country_code`, `position`, `code_type` and `is_active`, as well as the order of the records, are identical in every language. `region_name`, `parent_region` and `notes` may differ. Country names, German descriptive text and common exonyms for places in Germany, Austria and Switzerland in `region_name` and `parent_region` are localized through a fixed mapping table per language. Local names such as `województwo łódzkie` or `Innlandet` keep the spelling used in the source data. Notes, sources and the explanatory texts are translated, with numbers and dates written in the usual form of each language.
+The fields `code`, `country_code`, `position`, `code_type` and `is_active`, as well as the order of the records, are identical in every language. `region_name`, `parent_region` and `notes` may differ. Country names, German descriptive text and common exonyms for places in Germany, Austria and Switzerland in `region_name` and `parent_region` are localized through a fixed mapping table per language. The same tables translate English descriptive text and generic administrative designations in these fields into French and Spanish, for example `Southern Province` or `Nakuru Registration District`. Local names such as `województwo łódzkie` or `Innlandet` keep the spelling used in the source data. Notes, sources and the explanatory texts are translated, with numbers and dates written in the usual form of each language.
 
 ## Contents
 
-This repository contains 250 country and territory packages with a total of 122,282 records. Each package consists of a valid JSON array with the eight data fields, plus notes and sources.
+This repository contains 250 country and territory packages with a total of 122,277 records. Each package consists of a valid JSON array with the eight data fields, plus notes and sources.
 
 Antarctica is included with `AQ`, `TF`, `GS`, `BV` and `HM`.
 

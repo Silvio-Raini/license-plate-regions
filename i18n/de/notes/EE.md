@@ -12,4 +12,4 @@
 
 **Lücken / Unsicherheiten:**
 - Ob die Kreiscodes nach 1996 formal weiterliefen, beschreiben die Quellen uneinheitlich.
-- Nicht erfasst: Ortsnamenschilder 1920–1928, sowjetische Republikcodes (ER, ЭT, ЕА/ЭС usw.), deutsche Besatzungsschilder (Est, RO), Militär (K).
+- Nicht erfasst: Ortsnamenschilder 1920–1928, sowjetische Republikcodes (ER, ЭТ, ЕА/ЭС usw.), deutsche Besatzungsschilder (Est, RO), Militär (K).

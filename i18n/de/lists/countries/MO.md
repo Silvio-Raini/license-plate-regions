@@ -11,7 +11,7 @@
 # Macau (MO)
 
 ## Aktuelles System
-Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
+Ein System für das ganze Gebiet; die Kennzeichen vergibt heute die Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
 
 ## Datensatz
 - `M`: historischer Gebietskennbuchstabe.
@@ -24,7 +24,7 @@ Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DS
 
 ## Lücken
 - Für Coloane ist kein eigenes historisches Präfix belegt.
-- Das genaue Endjahr der Taipa-Schilder ist nur als „1960er Jahre“ belegt.
+- Das genaue Endjahr der Taipa-Schilder ist unbekannt; belegt ist nur der Zeitraum „1960er Jahre“.
 
 ## Quellen
 
@@ -37,5 +37,5 @@ Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DS
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | prefix | letters | Macau | Macau | nein | Historisch: M stand für Macau (portugiesisch Macau), zunächst allein, ab den 1960er Jahren im Format M-00-00, danach mit zweitem Serienbuchstaben (MA bis MZ). Seit 2021 beginnen neue Serien mit AA. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China und führt ein eigenes Zulassungssystem. |
+| M | prefix | letters | Macau | Macau | nein | Historisch: M stand für Macau (portugiesisch Macau), zunächst allein, ab den 1960er Jahren im Format M-00-00, danach mit zweitem Serienbuchstaben (MA bis MZ). Seit 2021 werden neue Serien ab AA vergeben. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China und führt ein eigenes Zulassungssystem. |
 | T | prefix | letters | Taipa | Macau | nein | Historisch bis in die 1960er Jahre: eigenes Präfix für Fahrzeuge auf der Insel Taipa (damals Concelho das Ilhas). Danach in das M-System überführt, unter anderem als M-1x-xx. Nicht zu verwechseln mit dem heutigen Präfix T für vorübergehend eingeführte Fahrzeuge. |

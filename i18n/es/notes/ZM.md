@@ -4,6 +4,6 @@
 
 **Histórico:** Rodesia del Norte y la serie de 1964, códigos de prefijo de las oficinas de matriculación. Cuando la página de 1964 solo indica la provincia, se adopta el nombre más preciso de la tabla de Rodesia del Norte. A partir de 1975, la misma letra puede tener otro significado; los registros se distinguen por el periodo y la nota.
 
-**No registrado:** `ZP`, `PS`, `NRG`, `AB`, `T` de remolques, diplomáticos. Las listas de aficionados que interpretan `AA` Lusaka o `AB` Lusaka Rural como un código independiente confunden la tercera letra de serie con el distrito.
+**No registrado:** `ZP`, `PS`, `NRG`, `AB`, `T` de remolques, diplomáticos. Las listas de aficionados que interpretan `AA` Lusaka o `AB` Lusaka Rural como un código independiente incluyen la primera letra, que es una letra de serie, en el código del distrito.
 
 **Lagunas:** `EF`, `EV` y `EZ` figuran en las tablas sin nombre de territorio y se han omitido. `BG` y `MB` se mencionan, pero sin indicar su significado. La página de Wikipedia en inglés no contiene ninguna lista de códigos.

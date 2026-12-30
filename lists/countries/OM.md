@@ -45,7 +45,7 @@ Eight historical district codes of the series introduced in 1986, all `is_active
 | A | embedded | letters | Muscat | Oman | no | Historical, series from 1986 to 2001, old plates valid until the end of February 2002: district code in the middle. Muscat. |
 | B | embedded | letters | Batinah | Oman | no | Historical, until 2001: district code in the middle. Al Batinah, main town Suhar. |
 | D | embedded | letters | Dhakhiliya | Oman | no | Historical, until 2001: district code in the middle. Ad Dakhiliyah, main town Nizwa. The English Wikipedia list does not mention D; Moens 1998 and German Wikipedia do. |
-| DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah or Buraimi. |
+| DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah; German Wikipedia also names Buraimi Governorate. |
 | J | embedded | letters | Dhofar | Oman | no | Historical, until 2001: district code in the middle. Junubiyah/Dhofar, main town Salalah. |
 | M | embedded | letters | Musandam | Oman | no | Historical, until 2001: district code in the middle. Musandam, main town Khasab. |
 | MCT | embedded | letters | Muscat Capital Town | Muscat | no | Historical, until 2001: separate code for the capital area alongside A for Muscat. |

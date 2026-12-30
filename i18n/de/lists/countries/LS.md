@@ -44,7 +44,7 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Maseru | Lesotho | ja | Distriktbuchstabe seit 1979. Hauptort Maseru. rendszam.guru: A für Maseru bis 2013, danach zusätzlich M. Andere Quellen führen weiter A. |
+| A | prefix | letters | Maseru | Lesotho | ja | Distriktbuchstabe seit 1979. Hauptort Maseru. rendszam.guru: A für Maseru bis 2013, ab 2013 M. Andere Quellen führen weiter A. |
 | LA | prefix | letters | Maseru | Lesotho | nein | Historisch 1966–1979. L stand für Lesotho, der zweite Buchstabe für den Distrikt. Hauptort Maseru. |
 | BA | prefix | letters | Maseru | Lesotho | nein | Historisch Basutoland vor 1966. B stand für Basutoland, der zweite Buchstabe für den Distrikt. Hauptort Maseru. |
 | B | prefix | letters | Butha-Buthe | Lesotho | ja | Distriktbuchstabe seit 1979. Hauptort Butha-Buthe. |
@@ -72,4 +72,4 @@
 | LJ | prefix | letters | Mokhotlong | Lesotho | nein | Historisch 1966–1979. L stand für Lesotho, der zweite Buchstabe für den Distrikt. Hauptort Mokhotlong. |
 | BJ | prefix | letters | Mokhotlong | Lesotho | nein | Historisch Basutoland vor 1966. B stand für Basutoland, der zweite Buchstabe für den Distrikt. Hauptort Mokhotlong. |
 | K | prefix | letters | Thaba-Tseka | Lesotho | ja | Distriktbuchstabe. Der Distrikt Thaba-Tseka wurde 1980 geschaffen und fehlt in den Serien BA–BJ und LA–LJ. |
-| M | prefix | letters | Maseru | Lesotho | ja | Laut rendszam.guru seit 2013 für den Distrikt Maseru, nachdem die Serie A auslief. In den übrigen abgerufenen Listen nicht enthalten. |
+| M | prefix | letters | Maseru | Lesotho | ja | Laut rendszam.guru seit 2013 für den Distrikt Maseru (zuvor A). In den übrigen abgerufenen Listen nicht enthalten. |

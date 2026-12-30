@@ -6,7 +6,7 @@ Depuis août 2008, les plaques privées portent des chiffres et des lettres arab
 Le Caire et Gizeh n'ont pas de lettre d'identification fixe. Le Caire se reconnaît au format à trois chiffres et trois lettres, Gizeh à celui à quatre chiffres et deux lettres. Ils ne figurent donc pas sous forme de code dans le jeu de données.
 
 ## Jeu de données
-25 entrées, toutes actives. Les équivalents latins de l'autorité de la circulation figurent dans `notes` ; depuis le changement de système précoce, seules les lettres arabes apparaissent sur la plaque elle-même.
+25 entrées, toutes actives. Les équivalents latins de l'autorité de la circulation figurent dans `notes` ; seules les lettres arabes apparaissent sur la plaque elle-même, les lettres latines ayant été abandonnées dans les premiers temps du système introduit en 2008.
 
 ## Non enregistré
 - Armée, police, diplomates, plaques douanières.

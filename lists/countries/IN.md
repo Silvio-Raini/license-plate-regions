@@ -1,7 +1,7 @@
 # India (IN)
 
 - Continent: Asia
-- Records: 1,793 (1,349 active, 444 inactive)
+- Records: 1,789 (1,349 active, 440 inactive)
 - Data: [`IN.json`](../../data/countries/IN.json)
 - Notes: [`IN.md`](../../notes/IN.md)
 - Sources: [`IN.md`](../../sources/IN.md)
@@ -31,7 +31,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 - Madhya Pradesh: Wikipedia does not list `MP 23`–`MP 27`, `MP 29` or `MP 55`–`MP 59`.
 - Himachal subcodes of the form `HP 08AA` are included because Wikipedia lists them as separate office codes.
 - Complete pre-1989 three-letter district codes are missing except for Rajasthan and Kerala.
-- Whether every Odisha office number newly created after 2012 was still assigned under `OR` is not individually documented; the `OR` codes are based on the information that only the letters were replaced in the change to `OD`.
+- When `OR` changed to `OD` on 1 September 2012, Odisha had 31 RTO regions. The offices numbered 32 to 35 were set up only later; `OR 32` to `OR 35` appear only in unofficial lists and were never assigned, so they are not recorded.
 - Jammu and Kashmir, Ladakh and Arunachal Pradesh are disputed; the note is in `notes`.
 
 ## Sources
@@ -59,6 +59,10 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 - https://www.policybazaar.com/rto/uttarakhand/dehradun/
 - https://parivahansewa-in.com/rto/rto-office-dehradun/
 - https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto
+- https://timesofindia.indiatimes.com/city/bhubaneswar/new-number-plates-in-odisha-from-today/articleshow/16099553.cms
+- https://www.newindianexpress.com/states/odisha/2012/Sep/01/vehicle-registration-number-od-to-replace-or-from-today-402096.html
+- https://sambadenglish.com/second-rto-office-inaugurated-city/
+- https://www.telegraphindia.com/odisha/transport-office-to-get-new-address-second-rto-to-be-inaugurated-on-jan-17/cid/225186
 
 ## License plate codes
 
@@ -69,7 +73,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | AD | prefix | letters | Andhra State | India | no | Historical two-letter code before 1 July 1989. |
 | AI | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
 | AJ | prefix | letters | Ajmer State | India | no | Historical two-letter code before 1 July 1989. |
-| AN | prefix | letters | Andaman and Nicobar Islands | India | yes | State code since 1 July 1989. |
+| AN | prefix | letters | Andaman and Nicobar Islands | India | yes | Code of the union territory since 1 July 1989. |
 | AP | prefix | letters | Andhra Pradesh | India | yes | State code since 1 July 1989. |
 | AR | prefix | letters | Arunachal Pradesh | India | yes | State code since 1 July 1989. Arunachal Pradesh is administered by India; China claims the territory. |
 | AS | prefix | letters | Assam | India | yes | State code since 1 July 1989. |
@@ -220,7 +224,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | MZ | prefix | letters | Mizoram | India | yes | State code since 1 July 1989. |
 | NL | prefix | letters | Nagaland | India | yes | State code since 1 July 1989. |
 | OD | prefix | letters | Odisha | India | yes | State code since 1 September 2012, replaces OR. |
-| OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 30 August 2012; the state name and code became Odisha/OD. |
+| OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 31 August 2012; the state name and code became Odisha/OD. |
 | PB | prefix | letters | Punjab | India | yes | State code since 1 July 1989. |
 | PC | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
 | PJ | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
@@ -545,9 +549,9 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | DD 03 | prefix | alphanumeric | Daman | Dadra and Nagar Haveli and Daman and Diu | yes |  |
 | DL 1 | prefix | alphanumeric | Mall Road, Vishwavidyalaya | Delhi | yes | Delhi writes the office number without a leading zero. |
 | DL 10 | prefix | alphanumeric | Raja Garden | Delhi | yes | Delhi writes the office number without a leading zero. |
-| DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY |
+| DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY. |
 | DL 12 | prefix | alphanumeric | DTC Depot, Vasant Vihar | Delhi | yes | Delhi writes the office number without a leading zero. |
-| DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494) |
+| DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494). |
 | DL 14 | prefix | alphanumeric | Surajmal Vihar | Delhi | yes | East Delhi District-II, same zone as DL 13. Documented by the Delhi transport directory (vehiclesdb, transport department) and trafficchallan; the English Wikipedia list ends at DL 13. |
 | DL 2 | prefix | alphanumeric | Indraprastha Depot | Delhi | yes | Delhi writes the office number without a leading zero. |
 | DL 3 | prefix | alphanumeric | DDA Market, Sheikh Sarai | Delhi | yes | Delhi writes the office number without a leading zero. |
@@ -1235,10 +1239,6 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | OR 29 | prefix | alphanumeric | Kendrapara | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | OR 30 | prefix | alphanumeric | Malkangiri | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | OR 31 | prefix | alphanumeric | Subarnapur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| OR 32 | prefix | alphanumeric | Bhanjanagar | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| OR 33 | prefix | alphanumeric | Bhubaneswar-II | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| OR 34 | prefix | alphanumeric | Jajpur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| OR 35 | prefix | alphanumeric | Talcher | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | PB 02 | prefix | alphanumeric | Amritsar (1) | Punjab | yes |  |
 | PB 03 | prefix | alphanumeric | Bathinda | Punjab | yes |  |
 | PB 04 | prefix | alphanumeric | Faridkot | Punjab | yes |  |
@@ -1413,7 +1413,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | TG 06 | prefix | alphanumeric | Mahbubnagar | Telangana | yes |  |
 | TG 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | yes |  |
 | TG 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | yes |  |
-| TG 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | yes |  |
+| TG 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | yes |  |
 | TG 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | yes |  |
 | TG 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | yes |  |
 | TG 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | yes |  |
@@ -1604,7 +1604,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 | TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | no | Historical until 14 March 2024; same office number as TG 06. Existing TS plates remain valid. |
 | TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 07. Existing TS plates remain valid. |
 | TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 08. Existing TS plates remain valid. |
-| TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
+| TS 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
 | TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 10. Existing TS plates remain valid. |
 | TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 11. Existing TS plates remain valid. |
 | TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 12. Existing TS plates remain valid. |

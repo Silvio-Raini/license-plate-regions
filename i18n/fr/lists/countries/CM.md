@@ -58,4 +58,4 @@ Aucun code distinct antérieur à 1985 n'a été trouvé pour l'Adamaoua, l'Extr
 | L | prefix | letters | Province du Littoral | Cameroun | non | Historique, système antérieur à 1985. |
 | N | prefix | letters | Province du Nord | Cameroun | non | Historique, système antérieur à 1985. Europlate confirme N pour la région du Nord. |
 | O | prefix | letters | Province de l'Ouest | Cameroun | non | Historique, système antérieur à 1985. |
-| W | prefix | letters | North-West and South-West Province | Cameroun | non | Historique jusqu'en 1985. rendszam.guru : code commun aux anciens territoires britanniques. kingkong n'attribue W qu'au Sud-Ouest. Europlate : W = Western Region, Buea, plaque W 2326 A de 1963. |
+| W | prefix | letters | Provinces du Nord-Ouest et du Sud-Ouest | Cameroun | non | Historique jusqu'en 1985. rendszam.guru : code commun aux anciens territoires britanniques. kingkong n'attribue W qu'au Sud-Ouest. Europlate : W = Western Region, Buea, plaque W 2326 A de 1963. |

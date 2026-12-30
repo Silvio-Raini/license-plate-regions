@@ -9,6 +9,6 @@
 - Regierung, Polizei, Militär und Diplomaten sind ausgelassen.
 
 **Lücken / Unsicherheiten:**
-- Welchen Code Einwohner der neuen Oblasts zwischen 2022 und Juli 2026 erhielten, sagen die abgerufenen Erlasse nicht.
+- Die Codes 18–20 werden in den neuen Oblasts laut Innenministerium (berichtet von zakon.kz) seit September 2022 ausgegeben; die abgerufenen Erlasse nennen sie erst in Befehl Nr. 484 vom 9. Juli 2026.
 - Die dreistelligen Ausländercodes bis 2012 stehen nur in der russischen Wikipedia. 605 und 617 sind dort je zwei Regionen zugeordnet.
 - Sowjetische Kürzel folgen der russischen und der deutschen Wikipedia. Abweichende Kürzel der englischen Wikipedia (unter anderem ГУ, ЗК, КЩ, ЮК) sind nicht aufgenommen.

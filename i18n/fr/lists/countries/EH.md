@@ -29,7 +29,7 @@ Historique :
 ## Plaques sahraouies
 Depuis 1976, les plaques privées portent le préfixe `SH` et les plaques gouvernementales `GSH`, suivis de chiffres. `SH` est ici l'identifiant national des plaques sahraouies et, en même temps, le code provincial espagnol historique. `SH` ne fait pas l'objet d'une entrée active distincte, car il désigne l'ensemble du territoire et non une sous-région.
 
-Wikipédia en allemand et les pages Wikipédia sahraouies décrivent le format `SH xx xxxx`, sans dire que les deux premiers chiffres désignent une région. Seul matriculasdelmundo indique `40` pour Laâyoune et assortit lui-même `10` et `30` de points d'interrogation. Ces chiffres ne sont donc pas inclus.
+Wikipédia en allemand et les pages Wikipédia en anglais et en espagnol sur les plaques de la République arabe sahraouie démocratique décrivent le format `SH xx xxxx`, sans dire que les deux premiers chiffres désignent une région. Seul matriculasdelmundo indique `40` pour Laâyoune et assortit lui-même `10` et `30` de points d'interrogation. Ces chiffres ne sont donc pas inclus.
 
 ## Non enregistré
 - `GSH`, plaques militaires du Polisario, `MIN` de la MINURSO.

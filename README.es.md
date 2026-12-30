@@ -4,11 +4,11 @@ Códigos regionales de las placas de matrícula de vehículos, enumerados por pa
 
 Idioma principal: **inglés**. Traducciones: [English](README.md), [Deutsch](README.de.md), [Français](README.fr.md).
 
-Los campos `code`, `country_code`, `position`, `code_type` e `is_active`, así como el orden de los registros, son idénticos en todos los idiomas. `region_name`, `parent_region` y `notes` pueden variar. En `region_name` y `parent_region`, los nombres de países, los textos descriptivos en alemán y los exónimos habituales de lugares de Alemania, Austria y Suiza se localizan mediante una tabla de correspondencias fija por idioma. Los nombres locales como `województwo łódzkie` o `Innlandet` conservan la grafía de los datos de origen. Las notas, las fuentes y los textos explicativos están traducidos, con los números y las fechas escritos según el uso de cada idioma.
+Los campos `code`, `country_code`, `position`, `code_type` e `is_active`, así como el orden de los registros, son idénticos en todos los idiomas. `region_name`, `parent_region` y `notes` pueden variar. En `region_name` y `parent_region`, los nombres de países, los textos descriptivos en alemán y los exónimos habituales de lugares de Alemania, Austria y Suiza se localizan mediante una tabla de correspondencias fija por idioma. Las mismas tablas traducen al francés y al español los textos descriptivos y las denominaciones administrativas genéricas en inglés de estos campos, por ejemplo `Southern Province` o `Nakuru Registration District`. Los nombres locales como `województwo łódzkie` o `Innlandet` conservan la grafía de los datos de origen. Las notas, las fuentes y los textos explicativos están traducidos, con los números y las fechas escritos según el uso de cada idioma.
 
 ## Contenido
 
-Este repositorio contiene 250 paquetes de países y territorios con un total de 122.282 registros. Cada paquete consta de un array JSON válido con los ocho campos de datos, además de notas y fuentes.
+Este repositorio contiene 250 paquetes de países y territorios con un total de 122.277 registros. Cada paquete consta de un array JSON válido con los ocho campos de datos, además de notas y fuentes.
 
 La Antártida está incluida con `AQ`, `TF`, `GS`, `BV` y `HM`.
 

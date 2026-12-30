@@ -6,4 +6,4 @@
 
 **Nicht erfasst:** Kategorieziffern, Regierung, Polizei, Militär, Diplomaten, `B.A.E`.
 
-**Lücken:** rendszam.guru nennt für Massaua den AOI-Code `MA`, sagt aber, einige Quellen hielten die Ausgabe für nie erfolgt. Deshalb nicht aufgenommen. Ob die Kurzform `ER` schon vor 1936 auf zivilen Tafeln stand, sagt nur die Wikipedia, nicht die Kolonialseite von rendszam.guru. Ein Regionscode innerhalb Eritreas ist in keiner abgerufenen Quelle belegt.
+**Lücken:** rendszam.guru nennt für Massaua den AOI-Code `MA`, sagt aber, einige Quellen hielten die Ausgabe für nie erfolgt. Deshalb nicht aufgenommen. Dass die Kurzform `ER` schon vor 1936 auf regulären zivilen Tafeln stand, sagt nur die Wikipedia, nicht die Kolonialseite von rendszam.guru. Ein Regionscode innerhalb Eritreas ist in keiner abgerufenen Quelle belegt.

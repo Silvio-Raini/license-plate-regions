@@ -40,5 +40,5 @@ Depuis 2007, le nombre placé avant le trait d'union indique la catégorie du v�
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AQ | prefix | letters | Aqaba Special Economic Zone | Jordanie | oui | Depuis la décision du Conseil des ministres de juillet 2025, identifiant des véhicules de la zone économique spéciale d'Aqaba, avec le texte سلطة العقبة. S'applique aux véhicules de l'autorité, et non aux véhicules privés du gouvernorat d'Aqaba. |
-| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanie | non | Historique, à partir de 2007 : code numérique 6 pour les véhicules de la zone économique spéciale d'Aqaba. Remplacé par AQ en 2025 ; les codes numériques 1 à 9 ont été libérés pour les plaques privées. |
+| AQ | prefix | letters | Zone économique spéciale d'Aqaba | Jordanie | oui | Depuis la décision du Conseil des ministres de juillet 2025, identifiant des véhicules de la zone économique spéciale d'Aqaba, avec le texte سلطة العقبة. S'applique aux véhicules de l'autorité, et non aux véhicules privés du gouvernorat d'Aqaba. |
+| 6 | prefix | numbers | Zone économique spéciale d'Aqaba | Jordanie | non | Historique, à partir de 2007 : code numérique 6 pour les véhicules de la zone économique spéciale d'Aqaba. Remplacé par AQ en 2025 ; les codes numériques 1 à 9 ont été libérés pour les plaques privées. |

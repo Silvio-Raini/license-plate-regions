@@ -21,5 +21,5 @@ Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouvern
 - Madhya Pradesh : Wikipédia ne répertorie ni `MP 23`–`MP 27` ni `MP 29` ni `MP 55`–`MP 59`.
 - Les sous-codes de l'Himachal de la forme `HP 08AA` sont inclus, car Wikipédia les répertorie comme des codes de bureau distincts.
 - Les codes de district complets à trois lettres antérieurs à 1989 manquent, sauf pour le Rajasthan et le Kerala.
-- Il n'est pas attesté individuellement que chaque numéro de bureau de l'Odisha créé après 2012 ait encore été attribué sous `OR` ; les codes `OR` suivent l'indication selon laquelle seules les lettres ont été changées lors du passage à `OD`.
+- Lors du passage de `OR` à `OD` le 1er septembre 2012, l'Odisha comptait 31 régions RTO. Les bureaux portant les numéros 32 à 35 n'ont été créés que plus tard ; les codes `OR 32` à `OR 35` ne figurent que dans des listes non officielles et n'ont jamais été attribués ; ils ne sont donc pas enregistrés.
 - Le Jammu-et-Cachemire, le Ladakh et l'Arunachal Pradesh sont contestés ; la remarque figure dans `notes`.

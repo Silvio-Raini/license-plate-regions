@@ -11,7 +11,7 @@
 **Vélomoteurs :** chiffre de région en tête, Bamako avec `D`. Les chiffres 2 à 20 sont associés aux numéros du tableau du même texte réglementaire. Le chiffre 1 n'apparaît qu'à titre d'exemple, sans nom de région, et n'est donc pas répertorié comme code de vélomoteur actuel.
 
 **Historique :**
-- 1976–1999 : chiffre en tête sur les voitures. Liste complète de 1 Kayes à 7 Tombouctou sur Author and Book Info. Matriculas del Mundo ne cite que 2 Bamako et 7 Tombouctou. Lorsque le chiffre désigne aujourd'hui une autre région sur les vélomoteurs, la signification historique figure dans les notes. Seul le chiffre 1 est répertorié comme entrée historique distincte, car il n'a pas d'objet vélomoteur actuel.
+- 1976–1999 : chiffre en tête sur les voitures. Liste complète de 1 Kayes à 7 Tombouctou sur Author and Book Info. Matriculas del Mundo ne cite que 2 Bamako et 7 Tombouctou. Pour les chiffres 2 à 7, la signification historique figure dans les notes de l'entrée vélomoteur correspondante. Seul le chiffre 1 est répertorié comme entrée historique distincte, car il n'a pas d'objet vélomoteur actuel.
 - 1999–2024 : suffixe `MD` et `M1` à `M8`.
 
 **Non enregistré :** Série de l'État `K`, diplomates. La lettre `F` de l'AOF et le code de territoire `3` désignent le Soudan français dans son ensemble.

@@ -12,7 +12,7 @@
 **Lagunas / incertidumbres:**
 - Código ۷۰: Wikipedia en persa y en alemán lo asignan a Teherán; Wikipedia en inglés recoge 70 como no asignado. Se incluye con las letras de la fila de la ciudad en la versión persa.
 - Código ۳۹: el índice persa y Wikipedia en alemán indican Kermanshah, la tabla persa de condados no menciona 39 y Wikipedia en inglés recoge 39 como no asignado. Faltan las letras de condado para 39.
-- Wikipedia en alemán recoge 80 y 90 bajo Teherán y 38 además bajo Hamadán. Wikipedia en persa y en inglés recogen 80 y 90 como reservados y como no asignados, respectivamente; allí 38 figura bajo Teherán y Alborz. Por eso no se incluyen 80 y 90.
+- Wikipedia en alemán recoge 80 y 90 bajo Teherán y 38 además bajo Hamadán. Wikipedia en persa recoge 80 y 90 como reservados y Wikipedia en inglés como no asignados; en ambas, 38 figura bajo Teherán y Alborz. Por eso no se incluyen 80 y 90.
 - Las letras de condado proceden de Wikipedia en inglés. Las tablas persas de condados difieren en algunas letras adicionales y límites de series, y no se han cotejado por completo con la lista inglesa.
 - La lista de motocicletas de Wikipedia en persa es más larga que los rangos de Wikipedia en inglés. En esa lista, 711, 712 y 872 figuran bajo más de una provincia.
 - No existe una lista completa de códigos para las placas históricas con nombres de ciudades anteriores a las placas nacionales.

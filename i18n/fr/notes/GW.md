@@ -6,4 +6,4 @@
 
 **Époque coloniale :** La lettre `G` désignait la Guinée portugaise dans son ensemble, et non une région interne. Non incluse.
 
-**Lacunes :** correspondance actuelle des lettres ; période durant laquelle `CA`/`E`/`N`/`S` étaient en vigueur ; noms officiels portugais des régions sur les anciennes plaques.
+**Lacunes :** correspondance actuelle des lettres ; période durant laquelle `CA`/`E`/`N`/`S` étaient en vigueur ; noms officiels portugais des régions que ces codes désignaient.

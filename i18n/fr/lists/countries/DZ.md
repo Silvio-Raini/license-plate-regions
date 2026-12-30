@@ -20,7 +20,7 @@ Purement numérique depuis 1975 : numéro d'ordre, groupe de trois chiffres (cat
 - `59`–`69` : fixés au Journal officiel du 15 juillet 2026, attribution à partir du 1er janvier 2027. Pas encore en usage au 30 décembre 2026, d'où `is_active: false`.
 - `91`–`94` : codes départementaux français, 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B` : codes départementaux, 1957–1963.
-- `A`–`T`, sauf `I`, `N`, `O`, `P`, `Q`, `U` : préfixes alphabétiques de 1963 jusqu'au changement de système en 1975.
+- `A`–`T`, sauf `I`, `N`, `O`, `P`, `Q` : préfixes alphabétiques de 1963 jusqu'au changement de système en 1975.
 
 ## Non enregistré
 - `AL` : identifiant national jusqu'en 1951, et non un code régional. Le chiffre qui le suivait désignait des séries, et non les trois départements.

@@ -9,7 +9,7 @@
 
 769 codes : 714 actifs, 55 inactifs.
 
-- Inactifs : 52 codes en voie de retrait, ainsi qu'OVP, UER et WBG (fixés selon le KBA, mais non attribués).
+- Inactifs : 52 codes en voie de retrait selon le KBA, ainsi qu'OVP, UER et WBG (fixés selon le KBA, mais non attribués ; de ce fait, OVP et UER sont eux aussi en voie de retrait dans les faits).
 - 28 codes actifs sont par ailleurs en voie de retrait dans un ancien arrondissement (par ex. AM, C, L, HZ). Cela est indiqué dans `notes`.
 
 ## Modélisation
@@ -33,5 +33,5 @@
 
 ## Lacunes
 
-- La liste la plus récente du KBA (état au 5 décembre 2026) n'a pas pu être consultée. C'est le texte de l'édition du 16 avril 2026 qui a été utilisé ; seule la section A a été comparée à la version du 5 décembre 2026 (identique).
+- La liste la plus récente du KBA (état au 5 décembre 2026) n'a pas pu être consultée dans son intégralité. C'est le texte de l'édition du 16 avril 2026 qui a été utilisé ; seule la section A a été comparée à la version du 5 décembre 2026 (identique).
 - Les données relatives à la réintroduction et à la suppression, ainsi que les mentions « Dérivé du nom », proviennent uniquement de Wikipédia.

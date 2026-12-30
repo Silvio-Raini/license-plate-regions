@@ -27,7 +27,7 @@ AO con el formato `AO 000 00`. Los dos últimos dígitos designan al titular (01
 - 1956–1972: letras de distrito en la franja superior, conservadas en alfabeto griego (`embedded`).
 
 ## No registrado (no geográfico)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, diplomáticos, offshore (EY 1972–84), Estado (KY 1972–84), series especiales para camiones.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, diplomáticos, vehículos exentos de impuestos de sociedades offshore (EY 1972–84), Estado (KY 1972–84), series especiales para camiones.
 
 ## Contradicciones y lagunas
 - ZE, ZI, ZO: Wikipedia indica Atenas y el blog, Salónica; se ha adoptado Atenas.

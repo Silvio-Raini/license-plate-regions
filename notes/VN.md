@@ -16,7 +16,7 @@ Registration is handled by the Ministry of Public Security. The first two digits
 - Reserved codes that have never been assigned: 42, 44, 45, 46, 87, 91, 96.
 
 ## Gaps
-- French colonial period: three-letter locality codes (XXX1111); no complete list was found.
+- French colonial period: regional codes of one or two letters; no complete list was found.
 - 1978–1984: plates with digits and three letters from the city name; no complete list of the letter codes was found.
-- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older compilation source and has not been adopted.
-- The claim that 40 was a code for Hà Tây before 2014 contradicts the official assignment of 33 to Hà Tây and was not adopted.
+- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older collector's list and has not been adopted.
+- The claim that code 40, allocated to Hà Nội since 2014, was previously a code for Hà Tây contradicts the official assignment of 33 to Hà Tây and was not adopted.

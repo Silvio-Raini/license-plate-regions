@@ -28,4 +28,4 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Cayman Islands | Royaume-Uni | non | Série plus ancienne CI 1234. Les plaques privées actuelles sont numériques ; CI n'est pas un code de district. |
+| CI | prefix | letters | Îles Caïmans | Royaume-Uni | non | Série plus ancienne CI 1234. Les plaques privées actuelles sont numériques ; CI n'est pas un code de district. |

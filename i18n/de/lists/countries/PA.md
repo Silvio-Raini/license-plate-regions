@@ -16,7 +16,7 @@
 
 ## Sonderfälle
 
-- 1977–vor den zweistelligen Präfixen stand eine Provinzziffer 1–9 vorn. Die volle Liste stammt von authorandbookinfo.com. Global License Plates bestätigt 8 für Panamá.
+- Von 1977 bis zur Einführung der zweistelligen Präfixe stand eine Provinzziffer 1–9 vorn. Die volle Liste stammt von authorandbookinfo.com. Global License Plates bestätigt 8 für Panamá.
 - Die zweistelligen Präfixe 00–59, 60, 62–63, 66, 70, 79, 80, 84, 90–94, 95–98 und 99 stammen aus der LPGA/ROADPOL-Liste 2023. Nicht genannte Zweisteller sind Lücken.
 - Im März 2013 erklärte der RUVM, die Buchstaben kennzeichneten den Distrikt: Panamá AA0001–AG9999, San Miguelito AH und AI. Spätere Paare wie ET sind keinem Distrikt zugeordnet. Deshalb sind AA–AI historisch und nicht als heute weitervergeben markiert.
 - DAVID ist auf einer Platte von 1968 als Ortsname belegt.

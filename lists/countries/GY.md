@@ -10,7 +10,7 @@
 
 # Guyana (GY)
 
-**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under FR.
+**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under GF and FR.
 
 **Historical:** No regional plate codes were found for British Guiana either. Hence `[]`.
 

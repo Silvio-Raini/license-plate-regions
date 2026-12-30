@@ -1,6 +1,6 @@
 # Guyana (GY)
 
-**Aktuell:** Keine Regionalcodes. Weiß auf schwarz. Der erste Buchstabe bezeichnet die Fahrzeugklasse (P privat, H Mietwagen/Taxi, B Bus, G Güter, C Kraftrad, T Anhänger). Die folgenden Buchstaben sind die Zeitserie, nicht die Region. Französisch-Guayana gehört nicht hierher; es ist unter FR erfasst.
+**Aktuell:** Keine Regionalcodes. Weiß auf schwarz. Der erste Buchstabe bezeichnet die Fahrzeugklasse (P privat, H Mietwagen/Taxi, B Bus, G Güter, C Kraftrad, T Anhänger). Die folgenden Buchstaben sind die Zeitserie, nicht die Region. Französisch-Guayana gehört nicht hierher; es ist unter GF und FR erfasst.
 
 **Historisch:** Auch für Britisch-Guayana wurden keine regionalen Kennzeichencodes gefunden. Deshalb `[]`.
 

@@ -8,4 +8,4 @@
 
 **Nicht erfasst:** `FA` Militär, `CD` Diplomaten, `CMP` Gemeinde Praia, `PR CV` Präsident, `G` am Ende von Regierungsschildern.
 
-**Lücken:** Author and Book Info markiert `BR` und `MA` als unsicher. Eine amtliche Insel-Liste der Verkehrsbehörde wurde nicht abgerufen.
+**Lücken:** Die Sammlerliste „Where's That Vehicle Come From?“ markiert `BR` und `MA` als unsicher. Eine amtliche Insel-Liste der Verkehrsbehörde wurde nicht abgerufen.

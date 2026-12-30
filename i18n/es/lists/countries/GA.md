@@ -38,16 +38,16 @@ Para Nyanga, Ogooué-Ivindo y Ogooué-Lolo en el sistema de 1962, rendszam.guru 
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| G1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico hasta 2013, formato 1234 G1 A. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
+| G1 | embedded | alphanumeric | Estuaire | Gabón | no | Histórico hasta 2013, formato 1234 G1 A. |
 | G2 | embedded | alphanumeric | Haut-Ogooué | Gabón | no | Histórico hasta 2013. |
 | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabón | no | Histórico hasta 2013. |
-| G4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico hasta 2013. |
+| G4 | embedded | alphanumeric | Ngounié | Gabón | no | Histórico hasta 2013. Wikipedia escribe Gouna para G4; se refiere a Ngounié. |
 | G5 | embedded | alphanumeric | Nyanga | Gabón | no | Histórico hasta 2013. |
 | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabón | no | Histórico hasta 2013. |
 | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabón | no | Histórico hasta 2013. |
 | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabón | no | Histórico hasta 2013. |
 | G9 | embedded | alphanumeric | Woleu-Ntem | Gabón | no | Histórico hasta 2013. |
-| GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Histórico, código de ciudad. kingkong y matriculasdelmundo, este último para 1972–1989. |
+| GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Histórico, código de ciudad. kingkong y matriculasdelmundo (este último para 1972–1989). |
 | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | no | Histórico, código de ciudad. Solo kingkong. |
 | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | no | Histórico, código de ciudad. Solo kingkong. La fuente escribe Lambraéné. |
 | GM4 | embedded | alphanumeric | Mouila | Ngounié | no | Histórico, código de ciudad. Solo kingkong. |

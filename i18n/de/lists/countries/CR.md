@@ -41,7 +41,7 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| SJ | prefix | letters | San José | Costa Rica | ja | Aktuell auf Platten des öffentlichen Verkehrs, CTP-Mitteilung vom 27. August 2025. Autobus-, Schüler- und Sonderverkehr: Präfix vor B, Beispiel SJB. Taxi: nach dem T, Beispiel TSJ, dort eingebettet. SEETAXI: nach SE, Beispiel SEA. Private Platten ABC-123 tragen keinen Provinzcode. |
+| SJ | prefix | letters | San José | Costa Rica | ja | Aktuell auf Platten des öffentlichen Verkehrs, CTP-Mitteilung vom 27. August 2025. Autobus-, Schüler- und Sonderverkehr: Präfix vor B, Beispiel SJB. Taxi: nach dem T, Beispiel TSJ, dort eingebettet. SEETAXI: nach SE. Private Platten ABC-123 tragen keinen Provinzcode. |
 | A | prefix | letters | Alajuela | Costa Rica | ja | Aktuell auf Platten des öffentlichen Verkehrs, CTP-Mitteilung vom 27. August 2025. Autobus: Präfix vor B, Beispiel AB. Taxi: nach T. SEETAXI: nach SE, Beispiel SEA. Private Platten ABC-123 tragen keinen Provinzcode. |
 | C | prefix | letters | Cartago | Costa Rica | ja | Aktuell auf Platten des öffentlichen Verkehrs, CTP-Mitteilung vom 27. August 2025. Autobus: Präfix vor B. Taxi: nach T. SEETAXI: nach SE. Private Platten ABC-123 tragen keinen Provinzcode. |
 | H | prefix | letters | Heredia | Costa Rica | ja | Aktuell auf Platten des öffentlichen Verkehrs, CTP-Mitteilung vom 27. August 2025. Autobus: Präfix vor B. Taxi: nach T. SEETAXI: nach SE. Private Platten ABC-123 tragen keinen Provinzcode. |

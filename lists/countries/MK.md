@@ -45,37 +45,37 @@
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | BE | prefix | letters | Berovo | North Macedonia | yes | Introduced in 2013. |
-| BT | prefix | letters | Bitola | North Macedonia | yes | Issued since independence (1993). Also covers: Mogila, Novaci. |
+| BT | prefix | letters | Bitola | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Mogila, Novaci. |
 | DB | prefix | letters | Debar | North Macedonia | yes | Introduced in 2015. Also covers: Centar Župa. |
 | DE | prefix | letters | Delčevo | North Macedonia | yes | Introduced in 2013. |
 | DH | prefix | letters | Demir Hisar | North Macedonia | yes | Introduced in 2019. |
 | DK | prefix | letters | Demir Kapija | North Macedonia | yes | Introduced in 2015. |
 | GE | prefix | letters | Gevgelija | North Macedonia | yes | Introduced in 2012. Also covers: Bogdanci, Dojran. |
-| GV | prefix | letters | Gostivar | North Macedonia | yes | Issued since independence (1993). Also covers: Vrapčište, Mavrovo i Rostuše. |
+| GV | prefix | letters | Gostivar | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Vrapčište, Mavrovo i Rostuše. |
 | KA | prefix | letters | Kavadarci | North Macedonia | yes | Introduced in 2012. Also covers: Rosoman. |
 | KI | prefix | letters | Kičevo | North Macedonia | yes | Introduced in 2012. |
 | KO | prefix | letters | Kočani | North Macedonia | yes | Introduced in 2012. Also covers: Zrnovci, Češinovo-Obleševo. |
 | KP | prefix | letters | Kriva Palanka | North Macedonia | yes | Introduced in 2012. Also covers: Rankovce. |
 | KR | prefix | letters | Kratovo | North Macedonia | yes | Introduced in 2015. |
 | KS | prefix | letters | Kruševo | North Macedonia | yes | Introduced in 2019. |
-| KU | prefix | letters | Kumanovo | North Macedonia | yes | Issued since independence (1993). Also covers: Lipkovo, Staro Nagoričane. |
+| KU | prefix | letters | Kumanovo | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Lipkovo, Staro Nagoričane. |
 | MB | prefix | letters | Makedonski Brod | North Macedonia | yes | Introduced in 2015. Also covers: Plasnica. |
 | MK | prefix | letters | Makedonska Kamenica | North Macedonia | yes | Introduced in 2015. |
 | NE | prefix | letters | Negotino | North Macedonia | yes | Introduced in 2013. |
-| OH | prefix | letters | Ohrid | North Macedonia | yes | Issued since independence (1993). Also covers: Debrca. |
+| OH | prefix | letters | Ohrid | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Debrca. |
 | PE | prefix | letters | Pehčevo | North Macedonia | yes | Introduced in 2020. Until 2020, Pehčevo belonged to the BE area. |
-| PP | prefix | letters | Prilep | North Macedonia | yes | Issued since independence (1993). Also covers: Dolneni, Krivogaštani. |
+| PP | prefix | letters | Prilep | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Dolneni, Krivogaštani. |
 | PS | prefix | letters | Probištip | North Macedonia | yes | Introduced in 2015. |
 | RA | prefix | letters | Radoviš | North Macedonia | yes | Introduced in 2012. Also covers: Konče. |
 | RE | prefix | letters | Resen | North Macedonia | yes | Introduced in 2013. |
-| SK | prefix | letters | Skopje | North Macedonia | yes | Issued since independence (1993). Also covers: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| SK | prefix | letters | Skopje | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | SN | prefix | letters | Sveti Nikole | North Macedonia | yes | Introduced in 2013. Also covers: Lozovo. |
-| SR | prefix | letters | Strumica | North Macedonia | yes | Issued since independence (1993). Also covers: Bosilovo, Vasilevo, Novo Selo. |
+| SR | prefix | letters | Strumica | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Bosilovo, Vasilevo, Novo Selo. |
 | ST | prefix | letters | Štip | North Macedonia | yes | Introduced in 2012. Also covers: Karbinci. Replaced the code ŠT in 2012. |
 | SU | prefix | letters | Struga | North Macedonia | yes | Introduced in 2012. |
-| TE | prefix | letters | Tetovo | North Macedonia | yes | Issued since independence (1993). Also covers: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| TE | prefix | letters | Tetovo | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | VA | prefix | letters | Valandovo | North Macedonia | yes | Introduced in 2015. |
-| VE | prefix | letters | Veles | North Macedonia | yes | Issued since independence (1993). Also covers: Gradsko, Čaška. |
+| VE | prefix | letters | Veles | North Macedonia | yes | Replaced the code TV around 1996/1999 (year uncertain). Also covers: Gradsko, Čaška. |
 | VI | prefix | letters | Vinica | North Macedonia | yes | Introduced in 2013. |
 | VV | prefix | letters | Vevčani | North Macedonia | yes | Introduced in 2013. |
 | ŠT | prefix | letters | Štip | North Macedonia | no | Historical, until 2012 (replaced by ST). |

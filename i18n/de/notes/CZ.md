@@ -6,7 +6,7 @@
 
 **Sonderfälle**
 - Prag steht historisch nur als `A` (Serien AB–AZ, nicht einzeln aufgeschlüsselt); Kleinkrafträder `P`.
-- FI, OM: zugeteilt, aber nie verwendet. KR: laut feudal.cz nur in der Erstzuteilung. US: laut englischer Wikipedia nie ausgegeben. Alle stehen mit Hinweis in `notes`.
+- FI, OM: zugeteilt, aber nie verwendet. KR: laut feudal.cz nur in der Erstzuteilung. US: laut englischer Wikipedia nie ausgegeben. Alle vier sind im Datensatz enthalten, jeweils mit Hinweis im Feld `notes`.
 - Gottwaldov (GT, GV) heißt seit 1990 wieder Zlín (ZL).
 
 **Lücken**

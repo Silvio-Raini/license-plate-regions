@@ -12,7 +12,7 @@
 
 **Actuel :** Depuis le 27 février 2009, préfixes de village à deux lettres, au format AB 1234.
 
-**Historique :** Depuis 1994, préfixes de village à trois lettres. Les camions relevant du même modèle de base portaient les suffixes géographiques FAP, FSO, MLL, PDE, TFL, TLP.
+**Historique :** De 1994 à 2009, préfixes de village à trois lettres. Les camions relevant du même modèle de base portaient les suffixes géographiques FAP, FSO, MLL, PDE, TFL, TLP.
 
 **Divergence :** le tableau de Wikipédia pour le modèle de base 2009 contient 22 codes et omet Chalan Pago. CP est repris d'allaboutlicenseplates. Harmon HAR et Malojloj MAL avaient déjà été abandonnés sur le modèle de base 1994.
 

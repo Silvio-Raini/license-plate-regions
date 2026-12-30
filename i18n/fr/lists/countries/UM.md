@@ -52,7 +52,7 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| WAKE | prefix | letters | Wake Island | États-Unis | non | Historique. Sur les plaques des années 1960, à gauche, disposé verticalement, avec ISLAND à droite. Vers 1970 et en 1973, en haut, au-dessus du numéro. Wikipédia : la délivrance a pris fin dans les années 1970. Les îles Marshall revendiquent Wake Island ; ISO reste UM. |
-| WAKE ISLAND | suffix | letters | Wake Island | États-Unis | non | Nom complet sous le numéro, attesté sur la plaque de 1960 portant P-302. Historique. |
-| MIDWAY | suffix | letters | Midway Atoll | États-Unis | non | Sous le numéro sur des plaques de vélo des années 1970. Wikipédia : délivrance pour les voitures particulières, les vélos et les cyclomoteurs dans les années 1970, fin dans les années 1980. |
-| MIDWAY ISLAND | prefix | letters | Midway Atoll | États-Unis | non | Au-dessus du numéro, attesté sur une plaque des années 1970 portant le numéro 10. En haut de la plaque, enregistré ici comme préfixe. |
+| WAKE | prefix | letters | Île Wake | États-Unis | non | Historique. Sur les plaques des années 1960, à gauche, disposé verticalement, avec ISLAND à droite. Vers 1970 et en 1973, en haut, au-dessus du numéro. Wikipédia : la délivrance a pris fin dans les années 1970. Les îles Marshall revendiquent Wake Island ; ISO reste UM. |
+| WAKE ISLAND | suffix | letters | Île Wake | États-Unis | non | Nom complet sous le numéro, attesté sur la plaque de 1960 portant P-302. Historique. |
+| MIDWAY | suffix | letters | Atoll de Midway | États-Unis | non | Sous le numéro sur des plaques de vélo des années 1970. Wikipédia : délivrance pour les voitures particulières, les vélos et les cyclomoteurs dans les années 1970, fin dans les années 1980. |
+| MIDWAY ISLAND | prefix | letters | Atoll de Midway | États-Unis | non | Au-dessus du numéro, attesté sur une plaque des années 1970 portant le numéro 10. En haut de la plaque, enregistré ici comme préfixe. |

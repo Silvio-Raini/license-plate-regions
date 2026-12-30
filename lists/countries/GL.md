@@ -20,7 +20,7 @@
 
 **Not recorded:** `UA` (tax-exempt airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
-**Gaps and contradictions, therefore not included:**
+**Gaps and contradictions (not included, except `12`):**
 - `12`: early lists (authorandbookinfo, nrpl.dk) give Qullissat; dna.nl and the ROADPOL guide give Ilulissat. The record follows the early district list and notes the later assignment.
 - `20`: dna.nl and the ROADPOL guide give both Qaqortoq and Nuuk; a collector's list on nrpl.dk gives Kangerlussuaq.
 - `21`: dna.nl and ROADPOL give Nanortalik; the collector's list gives Nuuk.

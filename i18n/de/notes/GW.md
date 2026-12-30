@@ -6,4 +6,4 @@
 
 **Kolonial:** Der Buchstabe `G` kennzeichnete Portugiesisch-Guinea als Ganzes, keine innere Region. Nicht aufgenommen.
 
-**Lücken:** aktuelle Zuordnung der Buchstaben; Zeitraum, in dem `CA`/`E`/`N`/`S` galten; amtliche portugiesische Regionsnamen auf den alten Schildern.
+**Lücken:** aktuelle Zuordnung der Buchstaben; Zeitraum, in dem `CA`/`E`/`N`/`S` galten; amtliche portugiesische Namen der Regionen, für die diese Codes standen.

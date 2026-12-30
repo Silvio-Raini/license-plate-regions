@@ -6,4 +6,4 @@
 
 **Not recorded:** Category digits, government, police, military, diplomats, `B.A.E`.
 
-**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says whether the short form `ER` already appeared on civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
+**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says that the short form `ER` already appeared on regular civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.

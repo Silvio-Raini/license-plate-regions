@@ -1,7 +1,7 @@
 # Macao (MO)
 
 ## Sistema actual
-Un único sistema para todo el territorio, expedido actualmente por la autoridad de transporte (DSAT). Formato: dos letras y dos pares de dígitos, por ejemplo `AB-12-34`. Las letras son series consecutivas y no designan ningún barrio. Macao es desde 1999 una región administrativa especial de la República Popular China.
+Un único sistema para todo el territorio; actualmente, las placas las expide la autoridad de transporte (DSAT). Formato: dos letras y dos pares de dígitos, por ejemplo `AB-12-34`. Las letras son series consecutivas y no designan ningún barrio. Macao es desde 1999 una región administrativa especial de la República Popular China.
 
 ## Conjunto de datos
 - `M`: letra histórica identificativa del territorio.
@@ -14,4 +14,4 @@ Un único sistema para todo el territorio, expedido actualmente por la autoridad
 
 ## Lagunas
 - No está documentado ningún prefijo histórico propio para Coloane.
-- El año exacto en que dejaron de usarse las placas de Taipa solo está documentado como «años 1960».
+- Se desconoce el año exacto en que dejaron de usarse las placas de Taipa; su fin solo está documentado como «años 1960».

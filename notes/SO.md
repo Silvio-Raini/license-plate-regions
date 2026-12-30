@@ -6,4 +6,4 @@
 
 **Not recorded:** `GD`, `POL`, military, diplomats, government plates of the member states, `HSS`, `PR`, `GT`.
 
-**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. As to whether Puntland still uses `PL` or `P`/`L` as a code after 2015, the page retrieved does not describe it as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
+**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. For Puntland after 2015, the page retrieved describes neither `PL` nor `P`/`L` as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.

@@ -52,13 +52,15 @@
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | yes | Towns in the registration district: Bjelovar, Čazma, Garešnica. |
-| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | yes | Towns in the registration district: Beli Manastir. The same code was also used in the Republika Srpska Krajina in 1992–1998 (with its own plate design). |
+| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | yes | Towns in the registration district: Beli Manastir. The same code was also used in the Republika Srpska Krajina in 1992–1995 (with its own plate design); these plates remained in use here until Croatian plates were introduced in 1997. |
 | ČK | prefix | letters | Čakovec | Međimurska županija | yes | Towns in the registration district: Čakovec, Mursko Središće, Prelog. |
 | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | yes | Towns in the registration district: Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | DE | prefix | letters | Delnice | Primorsko-goranska županija | yes | Towns in the registration district: Čabar, Delnice. |
@@ -86,7 +88,7 @@
 | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | yes | Towns in the registration district: Drniš, Knin, Skradin, Šibenik, Vodice. |
 | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | yes | Towns in the registration district: Otok, Vinkovci. |
 | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | yes | Towns in the registration district: Virovitica. |
-| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | yes | Towns in the registration district: Ilok, Vukovar. The same code was also used in the Republika Srpska Krajina in 1992–1998 (with its own plate design). |
+| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | yes | Towns in the registration district: Ilok, Vukovar. The same code was also used in the Republika Srpska Krajina in 1992–1995 (with its own plate design); these plates remained in use here until Croatian plates were introduced in 1997. |
 | VŽ | prefix | letters | Varaždin | Varaždinska županija | yes | Towns in the registration district: Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | ZD | prefix | letters | Zadar | Zadarska županija | yes | Towns in the registration district: Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | ZG | prefix | letters | Zagreb | Grad Zagreb | yes | Towns in the registration district: Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. The area extends beyond the city of Zagreb into Zagrebačka županija. |

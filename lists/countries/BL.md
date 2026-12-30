@@ -29,6 +29,6 @@
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 971 | suffix | numbers | Saint-Barthélemy | France | no | Historical: department code of Guadeloupe until 29 February 2008. From 1962 to 16 June 1978, 971 came first. |
-| SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In isolated cases SB followed 971. |
+| SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In the later format, SB followed 971 in isolated cases. |
 | ZY | embedded | letters | Saint-Barthélemy | France | no | Historical, 15 May 1995 to 2007; series from 11 ZY 971 to 9999 ZY 971. |
 | ZYA | embedded | letters | Saint-Barthélemy | France | no | Historical, 30 April 2007 to 29 February 2008; last series with 971. |

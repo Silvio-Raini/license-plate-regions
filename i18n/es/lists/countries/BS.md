@@ -20,7 +20,7 @@
 - No se ha publicado oficialmente una lista completa y actual de los prefijos de las Family Islands (Eleuthera, Exuma, Cat Island y otras).
 - Aparte de AD, AH y AJ, los demás prefijos de New Providence no están documentados individualmente.
 - Grafía exacta en las placas del nombre de las islas que OpenVan no menciona.
-- Saber si las placas actuales todavía llevan NASSAU.
+- NASSAU no está documentado en la serie asignada desde 2016, que lleva NEW PROVIDENCE; algunas placas más antiguas con NASSAU seguían en uso en 2024.
 
 ## Fuentes
 
@@ -35,6 +35,7 @@
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ## Códigos de matrícula
 

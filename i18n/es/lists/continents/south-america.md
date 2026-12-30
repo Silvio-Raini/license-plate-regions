@@ -61,7 +61,7 @@ Fuentes: [AR](../../sources/AR.md)
 - Formato Mercosur: anunciado, pero no introducido de forma general para los vehículos ordinarios. matriculasdelmundo solo lo cita para determinados camiones internacionales desde abril de 2017 y no menciona allí ninguna letra departamental.
 
 **Lagunas:**
-- Antes de 1987, las fuentes se contradicen. Wikipedia, matriculasdelmundo y registronacional dicen que ya entonces la primera letra designaba el departamento. worldlicenseplates dice que desde los años 1970 hasta 1983 no hubo codificación departamental y que la primera letra designaba el tipo de vehículo. Gaja dice que hasta 1987 se usaron códigos territoriales de dos letras, que en 1984 la abreviatura figuraba abajo a la izquierda y que en los años 1960 había letras más pequeñas detrás del número. No se consultó ninguna lista completa de estos códigos más antiguos; la página codes.html de Gaja respondió con un error 404. Gaja solo cita como ejemplo SC = Santa Cruz, que no se ha incorporado como lista de un único elemento.
+- Antes de 1987, las fuentes se contradicen. Wikipedia, matriculasdelmundo y registronacional dicen que ya entonces la primera letra designaba el departamento. worldlicenseplates dice que desde los años 1970 hasta 1983 no hubo codificación departamental y que la primera letra designaba el tipo de vehículo. Gaja dice que hasta 1987 se usaron códigos territoriales de dos letras, que en 1984 la abreviatura figuraba abajo a la izquierda y que en los años 1960 había letras más pequeñas detrás del número. No se consultó ninguna lista completa de estos códigos más antiguos; la página codes.html de Gaja respondió con un error 404. Gaja solo cita como ejemplo SC = Santa Cruz, y este ejemplo aislado no se ha incluido en el conjunto de datos.
 - Sobre la serie de 1987, Gaja escribe que O, Ñ y Q no se utilizaron. La tabla de departamentos de la misma página y todas las demás listas dan O para Oruro.
 
 Fuentes: [BO](../../sources/BO.md)
@@ -162,7 +162,7 @@ La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de l
 
 **Histórico, imposible de registrar como lista completa:**
 - Antes de 1972, los departamentos y municipios expedían sus propias placas. 1967–1972: una letra en las capitales de departamento y dos en los organismos de tránsito municipales. Sin lista completa de letras.
-- 1972–1988, placas negras: dos letras colocadas una encima de la otra designaban la ciudad. Solo están documentados en más de una ocasión AA Bogotá, KA Medellín y H para el Eje Cafetero o antiguo Caldas. Para el servicio público, Carros y Clásicos menciona S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. No se trata de una tabla de correspondencias completa.
+- 1972–1988, placas negras: dos letras colocadas una encima de la otra designaban la ciudad. Solo están documentados en más de una ocasión AA Bogotá, KA Medellín y H para el Eje Cafetero o antiguo Caldas. Para los vehículos de transporte comercial de pasajeros y carga (servicio público), Carros y Clásicos menciona S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. No se trata de una tabla de correspondencias completa.
 - A partir de 1988, en un principio series iniciales que evocaban la ciudad (entre otras, BAA Bogotá, MLA Medellín, CAA Cali). Abandonadas posteriormente.
 - Leyendas de Bogotá: BOGOTA D.E. hasta 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. desde 2000.
 
@@ -234,7 +234,7 @@ Fuentes: [GF](../../sources/GF.md)
 
 # Guyana (GY)
 
-**Actual:** Sin códigos regionales. Blanco sobre negro. La primera letra indica la clase de vehículo (P privado, H automóvil de alquiler/taxi, B autobús, G mercancías, C motocicleta, T remolque). Las letras siguientes indican la serie cronológica, no la región. La Guayana Francesa no corresponde a este apartado; está registrada en FR.
+**Actual:** Sin códigos regionales. Blanco sobre negro. La primera letra indica la clase de vehículo (P privado, H automóvil de alquiler/taxi, B autobús, G mercancías, C motocicleta, T remolque). Las letras siguientes indican la serie cronológica, no la región. La Guayana Francesa no corresponde a este apartado; está registrada en GF y FR.
 
 **Histórico:** Tampoco se encontraron códigos regionales de placa para la Guayana Británica. De ahí `[]`.
 
@@ -21220,32 +21220,32 @@ Fuentes: [VE](../../sources/VE.md)
 | PE | Y | prefix | letters | Ica | Perú | sí | Zona Registral XI. Desde el DS 004-2014, solo Ica; anteriormente también Ayacucho y Huancavelica. Desde el 1 de diciembre de 2026, también es la primera letra de las placas de motocicleta. Anteriormente, hasta el 30 de noviembre de 2026, era la última letra (sexto carácter) en las motocicletas. |
 | PE | Z | prefix | letters | Moquegua / Puno / Tacna | Perú | sí | Letra de zona desde enero de 2010. Zona Registral XIII. Desde el 1 de diciembre de 2026, también es la primera letra de las placas de motocicleta. Anteriormente, hasta el 30 de noviembre de 2026, era la última letra (sexto carácter) en las motocicletas. |
 | PE | Y | prefix | letters | Ayacucho / Huancavelica / Ica | Perú | no | Histórico. Primera letra desde enero de 2010; Ayacucho y Huancavelica fueron adscritos posteriormente a otras zonas (DS 004-2014, Zona XIV a finales de 2015). En esa época, última letra en las motocicletas. |
-| PE | A | embedded | letters | Tumbes | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | B | embedded | letters | Piura | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | C | embedded | letters | Lambayeque | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | D | embedded | letters | La Libertad | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | E | embedded | letters | Áncash | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | F | embedded | letters | Ica | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | G | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | H | embedded | letters | Arequipa | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | I | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | J | embedded | letters | Moquegua | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | K | embedded | letters | Tacna | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | L | embedded | letters | Cajamarca | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | M | embedded | letters | Huánuco | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
+| PE | A | embedded | letters | Tumbes | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | B | embedded | letters | Piura | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | C | embedded | letters | Lambayeque | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | D | embedded | letters | La Libertad | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | E | embedded | letters | Áncash | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | F | embedded | letters | Ica | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | G | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | H | embedded | letters | Arequipa | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | I | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | J | embedded | letters | Moquegua | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | K | embedded | letters | Tacna | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | L | embedded | letters | Cajamarca | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | M | embedded | letters | Huánuco | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
 | PE | N | embedded | letters | Pasco | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | O | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | P | embedded | letters | Junín | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | Q | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | R | embedded | letters | Huancavelica | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | S | embedded | letters | Ayacucho | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | T | embedded | letters | Apurímac | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | U | embedded | letters | Puno | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | V | embedded | letters | Madre de Dios | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | W | embedded | letters | Amazonas | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
-| PE | X | embedded | letters | San Martín | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
+| PE | O | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | P | embedded | letters | Junín | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | Q | embedded | letters | Callao / Lima | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | R | embedded | letters | Huancavelica | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | S | embedded | letters | Ayacucho | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | T | embedded | letters | Apurímac | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | U | embedded | letters | Puno | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | V | embedded | letters | Madre de Dios | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | W | embedded | letters | Amazonas | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
+| PE | X | embedded | letters | San Martín | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
 | PE | Y | embedded | letters | Loreto / Ucayali | Perú | no | Histórico 1974–2009. Segunda letra para Loreto y Ucayali; la primera letra indicaba el tipo de vehículo. |
-| PE | Z | embedded | letters | Cusco | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. N figura en las fuentes como Cerro de Pasco. |
+| PE | Z | embedded | letters | Cusco | Perú | no | Histórico 1974–2009. Segunda letra; la primera letra indicaba el tipo de vehículo. |
 | PY | A | prefix | letters | Concepción | Paraguay | no | Histórico 1982–2000. Primera letra de las placas municipales del interior. |
 | PY | B | prefix | letters | San Pedro | Paraguay | no | Histórico 1982–2000. Primera letra de las placas municipales del interior. |
 | PY | C | prefix | letters | Cordillera | Paraguay | no | Histórico 1982–2000. Primera letra de las placas municipales del interior. |

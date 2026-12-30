@@ -41,11 +41,11 @@ Desde 1998, la placa privada empieza con una letra latina que indica la oficina 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | B | prefix | letters | Beirut | Beirut | sí | Oficina de matriculación de Beirut. Además, en la placa figura la letra árabe ب. |
-| Y | prefix | letters | Aley | Mount Lebanon | sí | Oficina de matriculación de Aley. Wikipedia y globallicenseplates mencionan Y. La lista de matriculasdelmundo de 2026 y la guía ROADPOL de 2023 no mencionan Y. En las fuentes consultadas no se indica ninguna letra árabe para Y. |
-| G | prefix | letters | Jounieh | Mount Lebanon | sí | Oficina de matriculación de Jounieh. Además, en la placa figura la letra árabe ج. |
+| Y | prefix | letters | Aley | Monte Líbano | sí | Oficina de matriculación de Aley. Wikipedia y globallicenseplates mencionan Y. La lista de matriculasdelmundo de 2026 y la guía ROADPOL de 2023 no mencionan Y. En las fuentes consultadas no se indica ninguna letra árabe para Y. |
+| G | prefix | letters | Jounieh | Monte Líbano | sí | Oficina de matriculación de Jounieh. Además, en la placa figura la letra árabe ج. |
 | N | prefix | letters | Nabatieh | Nabatieh | sí | Oficina de matriculación de Nabatieh. Además, en la placa figura la letra árabe ن. |
-| O | prefix | letters | Ouzai | Mount Lebanon | sí | Oficina de matriculación de Ouzai. Además, en la placa figura la letra árabe و. |
-| S | prefix | letters | Sidon | South Lebanon | sí | Wikipedia y globallicenseplates asignan S a Sidón. La guía ROADPOL y matriculasdelmundo indican Sour/Tyre. Ambas localidades están en la gobernación de Líbano Sur. Además, en la placa figura la letra árabe س. |
-| T | prefix | letters | Tripoli | North Lebanon | sí | Oficina de matriculación de Trípoli. Además, en la placa figura la letra árabe ط. |
+| O | prefix | letters | Ouzai | Monte Líbano | sí | Oficina de matriculación de Ouzai. Además, en la placa figura la letra árabe و. |
+| S | prefix | letters | Sidon | Líbano Sur | sí | Wikipedia y globallicenseplates asignan S a Sidón. La guía ROADPOL y matriculasdelmundo indican Sour/Tyre. Ambas localidades están en la gobernación de Líbano Sur. Además, en la placa figura la letra árabe س. |
+| T | prefix | letters | Tripoli | Líbano Norte | sí | Oficina de matriculación de Trípoli. Además, en la placa figura la letra árabe ط. |
 | K | prefix | letters | Baalbek | Baalbek-Hermel | no | globallicenseplates: antiguo código de Baalbek, actualmente fuera de uso, gobernación de Baalbek-Hermel. Wikipedia menciona el mismo código y sitúa Baalbek en la gobernación de Bekaa. K falta en la guía ROADPOL de 2023. |
 | Z | prefix | letters | Zahle | Beqaa | sí | Oficina de matriculación de Zahle. Además, en la placa figura la letra árabe ز. |

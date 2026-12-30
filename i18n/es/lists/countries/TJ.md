@@ -39,23 +39,23 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | suffix | numbers | Dushanbe | Tayikistán | no | Desde 2010, al final de la placa. Asia-Plus, 17 de enero de 2023: las combinaciones de letras del 01 en Dusambé se habían agotado y las nuevas matriculaciones recibieron el 10. Wikipedia en tayiko: 05 y 10 a partir de 2023. La Wikipedia en inglés sigue indicando el 01 para Dusambé. |
-| 02 | suffix | numbers | Sughd Region | Tayikistán | sí | Desde 2010, al final de la placa. Asia-Plus 2023: en las regiones se seguían asignando 02, 03 y 04. |
-| 03 | suffix | numbers | Khatlon Region | Tayikistán | sí | Desde 2010, al final de la placa. Asia-Plus 2023: se seguía asignando. |
+| 02 | suffix | numbers | Región de Sughd | Tayikistán | sí | Desde 2010, al final de la placa. Asia-Plus 2023: en las regiones se seguían asignando 02, 03 y 04. |
+| 03 | suffix | numbers | Región de Khatlon | Tayikistán | sí | Desde 2010, al final de la placa. Asia-Plus 2023: se seguía asignando. |
 | 04 | suffix | numbers | Gorno-Badakhshan | Tayikistán | sí | Desde 2010, al final de la placa. Provincia autónoma de Alto Badajshán. Asia-Plus 2023: se seguía asignando. |
 | 05 | suffix | numbers | Dushanbe | Tayikistán | sí | Desde 2010, al final de la placa. Wikipedia en tayiko y Asia-Plus 2023: sigue en uso. |
-| 06 | suffix | numbers | Sughd Region | Tayikistán | sí | Desde 2010, al final de la placa. Wikipedia en inglés y en ruso. La breve página en tayiko solo indica el 02 para Sughd. |
-| 07 | suffix | numbers | Districts of Republican Subordination | Tayikistán | sí | Desde 2010, al final de la placa. Las fuentes consultadas no dividen el 07 y el 08 entre oeste y este. |
-| 08 | suffix | numbers | Districts of Republican Subordination | Tayikistán | sí | Desde 2010, al final de la placa. Las fuentes consultadas no dividen el 07 y el 08 entre oeste y este. |
+| 06 | suffix | numbers | Región de Sughd | Tayikistán | sí | Desde 2010, al final de la placa. Wikipedia en inglés y en ruso. La breve página en tayiko solo indica el 02 para Sughd. |
+| 07 | suffix | numbers | Distritos de Subordinación Republicana | Tayikistán | sí | Desde 2010, al final de la placa. Las fuentes consultadas no dividen el 07 y el 08 entre oeste y este. |
+| 08 | suffix | numbers | Distritos de Subordinación Republicana | Tayikistán | sí | Desde 2010, al final de la placa. Las fuentes consultadas no dividen el 07 y el 08 entre oeste y este. |
 | 10 | suffix | numbers | Dushanbe | Tayikistán | sí | Desde enero de 2023 en lugar del 01, porque las combinaciones del 01 se habían agotado (Asia-Plus, Inspección Estatal de Tráfico). Wikipedia en ruso y en tayiko. |
-| 20 | suffix | numbers | Sughd Region | Tayikistán | no | Solo la Wikipedia en ruso y catálogos basados en ella. Las páginas en inglés y en tayiko, así como Asia-Plus 2023, no mencionan el 20. No está confirmado que se esté asignando actualmente, por lo que no figura como activo. |
+| 20 | suffix | numbers | Región de Sughd | Tayikistán | no | Solo la Wikipedia en ruso y catálogos basados en ella. Las páginas en inglés y en tayiko, así como Asia-Plus 2023, no mencionan el 20. No está confirmado que se esté asignando actualmente, por lo que no figura como activo. |
 | 01 | suffix | numbers | Dushanbe | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. En aquel momento, el código 01 correspondía también a los distritos de subordinación republicana. Mismo código numérico que en la serie iniciada en 2010; registro separado porque entonces el 01 abarcaba también los distritos de subordinación republicana. |
-| 02 | suffix | numbers | Sughd Region | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. |
-| 03 | suffix | numbers | Khatlon Region | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. |
+| 02 | suffix | numbers | Región de Sughd | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. |
+| 03 | suffix | numbers | Región de Khatlon | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. |
 | 04 | suffix | numbers | Gorno-Badakhshan | Tayikistán | no | Histórico: 1996–2010 en el campo de la derecha, con РТ debajo. |
 | ДБ | suffix | letters | Dushanbe | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. De época soviética. La Wikipedia en ruso indica ДБ también para los distritos de subordinación republicana. |
 | СБ | suffix | letters | Dushanbe | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético; nombre anterior: Stalinabad. La Wikipedia en ruso indica СБ también para los distritos de subordinación republicana. |
-| ЛБ | suffix | letters | Sughd Region | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, óblast de Leninabad. |
-| ХТ | suffix | letters | Khatlon Region | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, a partir de 1988. |
+| ЛБ | suffix | letters | Región de Sughd | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, óblast de Leninabad. |
+| ХТ | suffix | letters | Región de Khatlon | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, a partir de 1988. |
 | ГБ | suffix | letters | Gorno-Badakhshan | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. De época soviética. |
-| КЮ | suffix | letters | Kulob Region | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, hasta 1988. |
-| ТД | suffix | letters | Kurgan-Tyube Region | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, hasta 1988. Wikipedia en inglés, en ruso y en alemán: ТД. |
+| КЮ | suffix | letters | Región de Kulob | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, hasta 1988. |
+| ТД | suffix | letters | Región de Kurgan-Tyube | Tayikistán | no | Histórico hasta 1996, código cirílico al final de la placa. Soviético, hasta 1988. Wikipedia en inglés, en ruso y en alemán: ТД. |

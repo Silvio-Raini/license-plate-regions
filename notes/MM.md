@@ -16,7 +16,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 - SHN-4 appears in the list as ခင်ချို. City Population gives the township of Nawnghkio with နောင်ချို. The identification of the two is not documented; `region_name` repeats the code.
 
 ## Not recorded
-- Diplomats (CD), UN, IO, religious series RLG and hearses HSE.
+- Diplomats (CD), United Nations (UN), other international organizations (IO), religious series RLG and hearses HSE.
 - Wa State plates, which begin with W and have their own design.
 - Series letters and colors of the vehicle class.
 

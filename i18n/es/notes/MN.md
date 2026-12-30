@@ -5,7 +5,7 @@
 **Casos especiales:**
 - Ulaanbaatar tiene cinco códigos, y Baganuur (БР) y Nalaikh (НА) tienen los suyos propios; la ciudad de Sükhbaatar (СБ) se distingue de la provincia (СҮ).
 - El proyecto de norma MNS 4410:2026 (consulta hasta el 25 de julio de 2026) prevé placas sin referencia regional; los números antiguos seguirían siendo válidos. No hay constancia de que haya entrado en vigor. El reglamento de matriculación de septiembre de 2026 todavía remite a MNS 4410:2002.
-- En diciembre de 2026 está en marcha un cambio de política en torno a la asignación en Ulaanbaatar; no afecta a los códigos en sí.
+- En diciembre de 2026 se está revisando la normativa que limita la asignación en Ulaanbaatar; esto no afecta a los códigos en sí.
 
 **Lagunas / incertidumbres:**
 - ГО, ЧО, ЭТ: documentados solo por Wikipedia en alemán.

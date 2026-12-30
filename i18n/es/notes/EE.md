@@ -12,4 +12,4 @@
 
 **Lagunas / incertidumbres:**
 - Las fuentes no coinciden sobre si los códigos de condado siguieron formalmente en vigor después de 1996.
-- No registrados: placas con nombres de localidades 1920–1928, códigos soviéticos de república (ER, ЭT, ЕА/ЭС, etc.), placas de la ocupación alemana (Est, RO), ejército (K).
+- No registrados: placas con nombres de localidades 1920–1928, códigos soviéticos de república (ER, ЭТ, ЕА/ЭС, etc.), placas de la ocupación alemana (Est, RO), ejército (K).

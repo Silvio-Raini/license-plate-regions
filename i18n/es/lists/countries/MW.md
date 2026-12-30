@@ -31,14 +31,16 @@
 - https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
+- https://www.malawilaws.com/regional-and-district-boundaries-and-place-names-subsidiary-legislation/
+- http://www.statoids.com/umw.html
 
 ## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Southern Region | Malaui | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
-| CA | prefix | letters | Central Region | Malaui | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
-| NA | prefix | letters | Northern Region | Malaui | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
+| B | prefix | letters | Región Meridional | Malaui | sí | Serie regional oficial. La segunda letra es una letra de serie, no un distrito propio. Figura como B series en el Second Schedule. rendszam.guru asigna B* al distrito de Blantyre; el formulario recoge además BT para Blantyre. |
+| CA | prefix | letters | Región Central | Malaui | sí | En el Second Schedule como serie regional de la Central Region. rendszam.guru afirma que la serie se agotó y fue sustituida por B*. El Schedule sigue recogiendo CA; por eso la serie figura como activa y la contradicción persiste. |
+| NA | prefix | letters | Región Septentrional | Malaui | sí | Serie regional de la Northern Region. Second Schedule y rendszam.guru. |
 | CP | prefix | letters | Chitipa | Malaui | sí | Código de distrito según el Second Schedule. |
 | KA | prefix | letters | Karonga | Malaui | sí | Código de distrito según el Second Schedule. |
 | RU | prefix | letters | Rumphi | Malaui | sí | Código de distrito según el Second Schedule. Rumpi hasta 1971. |
@@ -54,7 +56,7 @@
 | SA | prefix | letters | Salima | Malaui | sí | Código de distrito según el Second Schedule. |
 | DZ | prefix | letters | Dedza | Malaui | sí | Código de distrito según el Second Schedule. |
 | NU | prefix | letters | Ntcheu | Malaui | sí | Código de distrito según el Second Schedule. Ncheu hasta 1971. |
-| MH | prefix | letters | Mangochi | Malaui | sí | Código de distrito según el Second Schedule. Llamado Fort Johnson hasta su cambio de nombre en 1971. |
+| MH | prefix | letters | Mangochi | Malaui | sí | Código de distrito según el Second Schedule. Llamado Fort Johnston hasta su cambio de nombre en 1971. |
 | MHG | prefix | letters | Machinga | Malaui | sí | Código de distrito según el Second Schedule. |
 | ZA | prefix | letters | Zomba | Malaui | sí | Código de distrito según el Second Schedule. |
 | MN | prefix | letters | Mwanza | Malaui | sí | Distrito desde 1971, segregado de Blantyre. Second Schedule. |
@@ -67,17 +69,17 @@
 | PE | prefix | letters | Phalombe | Malaui | sí | Distrito desde 1998, formado a partir de Mulanje. Second Schedule. |
 | BLK | prefix | letters | Balaka | Malaui | sí | Distrito desde 1998, formado a partir de Machinga. Second Schedule. |
 | NN | prefix | letters | Neno | Malaui | sí | En el formulario MVRA/01-2015 y en rendszam.guru. Neno no figura en el Second Schedule consultado. Distrito desde 2003, formado a partir de Mwanza. |
-| CR | prefix | letters | Chiradzulu district | Malaui | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
-| FJ | prefix | letters | Fort Johnson district | Malaui | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
-| CE | prefix | letters | Chinteche district | Nyasaland | no | Histórico. Formado a partir de West Nyasa en 1943, rebautizado Nkhata Bay en 1958 con el nuevo código NB. Fuente: rendszam.guru. |
-| CO | prefix | letters | Cholo district | Nyasaland | no | Histórico. Más tarde Thyolo, código TO. Fuente: rendszam.guru. |
-| CS | prefix | letters | Central Shire district | Nyasaland | no | Histórico hasta 1943, luego absorbido por Blantyre. Fuente: rendszam.guru. |
-| DM | prefix | letters | Domasi Community Development Scheme | Zomba district | no | Histórico, solo 1949–1954. Fuente: rendszam.guru. |
-| FM | prefix | letters | Fort Manning district | Nyasaland | no | Histórico. Segregado de Lilongwe en 1958. Más tarde Mchinji. Fuente: rendszam.guru. |
-| LR | prefix | letters | Lower Shire district / Lower River district | Nyasaland | no | Histórico. La fuente no sabe si en las placas figuraba LR o LS. Dividido en 1938 en Chikwawa y Port Herald. |
-| LS | prefix | letters | Lower Shire district / Lower River district | Nyasaland | no | Histórico. Grafía alternativa de LR; se desconoce qué forma se asignó. Fuente: rendszam.guru. |
-| NN | prefix | letters | North Nyasa district | Nyasaland | no | Histórico hasta 1943, luego Karonga con el código KA. No es el mismo código que el actual NN de Neno. Fuente: rendszam.guru. |
-| PH | prefix | letters | Port Herald district | Nyasaland | no | Histórico desde 1938. Más tarde Nsanje. Al tratar la división, la tabla de códigos indica por error CK; el registro propio del distrito dice PH. Fuente: rendszam.guru. |
-| SN | prefix | letters | South Nyasa district | Nyasaland | no | Histórico hasta 1943, luego Fort Johnson FJ. Fuente: rendszam.guru. |
-| US | prefix | letters | Upper Shire district | Nyasaland | no | Histórico hasta 1943. Los distritos sucesores, Liwonde y Kasupe, recibieron códigos que la fuente desconoce. |
-| WN | prefix | letters | West Nyasa district | Nyasaland | no | Histórico hasta 1943, luego Chinteche CE. Fuente: rendszam.guru. |
+| CR | prefix | letters | Distrito de Chiradzulu | Malaui | no | Histórico. Sustituido por CZ en 1998. En 1969–1970 se suspendió temporalmente la asignación, porque el distrito fue absorbido por Blantyre. Fuente: rendszam.guru. |
+| FJ | prefix | letters | Distrito de Fort Johnston | Malaui | no | Histórico hasta 1971, después MH Mangochi. Nyasaland y Malawi. Fuente: rendszam.guru. |
+| CE | prefix | letters | Distrito de Chinteche | Nyasaland | no | Histórico. Formado a partir de West Nyasa en 1943, rebautizado Nkhata Bay en 1958 con el nuevo código NB. Fuente: rendszam.guru. |
+| CO | prefix | letters | Distrito de Cholo | Nyasaland | no | Histórico. Más tarde Thyolo, código TO. Fuente: rendszam.guru. |
+| CS | prefix | letters | Distrito del Shire Central | Nyasaland | no | Histórico hasta 1943, luego absorbido por Blantyre. Fuente: rendszam.guru. |
+| DM | prefix | letters | Domasi Community Development Scheme | Distrito de Zomba | no | Histórico, solo 1949–1954. Fuente: rendszam.guru. |
+| FM | prefix | letters | Distrito de Fort Manning | Nyasaland | no | Histórico. Segregado de Lilongwe en 1958. Más tarde Mchinji. Fuente: rendszam.guru. |
+| LR | prefix | letters | Distrito del Bajo Shire / distrito del Bajo Río | Nyasaland | no | Histórico. La fuente no sabe si en las placas figuraba LR o LS. Dividido en 1938 en Chikwawa y Port Herald. |
+| LS | prefix | letters | Distrito del Bajo Shire / distrito del Bajo Río | Nyasaland | no | Histórico. Grafía alternativa de LR; se desconoce qué forma se asignó. Fuente: rendszam.guru. |
+| NN | prefix | letters | Distrito de Nyasa Norte | Nyasaland | no | Histórico hasta 1943, luego Karonga con el código KA. No es el mismo código que el actual NN de Neno. Fuente: rendszam.guru. |
+| PH | prefix | letters | Distrito de Port Herald | Nyasaland | no | Histórico desde 1938. Más tarde Nsanje. Al tratar la división, la tabla de códigos indica por error CK; el registro propio del distrito dice PH. Fuente: rendszam.guru. |
+| SN | prefix | letters | Distrito de Nyasa Sur | Nyasaland | no | Histórico hasta 1943, luego Fort Johnston FJ. Fuente: rendszam.guru. |
+| US | prefix | letters | Distrito del Alto Shire | Nyasaland | no | Histórico hasta 1943. Los distritos sucesores, Liwonde y Kasupe, recibieron códigos que la fuente desconoce. |
+| WN | prefix | letters | Distrito de Nyasa Oeste | Nyasaland | no | Histórico hasta 1943, luego Chinteche CE. Fuente: rendszam.guru. |

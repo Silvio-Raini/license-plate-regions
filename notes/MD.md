@@ -10,6 +10,6 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 
 ## Contradictions and gaps
 - Ceadîr-Lunga: en.wikipedia and ru.ruwiki give CG, ro.wikipedia CE. CG has been adopted.
-- The 1999–2002 attributions for DB (special administrative unit) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
+- The attributions for DB (special administrative unit 1999–2002) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
 - The Soviet series (e.g. МД, МВ) applied throughout the republic and are not recorded.
 - Romanian interwar codes for territory that is now Moldovan (Bț, Chș, Ch, Oh, Sor, Tgh) are in `RO.json`.

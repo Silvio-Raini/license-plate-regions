@@ -1,6 +1,6 @@
 [
   {"country_code": "GW", "code": "CA", "position": "suffix", "code_type": "letters", "region_name": "Bissau", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Historisch: Author and Book Info, Centro Autónomo Bissau. Die deutsche Wikipedia sagt, seit 1989 stünden zwei Buchstaben für die Region, ohne Liste."},
-  {"country_code": "GW", "code": "E", "position": "suffix", "code_type": "letters", "region_name": "Leste", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Historisch: ein Endbuchstabe E für den Osten, Hauptort laut Sammlerliste Bafatá. Portugiesische Verwaltungsbezeichnung der Quelle: East."},
+  {"country_code": "GW", "code": "E", "position": "suffix", "code_type": "letters", "region_name": "Leste", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Historisch: ein Endbuchstabe E für den Osten, Hauptort laut Sammlerliste Bafatá. Bezeichnung in der englischsprachigen Quelle: East."},
   {"country_code": "GW", "code": "N", "position": "suffix", "code_type": "letters", "region_name": "Norte", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Historisch: Endbuchstabe N für den Norden, Hauptort laut Sammlerliste Teixeira Pinto."},
   {"country_code": "GW", "code": "S", "position": "suffix", "code_type": "letters", "region_name": "Sul", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Historisch: Endbuchstabe S für den Süden, Hauptort laut Sammlerliste Bolama."}
 ]

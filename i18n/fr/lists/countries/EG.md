@@ -16,7 +16,7 @@ Depuis août 2008, les plaques privées portent des chiffres et des lettres arab
 Le Caire et Gizeh n'ont pas de lettre d'identification fixe. Le Caire se reconnaît au format à trois chiffres et trois lettres, Gizeh à celui à quatre chiffres et deux lettres. Ils ne figurent donc pas sous forme de code dans le jeu de données.
 
 ## Jeu de données
-25 entrées, toutes actives. Les équivalents latins de l'autorité de la circulation figurent dans `notes` ; depuis le changement de système précoce, seules les lettres arabes apparaissent sur la plaque elle-même.
+25 entrées, toutes actives. Les équivalents latins de l'autorité de la circulation figurent dans `notes` ; seules les lettres arabes apparaissent sur la plaque elle-même, les lettres latines ayant été abandonnées dans les premiers temps du système introduit en 2008.
 
 ## Non enregistré
 - Armée, police, diplomates, plaques douanières.
@@ -64,8 +64,8 @@ Le Caire et Gizeh n'ont pas de lettre d'identification fixe. Le Caire se reconna
 | ط ع | suffix | letters | Port Said | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T E. |
 | ط ص | suffix | letters | Ismailia | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T C. |
 | ط س | suffix | letters | Suez | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T S. |
-| ط ر | suffix | letters | Red Sea | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T R. |
-| ط أ | suffix | letters | North Sinai | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T A. |
-| ط ج | suffix | letters | South Sinai | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T G. |
+| ط ر | suffix | letters | Mer Rouge | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T R. |
+| ط أ | suffix | letters | Sinaï Nord | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T A. |
+| ط ج | suffix | letters | Sinaï Sud | Égypte | oui | Depuis 2008. Première lettre ط, deuxième lettre pour le gouvernorat. Équivalent latin : T G. |
 | ج هـ | suffix | letters | Matrouh | Égypte | oui | Depuis 2008. Première lettre ج, deuxième lettre pour le gouvernorat. Équivalent latin : G H. |
-| ج ب | suffix | letters | New Valley | Égypte | oui | Depuis 2008. Première lettre ج, deuxième lettre pour le gouvernorat. Équivalent latin : G B. |
+| ج ب | suffix | letters | Nouvelle-Vallée | Égypte | oui | Depuis 2008. Première lettre ج, deuxième lettre pour le gouvernorat. Équivalent latin : G B. |

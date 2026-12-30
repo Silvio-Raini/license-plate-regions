@@ -3,7 +3,7 @@
 ## Système actuel
 Depuis 2006, système national sans code régional. Jusqu'à quatre chiffres et trois lettres tirées d'un ensemble fixe de 17 lettres arabes, accompagnés à chaque fois d'une translittération latine et de chiffres occidentaux. La bande portant les armoiries et `KSA` indique la classe du véhicule et non le lieu. Les plaques sont fabriquées de manière centralisée.
 
-À partir de 1972, les sources ne citent plus que `السعودية` ou, plus tard, `السعودية` avec le numéro ; la série introduite vers 1978 est purement numérique et, à partir de 1996, comporte des lettres arabes sans noms de lieux.
+À partir de 1972, les sources ne citent plus que `السعودية`, qui figure aussi plus tard avec le numéro ; la série introduite vers 1978 est purement numérique et, à partir de 1996, comporte des lettres arabes sans noms de lieux.
 
 ## Jeu de données
 Deux noms de villes historiquement attestés, tous deux `is_active: false` :

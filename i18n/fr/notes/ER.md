@@ -6,4 +6,4 @@
 
 **Non enregistré :** Chiffres de catégorie, gouvernement, police, armée, diplomates, `B.A.E`.
 
-**Lacunes :** rendszam.guru indique le code AOI `MA` pour Massaoua, mais précise que, selon certaines sources, il n'aurait jamais été attribué. Il n'est donc pas inclus. Seul Wikipédia, et non la page de rendszam.guru consacrée à la colonie, indique si la forme abrégée `ER` figurait déjà sur des plaques civiles avant 1936. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.
+**Lacunes :** rendszam.guru indique le code AOI `MA` pour Massaoua, mais précise que, selon certaines sources, il n'aurait jamais été attribué. Il n'est donc pas inclus. Seul Wikipédia, et non la page de rendszam.guru consacrée à la colonie, indique que la forme abrégée `ER` figurait déjà sur des plaques civiles ordinaires avant 1936. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.

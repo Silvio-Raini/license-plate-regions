@@ -45,37 +45,37 @@
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | BE | prefix | letters | Berovo | Nordmazedonien | ja | Eingeführt 2013. |
-| BT | prefix | letters | Bitola | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Mogila, Novaci. |
+| BT | prefix | letters | Bitola | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Mogila, Novaci. |
 | DB | prefix | letters | Debar | Nordmazedonien | ja | Eingeführt 2015. Zuständig auch für: Centar Župa. |
 | DE | prefix | letters | Delčevo | Nordmazedonien | ja | Eingeführt 2013. |
 | DH | prefix | letters | Demir Hisar | Nordmazedonien | ja | Eingeführt 2019. |
 | DK | prefix | letters | Demir Kapija | Nordmazedonien | ja | Eingeführt 2015. |
 | GE | prefix | letters | Gevgelija | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Bogdanci, Dojran. |
-| GV | prefix | letters | Gostivar | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Vrapčište, Mavrovo i Rostuše. |
+| GV | prefix | letters | Gostivar | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Vrapčište, Mavrovo i Rostuše. |
 | KA | prefix | letters | Kavadarci | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Rosoman. |
 | KI | prefix | letters | Kičevo | Nordmazedonien | ja | Eingeführt 2012. |
 | KO | prefix | letters | Kočani | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Zrnovci, Češinovo-Obleševo. |
 | KP | prefix | letters | Kriva Palanka | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Rankovce. |
 | KR | prefix | letters | Kratovo | Nordmazedonien | ja | Eingeführt 2015. |
 | KS | prefix | letters | Kruševo | Nordmazedonien | ja | Eingeführt 2019. |
-| KU | prefix | letters | Kumanovo | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Lipkovo, Staro Nagoričane. |
+| KU | prefix | letters | Kumanovo | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Lipkovo, Staro Nagoričane. |
 | MB | prefix | letters | Makedonski Brod | Nordmazedonien | ja | Eingeführt 2015. Zuständig auch für: Plasnica. |
 | MK | prefix | letters | Makedonska Kamenica | Nordmazedonien | ja | Eingeführt 2015. |
 | NE | prefix | letters | Negotino | Nordmazedonien | ja | Eingeführt 2013. |
-| OH | prefix | letters | Ohrid | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Debrca. |
+| OH | prefix | letters | Ohrid | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Debrca. |
 | PE | prefix | letters | Pehčevo | Nordmazedonien | ja | Eingeführt 2020. Bis 2020 gehörte Pehčevo zum Gebiet BE. |
-| PP | prefix | letters | Prilep | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Dolneni, Krivogaštani. |
+| PP | prefix | letters | Prilep | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Dolneni, Krivogaštani. |
 | PS | prefix | letters | Probištip | Nordmazedonien | ja | Eingeführt 2015. |
 | RA | prefix | letters | Radoviš | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Konče. |
 | RE | prefix | letters | Resen | Nordmazedonien | ja | Eingeführt 2013. |
-| SK | prefix | letters | Skopje | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| SK | prefix | letters | Skopje | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | SN | prefix | letters | Sveti Nikole | Nordmazedonien | ja | Eingeführt 2013. Zuständig auch für: Lozovo. |
-| SR | prefix | letters | Strumica | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Bosilovo, Vasilevo, Novo Selo. |
+| SR | prefix | letters | Strumica | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Bosilovo, Vasilevo, Novo Selo. |
 | ST | prefix | letters | Štip | Nordmazedonien | ja | Eingeführt 2012. Zuständig auch für: Karbinci. Ersetzte 2012 den Code ŠT. |
 | SU | prefix | letters | Struga | Nordmazedonien | ja | Eingeführt 2012. |
-| TE | prefix | letters | Tetovo | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| TE | prefix | letters | Tetovo | Nordmazedonien | ja | Seit Einführung der mazedonischen Kennzeichen 1993 verwendet. Zuständig auch für: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | VA | prefix | letters | Valandovo | Nordmazedonien | ja | Eingeführt 2015. |
-| VE | prefix | letters | Veles | Nordmazedonien | ja | Seit der Unabhängigkeit (1993) ausgegeben. Zuständig auch für: Gradsko, Čaška. |
+| VE | prefix | letters | Veles | Nordmazedonien | ja | Ersetzte etwa 1996/1999 den Code TV (Jahr unsicher). Zuständig auch für: Gradsko, Čaška. |
 | VI | prefix | letters | Vinica | Nordmazedonien | ja | Eingeführt 2013. |
 | VV | prefix | letters | Vevčani | Nordmazedonien | ja | Eingeführt 2013. |
 | ŠT | prefix | letters | Štip | Nordmazedonien | nein | Historisch bis 2012 (ersetzt durch ST). |

@@ -20,7 +20,7 @@
 - No complete current list of prefixes for the Family Islands (Eleuthera, Exuma, Cat Island and others) has been officially published.
 - New Providence prefixes other than AD, AH and AJ are not individually documented.
 - Exact spelling on plates for the islands not listed by OpenVan.
-- Whether current plates still bear NASSAU.
+- NASSAU is not documented in the series issued since 2016, which bears NEW PROVIDENCE; a few older plates with NASSAU were still in use in 2024.
 
 ## Sources
 
@@ -35,6 +35,7 @@
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ## License plate codes
 

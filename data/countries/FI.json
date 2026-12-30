@@ -1,5 +1,5 @@
 [
-  {"country_code": "FI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finland", "is_active": false, "notes": "Historical: provincial letter 1915–1989. First identifying letter of the city of Helsinki."},
+  {"country_code": "FI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finland", "is_active": false, "notes": "Historical: provincial letter 1922–1989. First identifying letter of the city of Helsinki, already used there on city plates from 1915."},
   {"country_code": "FI", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finland", "is_active": false, "notes": "Historical: provincial letter about 1952–1989."},
   {"country_code": "FI", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Helsingin kaupunki", "parent_region": "Finland", "is_active": false, "notes": "Historical: provincial letter in the early 1960s. Rare (series CA, CB, CE); CC/CD were reserved for diplomats."},
   {"country_code": "FI", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Turun ja Porin lääni", "parent_region": "Finland", "is_active": false, "notes": "Historical: provincial letter about 1954–1989."},

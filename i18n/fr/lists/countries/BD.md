@@ -24,8 +24,8 @@ Les codes suivent la Gazette du 27 décembre 2022 et non l'orthographe ISO. Éca
 Lettres de catégorie, numéros de série, plaques diplomatiques, de l'armée, de police et municipales.
 
 ## Lacunes
-- Le PDF de la Gazette n'a pas pu être extrait en bengali Unicode. Les 72 noms proviennent de l'extrait de texte Wikimedia de cette même Gazette et ont été vérifiés par rapport à cet extrait.
-- ROADPOL 2023 ne mentionne que quatre zones métropolitaines et est antérieur à la Gazette de 2022.
+- Le PDF de la Gazette n'a pas pu être extrait en bengali Unicode. Les 72 noms proviennent de l'extrait de texte Wikimedia de cette même Gazette.
+- ROADPOL 2023 ne mentionne que quatre zones métropolitaines au lieu des 8 de la Gazette de 2022 ; les couleurs de plaques qu'il décrit correspondent à la situation d'avant 2012.
 - Les anciens noms figurant sur les plaques avant la Gazette de 2022 ne sont pas enregistrés dans une liste historique distincte.
 
 ## Sources

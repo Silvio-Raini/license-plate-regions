@@ -2,13 +2,13 @@
 
 129 registros, todos históricos. Ningún código geográfico actual.
 
-**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas a escala nacional. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
+**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas dentro de cada provincia o territorio. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
 
 **Códigos históricos registrados:**
 - Nova Scotia 1931–1952: primer dígito 2–9 = grupo de condados. Las placas de 1952 siguieron siendo válidas hasta 1956; las placas nuevas a partir de 1953 empezaban por 10.
 - New Brunswick 1931–1936: prefijo alfabético = oficina de expedición. En 1937 se suprimieron los prefijos; después, las oficinas se abastecían mediante bloques de números.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el canje del 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
+- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el fin del plazo de canje el 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
 - Yukon 1976–1981: primera letra = lugar de expedición.
 - British Columbia: prefijos de desbordamiento 1941–1948, letras de la serie Totem 1952–1954, primera letra 1970–1972.
 - Alberta 1965: primera letra J, K, L.

@@ -65,12 +65,12 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ١٧ | prefix | numbers | Al Mahrah | Yemen | no | Eastern Arabic digits on the plate; Western equivalent: 17. Numeric code. Separate plates bearing المهرة and the letter M. |
 | ١٨ | prefix | numbers | Al Jawf | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 18. National format. |
 | ١٩ | prefix | numbers | Amran | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 19. National format. |
-| ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format. |
+| ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format, insofar as it is still issued there. |
 | ٢١ | prefix | numbers | Raymah | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 21. National format. |
 | ٢٢ | prefix | numbers | Socotra | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 22. Socotra. National format, insofar as it is still issued there. |
 | عدن | prefix | letters | Aden | Yemen | yes | On Aden plates since 2021, together with the English word Aden. Replaces the numeric code 3. Issued by the administration in Aden under the Southern Transitional Council; Republic of Yemen under international law. |
 | Aden | prefix | letters | Aden | Yemen | yes | English name on Aden plates since 2021. |
-| تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto, not a new national plate. |
+| تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto by the governorate, not a newly introduced national format. |
 | حضرموت | embedded | letters | Hadhramaut | Yemen | yes | Governorate name on Hadhramaut's own plates. |
 | H | prefix | letters | Hadhramaut | Yemen | yes | Letter on the left-hand strip of Hadhramaut plates. The color of the strip indicates the vehicle class. |
 | شبوة | embedded | letters | Shabwah | Yemen | yes | On Shabwa's own plates since February 2020. |

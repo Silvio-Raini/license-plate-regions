@@ -13,5 +13,5 @@ Les 14 zones ont été dissoutes en 2015. Les anciennes plaques commencent par l
 ## Lacunes
 - Il manque une liste complète des numéros des bureaux des transports figurant sur la plaque provinciale en devanagari. Seul l'exemple ०१ pour Bagmati est attesté.
 - Aucune abréviation des six autres provinces sur le modèle de बा.प्र. n'est attestée.
-- Les noms de provinces numérotés comme प्रदेश १, datant de la période précédant l'attribution des noms, ne sont pas attestés sous forme de liste de plaques et ne sont pas inclus.
+- Pour les noms de provinces numérotés comme प्रदेश १, datant de la période précédant l'attribution des noms, aucune liste des formes utilisées sur les plaques n'est attestée ; ils ne sont pas inclus.
 - La question de savoir si des plaques provinciales en devanagari sont encore attribuées en 2026 dépend de la décision de justice rapportée.

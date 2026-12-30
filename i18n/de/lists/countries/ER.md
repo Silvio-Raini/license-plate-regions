@@ -16,7 +16,7 @@
 
 **Nicht erfasst:** Kategorieziffern, Regierung, Polizei, Militär, Diplomaten, `B.A.E`.
 
-**Lücken:** rendszam.guru nennt für Massaua den AOI-Code `MA`, sagt aber, einige Quellen hielten die Ausgabe für nie erfolgt. Deshalb nicht aufgenommen. Ob die Kurzform `ER` schon vor 1936 auf zivilen Tafeln stand, sagt nur die Wikipedia, nicht die Kolonialseite von rendszam.guru. Ein Regionscode innerhalb Eritreas ist in keiner abgerufenen Quelle belegt.
+**Lücken:** rendszam.guru nennt für Massaua den AOI-Code `MA`, sagt aber, einige Quellen hielten die Ausgabe für nie erfolgt. Deshalb nicht aufgenommen. Dass die Kurzform `ER` schon vor 1936 auf regulären zivilen Tafeln stand, sagt nur die Wikipedia, nicht die Kolonialseite von rendszam.guru. Ein Regionscode innerhalb Eritreas ist in keiner abgerufenen Quelle belegt.
 
 ## Quellen
 
@@ -39,5 +39,5 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | ERITREA | prefix | letters | Eritrea | Eritrea | nein | Historisch. Italienische Kolonie, ausgeschriebener Name am Anfang der Tafel. Die englische Wikipedia nennt ERITREA, später ER. rendszam.guru beschreibt für die Kolonie bis 1936 die Schreibweise Eritrea. Quelle: Wikipedia Eritrea und Äthiopien; rendszam.guru, Colonia Eritrea. |
 | ER | prefix | letters | Eritrea | Eritrea | nein | Historisch. Italienisch-Ostafrika 1936–1941, Gouvernement Eritrea, Format mit AOI-Feld. Dieselbe Abkürzung ER steht heute als Länderkennung auf den Kennzeichen und ist kein Regionscode. Quelle: rendszam.guru, AOI-Codetabelle; Wikipedia. |
-| አሥ· | prefix | letters | Eritrea | Eritrea | nein | Historisch. Ge'ez-Code mit abschließendem Punkt. 1942 unter britischer Militärverwaltung eingeführt und laut rendszam.guru bis in die 1980er Jahre in Gebrauch. Ab 1952 war Eritrea äthiopische Region; der Code steht deshalb unter ER, nicht unter ET. Quelle: rendszam.guru, britische Militärverwaltung und äthiopische Codetabellen. |
+| አሥ· | prefix | letters | Eritrea | Eritrea | nein | Historisch. Ge'ez-Code mit abschließendem Punkt. 1942 unter britischer Militärverwaltung eingeführt und laut rendszam.guru bis in die 1980er Jahre in Gebrauch. Ab 1952 war Eritrea äthiopische Region; der Code steht dennoch unter ER, nicht unter ET. Quelle: rendszam.guru, britische Militärverwaltung und äthiopische Codetabellen. |
 | አሥ | prefix | letters | Eritrea | Äthiopien | nein | Historisch. Dieselbe Eritrea-Kennzeichnung ohne Schlusspunkt. Die Derg-Tabelle sagt, auf der Serie von 1983 fehle der Punkt. Nicht derselbe Code wie አሥ·. Quelle: rendszam.guru, Derg-Codetabelle. |

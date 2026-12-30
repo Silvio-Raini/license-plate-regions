@@ -1,7 +1,7 @@
 # Philippinen (PH)
 
 ## Aktuelles System
-Seit der Serie 2018 kennzeichnet bei Pkw der erste Buchstabe die Region der Erstzulassung. Bei Motorrädern ist es der erste Buchstabe, unabhängig von seiner Stelle. Metro Manila nutzt N, P, Q, T, U und X. S ist Regierung und kein Regionscode. Seit 2024 trägt der zweite Buchstabe von Regierungsschildern denselben Regionsbuchstaben.
+Seit der Serie 2018 kennzeichnet bei Pkw der erste Buchstabe die Region der Erstzulassung. Bei Motorrädern ist es der erste Buchstabe, unabhängig von seiner Stelle. Metro Manila nutzt N, P, Q, T, U und X. S ist Regierung und kein Regionscode. Seit 2024 kennzeichnet bei Regierungsschildern der zweite Buchstabe die Region, mit denselben Regionsbuchstaben.
 
 ## Datensatz
 - Aktuelle Regionsbuchstaben, geprüft gegen die englische Wikipedia und AutoIndustriya (2023). Bei Motorrädern ist der Regionsbuchstabe der erste Buchstabe, auch wenn er nicht vorn steht.

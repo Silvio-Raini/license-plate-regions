@@ -16,7 +16,7 @@ La matriculación corre a cargo del Ministerio de Seguridad Pública. Los dos pr
 - Códigos reservados y nunca asignados: 42, 44, 45, 46, 87, 91, 96.
 
 ## Lagunas
-- Época colonial francesa: códigos de localidad de tres letras (XXX1111); no se encontró ninguna lista completa.
+- Época colonial francesa: códigos regionales de una o dos letras; no se encontró ninguna lista completa.
 - 1978–1984: placas con dígitos y tres letras del nombre de la ciudad; no se encontró ninguna lista completa de los códigos de letras.
-- La posibilidad de que el 48 ya designara a Bình Thuận antes de la creación de Đắk Nông (2004) y de que el 27 perteneciera a Lai Châu antes de la creación de Điện Biên solo se insinúa en una fuente recopilatoria más antigua y no se ha recogido.
-- La afirmación de que el 40 fue un código de Hà Tây antes de 2014 contradice la asignación oficial del 33 a Hà Tây y no se ha recogido.
+- La posibilidad de que el 48 ya designara a Bình Thuận antes de la creación de Đắk Nông (2004) y de que el 27 perteneciera a Lai Châu antes de la creación de Điện Biên solo se insinúa en una lista de coleccionista más antigua y no se ha recogido.
+- La afirmación de que el código 40, asignado a Hà Nội desde 2014, fue anteriormente un código de Hà Tây contradice la asignación oficial del 33 a Hà Tây y no se ha recogido.

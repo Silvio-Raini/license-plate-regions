@@ -6,4 +6,4 @@
 
 **Nicht erfasst:** `CD`, `IT`, Regierungsserie mit `A`, Motorradpräfix `W`.
 
-**Lücken:** Das genaue Enddatum der Präfekturbuchstaben liegt zwischen 1995 (Serie mit Suffix) und 2007 (nationale Serie). Eine Zwischen serie `TA` um 2003 wird als möglicher Versuch beschrieben, ohne eigene Codeliste. Ob `K` tatsächlich ausgegeben wurde, ist nur durch eine Quelle belegt.
+**Lücken:** Das genaue Enddatum der Präfekturbuchstaben liegt zwischen 1995 (Serie mit Suffix) und 2007 (nationale Serie). Eine Zwischenserie `TA` um 2003 wird als möglicher Versuch beschrieben, ohne eigene Codeliste. Die tatsächliche Ausgabe von `K` ist nur durch eine Quelle belegt.

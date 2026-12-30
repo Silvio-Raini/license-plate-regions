@@ -12,4 +12,4 @@
 
 **Gaps / uncertainties:**
 - Sources differ on whether the county codes formally continued after 1996.
-- Not recorded: plates bearing place names 1920–1928, Soviet republic codes (ER, ЭT, ЕА/ЭС, etc.), German occupation plates (Est, RO), military (K).
+- Not recorded: plates bearing place names 1920–1928, Soviet republic codes (ER, ЭТ, ЕА/ЭС, etc.), German occupation plates (Est, RO), military (K).

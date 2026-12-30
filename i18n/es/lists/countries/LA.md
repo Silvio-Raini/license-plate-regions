@@ -54,7 +54,7 @@ Desde 2001, el nombre de la provincia o prefectura figura en escritura laosiana 
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | sí | Nombre de la prefectura de la capital en escritura laosiana en la línea superior. Desde el 1 de marzo de 2024 se usa en las nuevas matriculaciones en lugar de ກຳແພງນະຄອນ. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
+| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Prefectura de Vientián (capital) | Laos | sí | Nombre de la prefectura de la capital en escritura laosiana en la línea superior. Desde el 1 de marzo de 2024 se usa en las nuevas matriculaciones en lugar de ກຳແພງນະຄອນ. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
 | ຜົ້ງສາລີ | prefix | letters | Phongsaly | Laos | sí | Nombre de la provincia en escritura laosiana en la línea superior. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
 | ຫຼວງນ້ຳທາ | prefix | letters | Luang Namtha | Laos | sí | Nombre de la provincia en escritura laosiana en la línea superior; grafía según lo leído en fotos de placas. Otra fuente de transcripción escribe ຫຼວງນໍ້າທາ. Posición prefix. |
 | ອຸດົມໄຊ | prefix | letters | Oudomxay | Laos | sí | Nombre de la provincia en escritura laosiana en la línea superior. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
@@ -72,4 +72,4 @@ Desde 2001, el nombre de la provincia o prefectura figura en escritura laosiana 
 | ຈຳປາສັກ | prefix | letters | Champasak | Laos | sí | Nombre de la provincia en escritura laosiana en la línea superior. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
 | ອັດຕະປື | prefix | letters | Attapeu | Laos | sí | Nombre de la provincia en escritura laosiana en la línea superior. Posición prefix, porque los valores permitidos no incluyen una opción propia para «arriba». |
 | ໄຊສົມບູນ | prefix | letters | Xaisomboun | Laos | sí | Provincia desde su restablecimiento en 2013. Nombre en escritura laosiana en la línea superior. Posición prefix. |
-| ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | no | Histórico, para la capital hasta el 1 de marzo de 2024. Las placas antiguas podían seguir utilizándose hasta el vencimiento de la matriculación; a partir de entonces rige ນະຄອນຫຼວງວຽງຈັນ. Confirmado en fotos. |
+| ກຳແພງນະຄອນ | prefix | letters | Prefectura de Vientián (capital) | Laos | no | Histórico, para la capital hasta el 1 de marzo de 2024. Las placas antiguas podían seguir utilizándose hasta el vencimiento de la matriculación; a partir de entonces rige ນະຄອນຫຼວງວຽງຈັນ. Confirmado en fotos. |

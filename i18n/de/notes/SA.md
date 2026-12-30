@@ -3,7 +3,7 @@
 ## Aktuelles System
 Seit 2006 nationales System ohne Regionalcode. Bis zu vier Ziffern und drei Buchstaben aus einem festen Satz von 17 arabischen Buchstaben, jeweils mit lateinischer Umschrift und westlichen Ziffern. Der Streifen mit Wappen und `KSA` kennzeichnet die Fahrzeugklasse, nicht den Ort. Die Schilder werden zentral hergestellt.
 
-Ab 1972 nennen die Quellen nur noch `السعودية` bzw. später `السعودية` mit der Nummer; die Serie ab etwa 1978 ist rein numerisch, ab 1996 mit arabischen Buchstaben ohne Ortsnamen.
+Ab 1972 nennen die Quellen nur noch `السعودية`, das auch später zusammen mit der Nummer erscheint; die Serie ab etwa 1978 ist rein numerisch, ab 1996 mit arabischen Buchstaben ohne Ortsnamen.
 
 ## Datensatz
 Zwei historisch belegte Stadtnamen, beide `is_active: false`:

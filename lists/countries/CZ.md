@@ -16,7 +16,7 @@
 
 **Special cases**
 - Historically, Prague is listed only as `A` (series AB–AZ, not broken down individually); mopeds `P`.
-- FI, OM: allocated but never used. KR: according to feudal.cz, only in the initial allocation. US: according to English Wikipedia, never issued. All are listed with an explanatory remark in `notes`.
+- FI, OM: allocated but never used. KR: according to feudal.cz, only in the initial allocation. US: according to English Wikipedia, never issued. All four are included in the dataset, each with an explanatory remark in the `notes` field.
 - Gottwaldov (GT, GV) has been called Zlín (ZL) again since 1990.
 
 **Gaps**

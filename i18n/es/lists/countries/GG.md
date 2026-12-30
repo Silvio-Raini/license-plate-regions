@@ -31,4 +31,4 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | sí | Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos. |
+| AY | prefix | letters | Alderney | Bailía de Guernsey | sí | Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos. |

@@ -34,6 +34,7 @@
 - https://globallicenseplates.com/en/countries/belize/region-codes/
 - https://www.dna.nl/belize.htm
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://commons.wikimedia.org/wiki/File:BELIZE_c.2010_-TWIN_TOWNS_LICENSE_PLATE_-SAN_IGNACIO_and_SANTA_ELENA_-_Flickr_-_woody1778a.jpg
 
 ## Kennzeichen
 
@@ -50,7 +51,7 @@
 | BMP | prefix | letters | Belmopan | Cayo | ja | Ortskürzel der Hauptstadt, links gestapelt. |
 | BVO | prefix | letters | Benque Viejo del Carmen | Cayo | ja | Ortskürzel, links gestapelt. |
 | SI | prefix | letters | San Ignacio | Cayo | ja | Auf der Twin-Towns-Platte steht SI links und SE rechts, zusammen mit Santa Elena. |
-| SE | suffix | letters | Santa Elena | Cayo | ja | Auf der Twin-Towns-Platte steht SE rechts neben SI. Als eigener Code nur zusammen mit SI belegt. |
+| SE | suffix | letters | Santa Elena | Cayo | ja | Auf der Twin-Towns-Platte steht SE am rechten Rand, hinter der Nummer. Als eigener Code nur zusammen mit SI belegt. |
 | DGA | prefix | letters | Dangriga | Stann Creek | ja | Ortskürzel, auch auf der optionalen Grafikplatte. |
 | PG | prefix | letters | Punta Gorda | Toledo | ja | Ortskürzel, auch auf der optionalen Grafikplatte. |
 | CRZ | prefix | letters | Corozal | Belize | nein | Historisch. Nur dna.nl nennt CRZ als altes Corozal-Kürzel neben dem heutigen CZL. Keine zweite Quelle. |

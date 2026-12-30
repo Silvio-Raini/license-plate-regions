@@ -52,13 +52,15 @@
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ## Kennzeichen
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | ja | Städte im Zulassungsbezirk: Bjelovar, Čazma, Garešnica. |
-| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | ja | Städte im Zulassungsbezirk: Beli Manastir. Derselbe Code wurde 1992–1998 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign). |
+| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | ja | Städte im Zulassungsbezirk: Beli Manastir. Derselbe Code wurde 1992–1995 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign); diese Schilder blieben hier bis zur Einführung kroatischer Kennzeichen 1997 in Gebrauch. |
 | ČK | prefix | letters | Čakovec | Međimurska županija | ja | Städte im Zulassungsbezirk: Čakovec, Mursko Središće, Prelog. |
 | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | ja | Städte im Zulassungsbezirk: Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | DE | prefix | letters | Delnice | Primorsko-goranska županija | ja | Städte im Zulassungsbezirk: Čabar, Delnice. |
@@ -86,7 +88,7 @@
 | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | ja | Städte im Zulassungsbezirk: Drniš, Knin, Skradin, Šibenik, Vodice. |
 | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Otok, Vinkovci. |
 | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | ja | Städte im Zulassungsbezirk: Virovitica. |
-| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Ilok, Vukovar. Derselbe Code wurde 1992–1998 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign). |
+| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | ja | Städte im Zulassungsbezirk: Ilok, Vukovar. Derselbe Code wurde 1992–1995 auch in der Republika Srpska Krajina verwendet (eigenes Schilddesign); diese Schilder blieben hier bis zur Einführung kroatischer Kennzeichen 1997 in Gebrauch. |
 | VŽ | prefix | letters | Varaždin | Varaždinska županija | ja | Städte im Zulassungsbezirk: Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | ZD | prefix | letters | Zadar | Zadarska županija | ja | Städte im Zulassungsbezirk: Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | ZG | prefix | letters | Zagreb | Grad Zagreb | ja | Städte im Zulassungsbezirk: Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. Das Gebiet reicht über die Stadt Zagreb hinaus in die Zagrebačka županija. |

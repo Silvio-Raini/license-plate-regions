@@ -19,7 +19,7 @@
 - Government, police, military and diplomats are omitted.
 
 **Gaps / uncertainties:**
-- The retrieved decrees do not say which code residents of the new oblasts received between 2022 and July 2026.
+- According to the Ministry of Internal Affairs (as reported by zakon.kz), codes 18–20 have been issued in the new oblasts since September 2022; among the retrieved decrees, they first appear in Order No. 484 of 9 July 2026.
 - The three-digit codes for foreigners used until 2012 appear only in the Russian Wikipedia. There, 605 and 617 are each assigned to two regions.
 - Soviet abbreviations follow the Russian and German Wikipedia. Divergent abbreviations in the English Wikipedia (including ГУ, ЗК, КЩ, ЮК) are not included.
 
@@ -33,6 +33,8 @@
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Казахстана
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
+- https://www.zakon.kz/sobytiia/6025657-avtovladeltsy-trekh-oblastei-stali-poluchat-gosnomera-s-novym-kodom.html
+- https://www.kt.kz/rus/society/nomernie_znaki_s_17m_regionom_nachali_vidavatj_v_shimkente_1153660150.html
 
 ## License plate codes
 
@@ -54,10 +56,10 @@
 | 14 | suffix | numbers | Pavlodar Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | 15 | suffix | numbers | North Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | 16 | suffix | numbers | East Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
-| 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
-| 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
-| 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
-| 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since July 2018. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
+| 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
+| 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
 | Z | prefix | letters | Astana | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | A | prefix | letters | Almaty | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | C | prefix | letters | Akmola Region | Kazakhstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |

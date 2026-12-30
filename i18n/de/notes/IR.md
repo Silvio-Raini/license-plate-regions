@@ -12,7 +12,7 @@
 **Lücken / Unsicherheiten:**
 - Code ۷۰: persische und deutsche Wikipedia ordnen ihn Teheran zu; die englische Wikipedia führt 70 als nicht vergeben. Aufgenommen mit den Buchstaben der persischen Stadtzeile.
 - Code ۳۹: persischer Index und deutsche Wikipedia nennen Kermanschah, die persische Kreistabelle nennt 39 nicht, die englische Wikipedia führt 39 als nicht vergeben. Kreisbuchstaben für 39 fehlen.
-- Die deutsche Wikipedia listet 80 und 90 unter Teheran und 38 zusätzlich unter Hamadan. Persische und englische Wikipedia führen 80 und 90 als Reserve bzw. nicht vergeben; 38 steht dort bei Teheran und Alborz. 80 und 90 sind deshalb nicht aufgenommen.
+- Die deutsche Wikipedia listet 80 und 90 unter Teheran und 38 zusätzlich unter Hamadan. Die persische Wikipedia führt 80 und 90 als Reserve, die englische als nicht vergeben; 38 steht in beiden bei Teheran und Alborz. 80 und 90 sind deshalb nicht aufgenommen.
 - Die Kreisbuchstaben stammen aus der englischen Wikipedia. Die persischen Kreistabellen weichen bei einzelnen Zusatzbuchstaben und Seriengrenzen ab und sind nicht vollständig gegen die englische Liste abgeglichen.
 - Die Motorradliste der persischen Wikipedia ist länger als die Bereiche der englischen Wikipedia. 711, 712 und 872 stehen dort bei mehr als einer Provinz.
 - Historische Schilder mit Stadtnamen vor den nationalen Schildern haben keine vollständige Codeliste.

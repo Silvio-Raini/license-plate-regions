@@ -9,7 +9,7 @@
 
 **No registrado:**
 - Códigos de autoridades AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. Se trata de ministerios y empresas estatales, no de regiones.
-- Series diplomáticas CC, DC, FC, CCC, DCC, Corona CR y el vehículo sin placa del gobernador general.
+- Series diplomáticas CC, DC, FC, CCC, DCC, prefijo CR (Crown) y el vehículo sin placa del gobernador general.
 - MN se omitió en la serie nacional en 1985 porque esa combinación estaba reservada para las Islas Cook. No es un código regional neozelandés. El Malvern County Council tenía el código MN en 1924; este figura en un registro histórico aparte.
 
 **Lagunas:**

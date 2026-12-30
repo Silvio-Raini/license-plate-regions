@@ -8,4 +8,4 @@
 
 **Non enregistré :** `FA` armée, `CD` diplomates, `CMP` commune de Praia, `PR CV` président, `G` à la fin des plaques gouvernementales.
 
-**Lacunes :** Author and Book Info signale `BR` et `MA` comme incertains. Aucune liste officielle des îles émanant de l'autorité des transports n'a été consultée.
+**Lacunes :** La liste de collectionneur « Where's That Vehicle Come From? » signale `BR` et `MA` comme incertains. Aucune liste officielle des îles émanant de l'autorité des transports n'a été consultée.

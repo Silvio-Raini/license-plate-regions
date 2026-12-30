@@ -20,7 +20,7 @@
 
 ## Lagunas
 
-Según rendszam.guru, tras la reforma de 1963 que estableció 22 provincettes, las placas dejaron de llevar indicación territorial. Según Wikipedia, el estilo belga con letras provinciales se mantuvo hasta 1979. No se encontró ninguna lista de códigos para 1963–1979 ni para las 22 provincettes. La asignación de las celdas vacías de 1958 solo figura en esta única tabla. Europlate indica T para Kasaï, sin rango de números. La descripción de un vendedor indica P para Léopoldville. rendszam.guru supone que los dos primeros dígitos de las placas de policía son un código provincial, pero no indica ninguna lista. El decreto de 1996 describe placas de motocicleta con dos letras, sin precisar si esas letras son los códigos regionales.
+Según rendszam.guru, tras la reforma de 1963 que estableció 22 provincettes, las placas dejaron de llevar indicación territorial. Según Wikipedia, el estilo belga con letras provinciales se mantuvo hasta 1979. No se encontró ninguna lista de códigos para 1963–1979 ni para las 22 provincettes. La asignación de 1958, incluida la deducida de las celdas vacías, se basa únicamente en la tabla de rendszam.guru. Europlate indica T para Kasaï, sin rango de números. La descripción de un vendedor indica P para Léopoldville. rendszam.guru supone que los dos primeros dígitos de las placas de policía son un código provincial, pero no indica ninguna lista. El decreto de 1996 describe placas de motocicleta con dos letras, sin precisar si esas letras son los códigos regionales.
 
 ## Fuentes
 

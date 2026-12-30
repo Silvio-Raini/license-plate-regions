@@ -32,3 +32,6 @@
 - https://adelaideaz.com/articles/south-australia-first-australian-state-with-car-registration-in-1906--plates-become-valued
 - https://kapo.tg.ch/public/upload/assets/139205/License%20Plate%20Guide%20Oceania%202023%20ENG%20ROADPOL.pdf
 - http://www.worldlicenseplates.com/world/AU_QLND.html
+- https://en.wikipedia.org/wiki/Central_Australia_(territory)
+- https://en.wikipedia.org/wiki/North_Australia
+- https://en.wikipedia.org/wiki/Shire_of_Trayning

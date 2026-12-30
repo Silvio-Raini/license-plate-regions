@@ -38,7 +38,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter 1915–1989. First identifying letter of the city of Helsinki. |
+| A | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter 1922–1989. First identifying letter of the city of Helsinki, already used there on city plates from 1915. |
 | B | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter about 1952–1989. |
 | C | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter in the early 1960s. Rare (series CA, CB, CE); CC/CD were reserved for diplomats. |
 | E | prefix | letters | Turun ja Porin lääni | Finland | no | Historical: provincial letter about 1954–1989. |

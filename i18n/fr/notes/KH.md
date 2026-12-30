@@ -19,7 +19,7 @@ Depuis le 1er avril 2004, les plaques portent deux fois le nom de la province : 
 ## Non enregistré
 - Plaques de l'État de រដ្ឋ-01 à រដ្ឋ-61 (autorités et administrations provinciales).
 - Police (នគរបាល), maison royale, CD, ONG et OI.
-- Chiffre de série et lettres de la catégorie du véhicule.
+- Chiffre de la catégorie du véhicule et lettres de série.
 
 ## Lacunes
 - 1994–2004 : seule l'abréviation ភព pour Phnom Penh est attestée. Aucune liste complète des abréviations de province de l'époque n'a été trouvée.

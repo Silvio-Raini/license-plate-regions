@@ -9,7 +9,7 @@
 - 1955 to about 1996: format `Axx-00-00`. Portuguese Wikipedia and Viegas interpret the two letters after A as a zone. rendszam.guru interprets A and the second letter as the registration office; the source excludes K, Q and W as the second letter. In both interpretations, BB falls under Benguela.
 - Before 1955: initial letter; L for Luanda is documented.
 
-**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipalities was found, so no sample of them was included.
+**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipality codes was found, so no sample of them was included either.
 
 ## Gaps
 

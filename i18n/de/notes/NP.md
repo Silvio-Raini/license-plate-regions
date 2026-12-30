@@ -13,5 +13,5 @@ Die 14 Zonen wurden 2015 aufgelöst. Alte Schilder beginnen mit dem Zonencode in
 ## Lücken
 - Vollständige Liste der Verkehrsbüro-Nummern auf dem Devanagari-Provinzschild fehlt. Belegt ist nur das Beispiel ०१ bei Bagmati.
 - Abkürzungen der anderen sechs Provinzen nach dem Muster बा.प्र. sind nicht belegt.
-- Nummerierte Provinznamen wie प्रदेश १ aus der Zeit vor der Namensgebung sind nicht als Schildliste belegt und nicht aufgenommen.
+- Für nummerierte Provinznamen wie प्रदेश १ aus der Zeit vor der Namensgebung ist keine Liste der auf Schildern verwendeten Formen belegt; sie sind nicht aufgenommen.
 - Ob Devanagari-Provinzschilder 2026 noch neu ausgegeben werden, hängt von der berichteten Gerichtsentscheidung ab.

@@ -39,10 +39,10 @@ Before 1992 there were regional and city codes. The following are documented and
 - BA and LA, as given in a Wikipedia table, have not been adopted as separate civilian codes; in the current format, the state appears on the plate by name.
 
 ## Gaps
-- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, based solely on a vehicle having been photographed in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
+- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, documented only by a photo of a vehicle in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
 - Not adopted from the 2010 list because the place given is ambiguous: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - The 2010 list assigns KAA to Oka or Akoko South and KAK to Ikare or Akoko North East. Later Ondo lists assign KAA to Ikare and KAK to Oka. The later assignment has been adopted as current; any earlier change of meaning is not listed separately as a historical record.
-- The only evidence as to whether EKD and DWN were still issued after 2011 comes from 2020 lists, not from an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
+- Continued issue of EKD and DWN after 2011 is documented only by 2020 lists, not by an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
 - No complete official FRSC list of LGA codes could be retrieved.
 
 ## Sources
@@ -128,6 +128,7 @@ Before 1992 there were regional and city codes. The following are documented and
 - https://www.dna.nl/nigeria.htm
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
+- https://deltastate.gov.ng/about-delta/
 
 ## License plate codes
 
@@ -352,7 +353,7 @@ Before 1992 there were regional and city codes. The following are documented and
 | WWR | prefix | letters | Warri South | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | GBJ | prefix | letters | Warri South West | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | DET | prefix | letters | Ethiope West | Delta | no | Historical. Documented for Ethiope West (Oghara) in 2010 and 2020. Current lists give GRA. |
-| DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibo) in 2010 and 2020. Current lists give AYB. |
+| DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibu) in 2010 and 2020. Current lists give AYB. |
 | WAR | suffix | letters | Warri South | Delta | no | Historical. Documented for Warri South in 2010. Current lists give WWR. |
 | ENC | prefix | letters | Enugu | East Central | no | Historical. Documented for vehicles from Enugu in the former East Central Region, e.g. ENC 162. |
 | AKL | prefix | letters | Abakaliki | Ebonyi | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |

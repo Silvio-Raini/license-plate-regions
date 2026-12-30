@@ -20,7 +20,7 @@
 
 ## Lücken
 
-rendszam.guru sagt, nach der Reform von 1963 auf 22 Provincettes hätten die Schilder keine Gebietsangabe mehr getragen. Wikipedia sagt, der belgische Stil mit Provinzbuchstaben sei bis 1979 fortgeführt worden. Für 1963–1979 und für die 22 Provincettes wurde keine Codeliste gefunden. Die Zuordnung der leeren Zellen von 1958 steht nur in dieser einen Tabelle. Europlate nennt T ohne Nummernbereich für Kasaï. Eine Händlerbeschreibung nennt P für Léopoldville. rendszam.guru vermutet, die ersten zwei Ziffern der Polizeischilder seien ein Provinzcode, und nennt keine Liste. Das Dekret von 1996 beschreibt Motorradschilder mit zwei Buchstaben, ohne zu sagen, ob diese Buchstaben die Regionscodes sind.
+rendszam.guru sagt, nach der Reform von 1963 auf 22 Provincettes hätten die Schilder keine Gebietsangabe mehr getragen. Wikipedia sagt, der belgische Stil mit Provinzbuchstaben sei bis 1979 fortgeführt worden. Für 1963–1979 und für die 22 Provincettes wurde keine Codeliste gefunden. Die Zuordnung von 1958, auch die aus den leeren Zellen abgeleitete, stützt sich allein auf die Tabelle von rendszam.guru. Europlate nennt T ohne Nummernbereich für Kasaï. Eine Händlerbeschreibung nennt P für Léopoldville. rendszam.guru vermutet, die ersten zwei Ziffern der Polizeischilder seien ein Provinzcode, und nennt keine Liste. Das Dekret von 1996 beschreibt Motorradschilder mit zwei Buchstaben, ohne zu sagen, ob diese Buchstaben die Regionscodes sind.
 
 ## Quellen
 

@@ -19,7 +19,7 @@ Histórico:
 ## Placas saharauis
 Desde 1976, las placas privadas llevan el prefijo `SH` y las gubernamentales `GSH`, seguidos de dígitos. Aquí `SH` es el identificador nacional de las placas saharauis y, a la vez, el código provincial español histórico. `SH` no figura como registro activo independiente porque identifica todo el territorio y no una subregión.
 
-Wikipedia en alemán y las páginas saharauis de Wikipedia describen el formato `SH xx xxxx`, pero no dicen que los dos primeros dígitos representen una región. Solo matriculasdelmundo indica `40` para Laâyoune y el propio sitio pone signos de interrogación junto a `10` y `30`. Por eso estos dígitos no están incluidos.
+Wikipedia en alemán y las páginas de Wikipedia en inglés y en español sobre las placas de la República Árabe Saharaui Democrática describen el formato `SH xx xxxx`, pero no dicen que los dos primeros dígitos representen una región. Solo matriculasdelmundo indica `40` para Laâyoune y el propio sitio pone signos de interrogación junto a `10` y `30`. Por eso estos dígitos no están incluidos.
 
 ## No registrado
 - `GSH`, placas militares del Polisario, `MIN` de la MINURSO.

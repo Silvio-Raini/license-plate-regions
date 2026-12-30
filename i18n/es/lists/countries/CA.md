@@ -12,13 +12,13 @@
 
 129 registros, todos históricos. Ningún código geográfico actual.
 
-**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas a escala nacional. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
+**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas dentro de cada provincia o territorio. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
 
 **Códigos históricos registrados:**
 - Nova Scotia 1931–1952: primer dígito 2–9 = grupo de condados. Las placas de 1952 siguieron siendo válidas hasta 1956; las placas nuevas a partir de 1953 empezaban por 10.
 - New Brunswick 1931–1936: prefijo alfabético = oficina de expedición. En 1937 se suprimieron los prefijos; después, las oficinas se abastecían mediante bloques de números.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el canje del 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
+- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el fin del plazo de canje el 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
 - Yukon 1976–1981: primera letra = lugar de expedición.
 - British Columbia: prefijos de desbordamiento 1941–1948, letras de la serie Totem 1952–1954, primera letra 1970–1972.
 - Alberta 1965: primera letra J, K, L.
@@ -91,12 +91,12 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | prefix | numbers | Kings County and Hants County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| 3 | prefix | numbers | Yarmouth County, Digby County and Annapolis County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| 4 | prefix | numbers | Shelburne County, Queens County and Lunenburg County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| 5 | prefix | numbers | Colchester County and Cumberland County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| 6 | prefix | numbers | Pictou County, Antigonish County and Guysborough County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| 7 | prefix | numbers | Cape Breton County, Victoria County, Inverness County and Richmond County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 2 | prefix | numbers | Kings County y Hants County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 3 | prefix | numbers | Yarmouth County, Digby County y Annapolis County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 4 | prefix | numbers | Shelburne County, Queens County y Lunenburg County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 5 | prefix | numbers | Colchester County y Cumberland County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 6 | prefix | numbers | Pictou County, Antigonish County y Guysborough County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| 7 | prefix | numbers | Cape Breton County, Victoria County, Inverness County y Richmond County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | 8 | prefix | numbers | Halifax County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | 9 | prefix | numbers | Halifax County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | D | prefix | letters | Fredericton | New Brunswick | no | Histórico, solo 1931: prefijo de la oficina de expedición de Fredericton, expedido por concesionarios. |
@@ -109,9 +109,9 @@
 | R | prefix | letters | Campbellton | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de Campbellton (Restigouche County). Asignado de forma centralizada desde Fredericton en 1936. |
 | S | prefix | letters | St. Stephen | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de St. Stephen. Asignado de forma centralizada desde Fredericton en 1936. |
 | W | prefix | letters | Woodstock | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de Woodstock. Asignado de forma centralizada desde Fredericton en 1936. |
-| K | prefix | letters | Kings County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
-| P | prefix | letters | Prince County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
-| Q | prefix | letters | Queens County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| K | prefix | letters | Kings County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| P | prefix | letters | Prince County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| Q | prefix | letters | Queens County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
 | 01 | embedded | numbers | Boucherville | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
 | 02 | embedded | numbers | Longueuil | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
 | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
@@ -185,38 +185,38 @@
 | H | prefix | letters | Haines Junction | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
 | M | prefix | letters | Mayo | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
 | W | prefix | letters | Watson Lake | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
-| A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento tras agotarse la serie puramente numérica. Victoria y Vancouver Island. Para 1940, el significado geográfico de A no está confirmado. |
-| B | prefix | letters | Vancouver | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para Vancouver tras agotarse la serie numérica. Para 1940, el significado geográfico de B no está confirmado. |
-| F | prefix | letters | New Westminster | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para New Westminster. En 1948 F se utilizó para tractores agrícolas y dejó de usarse como prefijo regional de turismos. |
-| H | prefix | letters | Lower Mainland excepto Vancouver y New Westminster | British Columbia | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
-| A | prefix | letters | Victoria | British Columbia | no | Histórico 1948: prefijo de Victoria (A1–A3000) según la lista de asignación de la Motor Vehicle Branch. Para 1948, allaboutlicenseplates asocia A a Vancouver Island en general. |
-| J | prefix | letters | Vancouver | British Columbia | no | Histórico 1948: prefijo de Vancouver (J1–J9999) según la lista de asignación. |
-| W | prefix | letters | New Westminster | British Columbia | no | Histórico 1948: prefijo de New Westminster (W1–W2500) según la lista de asignación. |
-| A | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| E | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| H | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| J | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| K | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| P | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| R | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| S | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| A | embedded | letters | New Westminster | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
-| E | embedded | letters | New Westminster | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de New Westminster. |
-| J | embedded | letters | Chilliwack | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Chilliwack (1J–6J). |
-| K | embedded | letters | Kamloops | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Kamloops (1K–4K-500). |
-| P | embedded | letters | Abbotsford | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Abbotsford. |
-| R | embedded | letters | Mission | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Mission. |
-| T | embedded | letters | Trail | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Trail. |
-| A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; algunos bloques fueron a Alert Bay y Bella Coola. |
-| B | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; el bloque BKA fue a Cranbrook. |
-| C | prefix | letters | Central and Northern British Columbia | British Columbia | no | Histórico 1970–1972: primera letra para el centro y el norte de British Columbia, incluido Kamloops. |
-| D | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| E | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| F | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| G | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| H | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| J | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra principalmente para el Lower Mainland. Los bloques J posteriores se distribuyeron desde New Westminster o a escala nacional. |
-| K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Histórico 1970–1972: primera letra para Okanagan y los Kootenays. Como excepción, Cranbrook recibió el bloque BKA. |
-| J | prefix | letters | Southern Alberta | Alberta | no | Histórico 1965: primera letra de la serie JA–JZ para el sur de Alberta. Una noticia de Canadian Press de 1965 confirma J para el sur de Alberta. No está documentado si el significado fue el mismo en 1968 y 1971. |
-| K | prefix | letters | Calgary | Alberta | no | Histórico 1965: primera letra de la serie KA–KZ para Calgary. Una noticia de Canadian Press de 1965 confirma K para Calgary. No está documentado si el significado fue el mismo en 1968 y 1971. |
-| L | prefix | letters | Edmonton | Alberta | no | Histórico 1965: primera letra de la serie LA–LZ para Edmonton. Una noticia de Canadian Press de 1965 confirma L para Edmonton. No está documentado si el significado fue el mismo en 1968 y 1971. |
+| A | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento tras agotarse la serie puramente numérica. Victoria y Vancouver Island. Para 1940, el significado geográfico de A no está confirmado. |
+| B | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento para Vancouver tras agotarse la serie numérica. Para 1940, el significado geográfico de B no está confirmado. |
+| F | prefix | letters | New Westminster | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento para New Westminster. En 1948 F se utilizó para tractores agrícolas y dejó de usarse como prefijo regional de turismos. |
+| H | prefix | letters | Lower Mainland excepto Vancouver y New Westminster | Columbia Británica | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
+| A | prefix | letters | Victoria | Columbia Británica | no | Histórico 1948: prefijo de Victoria (A1–A3000) según la lista de asignación de la Motor Vehicle Branch. Para 1948, allaboutlicenseplates asocia A a Vancouver Island en general. |
+| J | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1948: prefijo de Vancouver (J1–J9999) según la lista de asignación. |
+| W | prefix | letters | New Westminster | Columbia Británica | no | Histórico 1948: prefijo de New Westminster (W1–W2500) según la lista de asignación. |
+| A | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| E | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| H | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| J | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| K | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| P | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| R | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| S | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| A | embedded | letters | New Westminster | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
+| E | embedded | letters | New Westminster | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de New Westminster. |
+| J | embedded | letters | Chilliwack | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Chilliwack (1J–6J). |
+| K | embedded | letters | Kamloops | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Kamloops (1K–4K-500). |
+| P | embedded | letters | Abbotsford | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Abbotsford. |
+| R | embedded | letters | Mission | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Mission. |
+| T | embedded | letters | Trail | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Trail. |
+| A | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; algunos bloques fueron a Alert Bay y Bella Coola. |
+| B | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; el bloque BKA fue a Cranbrook. |
+| C | prefix | letters | Centro y norte de Columbia Británica | Columbia Británica | no | Histórico 1970–1972: primera letra para el centro y el norte de British Columbia, incluido Kamloops. |
+| D | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| E | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| F | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| G | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| H | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| J | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra principalmente para el Lower Mainland. Los bloques J posteriores se distribuyeron desde New Westminster o a escala provincial. |
+| K | prefix | letters | Okanagan y Kootenays | Columbia Británica | no | Histórico 1970–1972: primera letra para Okanagan y los Kootenays. Como excepción, Cranbrook recibió el bloque BKA. |
+| J | prefix | letters | Sur de Alberta | Alberta | no | Histórico 1965: primera letra de la serie JA–JZ para el sur de Alberta. Una noticia de Canadian Press de 1965 confirma J para el sur de Alberta. No está documentado si J tuvo el mismo significado en 1968 y 1971. |
+| K | prefix | letters | Calgary | Alberta | no | Histórico 1965: primera letra de la serie KA–KZ para Calgary. Una noticia de Canadian Press de 1965 confirma K para Calgary. No está documentado si K tuvo el mismo significado en 1968 y 1971. |
+| L | prefix | letters | Edmonton | Alberta | no | Histórico 1965: primera letra de la serie LA–LZ para Edmonton. Una noticia de Canadian Press de 1965 confirma L para Edmonton. No está documentado si L tuvo el mismo significado en 1968 y 1971. |
