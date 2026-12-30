@@ -1,6 +1,6 @@
 # North America
 
-- Records: 83021 (42385 active, 40636 inactive)
+- Records: 83025 (42387 active, 40638 inactive)
 - Data: [`north-america.json`](../../data/continents/north-america.json)
 
 ## Country lists
@@ -22,6 +22,7 @@
 - [Dominican Republic (DO)](../countries/DO.md) — 1 records
 - [Grenada (GD)](../countries/GD.md) — 0 records
 - [Greenland (GL)](../countries/GL.md) — 57 records
+- [Guadeloupe (GP)](../countries/GP.md) — 2 records
 - [Guatemala (GT)](../countries/GT.md) — 0 records
 - [Honduras (HN)](../countries/HN.md) — 0 records
 - [Haiti (HT)](../countries/HT.md) — 10 records
@@ -30,6 +31,7 @@
 - [Cayman Islands (KY)](../countries/KY.md) — 1 records
 - [St. Lucia (LC)](../countries/LC.md) — 0 records
 - [St. Martin (MF)](../countries/MF.md) — 6 records
+- [Martinique (MQ)](../countries/MQ.md) — 2 records
 - [Montserrat (MS)](../countries/MS.md) — 0 records
 - [Mexico (MX)](../countries/MX.md) — 40445 records
 - [Nicaragua (NI)](../countries/NI.md) — 19 records
@@ -329,6 +331,24 @@ Sources: [GD](../../sources/GD.md)
 
 Sources: [GL](../../sources/GL.md)
 
+### Guadeloupe (GP)
+
+# Guadeloupe (GP)
+
+2 entries: 1 active (`971` in the right blue band), 1 historical (`971` as suffix).
+
+**Current:** The plate follows the French SIV, locally since 15 April 2009, format AB-123-CD. The department code in the right blue band is compulsory and freely selectable. `971` stands for Guadeloupe, not for individual islands.
+
+**Historical:** From 1950 until 13 October 2009, `971` stood at the end. The overview for 1901–1950 names no separate code before 1950 for the later overseas departments.
+
+**Boundary:** Saint-Barthélemy and Saint-Martin carried `971` as part of Guadeloupe. Their island series are listed under BL and MF.
+
+**Not recorded:** Administrative series `971D`, garage `W`, export `WAL`. The shared series `DZ` of the four old overseas departments does not distinguish the territories.
+
+**Gaps:** No codes were found for Basse-Terre, Grande-Terre, Marie-Galante, Les Saintes, or La Désirade.
+
+Sources: [GP](../../sources/GP.md)
+
 ### Guatemala (GT)
 
 # Guatemala (GT)
@@ -439,6 +459,22 @@ Sources: [LC](../../sources/LC.md)
 **Gaps:** * Gap: No current alphanumeric regional identifier.
 
 Sources: [MF](../../sources/MF.md)
+
+### Martinique (MQ)
+
+# Martinique (MQ)
+
+2 entries: 1 active (`972` in the right blue band), 1 historical (`972` as suffix).
+
+**Current:** The plate follows the French SIV, locally since 15 April 2009. The code in the right blue band is compulsory and freely selectable.
+
+**Historical:** From 1950 until 13 October 2009, `972` stood at the end. The overview names no separate code before 1950.
+
+**Not recorded:** `972D`, `W`, `WAL`, `TAA`. Consular plates are not regional codes.
+
+**Gaps:** Francoplaque writes that trucks carry an additional plate that begins with `TD` or `TP` and names the place. A list of places and current use are not documented; therefore they are not included. There is no municipality identifier in the normal series.
+
+Sources: [MQ](../../sources/MQ.md)
 
 ### Montserrat (MS)
 
@@ -990,6 +1026,15 @@ Sources: [VI](../../sources/VI.md)
 - https://da.wikipedia.org/wiki/Qeqqata_Kommune
 - http://www.worldlicenseplates.com/world/AT_GRNL.html
 
+### Guadeloupe (GP)
+
+# Sources GP
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+
 ### Guatemala (GT)
 
 # Sources GT (retrieved 30.12.2026)
@@ -1058,6 +1103,15 @@ Sources: [VI](../../sources/VI.md)
 
 - https://francoplaque.fr/site_html/f_dom_f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+
+### Martinique (MQ)
+
+# Sources MQ
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Montserrat (MS)
 
@@ -1574,6 +1628,8 @@ Sources: [VI](../../sources/VI.md)
 | GL | 89 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
 | GL | 90 | embedded | numbers | Aasiaat | Kommune Qeqertalik | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
 | GL | 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
+| GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. Saint-Barthélemy and Saint-Martin also carried 971 as part of Guadeloupe. Their own series are listed under BL and MF. |
+| GP | 971 | suffix | numbers | Guadeloupe | Frankreich | no | From 1950 until 13 October 2009 at the end of the number, for example 1 A 971. Last normal series according to Francoplaque: 891 BAP 971. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
 | HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia spelling. |
 | HT | Nord | suffix | letters | Nord | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
 | HT | Nord-Est | suffix | letters | Nord-Est | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
@@ -1614,6 +1670,8 @@ Sources: [VI](../../sources/VI.md)
 | MF | ZZ | embedded | letters | Saint-Martin | Frankreich | no | Historically from 1993, series 11 ZZ 971 to 9999 ZZ 971. |
 | MF | ZAA | embedded | letters | Saint-Martin | Frankreich | no | Historically from December 16, 1996, series 11 ZAA 971 to 999 ZAZ 971. |
 | MF | ZBA | embedded | letters | Saint-Martin | Frankreich | no | Historical August 25, 2006 to May 31, 2010, series 11 ZBA 971 to 500 ZBJ 971. |
+| MQ | 972 | blue_band_right | numbers | Martinique | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. No municipality identifier in the normal series. |
+| MQ | 972 | suffix | numbers | Martinique | Frankreich | no | From 1950 until 13 October 2009 at the end of the number, for example 1 A 972. Last normal series according to Francoplaque: 489 BCQ 972. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
 | MX | 01 | suffix | numbers | Aguascalientes | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | AGS | suffix | letters | Aguascalientes | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | AS | suffix | letters | Aguascalientes | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |

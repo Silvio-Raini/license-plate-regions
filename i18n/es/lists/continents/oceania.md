@@ -1,6 +1,6 @@
 # Oceanía
 
-- Registros: 838 (438 activos, 400 inactivos)
+- Registros: 842 (438 activos, 404 inactivos)
 - Datos: [`oceania.json`](../../data/continents/oceania.json)
 
 ## Listas por país
@@ -29,6 +29,7 @@
 - [Tokelau (TK)](../countries/TK.md) — 0 registros
 - [Tonga (TO)](../countries/TO.md) — 0 registros
 - [Tuvalu (TV)](../countries/TV.md) — 9 registros
+- [Islas menores alejadas de EE. UU. (UM)](../countries/UM.md) — 4 registros
 - [Vanuatu (VU)](../countries/VU.md) — 0 registros
 - [Wallis y Futuna (WF)](../countries/WF.md) — 2 registros
 - [Samoa (WS)](../countries/WS.md) — 0 registros
@@ -436,6 +437,26 @@ Fuentes: [TO](../../sources/TO.md)
 
 Fuentes: [TV](../../sources/TV.md)
 
+### Islas menores alejadas de EE. UU. (UM)
+
+# Islas menores alejadas de EE. UU. (UM)
+
+4 registros, todos históricos: `WAKE`, `WAKE ISLAND`, `MIDWAY`, `MIDWAY ISLAND`.
+
+**Actual:** No hay una matrícula común de las nueve islas ni una entrada en US.json. No hay una emisión vigente documentada. El territorio comprende Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island y Navassa Island.
+
+**Wake Island:** Las matrículas de los años 1960 muestran `WAKE` a la izquierda e `ISLAND` a la derecha, cada una dispuesta en vertical. `ISLAND` por sí sola no identifica el lugar y por eso no es un registro propio. La matrícula de 1960 lleva `WAKE ISLAND` debajo del número. Las matrículas de alrededor de 1970 y 1973 llevan `WAKE` arriba e `ISLAND` abajo. Algunas matrículas muestran solo el número, por ejemplo `827` y la matrícula de motocicleta `498`. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el archivo se mantiene en UM.
+
+**Midway Atoll:** Una matrícula de los años 1970 lleva `MIDWAY ISLAND` encima del número 10. Las matrículas de bicicleta llevan `MIDWAY` debajo del número. Una matrícula de los años 1970 muestra solo `.086.`. Wikipedia: la emisión terminó en los años 1980. Los recuerdos, entre ellos `MIDWAY BICYCLE SOUVENIR` y `NATIVE` / `MIDWAY ISLANDS`, no están registrados. `BSI` en una matrícula es, según el pie de la imagen, Base Services Inc y no un código de lugar.
+
+**Johnston Atoll:** World License Plates y ALPCA no recogen matrículas auténticas. Los vehículos llevaban matrículas del gobierno de EE. UU. o matrículas del lugar de origen, a menudo Hawái.
+
+**Sin matrículas documentadas:** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Navassa Island no tiene tráfico según el Departamento del Interior; Haití reclama la isla.
+
+**Lagunas:** Para Midway no hay una lista oficial de emisión; los nombres de lugar están documentados mediante fotos de matrículas con pie de imagen.
+
+Fuentes: [UM](../../sources/UM.md)
+
 ### Vanuatu (VU)
 
 # Vanuatu (VU)
@@ -719,6 +740,30 @@ Fuentes: [WS](../../sources/WS.md)
 - http://authorandbookinfo.com/kingkong/where/tuvalu.htm
 - https://hdl.handle.net/1885/157782
 - http://www.worldlicenseplates.com/world/PA_TUVA.html
+
+### Islas menores alejadas de EE. UU. (UM)
+
+# Fuentes UM
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+- https://en.wikipedia.org/wiki/Wake_Island
+- https://en.wikipedia.org/wiki/Navassa_Island
+- https://www.dna.nl/wake_isl.htm
+- https://www.dna.nl/pac/wake58caru.jpg
+- https://www.dna.nl/pac/wake60caru.jpg
+- https://www.dna.nl/pac/wake62caru.jpg
+- https://www.dna.nl/pac/wake63caru.jpg
+- https://www.dna.nl/pac/wake65caru.jpg
+- https://www.dna.nl/pac/wake70caru.jpg
+- https://www.dna.nl/pac/wake73u.jpg
+- https://www.dna.nl/pac/wake63mcu.jpg
+- https://www.midway-island.com/photos/locations/misc/license-plates/
+- https://www.midway-island.com/wp-content/uploads/Mdy_License_Plates.jpg
+- http://www.worldlicenseplates.com/world/PA_JOHN.html
+- https://www.alpca.org/fake-license-plates/us-terr-poss-govt.html
+- https://www.doi.gov/oia/islands/navassa
+- https://marshallislandsjournal.com/us-time-wake/
 
 ### Vanuatu (VU)
 
@@ -1580,5 +1625,9 @@ Fuentes: [WS](../../sources/WS.md)
 | TV | NTO | prefix | letters | Niutao | Tuvalu | no | Históricamente incierto: sólo el sitio de un coleccionista menciona este prefijo de isla. Panorama español: Desde 1970 hasta 1978/79 comenzaron a aparecer carteles con tres letras que designaban la isla sin mencionar las abreviaturas. Las series actuales son una letra y números. |
 | TV | NUI | prefix | letters | Nui | Tuvalu | no | Históricamente incierto: sólo el sitio de un coleccionista menciona este prefijo de isla. Panorama español: Desde 1970 hasta 1978/79 comenzaron a aparecer carteles con tres letras que designaban la isla sin mencionar las abreviaturas. Las series actuales son una letra y números. |
 | TV | VTP | prefix | letters | Vaitupu | Tuvalu | no | Históricamente incierto: sólo el sitio de un coleccionista menciona este prefijo de isla. Panorama español: Desde 1970 hasta 1978/79 comenzaron a aparecer carteles con tres letras que designaban la isla sin mencionar las abreviaturas. Las series actuales son una letra y números. |
+| UM | WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Histórico. En matrículas de los años 1960 a la izquierda, dispuesto en vertical, junto con ISLAND a la derecha. Alrededor de 1970 y 1973 encima del número. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el ISO sigue siendo UM. |
+| UM | WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Nombre completo debajo del número, documentado en la matrícula de 1960 con P-302. Histórico. |
+| UM | MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Debajo del número en matrículas de bicicleta de los años 1970. Wikipedia: emisión para automóviles, bicicletas y ciclomotores en los años 1970, fin en los años 1980. |
+| UM | MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Encima del número, documentado en una matrícula de los años 1970 con el número 10. Arriba en la matrícula, registrado aquí como prefijo. |
 | WF | WF | suffix | letters | Wallis-et-Futuna | Frankreich | sí | Serie normal actual: dígitos seguidos de WF. Desde el 2 de enero de 1977. Denota todo el territorio, no Wallis o Futuna por separado. |
 | WF | WF | prefix | letters | Wallis-et-Futuna | Frankreich | no | Histórico: Prefijo WF desde septiembre de 1967 hasta el cambio del sufijo en 1977. Francoplaca: WF 0101 a WF 0399, posteriormente WF 1000 a WF 1157. |

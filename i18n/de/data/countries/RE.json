@@ -1,0 +1,4 @@
+[
+  {"country_code": "RE", "code": "974", "position": "blue_band_right", "code_type": "numbers", "region_name": "La Réunion", "parent_region": "Frankreich", "is_active": true, "notes": "SIV seit 15. April 2009, Format AB-123-CD. Der Identifiant territorial ist Pflicht und frei wählbar, rechts im blauen Band. Das Schild folgt dem französischen System. Keine Gemeindekennung in der normalen Serie."},
+  {"country_code": "RE", "code": "974", "position": "suffix", "code_type": "numbers", "region_name": "La Réunion", "parent_region": "Frankreich", "is_active": false, "notes": "Ab Juli 1950 bis 13. Oktober 2009 am Ende der Nummer. Francoplaque setzt beim Startmonat ein Fragezeichen. Letzte Normalserie: 388 BZK 974. Seit Oktober 1996 durften 9 und 7 übereinander stehen. Auslaufend auf Fahrzeugen, die nicht auf das SIV umgeschrieben wurden."}
+]

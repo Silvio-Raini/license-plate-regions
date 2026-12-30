@@ -1,0 +1,21 @@
+# Fuentes UM
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+- https://en.wikipedia.org/wiki/Wake_Island
+- https://en.wikipedia.org/wiki/Navassa_Island
+- https://www.dna.nl/wake_isl.htm
+- https://www.dna.nl/pac/wake58caru.jpg
+- https://www.dna.nl/pac/wake60caru.jpg
+- https://www.dna.nl/pac/wake62caru.jpg
+- https://www.dna.nl/pac/wake63caru.jpg
+- https://www.dna.nl/pac/wake65caru.jpg
+- https://www.dna.nl/pac/wake70caru.jpg
+- https://www.dna.nl/pac/wake73u.jpg
+- https://www.dna.nl/pac/wake63mcu.jpg
+- https://www.midway-island.com/photos/locations/misc/license-plates/
+- https://www.midway-island.com/wp-content/uploads/Mdy_License_Plates.jpg
+- http://www.worldlicenseplates.com/world/PA_JOHN.html
+- https://www.alpca.org/fake-license-plates/us-terr-poss-govt.html
+- https://www.doi.gov/oia/islands/navassa
+- https://marshallislandsjournal.com/us-time-wake/

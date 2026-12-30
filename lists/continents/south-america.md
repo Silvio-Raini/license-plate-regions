@@ -1,6 +1,6 @@
 # South America
 
-- Records: 20300 (940 active, 19360 inactive)
+- Records: 20302 (941 active, 19361 inactive)
 - Data: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Country lists
@@ -12,6 +12,7 @@
 - [Colombia (CO)](../countries/CO.md) — 0 records
 - [Ecuador (EC)](../countries/EC.md) — 24 records
 - [Falkland Islands (FK)](../countries/FK.md) — 0 records
+- [French Guiana (GF)](../countries/GF.md) — 2 records
 - [Guyana (GY)](../countries/GY.md) — 0 records
 - [Peru (PE)](../countries/PE.md) — 46 records
 - [Paraguay (PY)](../countries/PY.md) — 19 records
@@ -173,6 +174,22 @@ Sources: [EC](../../sources/EC.md)
 **Gaps:** The official admissions page describes fees and forms, not the character format. The format is based on Wikipedia, plateatlas, Danplate and Gaja.
 
 Sources: [FK](../../sources/FK.md)
+
+### French Guiana (GF)
+
+# French Guiana (GF)
+
+2 entries: 1 active (`973` in the right blue band), 1 historical (`973` as suffix).
+
+**Current:** The plate follows the French SIV, locally since 15 April 2009. The code in the right blue band is compulsory and freely selectable.
+
+**Historical:** From 12 July 1950 until 13 October 2009, `973` stood at the end. No separate code is documented before 1950.
+
+**Not recorded:** `973D`, `W`. Observed consular plates from Suriname are not regional codes.
+
+**Gaps:** Francoplaque marks individual series of the normal range as to be confirmed. The code `973` itself is documented. No municipality identifier was found.
+
+Sources: [GF](../../sources/GF.md)
 
 ### Guyana (GY)
 
@@ -413,6 +430,15 @@ Sources: [VE](../../sources/VE.md)
 - https://plates.gaja.hu/gb/falkland.html
 - https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
 - https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
+
+### French Guiana (GF)
+
+# Sources GF
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Guyana (GY)
 
@@ -20656,6 +20682,8 @@ Sources: [VE](../../sources/VE.md)
 | EC | X | prefix | letters | Cotopaxi | Ecuador | yes | First letter of the province of first registration. |
 | EC | Y | prefix | letters | Santa Elena | Ecuador | yes | Since the end of 2007, after the founding of the province. Previously used the area G (Guayas). |
 | EC | Z | prefix | letters | Zamora Chinchipe | Ecuador | yes | First letter of the province of first registration. Year of introduction not independently proven; Matriculas del Mundo and Plate Atlas mention 2007. |
+| GF | 973 | blue_band_right | numbers | Guyane | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. No municipality identifier in the normal series. |
+| GF | 973 | suffix | numbers | Guyane | Frankreich | no | From 12 July 1950 until 13 October 2009 at the end of the number, for example 1 A 973. Last normal series according to Francoplaque: 542 AQG 973. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
 | PE | A | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | PE | B | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | PE | C | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |

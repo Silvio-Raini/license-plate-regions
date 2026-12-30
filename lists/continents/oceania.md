@@ -1,6 +1,6 @@
 # Oceania
 
-- Records: 838 (438 active, 400 inactive)
+- Records: 842 (438 active, 404 inactive)
 - Data: [`oceania.json`](../../data/continents/oceania.json)
 
 ## Country lists
@@ -29,6 +29,7 @@
 - [Tokelau (TK)](../countries/TK.md) — 0 records
 - [Tonga (TO)](../countries/TO.md) — 0 records
 - [Tuvalu (TV)](../countries/TV.md) — 9 records
+- [U.S. Outlying Islands (UM)](../countries/UM.md) — 4 records
 - [Vanuatu (VU)](../countries/VU.md) — 0 records
 - [Wallis & Futuna (WF)](../countries/WF.md) — 2 records
 - [Samoa (WS)](../countries/WS.md) — 0 records
@@ -436,6 +437,26 @@ Sources: [TO](../../sources/TO.md)
 
 Sources: [TV](../../sources/TV.md)
 
+### U.S. Outlying Islands (UM)
+
+# United States Minor Outlying Islands (UM)
+
+4 entries, all historical: `WAKE`, `WAKE ISLAND`, `MIDWAY`, `MIDWAY ISLAND`.
+
+**Current:** There is no shared plate of the nine islands and no entry in US.json. No ongoing issue is documented. The territory comprises Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island, and Navassa Island.
+
+**Wake Island:** Plates from the 1960s show `WAKE` on the left and `ISLAND` on the right, each set vertically. `ISLAND` alone does not identify the place and is therefore not a separate entry. The 1960 plate carries `WAKE ISLAND` below the number. Plates from around 1970 and 1973 carry `WAKE` above and `ISLAND` below. Individual plates show only the number, for example `827` and the motorcycle plate `498`. Wikipedia: issue ended in the 1970s. The Marshall Islands claim Wake Island; the file stays with UM.
+
+**Midway Atoll:** A plate from the 1970s carries `MIDWAY ISLAND` above the number 10. Bicycle plates carry `MIDWAY` below the number. A plate from the 1970s shows only `.086.`. Wikipedia: issue ended in the 1980s. Souvenirs, including `MIDWAY BICYCLE SOUVENIR` and `NATIVE` / `MIDWAY ISLANDS`, are not recorded. `BSI` on a plate is, according to the image caption, Base Services Inc and not a place code.
+
+**Johnston Atoll:** World License Plates and ALPCA list no genuine plates. Vehicles carried US government plates or plates of the place of origin, often Hawaii.
+
+**Without documented plates:** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Navassa Island has no traffic according to the Department of the Interior; Haiti claims the island.
+
+**Gaps:** There is no official issue list for Midway; the place names are documented by captioned plate photos.
+
+Sources: [UM](../../sources/UM.md)
+
 ### Vanuatu (VU)
 
 # Vanuatu (VU)
@@ -719,6 +740,30 @@ Sources: [WS](../../sources/WS.md)
 - http://authorandbookinfo.com/kingkong/where/tuvalu.htm
 - https://hdl.handle.net/1885/157782
 - http://www.worldlicenseplates.com/world/PA_TUVA.html
+
+### U.S. Outlying Islands (UM)
+
+# Sources UM
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+- https://en.wikipedia.org/wiki/Wake_Island
+- https://en.wikipedia.org/wiki/Navassa_Island
+- https://www.dna.nl/wake_isl.htm
+- https://www.dna.nl/pac/wake58caru.jpg
+- https://www.dna.nl/pac/wake60caru.jpg
+- https://www.dna.nl/pac/wake62caru.jpg
+- https://www.dna.nl/pac/wake63caru.jpg
+- https://www.dna.nl/pac/wake65caru.jpg
+- https://www.dna.nl/pac/wake70caru.jpg
+- https://www.dna.nl/pac/wake73u.jpg
+- https://www.dna.nl/pac/wake63mcu.jpg
+- https://www.midway-island.com/photos/locations/misc/license-plates/
+- https://www.midway-island.com/wp-content/uploads/Mdy_License_Plates.jpg
+- http://www.worldlicenseplates.com/world/PA_JOHN.html
+- https://www.alpca.org/fake-license-plates/us-terr-poss-govt.html
+- https://www.doi.gov/oia/islands/navassa
+- https://marshallislandsjournal.com/us-time-wake/
 
 ### Vanuatu (VU)
 
@@ -1580,5 +1625,9 @@ Sources: [WS](../../sources/WS.md)
 | TV | NTO | prefix | letters | Niutao | Tuvalu | no | Historically uncertain: only one collector's site mentions this island prefix. Spanish overview: From 1970 to 1978/79 signs began to appear with three letters that designated the island without mentioning the abbreviations. Current series are a letter and numbers. |
 | TV | NUI | prefix | letters | Nui | Tuvalu | no | Historically uncertain: only one collector's site mentions this island prefix. Spanish overview: From 1970 to 1978/79 signs began to appear with three letters that designated the island without mentioning the abbreviations. Current series are a letter and numbers. |
 | TV | VTP | prefix | letters | Vaitupu | Tuvalu | no | Historically uncertain: only one collector's site mentions this island prefix. Spanish overview: From 1970 to 1978/79 signs began to appear with three letters that designated the island without mentioning the abbreviations. Current series are a letter and numbers. |
+| UM | WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Historical. On plates from the 1960s on the left, set vertically, together with ISLAND on the right. Around 1970 and 1973 above the number. Wikipedia: issue ended in the 1970s. The Marshall Islands claim Wake Island; ISO remains UM. |
+| UM | WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Full name below the number, documented on the 1960 plate with P-302. Historical. |
+| UM | MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Below the number on bicycle plates from the 1970s. Wikipedia: issue for cars, bicycles, and mopeds in the 1970s, ending in the 1980s. |
+| UM | MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Above the number, documented on a plate from the 1970s with the number 10. At the top of the plate, recorded here as a prefix. |
 | WF | WF | suffix | letters | Wallis-et-Futuna | Frankreich | yes | Current normal series: digits followed by WF. Since January 2, 1977. Denotes the entire territory, not Wallis or Futuna separately. |
 | WF | WF | prefix | letters | Wallis-et-Futuna | Frankreich | no | Historical: Prefix WF from September 1967 until the change to the suffix in 1977. Francoplaque: WF 0101 to WF 0399, later WF 1000 to WF 1157. |

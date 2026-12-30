@@ -1,6 +1,6 @@
 # Amérique du Sud
 
-- Entrées: 20300 (940 actifs, 19360 inactifs)
+- Entrées: 20302 (941 actifs, 19361 inactifs)
 - Données: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Listes par pays
@@ -12,6 +12,7 @@
 - [Colombie (CO)](../countries/CO.md) — 0 entrées
 - [Équateur (EC)](../countries/EC.md) — 24 entrées
 - [Îles Malouines (FK)](../countries/FK.md) — 0 entrées
+- [Guyane française (GF)](../countries/GF.md) — 2 entrées
 - [Guyana (GY)](../countries/GY.md) — 0 entrées
 - [Pérou (PE)](../countries/PE.md) — 46 entrées
 - [Paraguay (PY)](../countries/PY.md) — 19 entrées
@@ -173,6 +174,22 @@ Sources: [EC](../../sources/EC.md)
 **Lacunes:** La page officielle des admissions décrit les frais et les formulaires, et non le format des personnages. Le format est basé sur Wikipedia, plateatlas, Danplate et Gaja.
 
 Sources: [FK](../../sources/FK.md)
+
+### Guyane française (GF)
+
+# Guyane française (GF)
+
+2 entrées : 1 active (`973` dans la bande bleue de droite), 1 historique (`973` en suffixe).
+
+**Actuellement :** La plaque suit le SIV français, localement depuis le 15 avril 2009. Le code dans la bande bleue de droite est obligatoire et librement choisi.
+
+**Historique :** Du 12 juillet 1950 au 13 octobre 2009, `973` figurait à la fin. Aucun code distinct n'est attesté avant 1950.
+
+**Non enregistré :** `973D`, `W`. Les plaques consulaires observées en provenance du Suriname ne sont pas des codes régionaux.
+
+**Lacunes :** Francoplaque marque certaines séries de la gamme normale comme à confirmer. Le code `973` lui-même est attesté. Aucun identifiant de commune n'a été trouvé.
+
+Sources: [GF](../../sources/GF.md)
 
 ### Guyana (GY)
 
@@ -413,6 +430,15 @@ Sources: [VE](../../sources/VE.md)
 - -https://plates.gaja.hu/gb/falkland.html
 - -https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
 - -https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
+
+### Guyane française (GF)
+
+# Sources GF
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Guyana (GY)
 
@@ -20656,6 +20682,8 @@ Sources: [VE](../../sources/VE.md)
 | EC | X | prefix | letters | Cotopaxi | Ecuador | oui | Première lettre de la province de première inscription. |
 | EC | Y | prefix | letters | Santa Elena | Ecuador | oui | Depuis la fin de 2007, après la fondation de la province. Auparavant cease La région G (Guayas). |
 | EC | Z | prefix | letters | Zamora Chinchipe | Ecuador | oui | Première lettre de la province de la première inscription. Année d' cease Année d'introduction non prouvée de manière indépendante; Matriculas del Mundo et Plate Atlas mention 2007. |
+| GF | 973 | blue_band_right | numbers | Guyane | Frankreich | oui | SIV depuis le 15 avril 2009, format AB-123-CD. L'identifiant territorial est obligatoire et librement choisi, à droite dans la bande bleue. La plaque suit le système français. Aucun identifiant de commune dans la série normale. |
+| GF | 973 | suffix | numbers | Guyane | Frankreich | non | Du 12 juillet 1950 au 13 octobre 2009 à la fin du numéro, par exemple 1 A 973. Dernière série normale selon Francoplaque : 542 AQG 973. Depuis octobre 1996, le 9 et le 7 pouvaient être superposés. En voie d'extinction sur les véhicules qui n'ont pas été réécrits au SIV. |
 | PE | A | prefix | letters | Callao / Lima | Peru | oui | Zona Registral IX. Depuis le 1er décembre 2026, il s'agit également de la première lettre de plaques de moto. Auparavant jusqu'au 30 novembre 2026, dernière lettre (sixième caractère) pour les motos. |
 | PE | B | prefix | letters | Callao / Lima | Peru | oui | Zona Registral IX. Depuis le 1er décembre 2026, il s'agit également de la première lettre de plaques de moto. Auparavant jusqu'au 30 novembre 2026, dernière lettre (sixième caractère) pour les motos. |
 | PE | C | prefix | letters | Callao / Lima | Peru | oui | Zona Registral IX. Depuis le 1er décembre 2026, il s'agit également de la première lettre de plaques de moto. Auparavant jusqu'au 30 novembre 2026, dernière lettre (sixième caractère) pour les motos. |

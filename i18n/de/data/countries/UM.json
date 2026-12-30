@@ -1,0 +1,6 @@
+[
+  {"country_code": "UM", "code": "WAKE", "position": "prefix", "code_type": "letters", "region_name": "Wake Island", "parent_region": "Vereinigte Staaten", "is_active": false, "notes": "Historisch. Auf Schildern der 1960er links, senkrecht gesetzt, zusammen mit ISLAND rechts. Um 1970 und 1973 oben über der Nummer. Wikipedia: Ausgabe endete in den 1970ern. Die Marshallinseln beanspruchen Wake Island; ISO bleibt UM."},
+  {"country_code": "UM", "code": "WAKE ISLAND", "position": "suffix", "code_type": "letters", "region_name": "Wake Island", "parent_region": "Vereinigte Staaten", "is_active": false, "notes": "Voller Name unter der Nummer, belegt auf dem Schild von 1960 mit P-302. Historisch."},
+  {"country_code": "UM", "code": "MIDWAY", "position": "suffix", "code_type": "letters", "region_name": "Midway Atoll", "parent_region": "Vereinigte Staaten", "is_active": false, "notes": "Unter der Nummer auf Fahrradschildern der 1970er. Wikipedia: Ausgabe für Pkw, Fahrräder und Mopeds in den 1970ern, Ende in den 1980ern."},
+  {"country_code": "UM", "code": "MIDWAY ISLAND", "position": "prefix", "code_type": "letters", "region_name": "Midway Atoll", "parent_region": "Vereinigte Staaten", "is_active": false, "notes": "Über der Nummer, belegt auf einem Schild der 1970er mit der Nummer 10. Oben auf dem Schild, hier als Präfix erfasst."}
+]

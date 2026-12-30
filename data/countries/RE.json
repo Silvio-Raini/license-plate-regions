@@ -1,0 +1,4 @@
+[
+  {"country_code": "RE", "code": "974", "position": "blue_band_right", "code_type": "numbers", "region_name": "La Réunion", "parent_region": "Frankreich", "is_active": true, "notes": "SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. No municipality identifier in the normal series."},
+  {"country_code": "RE", "code": "974", "position": "suffix", "code_type": "numbers", "region_name": "La Réunion", "parent_region": "Frankreich", "is_active": false, "notes": "From July 1950 until 13 October 2009 at the end of the number. Francoplaque puts a question mark on the starting month. Last normal series: 388 BZK 974. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV."}
+]

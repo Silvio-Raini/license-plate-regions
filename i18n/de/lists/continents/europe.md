@@ -1,6 +1,6 @@
 # Europa
 
-- Einträge: 7605 (3358 aktiv, 4247 nicht aktiv)
+- Einträge: 7608 (3359 aktiv, 4249 nicht aktiv)
 - Daten: [`europe.json`](../../data/continents/europe.json)
 
 ## Länderlisten
@@ -55,6 +55,7 @@
 - [Russland (RU)](../countries/RU.md) — 173 einträge
 - [Schweden (SE)](../countries/SE.md) — 44 einträge
 - [Slowenien (SI)](../countries/SI.md) — 11 einträge
+- [Spitzbergen und Jan Mayen (SJ)](../countries/SJ.md) — 3 einträge
 - [Slowakei (SK)](../countries/SK.md) — 113 einträge
 - [San Marino (SM)](../countries/SM.md) — 0 einträge
 - [Türkei (TR)](../countries/TR.md) — 81 einträge
@@ -1034,6 +1035,26 @@ Quellen: [SE](../../sources/SE.md)
 
 Quellen: [SI](../../sources/SI.md)
 
+### Spitzbergen und Jan Mayen (SJ)
+
+# Svalbard und Jan Mayen (SJ)
+
+3 Einträge: 1 aktiv (`ZN`), 2 historisch (`FH`, `P`).
+
+**Aktuell:** Das Schild folgt dem norwegischen System, mit gelber Schrift auf schwarzem Grund. Statens vegvesen führt für Svalbard `ZN` und `FH`. `ZN` ist die laufende fünfstellige Serie; höchste Sichtung ZN 13876 am 31. August 2026. Olav's Plates: offiziell Tromsø einschließlich Svalbard, praktisch nur Svalbard, außer Händlerschildern.
+
+**Nicht Svalbard:** Der norwegische Code `SJ` gehört zu Haugesund und steht in NO.json.
+
+**Historisch:** `P` von 1967 bis 31. März 1971. Bei Veteranenschildern sind laut norwegischer Wikipedia alle früheren Buchstaben außer `P` und `Q` wieder wählbar. `FH` war die vierstellige Serie. Seit 9. Februar 2017 sind vierstellige Schilder nicht mehr geografisch verteilt.
+
+**Jan Mayen:** World License Plates nennt wenige Fahrzeuge ohne Zulassung oder mit norwegischen Militärschildern. Keine eigene Zivilserie. Militärschilder sind nicht erfasst.
+
+**Nicht erfasst:** Händler- und Provisoriumsschilder. Russische Schilder in Barentsburg und Pyramiden: DNA nennt das Format `1234 APb` und `1234 APn`, die Seite zeigt die Schilder hier aber nur als gesucht. Die Zeichenfolge wurde nicht an einem Foto geprüft und ist deshalb nicht aufgenommen.
+
+**Lücken:** Ob nach 2017 noch neue vierstellige `FH`-Schilder mit Svalbard-Bezug vergeben wurden, ist nicht amtlich geklärt. Die Regel von 2017 spricht gegen eine geografische Neuvergabe.
+
+Quellen: [SJ](../../sources/SJ.md)
+
 ### Slowakei (SK)
 
 # Slowakei (SK)
@@ -1887,6 +1908,22 @@ Quellen: [XK](../../sources/XK.md)
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije
+
+### Spitzbergen und Jan Mayen (SJ)
+
+# Quellen SJ
+
+- https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/
+- https://lovspor.no/forskrift/forskrift-om-bruk-av-kj%C3%B8ret%C3%B8y/paragraf/2-11/
+- https://no.wikipedia.org/wiki/Kjennemerke_for_motorkj%C3%B8ret%C3%B8y_i_Norge
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norway
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
+- https://olavsplates.com/norway_codelist.html
+- https://olavsplates.com/norway_highest.html
+- https://olavsplates.com/norway_codelist_old.html
+- https://www.dna.nl/svalbard.htm
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Jan_Mayen
 
 ### Slowakei (SK)
 
@@ -9214,6 +9251,9 @@ Quellen: [XK](../../sources/XK.md)
 | SI | NM | prefix | letters | Novo mesto | Slowenien | ja | Registrierungsgebiet; Verwaltungseinheiten (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. Das Gemeindewappen hinter dem Code zeigt die Verwaltungseinheit an. |
 | SI | PO | prefix | letters | Postojna | Slowenien | ja | Registrierungsgebiet; Verwaltungseinheiten (upravne enote): Postojna. Das Gemeindewappen hinter dem Code zeigt die Verwaltungseinheit an. |
 | SI | SG | prefix | letters | Slovenj Gradec | Slowenien | ja | Registrierungsgebiet; Verwaltungseinheiten (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. Das Gemeindewappen hinter dem Code zeigt die Verwaltungseinheit an. |
+| SJ | ZN | prefix | letters | Svalbard | Norwegen | ja | Seit 1971. Statens vegvesen führt ZN und FH unter Svalbard. ZN ist die fünfstellige Serie; höchste Sichtung ZN 13876 am 31. August 2026. Offiziell Tromsø einschließlich Svalbard, praktisch Svalbard, außer Händlerschildern. Gelbe Schrift auf schwarzem Grund. Das Schild folgt dem norwegischen System. SJ in der norwegischen Liste ist Haugesund. |
+| SJ | FH | prefix | letters | Svalbard | Norwegen | nein | Vierstellige Svalbard-Serie. Die amtliche Liste nennt FH weiter. Seit 9. Februar 2017 sind vierstellige Schilder nicht mehr geografisch verteilt. Deshalb keine geografische Neuvergabe. |
+| SJ | P | prefix | letters | Svalbard | Norwegen | nein | Von 1967 bis 31. März 1971, gelb auf schwarz. Norwegische Wikipedia: bei Veteranenschildern sind alle früheren Buchstaben außer P und Q wieder wählbar. |
 | SK | BB | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | nein | Auslaufend. Bis 31.12.2022 an den Bezirk gebundene Neuausgabe; seit 1.1.2023 bezirksunabhängige Serie (Format AA-001AA). Restbestände alter Tafeln dürfen laut § 41e der Verordnung 9/2009 noch ausgegeben werden. Schon im tschechoslowakischen System 1960–1997 verwendet (auch auf Kleinkrafträdern). |
 | SK | BC | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | nein | Reservecode in der Verordnung 9/2009, nicht regulär ausgegeben. Seit 1.1.2023 keine bezirksgebundene Vergabe mehr. Schon im tschechoslowakischen System 1960–1997 verwendet. |
 | SK | BK | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | nein | Reservecode in der Verordnung 9/2009, nicht regulär ausgegeben. Seit 1.1.2023 keine bezirksgebundene Vergabe mehr. |

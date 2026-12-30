@@ -1,0 +1,4 @@
+[
+  {"country_code": "MQ", "code": "972", "position": "blue_band_right", "code_type": "numbers", "region_name": "Martinique", "parent_region": "Frankreich", "is_active": true, "notes": "SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal."},
+  {"country_code": "MQ", "code": "972", "position": "suffix", "code_type": "numbers", "region_name": "Martinique", "parent_region": "Frankreich", "is_active": false, "notes": "Desde 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 972. Última serie normal según Francoplaque: 489 BCQ 972. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV."}
+]

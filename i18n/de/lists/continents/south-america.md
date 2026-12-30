@@ -1,6 +1,6 @@
 # Südamerika
 
-- Einträge: 20300 (940 aktiv, 19360 nicht aktiv)
+- Einträge: 20302 (941 aktiv, 19361 nicht aktiv)
 - Daten: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Länderlisten
@@ -12,6 +12,7 @@
 - [Kolumbien (CO)](../countries/CO.md) — 0 einträge
 - [Ecuador (EC)](../countries/EC.md) — 24 einträge
 - [Falklandinseln (FK)](../countries/FK.md) — 0 einträge
+- [Französisch-Guayana (GF)](../countries/GF.md) — 2 einträge
 - [Guyana (GY)](../countries/GY.md) — 0 einträge
 - [Peru (PE)](../countries/PE.md) — 46 einträge
 - [Paraguay (PY)](../countries/PY.md) — 19 einträge
@@ -173,6 +174,22 @@ Quellen: [EC](../../sources/EC.md)
 **Lücken:** Die amtliche Zulassungsseite beschreibt Gebühren und Formulare, nicht das Zeichenformat. Das Format stützt sich auf Wikipedia, plateatlas, Danplate und Gaja.
 
 Quellen: [FK](../../sources/FK.md)
+
+### Französisch-Guayana (GF)
+
+# Guyane (GF)
+
+2 Einträge: 1 aktiv (`973` im rechten blauen Band), 1 historisch (`973` als Suffix).
+
+**Aktuell:** Das Schild folgt dem französischen SIV, lokal seit 15. April 2009. Der Code im rechten blauen Band ist Pflicht und frei wählbar.
+
+**Historisch:** Ab 12. Juli 1950 bis 13. Oktober 2009 stand `973` am Ende. Vor 1950 ist kein eigener Code belegt.
+
+**Nicht erfasst:** `973D`, `W`. Beobachtete Konsularschilder aus Suriname sind keine Regionalcodes.
+
+**Lücken:** Francoplaque markiert einzelne Serien der normalen Reihe als zu bestätigen. Der Code `973` selbst ist belegt. Keine Gemeindekennung gefunden.
+
+Quellen: [GF](../../sources/GF.md)
 
 ### Guyana (GY)
 
@@ -413,6 +430,15 @@ Quellen: [VE](../../sources/VE.md)
 - https://plates.gaja.hu/gb/falkland.html
 - https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
 - https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
+
+### Französisch-Guayana (GF)
+
+# Quellen GF
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Guyana (GY)
 
@@ -20656,6 +20682,8 @@ Quellen: [VE](../../sources/VE.md)
 | EC | X | prefix | letters | Cotopaxi | Ecuador | ja | Erster Buchstabe der Provinz der Erstzulassung. |
 | EC | Y | prefix | letters | Santa Elena | Ecuador | ja | Seit Ende 2007, nach der Provinzgründung. Zuvor nutzte das Gebiet G (Guayas). |
 | EC | Z | prefix | letters | Zamora Chinchipe | Ecuador | ja | Erster Buchstabe der Provinz der Erstzulassung. Einführungsjahr nicht unabhängig belegt; Matriculas del Mundo und Plate Atlas nennen 2007. |
+| GF | 973 | blue_band_right | numbers | Guyane | Frankreich | ja | SIV seit 15. April 2009, Format AB-123-CD. Der Identifiant territorial ist Pflicht und frei wählbar, rechts im blauen Band. Das Schild folgt dem französischen System. Keine Gemeindekennung in der normalen Serie. |
+| GF | 973 | suffix | numbers | Guyane | Frankreich | nein | Ab 12. Juli 1950 bis 13. Oktober 2009 am Ende der Nummer, zum Beispiel 1 A 973. Letzte Normalserie laut Francoplaque: 542 AQG 973. Seit Oktober 1996 durften 9 und 7 übereinander stehen. Auslaufend auf Fahrzeugen, die nicht auf das SIV umgeschrieben wurden. |
 | PE | A | prefix | letters | Callao / Lima | Peru | ja | Zonenbuchstabe seit Januar 2010. Zona Registral IX. Seit 1.12.2026 auch erster Buchstabe der Motorradschilder. Zuvor bis 30.11.2026 bei Motorrädern letzter Buchstabe (sechstes Zeichen). |
 | PE | B | prefix | letters | Callao / Lima | Peru | ja | Zonenbuchstabe seit Januar 2010. Zona Registral IX. Seit 1.12.2026 auch erster Buchstabe der Motorradschilder. Zuvor bis 30.11.2026 bei Motorrädern letzter Buchstabe (sechstes Zeichen). |
 | PE | C | prefix | letters | Callao / Lima | Peru | ja | Zonenbuchstabe seit Januar 2010. Zona Registral IX. Seit 1.12.2026 auch erster Buchstabe der Motorradschilder. Zuvor bis 30.11.2026 bei Motorrädern letzter Buchstabe (sechstes Zeichen). |

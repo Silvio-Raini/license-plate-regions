@@ -1,6 +1,6 @@
 # Lista mundial
 
-- Registros: 122030 (53959 activos, 68071 inactivos)
+- Registros: 122052 (53965 activos, 68087 inactivos)
 - Datos: [`world.json`](../data/world.json)
 
 ## Listas por continente
@@ -94,12 +94,14 @@
 - [Reino Unido (GB)](countries/GB.md) — 471 registros
 - [Granada (GD)](countries/GD.md) — 0 registros
 - [Georgia (GE)](countries/GE.md) — 13 registros
+- [Guayana Francesa (GF)](countries/GF.md) — 2 registros
 - [Guernsey (GG)](countries/GG.md) — 1 registros
 - [Ghana (GH)](countries/GH.md) — 84 registros
 - [Gibraltar (GI)](countries/GI.md) — 1 registros
 - [Groenlandia (GL)](countries/GL.md) — 57 registros
 - [Gambia (GM)](countries/GM.md) — 12 registros
 - [Guinea (GN)](countries/GN.md) — 19 registros
+- [Guadalupe (GP)](countries/GP.md) — 2 registros
 - [Guinea Ecuatorial (GQ)](countries/GQ.md) — 20 registros
 - [Grecia (GR)](countries/GR.md) — 408 registros
 - [Islas Georgia del Sur y Sandwich del Sur (GS)](countries/GS.md) — 0 registros
@@ -118,6 +120,7 @@
 - [Israel (IL)](countries/IL.md) — 110 registros
 - [Isla de Man (IM)](countries/IM.md) — 3 registros
 - [India (IN)](countries/IN.md) — 1793 registros
+- [Territorio Británico del Océano Índico (IO)](countries/IO.md) — 4 registros
 - [Irak (IQ)](countries/IQ.md) — 39 registros
 - [Irán (IR)](countries/IR.md) — 1316 registros
 - [Islandia (IS)](countries/IS.md) — 27 registros
@@ -161,6 +164,7 @@
 - [Mongolia (MN)](countries/MN.md) — 32 registros
 - [RAE de Macao (China) (MO)](countries/MO.md) — 2 registros
 - [Islas Marianas del Norte (MP)](countries/MP.md) — 0 registros
+- [Martinica (MQ)](countries/MQ.md) — 2 registros
 - [Mauritania (MR)](countries/MR.md) — 13 registros
 - [Montserrat (MS)](countries/MS.md) — 0 registros
 - [Malta (MT)](countries/MT.md) — 2 registros
@@ -198,6 +202,7 @@
 - [Palaos (PW)](countries/PW.md) — 16 registros
 - [Paraguay (PY)](countries/PY.md) — 19 registros
 - [Catar (QA)](countries/QA.md) — 0 registros
+- [Reunión (RE)](countries/RE.md) — 2 registros
 - [Rumanía (RO)](countries/RO.md) — 155 registros
 - [Serbia (RS)](countries/RS.md) — 83 registros
 - [Rusia (RU)](countries/RU.md) — 173 registros
@@ -210,6 +215,7 @@
 - [Singapur (SG)](countries/SG.md) — 2 registros
 - [Santa Elena (SH)](countries/SH.md) — 2 registros
 - [Eslovenia (SI)](countries/SI.md) — 11 registros
+- [Svalbard y Jan Mayen (SJ)](countries/SJ.md) — 3 registros
 - [Eslovaquia (SK)](countries/SK.md) — 113 registros
 - [Sierra Leona (SL)](countries/SL.md) — 16 registros
 - [San Marino (SM)](countries/SM.md) — 0 registros
@@ -240,6 +246,7 @@
 - [Tanzania (TZ)](countries/TZ.md) — 43 registros
 - [Ucrania (UA)](countries/UA.md) — 142 registros
 - [Uganda (UG)](countries/UG.md) — 39 registros
+- [Islas menores alejadas de EE. UU. (UM)](countries/UM.md) — 4 registros
 - [Estados Unidos (US)](countries/US.md) — 42121 registros
 - [Uruguay (UY)](countries/UY.md) — 35 registros
 - [Uzbekistán (UZ)](countries/UZ.md) — 129 registros
@@ -254,6 +261,7 @@
 - [Samoa (WS)](countries/WS.md) — 0 registros
 - [Kosovo (XK)](countries/XK.md) — 17 registros
 - [Yemen (YE)](countries/YE.md) — 33 registros
+- [Mayotte (YT)](countries/YT.md) — 3 registros
 - [Sudáfrica (ZA)](countries/ZA.md) — 562 registros
 - [Zambia (ZM)](countries/ZM.md) — 60 registros
 - [Zimbabue (ZW)](countries/ZW.md) — 13 registros
@@ -262,11 +270,11 @@
 
 ### Incluidos
 
-AD, AE, AF, AG, AI, AL, AM, AO, AQ, AR, AS, AT, AU, AW, AX, AZ, BA, BB, BD, BE, BF, BG, BH, BI, BJ, BL, BM, BN, BO, BQ, BR, BS, BT, BV, BW, BY, BZ, CA, CC, CD, CF, CG, CH, CI, CK, CL, CM, CN, CO, CR, CU, CV, CW, CX, CY, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, EH, ER, ES, ET, FI, FJ, FK, FM, FO, FR, GA, GB, GD, GE, GG, GH, GI, GL, GM, GN, GQ, GR, GS, GT, GU, GW, GY, HK, HM, HN, HR, HT, HU, ID, IE, IL, IM, IN, IQ, IR, IS, IT, JE, JM, JO, JP, KE, KG, KH, KI, KM, KN, KP, KR, KW, KY, KZ, LA, LB, LC, LI, LK, LR, LS, LT, LU, LV, LY, MA, MC, MD, ME, MF, MG, MH, MK, ML, MM, MN, MO, MP, MR, MS, MT, MU, MV, MW, MX, MY, MZ, NA, NC, NE, NF, NG, NI, NL, NO, NP, NR, NU, NZ, OM, PA, PE, PF, PG, PH, PK, PL, PM, PN, PR, PS, PT, PW, PY, QA, RO, RS, RU, RW, SA, SB, SC, SD, SE, SG, SH, SI, SK, SL, SM, SN, SO, SR, SS, ST, SV, SX, SY, SZ, TC, TD, TF, TG, TH, TJ, TK, TL, TM, TN, TO, TR, TT, TV, TW, TZ, UA, UG, US, UY, UZ, VA, VC, VE, VG, VI, VN, VU, WF, WS, XK, YE, ZA, ZM, ZW
+AD, AE, AF, AG, AI, AL, AM, AO, AQ, AR, AS, AT, AU, AW, AX, AZ, BA, BB, BD, BE, BF, BG, BH, BI, BJ, BL, BM, BN, BO, BQ, BR, BS, BT, BV, BW, BY, BZ, CA, CC, CD, CF, CG, CH, CI, CK, CL, CM, CN, CO, CR, CU, CV, CW, CX, CY, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, EH, ER, ES, ET, FI, FJ, FK, FM, FO, FR, GA, GB, GD, GE, GF, GG, GH, GI, GL, GM, GN, GP, GQ, GR, GS, GT, GU, GW, GY, HK, HM, HN, HR, HT, HU, ID, IE, IL, IM, IN, IO, IQ, IR, IS, IT, JE, JM, JO, JP, KE, KG, KH, KI, KM, KN, KP, KR, KW, KY, KZ, LA, LB, LC, LI, LK, LR, LS, LT, LU, LV, LY, MA, MC, MD, ME, MF, MG, MH, MK, ML, MM, MN, MO, MP, MQ, MR, MS, MT, MU, MV, MW, MX, MY, MZ, NA, NC, NE, NF, NG, NI, NL, NO, NP, NR, NU, NZ, OM, PA, PE, PF, PG, PH, PK, PL, PM, PN, PR, PS, PT, PW, PY, QA, RE, RO, RS, RU, RW, SA, SB, SC, SD, SE, SG, SH, SI, SJ, SK, SL, SM, SN, SO, SR, SS, ST, SV, SX, SY, SZ, TC, TD, TF, TG, TH, TJ, TK, TL, TM, TN, TO, TR, TT, TV, TW, TZ, UA, UG, UM, US, UY, UZ, VA, VC, VE, VG, VI, VN, VU, WF, WS, XK, YE, YT, ZA, ZM, ZW
 
 ### Aún no incluidos
 
-Guayana Francesa (GF), Guadalupe (GP), Territorio Británico del Océano Índico (IO), Martinica (MQ), Reunión (RE), Svalbard y Jan Mayen (SJ), Islas menores alejadas de EE. UU. (UM), Mayotte (YT)
+—
 
 ## Información adicional
 
@@ -1671,6 +1679,20 @@ rendszam.guru sólo conoce los números 5, 6 y 7 de Nyanga, Ogooué-Ivindo y Ogo
 - L (Poti) y M (Guria) solo están en la Wikipedia en inglés.
 - No se registran las abreviaturas soviéticas (incluidas АИ Abjasia, ЮО Osetia del Sur).
 
+### Guayana Francesa (GF)
+
+# Guayana Francesa (GF)
+
+2 registros: 1 activo (`973` en la banda azul derecha), 1 histórico (`973` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009. El código en la banda azul derecha es obligatorio y de libre elección.
+
+**Histórico:** Desde el 12 de julio de 1950 hasta el 13 de octubre de 2009, `973` figuraba al final. Antes de 1950 no hay un código propio documentado.
+
+**No registrado:** `973D`, `W`. Las matrículas consulares observadas procedentes de Surinam no son códigos regionales.
+
+**Lagunas:** Francoplaque marca algunas series de la gama normal como pendientes de confirmar. El código `973` sí está documentado. No se encontró un identificador de municipio.
+
 ### Guernsey (GG)
 
 # Guernsey (GG)
@@ -1766,6 +1788,22 @@ rendszam.guru sólo conoce los números 5, 6 y 7 de Nyanga, Ogooué-Ivindo y Ogo
 **No registrado:** `CD`, `PAT`, `IT`, `HCR`, `EP`, colores del gobierno. El identificador AOF `G` y el código de área `4` indican Guinea Francesa en su conjunto, no una región interna.
 
 **Lagunas:** Qué códigos de letras se emitieron realmente junto a `RC` entre 1994 y 2021; Período de `BO`; si `NZ` se refería a la región natural o a la prefectura de Nzérékoré. La Wikipedia francesa también incluye a Siguiri y Beyla sin códigos.
+
+### Guadalupe (GP)
+
+# Guadalupe (GP)
+
+2 registros: 1 activo (`971` en la banda azul derecha), 1 histórico (`971` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009, formato AB-123-CD. El código de departamento en la banda azul derecha es obligatorio y de libre elección. `971` designa Guadalupe, no las islas por separado.
+
+**Histórico:** Desde 1950 hasta el 13 de octubre de 2009, `971` figuraba al final. El resumen 1901–1950 no nombra un código propio antes de 1950 para los posteriores departamentos de ultramar.
+
+**Delimitación:** Saint-Barthélemy y Saint-Martin llevaban `971` como parte de Guadalupe. Sus series insulares figuran en BL y MF.
+
+**No registrado:** Serie administrativa `971D`, taller `W`, exportación `WAL`. La serie común `DZ` de los cuatro antiguos DOM no distingue los territorios.
+
+**Lagunas:** No se encontraron códigos para Basse-Terre, Grande-Terre, Marie-Galante, Les Saintes ni La Désirade.
 
 ### Guinea Ecuatorial (GQ)
 
@@ -2086,6 +2124,22 @@ Serie Bharat (`BH`), Serie Vintage (`VA`), Serie Militar, Diplomática, Policía
 - Faltan códigos de distrito completos de tres letras anteriores a 1989, excepto Rajasthan y Kerala.
 - No está documentado individualmente si cada nuevo número de oficina de Odisha creado después de 2012 todavía estaba asignado bajo `OR`; los códigos `OR` siguen la indicación de que solo se intercambiaron las letras al cambiar a `OD`.
 - Jammu y Cachemira, Ladakh y Arunachal Pradesh están en disputa; la nota está en `notes`.
+
+### Territorio Británico del Océano Índico (IO)
+
+# Territorio Británico del Océano Índico (IO)
+
+4 registros, ninguno marcado como activo: `BIOT`, `DG`, `DIEGO GARCIA` encima del número y `DIEGO GARCIA` debajo del número.
+
+**Sistema:** No hay una abreviatura regional británica ni una entrada en GB.json. La Wikipedia en alemán solo dice que en Diego Garcia hay matrículas. Las fotos muestran `BIOT` delante del número, `DG` en matrículas de contratistas y el nombre `DIEGO GARCIA`.
+
+**Actividad:** La foto más reciente fechada aquí es una foto policial del 21 de octubre de 2008 con `BIOT 2`, `BIOT 3` y `BIOT 5`. No se encontró una lista oficial de nuevas emisiones vigentes.
+
+**No registrado:** `CUSTOMS`, `BRIT REP`, `VEH MECH`, `CO-1`, `NGC` y `AP` son inscripciones de función o de serie sin un significado de lugar documentado. Los primeros números solos, sin indicación de lugar, no son códigos regionales. Las falsificaciones de la galería de Francoplaque quedan excluidas.
+
+**Estado:** La soberanía sobre las islas Chagos está en disputa. El tratado entre el Reino Unido y Mauricio del 22 de mayo de 2025 no está en vigor. El archivo se mantiene en el ISO IO.
+
+**Lagunas:** Queda abierto si `BIOT` o `DG` se siguen asignando hoy en una nueva matriculación. Los demás atolones no tienen códigos propios.
 
 ### Irak (IQ)
 
@@ -2826,6 +2880,20 @@ Un sistema para toda la zona, emitido hoy por la Autoridad de Transporte (DSAT).
 
 **Lagunas:** Si las letras distinguen las islas, la asignación falta en las fuentes recuperadas.
 
+### Martinica (MQ)
+
+# Martinica (MQ)
+
+2 registros: 1 activo (`972` en la banda azul derecha), 1 histórico (`972` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009. El código en la banda azul derecha es obligatorio y de libre elección.
+
+**Histórico:** Desde 1950 hasta el 13 de octubre de 2009, `972` figuraba al final. Antes de 1950 el resumen no nombra un código propio.
+
+**No registrado:** `972D`, `W`, `WAL`, `TAA`. Las matrículas consulares no son códigos regionales.
+
+**Lagunas:** Francoplaque escribe que los camiones llevan una placa adicional que empieza por `TD` o `TP` y nombra el lugar. No hay una lista de lugares ni un uso actual documentados; por eso no se incluyen. No hay identificador de municipio en la serie normal.
+
 ### Mauritania (MR)
 
 # Mauritania (MR)
@@ -3526,6 +3594,20 @@ Las series más antiguas (de la década de 1950, acuñadas entre 1997 y 2011) ta
 - Clases de vehículos (`01`, taxi, motocicleta), policía, diplomático (`CD`), números cortos reales.
 - Las nuevas letras de la serie `Q`/`T`/`R`.
 
+### Reunión (RE)
+
+# Reunión (RE)
+
+2 registros: 1 activo (`974` en la banda azul derecha), 1 histórico (`974` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009. El código en la banda azul derecha es obligatorio y de libre elección.
+
+**Histórico:** Desde julio de 1950 hasta el 13 de octubre de 2009, `974` figuraba al final. Francoplaque pone un signo de interrogación en el mes de inicio; el resumen nombra el verano de 1950 para los DOM.
+
+**No registrado:** `974D`, `974R` observado, `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` se omitió en la serie y no es un código regional.
+
+**Lagunas:** Un proyecto de ley hasta noviembre de 2000 preveía `97A` y `97B` para una división. Esos códigos no se emitieron. No se encontró un identificador de municipio. Antes de 1950 no hay un código de departamento documentado.
+
 ### Rumanía (RO)
 
 # Rumanía (RO)
@@ -3727,6 +3809,24 @@ Sistema nacional sin referencia regional: La primera letra indica la clase de ve
 - No se registran matrículas militares y policiales.
 
 **Lagunas:** No hay entradas históricas. Se seguirán emitiendo todos los códigos del período yugoslavo.
+
+### Svalbard y Jan Mayen (SJ)
+
+# Svalbard y Jan Mayen (SJ)
+
+3 registros: 1 activo (`ZN`), 2 históricos (`FH`, `P`).
+
+**Actual:** La matrícula sigue el sistema noruego, con caracteres amarillos sobre fondo negro. Statens vegvesen indica `ZN` y `FH` para Svalbard. `ZN` es la serie vigente de cinco dígitos; la observación más alta es ZN 13876 el 31 de agosto de 2026. Olav's Plates: oficialmente Tromsø incluido Svalbard, en la práctica solo Svalbard, salvo las matrículas de concesionario.
+
+**No es Svalbard:** El código noruego `SJ` pertenece a Haugesund y figura en NO.json.
+
+**Histórico:** `P` de 1967 al 31 de marzo de 1971. En las matrículas de vehículos históricos, según la Wikipedia en noruego, se pueden volver a elegir todas las letras anteriores salvo `P` y `Q`. `FH` era la serie de cuatro dígitos. Desde el 9 de febrero de 2017, las matrículas de cuatro dígitos ya no se distribuyen geográficamente.
+
+**Jan Mayen:** World License Plates nombra unos pocos vehículos sin matriculación o con matrículas militares noruegas. No hay una serie civil propia. Las matrículas militares no están registradas.
+
+**No registrado:** Matrículas de concesionario y provisionales. Matrículas rusas en Barentsburg y Pyramiden: DNA nombra el formato `1234 APb` y `1234 APn`, pero la página muestra aquí esas matrículas solo como buscadas. La cadena de caracteres no se comprobó en una foto y por eso no se incluye.
+
+**Lagunas:** No está aclarado oficialmente si después de 2017 aún se asignaron nuevas matrículas `FH` de cuatro dígitos con relación a Svalbard. La regla de 2017 habla en contra de una nueva asignación geográfica.
 
 ### Eslovaquia (SK)
 
@@ -4205,6 +4305,24 @@ Todas las entradas son históricas (`is_active: false`):
 
 **Lagunas:** `B` Bubulu, `L` Lira, `MI` Masindi y `T` Tororo son para el período anterior a 1952 sólo en Saben 1947; rendszam.guru califica a `MI` como dudoso. Saben 1960 asigna el `J` Masindi integrado, rendszam.guru 1967 Sebei. Las tablas de 1952 a 1963 no llevan `J`. Si las marcas de 1986 y 1994 tenían las abreviaturas antiguas o posteriores se indica en la página de índice únicamente mediante el enlace a la lista anterior a 1952. El año exacto del cambio de las antiguas abreviaturas a la serie con `U` se encuentra entre la lista 1947 y la indicación 1952 en rendszam.guru; Saben 1960 describe la serie U como continua.
 
+### Islas menores alejadas de EE. UU. (UM)
+
+# Islas menores alejadas de EE. UU. (UM)
+
+4 registros, todos históricos: `WAKE`, `WAKE ISLAND`, `MIDWAY`, `MIDWAY ISLAND`.
+
+**Actual:** No hay una matrícula común de las nueve islas ni una entrada en US.json. No hay una emisión vigente documentada. El territorio comprende Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island y Navassa Island.
+
+**Wake Island:** Las matrículas de los años 1960 muestran `WAKE` a la izquierda e `ISLAND` a la derecha, cada una dispuesta en vertical. `ISLAND` por sí sola no identifica el lugar y por eso no es un registro propio. La matrícula de 1960 lleva `WAKE ISLAND` debajo del número. Las matrículas de alrededor de 1970 y 1973 llevan `WAKE` arriba e `ISLAND` abajo. Algunas matrículas muestran solo el número, por ejemplo `827` y la matrícula de motocicleta `498`. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el archivo se mantiene en UM.
+
+**Midway Atoll:** Una matrícula de los años 1970 lleva `MIDWAY ISLAND` encima del número 10. Las matrículas de bicicleta llevan `MIDWAY` debajo del número. Una matrícula de los años 1970 muestra solo `.086.`. Wikipedia: la emisión terminó en los años 1980. Los recuerdos, entre ellos `MIDWAY BICYCLE SOUVENIR` y `NATIVE` / `MIDWAY ISLANDS`, no están registrados. `BSI` en una matrícula es, según el pie de la imagen, Base Services Inc y no un código de lugar.
+
+**Johnston Atoll:** World License Plates y ALPCA no recogen matrículas auténticas. Los vehículos llevaban matrículas del gobierno de EE. UU. o matrículas del lugar de origen, a menudo Hawái.
+
+**Sin matrículas documentadas:** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Navassa Island no tiene tráfico según el Departamento del Interior; Haití reclama la isla.
+
+**Lagunas:** Para Midway no hay una lista oficial de emisión; los nombres de lugar están documentados mediante fotos de matrículas con pie de imagen.
+
 ### Estados Unidos (US)
 
 # Estados Unidos (US)
@@ -4513,6 +4631,20 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - La guía ROADPOL 2023 solo enumera 19 códigos en una asignación diferente (1 Sanaa, 2 Aden, 3 Taiz, etc.). Esta lista anterior contradice Wikipedia, OpenVan y las placas de licencia global y no ha sido adoptada.
 - Un cartel de 1987 procedente de Sanaa (República Árabe de Yemen) llevaba el nombre de la ciudad. Falta una lista completa de nombres de Yemen del Norte y del Sur antes de 1993.
 - La emisión de los códigos 11, 12, 20 y 22 hoy depende del control local y no está confirmado para todas las provincias con un recibo de emisión vigente.
+
+### Mayotte (YT)
+
+# Mayotte (YT)
+
+3 registros: 1 activo (`976` en la banda azul derecha), 2 históricos (`976` y `MTE` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009. El código en la banda azul derecha es obligatorio y de libre elección. Francoplaque anota que, al inicio del SIV, primero no había un logotipo regional sobre `976`. Mayotte es departamento desde 2011. La Unión de las Comoras reclama la isla; el archivo se mantiene en el ISO YT.
+
+**Histórico:** Hasta 1989, `MTE` figuraba al final. Del 2 de enero de 1990 al 13 de octubre de 2009, `976` figuraba al final. Hasta 2007, el INSEE clasificaba Mayotte como 985; desde 1990 la matrícula ya mostraba `976`.
+
+**No registrado:** `W`, `WW`, `WAE`, `WAL`, `976D`. La `D` de `1 D MTE` es administrativa y Francoplaque la marca como pendiente de confirmar.
+
+**Lagunas:** La serie de `1 MTE` a `99 MTE` solo se nombra como pendiente de confirmar. Antes de 1976 no hay una serie de matrículas documentada. Qué logotipo figura hoy sobre `976` no se ha contrastado aquí con una lista oficial. No hay identificador de municipio.
 
 ### Sudáfrica (ZA)
 
@@ -5659,6 +5791,15 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://en.wikipedia.org/wiki/Bolnisi
 - https://en.wikipedia.org/wiki/Guria
 
+### Guayana Francesa (GF)
+
+# Fuentes GF
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+
 ### Guernsey (GG)
 
 # Fuentes GG
@@ -5726,6 +5867,15 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://matriculasdelmundo.com/guinea.html
 - https://worldlicenseplates.com/world/AF_GUIN.html
 - https://globallicenseplates.com/en/countries/guinea/
+
+### Guadalupe (GP)
+
+# Fuentes GP
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Guinea Ecuatorial (GQ)
 
@@ -6010,6 +6160,27 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://www.policybazaar.com/rto/uttarakhand/dehradun/
 - https://parivahansewa-in.com/rto/rto-office-dehradun/
 - https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto
+
+### Territorio Británico del Océano Índico (IO)
+
+# Fuentes IO
+
+- https://francoplaque.fr/as/146-biot
+- https://francoplaque.fr/images/as/biot/HISTOR/PASS_PRE-1984/BIOT_Diego-Garcia.jpg
+- https://francoplaque.fr/images/as/biot/HISTOR/BIKE/BIOT_1970s_Bicycle_7670.JPG
+- https://francoplaque.fr/images/as/biot/HISTOR/OTHER/BIOT_Diego-Garcia_14_eB.jpg
+- https://francoplaque.fr/images/as/biot/CUSTOMS_POLICE/BIOT_police-BIOT2-a-www-NDF_Eu143.jpg
+- https://francoplaque.fr/images/as/biot/CUSTOMS_POLICE/BIOT_Customs_8_Flickr.jpg
+- https://francoplaque.fr/images/as/biot/US_CONTRACTOR/IO-1994-contractor-DG93307.r-(JH)-171236.jpg
+- https://francoplaque.fr/images/as/biot/US_CONTRACTOR/BIOT_2006_Diego-Garca_NP.jpg
+- https://francoplaque.fr/images/as/biot/US_PACIFIC_AIR_F/BIOT_2007-PACAF_Flickr.jpg
+- https://www.flickr.com/photos/thetingles/2972079623/
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- http://www.worldlicenseplates.com/world/IN_BIOT.html
+- https://commonslibrary.parliament.uk/research-briefings/cbp-10512/
+- https://en.wikipedia.org/wiki/Agreement_concerning_the_Chagos_Archipelago_including_Diego_Garcia
+- https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf
+- https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/
 
 ### Irak (IQ)
 
@@ -6517,6 +6688,15 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
 - http://www.worldlicenseplates.com/world/PA_NMAR.html
 
+### Martinica (MQ)
+
+# Fuentes MQ
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+
 ### Mauritania (MR)
 
 # Fuentes MR
@@ -7021,6 +7201,16 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://globallicenseplates.com/en/countries/qatar/
 - https://www.olavsplates.com/qatar_slow.html
 
+### Reunión (RE)
+
+# Fuentes RE
+
+- https://francoplaque.fr/site_html/reunion_f.html
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+
 ### Rumanía (RO)
 
 # Fuentes RO
@@ -7172,6 +7362,22 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije
+
+### Svalbard y Jan Mayen (SJ)
+
+# Fuentes SJ
+
+- https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/
+- https://lovspor.no/forskrift/forskrift-om-bruk-av-kj%C3%B8ret%C3%B8y/paragraf/2-11/
+- https://no.wikipedia.org/wiki/Kjennemerke_for_motorkj%C3%B8ret%C3%B8y_i_Norge
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norway
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
+- https://olavsplates.com/norway_codelist.html
+- https://olavsplates.com/norway_highest.html
+- https://olavsplates.com/norway_codelist_old.html
+- https://www.dna.nl/svalbard.htm
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Jan_Mayen
 
 ### Eslovaquia (SK)
 
@@ -7520,6 +7726,30 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://archive.org/details/sabens-directory-uganda-1960
 - https://ia801504.us.archive.org/29/items/sabens-directory-uganda-1960/SabensDirectoryUganda1960.pdf
 
+### Islas menores alejadas de EE. UU. (UM)
+
+# Fuentes UM
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+- https://en.wikipedia.org/wiki/Wake_Island
+- https://en.wikipedia.org/wiki/Navassa_Island
+- https://www.dna.nl/wake_isl.htm
+- https://www.dna.nl/pac/wake58caru.jpg
+- https://www.dna.nl/pac/wake60caru.jpg
+- https://www.dna.nl/pac/wake62caru.jpg
+- https://www.dna.nl/pac/wake63caru.jpg
+- https://www.dna.nl/pac/wake65caru.jpg
+- https://www.dna.nl/pac/wake70caru.jpg
+- https://www.dna.nl/pac/wake73u.jpg
+- https://www.dna.nl/pac/wake63mcu.jpg
+- https://www.midway-island.com/photos/locations/misc/license-plates/
+- https://www.midway-island.com/wp-content/uploads/Mdy_License_Plates.jpg
+- http://www.worldlicenseplates.com/world/PA_JOHN.html
+- https://www.alpca.org/fake-license-plates/us-terr-poss-govt.html
+- https://www.doi.gov/oia/islands/navassa
+- https://marshallislandsjournal.com/us-time-wake/
+
 ### Estados Unidos (US)
 
 # Fuentes US
@@ -7784,6 +8014,18 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 - https://www.olavsplates.com/yemen_slow.html
 - https://commons.wikimedia.org/wiki/File:Yemen_-_License_Plate_-_Private.png
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
+
+### Mayotte (YT)
+
+# Fuentes YT
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://codegeo.fr/territoires-outre-mer-insee/archives/changement-de-code
+- https://fr.wikipedia.org/wiki/Mayotte
+- https://en.wikipedia.org/wiki/Comoros%E2%80%93France_relations
 
 ### Sudáfrica (ZA)
 
@@ -32832,6 +33074,8 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | no | Histórico: primera letra del formato AAA-123 de 1993; Los vínculos regionales se abandonaron a más tardar en 2004 |
 | GE | R | prefix | letters | Telavi | Kakheti | no | Histórico: primera letra del formato AAA-123 de 1993; Los vínculos regionales se abandonaron a más tardar en 2004 |
 | GE | S | prefix | letters | Bolnisi | Kvemo Kartli | no | Histórico: primera letra del formato AAA-123 de 1993; Los vínculos regionales se abandonaron a más tardar en 2004 |
+| GF | 973 | blue_band_right | numbers | Guyane | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal. |
+| GF | 973 | suffix | numbers | Guyane | Frankreich | no | Desde el 12 de julio de 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 973. Última serie normal según Francoplaque: 542 AQG 973. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
 | GG | AY | prefix | letters | Alderney | Bailiwick of Guernsey | sí | Isla Alderney; AY más hasta cuatro dígitos. El propio Guernsey sólo utiliza números. |
 | GH | AC | prefix | letters | Obuasi | Ashanti Region | sí | Prefijo desde enero de 2009, formato AB 1234-YY. Aviso de DVLA de enero de 2020: Oficina de Admisiones. Históricamente antes de 2009: Región del Gran Accra. Obuasi desde 2020. Antes de 2009 y a principios de 2009 incluye el Gran Accra. |
 | GH | AE | prefix | letters | Ashanti Region | Ghana | sí | Prefijo desde enero de 2009, formato AB 1234-YY. Históricamente antes de 2009: Región del Gran Accra. Actualmente Ashanti. Antes de 2009 Gran Accra. |
@@ -33006,6 +33250,8 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | GN | HG | prefix | letters | Haute-Guinée | Guinée | no | Históricamente a partir de 1994 según Matriculas del Mundo. Wikipedia no menciona este código. |
 | GN | MG | prefix | letters | Moyenne-Guinée | Guinée | no | Histórico. Matrículas del Mundo: desde 1994 Moyenne Guinée. Matrículas mundiales: MG = Moyenne Guinée. |
 | GN | BO | prefix | letters | Boké | Guinée | no | Matrículas mundiales: BO = Boke. Período no especificado allí. No en la tabla de Wikipedia. |
+| GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. Saint-Barthélemy y Saint-Martin llevaban también 971 como parte de Guadalupe. Sus propias series figuran en BL y MF. |
+| GP | 971 | suffix | numbers | Guadeloupe | Frankreich | no | Desde 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 971. Última serie normal según Francoplaque: 891 BAP 971. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
 | GQ | AN | prefix | letters | Annobón | Äquatorialguinea | sí | Prefijo de signos ordinarios desde el sistema de 1985. |
 | GQ | BN | prefix | letters | Bioko Norte | Äquatorialguinea | sí | Desde 1985. Anteriormente, la provincia se identificaba con el sufijo N después del prefijo de región B. |
 | GQ | BS | prefix | letters | Bioko Sur | Äquatorialguinea | sí | Desde 1985. Anteriormente el sufijo S después del prefijo B. |
@@ -37456,6 +37702,10 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | IN | WB 97 | prefix | alphanumeric | Diamond Harbour (commercial vehicles) | West Bengal | sí |  |
 | IN | WB 98 | prefix | alphanumeric | Canning (All vehicles) | West Bengal | sí |  |
 | IN | WB 99 | prefix | alphanumeric | Kandi (Private and Commercial vehicles) | West Bengal | sí |  |
+| IO | BIOT | prefix | letters | British Indian Ocean Territory | Vereinigtes Königreich | no | En matrículas de policía y aduana, fotografiadas como BIOT 2, BIOT 3, BIOT 5 y BIOT 8. La foto policial es del 21 de octubre de 2008. Una placa triangular muestra B.I.O.T. bajo DIEGO GARCIA. Una nueva emisión vigente no está documentada oficialmente. No hay un sistema regional británico. El tratado de Chagos con Mauricio del 22 de mayo de 2025 no está en vigor. El ISO sigue siendo IO. |
+| IO | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | En matrículas de contratistas, formato DG- y cifras. Documentado por DG-93307 y DG-94516; la segunda foto está etiquetada como 2006 en la galería. Una emisión vigente no está documentada. |
+| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Nombre del lugar encima del número, en dos líneas DIEGO y GARCIA encima de 10. Francoplaque clasifica la matrícula como anterior a 1984. Arriba en la matrícula, registrado aquí como prefijo. |
+| IO | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Nombre del lugar debajo del número. Matrícula de bicicleta de los años 1970 con 7670. Matrícula NGC-1 con DIEGO GARCIA '05 debajo. Una emisión vigente no está documentada. |
 | IQ | 11 | prefix | numbers | Baghdad | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: بctaداد. |
 | IQ | 12 | prefix | numbers | Nineveh | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: نينوى. |
 | IQ | 13 | prefix | numbers | Maysan | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: ميسان. |
@@ -40950,6 +41200,8 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | MN | ЭТ | suffix | letters | Erdenet (Stadt) | Orkhon | no | Histórico: faltante en las listas actuales; sólo documentado por de.wikipedia. |
 | MO | M | prefix | letters | Macau | Macau | no | Históricamente: M significa Macao (Macao portugués), inicialmente solo, desde los años 1960 en el formato M-00-00, luego con una segunda letra serial (MA a MZ). Desde 2021, han comenzado nuevas series con AA. Macao ha sido una región administrativa especial de la República Popular China desde 1999 y tiene su propio sistema de licencias. |
 | MO | T | prefix | letters | Taipa | Macau | no | Históricamente hasta los años 1960: prefijo propio para vehículos en la isla de Taipa (entonces Concelho das Ilhas). Luego transferido al sistema M, incluso como M-1x-xx. No confundir con el prefijo T actual para vehículos introducidos temporalmente. |
+| MQ | 972 | blue_band_right | numbers | Martinique | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal. |
+| MQ | 972 | suffix | numbers | Martinique | Frankreich | no | Desde 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 972. Última serie normal según Francoplaque: 489 BCQ 972. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
 | MR | 00 | suffix | numbers | Nouakchott | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por el Decreto 80-104 del 30 de junio de 1980, apéndice con códigos 00 a 12. Los códigos propios para las tres regiones actuales de Nouakchott no están incluidos en la lista de decretos ni en las fuentes de matrículas verificadas. |
 | MR | 01 | suffix | numbers | Hodh Ech Chargui | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por Decreto 80-104 del 30 de junio de 1980, Anexo con códigos 00 a 12. El decreto escribe Hodh El Chargi; la Wikipedia alemana Hodh Ech Chargui. |
 | MR | 02 | suffix | numbers | Hodh El Gharbi | Mauretanien | sí | Sufijo, dos dígitos de la región de residencia. Introducido por Decreto 80-104 del 30 de junio de 1980, Anexo con códigos 00 a 12. |
@@ -85392,6 +85644,8 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | PY | S | prefix | letters | Chaco | Paraguay | no | Histórico. El Departamento Chaco existió de 1973 a 1992 y fue absorbido por Alto Paraguay por la Ley 71/1992. La matrícula Wikipedia dice que S se usó desde 1992 y corresponde al Boquerón actual. Esta asignación contradice la reforma regional y no ha sido adoptada. |
 | PY | T | prefix | letters | Nueva Asunción | Paraguay | no | Históricamente hasta 1992. El Departamento Nueva Asunción se fusionó con Boquerón mediante la Ley 71/1992. |
 | PY | U | prefix | letters | Boquerón | Paraguay | no | Histórico. Las listas de matrículas dicen que U se usó hasta 1992. La Wikipedia en inglés escribe incorrectamente Anchoa. |
+| RE | 974 | blue_band_right | numbers | La Réunion | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal. |
+| RE | 974 | suffix | numbers | La Réunion | Frankreich | no | Desde julio de 1950 hasta el 13 de octubre de 2009 al final del número. Francoplaque pone un signo de interrogación en el mes de inicio. Última serie normal: 388 BZK 974. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
 | RO | B | prefix | letters | București | Rumänien | sí | También entre guerras. También identificador de región 1950–1952. También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
 | RO | AB | prefix | letters | Alba | Rumänien | sí |  |
 | RO | AG | prefix | letters | Argeș | Rumänien | sí | También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
@@ -85882,6 +86136,9 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | SI | NM | prefix | letters | Novo mesto | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. El escudo municipal detrás del código indica la unidad administrativa. |
 | SI | PO | prefix | letters | Postojna | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Postojna. El escudo municipal detrás del código indica la unidad administrativa. |
 | SI | SG | prefix | letters | Slovenj Gradec | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. El escudo municipal detrás del código indica la unidad administrativa. |
+| SJ | ZN | prefix | letters | Svalbard | Norwegen | sí | Desde 1971. Statens vegvesen indica ZN y FH bajo Svalbard. ZN es la serie de cinco dígitos; la observación más alta es ZN 13876 el 31 de agosto de 2026. Oficialmente Tromsø incluido Svalbard, en la práctica Svalbard, salvo las matrículas de concesionario. Caracteres amarillos sobre fondo negro. La matrícula sigue el sistema noruego. SJ en la lista noruega es Haugesund. |
+| SJ | FH | prefix | letters | Svalbard | Norwegen | no | Serie de Svalbard de cuatro dígitos. La lista oficial sigue nombrando FH. Desde el 9 de febrero de 2017, las matrículas de cuatro dígitos ya no se distribuyen geográficamente. Por eso no hay una nueva asignación geográfica. |
+| SJ | P | prefix | letters | Svalbard | Norwegen | no | De 1967 al 31 de marzo de 1971, amarillo sobre negro. Wikipedia en noruego: en las matrículas de vehículos históricos se pueden volver a elegir todas las letras anteriores salvo P y Q. |
 | SK | BB | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Caducando. Nueva edición con destino al distrito hasta el 31 de diciembre de 2022; Desde el 1 de enero de 2023, serie independiente distrital (formato AA-001AA). Según el artículo 41e del Reglamento 9/2009, todavía se pueden emitir existencias restantes de paneles antiguos. Ya se utilizó en el sistema checoslovaco de 1960 a 1997 (también en ciclomotores). |
 | SK | BC | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Código de reserva en el Reglamento 9/2009, no emitido periódicamente. A partir del 1 de enero de 2023, no habrá más asignaciones distritales. Ya utilizado en el sistema checoslovaco entre 1960 y 1997. |
 | SK | BK | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Código de reserva en el Reglamento 9/2009, no emitido periódicamente. A partir del 1 de enero de 2023, no habrá más asignaciones distritales. |
@@ -86711,6 +86968,10 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | UG | T | embedded | letters | Bukedi | Eastern | no | Históricamente 1952 a 1978. La U líder es el código de país, la segunda letra es el código de área. Tororo. 1960: UTA a UTZ Tororo. rendszam.guru 1952 y 1963. Fuente: rendszam.guru, tablas 1952, 1962, 1963 y 1967; Saben 1960/61. |
 | UG | J | embedded | letters | Masindi | Uganda | no | Históricamente, a partir de 1960/61. Saben: UJA a UJZ Masindi, antigua abreviatura MI. Las tablas rendszam.guru para 1952, 1962 y 1963 no enumeran J. No el mismo J que Sebei de 1967 y no el antiguo prefijo J para Jinja. |
 | UG | J | embedded | letters | Sebei | Eastern region | no | Histórico, tabla 1967 a 1971, continuó siendo utilizado hasta 1978. rendszam.guru: J Sebei distrito. Saben 1960 asigna J Masindi. Por lo tanto, dos entradas. |
+| UM | WAKE | prefix | letters | Wake Island | Vereinigte Staaten | no | Histórico. En matrículas de los años 1960 a la izquierda, dispuesto en vertical, junto con ISLAND a la derecha. Alrededor de 1970 y 1973 encima del número. Wikipedia: la emisión terminó en los años 1970. Las Islas Marshall reclaman Wake Island; el ISO sigue siendo UM. |
+| UM | WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | no | Nombre completo debajo del número, documentado en la matrícula de 1960 con P-302. Histórico. |
+| UM | MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | no | Debajo del número en matrículas de bicicleta de los años 1970. Wikipedia: emisión para automóviles, bicicletas y ciclomotores en los años 1970, fin en los años 1980. |
+| UM | MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | no | Encima del número, documentado en una matrícula de los años 1970 con el número 10. Arriba en la matrícula, registrado aquí como prefijo. |
 | US | 1 | prefix | numbers | Jefferson County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 2 | prefix | numbers | Mobile County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 3 | prefix | numbers | Montgomery County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
@@ -129230,6 +129491,9 @@ El formato nacional se aplica principalmente en las zonas del norte bajo el Cons
 | YE | M | prefix | letters | Marib | Jemen | sí | Letra en la franja izquierda de los carteles de Marib. La misma letra M también aparece en carteles de al-Mahra; La distinción se hace utilizando el nombre de la gobernación. |
 | YE | المهرة | embedded | letters | Al Mahrah | Jemen | sí | Nombre de la gobernación en los propios carteles de al-Mahra. |
 | YE | M | prefix | letters | Al Mahrah | Jemen | sí | Letra en la franja izquierda de los carteles de Mahra. La misma letra M también aparece en los carteles de Marib; La distinción se hace utilizando el nombre de la gobernación. |
+| YT | 976 | blue_band_right | numbers | Mayotte | Frankreich | sí | SIV desde el 15 de abril de 2009. Identificador territorial obligatorio y de libre elección. Francoplaque anota al inicio: sin logotipo regional sobre 976. La matrícula sigue el sistema francés. La Unión de las Comoras reclama Mayotte; el archivo se mantiene en el ISO YT. |
+| YT | 976 | suffix | numbers | Mayotte | Frankreich | no | Del 2 de enero de 1990 al 13 de octubre de 2009 al final, por ejemplo 11 A 976. Última serie normal: 5560 AE 976. De 1990 a 2007 el código INSEE seguía siendo 985; en la matrícula figuraba 976. |
+| YT | MTE | suffix | letters | Mayotte | Frankreich | no | Desde el 27 de septiembre de 1976 hasta el 19 de diciembre de 1989 al final, documentado de 1 A MTE a 71 AC MTE. Francoplaque nombra una serie anterior de 1 MTE a 99 MTE como pendiente de confirmar. |
 | ZA | EC | suffix | letters | Eastern Cape | Südafrika | sí | Abreviatura de provincia al final. Formato estándar tres letras, tres números y luego EC. |
 | ZA | FS | suffix | letters | Free State | Südafrika | sí | Abreviatura de provincia al final. Anteriormente Estado Libre de Orange. |
 | ZA | GP | suffix | letters | Gauteng | Südafrika | sí | Abreviatura de provincia al final. Desde aproximadamente 2012 el formato es dos letras, dos números, dos letras, GP, porque la serie de tres fue eliminada. |

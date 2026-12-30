@@ -1,0 +1,5 @@
+[
+  {"country_code": "YT", "code": "976", "position": "blue_band_right", "code_type": "numbers", "region_name": "Mayotte", "parent_region": "Frankreich", "is_active": true, "notes": "SIV seit 15. April 2009. Identifiant territorial Pflicht und frei wählbar. Francoplaque vermerkt zum Start: ohne Regionslogo über 976. Das Schild folgt dem französischen System. Die Union der Komoren beansprucht Mayotte; die Datei bleibt bei ISO YT."},
+  {"country_code": "YT", "code": "976", "position": "suffix", "code_type": "numbers", "region_name": "Mayotte", "parent_region": "Frankreich", "is_active": false, "notes": "Vom 2. Januar 1990 bis 13. Oktober 2009 am Ende, zum Beispiel 11 A 976. Letzte Normalserie: 5560 AE 976. Von 1990 bis 2007 war der INSEE-Code noch 985; auf dem Schild stand 976."},
+  {"country_code": "YT", "code": "MTE", "position": "suffix", "code_type": "letters", "region_name": "Mayotte", "parent_region": "Frankreich", "is_active": false, "notes": "Ab 27. September 1976 bis 19. Dezember 1989 am Ende, belegt von 1 A MTE bis 71 AC MTE. Eine frühere Reihe 1 MTE bis 99 MTE nennt Francoplaque als zu bestätigen."}
+]

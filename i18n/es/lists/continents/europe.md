@@ -1,6 +1,6 @@
 # Europa
 
-- Registros: 7605 (3358 activos, 4247 inactivos)
+- Registros: 7608 (3359 activos, 4249 inactivos)
 - Datos: [`europe.json`](../../data/continents/europe.json)
 
 ## Listas por país
@@ -55,6 +55,7 @@
 - [Rusia (RU)](../countries/RU.md) — 173 registros
 - [Suecia (SE)](../countries/SE.md) — 44 registros
 - [Eslovenia (SI)](../countries/SI.md) — 11 registros
+- [Svalbard y Jan Mayen (SJ)](../countries/SJ.md) — 3 registros
 - [Eslovaquia (SK)](../countries/SK.md) — 113 registros
 - [San Marino (SM)](../countries/SM.md) — 0 registros
 - [Turquía (TR)](../countries/TR.md) — 81 registros
@@ -1034,6 +1035,26 @@ Fuentes: [SE](../../sources/SE.md)
 
 Fuentes: [SI](../../sources/SI.md)
 
+### Svalbard y Jan Mayen (SJ)
+
+# Svalbard y Jan Mayen (SJ)
+
+3 registros: 1 activo (`ZN`), 2 históricos (`FH`, `P`).
+
+**Actual:** La matrícula sigue el sistema noruego, con caracteres amarillos sobre fondo negro. Statens vegvesen indica `ZN` y `FH` para Svalbard. `ZN` es la serie vigente de cinco dígitos; la observación más alta es ZN 13876 el 31 de agosto de 2026. Olav's Plates: oficialmente Tromsø incluido Svalbard, en la práctica solo Svalbard, salvo las matrículas de concesionario.
+
+**No es Svalbard:** El código noruego `SJ` pertenece a Haugesund y figura en NO.json.
+
+**Histórico:** `P` de 1967 al 31 de marzo de 1971. En las matrículas de vehículos históricos, según la Wikipedia en noruego, se pueden volver a elegir todas las letras anteriores salvo `P` y `Q`. `FH` era la serie de cuatro dígitos. Desde el 9 de febrero de 2017, las matrículas de cuatro dígitos ya no se distribuyen geográficamente.
+
+**Jan Mayen:** World License Plates nombra unos pocos vehículos sin matriculación o con matrículas militares noruegas. No hay una serie civil propia. Las matrículas militares no están registradas.
+
+**No registrado:** Matrículas de concesionario y provisionales. Matrículas rusas en Barentsburg y Pyramiden: DNA nombra el formato `1234 APb` y `1234 APn`, pero la página muestra aquí esas matrículas solo como buscadas. La cadena de caracteres no se comprobó en una foto y por eso no se incluye.
+
+**Lagunas:** No está aclarado oficialmente si después de 2017 aún se asignaron nuevas matrículas `FH` de cuatro dígitos con relación a Svalbard. La regla de 2017 habla en contra de una nueva asignación geográfica.
+
+Fuentes: [SJ](../../sources/SJ.md)
+
 ### Eslovaquia (SK)
 
 # Eslovaquia (SK)
@@ -1887,6 +1908,22 @@ Fuentes: [XK](../../sources/XK.md)
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije
+
+### Svalbard y Jan Mayen (SJ)
+
+# Fuentes SJ
+
+- https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/
+- https://lovspor.no/forskrift/forskrift-om-bruk-av-kj%C3%B8ret%C3%B8y/paragraf/2-11/
+- https://no.wikipedia.org/wiki/Kjennemerke_for_motorkj%C3%B8ret%C3%B8y_i_Norge
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norway
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
+- https://olavsplates.com/norway_codelist.html
+- https://olavsplates.com/norway_highest.html
+- https://olavsplates.com/norway_codelist_old.html
+- https://www.dna.nl/svalbard.htm
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Jan_Mayen
 
 ### Eslovaquia (SK)
 
@@ -9214,6 +9251,9 @@ Fuentes: [XK](../../sources/XK.md)
 | SI | NM | prefix | letters | Novo mesto | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. El escudo municipal detrás del código indica la unidad administrativa. |
 | SI | PO | prefix | letters | Postojna | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Postojna. El escudo municipal detrás del código indica la unidad administrativa. |
 | SI | SG | prefix | letters | Slovenj Gradec | Slowenien | sí | área de registro; Unidades administrativas (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. El escudo municipal detrás del código indica la unidad administrativa. |
+| SJ | ZN | prefix | letters | Svalbard | Norwegen | sí | Desde 1971. Statens vegvesen indica ZN y FH bajo Svalbard. ZN es la serie de cinco dígitos; la observación más alta es ZN 13876 el 31 de agosto de 2026. Oficialmente Tromsø incluido Svalbard, en la práctica Svalbard, salvo las matrículas de concesionario. Caracteres amarillos sobre fondo negro. La matrícula sigue el sistema noruego. SJ en la lista noruega es Haugesund. |
+| SJ | FH | prefix | letters | Svalbard | Norwegen | no | Serie de Svalbard de cuatro dígitos. La lista oficial sigue nombrando FH. Desde el 9 de febrero de 2017, las matrículas de cuatro dígitos ya no se distribuyen geográficamente. Por eso no hay una nueva asignación geográfica. |
+| SJ | P | prefix | letters | Svalbard | Norwegen | no | De 1967 al 31 de marzo de 1971, amarillo sobre negro. Wikipedia en noruego: en las matrículas de vehículos históricos se pueden volver a elegir todas las letras anteriores salvo P y Q. |
 | SK | BB | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Caducando. Nueva edición con destino al distrito hasta el 31 de diciembre de 2022; Desde el 1 de enero de 2023, serie independiente distrital (formato AA-001AA). Según el artículo 41e del Reglamento 9/2009, todavía se pueden emitir existencias restantes de paneles antiguos. Ya se utilizó en el sistema checoslovaco de 1960 a 1997 (también en ciclomotores). |
 | SK | BC | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Código de reserva en el Reglamento 9/2009, no emitido periódicamente. A partir del 1 de enero de 2023, no habrá más asignaciones distritales. Ya utilizado en el sistema checoslovaco entre 1960 y 1997. |
 | SK | BK | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Código de reserva en el Reglamento 9/2009, no emitido periódicamente. A partir del 1 de enero de 2023, no habrá más asignaciones distritales. |

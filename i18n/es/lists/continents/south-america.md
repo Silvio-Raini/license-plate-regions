@@ -1,6 +1,6 @@
 # América del Sur
 
-- Registros: 20300 (940 activos, 19360 inactivos)
+- Registros: 20302 (941 activos, 19361 inactivos)
 - Datos: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Listas por país
@@ -12,6 +12,7 @@
 - [Colombia (CO)](../countries/CO.md) — 0 registros
 - [Ecuador (EC)](../countries/EC.md) — 24 registros
 - [Islas Malvinas (FK)](../countries/FK.md) — 0 registros
+- [Guayana Francesa (GF)](../countries/GF.md) — 2 registros
 - [Guyana (GY)](../countries/GY.md) — 0 registros
 - [Perú (PE)](../countries/PE.md) — 46 registros
 - [Paraguay (PY)](../countries/PY.md) — 19 registros
@@ -173,6 +174,22 @@ Fuentes: [EC](../../sources/EC.md)
 **Lagunas:** La página oficial de admisiones describe las tarifas y los formularios, no el formato de los personajes. El formato está basado en Wikipedia, plateatlas, Danplate y Gaja.
 
 Fuentes: [FK](../../sources/FK.md)
+
+### Guayana Francesa (GF)
+
+# Guayana Francesa (GF)
+
+2 registros: 1 activo (`973` en la banda azul derecha), 1 histórico (`973` como sufijo).
+
+**Actual:** La matrícula sigue el SIV francés, localmente desde el 15 de abril de 2009. El código en la banda azul derecha es obligatorio y de libre elección.
+
+**Histórico:** Desde el 12 de julio de 1950 hasta el 13 de octubre de 2009, `973` figuraba al final. Antes de 1950 no hay un código propio documentado.
+
+**No registrado:** `973D`, `W`. Las matrículas consulares observadas procedentes de Surinam no son códigos regionales.
+
+**Lagunas:** Francoplaque marca algunas series de la gama normal como pendientes de confirmar. El código `973` sí está documentado. No se encontró un identificador de municipio.
+
+Fuentes: [GF](../../sources/GF.md)
 
 ### Guyana (GY)
 
@@ -413,6 +430,15 @@ Fuentes: [VE](../../sources/VE.md)
 - https://plates.gaja.hu/gb/falkland.html
 - https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
 - https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
+
+### Guayana Francesa (GF)
+
+# Fuentes GF
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
 
 ### Guyana (GY)
 
@@ -20656,6 +20682,8 @@ Fuentes: [VE](../../sources/VE.md)
 | EC | X | prefix | letters | Cotopaxi | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | EC | Y | prefix | letters | Santa Elena | Ecuador | sí | Desde finales de 2007, tras la fundación de la provincia. Anteriormente se utilizaba la zona G (Guayas). |
 | EC | Z | prefix | letters | Zamora Chinchipe | Ecuador | sí | Primera letra de la provincia de primera inscripción. Año de introducción no probado independientemente; Matrículas del Mundo y Plate Atlas mención 2007. |
+| GF | 973 | blue_band_right | numbers | Guyane | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal. |
+| GF | 973 | suffix | numbers | Guyane | Frankreich | no | Desde el 12 de julio de 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 973. Última serie normal según Francoplaque: 542 AQG 973. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
 | PE | A | prefix | letters | Callao / Lima | Peru | sí | Carta de zona desde enero de 2010. Zona Registral IX. Desde el 1 de diciembre de 2026, esta también es la primera letra de las matrículas de motocicletas. Previamente hasta el 30 de noviembre de 2026, última letra (sexto carácter) para motocicletas. |
 | PE | B | prefix | letters | Callao / Lima | Peru | sí | Carta de zona desde enero de 2010. Zona Registral IX. Desde el 1 de diciembre de 2026, esta también es la primera letra de las matrículas de motocicletas. Previamente hasta el 30 de noviembre de 2026, última letra (sexto carácter) para motocicletas. |
 | PE | C | prefix | letters | Callao / Lima | Peru | sí | Carta de zona desde enero de 2010. Zona Registral IX. Desde el 1 de diciembre de 2026, esta también es la primera letra de las matrículas de motocicletas. Previamente hasta el 30 de noviembre de 2026, última letra (sexto carácter) para motocicletas. |

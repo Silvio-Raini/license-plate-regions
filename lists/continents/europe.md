@@ -1,6 +1,6 @@
 # Europe
 
-- Records: 7605 (3358 active, 4247 inactive)
+- Records: 7608 (3359 active, 4249 inactive)
 - Data: [`europe.json`](../../data/continents/europe.json)
 
 ## Country lists
@@ -55,6 +55,7 @@
 - [Russia (RU)](../countries/RU.md) — 173 records
 - [Sweden (SE)](../countries/SE.md) — 44 records
 - [Slovenia (SI)](../countries/SI.md) — 11 records
+- [Svalbard & Jan Mayen (SJ)](../countries/SJ.md) — 3 records
 - [Slovakia (SK)](../countries/SK.md) — 113 records
 - [San Marino (SM)](../countries/SM.md) — 0 records
 - [Turkey (TR)](../countries/TR.md) — 81 records
@@ -1034,6 +1035,26 @@ Sources: [SE](../../sources/SE.md)
 
 Sources: [SI](../../sources/SI.md)
 
+### Svalbard & Jan Mayen (SJ)
+
+# Svalbard and Jan Mayen (SJ)
+
+3 entries: 1 active (`ZN`), 2 historical (`FH`, `P`).
+
+**Current:** The plate follows the Norwegian system, with yellow lettering on a black ground. Statens vegvesen lists `ZN` and `FH` for Svalbard. `ZN` is the running five-digit series; the highest sighting is ZN 13876 on 31 August 2026. Olav's Plates: officially Tromsø including Svalbard, in practice only Svalbard, except dealer plates.
+
+**Not Svalbard:** The Norwegian code `SJ` belongs to Haugesund and is listed in NO.json.
+
+**Historical:** `P` from 1967 until 31 March 1971. On veteran plates, according to the Norwegian Wikipedia, all earlier letters except `P` and `Q` can be chosen again. `FH` was the four-digit series. Since 9 February 2017, four-digit plates are no longer distributed geographically.
+
+**Jan Mayen:** World License Plates names a few vehicles without registration or with Norwegian military plates. There is no separate civilian series. Military plates are not recorded.
+
+**Not recorded:** Dealer and temporary plates. Russian plates in Barentsburg and Pyramiden: DNA names the format `1234 APb` and `1234 APn`, but the page shows the plates here only as wanted. The character string was not checked against a photo and is therefore not included.
+
+**Gaps:** Whether new four-digit `FH` plates with a Svalbard connection were still issued after 2017 is not officially settled. The 2017 rule argues against a new geographic assignment.
+
+Sources: [SJ](../../sources/SJ.md)
+
 ### Slovakia (SK)
 
 # Slovakia (SK)
@@ -1887,6 +1908,22 @@ Sources: [XK](../../sources/XK.md)
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
 - -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije
+
+### Svalbard & Jan Mayen (SJ)
+
+# Sources SJ
+
+- https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/
+- https://lovspor.no/forskrift/forskrift-om-bruk-av-kj%C3%B8ret%C3%B8y/paragraf/2-11/
+- https://no.wikipedia.org/wiki/Kjennemerke_for_motorkj%C3%B8ret%C3%B8y_i_Norge
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norway
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
+- https://olavsplates.com/norway_codelist.html
+- https://olavsplates.com/norway_highest.html
+- https://olavsplates.com/norway_codelist_old.html
+- https://www.dna.nl/svalbard.htm
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Jan_Mayen
 
 ### Slovakia (SK)
 
@@ -9214,6 +9251,9 @@ Sources: [XK](../../sources/XK.md)
 | SI | NM | prefix | letters | Novo mesto | Slowenien | yes | registration area; Administrative units (upravne enote): Črnomelj, Metlika, Novo mesto, Trebnje. The municipal coat of arms behind the code indicates the administrative unit. |
 | SI | PO | prefix | letters | Postojna | Slowenien | yes | registration area; Administrative units (upravne enote): Postojna. The municipal coat of arms behind the code indicates the administrative unit. |
 | SI | SG | prefix | letters | Slovenj Gradec | Slowenien | yes | registration area; Administrative units (upravne enote): Dravograd, Radlje ob Dravi, Ravne na Koroškem, Slovenj Gradec. The municipal coat of arms behind the code indicates the administrative unit. |
+| SJ | ZN | prefix | letters | Svalbard | Norwegen | yes | Since 1971. Statens vegvesen lists ZN and FH under Svalbard. ZN is the five-digit series; the highest sighting is ZN 13876 on 31 August 2026. Officially Tromsø including Svalbard, in practice Svalbard, except dealer plates. Yellow lettering on a black ground. The plate follows the Norwegian system. SJ in the Norwegian list is Haugesund. |
+| SJ | FH | prefix | letters | Svalbard | Norwegen | no | Four-digit Svalbard series. The official list still names FH. Since 9 February 2017, four-digit plates are no longer distributed geographically. Therefore no new geographic assignment. |
+| SJ | P | prefix | letters | Svalbard | Norwegen | no | From 1967 until 31 March 1971, yellow on black. Norwegian Wikipedia: on veteran plates, all earlier letters except P and Q can be chosen again. |
 | SK | BB | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Expiring. New edition bound to the district until December 31, 2022; Since January 1, 2023, district-independent series (format AA-001AA). According to Section 41e of Regulation 9/2009, remaining stocks of old panels may still be issued. Already used in the Czechoslovakian system from 1960 to 1997 (also on mopeds). |
 | SK | BC | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Reserve code in Regulation 9/2009, not issued regularly. As of January 1, 2023, no more district-based allocations. Already used in the Czechoslovakian system 1960–1997. |
 | SK | BK | prefix | letters | okres Banská Bystrica | Banskobystrický kraj | no | Reserve code in Regulation 9/2009, not issued regularly. As of January 1, 2023, no more district-based allocations. |

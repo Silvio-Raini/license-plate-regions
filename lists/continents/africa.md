@@ -1,6 +1,6 @@
 # Africa
 
-- Records: 2932 (1535 active, 1397 inactive)
+- Records: 2941 (1537 active, 1404 inactive)
 - Data: [`africa.json`](../../data/continents/africa.json)
 
 ## Country lists
@@ -28,6 +28,7 @@
 - [Guinea (GN)](../countries/GN.md) — 19 records
 - [Equatorial Guinea (GQ)](../countries/GQ.md) — 20 records
 - [Guinea-Bissau (GW)](../countries/GW.md) — 4 records
+- [British Indian Ocean Territory (IO)](../countries/IO.md) — 4 records
 - [Kenya (KE)](../countries/KE.md) — 70 records
 - [Comoros (KM)](../countries/KM.md) — 10 records
 - [Liberia (LR)](../countries/LR.md) — 0 records
@@ -43,6 +44,7 @@
 - [Namibia (NA)](../countries/NA.md) — 79 records
 - [Niger (NE)](../countries/NE.md) — 16 records
 - [Nigeria (NG)](../countries/NG.md) — 838 records
+- [Réunion (RE)](../countries/RE.md) — 2 records
 - [Rwanda (RW)](../countries/RW.md) — 12 records
 - [Seychelles (SC)](../countries/SC.md) — 0 records
 - [Sudan (SD)](../countries/SD.md) — 5 records
@@ -58,6 +60,7 @@
 - [Tunisia (TN)](../countries/TN.md) — 0 records
 - [Tanzania (TZ)](../countries/TZ.md) — 43 records
 - [Uganda (UG)](../countries/UG.md) — 39 records
+- [Mayotte (YT)](../countries/YT.md) — 3 records
 - [South Africa (ZA)](../countries/ZA.md) — 562 records
 - [Zambia (ZM)](../countries/ZM.md) — 60 records
 - [Zimbabwe (ZW)](../countries/ZW.md) — 13 records
@@ -494,6 +497,24 @@ Sources: [GQ](../../sources/GQ.md)
 
 Sources: [GW](../../sources/GW.md)
 
+### British Indian Ocean Territory (IO)
+
+# British Indian Ocean Territory (IO)
+
+4 entries, none set as active: `BIOT`, `DG`, `DIEGO GARCIA` above the number, and `DIEGO GARCIA` below the number.
+
+**System:** There is no British regional abbreviation and no entry in GB.json. The German Wikipedia says only that there are license plates on Diego Garcia. Photos show `BIOT` before the number, `DG` on contractor plates, and the name `DIEGO GARCIA`.
+
+**Activity:** The most recent photo dated here is a police photo of 21 October 2008 with `BIOT 2`, `BIOT 3`, and `BIOT 5`. An official list of ongoing new issues was not found.
+
+**Not recorded:** `CUSTOMS`, `BRIT REP`, `VEH MECH`, `CO-1`, `NGC`, and `AP` are function or series inscriptions without a documented place meaning. Early plain numbers without a place indication are not regional codes. Forgeries in the Francoplaque gallery are excluded.
+
+**Status:** Sovereignty over the Chagos Islands is disputed. The treaty between the United Kingdom and Mauritius of 22 May 2025 is not in force. The file stays with ISO IO.
+
+**Gaps:** Whether `BIOT` or `DG` are still issued on new registration today is open. Other atolls have no codes of their own.
+
+Sources: [IO](../../sources/IO.md)
+
 ### Kenya (KE)
 
 # Kenya (KE)
@@ -793,6 +814,22 @@ Before 1992 there were regional and city codes. Occupied and recorded are LA Lag
 
 Sources: [NG](../../sources/NG.md)
 
+### Réunion (RE)
+
+# Réunion (RE)
+
+2 entries: 1 active (`974` in the right blue band), 1 historical (`974` as suffix).
+
+**Current:** The plate follows the French SIV, locally since 15 April 2009. The code in the right blue band is compulsory and freely selectable.
+
+**Historical:** From July 1950 until 13 October 2009, `974` stood at the end. Francoplaque puts a question mark on the starting month; the overview names the summer of 1950 for the overseas departments.
+
+**Not recorded:** `974D`, observed `974R`, `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` was skipped in the series and is not a regional code.
+
+**Gaps:** A draft law until November 2000 provided `97A` and `97B` for a split. These codes were not issued. No municipality identifier was found. No department code is documented before 1950.
+
+Sources: [RE](../../sources/RE.md)
+
 ### Rwanda (RW)
 
 # Rwanda (RW)
@@ -1064,6 +1101,22 @@ Sources: [TZ](../../sources/TZ.md)
 **Gaps:** `B` Bubulu, `L` Lira, `MI` Masindi and `T` Tororo are for the period before 1952 only in Saben 1947; rendszam.guru calls `MI` doubtful. Saben 1960 assigns the embedded `J` Masindi, rendszam.guru 1967 Sebei. The tables 1952 to 1963 do not carry a `J`. Whether the trade marks of 1986 and 1994 had the old or the later abbreviations is indicated on the index page only by the link to the list before 1952. The exact year of the change from the old abbreviations to the series with `U` lies between the list 1947 and the indication 1952 in rendszam.guru; Saben 1960 describes the U-series as ongoing.
 
 Sources: [UG](../../sources/UG.md)
+
+### Mayotte (YT)
+
+# Mayotte (YT)
+
+3 entries: 1 active (`976` in the right blue band), 2 historical (`976` and `MTE` as suffix).
+
+**Current:** The plate follows the French SIV, locally since 15 April 2009. The code in the right blue band is compulsory and freely selectable. Francoplaque notes that at the start of the SIV, no regional logo stood above `976` at first. Mayotte has been a department since 2011. The Union of the Comoros claims the island; the file stays with ISO YT.
+
+**Historical:** Until 1989, `MTE` stood at the end. From 2 January 1990 until 13 October 2009, `976` stood at the end. Until 2007, INSEE listed Mayotte as 985; from 1990 the plate already showed `976`.
+
+**Not recorded:** `W`, `WW`, `WAE`, `WAL`, `976D`. `D` in `1 D MTE` is administrative and is marked by Francoplaque as to be confirmed.
+
+**Gaps:** The range `1 MTE` to `99 MTE` is named only as to be confirmed. No plate series is documented before 1976. Which logo stands above `976` today has not been checked here against an official list. There is no municipality identifier.
+
+Sources: [YT](../../sources/YT.md)
 
 ### South Africa (ZA)
 
@@ -1444,6 +1497,27 @@ Sources: [ZW](../../sources/ZW.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
 - https://globallicenseplates.com/en/countries/guinea-bissau/
 
+### British Indian Ocean Territory (IO)
+
+# Sources IO
+
+- https://francoplaque.fr/as/146-biot
+- https://francoplaque.fr/images/as/biot/HISTOR/PASS_PRE-1984/BIOT_Diego-Garcia.jpg
+- https://francoplaque.fr/images/as/biot/HISTOR/BIKE/BIOT_1970s_Bicycle_7670.JPG
+- https://francoplaque.fr/images/as/biot/HISTOR/OTHER/BIOT_Diego-Garcia_14_eB.jpg
+- https://francoplaque.fr/images/as/biot/CUSTOMS_POLICE/BIOT_police-BIOT2-a-www-NDF_Eu143.jpg
+- https://francoplaque.fr/images/as/biot/CUSTOMS_POLICE/BIOT_Customs_8_Flickr.jpg
+- https://francoplaque.fr/images/as/biot/US_CONTRACTOR/IO-1994-contractor-DG93307.r-(JH)-171236.jpg
+- https://francoplaque.fr/images/as/biot/US_CONTRACTOR/BIOT_2006_Diego-Garca_NP.jpg
+- https://francoplaque.fr/images/as/biot/US_PACIFIC_AIR_F/BIOT_2007-PACAF_Flickr.jpg
+- https://www.flickr.com/photos/thetingles/2972079623/
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- http://www.worldlicenseplates.com/world/IN_BIOT.html
+- https://commonslibrary.parliament.uk/research-briefings/cbp-10512/
+- https://en.wikipedia.org/wiki/Agreement_concerning_the_Chagos_Archipelago_including_Diego_Garcia
+- https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf
+- https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/
+
 ### Kenya (KE)
 
 # Sources KE
@@ -1696,6 +1770,16 @@ Sources: [ZW](../../sources/ZW.md)
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
 
+### Réunion (RE)
+
+# Sources RE
+
+- https://francoplaque.fr/site_html/reunion_f.html
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+
 ### Rwanda (RW)
 
 # Sources RW
@@ -1890,6 +1974,18 @@ Sources: [ZW](../../sources/ZW.md)
 - https://archive.org/stream/sabens-directory-uganda-1947/SabensDirectoryUganda1947_djvu.txt
 - https://archive.org/details/sabens-directory-uganda-1960
 - https://ia801504.us.archive.org/29/items/sabens-directory-uganda-1960/SabensDirectoryUganda1960.pdf
+
+### Mayotte (YT)
+
+# Sources YT
+
+- https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_rec1f.html
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://codegeo.fr/territoires-outre-mer-insee/archives/changement-de-code
+- https://fr.wikipedia.org/wiki/Mayotte
+- https://en.wikipedia.org/wiki/Comoros%E2%80%93France_relations
 
 ### South Africa (ZA)
 
@@ -2600,6 +2696,10 @@ Sources: [ZW](../../sources/ZW.md)
 | GW | E | suffix | letters | Leste | Guinea-Bissau | no | Historically: a final letter E for the east, capital according to the collector's list Bafatá. Portuguese administrative name of the source: East. |
 | GW | N | suffix | letters | Norte | Guinea-Bissau | no | Historical: Final letter N for the north, capital according to the collector's list Teixeira Pinto. |
 | GW | S | suffix | letters | Sul | Guinea-Bissau | no | Historically: Final letter S for the south, capital according to the collector's list Bolama. |
+| IO | BIOT | prefix | letters | British Indian Ocean Territory | Vereinigtes Königreich | no | On police and customs plates, photographed as BIOT 2, BIOT 3, BIOT 5, and BIOT 8. The police photo is from 21 October 2008. A triangular plate shows B.I.O.T. under DIEGO GARCIA. Ongoing new issue is not officially documented. No British regional system. The Chagos treaty with Mauritius of 22 May 2025 is not in force. ISO remains IO. |
+| IO | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | On contractor plates, format DG- and digits. Documented by DG-93307 and DG-94516; the second photo is labeled 2006 in the gallery. Ongoing issue is not documented. |
+| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name above the number, on two lines DIEGO and GARCIA above 10. Francoplaque lists the plate under before 1984. At the top of the plate, recorded here as a prefix. |
+| IO | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name below the number. Bicycle plate from the 1970s with 7670. Plate NGC-1 with DIEGO GARCIA '05 underneath. Ongoing issue is not documented. |
 | KE | A | prefix | letters | Mombasa Registration District | Kenia | no | Historical, series from about 1920, one letter plus number. The codes denoted admission districts, not present-day counties. rendszam.guru and Saben 1947/48. |
 | KE | B | prefix | letters | Nairobi Registration District | Kenia | no | Historical, series from about 1920, one letter plus number. The codes denoted admission districts, not present-day counties. rendszam.guru: Nairobi in order B, T, H, W. Also Saben and Wikipedia. |
 | KE | C | prefix | letters | Nakuru Registration District | Kenia | no | Historical, series from about 1920, one letter plus number. The codes denoted admission districts, not counties today. rendszam.guru, Saben, Wikipedia. |
@@ -4010,6 +4110,8 @@ Sources: [ZW](../../sources/ZW.md)
 | NG | TSF | prefix | letters | Tsafe | Zamfara | yes | Since 2011 prefix; from 1992 to 2011 the same LGA code was at the end. |
 | NG | ZRM | prefix | letters | Zurmi | Zamfara | yes | Since 2011 prefix; from 1992 to 2011 the same LGA code was at the end. |
 | NG | STS | suffix | letters | Tsafe | Zamfara | no | Historical. Led under Sokoto for Tsafe in 2010; Tsafe is now in Zamfara. Current lists call TSF. |
+| RE | 974 | blue_band_right | numbers | La Réunion | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. No municipality identifier in the normal series. |
+| RE | 974 | suffix | numbers | La Réunion | Frankreich | no | From July 1950 until 13 October 2009 at the end of the number. Francoplaque puts a question mark on the starting month. Last normal series: 388 BZK 974. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
 | RW | A | prefix | letters | Préfecture de la ville de Kigali et Préfecture de Kigali rural | Ruanda | no | Historically from 1962 to the 2007 series. 1962 single prefecture letter; from 1970/1979 first of two letters (e.g. AB Kigali, BB Gitarama). In 1995 the prefectural letter was used as a suffix (R/R 99.99.T). On motorcycles, the second letter was the area code. Since 2007 national series RAA without region. Prefectures abolished in 2006. |
 | RW | B | prefix | letters | Préfecture de Gitarama | Ruanda | no | Historically from 1962 to the 2007 series. 1962 single prefecture letter; from 1970/1979 first of two letters (e.g. AB Kigali, BB Gitarama). In 1995 the prefectural letter was used as a suffix (R/R 99.99.T). On motorcycles, the second letter was the area code. Since 2007 national series RAA without region. Prefectures abolished in 2006. |
 | RW | C | prefix | letters | Préfecture de Butare | Ruanda | no | Historically from 1962 to the 2007 series. 1962 single prefecture letter; from 1970/1979 first of two letters (e.g. AB Kigali, BB Gitarama). In 1995 the prefectural letter was used as a suffix (R/R 99.99.T). On motorcycles, the second letter was the area code. Since 2007 national series RAA without region. Prefectures abolished in 2006. |
@@ -4238,6 +4340,9 @@ Sources: [ZW](../../sources/ZW.md)
 | UG | T | embedded | letters | Bukedi | Eastern | no | Historically 1952 to 1978. The leading U is the country code, the second letter is the area code. Tororo. 1960: UTA to UTZ Tororo. rendszam.guru 1952 and 1963. Source: rendszam.guru, tables 1952, 1962, 1963 and 1967; Saben 1960/61. |
 | UG | J | embedded | letters | Masindi | Uganda | no | Historically, as of 1960/61. Saben: UJA to UJZ Masindi, old abbreviation MI. The rendszam.guru tables for 1952, 1962 and 1963 do not list J. Not the same J as Sebei from 1967 and not the older prefix J for Jinja. |
 | UG | J | embedded | letters | Sebei | Eastern region | no | Historical, table 1967 to 1971, continued to be used until 1978. rendszam.guru: J Sebei district. Saben 1960 assigns J Masindi. Therefore two entries. |
+| YT | 976 | blue_band_right | numbers | Mayotte | Frankreich | yes | SIV since 15 April 2009. Territorial identifier compulsory and freely selectable. Francoplaque notes at the start: no regional logo above 976. The plate follows the French system. The Union of the Comoros claims Mayotte; the file stays with ISO YT. |
+| YT | 976 | suffix | numbers | Mayotte | Frankreich | no | From 2 January 1990 until 13 October 2009 at the end, for example 11 A 976. Last normal series: 5560 AE 976. From 1990 to 2007 the INSEE code was still 985; the plate showed 976. |
+| YT | MTE | suffix | letters | Mayotte | Frankreich | no | From 27 September 1976 until 19 December 1989 at the end, documented from 1 A MTE to 71 AC MTE. Francoplaque names an earlier range from 1 MTE to 99 MTE as to be confirmed. |
 | ZA | EC | suffix | letters | Eastern Cape | Südafrika | yes | Province abbreviation at the end. Standard format three letters, three numbers, then EC. |
 | ZA | FS | suffix | letters | Free State | Südafrika | yes | Province abbreviation at the end. Formerly Orange Free State. |
 | ZA | GP | suffix | letters | Gauteng | Südafrika | yes | Province abbreviation at the end. Since around 2012 the format has been two letters, two numbers, two letters, GP, because the series of three was phased out. |

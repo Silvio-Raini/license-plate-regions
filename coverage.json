@@ -79,12 +79,14 @@
     "GB",
     "GD",
     "GE",
+    "GF",
     "GG",
     "GH",
     "GI",
     "GL",
     "GM",
     "GN",
+    "GP",
     "GQ",
     "GR",
     "GS",
@@ -103,6 +105,7 @@
     "IL",
     "IM",
     "IN",
+    "IO",
     "IQ",
     "IR",
     "IS",
@@ -146,6 +149,7 @@
     "MN",
     "MO",
     "MP",
+    "MQ",
     "MR",
     "MS",
     "MT",
@@ -183,6 +187,7 @@
     "PW",
     "PY",
     "QA",
+    "RE",
     "RO",
     "RS",
     "RU",
@@ -195,6 +200,7 @@
     "SG",
     "SH",
     "SI",
+    "SJ",
     "SK",
     "SL",
     "SM",
@@ -225,6 +231,7 @@
     "TZ",
     "UA",
     "UG",
+    "UM",
     "US",
     "UY",
     "UZ",
@@ -239,20 +246,12 @@
     "WS",
     "XK",
     "YE",
+    "YT",
     "ZA",
     "ZM",
     "ZW"
   ],
-  "missing": [
-    "GF",
-    "GP",
-    "IO",
-    "MQ",
-    "RE",
-    "SJ",
-    "UM",
-    "YT"
-  ],
+  "missing": [],
   "counts": {
     "AD": {
       "records": 0,
@@ -649,6 +648,11 @@
       "active": 0,
       "continent": "europe"
     },
+    "GF": {
+      "records": 2,
+      "active": 1,
+      "continent": "south-america"
+    },
     "GG": {
       "records": 1,
       "active": 1,
@@ -678,6 +682,11 @@
       "records": 19,
       "active": 8,
       "continent": "africa"
+    },
+    "GP": {
+      "records": 2,
+      "active": 1,
+      "continent": "north-america"
     },
     "GQ": {
       "records": 20,
@@ -768,6 +777,11 @@
       "records": 1793,
       "active": 1349,
       "continent": "asia"
+    },
+    "IO": {
+      "records": 4,
+      "active": 0,
+      "continent": "africa"
     },
     "IQ": {
       "records": 39,
@@ -984,6 +998,11 @@
       "active": 0,
       "continent": "oceania"
     },
+    "MQ": {
+      "records": 2,
+      "active": 1,
+      "continent": "north-america"
+    },
     "MR": {
       "records": 13,
       "active": 13,
@@ -1169,6 +1188,11 @@
       "active": 0,
       "continent": "asia"
     },
+    "RE": {
+      "records": 2,
+      "active": 1,
+      "continent": "africa"
+    },
     "RO": {
       "records": 155,
       "active": 42,
@@ -1227,6 +1251,11 @@
     "SI": {
       "records": 11,
       "active": 11,
+      "continent": "europe"
+    },
+    "SJ": {
+      "records": 3,
+      "active": 1,
       "continent": "europe"
     },
     "SK": {
@@ -1379,6 +1408,11 @@
       "active": 0,
       "continent": "africa"
     },
+    "UM": {
+      "records": 4,
+      "active": 0,
+      "continent": "oceania"
+    },
     "US": {
       "records": 42121,
       "active": 1989,
@@ -1448,6 +1482,11 @@
       "records": 33,
       "active": 27,
       "continent": "asia"
+    },
+    "YT": {
+      "records": 3,
+      "active": 1,
+      "continent": "africa"
     },
     "ZA": {
       "records": 562,

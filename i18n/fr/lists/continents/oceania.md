@@ -1,6 +1,6 @@
 # Océanie
 
-- Entrées: 838 (438 actifs, 400 inactifs)
+- Entrées: 842 (438 actifs, 404 inactifs)
 - Données: [`oceania.json`](../../data/continents/oceania.json)
 
 ## Listes par pays
@@ -29,6 +29,7 @@
 - [Tokelau (TK)](../countries/TK.md) — 0 entrées
 - [Tonga (TO)](../countries/TO.md) — 0 entrées
 - [Tuvalu (TV)](../countries/TV.md) — 9 entrées
+- [Îles mineures éloignées des États-Unis (UM)](../countries/UM.md) — 4 entrées
 - [Vanuatu (VU)](../countries/VU.md) — 0 entrées
 - [Wallis-et-Futuna (WF)](../countries/WF.md) — 2 entrées
 - [Samoa (WS)](../countries/WS.md) — 0 entrées
@@ -436,6 +437,26 @@ Sources: [TO](../../sources/TO.md)
 
 Sources: [TV](../../sources/TV.md)
 
+### Îles mineures éloignées des États-Unis (UM)
+
+# Îles mineures éloignées des États-Unis (UM)
+
+4 entrées, toutes historiques : `WAKE`, `WAKE ISLAND`, `MIDWAY`, `MIDWAY ISLAND`.
+
+**Actuellement :** Il n'y a pas de plaque commune des neuf îles et pas d'entrée dans US.json. Aucune délivrance en cours n'est attestée. Le territoire comprend Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, Wake Island et Navassa Island.
+
+**Wake Island :** Les plaques des années 1960 montrent `WAKE` à gauche et `ISLAND` à droite, chacune disposée verticalement. `ISLAND` seul n'identifie pas le lieu et n'est donc pas une entrée distincte. La plaque de 1960 porte `WAKE ISLAND` sous le numéro. Les plaques vers 1970 et 1973 portent `WAKE` en haut et `ISLAND` en bas. Certaines plaques montrent seulement le numéro, par exemple `827` et la plaque de moto `498`. Wikipédia : la délivrance a pris fin dans les années 1970. Les Îles Marshall revendiquent Wake Island ; le fichier reste sous UM.
+
+**Midway Atoll :** Une plaque des années 1970 porte `MIDWAY ISLAND` au-dessus du numéro 10. Les plaques de vélo portent `MIDWAY` sous le numéro. Une plaque des années 1970 montre seulement `.086.`. Wikipédia : la délivrance a pris fin dans les années 1980. Les souvenirs, dont `MIDWAY BICYCLE SOUVENIR` et `NATIVE` / `MIDWAY ISLANDS`, ne sont pas enregistrés. `BSI` sur une plaque est, selon la légende de l'image, Base Services Inc et non un code de lieu.
+
+**Johnston Atoll :** World License Plates et l'ALPCA ne recensent pas de vraies plaques. Les véhicules portaient des plaques du gouvernement américain ou des plaques du lieu d'origine, souvent Hawaï.
+
+**Sans plaques attestées :** Baker Island, Howland Island, Jarvis Island, Kingman Reef, Palmyra Atoll. Navassa Island n'a pas de circulation selon le ministère de l'Intérieur ; Haïti revendique l'île.
+
+**Lacunes :** Il n'existe pas de liste officielle de délivrance pour Midway ; les noms de lieux sont attestés par des photos de plaques légendées.
+
+Sources: [UM](../../sources/UM.md)
+
 ### Vanuatu (VU)
 
 # Vanuatu (VU)
@@ -719,6 +740,30 @@ Sources: [WS](../../sources/WS.md)
 - -http://authorandbookinfo.com/kingkong/where/tuvalu.htm
 - -https://hdl.handle.net/1885/157782
 - -http://www.worldlicenseplates.com/world/PA_TUVA.html
+
+### Îles mineures éloignées des États-Unis (UM)
+
+# Sources UM
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands
+- https://en.wikipedia.org/wiki/Wake_Island
+- https://en.wikipedia.org/wiki/Navassa_Island
+- https://www.dna.nl/wake_isl.htm
+- https://www.dna.nl/pac/wake58caru.jpg
+- https://www.dna.nl/pac/wake60caru.jpg
+- https://www.dna.nl/pac/wake62caru.jpg
+- https://www.dna.nl/pac/wake63caru.jpg
+- https://www.dna.nl/pac/wake65caru.jpg
+- https://www.dna.nl/pac/wake70caru.jpg
+- https://www.dna.nl/pac/wake73u.jpg
+- https://www.dna.nl/pac/wake63mcu.jpg
+- https://www.midway-island.com/photos/locations/misc/license-plates/
+- https://www.midway-island.com/wp-content/uploads/Mdy_License_Plates.jpg
+- http://www.worldlicenseplates.com/world/PA_JOHN.html
+- https://www.alpca.org/fake-license-plates/us-terr-poss-govt.html
+- https://www.doi.gov/oia/islands/navassa
+- https://marshallislandsjournal.com/us-time-wake/
 
 ### Vanuatu (VU)
 
@@ -1580,5 +1625,9 @@ Sources: [WS](../../sources/WS.md)
 | TV | NTO | prefix | letters | Niutao | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
 | TV | NUI | prefix | letters | Nui | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
 | TV | VTP | prefix | letters | Vaitupu | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
+| UM | WAKE | prefix | letters | Wake Island | Vereinigte Staaten | non | Historique. Sur les plaques des années 1960 à gauche, disposé verticalement, avec ISLAND à droite. Vers 1970 et 1973 au-dessus du numéro. Wikipédia : la délivrance a pris fin dans les années 1970. Les Îles Marshall revendiquent Wake Island ; l'ISO reste UM. |
+| UM | WAKE ISLAND | suffix | letters | Wake Island | Vereinigte Staaten | non | Nom complet sous le numéro, attesté sur la plaque de 1960 avec P-302. Historique. |
+| UM | MIDWAY | suffix | letters | Midway Atoll | Vereinigte Staaten | non | Sous le numéro sur les plaques de vélo des années 1970. Wikipédia : délivrance pour voitures, vélos et cyclomoteurs dans les années 1970, fin dans les années 1980. |
+| UM | MIDWAY ISLAND | prefix | letters | Midway Atoll | Vereinigte Staaten | non | Au-dessus du numéro, attesté sur une plaque des années 1970 avec le numéro 10. En haut de la plaque, enregistré ici comme préfixe. |
 | WF | WF | suffix | letters | Wallis-et-Futuna | Frankreich | oui | Séries courantes : chiffres suivis par WF. Depuis le 2 janvier 1977. Indique l'ensemble du territoire, pas Wallis ou Futuna séparément. |
 | WF | WF | prefix | letters | Wallis-et-Futuna | Frankreich | non | Historique: Préfixe WF de septembre 1967 jusqu'au changement de suffixe en 1977. Francoplaque: WF 0101 à WF 0399, plus tard WF 1000 à WF 1157. |
