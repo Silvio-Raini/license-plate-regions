@@ -225,6 +225,7 @@
     "TZ",
     "UA",
     "UG",
+    "US",
     "UY",
     "UZ",
     "VA",
@@ -250,7 +251,6 @@
     "RE",
     "SJ",
     "UM",
-    "US",
     "YT"
   ],
   "counts": {
@@ -1378,6 +1378,11 @@
       "records": 39,
       "active": 0,
       "continent": "africa"
+    },
+    "US": {
+      "records": 42121,
+      "active": 1989,
+      "continent": "north-america"
     },
     "UY": {
       "records": 35,
