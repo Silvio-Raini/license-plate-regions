@@ -1,6 +1,6 @@
 # Amérique du Sud
 
-- Entrées: 20302 (941 actifs, 19361 inactifs)
+- Entrées: 20532 (1154 actifs, 19378 inactifs)
 - Données: [`south-america.json`](../../data/continents/south-america.json)
 
 ## Listes par pays
@@ -9,7 +9,7 @@
 - [Bolivie (BO)](../countries/BO.md) — 9 entrées
 - [Brésil (BR)](../countries/BR.md) — 20055 entrées
 - [Chili (CL)](../countries/CL.md) — 23 entrées
-- [Colombie (CO)](../countries/CO.md) — 0 entrées
+- [Colombie (CO)](../countries/CO.md) — 230 entrées
 - [Équateur (EC)](../countries/EC.md) — 24 entrées
 - [Îles Malouines (FK)](../countries/FK.md) — 0 entrées
 - [Guyane française (GF)](../countries/GF.md) — 2 entrées
@@ -119,20 +119,59 @@ Sources: [CL](../../sources/CL.md)
 
 # Colombie (CO)
 
-**Actuellement:** Les plaques d'immatriculation comportent trois lettres et trois chiffres. La référence géographique est le nom de la commune où est conservé le dossier du véhicule (Ficha técnica MT-001), tamponné ci-dessous. La Dirección General de Transporte raccourcit les noms longs. Les panneaux de moto indiquent plutôt COLOMBIE et aucun nom de lieu. La série de lettres n'est pas géographiquement fiable aujourd'hui.
+**Actuellement:** Les plaques des voitures portent trois lettres et trois chiffres. L'indication géographique est le nom du municipio où est tenu le dossier du véhicule, embossé en bas (Ficha técnica MT-001). La Dirección General de Transporte abrège les noms longs. Les plaques de moto portent à la place COLOMBIA et aucun nom de lieu. Aujourd'hui, la série de lettres n'est pas géographique de façon fiable.
 
-**Jeu de données:** `[]`. Une liste complète et officielle des légendes et abréviations du municipio réellement imprimées n'a pas été trouvée. Les 43 étiquettes affichées sur les plaques d'immatriculation mondiales sont un échantillon d'observation et ne constituent expressément pas une liste complète. La liste RUNT des bureaux de circulation nomme les municipios, mais pas la légende imprimée des panneaux.
+La légende de lieu reste en vigueur (état décembre 2026). Le projet de loi « Una placa, un país » (137/2022C) visant à supprimer le nom du municipio a été archivé. En octobre 2026, le ministère des Transports renvoie à la Ficha técnica MT-001.
 
-**Historique, ne peut pas être enregistré sous forme de liste complète :**
-- Avant 1972, les départements et communes émettaient leurs propres panneaux. 1967-1972 : une lettre pour les chefs-lieux de départements, deux pour les offices communaux des transports. Pas une liste complète de lettres.
-- 1972-1988, panneaux noirs : deux lettres superposées désignent la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero et l'ancien Caldas sont documentés à plusieurs reprises. Pour le service public, Carros y Clásicos mentionnent S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Il ne s’agit pas d’une mission complète.
-- À partir de 1988, premières séries proches de la ville (dont BAA Bogotá, MLA Medellín, CAA Cali). Abandonné plus tard.
-- Légendes de Bogota : BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991-2000, BOGOTA D.C. depuis 2000.
+**Jeu de données:** 230 entrées pour 217 municipios (y compris Bogotá et San Andrés), dont 213 actives et 17 inactives. 229 entrées proviennent du catalogue de collectionneurs, une de Global License Plates.
+
+- **Origine:** Sauf pour B/BMEJA, le texte de la plaque (`code`) provient de la colonne PLACA du catalogue public de collectionneurs du groupe Flickr « placas ». Sont reprises les lignes comportant un texte de plaque et au moins une URL de photo. Le texte est repris sans modification ; seuls les espaces en début et en fin ont été supprimés. Les entrées du catalogue datent majoritairement de 2008–2009, la plus récente de 2014.
+- **Vérification:** Les photos n'ont pas été examinées. Le fait que la colonne reproduit le texte imprimé sur la plaque ressort des abréviations qui diffèrent du nom de lieu (par exemple C. BOLIVAR, LA UNION V.) et des lignes distinctes pour plusieurs graphies du même lieu. 42 des 43 inscriptions de Global License Plates concordent exactement. La forme divergente B/BMEJA (catalogue : B/BERMEJA) est reprise comme variante supplémentaire pour Barrancabermeja.
+- **Statut de la liste:** incomplète et non officielle. Aucune liste complète et officielle des légendes de municipio et des abréviations imprimées n'a été trouvée.
+- **`position: suffix`:** La légende forme une ligne distincte sous la combinaison de trois lettres et trois chiffres et ne fait pas partie de la combinaison elle-même. `code_type` vaut `letters`, même lorsque le texte contient des points ou des barres obliques.
+- **Noms:** `region_name` est la ville et `parent_region` le departamento du catalogue, chacun dans la graphie officielle de la liste des communes DANE DIVIPOLA. Bogotá est un district de la capitale distinct (classé sous Cundinamarca dans le catalogue) et a donc pour `parent_region` « Kolumbien ».
+- **Nettoyage:** Les deux lignes EL BORDO et PATIA (EL BORDO) portant le même texte EL BORDO sont fusionnées en une entrée pour Patía. Rivera figure sous Tolima dans le catalogue ; selon le DANE, un municipio de ce nom n'existe que dans le Huila, il y est donc classé. BARBOSA existe en Antioquia et à Santander et figure donc deux fois dans la liste. ARMERO/GUAYABAL est repris car Carros y Clásicos confirme que les deux noms figurent ensemble sur la plaque.
+
+**Règle pour `is_active`:**
+- La base est le jeu de données RUNT des bureaux de la circulation (`tipo_actor = 'OT'`, récupéré intégralement avec 7019 déclarations mensuelles, état au 14.10.2026). Les données RUNT servent uniquement au recoupement et ne fournissent aucun texte de plaque.
+- Un municipio est considéré comme actif si au moins un bureau de la circulation y a certifié au cours d'un des mois de janvier à juillet 2026 (`certifico = 'SI'`). Juillet 2026 est le dernier mois complet ; les mois incomplets d'août et de décembre 2026 ne comptent pas.
+- Les 7 municipios sans correspondance ont été vérifiés individuellement. Il n'y avait aucune divergence de nom lors du recoupement. Le jeu de données RUNT du parc automobile a été déterminant (état au 22.12.2026) : s'il indique de nouvelles immatriculations pour 2026, la légende est active.
+- Actifs en plus de ce fait (3): MARIQUITA (Tolima, 4312 immatriculations), TULUA (Valle del Cauca, 4740), TUNJA (Boyacá, 6337).
+- Toujours inactifs, faute de bureau de la circulation actuel attesté pour les immatriculations (4):
+  - AQUITANIA (Boyacá): aucune immatriculation dans le parc automobile, aucun site de l'institut de la circulation ITBOY.
+  - BARAYA (Huila): aucune immatriculation dans le parc automobile ; un annuaire privé mentionne la fermeture de l'antenne en 2003.
+  - CAMPOALEGRE (Huila): L'institut ITTC est répertorié mais n'a pas certifié de janvier à juillet 2026 ; le parc automobile ne contient aucune immatriculation.
+  - LA UNION (Antioquia): dernières immatriculations dans le parc automobile en 2004.
+- La règle de base continue de s'appliquer aux autres municipios. ARANZAZU (Caldas) est le seul d'entre eux sans nouvelles immatriculations en 2026 (dernières en 2024) et reste actif.
+- En cas de plusieurs graphies pour le même municipio, seule celle qui compte le plus d'URL de photos dans le catalogue est active (9 municipios). Les 11 autres sont inactives : 10 formes plus rarement attestées dans le catalogue et B/BMEJA, qui ne figure que sur Global License Plates. La date du catalogue ne convient pas pour cela, car elle figure à côté de l'auteur du téléversement et n'atteste aucune année d'émission. La forme émise aujourd'hui n'est attestée dans aucun de ces cas :
+  - Barrancabermeja: actif B/BERMEJA; inactif B/BMEJA
+  - Ciudad Bolívar: actif C. BOLIVAR; inactif CIUDAD BOLIVAR
+  - Floridablanca: actif FLORIDABLANCA; inactif FDA. BLANCA
+  - Puerto Asís: actif PTO. ASIS; inactif PUERTO ASIS
+  - Santa Rosa de Cabal: actif S. ROSA CABAL; inactif STA. R. CABAL, STA. ROSA CABAL, STA R. DE CABAL
+  - Santa Fé de Antioquia: actif STAFE DE ANT.; inactif STAFE ANT.
+  - Socorro: actif SOCORRO; inactif EL SOCORRO
+  - Villa de Leyva: actif VILLADELEYVA; inactif V. DE LEYVA
+  - Villavicencio: actif VILLAVICENCIO; inactif V/VICENCIO
+- Bogotá: BOGOTA D.C. est actif ; BOGOTA D.E. et STFE DE BOGOTA sont historiques d'après les périodes attestées. Les deux figurent aussi dans le catalogue.
+
+**Lignes du catalogue écartées (17 sur 247):**
+- Texte de plaque sans URL de photo (1): EL GUAMO (Guamo, Tolima).
+- Sans texte de plaque et sans URL de photo (16): AMBORCO-PALERMO (HUILA), BOLIVAR (CAUCA), CAREPA (ANTIOQUIA), CONVENCION (NORTE DE SANTANDER), EL ALISAL (ARAUCA), LA MACARENA (META), LERIDA (TOLIMA), MAICAO (GUAJIRA), MALAMBO (ATLANTICO), PUERTO INIRIDA (GUAINIA), ROVIRA (TOLIMA), SAN JOSE DEL GUAVIARE (GUAVIARE), SAN VICENTE DEL CAGUAN (CAQUETA), SANTA ROSA DEL SUR (BOLIVAR), SARAVENA (ARAUCA), TARQUI (HUILA).
+- Aucune ligne n'a été écartée pour un texte de plaque peu clair ou ambigu.
+
+**Historique, impossible à recenser sous forme de liste complète:**
+- Avant 1972, les departamentos et les municipios émettaient leurs propres plaques. 1967–1972 : une lettre pour les capitales de departamento, deux pour les bureaux municipaux de la circulation. Pas de liste complète des lettres.
+- 1972–1988, plaques noires : deux lettres superposées désignaient la ville. Seuls AA Bogotá, KA Medellín et H pour l'Eje Cafetero ou l'ancien Caldas sont attestés plusieurs fois. Pour le service public, Carros y Clásicos cite S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Ce n'est pas une correspondance complète.
+- À partir de 1988, d'abord des séries initiales liées aux villes (entre autres BAA Bogotá, MLA Medellín, CAA Cali). Abandonnées plus tard.
+- Légendes de Bogotá: BOGOTA D.E. jusqu'en 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. depuis 2000.
 
 **Lacunes:**
-- La liste des collectionneurs sur authorandbookinfo.com est incomplète, contient des espaces et des affectations OU et n'a pas été adoptée.
-- Un article d convened Un article d'El Tiempo (2025) mentionne d'autres lettres individuelles, mais les caractérise comme jamais uniformes ou complètement officiels et a été créé avec le soutien de l'IA. Non adopté.
-- Les panneaux de convened Carthagène peuvent dire taraudina au-dessus de la série et COLOMBIE ci-dessous; Il s'agit d'une variante de conception, pas d'une deuxième liste de codes.
+- Une légende manque pour 79 des 292 municipios actifs selon le RUNT (bureau de la circulation certifiant ou nouvelles immatriculations en 2026). Les graphies plus récentes depuis environ 2010 sont à peine recensées.
+- Il n'est pas officiellement confirmé qu'une graphie marquée comme active soit encore émise aujourd'hui sous cette forme exacte.
+- La liste de collectionneurs sur authorandbookinfo.com est incomplète, contient des blancs et des correspondances alternatives, et n'a pas été reprise.
+- Un article d'El Tiempo (2025) cite d'autres lettres isolées, mais les signale comme jamais uniformes ni entièrement officielles, et a été rédigé avec l'aide de l'IA. Non repris.
+- Les plaques de Cartagena peuvent porter CARTAGENA au-dessus de la série et COLOMBIA en bas ; il s'agit d'une variante de présentation, pas d'une seconde liste de codes.
 
 Sources: [CO](../../sources/CO.md)
 
@@ -387,19 +426,266 @@ Sources: [VE](../../sources/VE.md)
 
 # Sources CO
 
-- XXOLD0XX
-- -https://es.wikipedia.org/wiki/Matr%C3%ADcula_(autom%C3%B3viles Geneva
-- https://es.wikipedia.org/wiki/Anexo:Matr%C3%ADculas_automovil%C3%ADsticas_de_Colombiagovernmental
-- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Colombiagovernmental
-- https://globallicenseplates.com/en/countries/colombia/region-codes/governmental
-- https://globallicenseplates.com/es/countries/colombia/governmental
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- https://www.museodeltransporte.co/post/placasgovernmental
-- XXOLD0XX
-- XXOLD0XX
+- http://www.itboy.gov.co/attachments/article/1267/1267_ANEXO%20No.%203.pdf
+- https://es.wikipedia.org/wiki/Matr%C3%ADcula_(autom%C3%B3viles)
+- https://es.wikipedia.org/wiki/Anexo:Matr%C3%ADculas_automovil%C3%ADsticas_de_Colombia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Colombia
+- https://globallicenseplates.com/en/countries/colombia/region-codes/
+- https://globallicenseplates.com/es/countries/colombia/
+- https://matriculasdelmundo.com/colombia.html
+- https://www.eltiempo.com/economia/cuando-se-empezaron-a-usar-las-placas-en-los-carros-790482
+- https://www.eltiempo.com/cultura/gente/que-revela-la-primera-letra-de-las-placas-en-colombia-el-codigo-oculto-de-su-lugar-de-matricula-3461185
+- https://www.carrosyclasicos.com/cronicas/item/2089-historia-de-las-placas-colombianas
+- https://www.museodeltransporte.co/post/placas
+- http://authorandbookinfo.com/kingkong/where/co.htm
+- http://www.worldlicenseplates.com/world/SA_COLO.html
+
+## Catalogue de collectionneurs et recoupement
+- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (catalogue de collectionneurs, texte de plaque)
+- https://www.flickr.com/groups/placas/ (groupe Flickr du catalogue)
+- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (bureaux de la circulation RUNT, uniquement pour `is_active`)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (parc automobile RUNT, nouvelles immatriculations 2026 à Mariquita, Tuluá et Tunja)
+- https://simutsas.com/tarifas/ (Tuluá, frais 2026 de première immatriculation)
+- https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, première immatriculation)
+- https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, bureau de la circulation)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (sites ITBOY, sans Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, fermeture 2003)
+- https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
+- https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, noms officiels)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (projet de loi archivé visant à supprimer la légende de lieu)
+- https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
+
+## Justificatifs par légende
+- ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
+- AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
+- AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/
+- AGUAZUL (Aguazul, Casanare): http://www.flickr.com/photos/28970769@N02/4385047379
+- ALVARADO (Alvarado, Tolima): http://www.flickr.com/photos/gerente/2532438412/
+- ANDALUCIA (Andalucía, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559559670
+- ANDES (Andes, Antioquia): http://www.flickr.com/photos/pattoncito/5379789560/
+- ANSERMA (Anserma, Caldas): http://www.flickr.com/photos/gerente/2532418502/
+- APARTADO (Apartadó, Antioquia): http://www.flickr.com/photos/pattoncito/2665555852/
+- AQUITANIA (Aquitania, Boyacá): http://www.flickr.com/photos/pattoncito/7170663099
+- ARACATACA (Aracataca, Magdalena): http://www.flickr.com/photos/gerente/2480009108/
+- ARANZAZU (Aranzazu, Caldas): http://www.flickr.com/photos/28970769@N02/3437136442/
+- ARAUCA (Arauca, Arauca): http://www.flickr.com/photos/28970769@N02/3436298259
+- ARJONA (Arjona, Bolívar): http://www.flickr.com/photos/gerente/2477737374/
+- ARMENIA (Armenia, Quindío): http://www.flickr.com/photos/pattoncito/5671132269/
+- ARMERO/GUAYABAL (Armero, Tolima): http://www.flickr.com/photos/pattoncito/2829835921/
+- BARANOA (Baranoa, Atlántico): http://www.flickr.com/photos/pattoncito/3641525158/
+- BARAYA (Baraya, Huila): http://www.flickr.com/photos/14999691@N00/2800988907/
+- BARBOSA (Barbosa, Antioquia): http://www.flickr.com/photos/36824071@N04/3454127706/
+- BARBOSA (Barbosa, Santander): http://www.flickr.com/photos/pattoncito/2805457022/
+- B/BERMEJA (Barrancabermeja, Santander): http://www.flickr.com/photos/pattoncito/2505232927/
+- B/BMEJA (Barrancabermeja, Santander): https://globallicenseplates.com/en/countries/colombia/region-codes/
+- BARRANQUILLA (Barranquilla, Atlántico): http://www.flickr.com/photos/gerente/2475676507/
+- BELEN (Belén de los Andaquíes, Caquetá): http://www.flickr.com/photos/pattoncito/3730628651
+- BELLO (Bello, Antioquia): http://www.flickr.com/photos/pattoncito/2665822794
+- BOGOTA D.C. (Bogotá, D.C., Colombie): http://www.flickr.com/photos/pattoncito/2471478157/
+- BOGOTA D.E. (Bogotá, D.C., Colombie): http://www.flickr.com/photos/pattoncito/5470498248/
+- STFE DE BOGOTA (Bogotá, D.C., Colombie): http://www.flickr.com/photos/pattoncito/2471461421/
+- BOSCONIA (Bosconia, Cesar): http://www.flickr.com/photos/28970769@N02/3436295717/
+- BUCARAMANGA (Bucaramanga, Santander): http://www.flickr.com/photos/pattoncito/2472312100/
+- BUENAVENTURA (Buenaventura, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2894931415/
+- BUESACO (Buesaco, Nariño): http://www.flickr.com/photos/28970769@N02/4281597995
+- BUGA (Guadalajara de Buga, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2558760383
+- CAICEDONIA (Caicedonia, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2492380491
+- CALARCA (Calarcá, Quindío): http://www.flickr.com/photos/proximacosecha/2554793188/
+- CALDAS (Caldas, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754518/
+- CALI (Santiago de Cali, Valle del Cauca): http://www.flickr.com/photos/vik407/1589351525/
+- CAMPOALEGRE (Campoalegre, Huila): http://www.flickr.com/photos/pattoncito/2657131569/
+- CALOTO (Caloto, Cauca): http://www.flickr.com/photos/aposada/3285191534
+- CANDELARIA (Candelaria, Valle del Cauca): http://www.flickr.com/photos/pattoncito/3770197359
+- CAQUEZA (Cáqueza, Cundinamarca): http://www.flickr.com/photos/pattoncito/2797811397
+- CARMEN BOL. (El Carmen de Bolívar, Bolívar): http://www.flickr.com/photos/gerente/2534877208/
+- CARTAGENA (Cartagena de Indias, Bolívar): http://www.flickr.com/photos/pattoncito/5470497956/
+- CARTAGO (Cartago, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2496821277/
+- CAUCASIA (Caucasia, Antioquia): http://www.flickr.com/photos/pattoncito/5379790230/
+- CERETE (Cereté, Córdoba): http://www.flickr.com/photos/gerente/2534087965/
+- CHACHAGUI (Chachagüí, Nariño): http://www.flickr.com/photos/aposada/3344231772/
+- CHAPARRAL (Chaparral, Tolima): http://www.flickr.com/photos/pattoncito/3770478332/
+- CHARALA (Charalá, Santander): http://www.flickr.com/photos/pattoncito/4870952174
+- CHIA (Chía, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471542175/
+- CHINCHINA (Chinchiná, Caldas): http://www.flickr.com/photos/proximacosecha/2635312486/
+- CHINU (Chinú, Córdoba): http://www.flickr.com/photos/gerente/2506086456/
+- CHIQUINQUIRA (Chiquinquirá, Boyacá): http://www.flickr.com/photos/pattoncito/3391150583/
+- CHOCONTA (Chocontá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2744622881/
+- CIENAGA (Ciénaga, Magdalena): http://www.flickr.com/photos/gerente/2506051050/
+- CIRCASIA (Circasia, Quindío): http://www.flickr.com/photos/gerente/2548760861/
+- C. BOLIVAR (Ciudad Bolívar, Antioquia): http://www.flickr.com/photos/13254483@N04/2655926667/
+- CIUDAD BOLIVAR (Ciudad Bolívar, Antioquia): http://www.flickr.com/photos/pattoncito/5379790190/
+- CLEMENCIA (Clemencia, Bolívar): http://www.flickr.com/photos/30196265@N02/2941316705
+- CODAZZI (Agustín Codazzi, Cesar): http://www.flickr.com/photos/28970769@N02/3679640939/
+- COMBITA (Cómbita, Boyacá): http://www.flickr.com/photos/pattoncito/2472345960/
+- COPACABANA (Copacabana, Antioquia): http://www.flickr.com/photos/36824071@N04/3907122026
+- COROZAL (Corozal, Sucre): http://www.flickr.com/photos/gerente/2480008468/
+- COTA (Cota, Cundinamarca): http://www.flickr.com/photos/pattoncito/2797807191/
+- CUCUTA (San José de Cúcuta, Norte de Santander): http://www.flickr.com/photos/pattoncito/2805435006/
+- DOSQUEBRADAS (Dosquebradas, Risaralda): http://www.flickr.com/photos/proximacosecha/2680893520
+- DUITAMA (Duitama, Boyacá): http://www.flickr.com/photos/pattoncito/2472282480/
+- EL BANCO (El Banco, Magdalena): http://www.flickr.com/photos/28970769@N02/4141432927
+- EL BORDO (Patía, Cauca): http://www.flickr.com/photos/28970769@N02/4281564705
+- EL CERRITO (El Cerrito, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559565534/
+- EL ROSAL (El Rosal, Cundinamarca): http://www.flickr.com/photos/28970769@N02/2956317159/
+- EL TAMBO (El Tambo, Cauca): http://www.flickr.com/photos/28970769@N02/4281630121
+- EL ZULIA (El Zulia, Norte de Santander): http://www.flickr.com/photos/pattoncito/3010004674/
+- ENVIGADO (Envigado, Antioquia): http://www.flickr.com/photos/pattoncito/2471539657/
+- ESPINAL (Espinal, Tolima): http://www.flickr.com/photos/proximacosecha/2570941255/
+- FACATATIVA (Facatativá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471501825
+- FLORENCIA (Florencia, Caquetá): http://www.flickr.com/photos/14999691@N00/2545980798/
+- FLORIDA (Florida, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559582072
+- FDA. BLANCA (Floridablanca, Santander): http://www.flickr.com/photos/pattoncito/5845913195/
+- FLORIDABLANCA (Floridablanca, Santander): http://www.flickr.com/photos/pattoncito/2506061844/
+- FRESNO (Fresno, Tolima): http://www.flickr.com/photos/28970769@N02/3202287802/
+- FRONTINO (Frontino, Antioquia): http://www.flickr.com/photos/36824071@N04/6011456639
+- FUNDACION (Fundación, Magdalena): http://www.flickr.com/photos/28970769@N02/4141421331
+- FUNZA (Funza, Cundinamarca): http://www.flickr.com/photos/pattoncito/4938144204/
+- FUSAGASUGA (Fusagasugá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2493214272/
+- GALAPA (Galapa, Atlántico): http://www.flickr.com/photos/gerente/2505221187/
+- GARZON (Garzón, Huila): http://www.flickr.com/photos/14999691@N00/2864631688
+- GIRARDOT (Girardot, Cundinamarca): http://www.flickr.com/photos/pattoncito/2798659698/
+- GIRARDOTA (Girardota, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754658/
+- GIRON (Girón, Santander): http://www.flickr.com/photos/pattoncito/2506062156/
+- GRANADA (Granada, Meta): http://www.flickr.com/photos/28970769@N02/3402130037
+- GUACARI (Guacarí, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2558729399/
+- GUACHUCAL (Guachucal, Nariño): http://www.flickr.com/photos/madame_web/2721842583
+- GUADALUPE (Guadalupe, Huila): http://www.flickr.com/photos/14999691@N00/2800989755/
+- GUAMAL (Guamal, Meta): http://www.flickr.com/photos/28970769@N02/2942575265/
+- GUAMO (Guamo, Tolima): http://www.flickr.com/photos/pattoncito/2551643365/
+- GUARNE (Guarne, Antioquia): http://www.flickr.com/photos/36824071@N04/3446617600/
+- GUATEQUE (Guateque, Boyacá): http://www.flickr.com/photos/pattoncito/2492388503/
+- HATONUEVO (Hatonuevo, La Guajira): http://www.flickr.com/photos/pattoncito/3067403834
+- HONDA (Honda, Tolima): http://www.flickr.com/photos/pattoncito/2537885028/
+- IBAGUE (Ibagué, Tolima): http://www.flickr.com/photos/pattoncito/2111574217/
+- IMUES (Imués, Nariño): http://www.flickr.com/photos/pattoncito/2657131417/
+- IPIALES (Ipiales, Nariño): http://www.flickr.com/photos/proximacosecha/2900200156/
+- ISTMINA (Istmina, Chocó): https://www.flickr.com/photos/123874280@N02/14000921915/
+- ITAGUI (Itagüí, Antioquia): http://www.flickr.com/photos/pattoncito/2665823596/
+- JAMUNDI (Jamundí, Valle del Cauca): http://www.flickr.com/photos/vik407/2499558967/
+- LA CALERA (La Calera, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471532555/
+- LA CEJA (La Ceja, Antioquia): http://www.flickr.com/photos/pattoncito/5379186463/
+- LA DORADA (La Dorada, Caldas): http://www.flickr.com/photos/pattoncito/2492367325/
+- LA ESTRELLA (La Estrella, Antioquia): http://www.flickr.com/photos/pattoncito/2633057477/
+- LA PAZ (La Paz, Cesar): http://www.flickr.com/photos/13254483@N04/2657972950/
+- LA PLATA (La Plata, Huila): http://www.flickr.com/photos/14999691@N00/2863797475/
+- LA TEBAIDA (La Tebaida, Quindío): http://www.flickr.com/photos/pattoncito/3770217131
+- LA UNION (La Unión, Antioquia): http://www.flickr.com/photos/28970769@N02/3188203177/
+- LA UNION V. (La Unión, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2565524147
+- LA VIRGINIA (La Virginia, Risaralda): http://www.flickr.com/photos/proximacosecha/2559568456
+- LETICIA (Leticia, Amazonas): http://flickr.com/photos/28970769@N02/2833572931/
+- LIBANO (Líbano, Tolima): http://www.flickr.com/photos/28970769@N02/2937658319/
+- LORICA (Lorica, Córdoba): http://www.flickr.com/photos/gerente/2534891428/
+- LOS PATIOS (Los Patios, Norte de Santander): http://www.flickr.com/photos/nomeacuerdo/3229184811
+- MAGANGUE (Magangué, Bolívar): http://www.flickr.com/photos/gerente/2513839705/
+- MALAGA (Málaga, Santander): http://www.flickr.com/photos/pattoncito/2506062336/
+- MANIZALES (Manizales, Caldas): http://www.flickr.com/photos/pattoncito/2471491961/
+- MANZANARES (Manzanares, Caldas): http://www.flickr.com/photos/pattoncito/3024170208/
+- MARINILLA (Marinilla, Antioquia): http://www.flickr.com/photos/28970769@N02/3436336155/
+- MARIQUITA (San Sebastián de Mariquita, Tolima): http://www.flickr.com/photos/28970769@N02/3436210253/
+- MEDELLIN (Medellín, Antioquia): http://www.flickr.com/photos/pattoncito/2665001685
+- MELGAR (Melgar, Tolima): http://www.flickr.com/photos/pattoncito/2785429042
+- MIRAFLORES (Miraflores, Boyacá): http://www.flickr.com/photos/pattoncito/3641453366/
+- MIRANDA (Miranda, Cauca): http://www.flickr.com/photos/proximacosecha/2570943259/
+- MOCOA (Mocoa, Putumayo): http://www.flickr.com/photos/pattoncito/2657131599/
+- MOMPOS (Santa Cruz de Mompox, Bolívar): http://www.flickr.com/photos/gerente/2505221563/
+- MONIQUIRA (Moniquirá, Boyacá): http://www.flickr.com/photos/pattoncito/3383232807/
+- MONTERIA (Montería, Córdoba): http://www.flickr.com/photos/gerente/2506052952/
+- MOSQUERA (Mosquera, Cundinamarca): http://www.flickr.com/photos/pattoncito/2492383203/
+- NARINO N. (Nariño, Nariño): http://www.flickr.com/photos/madame_web/2722683044/
+- NEIVA (Neiva, Huila): http://www.flickr.com/photos/pattoncito/2505231657/
+- NOBSA (Nobsa, Boyacá): http://www.flickr.com/photos/pattoncito/2882211209/
+- OCAÑA (Ocaña, Norte de Santander): http://www.flickr.com/photos/pattoncito/3354678906/
+- ORITO (Orito, Putumayo): http://www.flickr.com/photos/pattoncito/4870925496
+- PACHO (Pacho, Cundinamarca): http://www.flickr.com/photos/pattoncito/7677271230/
+- PAIPA (Paipa, Boyacá): http://www.flickr.com/photos/pattoncito/3384103242/
+- PALERMO (Palermo, Huila): http://www.flickr.com/photos/pattoncito/2493207154/
+- PALMIRA (Palmira, Valle del Cauca): http://www.flickr.com/photos/pattoncito/5385195403/
+- PAMPLONA (Pamplona, Norte de Santander): http://www.flickr.com/photos/pattoncito/2472421030/
+- PASTO (Pasto, Nariño): http://www.flickr.com/photos/madame_web/2566111617
+- PAUJIL (El Paujíl, Caquetá): http://www.flickr.com/photos/pattoncito/4870938988
+- PEREIRA (Pereira, Risaralda): http://www.flickr.com/photos/pattoncito/5385195199/
+- PIEDECUESTA (Piedecuesta, Santander): http://www.flickr.com/photos/pattoncito/2505232119/
+- PIENDAMO (Piendamó-Tunía, Cauca): http://www.flickr.com/photos/aposada/3372893472/
+- PITALITO (Pitalito, Huila): http://www.flickr.com/photos/14999691@N00/2800988591/
+- PLANETA RICA (Planeta Rica, Córdoba): http://www.flickr.com/photos/gerente/2548759777/
+- PLATO (Plato, Magdalena): http://www.flickr.com/photos/gerente/2940026161
+- POPAYAN (Popayán, Cauca): http://www.flickr.com/photos/proximacosecha/2559576576
+- PRADERA (Pradera, Valle del Cauca): http://www.flickr.com/photos/28970769@N02/3201446009/
+- PTO. ASIS (Puerto Asís, Putumayo): http://www.flickr.com/photos/proximacosecha/2571764650/
+- PUERTO ASIS (Puerto Asís, Putumayo): http://www.flickr.com/photos/28970769@N02/2937651551/
+- PUERTO BERRIO (Puerto Berrío, Antioquia): http://www.flickr.com/photos/pattoncito/5469904039/
+- PTO. BOYACA (Puerto Boyacá, Boyacá): http://www.flickr.com/photos/pattoncito/4870966166
+- PTO. CARREÑO (Puerto Carreño, Vichada): http://www.flickr.com/photos/34875924@N07/5355309400/
+- PTO. COLOMBIA (Puerto Colombia, Atlántico): http://www.flickr.com/photos/pattoncito/2472321928/
+- PTO TEJADA (Puerto Tejada, Cauca): http://www.flickr.com/photos/proximacosecha/2654145678/
+- PUPIALES (Pupiales, Nariño): http://www.flickr.com/photos/28970769@N02/4281573875
+- PURIFICACION (Purificación, Tolima): http://www.flickr.com/photos/fabricadecosas/2550555826/
+- QUIBDO (Quibdó, Chocó): http://www.flickr.com/photos/pattoncito/5470497368/
+- QUIMBAYA (Quimbaya, Quindío): http://www.flickr.com/photos/proximacosecha/2680077769/
+- RAMIRIQUI (Ramiriquí, Boyacá): http://www.flickr.com/photos/pattoncito/2472414756/
+- RESTREPO (Restrepo, Meta): http://www.flickr.com/photos/pattoncito/2493216796/
+- RICAURTE (Ricaurte, Cundinamarca): http://www.flickr.com/photos/pattoncito/2497644434/
+- RIOHACHA (Riohacha, La Guajira): http://www.flickr.com/photos/gerente/2505221393/
+- RIONEGRO (Rionegro, Antioquia): http://www.flickr.com/photos/pattoncito/5379788828/
+- RIOSUCIO (Riosucio, Caldas): http://www.flickr.com/photos/28970769@N02/3201437859
+- RIVERA (Rivera, Huila): http://www.flickr.com/photos/pattoncito/5469903687/
+- ROLDANILLO (Roldanillo, Valle del Cauca): http://www.flickr.com/photos/vik407/2499559711/
+- SABANAGRANDE (Sabanagrande, Atlántico): http://www.flickr.com/photos/gerente/3267920596
+- SABANETA (Sabaneta, Antioquia): http://www.flickr.com/photos/36824071@N04/3391663121/
+- SABOYA (Saboyá, Boyacá): http://www.flickr.com/photos/pattoncito/3391104215/
+- SAHAGUN (Sahagún, Córdoba): http://www.flickr.com/photos/gamgeek/2953346336/
+- SALAMINA (Salamina, Caldas): http://www.flickr.com/photos/pattoncito/4870318381
+- SAMANIEGO (Samaniego, Nariño): http://www.flickr.com/photos/58501026@N05/5959652851
+- SAMPUES (Sampués, Sucre): http://www.flickr.com/photos/28970769@N02/3437158660/
+- EL SANTUARIO (El Santuario, Antioquia): http://www.flickr.com/photos/36824071@N04/4889725090
+- S. ANDRES ISLA (San Andrés, Archipiélago de San Andrés, Providencia y Santa Catalina): http://www.flickr.com/photos/gerente/2616165332/
+- SAN GIL (San Gil, Santander): http://www.flickr.com/photos/pattoncito/2506061660/
+- SAN JUAN NEP (San Juan Nepomuceno, Bolívar): http://www.flickr.com/photos/pattoncito/3067518444
+- S. V. CHUCURI (San Vicente de Chucurí, Santander): http://www.flickr.com/photos/28970769@N02/3437076528/
+- SANDONA (Sandoná, Nariño): http://www.flickr.com/photos/proximacosecha/2680881196
+- SANTA MARTA (Santa Marta, Magdalena): http://www.flickr.com/photos/gerente/2480008734/
+- S. ROSA CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/pattoncito/2505231255/
+- STA. R. CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/28970769@N02/3379685542/
+- STA. ROSA CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/proximacosecha/2559587584
+- STA R. DE CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/pattoncito/5883041611
+- STA. ROSA OSOS (Santa Rosa de Osos, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754782/
+- STA ROSA VTBO (Santa Rosa de Viterbo, Boyacá): http://www.flickr.com/photos/pattoncito/3067508438
+- STAFE DE ANT. (Santa Fé de Antioquia, Antioquia): http://www.flickr.com/photos/pattoncito/5604334471
+- STAFE ANT. (Santa Fé de Antioquia, Antioquia): http://www.flickr.com/photos/pattoncito/4870931868
+- S. QUILICHAO (Santander de Quilichao, Cauca): http://www.flickr.com/photos/aposada/3285191536/
+- SEVILLA (Sevilla, Valle del Cauca): http://www.flickr.com/photos/28177474@N06/2629666408
+- SINCELEJO (Sincelejo, Sucre): http://www.flickr.com/photos/gerente/2505222395/
+- SOACHA (Soacha, Cundinamarca): http://www.flickr.com/photos/vik407/2040740566/
+- SOATA (Soatá, Boyacá): http://www.flickr.com/photos/pattoncito/2927505992/
+- SOCORRO (Socorro, Santander): http://www.flickr.com/photos/pattoncito/2505232773/
+- EL SOCORRO (Socorro, Santander): http://www.flickr.com/photos/gerente/2549587044/
+- SOGAMOSO (Sogamoso, Boyacá): http://www.flickr.com/photos/pattoncito/2472357420/
+- SOLEDAD (Soledad, Atlántico): http://www.flickr.com/photos/pattoncito/3066974248/
+- SONSON (Sonsón, Antioquia): http://flickr.com/photos/fabricadecosas/2510951499
+- TIMANA (Timaná, Huila): http://www.flickr.com/photos/14999691@N00/2800989525/
+- TIMBIO (Timbío, Cauca): http://www.flickr.com/photos/proximacosecha/2650581951/
+- TULUA (Tuluá, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559573828
+- TUMACO (San Andrés de Tumaco, Nariño): http://www.flickr.com/photos/pattoncito/2971932914
+- TUNJA (Tunja, Boyacá): http://www.flickr.com/photos/pattoncito/2471494721/
+- TUQUERRES (Túquerres, Nariño): http://www.flickr.com/photos/madame_web/2581922450
+- TURBACO (Turbaco, Bolívar): http://www.flickr.com/photos/gerente/2477737728
+- TURBO (Turbo, Antioquia): http://www.flickr.com/photos/28970769@N02/4385868982
+- UBATE (Villa de San Diego de Ubaté, Cundinamarca): http://www.flickr.com/photos/pattoncito/2518760506
+- URRAO (Urrao, Antioquia): http://www.flickr.com/photos/36824071@N04/5056296330
+- VALLEDUPAR (Valledupar, Cesar): http://www.flickr.com/photos/pattoncito/3009846488
+- VELEZ (Vélez, Santander): http://www.flickr.com/photos/pattoncito/2537875854/
+- VILLADELEYVA (Villa de Leyva, Boyacá): http://www.flickr.com/photos/pattoncito/3384048276/
+- V. DE LEYVA (Villa de Leyva, Boyacá): http://www.flickr.com/photos/pattoncito/3391002535
+- V. DEL ROSARIO (Villa del Rosario, Norte de Santander): http://www.flickr.com/photos/pattoncito/4870965464
+- VILLAMARIA (Villamaría, Caldas): http://www.flickr.com/photos/pattoncito/3769947393
+- V/VICENCIO (Villavicencio, Meta): http://www.flickr.com/photos/pattoncito/2493211682/
+- VILLAVICENCIO (Villavicencio, Meta): http://www.flickr.com/photos/pattoncito/2805452350/
+- VILLETA (Villeta, Cundinamarca): http://www.flickr.com/photos/pattoncito/2497641880
+- YARUMAL (Yarumal, Antioquia): http://www.flickr.com/photos/36824071@N04/3454127562/
+- YOPAL (Yopal, Casanare): http://www.flickr.com/photos/35670539@N04/3302680886/
+- YUMBO (Yumbo, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2492403523/
+- ZARZAL (Zarzal, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2553866665
+- ZIPAQUIRA (Zipaquirá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2537026231/
 
 ### Équateur (EC)
 
@@ -20658,6 +20944,236 @@ Sources: [VE](../../sources/VE.md)
 | CL | X | prefix | letters | Región de La Araucanía | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. |
 | CL | Y | prefix | letters | Región de Los Lagos | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. À l'époque, Los Lagos englobait aussi l'actuelle Los Ríos ; les sources citent les deux régions actuelles. |
 | CL | Z | prefix | letters | Región de Aysén del General Carlos Ibáñez del Campo y Región de Magallanes | Chile | non | Historique 1981–1984. Première lettre des plaques municipales. Une seule lettre pour les deux régions. |
+| CO | ACACIAS | suffix | letters | Acacías | Meta | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | AGUACHICA | suffix | letters | Aguachica | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | AGUADAS | suffix | letters | Aguadas | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | AGUAZUL | suffix | letters | Aguazul | Casanare | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ALVARADO | suffix | letters | Alvarado | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ANDALUCIA | suffix | letters | Andalucía | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ANDES | suffix | letters | Andes | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ANSERMA | suffix | letters | Anserma | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | APARTADO | suffix | letters | Apartadó | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | AQUITANIA | suffix | letters | Aquitania | Boyacá | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
+| CO | ARACATACA | suffix | letters | Aracataca | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ARANZAZU | suffix | letters | Aranzazu | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ARAUCA | suffix | letters | Arauca | Arauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ARJONA | suffix | letters | Arjona | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ARMENIA | suffix | letters | Armenia | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ARMERO/GUAYABAL | suffix | letters | Armero | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BARANOA | suffix | letters | Baranoa | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BARAYA | suffix | letters | Baraya | Huila | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
+| CO | BARBOSA | suffix | letters | Barbosa | Antioquia | oui | Même texte dans plusieurs departamentos. Graphie issue du catalogue de collectionneurs. |
+| CO | BARBOSA | suffix | letters | Barbosa | Santander | oui | Même texte dans plusieurs departamentos. Graphie issue du catalogue de collectionneurs. |
+| CO | B/BERMEJA | suffix | letters | Barrancabermeja | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | B/BMEJA | suffix | letters | Barrancabermeja | Santander | non | Autre graphie, attestée sur Global License Plates ; forme émise aujourd'hui non attestée. |
+| CO | BARRANQUILLA | suffix | letters | Barranquilla | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BELEN | suffix | letters | Belén de los Andaquíes | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BELLO | suffix | letters | Bello | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BOGOTA D.C. | suffix | letters | Bogotá, D.C. | Kolumbien | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BOGOTA D.E. | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique jusqu'en 1991. Graphie issue du catalogue de collectionneurs. |
+| CO | STFE DE BOGOTA | suffix | letters | Bogotá, D.C. | Kolumbien | non | Historique 1991–2000. Graphie issue du catalogue de collectionneurs. |
+| CO | BOSCONIA | suffix | letters | Bosconia | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BUCARAMANGA | suffix | letters | Bucaramanga | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BUENAVENTURA | suffix | letters | Buenaventura | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BUESACO | suffix | letters | Buesaco | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | BUGA | suffix | letters | Guadalajara de Buga | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CAICEDONIA | suffix | letters | Caicedonia | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CALARCA | suffix | letters | Calarcá | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CALDAS | suffix | letters | Caldas | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CALI | suffix | letters | Santiago de Cali | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CAMPOALEGRE | suffix | letters | Campoalegre | Huila | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
+| CO | CALOTO | suffix | letters | Caloto | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CANDELARIA | suffix | letters | Candelaria | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CAQUEZA | suffix | letters | Cáqueza | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CARMEN BOL. | suffix | letters | El Carmen de Bolívar | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CARTAGENA | suffix | letters | Cartagena de Indias | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CARTAGO | suffix | letters | Cartago | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CAUCASIA | suffix | letters | Caucasia | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CERETE | suffix | letters | Cereté | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHACHAGUI | suffix | letters | Chachagüí | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHAPARRAL | suffix | letters | Chaparral | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHARALA | suffix | letters | Charalá | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHIA | suffix | letters | Chía | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHINCHINA | suffix | letters | Chinchiná | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHINU | suffix | letters | Chinú | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHIQUINQUIRA | suffix | letters | Chiquinquirá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CHOCONTA | suffix | letters | Chocontá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CIENAGA | suffix | letters | Ciénaga | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CIRCASIA | suffix | letters | Circasia | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | C. BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | CIUDAD BOLIVAR | suffix | letters | Ciudad Bolívar | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | CLEMENCIA | suffix | letters | Clemencia | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CODAZZI | suffix | letters | Agustín Codazzi | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | COMBITA | suffix | letters | Cómbita | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | COPACABANA | suffix | letters | Copacabana | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | COROZAL | suffix | letters | Corozal | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | COTA | suffix | letters | Cota | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | CUCUTA | suffix | letters | San José de Cúcuta | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | DOSQUEBRADAS | suffix | letters | Dosquebradas | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | DUITAMA | suffix | letters | Duitama | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL BANCO | suffix | letters | El Banco | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL BORDO | suffix | letters | Patía | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL CERRITO | suffix | letters | El Cerrito | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL ROSAL | suffix | letters | El Rosal | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL TAMBO | suffix | letters | El Tambo | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL ZULIA | suffix | letters | El Zulia | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ENVIGADO | suffix | letters | Envigado | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ESPINAL | suffix | letters | Espinal | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FACATATIVA | suffix | letters | Facatativá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FLORENCIA | suffix | letters | Florencia | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FLORIDA | suffix | letters | Florida | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FDA. BLANCA | suffix | letters | Floridablanca | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | FLORIDABLANCA | suffix | letters | Floridablanca | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | FRESNO | suffix | letters | Fresno | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FRONTINO | suffix | letters | Frontino | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FUNDACION | suffix | letters | Fundación | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FUNZA | suffix | letters | Funza | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | FUSAGASUGA | suffix | letters | Fusagasugá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GALAPA | suffix | letters | Galapa | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GARZON | suffix | letters | Garzón | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GIRARDOT | suffix | letters | Girardot | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GIRARDOTA | suffix | letters | Girardota | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GIRON | suffix | letters | Girón | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GRANADA | suffix | letters | Granada | Meta | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUACARI | suffix | letters | Guacarí | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUACHUCAL | suffix | letters | Guachucal | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUADALUPE | suffix | letters | Guadalupe | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUAMAL | suffix | letters | Guamal | Meta | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUAMO | suffix | letters | Guamo | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUARNE | suffix | letters | Guarne | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | GUATEQUE | suffix | letters | Guateque | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | HATONUEVO | suffix | letters | Hatonuevo | La Guajira | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | HONDA | suffix | letters | Honda | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | IBAGUE | suffix | letters | Ibagué | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | IMUES | suffix | letters | Imués | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | IPIALES | suffix | letters | Ipiales | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ISTMINA | suffix | letters | Istmina | Chocó | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ITAGUI | suffix | letters | Itagüí | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | JAMUNDI | suffix | letters | Jamundí | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA CALERA | suffix | letters | La Calera | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA CEJA | suffix | letters | La Ceja | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA DORADA | suffix | letters | La Dorada | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA ESTRELLA | suffix | letters | La Estrella | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA PAZ | suffix | letters | La Paz | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA PLATA | suffix | letters | La Plata | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA TEBAIDA | suffix | letters | La Tebaida | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA UNION | suffix | letters | La Unión | Antioquia | non | Aucun bureau de la circulation actuel attesté pour les immatriculations. Graphie issue du catalogue de collectionneurs. |
+| CO | LA UNION V. | suffix | letters | La Unión | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LA VIRGINIA | suffix | letters | La Virginia | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LETICIA | suffix | letters | Leticia | Amazonas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LIBANO | suffix | letters | Líbano | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LORICA | suffix | letters | Lorica | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | LOS PATIOS | suffix | letters | Los Patios | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MAGANGUE | suffix | letters | Magangué | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MALAGA | suffix | letters | Málaga | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MANIZALES | suffix | letters | Manizales | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MANZANARES | suffix | letters | Manzanares | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MARINILLA | suffix | letters | Marinilla | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MARIQUITA | suffix | letters | San Sebastián de Mariquita | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MEDELLIN | suffix | letters | Medellín | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MELGAR | suffix | letters | Melgar | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MIRAFLORES | suffix | letters | Miraflores | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MIRANDA | suffix | letters | Miranda | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MOCOA | suffix | letters | Mocoa | Putumayo | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MOMPOS | suffix | letters | Santa Cruz de Mompox | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MONIQUIRA | suffix | letters | Moniquirá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MONTERIA | suffix | letters | Montería | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | MOSQUERA | suffix | letters | Mosquera | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | NARINO N. | suffix | letters | Nariño | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | NEIVA | suffix | letters | Neiva | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | NOBSA | suffix | letters | Nobsa | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | OCAÑA | suffix | letters | Ocaña | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ORITO | suffix | letters | Orito | Putumayo | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PACHO | suffix | letters | Pacho | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PAIPA | suffix | letters | Paipa | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PALERMO | suffix | letters | Palermo | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PALMIRA | suffix | letters | Palmira | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PAMPLONA | suffix | letters | Pamplona | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PASTO | suffix | letters | Pasto | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PAUJIL | suffix | letters | El Paujíl | Caquetá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PEREIRA | suffix | letters | Pereira | Risaralda | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PIEDECUESTA | suffix | letters | Piedecuesta | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PIENDAMO | suffix | letters | Piendamó-Tunía | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PITALITO | suffix | letters | Pitalito | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PLANETA RICA | suffix | letters | Planeta Rica | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PLATO | suffix | letters | Plato | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | POPAYAN | suffix | letters | Popayán | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PRADERA | suffix | letters | Pradera | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PTO. ASIS | suffix | letters | Puerto Asís | Putumayo | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | PUERTO ASIS | suffix | letters | Puerto Asís | Putumayo | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | PUERTO BERRIO | suffix | letters | Puerto Berrío | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PTO. BOYACA | suffix | letters | Puerto Boyacá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PTO. CARREÑO | suffix | letters | Puerto Carreño | Vichada | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PTO. COLOMBIA | suffix | letters | Puerto Colombia | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PTO TEJADA | suffix | letters | Puerto Tejada | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PUPIALES | suffix | letters | Pupiales | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | PURIFICACION | suffix | letters | Purificación | Tolima | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | QUIBDO | suffix | letters | Quibdó | Chocó | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | QUIMBAYA | suffix | letters | Quimbaya | Quindío | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RAMIRIQUI | suffix | letters | Ramiriquí | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RESTREPO | suffix | letters | Restrepo | Meta | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RICAURTE | suffix | letters | Ricaurte | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RIOHACHA | suffix | letters | Riohacha | La Guajira | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RIONEGRO | suffix | letters | Rionegro | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RIOSUCIO | suffix | letters | Riosucio | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | RIVERA | suffix | letters | Rivera | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ROLDANILLO | suffix | letters | Roldanillo | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SABANAGRANDE | suffix | letters | Sabanagrande | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SABANETA | suffix | letters | Sabaneta | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SABOYA | suffix | letters | Saboyá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SAHAGUN | suffix | letters | Sahagún | Córdoba | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SALAMINA | suffix | letters | Salamina | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SAMANIEGO | suffix | letters | Samaniego | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SAMPUES | suffix | letters | Sampués | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | EL SANTUARIO | suffix | letters | El Santuario | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | S. ANDRES ISLA | suffix | letters | San Andrés | Archipiélago de San Andrés, Providencia y Santa Catalina | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SAN GIL | suffix | letters | San Gil | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SAN JUAN NEP | suffix | letters | San Juan Nepomuceno | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | S. V. CHUCURI | suffix | letters | San Vicente de Chucurí | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SANDONA | suffix | letters | Sandoná | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SANTA MARTA | suffix | letters | Santa Marta | Magdalena | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | S. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | STA. R. CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | STA. ROSA CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | STA R. DE CABAL | suffix | letters | Santa Rosa de Cabal | Risaralda | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | STA. ROSA OSOS | suffix | letters | Santa Rosa de Osos | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | STA ROSA VTBO | suffix | letters | Santa Rosa de Viterbo | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | STAFE DE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | STAFE ANT. | suffix | letters | Santa Fé de Antioquia | Antioquia | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | S. QUILICHAO | suffix | letters | Santander de Quilichao | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SEVILLA | suffix | letters | Sevilla | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SINCELEJO | suffix | letters | Sincelejo | Sucre | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SOACHA | suffix | letters | Soacha | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SOATA | suffix | letters | Soatá | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SOCORRO | suffix | letters | Socorro | Santander | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | EL SOCORRO | suffix | letters | Socorro | Santander | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | SOGAMOSO | suffix | letters | Sogamoso | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SOLEDAD | suffix | letters | Soledad | Atlántico | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | SONSON | suffix | letters | Sonsón | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TIMANA | suffix | letters | Timaná | Huila | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TIMBIO | suffix | letters | Timbío | Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TULUA | suffix | letters | Tuluá | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TUMACO | suffix | letters | San Andrés de Tumaco | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TUNJA | suffix | letters | Tunja | Boyacá | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TUQUERRES | suffix | letters | Túquerres | Nariño | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TURBACO | suffix | letters | Turbaco | Bolívar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | TURBO | suffix | letters | Turbo | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | UBATE | suffix | letters | Villa de San Diego de Ubaté | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | URRAO | suffix | letters | Urrao | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | VALLEDUPAR | suffix | letters | Valledupar | Cesar | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | VELEZ | suffix | letters | Vélez | Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | VILLADELEYVA | suffix | letters | Villa de Leyva | Boyacá | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | V. DE LEYVA | suffix | letters | Villa de Leyva | Boyacá | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | V. DEL ROSARIO | suffix | letters | Villa del Rosario | Norte de Santander | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | VILLAMARIA | suffix | letters | Villamaría | Caldas | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | V/VICENCIO | suffix | letters | Villavicencio | Meta | non | Graphie plus rarement attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | VILLAVICENCIO | suffix | letters | Villavicencio | Meta | oui | Graphie la plus souvent attestée dans le catalogue de collectionneurs ; forme émise aujourd'hui non attestée. |
+| CO | VILLETA | suffix | letters | Villeta | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | YARUMAL | suffix | letters | Yarumal | Antioquia | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | YOPAL | suffix | letters | Yopal | Casanare | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | YUMBO | suffix | letters | Yumbo | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ZARZAL | suffix | letters | Zarzal | Valle del Cauca | oui | Graphie issue du catalogue de collectionneurs. |
+| CO | ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | oui | Graphie issue du catalogue de collectionneurs. |
 | EC | A | prefix | letters | Azuay | Ecuador | oui | Première lettre, correspondant à la province de première immatriculation. |
 | EC | B | prefix | letters | Bolívar | Ecuador | oui | Première lettre, correspondant à la province de première immatriculation. |
 | EC | C | prefix | letters | Carchi | Ecuador | oui | Première lettre, correspondant à la province de première immatriculation. |

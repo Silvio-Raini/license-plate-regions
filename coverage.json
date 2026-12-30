@@ -251,7 +251,6 @@
     "ZM",
     "ZW"
   ],
-  "missing": [],
   "counts": {
     "AD": {
       "records": 0,
@@ -494,8 +493,8 @@
       "continent": "asia"
     },
     "CO": {
-      "records": 0,
-      "active": 0,
+      "records": 230,
+      "active": 213,
       "continent": "south-america"
     },
     "CR": {

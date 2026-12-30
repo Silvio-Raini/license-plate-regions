@@ -13,3 +13,250 @@
 - https://www.museodeltransporte.co/post/placas
 - http://authorandbookinfo.com/kingkong/where/co.htm
 - http://www.worldlicenseplates.com/world/SA_COLO.html
+
+## Sammlerkatalog und Abgleich
+- https://docs.google.com/spreadsheets/d/1-1AgfQi1RigLdLw_znwSLvT2YrpxWrYqEx3g_oC_zLY/export?format=csv (Sammlerkatalog, Schildtext)
+- https://www.flickr.com/groups/placas/ (Flickr-Gruppe zum Katalog)
+- https://www.datos.gov.co/resource/epfm-5fhb.json?$where=tipo_actor='OT'&$limit=50000 (RUNT-Verkehrsämter, nur für `is_active`)
+- https://www.datos.gov.co/Transporte/CRECIMIENTO-DEL-PARQUE-AUTOMOTOR-RUNT2-0/u3vn-bdcy (RUNT-Fahrzeugbestand, Neuzulassungen 2026 in Mariquita, Tuluá und Tunja)
+- https://simutsas.com/tarifas/ (Tuluá, Gebühren 2026 für Erstzulassung)
+- https://transitotunja.com/6-matricula-inicial-vehiculo-servicio-particular/ (Tunja, Erstzulassung)
+- https://sansebastiandemariquita-tolima.gov.co/NuestraAlcaldia/Funcionarios/Paginas/Secretar%C3%ADa-de-Transito-y-Movilidad.aspx (Mariquita, Verkehrsamt)
+- https://www.itboy.gov.co/index.php?Itemid=778&catid=118&id=1626%3Anoticia4&option=com_content&view=article (ITBOY-Standorte, ohne Aquitania)
+- https://tecnoautos.com/actualidad/directorio/secretaria-de-transito-y-transporte-baraya-huila-codigo-dane-41078/ (Baraya, Schließung 2003)
+- https://campoalegre-huila.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/MINISTERIO-DE-TRANSPORTE-RECLASIFICO-EL-TRANSITO-DE-CAMPOALEGRE.aspx (Campoalegre, ITTC 2022)
+- https://www.datos.gov.co/resource/gdxc-w37w.json?$limit=2000 (DANE DIVIPOLA, amtliche Namen)
+- https://www.camara.gov.co/una-placa-un-pais-1750/ (archivierter Gesetzentwurf zur Abschaffung der Ortslegende)
+- https://www.arielapp.co/es/biblioteca/documento/mintransporte-concepto-20261341554491-de-2026-ea8a59dc (Mintransporte 2026, Ficha técnica MT-001)
+
+## Belege je Legende
+- ACACIAS (Acacías, Meta): http://www.flickr.com/photos/pattoncito/2657958778/
+- AGUACHICA (Aguachica, Cesar): http://www.flickr.com/photos/28970769@N02/3666382063/
+- AGUADAS (Aguadas, Caldas): http://www.flickr.com/photos/28970769@N02/3437170262/
+- AGUAZUL (Aguazul, Casanare): http://www.flickr.com/photos/28970769@N02/4385047379
+- ALVARADO (Alvarado, Tolima): http://www.flickr.com/photos/gerente/2532438412/
+- ANDALUCIA (Andalucía, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559559670
+- ANDES (Andes, Antioquia): http://www.flickr.com/photos/pattoncito/5379789560/
+- ANSERMA (Anserma, Caldas): http://www.flickr.com/photos/gerente/2532418502/
+- APARTADO (Apartadó, Antioquia): http://www.flickr.com/photos/pattoncito/2665555852/
+- AQUITANIA (Aquitania, Boyacá): http://www.flickr.com/photos/pattoncito/7170663099
+- ARACATACA (Aracataca, Magdalena): http://www.flickr.com/photos/gerente/2480009108/
+- ARANZAZU (Aranzazu, Caldas): http://www.flickr.com/photos/28970769@N02/3437136442/
+- ARAUCA (Arauca, Arauca): http://www.flickr.com/photos/28970769@N02/3436298259
+- ARJONA (Arjona, Bolívar): http://www.flickr.com/photos/gerente/2477737374/
+- ARMENIA (Armenia, Quindío): http://www.flickr.com/photos/pattoncito/5671132269/
+- ARMERO/GUAYABAL (Armero, Tolima): http://www.flickr.com/photos/pattoncito/2829835921/
+- BARANOA (Baranoa, Atlántico): http://www.flickr.com/photos/pattoncito/3641525158/
+- BARAYA (Baraya, Huila): http://www.flickr.com/photos/14999691@N00/2800988907/
+- BARBOSA (Barbosa, Antioquia): http://www.flickr.com/photos/36824071@N04/3454127706/
+- BARBOSA (Barbosa, Santander): http://www.flickr.com/photos/pattoncito/2805457022/
+- B/BERMEJA (Barrancabermeja, Santander): http://www.flickr.com/photos/pattoncito/2505232927/
+- B/BMEJA (Barrancabermeja, Santander): https://globallicenseplates.com/en/countries/colombia/region-codes/
+- BARRANQUILLA (Barranquilla, Atlántico): http://www.flickr.com/photos/gerente/2475676507/
+- BELEN (Belén de los Andaquíes, Caquetá): http://www.flickr.com/photos/pattoncito/3730628651
+- BELLO (Bello, Antioquia): http://www.flickr.com/photos/pattoncito/2665822794
+- BOGOTA D.C. (Bogotá, D.C., Kolumbien): http://www.flickr.com/photos/pattoncito/2471478157/
+- BOGOTA D.E. (Bogotá, D.C., Kolumbien): http://www.flickr.com/photos/pattoncito/5470498248/
+- STFE DE BOGOTA (Bogotá, D.C., Kolumbien): http://www.flickr.com/photos/pattoncito/2471461421/
+- BOSCONIA (Bosconia, Cesar): http://www.flickr.com/photos/28970769@N02/3436295717/
+- BUCARAMANGA (Bucaramanga, Santander): http://www.flickr.com/photos/pattoncito/2472312100/
+- BUENAVENTURA (Buenaventura, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2894931415/
+- BUESACO (Buesaco, Nariño): http://www.flickr.com/photos/28970769@N02/4281597995
+- BUGA (Guadalajara de Buga, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2558760383
+- CAICEDONIA (Caicedonia, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2492380491
+- CALARCA (Calarcá, Quindío): http://www.flickr.com/photos/proximacosecha/2554793188/
+- CALDAS (Caldas, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754518/
+- CALI (Santiago de Cali, Valle del Cauca): http://www.flickr.com/photos/vik407/1589351525/
+- CAMPOALEGRE (Campoalegre, Huila): http://www.flickr.com/photos/pattoncito/2657131569/
+- CALOTO (Caloto, Cauca): http://www.flickr.com/photos/aposada/3285191534
+- CANDELARIA (Candelaria, Valle del Cauca): http://www.flickr.com/photos/pattoncito/3770197359
+- CAQUEZA (Cáqueza, Cundinamarca): http://www.flickr.com/photos/pattoncito/2797811397
+- CARMEN BOL. (El Carmen de Bolívar, Bolívar): http://www.flickr.com/photos/gerente/2534877208/
+- CARTAGENA (Cartagena de Indias, Bolívar): http://www.flickr.com/photos/pattoncito/5470497956/
+- CARTAGO (Cartago, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2496821277/
+- CAUCASIA (Caucasia, Antioquia): http://www.flickr.com/photos/pattoncito/5379790230/
+- CERETE (Cereté, Córdoba): http://www.flickr.com/photos/gerente/2534087965/
+- CHACHAGUI (Chachagüí, Nariño): http://www.flickr.com/photos/aposada/3344231772/
+- CHAPARRAL (Chaparral, Tolima): http://www.flickr.com/photos/pattoncito/3770478332/
+- CHARALA (Charalá, Santander): http://www.flickr.com/photos/pattoncito/4870952174
+- CHIA (Chía, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471542175/
+- CHINCHINA (Chinchiná, Caldas): http://www.flickr.com/photos/proximacosecha/2635312486/
+- CHINU (Chinú, Córdoba): http://www.flickr.com/photos/gerente/2506086456/
+- CHIQUINQUIRA (Chiquinquirá, Boyacá): http://www.flickr.com/photos/pattoncito/3391150583/
+- CHOCONTA (Chocontá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2744622881/
+- CIENAGA (Ciénaga, Magdalena): http://www.flickr.com/photos/gerente/2506051050/
+- CIRCASIA (Circasia, Quindío): http://www.flickr.com/photos/gerente/2548760861/
+- C. BOLIVAR (Ciudad Bolívar, Antioquia): http://www.flickr.com/photos/13254483@N04/2655926667/
+- CIUDAD BOLIVAR (Ciudad Bolívar, Antioquia): http://www.flickr.com/photos/pattoncito/5379790190/
+- CLEMENCIA (Clemencia, Bolívar): http://www.flickr.com/photos/30196265@N02/2941316705
+- CODAZZI (Agustín Codazzi, Cesar): http://www.flickr.com/photos/28970769@N02/3679640939/
+- COMBITA (Cómbita, Boyacá): http://www.flickr.com/photos/pattoncito/2472345960/
+- COPACABANA (Copacabana, Antioquia): http://www.flickr.com/photos/36824071@N04/3907122026
+- COROZAL (Corozal, Sucre): http://www.flickr.com/photos/gerente/2480008468/
+- COTA (Cota, Cundinamarca): http://www.flickr.com/photos/pattoncito/2797807191/
+- CUCUTA (San José de Cúcuta, Norte de Santander): http://www.flickr.com/photos/pattoncito/2805435006/
+- DOSQUEBRADAS (Dosquebradas, Risaralda): http://www.flickr.com/photos/proximacosecha/2680893520
+- DUITAMA (Duitama, Boyacá): http://www.flickr.com/photos/pattoncito/2472282480/
+- EL BANCO (El Banco, Magdalena): http://www.flickr.com/photos/28970769@N02/4141432927
+- EL BORDO (Patía, Cauca): http://www.flickr.com/photos/28970769@N02/4281564705
+- EL CERRITO (El Cerrito, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559565534/
+- EL ROSAL (El Rosal, Cundinamarca): http://www.flickr.com/photos/28970769@N02/2956317159/
+- EL TAMBO (El Tambo, Cauca): http://www.flickr.com/photos/28970769@N02/4281630121
+- EL ZULIA (El Zulia, Norte de Santander): http://www.flickr.com/photos/pattoncito/3010004674/
+- ENVIGADO (Envigado, Antioquia): http://www.flickr.com/photos/pattoncito/2471539657/
+- ESPINAL (Espinal, Tolima): http://www.flickr.com/photos/proximacosecha/2570941255/
+- FACATATIVA (Facatativá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471501825
+- FLORENCIA (Florencia, Caquetá): http://www.flickr.com/photos/14999691@N00/2545980798/
+- FLORIDA (Florida, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559582072
+- FDA. BLANCA (Floridablanca, Santander): http://www.flickr.com/photos/pattoncito/5845913195/
+- FLORIDABLANCA (Floridablanca, Santander): http://www.flickr.com/photos/pattoncito/2506061844/
+- FRESNO (Fresno, Tolima): http://www.flickr.com/photos/28970769@N02/3202287802/
+- FRONTINO (Frontino, Antioquia): http://www.flickr.com/photos/36824071@N04/6011456639
+- FUNDACION (Fundación, Magdalena): http://www.flickr.com/photos/28970769@N02/4141421331
+- FUNZA (Funza, Cundinamarca): http://www.flickr.com/photos/pattoncito/4938144204/
+- FUSAGASUGA (Fusagasugá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2493214272/
+- GALAPA (Galapa, Atlántico): http://www.flickr.com/photos/gerente/2505221187/
+- GARZON (Garzón, Huila): http://www.flickr.com/photos/14999691@N00/2864631688
+- GIRARDOT (Girardot, Cundinamarca): http://www.flickr.com/photos/pattoncito/2798659698/
+- GIRARDOTA (Girardota, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754658/
+- GIRON (Girón, Santander): http://www.flickr.com/photos/pattoncito/2506062156/
+- GRANADA (Granada, Meta): http://www.flickr.com/photos/28970769@N02/3402130037
+- GUACARI (Guacarí, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2558729399/
+- GUACHUCAL (Guachucal, Nariño): http://www.flickr.com/photos/madame_web/2721842583
+- GUADALUPE (Guadalupe, Huila): http://www.flickr.com/photos/14999691@N00/2800989755/
+- GUAMAL (Guamal, Meta): http://www.flickr.com/photos/28970769@N02/2942575265/
+- GUAMO (Guamo, Tolima): http://www.flickr.com/photos/pattoncito/2551643365/
+- GUARNE (Guarne, Antioquia): http://www.flickr.com/photos/36824071@N04/3446617600/
+- GUATEQUE (Guateque, Boyacá): http://www.flickr.com/photos/pattoncito/2492388503/
+- HATONUEVO (Hatonuevo, La Guajira): http://www.flickr.com/photos/pattoncito/3067403834
+- HONDA (Honda, Tolima): http://www.flickr.com/photos/pattoncito/2537885028/
+- IBAGUE (Ibagué, Tolima): http://www.flickr.com/photos/pattoncito/2111574217/
+- IMUES (Imués, Nariño): http://www.flickr.com/photos/pattoncito/2657131417/
+- IPIALES (Ipiales, Nariño): http://www.flickr.com/photos/proximacosecha/2900200156/
+- ISTMINA (Istmina, Chocó): https://www.flickr.com/photos/123874280@N02/14000921915/
+- ITAGUI (Itagüí, Antioquia): http://www.flickr.com/photos/pattoncito/2665823596/
+- JAMUNDI (Jamundí, Valle del Cauca): http://www.flickr.com/photos/vik407/2499558967/
+- LA CALERA (La Calera, Cundinamarca): http://www.flickr.com/photos/pattoncito/2471532555/
+- LA CEJA (La Ceja, Antioquia): http://www.flickr.com/photos/pattoncito/5379186463/
+- LA DORADA (La Dorada, Caldas): http://www.flickr.com/photos/pattoncito/2492367325/
+- LA ESTRELLA (La Estrella, Antioquia): http://www.flickr.com/photos/pattoncito/2633057477/
+- LA PAZ (La Paz, Cesar): http://www.flickr.com/photos/13254483@N04/2657972950/
+- LA PLATA (La Plata, Huila): http://www.flickr.com/photos/14999691@N00/2863797475/
+- LA TEBAIDA (La Tebaida, Quindío): http://www.flickr.com/photos/pattoncito/3770217131
+- LA UNION (La Unión, Antioquia): http://www.flickr.com/photos/28970769@N02/3188203177/
+- LA UNION V. (La Unión, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2565524147
+- LA VIRGINIA (La Virginia, Risaralda): http://www.flickr.com/photos/proximacosecha/2559568456
+- LETICIA (Leticia, Amazonas): http://flickr.com/photos/28970769@N02/2833572931/
+- LIBANO (Líbano, Tolima): http://www.flickr.com/photos/28970769@N02/2937658319/
+- LORICA (Lorica, Córdoba): http://www.flickr.com/photos/gerente/2534891428/
+- LOS PATIOS (Los Patios, Norte de Santander): http://www.flickr.com/photos/nomeacuerdo/3229184811
+- MAGANGUE (Magangué, Bolívar): http://www.flickr.com/photos/gerente/2513839705/
+- MALAGA (Málaga, Santander): http://www.flickr.com/photos/pattoncito/2506062336/
+- MANIZALES (Manizales, Caldas): http://www.flickr.com/photos/pattoncito/2471491961/
+- MANZANARES (Manzanares, Caldas): http://www.flickr.com/photos/pattoncito/3024170208/
+- MARINILLA (Marinilla, Antioquia): http://www.flickr.com/photos/28970769@N02/3436336155/
+- MARIQUITA (San Sebastián de Mariquita, Tolima): http://www.flickr.com/photos/28970769@N02/3436210253/
+- MEDELLIN (Medellín, Antioquia): http://www.flickr.com/photos/pattoncito/2665001685
+- MELGAR (Melgar, Tolima): http://www.flickr.com/photos/pattoncito/2785429042
+- MIRAFLORES (Miraflores, Boyacá): http://www.flickr.com/photos/pattoncito/3641453366/
+- MIRANDA (Miranda, Cauca): http://www.flickr.com/photos/proximacosecha/2570943259/
+- MOCOA (Mocoa, Putumayo): http://www.flickr.com/photos/pattoncito/2657131599/
+- MOMPOS (Santa Cruz de Mompox, Bolívar): http://www.flickr.com/photos/gerente/2505221563/
+- MONIQUIRA (Moniquirá, Boyacá): http://www.flickr.com/photos/pattoncito/3383232807/
+- MONTERIA (Montería, Córdoba): http://www.flickr.com/photos/gerente/2506052952/
+- MOSQUERA (Mosquera, Cundinamarca): http://www.flickr.com/photos/pattoncito/2492383203/
+- NARINO N. (Nariño, Nariño): http://www.flickr.com/photos/madame_web/2722683044/
+- NEIVA (Neiva, Huila): http://www.flickr.com/photos/pattoncito/2505231657/
+- NOBSA (Nobsa, Boyacá): http://www.flickr.com/photos/pattoncito/2882211209/
+- OCAÑA (Ocaña, Norte de Santander): http://www.flickr.com/photos/pattoncito/3354678906/
+- ORITO (Orito, Putumayo): http://www.flickr.com/photos/pattoncito/4870925496
+- PACHO (Pacho, Cundinamarca): http://www.flickr.com/photos/pattoncito/7677271230/
+- PAIPA (Paipa, Boyacá): http://www.flickr.com/photos/pattoncito/3384103242/
+- PALERMO (Palermo, Huila): http://www.flickr.com/photos/pattoncito/2493207154/
+- PALMIRA (Palmira, Valle del Cauca): http://www.flickr.com/photos/pattoncito/5385195403/
+- PAMPLONA (Pamplona, Norte de Santander): http://www.flickr.com/photos/pattoncito/2472421030/
+- PASTO (Pasto, Nariño): http://www.flickr.com/photos/madame_web/2566111617
+- PAUJIL (El Paujíl, Caquetá): http://www.flickr.com/photos/pattoncito/4870938988
+- PEREIRA (Pereira, Risaralda): http://www.flickr.com/photos/pattoncito/5385195199/
+- PIEDECUESTA (Piedecuesta, Santander): http://www.flickr.com/photos/pattoncito/2505232119/
+- PIENDAMO (Piendamó-Tunía, Cauca): http://www.flickr.com/photos/aposada/3372893472/
+- PITALITO (Pitalito, Huila): http://www.flickr.com/photos/14999691@N00/2800988591/
+- PLANETA RICA (Planeta Rica, Córdoba): http://www.flickr.com/photos/gerente/2548759777/
+- PLATO (Plato, Magdalena): http://www.flickr.com/photos/gerente/2940026161
+- POPAYAN (Popayán, Cauca): http://www.flickr.com/photos/proximacosecha/2559576576
+- PRADERA (Pradera, Valle del Cauca): http://www.flickr.com/photos/28970769@N02/3201446009/
+- PTO. ASIS (Puerto Asís, Putumayo): http://www.flickr.com/photos/proximacosecha/2571764650/
+- PUERTO ASIS (Puerto Asís, Putumayo): http://www.flickr.com/photos/28970769@N02/2937651551/
+- PUERTO BERRIO (Puerto Berrío, Antioquia): http://www.flickr.com/photos/pattoncito/5469904039/
+- PTO. BOYACA (Puerto Boyacá, Boyacá): http://www.flickr.com/photos/pattoncito/4870966166
+- PTO. CARREÑO (Puerto Carreño, Vichada): http://www.flickr.com/photos/34875924@N07/5355309400/
+- PTO. COLOMBIA (Puerto Colombia, Atlántico): http://www.flickr.com/photos/pattoncito/2472321928/
+- PTO TEJADA (Puerto Tejada, Cauca): http://www.flickr.com/photos/proximacosecha/2654145678/
+- PUPIALES (Pupiales, Nariño): http://www.flickr.com/photos/28970769@N02/4281573875
+- PURIFICACION (Purificación, Tolima): http://www.flickr.com/photos/fabricadecosas/2550555826/
+- QUIBDO (Quibdó, Chocó): http://www.flickr.com/photos/pattoncito/5470497368/
+- QUIMBAYA (Quimbaya, Quindío): http://www.flickr.com/photos/proximacosecha/2680077769/
+- RAMIRIQUI (Ramiriquí, Boyacá): http://www.flickr.com/photos/pattoncito/2472414756/
+- RESTREPO (Restrepo, Meta): http://www.flickr.com/photos/pattoncito/2493216796/
+- RICAURTE (Ricaurte, Cundinamarca): http://www.flickr.com/photos/pattoncito/2497644434/
+- RIOHACHA (Riohacha, La Guajira): http://www.flickr.com/photos/gerente/2505221393/
+- RIONEGRO (Rionegro, Antioquia): http://www.flickr.com/photos/pattoncito/5379788828/
+- RIOSUCIO (Riosucio, Caldas): http://www.flickr.com/photos/28970769@N02/3201437859
+- RIVERA (Rivera, Huila): http://www.flickr.com/photos/pattoncito/5469903687/
+- ROLDANILLO (Roldanillo, Valle del Cauca): http://www.flickr.com/photos/vik407/2499559711/
+- SABANAGRANDE (Sabanagrande, Atlántico): http://www.flickr.com/photos/gerente/3267920596
+- SABANETA (Sabaneta, Antioquia): http://www.flickr.com/photos/36824071@N04/3391663121/
+- SABOYA (Saboyá, Boyacá): http://www.flickr.com/photos/pattoncito/3391104215/
+- SAHAGUN (Sahagún, Córdoba): http://www.flickr.com/photos/gamgeek/2953346336/
+- SALAMINA (Salamina, Caldas): http://www.flickr.com/photos/pattoncito/4870318381
+- SAMANIEGO (Samaniego, Nariño): http://www.flickr.com/photos/58501026@N05/5959652851
+- SAMPUES (Sampués, Sucre): http://www.flickr.com/photos/28970769@N02/3437158660/
+- EL SANTUARIO (El Santuario, Antioquia): http://www.flickr.com/photos/36824071@N04/4889725090
+- S. ANDRES ISLA (San Andrés, Archipiélago de San Andrés, Providencia y Santa Catalina): http://www.flickr.com/photos/gerente/2616165332/
+- SAN GIL (San Gil, Santander): http://www.flickr.com/photos/pattoncito/2506061660/
+- SAN JUAN NEP (San Juan Nepomuceno, Bolívar): http://www.flickr.com/photos/pattoncito/3067518444
+- S. V. CHUCURI (San Vicente de Chucurí, Santander): http://www.flickr.com/photos/28970769@N02/3437076528/
+- SANDONA (Sandoná, Nariño): http://www.flickr.com/photos/proximacosecha/2680881196
+- SANTA MARTA (Santa Marta, Magdalena): http://www.flickr.com/photos/gerente/2480008734/
+- S. ROSA CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/pattoncito/2505231255/
+- STA. R. CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/28970769@N02/3379685542/
+- STA. ROSA CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/proximacosecha/2559587584
+- STA R. DE CABAL (Santa Rosa de Cabal, Risaralda): http://www.flickr.com/photos/pattoncito/5883041611
+- STA. ROSA OSOS (Santa Rosa de Osos, Antioquia): http://www.flickr.com/photos/13254483@N04/2656754782/
+- STA ROSA VTBO (Santa Rosa de Viterbo, Boyacá): http://www.flickr.com/photos/pattoncito/3067508438
+- STAFE DE ANT. (Santa Fé de Antioquia, Antioquia): http://www.flickr.com/photos/pattoncito/5604334471
+- STAFE ANT. (Santa Fé de Antioquia, Antioquia): http://www.flickr.com/photos/pattoncito/4870931868
+- S. QUILICHAO (Santander de Quilichao, Cauca): http://www.flickr.com/photos/aposada/3285191536/
+- SEVILLA (Sevilla, Valle del Cauca): http://www.flickr.com/photos/28177474@N06/2629666408
+- SINCELEJO (Sincelejo, Sucre): http://www.flickr.com/photos/gerente/2505222395/
+- SOACHA (Soacha, Cundinamarca): http://www.flickr.com/photos/vik407/2040740566/
+- SOATA (Soatá, Boyacá): http://www.flickr.com/photos/pattoncito/2927505992/
+- SOCORRO (Socorro, Santander): http://www.flickr.com/photos/pattoncito/2505232773/
+- EL SOCORRO (Socorro, Santander): http://www.flickr.com/photos/gerente/2549587044/
+- SOGAMOSO (Sogamoso, Boyacá): http://www.flickr.com/photos/pattoncito/2472357420/
+- SOLEDAD (Soledad, Atlántico): http://www.flickr.com/photos/pattoncito/3066974248/
+- SONSON (Sonsón, Antioquia): http://flickr.com/photos/fabricadecosas/2510951499
+- TIMANA (Timaná, Huila): http://www.flickr.com/photos/14999691@N00/2800989525/
+- TIMBIO (Timbío, Cauca): http://www.flickr.com/photos/proximacosecha/2650581951/
+- TULUA (Tuluá, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2559573828
+- TUMACO (San Andrés de Tumaco, Nariño): http://www.flickr.com/photos/pattoncito/2971932914
+- TUNJA (Tunja, Boyacá): http://www.flickr.com/photos/pattoncito/2471494721/
+- TUQUERRES (Túquerres, Nariño): http://www.flickr.com/photos/madame_web/2581922450
+- TURBACO (Turbaco, Bolívar): http://www.flickr.com/photos/gerente/2477737728
+- TURBO (Turbo, Antioquia): http://www.flickr.com/photos/28970769@N02/4385868982
+- UBATE (Villa de San Diego de Ubaté, Cundinamarca): http://www.flickr.com/photos/pattoncito/2518760506
+- URRAO (Urrao, Antioquia): http://www.flickr.com/photos/36824071@N04/5056296330
+- VALLEDUPAR (Valledupar, Cesar): http://www.flickr.com/photos/pattoncito/3009846488
+- VELEZ (Vélez, Santander): http://www.flickr.com/photos/pattoncito/2537875854/
+- VILLADELEYVA (Villa de Leyva, Boyacá): http://www.flickr.com/photos/pattoncito/3384048276/
+- V. DE LEYVA (Villa de Leyva, Boyacá): http://www.flickr.com/photos/pattoncito/3391002535
+- V. DEL ROSARIO (Villa del Rosario, Norte de Santander): http://www.flickr.com/photos/pattoncito/4870965464
+- VILLAMARIA (Villamaría, Caldas): http://www.flickr.com/photos/pattoncito/3769947393
+- V/VICENCIO (Villavicencio, Meta): http://www.flickr.com/photos/pattoncito/2493211682/
+- VILLAVICENCIO (Villavicencio, Meta): http://www.flickr.com/photos/pattoncito/2805452350/
+- VILLETA (Villeta, Cundinamarca): http://www.flickr.com/photos/pattoncito/2497641880
+- YARUMAL (Yarumal, Antioquia): http://www.flickr.com/photos/36824071@N04/3454127562/
+- YOPAL (Yopal, Casanare): http://www.flickr.com/photos/35670539@N04/3302680886/
+- YUMBO (Yumbo, Valle del Cauca): http://www.flickr.com/photos/pattoncito/2492403523/
+- ZARZAL (Zarzal, Valle del Cauca): http://www.flickr.com/photos/proximacosecha/2553866665
+- ZIPAQUIRA (Zipaquirá, Cundinamarca): http://www.flickr.com/photos/pattoncito/2537026231/

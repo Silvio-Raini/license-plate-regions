@@ -8,7 +8,7 @@ Plate codes themselves stay unchanged in every language. Names, notes, sources, 
 
 ## What is included
 
-This repository contains the completed country packages available at publication: a valid JSON array with the eight dataset fields, plus notes and sources. Continents or countries that were still being researched are omitted and listed under coverage.
+This repository contains 250 country and territory packages with 122,282 records in total. Each package has a valid JSON array with the eight dataset fields, plus notes and sources.
 
 Antarctica is included as `AQ`, `TF`, `GS`, `BV`, and `HM`.
 
@@ -33,7 +33,7 @@ Each record keeps these fields:
 - [`lists/world.md`](lists/world.md) — world list with notes and sources
 - [`notes/`](notes/) and [`sources/`](sources/) — English notes and sources
 - [`i18n/de/`](i18n/de/), [`i18n/fr/`](i18n/fr/), [`i18n/es/`](i18n/es/) — German, French, and Spanish translations of data notes, lists, notes, and sources
-- [`coverage.json`](coverage.json) — included and missing codes
+- [`coverage.json`](coverage.json) — included codes and record counts per jurisdiction
 
 ## Lists
 
@@ -42,5 +42,3 @@ Every country, continent, and world list includes the code table, further inform
 ## Coverage
 
 Included codes: AD, AE, AF, AG, AI, AL, AM, AO, AQ, AR, AS, AT, AU, AW, AX, AZ, BA, BB, BD, BE, BF, BG, BH, BI, BJ, BL, BM, BN, BO, BQ, BR, BS, BT, BV, BW, BY, BZ, CA, CC, CD, CF, CG, CH, CI, CK, CL, CM, CN, CO, CR, CU, CV, CW, CX, CY, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, EH, ER, ES, ET, FI, FJ, FK, FM, FO, FR, GA, GB, GD, GE, GF, GG, GH, GI, GL, GM, GN, GP, GQ, GR, GS, GT, GU, GW, GY, HK, HM, HN, HR, HT, HU, ID, IE, IL, IM, IN, IO, IQ, IR, IS, IT, JE, JM, JO, JP, KE, KG, KH, KI, KM, KN, KP, KR, KW, KY, KZ, LA, LB, LC, LI, LK, LR, LS, LT, LU, LV, LY, MA, MC, MD, ME, MF, MG, MH, MK, ML, MM, MN, MO, MP, MQ, MR, MS, MT, MU, MV, MW, MX, MY, MZ, NA, NC, NE, NF, NG, NI, NL, NO, NP, NR, NU, NZ, OM, PA, PE, PF, PG, PH, PK, PL, PM, PN, PR, PS, PT, PW, PY, QA, RE, RO, RS, RU, RW, SA, SB, SC, SD, SE, SG, SH, SI, SJ, SK, SL, SM, SN, SO, SR, SS, ST, SV, SX, SY, SZ, TC, TD, TF, TG, TH, TJ, TK, TL, TM, TN, TO, TR, TT, TV, TW, TZ, UA, UG, UM, US, UY, UZ, VA, VC, VE, VG, VI, VN, VU, WF, WS, XK, YE, YT, ZA, ZM, ZW
-
-Not yet included: —
