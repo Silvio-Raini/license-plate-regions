@@ -1,4 +1,4 @@
-# Quellen SK (abgerufen am 30.12.2026)
+# Quellen SK (abgerufen 30.12.2026)
 
 - Verordnung 9/2009 Z. z., Bezirkstabelle (amtlich): https://static.slov-lex.sk/static/SK/ZZ/2009/9/20220101.html
 - Fassung mit §41e: https://static.slov-lex.sk/static/SK/ZZ/2009/9/20260901.html

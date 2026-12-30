@@ -1,4 +1,4 @@
-# Quellen CH (abgerufen am 30.12.2026)
+# Quellen CH (abgerufen 30.12.2026)
 
 - VZV, Art. 84 (Fedlex, amtlich, Stand 1.1.2026): https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de?version=20260101
 - https://www.regbl.admin.ch/webdoc/eCH-0206-2-0/index_cantonAbbreviationType.html

@@ -15,8 +15,8 @@ Placas bilingües desde 2009. A la izquierda hay un número y el código del est
 
 ## Lagunas
 - No se encontró una lista oficial completa de códigos estatales para los 18 estados. No incluido porque solo hay evidencia incierta o contradictoria:
-- `NS`: Global License Plates nombra el Estado del Norte, un software de reconocimiento nombra el Río Nilo, otro sitio nombra lugares contradictorios.
-- `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: mencionado sólo como una observación de un software, sin una segunda atribución publicada.
-- `ك` para Kassala: solo una página de coleccionista.
+  - `NS`: Global License Plates nombra el Estado del Norte, un software de reconocimiento nombra el Río Nilo, otro sitio nombra lugares contradictorios.
+  - `NK`, `WK`, `WN`, `ج`, `ش`, `ش ك`, `غ ك`, `و د`: mencionado sólo como una observación de un software, sin una segunda atribución publicada.
+  - `ك` para Kassala: solo una página de coleccionista.
 - Las letras provinciales árabes más antiguas anteriores a 2009 se describen como un sistema, pero, aparte de `خ`, no están etiquetadas. Una lista sin nombres de letras legibles, entre otros, Bahr al-Ghazal, Nilo Azul, Ecuatoria Oriental, Gezira, Jonglei, Lagos, Alto Nilo y Ecuatoria Occidental. Las provincias del sur forman parte de las SS desde 2011.
 - Desde 1958, Plate Atlas proporciona códigos de letras para Jartum, el Nilo Azul y el Mar Rojo, sin los caracteres propiamente dichos.

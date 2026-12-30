@@ -1,4 +1,4 @@
-# St. Pierre und Miquelon (PM)
+# Saint-Pierre und Miquelon (PM)
 
 3 Einträge: 1 aktiv (`SPM` als Präfix), 2 historisch (`SPM` als Suffix, `975`).
 

@@ -1,4 +1,4 @@
-# Sonderverwaltungsregion Hongkong (HK)
+# Hongkong (HK)
 
 ## Aktuelles System
 Eigenes System der Transportabteilung, unabhängig von Festlandchina und Macau. Gewöhnliche Kennzeichen: zwei Buchstaben und eine Zahl, fortlaufend für das ganze Gebiet. Die Buchstaben bezeichnen keine Bezirke. Hongkong ist seit 1997 Sonderverwaltungszone der Volksrepublik China.

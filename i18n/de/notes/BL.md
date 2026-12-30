@@ -1,4 +1,4 @@
-# St. Barthélemy (BL)
+# Saint-Barthélemy (BL)
 
 **Aktuell:** Seit 3. März 2008 eigene Serie aus Ziffern und Buchstaben, ohne Departementnummer. Seit 1. Juli 2009 Wappen statt Euroband. INSEE 977 steht nicht auf dem Schild.
 

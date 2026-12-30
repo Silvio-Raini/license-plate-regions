@@ -15,13 +15,13 @@
 **Gaps:**
 - In the departments of the interior, second and sometimes third letters indicate municipios or places. A complete, license plate-related list was not found during the search. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino and Olav only list the departmental letters, excluding Maldonado.
 - Only examples and partial lists are documented. They are not included because the lists of the other places are missing:
-- Spanish Wikipedia: Series JFB, J = Río Negro, FB = Fray Bentos. Subrayado names the Matrícula JFB 1252 de Fray Bentos in 2015. Commons photo JFB 5555 does not show a place name on the plate. Other series from Río Negro are not documented. The English Wikipedia names the format J AB 123 and the imprint FRAY BENTOS for older Fray Bentos plates; AB is set there as a series pattern, not as a location code.
-- licenseplatemania: Canelones from 2000, second letter C = Cerrillos. The photo shows ACP 677, without a place name on the plate.
-- authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. The list ends at G. The same side was incomplete at Maldonado and bet 4 on Piriápolis.
-- plateshack: plate AGD 791 is described as being issued in Pando. AAP 904 and AGF 320 are only referred to as canelones.
-- licenseplatemania: older Colonia license plate, the letter after the L field stands for the location; A = Colonia, F = Juan L. Lacaze. Photos show A-8702, A-8291 and bus F-1031. A photo D-2835 is only assigned to the Department of Colonia. The other town letters of Colonia are not listed.
-- English Wikipedia and photo E M-55411: the small M and the print MELO identify Melo. A list of the remaining locations of Cerro Largo is missing.
-- English Wikipedia: in Artigas special license plates GAM, GBM and corresponding series, the second letter indicates the town. It doesn't say which town is A or B.
-- licenseplatemania: an older plate from Treinta y Tres has the imprint CERRO CHATO on the right. A letter code for this is not mentioned.
+  - Spanish Wikipedia: Series JFB, J = Río Negro, FB = Fray Bentos. Subrayado names the Matrícula JFB 1252 de Fray Bentos in 2015. Commons photo JFB 5555 does not show a place name on the plate. Other series from Río Negro are not documented. The English Wikipedia names the format J AB 123 and the imprint FRAY BENTOS for older Fray Bentos plates; AB is set there as a series pattern, not as a location code.
+  - licenseplatemania: Canelones from 2000, second letter C = Cerrillos. The photo shows ACP 677, without a place name on the plate.
+  - authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. The list ends at G. The same side was incomplete at Maldonado and bet 4 on Piriápolis.
+  - plateshack: plate AGD 791 is described as being issued in Pando. AAP 904 and AGF 320 are only referred to as canelones.
+  - licenseplatemania: older Colonia license plate, the letter after the L field stands for the location; A = Colonia, F = Juan L. Lacaze. Photos show A-8702, A-8291 and bus F-1031. A photo D-2835 is only assigned to the Department of Colonia. The other town letters of Colonia are not listed.
+  - English Wikipedia and photo E M-55411: the small M and the print MELO identify Melo. A list of the remaining locations of Cerro Largo is missing.
+  - English Wikipedia: in Artigas special license plates GAM, GBM and corresponding series, the second letter indicates the town. It doesn't say which town is A or B.
+  - licenseplatemania: an older plate from Treinta y Tres has the imprint CERRO CHATO on the right. A letter code for this is not mentioned.
 - It is not proven whether Rocha also uses the second letter for municipios today. matriculasdelmundo only mentions the name bar. A photo of a Rocha bar with a municipio name was not found.
 - The older list from authorandbookinfo puts Maldonado 4 on Piriápolis and omits Aiguá, Garzón and Solís. The later table of the Portuguese Wikipedia and the English Wikipedia put 4 on Aiguá, 7 on Piriápolis and 8 on Solís. The later table is adopted.

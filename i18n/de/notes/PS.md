@@ -1,4 +1,4 @@
-# Palästinensische Autonomiegebiete (PS)
+# Palästina (PS)
 
 ## Aktuelles System
 Zwei Systeme. Im Westjordanland seit Juli 2018 fünf Ziffern und ein Schlussbuchstabe für die Zulassungsdirektion. Im Gazastreifen seit 2012 Nummern, die mit `3` beginnen. Westjordanland, Ostjerusalem und Gazastreifen sind völkerrechtlich umstritten. Die palästinensische Zulassung gilt für palästinensische Bewohner; israelische gelbe Schilder in denselben Gebieten stehen in der Datei für Israel.

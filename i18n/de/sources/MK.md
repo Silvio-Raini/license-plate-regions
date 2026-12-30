@@ -1,4 +1,4 @@
-# Quellen MK (abgerufen am 30.12.2026)
+# Quellen MK (Nordmazedonien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf

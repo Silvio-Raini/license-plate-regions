@@ -1,4 +1,4 @@
-# Quellen CC (abgerufen am 30.12.2026)
+# Quellen CC (abgerufen 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html

@@ -1,4 +1,4 @@
-# Brunei Darussalam (BN)
+# Brunei (BN)
 
 ## Aktuelles System
 Ein bis drei Buchstaben und bis zu vier Ziffern (seit 2009 dreistellige Serien ab `BAA`). Seit 2006 hat der erste Buchstabe keinen Regionalbezug mehr.

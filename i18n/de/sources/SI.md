@@ -1,4 +1,4 @@
-# Quellen SI (abgerufen am 30.12.2026)
+# Quellen SI (Slowenien), abgerufen am 30.12.2026
 
 ## Amtliche Quellen
 - https://pisrs.si/pregledPredpisa?id=PRAV10486

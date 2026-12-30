@@ -1,4 +1,4 @@
-# Botsuana (BW)
+# Botswana (BW)
 
 **Aktuell:** Seit etwa 1995 landesweit `B` + drei Ziffern + drei Buchstaben, ohne Ortsbezug. Deshalb keine aktiven Regionalcodes.
 

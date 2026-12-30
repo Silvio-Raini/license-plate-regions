@@ -15,13 +15,13 @@
 **Lücken:**
 - In den Departamentos des Inneren kennzeichnen zweite und teils dritte Buchstaben Municipios oder Orte. Eine vollständige, kennzeichenbezogene Liste wurde auch bei der Nachsuche nicht gefunden. Intendencias, SUCIVE, plateatlas, worldlicenseplates, globallicenseplates, Academia del Molino und Olav listen nur die Departamentsbuchstaben, Maldonado ausgenommen.
 - Belegt sind nur Beispiele und Teillisten. Sie sind nicht übernommen, weil die Listen der übrigen Orte fehlen:
-- Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
-- licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
-- authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
-- plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
-- licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
-- Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
-- Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
-- licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
+  - Spanische Wikipedia: Serie JFB, J = Río Negro, FB = Fray Bentos. Subrayado nennt 2015 die Matrícula JFB 1252 de Fray Bentos. Das Commons-Foto JFB 5555 zeigt keinen Ortsnamen auf dem Schild. Weitere Serien von Río Negro sind nicht belegt. Die englische Wikipedia nennt für ältere Fray-Bentos-Schilder das Format J AB 123 und den Aufdruck FRAY BENTOS; AB ist dort als Serienmuster gesetzt, nicht als Ortscode.
+  - licenseplatemania: Canelones ab 2000, zweiter Buchstabe C = Cerrillos. Das Foto dazu zeigt ACP 677, ohne Ortsnamen auf dem Schild.
+  - authorandbookinfo: Canelones AA Canelones, AB Santa Lucía, AC Cerrillos, AD Las Piedras, AE La Paz, AF Sauce, AG Pando. Die Liste endet bei G. Dieselbe Seite war bei Maldonado unvollständig und setzte 4 auf Piriápolis.
+  - plateshack: das Schild AGD 791 ist als in Pando ausgegeben beschrieben. AAP 904 und AGF 320 sind nur als Canelones bezeichnet.
+  - licenseplatemania: ältere Colonia-Kennzeichen, der Buchstabe nach dem Feld L steht für den Ort; A = Colonia, F = Juan L. Lacaze. Fotos zeigen A-8702, A-8291 und den Bus F-1031. Ein Foto D-2835 ist nur dem Departamento Colonia zugeordnet. Die übrigen Ortsbuchstaben von Colonia sind nicht gelistet.
+  - Englische Wikipedia und Foto E M-55411: das kleine M und der Aufdruck MELO kennzeichnen Melo. Eine Liste der übrigen Orte von Cerro Largo fehlt.
+  - Englische Wikipedia: bei Artigas-Sonderkennzeichen GAM, GBM und entsprechenden Serien kennzeichnet der zweite Buchstabe die Ortschaft. Welche Ortschaft A oder B ist, steht nicht dabei.
+  - licenseplatemania: ein älteres Schild von Treinta y Tres trägt rechts den Aufdruck CERRO CHATO. Ein Buchstabencode dafür ist nicht genannt.
 - Ob Rocha heute ebenfalls den zweiten Buchstaben für Municipios nutzt, ist nicht belegt. matriculasdelmundo nennt nur die Namensleiste. Ein Foto einer Rocha-Leiste mit Municipio-Namen wurde nicht gefunden.
 - Die ältere Liste von authorandbookinfo setzt Maldonado 4 auf Piriápolis und lässt Aiguá, Garzón und Solís weg. Die spätere Tabelle der portugiesischen Wikipedia und die englische Wikipedia setzen 4 auf Aiguá, 7 auf Piriápolis und 8 auf Solís. Übernommen ist die spätere Tabelle.

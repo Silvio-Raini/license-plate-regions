@@ -1,4 +1,4 @@
-# Ålandinseln (AX)
+# Åland (AX)
 
 **Aktuell:** Die regulären Kennzeichen beginnen mit Å. `ÅL` für Kraftfahrzeuge (seit 2011 ÅL + fünf Ziffern oder ÅLx + vier Ziffern), `ÅS` für Anhänger, `ÅP` für Probeschilder, `ÅF` für Überführungen.
 
