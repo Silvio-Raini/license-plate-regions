@@ -1,0 +1,5 @@
+[
+  {"country_code": "CX", "code": "CI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Desde 2003 prefijo de la serie general CI•1234. Arriba de la ISLA DE NAVIDAD, debajo del OCÉANO ÍNDICO AUSTRALIA."},
+  {"country_code": "CX", "code": "XI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": false, "notes": "Histórico. Serie 1958 en formato XI-999; algunos carteles también decían ISLA DE NAVIDAD. dna.nl nombra XI sin fecha."},
+  {"country_code": "CX", "code": "CHRISTMAS ISLAND", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Nombre de área en la parte superior de las placas de la serie de 1972 (solo números) y de la serie desde 2003. Prefijo de posición porque el esquema no reconoce una banda superior."}
+]

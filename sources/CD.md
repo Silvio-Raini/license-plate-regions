@@ -1,0 +1,27 @@
+# Sources CD
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Democratic_Republic_of_the_Congo
+- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_congolaise_(RDC)
+- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Demokratische_Republik_Kongo)
+- https://leganet.cd/Legislation/DroitPenal/Roulage/D.0048.22.11.1996.htm
+- https://globallicenseplates.com/en/countries/congo-dr/region-codes/
+- https://openvan.camp/en/license-plates/dr-congo
+- https://plateatlas.org/countries/cd/
+- https://plateatlas.org/countries/cd/04/
+- https://plateatlas.org/countries/cd/05/
+- https://rendszam.guru/data/cgo/index.html
+- https://rendszam.guru/data/cgo/codes_2009.html
+- https://rendszam.guru/data/cgo/codes_1997.html
+- https://rendszam.guru/data/cgo/zr/index.html
+- https://rendszam.guru/data/cgo/zr/codes_1980.html
+- https://rendszam.guru/data/cgo/zr/codes_1988.html
+- https://rendszam.guru/data/cgo/rcl/index.html
+- https://rendszam.guru/data/cgo/rcl/codes.html
+- https://rendszam.guru/data/cgo/drcl/index.html
+- https://rendszam.guru/data/cgo/kat/index.html
+- https://rendszam.guru/data/cgo/sk/index.html
+- https://rendszam.guru/data/b/cb/index.html
+- https://rendszam.guru/data/b/cb/codes_1958.html
+- https://blog.europlate.org.uk/category/congo/
+- https://www.worthpoint.com/worthopedia/congo-belge-belgian-congo-419204555
+- https://www.2ememain.be/v/collections/marques-objets-publicitaires/m2441871173-1950-congo-belge-ancienne-plaque-d-immatriculation

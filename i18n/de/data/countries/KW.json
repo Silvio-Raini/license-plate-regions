@@ -1,0 +1,8 @@
+[
+  {"country_code": "KW", "code": "العاصمة", "position": "prefix", "code_type": "letters", "region_name": "Al Asimah", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname auf dem Schild. Hauptstadt-Gouvernement."},
+  {"country_code": "KW", "code": "حولي", "position": "prefix", "code_type": "letters", "region_name": "Hawalli", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname auf dem Schild. Foto einer Serie 1995–2007 zeigt حولي."},
+  {"country_code": "KW", "code": "الأحمدي", "position": "prefix", "code_type": "letters", "region_name": "Al Ahmadi", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname oben auf dem Schild."},
+  {"country_code": "KW", "code": "الفروانية", "position": "prefix", "code_type": "letters", "region_name": "Al Farwaniyah", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname auf dem Schild."},
+  {"country_code": "KW", "code": "الجهراء", "position": "prefix", "code_type": "letters", "region_name": "Al Jahra", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname auf dem Schild. Der ROADPOL-Leitfaden schreibt الجهرة; die übliche Schreibweise des Gouvernements ist الجهراء."},
+  {"country_code": "KW", "code": "مبارك الكبير", "position": "prefix", "code_type": "letters", "region_name": "Mubarak Al-Kabeer", "parent_region": "Kuwait", "is_active": false, "notes": "Historisch Dezember 1996 bis Februar 2007: Gouvernementsname auf dem Schild."}
+]

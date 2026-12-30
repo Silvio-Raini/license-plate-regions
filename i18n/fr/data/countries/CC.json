@@ -1,0 +1,5 @@
+[
+  {"country_code": "CC", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Depuis le 1er juillet 1992, le préfixe liked de la série générale de voitures particulières, format C•123, au-dessous des ÎLES COCOS (KEELING)."},
+  {"country_code": "CC", "code": "CO", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Série générale du 30 novembre 1969 au 11 février 1977 liked Format CO-12. plates.gaja.hu: 1969 séries combinaisons peuvent être réédités comme Anciennes séries en format CO-999."},
+  {"country_code": "CC", "code": "COCOS (KEELING) ISLANDS", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Le nom de zone situé au bas des panneaux depuis liked Depuis 1992, y compris sur les plaques de motocyclette sans préfixe C. position, parce que le schéma ne reconnaît pas une bande inférieure."}
+]

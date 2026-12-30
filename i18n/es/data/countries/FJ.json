@@ -1,0 +1,4 @@
+[
+  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera edición ND0001 a ND0050. Señales azules de la División Oeste."},
+  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Prefijo de zona de taxi desde el 23 de abril de 2019. Primera edición LK0001 a LK0050. Señales azules de la División Oeste."}
+]

@@ -1,0 +1,152 @@
+# Congo - Kinshasa (CD)
+
+- Continent: Africa
+- Records: 94 (26 active, 68 inactive)
+- Data: [`CD.json`](../../data/countries/CD.json)
+- Notes: [`CD.md`](../../notes/CD.md)
+- Sources: [`CD.md`](../../sources/CD.md)
+
+## Further information
+
+# Congo - Kinshasa (CD)
+
+**Current:** Since April 2009 there are two numbers in the right field, separated by a vertical line. The field is not a blue ribbon. Codes 01-26 apply to the 26 provinces. Wikipedia, globallicenseplates, OpenVan and Plate Atlas agree. rendszam.guru swapped 04 and 05: there is 04 Haut-Katanga and 05 Haut-Lomami. The majority allocation 04 Haut-Lomami and 05 Haut-Katanga has been adopted. rendszam.guru says that motorcycles in this series do not have the area numbers; The format still shows two digits at the beginning. The list of numbers itself is not in the retrieved decree text.
+
+**Historically, two-letter prefix:** As of 1980, there were two provincial letters at the beginning. 1980: BN, BZ, EQ, HZ, KE, KN, KV, KW, SH. In 1988 MN, NK and SK were added, KV was omitted. 1997–2009: BC, BN, EQ, KE, KN, KT, KW, MN, NK, OR, SK. Decree 0048 of November 22, 1996 puts the two region letters on the left and calls EO instead of EQ. Wikipedia and rendszam.guru list EQ. The German Wikipedia describes the 1997 series with two letters at the end; Decree, English Wikipedia, rendszam.guru and Plate Atlas put them at the beginning. According to rendszam.guru, 1980 and 1997 series motorcycles did not have an area code.
+
+**Historically, Belgian Congo and the series up to 1963:** From the 1920s onwards, the first letter identified the province. In 1932 and 1957 the province names changed, the letters B, C, E, K, L and O remained. From 1958 to 1963, the letter and number range together identified the province, separated into motorcycles, other vehicles and trailers. rendszam.guru's table leaves continuation cells blank; these cells are read as connected cells. The same table applies to the Republic of Congo (Léopoldville) until 1963.
+
+**Not recorded:** GG, VGG, the administrative letter A, P, IT, diplomatic, consular, military and government codes. In 1960–1962, S/K referred to the separate state of Sud-Kasaï, not a subdivision. Katanga had its own signs in 1960–1963 without regional divisions. The government series with KN for the administration of Kinshasa is a special marking.
+
+## Gaps
+
+rendszam.guru says that after the 1963 reform on 22 provincettes, the signs no longer bore any indication of the area. Wikipedia says the Belgian style with provincial letters continued until 1979. No code list was found for 1963–1979 and for the 22 Provincettes. The assignment of the empty cells from 1958 is only in this one table. Europlate names T without a number range for Kasaï. A dealer description states P for Léopoldville. rendszam.guru suspects that the first two digits of the police plates are a provincial code and does not provide a list. The 1996 decree describes motorcycle plates with two letters, without saying whether these letters are the region codes.
+
+## Sources
+
+# Sources CD
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Democratic_Republic_of_the_Congo
+- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_congolaise_(RDC)
+- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Demokratische_Republik_Kongo)
+- https://leganet.cd/Legislation/DroitPenal/Roulage/D.0048.22.11.1996.htm
+- https://globallicenseplates.com/en/countries/congo-dr/region-codes/
+- https://openvan.camp/en/license-plates/dr-congo
+- https://plateatlas.org/countries/cd/
+- https://plateatlas.org/countries/cd/04/
+- https://plateatlas.org/countries/cd/05/
+- https://rendszam.guru/data/cgo/index.html
+- https://rendszam.guru/data/cgo/codes_2009.html
+- https://rendszam.guru/data/cgo/codes_1997.html
+- https://rendszam.guru/data/cgo/zr/index.html
+- https://rendszam.guru/data/cgo/zr/codes_1980.html
+- https://rendszam.guru/data/cgo/zr/codes_1988.html
+- https://rendszam.guru/data/cgo/rcl/index.html
+- https://rendszam.guru/data/cgo/rcl/codes.html
+- https://rendszam.guru/data/cgo/drcl/index.html
+- https://rendszam.guru/data/cgo/kat/index.html
+- https://rendszam.guru/data/cgo/sk/index.html
+- https://rendszam.guru/data/b/cb/index.html
+- https://rendszam.guru/data/b/cb/codes_1958.html
+- https://blog.europlate.org.uk/category/congo/
+- https://www.worthpoint.com/worthopedia/congo-belge-belgian-congo-419204555
+- https://www.2ememain.be/v/collections/marques-objets-publicitaires/m2441871173-1950-congo-belge-ancienne-plaque-d-immatriculation
+
+## Codes
+
+| Code | Position | Type | Region | Parent region | Active | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | suffix | numbers | Kinshasa | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kinshasa. |
+| 02 | suffix | numbers | Bas-Uele | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Orientale. |
+| 03 | suffix | numbers | Équateur | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Équateur. |
+| 04 | suffix | numbers | Haut-Lomami | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Katanga. Wikipedia, globallicenseplates, OpenVan and Plate Atlas: Haut-Lomami. rendszam.guru swaps 04 and 05 and sets skin katanga here. |
+| 05 | suffix | numbers | Haut-Katanga | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Katanga. Wikipedia, globallicenseplates, OpenVan and Plate Atlas: Haut-Katanga. rendszam.guru swaps 04 and 05 and sets Haut-Lomami here. |
+| 06 | suffix | numbers | Haut-Uele | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Orientale. |
+| 07 | suffix | numbers | Ituri | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Orientale. |
+| 08 | suffix | numbers | Kasaï | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kasaï-Occidental. |
+| 09 | suffix | numbers | Kasaï-Oriental | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kasaï-Oriental. |
+| 10 | suffix | numbers | Kongo Central | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Bas-Congo. |
+| 11 | suffix | numbers | Kwango | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Bandundu. |
+| 12 | suffix | numbers | Kwilu | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Bandundu. |
+| 13 | suffix | numbers | Lomami | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kasaï-Oriental. |
+| 14 | suffix | numbers | Lualaba | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Katanga. |
+| 15 | suffix | numbers | Kasaï-Central | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kasaï-Occidental. |
+| 16 | suffix | numbers | Mai-Ndombe | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Bandundu. |
+| 17 | suffix | numbers | Maniema | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Maniema. |
+| 18 | suffix | numbers | Mongala | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Équateur. |
+| 19 | suffix | numbers | Nord-Kivu | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: North Kivu. |
+| 20 | suffix | numbers | Nord-Ubangi | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Équateur. |
+| 21 | suffix | numbers | Sankuru | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Kasaï-Oriental. |
+| 22 | suffix | numbers | Sud-Kivu | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Sud-Kivu. |
+| 23 | suffix | numbers | Sud-Ubangi | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Équateur. |
+| 24 | suffix | numbers | Tanganyika | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Katanga. |
+| 25 | suffix | numbers | Tshopo | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Orientale. |
+| 26 | suffix | numbers | Tshuapa | Demokratische Republik Kongo | yes | In right field since 2009, no blue ribbon. Former province: Équateur. |
+| BN | prefix | letters | Bandundu | Demokratische Republik Kongo | no | Historical. 1980–2009. rendszam.guru writes Bandudu. |
+| BC | prefix | letters | Bas-Congo | Demokratische Republik Kongo | no | Historical. 1997–2009. Successor to BZ. Today Congo Central. |
+| EQ | prefix | letters | Équateur | Demokratische Republik Kongo | no | Historical. 1980 and 1997–2009. Wikipedia and rendszam.guru. Decree 0048 of 1996 writes EO. |
+| KE | prefix | letters | Kasaï-Oriental | Demokratische Republik Kongo | no | Historical. 1980–2009. |
+| KN | prefix | letters | Kinshasa | Demokratische Republik Kongo | no | Historical. 1980–2009. |
+| KT | prefix | letters | Katanga | Demokratische Republik Kongo | no | Historical. 1997–2009. Successor to SH. |
+| KW | prefix | letters | Kasaï-Occidental | Demokratische Republik Kongo | no | Historical. 1980–2009. |
+| MN | prefix | letters | Maniema | Demokratische Republik Kongo | no | Historical. From 1988 after the division of Kivu, until 2009. |
+| NK | prefix | letters | Nord-Kivu | Demokratische Republik Kongo | no | Historical. From 1988 to 2009. |
+| OR | prefix | letters | Orientale | Demokratische Republik Kongo | no | Historical. 1997–2009. Successor to HZ. |
+| SK | prefix | letters | Sud-Kivu | Demokratische Republik Kongo | no | Historical. From 1988 to 2009. |
+| BZ | prefix | letters | Bas-Zaïre | Demokratische Republik Kongo | no | Historical. Series from 1980 and Decree 0048 of November 22, 1996. Later BC. |
+| EO | prefix | letters | Équateur | Demokratische Republik Kongo | no | Historical. Only Decree 0048 from 1996. Wikipedia, the German Wikipedia and rendszam.guru call EQ for the same time. |
+| HZ | prefix | letters | Haut-Zaïre | Demokratische Republik Kongo | no | Historical. Series from 1980 and decree from 1996. Later OR. |
+| SH | prefix | letters | Shaba | Demokratische Republik Kongo | no | Historical. Series from 1980 and decree from 1996. Later KT for Katanga. |
+| KV | prefix | letters | Kivu | Demokratische Republik Kongo | no | Historical, series from 1980. Replaced by MN, NK and SK in 1988. |
+| C | prefix | letters | Province du Congo-Kasai | Demokratische Republik Kongo | no | Historical, early 1920s. First letter. |
+| E | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Historically from the 1920s and in the 1957 series. First letter. |
+| K | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historically from the 1920s and in the 1957 series. First letter. |
+| O | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historically from the 1920s and in the 1957 series. First letter. |
+| B | prefix | letters | Province de Costermansville | Demokratische Republik Kongo | no | Historically after the administrative reform of 1932. First letter. |
+| C | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historically from 1932 and in the 1957 series. First letter. Europlate: C 23938, C stood for Léopoldville. Historical 1958-1963, motorcycle. First of two letters. Numbers 100-999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| E | prefix | letters | Province de Coquilhatville | Demokratische Republik Kongo | no | Historically after the reform of 1932. The province is named after the capital. |
+| K | prefix | letters | Province d'Élisabethville | Demokratische Republik Kongo | no | Historically after the reform of 1932. The province is named after the capital. |
+| L | prefix | letters | Province de Lusambo | Demokratische Republik Kongo | no | Historically after the reform of 1932. First letter. |
+| O | prefix | letters | Province de Stanleyville | Demokratische Republik Kongo | no | Historically after the reform of 1932. The province is named after the capital. |
+| B | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical, series from 1957. First letter. |
+| L | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical, series from 1957. First letter. |
+| B | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Numbers 100-999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| D | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Numbers 100-999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| E | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Numbers 100-999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| F | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| G | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| H | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 8000-9999. |
+| I | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| J | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| K | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| L | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| M | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| N | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| O | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| P | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Historical 1958–1963, other vehicles. Numbers 6000-9999. |
+| R | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| S | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958-1963, motorcycle. First of two letters. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| F | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| G | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Worthpoint carries a sign with G as the District of Leopoldville. |
+| H | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-7999. |
+| J | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| K | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| L | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| N | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-3999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| N | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 4000-9999. |
+| O | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| P | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-5999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. A dealer description assigns P to Léopoldville without a number range; this contradicts the table and has not been adopted. |
+| Q | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| R | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| S | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| T | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-4999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. Europlate says without a number range that T meant Kasaï in an edition of the Belgian Congo. |
+| T | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 5000-9999. Europlate names T for Kasaï without sharing the number range. |
+| U | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| V | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| W | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958–1963, other vehicles. Numbers 1000-9999. Empty cells of the rendszam.guru table are read as a continuation of the merged cell. |
+| Z | prefix | letters | Province de Léopoldville | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 1000-2099. |
+| Z | prefix | letters | Province de l'Équateur | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 2100-2399. |
+| Z | prefix | letters | Province orientale | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 2400-2699. |
+| Z | prefix | letters | Province de Kivu | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 2700-2849. |
+| Z | prefix | letters | Province du Katanga | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 2850-3349. |
+| Z | prefix | letters | Province du Kasaï | Demokratische Republik Kongo | no | Historical 1958-1963, trailer only. Numbers 3350-3499. |

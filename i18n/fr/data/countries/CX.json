@@ -1,0 +1,5 @@
+[
+  {"country_code": "CX", "code": "CI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Depuis 2003 préfixe de la série générale CI•1234. Au-dessus de l'île de CHRISTMAS, au-dessous de l'AUSTRALIE OCÉENNE INDIENNE."},
+  {"country_code": "CX", "code": "XI", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": false, "notes": "Série 1958 au format XI-999; certains signes ont également dit CHRISTMAS ISLAND. dna.nl noms XI sans date."},
+  {"country_code": "CX", "code": "CHRISTMAS ISLAND", "position": "prefix", "code_type": "letters", "region_name": "Christmas Island", "parent_region": "Weihnachtsinsel", "is_active": true, "notes": "Le nom de zone au sommet des plaques de la série de 1972 (nombres seulement) et la série depuis 2003. position préfixe parce que le schéma ne reconnaît pas une bande supérieure."}
+]

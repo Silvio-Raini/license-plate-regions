@@ -1,0 +1,22 @@
+# Fuentes AO
+
+- https://lex.ao/docs/presidente-da-republica/2016/decreto-presidencial-n-o-202-16-de-27-de-setembro/
+- https://lex.ao/docs/assembleia-nacional/2024/lei-n-o-14-24-de-05-de-setembro/
+- https://c2a.portais.gov.ao/uploads/Lei_14_24_de_5_de_Setembro_Luanda_2191d8b9aa.pdf
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Angola
+- https://pt.wikipedia.org/wiki/Matr%C3%ADculas_de_autom%C3%B3veis_de_Angola
+- https://pt.wikipedia.org/wiki/Matr%C3%ADculas_de_autom%C3%B3veis_em_Portugal
+- https://globallicenseplates.com/en/countries/angola/region-codes/
+- https://globallicenseplates.com/es/countries/angola/
+- https://matriculasdelmundo.com/angola.html
+- https://blog.europlate.org.uk/2013/12/10/angola/
+- https://platesmania.com/newforum/index.php?app=forums&controller=topic&id=21429&module=forums
+- https://rendszam.guru/data/ang/index.html
+- https://rendszam.guru/data/ang/codes_1996.html
+- https://rendszam.guru/data/ang/codes_2019.html
+- https://rendszam.guru/data/ang/pra/index.html
+- https://rendszam.guru/data/p/ip/pwa/index.html
+- https://rendszam.guru/data/p/ip/pwa/codes_1910.html
+- https://rendszam.guru/data/p/ip/pwa/codes_1955.html
+- http://authorandbookinfo.com/kingkong/where/an.htm
+- https://portalclassicos.com/foruns/threads/matr%C3%ADculas-das-antigas-col%C3%B3nias-portuguesas.20216/

@@ -1,0 +1,4 @@
+[
+  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Historique avant 1967 : Marque de la colonie de Saint-Christophe et Nevis."},
+  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Pour Anguilla depuis 1967 ; jusqu'en 2007, A précédait le numéro. Depuis, la lettre du recto indique le type de véhicule (P privé)."}
+]

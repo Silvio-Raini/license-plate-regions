@@ -1,0 +1,4 @@
+[
+  {"country_code": "SG", "code": "PU", "position": "prefix", "code_type": "letters", "region_name": "Pulau Ubin", "parent_region": "Singapur", "is_active": true, "notes": "Seit 01.02.2001 Pflicht für alle Fahrzeuge auf der Insel Pulau Ubin (grünes Schild, weiße Schrift)."},
+  {"country_code": "SG", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Singapore", "parent_region": "Straits Settlements", "is_active": false, "notes": "Historisch: S stand ursprünglich für Singapur. Heute bezeichnet S nur die Fahrzeugklasse (Privatfahrzeug)."}
+]

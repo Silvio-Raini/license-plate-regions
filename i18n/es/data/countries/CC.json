@@ -1,0 +1,5 @@
+[
+  {"country_code": "CC", "code": "C", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Desde el 1 de julio de 1992, prefijo de la serie general de turismos, formato C•123, debajo de ISLAS COCOS (KEELING). Las señales para motocicletas solo tienen números y el nombre de la zona."},
+  {"country_code": "CC", "code": "CO", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Serie general 30 de noviembre de 1969 al 11 de febrero de 1977, formato CO-12. plate.gaja.hu: las combinaciones de la serie 1969 se pueden reeditar como serie antigua en formato CO-999."},
+  {"country_code": "CC", "code": "COCOS (KEELING) ISLANDS", "position": "prefix", "code_type": "letters", "region_name": "Cocos (Keeling) Islands", "parent_region": "Kokosinseln", "is_active": true, "notes": "Nombre de la zona en la parte inferior de las señales desde 1992, incluso en placas de motocicletas sin el prefijo C. Prefijo de posición, porque el esquema no reconoce una banda inferior."}
+]

@@ -1,0 +1,4 @@
+[
+  {"country_code": "MO", "code": "M", "position": "prefix", "code_type": "letters", "region_name": "Macau", "parent_region": "Macau", "is_active": false, "notes": "Historically: M stood for Macau (Portuguese Macau), initially alone, from the 1960s in the format M-00-00, then with a second serial letter (MA to MZ). Since 2021, new series have started with AA. Macau has been a special administrative region of the People's Republic of China since 1999 and has its own licensing system."},
+  {"country_code": "MO", "code": "T", "position": "prefix", "code_type": "letters", "region_name": "Taipa", "parent_region": "Macau", "is_active": false, "notes": "Historically until the 1960s: own prefix for vehicles on the island of Taipa (then Concelho das Ilhas). Then transferred to the M system, including as M-1x-xx. Not to be confused with today's T prefix for temporarily introduced vehicles."}
+]

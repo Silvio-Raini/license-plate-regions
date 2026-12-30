@@ -1,0 +1,6 @@
+[
+  {"country_code": "TL", "code": "OE", "position": "prefix", "code_type": "letters", "region_name": "Oe-Cusse Ambeno", "parent_region": "Osttimor", "is_active": true, "notes": "Emisión de carteles originales en Oe-Cusse del 19 de octubre de 2022. Abreviatura OE según foto del cartel y Wikipedia en alemán; Coche OE·##·###, motocicleta OE·####, incluido TL."},
+  {"country_code": "TL", "code": "DF", "position": "prefix", "code_type": "letters", "region_name": "Timor Timur", "parent_region": "Indonesien", "is_active": false, "notes": "Histórico 1976-1999: abreviatura provincial de Indonesia durante la ocupación. La anexión no fue reconocida internacionalmente; el área ahora es Timor-Leste."},
+  {"country_code": "TL", "code": "T", "position": "prefix", "code_type": "letters", "region_name": "Timor", "parent_region": "Portugal", "is_active": false, "notes": "Histórico hasta 1975: Escudo colonial Timor portugués, formato T-##-##."},
+  {"country_code": "TL", "code": "TP", "position": "prefix", "code_type": "letters", "region_name": "Timor Português", "parent_region": "Portugal", "is_active": false, "notes": "Históricamente hasta 1975: identificador colonial alternativo junto a T."}
+]

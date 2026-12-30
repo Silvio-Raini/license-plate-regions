@@ -1,0 +1,4 @@
+[
+  {"country_code": "FJ", "code": "ND", "position": "prefix", "code_type": "letters", "region_name": "Nadi", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi-Zonenpräfix seit 23. April 2019. Erste Ausgabe ND0001 bis ND0050. Blaue Schilder der Western Division."},
+  {"country_code": "FJ", "code": "LK", "position": "prefix", "code_type": "letters", "region_name": "Lautoka", "parent_region": "Fidschi", "is_active": true, "notes": "Taxi-Zonenpräfix seit 23. April 2019. Erste Ausgabe LK0001 bis LK0050. Blaue Schilder der Western Division."}
+]

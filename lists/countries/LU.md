@@ -1,0 +1,34 @@
+# Luxembourg (LU)
+
+- Continent: Europe
+- Records: 0 (0 active, 0 inactive)
+- Data: [`LU.json`](../../data/countries/LU.json)
+- Notes: [`LU.md`](../../notes/LU.md)
+- Sources: [`LU.md`](../../sources/LU.md)
+
+## Further information
+
+# Luxembourg (LU)
+
+**System:** Black on yellow, running series of 2 letters and 4 digits (mopeds: 2 digits); in addition desired numbers with 4 or 5 digits.
+
+**Dataset:** blank (`[]`). There were never any regional codes.
+
+## s ## Notes
+
+- Older formats (5 digits, 1 letter + 4 digits, 2 letters + 3 digits) are also without regional reference.
+- Special series (`AA` State, `CD` Diplomats, `P` Chamber of Deputies, etc.) are not geographical.
+
+## Sources
+
+# Sources LU (retrieved 30.12.2026)
+
+- https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/numero-immatriculation.html (official)
+- https://snca.public.lu/dam-assets/publications/imm/Aspect-des-plaques.pdf (official)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Luxembourg
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Luxemburg
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_luxembourgeoise
+
+## Codes
+
+No regional codes are recorded for this jurisdiction.

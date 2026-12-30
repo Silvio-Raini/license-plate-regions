@@ -1,0 +1,15 @@
+# Paraguay (PY)
+
+**Actuellement:** National ABC 123 depuis le 2 octobre 2000, Mercosur ABCD 123 depuis le 1er juillet 2019. Les deux systèmes n'ont pas de code régional. Les séries A et B de 2000 à 2019 ont été attribuées principalement à Asunción, avec des initiales différentes à l'intérieur, sans règle départementale fixe. Par conséquent, ils ne sont pas enregistrés comme codes de région.
+
+**Historiquement enregistré :** 19 lettres départementales des plaques d'immatriculation communales de l'intérieur, format A 123456, vers 1982-2000. Asunción n'avait que des chiffres et le nom municipal, pas une lettre. Les lettres O et P ne figurent pas dans les listes adoptées.
+
+**Canindeyú :** N, convenu sur Wikipédia espagnol, authorandbookinfo et OpenVan. La Wikipédia anglaise nomme P et écrit Boquerón comme « Anchois ».
+
+**S, T, U :** Les listes attribuent S Chaco, T Nueva Asunción et U Boquerón. Ces départements ont existé de 1973 à 1992. La Ley 71/1992 a fusionné le Chaco avec l'Alto Paraguay et la Nueva Asunción avec Boquerón. La plaque d'immatriculation Wikipédia indique que le S a été utilisé à partir de 1992 et correspond au Boquerón d'aujourd'hui ; OpenVan définit S et U tous deux sur Boquerón. On ne sait pas exactement quelles lettres ont réellement continué à circuler après 1992. authorandbookinfo échange également les capitales du Chaco et de Nueva Asunción par rapport à l'histoire de la région.
+
+**Non enregistré:** Noms et devises des communautés sur les anciens panneaux. Lettres de catégorie (P, O, C et autres) avant 1982. Plaques d'immatriculation spéciales.
+
+**Lacunes:**
+- De 1967 à 1979, il y avait un numéro de département après la lettre de catégorie (exemple C 11-3726, Fernando de la Mora, Central = 11). La chronique espagnole de Wikipédia donne le même schéma de numérotation sans lettres de catégorie pour 1980-1981. Une liste complète des numéros de plaque d'immatriculation n'a pas été trouvée. Les classificateurs géographiques numéros 01-17 et 19 ne constituent pas une source de plaques d'immatriculation et ne sont pas adoptés.
+- worldlicenseplates confirme les codes départementaux 1968-1979 et les lettres départementales 1982-2000, mais ne publie pas de table de codes.

@@ -1,0 +1,4 @@
+[
+  {"country_code": "SH", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Ascension Island", "parent_region": "St. Helena, Ascension und Tristan da Cunha", "is_active": true, "notes": "Préfixe des signes ordinaires de l'Ascension, suivi de chiffres. Sainte-Hélène elle-même n'utilise que des chiffres, sans lettres insulaires."},
+  {"country_code": "SH", "code": "TDC", "position": "prefix", "code_type": "letters", "region_name": "Tristan da Cunha", "parent_region": "St. Helena, Ascension und Tristan da Cunha", "is_active": true, "notes": "Préfixe depuis 1969, également orthographié T.D.C. Jusqueter Jusqu'à trois chiffres. Une série pour toute l'île."}
+]

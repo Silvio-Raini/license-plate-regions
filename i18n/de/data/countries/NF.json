@@ -1,0 +1,4 @@
+[
+  {"country_code": "NF", "code": "NI", "position": "prefix", "code_type": "letters", "region_name": "Norfolk Island", "parent_region": "Norfolkinsel", "is_active": true, "notes": "Aktuell als Aufschrift N·I bzw. N.I oben auf den gelben Schildern; die Laufnummer selbst ist rein numerisch. Historisch ab dem Zweiten Weltkrieg bis März 1960 auch als Präfix vor der Nummer, Schreibweisen NI und gestapelt. position prefix, weil das Schema kein oberes Band kennt."},
+  {"country_code": "NF", "code": "N/I", "position": "prefix", "code_type": "letters", "region_name": "Norfolk Island", "parent_region": "Norfolkinsel", "is_active": false, "notes": "Historisch bis März 1960, Format N/I vor der Nummer. Nur bei dna.nl belegt."}
+]

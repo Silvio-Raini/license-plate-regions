@@ -1,0 +1,6 @@
+[
+  {"country_code": "BL", "code": "971", "position": "suffix", "code_type": "numbers", "region_name": "Saint-Barthélemy", "parent_region": "Frankreich", "is_active": false, "notes": "Historical until February 29, 2008 Departmental code of Guadeloupe. 1962-16. June 1978 was 971 at the front."},
+  {"country_code": "BL", "code": "SB", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Frankreich", "is_active": false, "notes": "Historically 1962 to May 1995. 1962–1978 format 971 SB…; then … SB 971. In individual cases, SB followed 971."},
+  {"country_code": "BL", "code": "ZY", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Frankreich", "is_active": false, "notes": "Historical May 15, 1995 to 2007, series 11 ZY 971 to 9999 ZY 971."},
+  {"country_code": "BL", "code": "ZYA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Frankreich", "is_active": false, "notes": "Historical April 30, 2007 to February 29, 2008, last series with 971."}
+]

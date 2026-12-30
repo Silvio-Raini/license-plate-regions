@@ -1,0 +1,21 @@
+# Sources ZA (retrieved 30.12.2026)
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
+- https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
+- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Südafrika)
+- http://www.authorandbookinfo.com/kingkong/where/za.htm
+- https://www.namwheels.com/old-south-african-license-plates/
+- http://www.kzntransport.gov.za/licencing/vehicle_licencing/RegistrationMarkRegisteringAuthorities.pdf
+- http://www.kzntransport.gov.za/reading_room/promo_mat/KZN%20Provincial%20Gazette%202614%20-%20New%20Number%20Plates%20for%20KZN.pdf
+- https://www.sanews.gov.za/south-africa/all-systems-go-kzn-vehicle-licence-numbering-system-rollout
+- https://archive.opengazettes.org.za/archive/ZA-WC/2019/provincial-gazette-ZA-WC-no-8052-dated-2019-02-27.pdf
+- https://archive.opengazettes.org.za/archive/ZA-WC/2018/provincial-gazette-ZA-WC-no-7884-dated-2018-02-26.pdf
+- https://archive.opengazettes.org.za/archive/ZA-WC/2003/provincial-gazette-ZA-WC-no-5993-dated-2003-03-20.pdf
+- https://archive.opengazettes.org.za/archive/ZA-WC/2019/provincial-gazette-ZA-WC-no-8174-dated-2019-11-15.pdf
+- https://www.ewn.co.za/2025/11/20/licence-to-keep-making-western-cape-number-plates
+- https://iol.co.za/motoring/industry-news/2026-04-29-more-than-just-letters-a-cheeky-breakdown-of-cape-towns-number-plates/
+- https://www.georgeherald.com/News/Article/Local-News/have-your-say-on-wc-licence-mark-201911201207
+- https://iol.co.za/capetimes/news/2019-11-15-have-your-say-on-new-car-licence-mark-for-western-cape/
+- https://www.gov.za/news/media-statements/phasing-out-%E2%80%9Cn%E2%80%9D-letter-vehicle-licence-numbers-and-complete-replacement-%E2%80%9Cl%E2%80%9D
+- https://www.citizen.co.za/news/south-africa/local-news/no-more-licence-discs-for-vehicles-with-n-plates/
+- https://plateatlas.org/countries/za/

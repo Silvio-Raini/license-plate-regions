@@ -1,0 +1,4 @@
+[
+  {"country_code": "MT", "code": "M", "position": "suffix", "code_type": "letters", "region_name": "Malta", "parent_region": "Malta", "is_active": true, "notes": "Taxis only: island letter at the end (TAXI 001 M)."},
+  {"country_code": "MT", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Għawdex", "parent_region": "Malta", "is_active": true, "notes": "Only taxis in Gozo: island letter at the end (TAXI 001 G)."}
+]

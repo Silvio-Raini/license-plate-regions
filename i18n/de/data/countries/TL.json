@@ -1,0 +1,6 @@
+[
+  {"country_code": "TL", "code": "OE", "position": "prefix", "code_type": "letters", "region_name": "Oe-Cusse Ambeno", "parent_region": "Osttimor", "is_active": true, "notes": "Ausgabe originaler Schilder in Oe-Cusse ab 19.10.2022. Kürzel OE laut Schildfoto und deutscher Wikipedia; Pkw OE·##·###, Motorrad OE·####, darunter TL."},
+  {"country_code": "TL", "code": "DF", "position": "prefix", "code_type": "letters", "region_name": "Timor Timur", "parent_region": "Indonesien", "is_active": false, "notes": "Historisch 1976–1999: indonesisches Provinzkürzel während der Besatzung. Die Annexion war international nicht anerkannt; das Gebiet ist heute Timor-Leste."},
+  {"country_code": "TL", "code": "T", "position": "prefix", "code_type": "letters", "region_name": "Timor", "parent_region": "Portugal", "is_active": false, "notes": "Historisch bis 1975: Kolonialschild Portugiesisch-Timor, Format T-##-##."},
+  {"country_code": "TL", "code": "TP", "position": "prefix", "code_type": "letters", "region_name": "Timor Português", "parent_region": "Portugal", "is_active": false, "notes": "Historisch bis 1975: alternative Kolonialkennung neben T."}
+]

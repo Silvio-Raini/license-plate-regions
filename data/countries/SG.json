@@ -1,0 +1,4 @@
+[
+  {"country_code": "SG", "code": "PU", "position": "prefix", "code_type": "letters", "region_name": "Pulau Ubin", "parent_region": "Singapur", "is_active": true, "notes": "Mandatory for all vehicles on the island of Pulau Ubin since February 1, 2001 (green sign, white writing)."},
+  {"country_code": "SG", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Singapore", "parent_region": "Straits Settlements", "is_active": false, "notes": "Historically: S originally stood for Singapore. Today S only refers to the vehicle class (private vehicle)."}
+]

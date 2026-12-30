@@ -1,0 +1,4 @@
+[
+  {"country_code": "SA", "code": "جدة", "position": "prefix", "code_type": "letters", "region_name": "Jeddah", "parent_region": "Saudi-Arabien", "is_active": false, "notes": "Historique: Nom de la ville à gauche sur un panneau de coulée, à droite l'information de la classe et le numéro de la Wikipedia arabe mentionne le nom de la ville émettrice à partir de 1955; à partir de 1972 seulement السعوديш est écrit."},
+  {"country_code": "SA", "code": "الظهران", "position": "prefix", "code_type": "letters", "region_name": "Dhahran", "parent_region": "Saudi-Arabien", "is_active": false, "notes": "Historique: Nom de la ville الهران en haut à gauche, en dessous de шшوшي. Preuve par un panneau des années 1960 et une paire de panneaux jaunes avec les chiffres ."}
+]

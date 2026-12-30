@@ -1,0 +1,4 @@
+[
+  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Histórico antes de 1967: Marca de la colonia de San Cristóbal y Nieves."},
+  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Para Anguila desde 1967; hasta 2007, una A precedía al número. Desde entonces, la letra frontal indica el tipo de vehículo (P privado)."}
+]

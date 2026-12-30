@@ -1,0 +1,32 @@
+# Honduras (HN)
+
+- Continent: North America
+- Records: 0 (0 active, 0 inactive)
+- Data: [`HN.json`](../../data/countries/HN.json)
+- Notes: [`HN.md`](../../notes/HN.md)
+- Sources: [`HN.md`](../../sources/HN.md)
+
+## Further information
+
+# Honduras (HN)
+
+**System:** Since 2018, cars have had H and motorcycles have B, then two serial letters and four numbers. The series is nationwide. Before 2018, the first letter indicated the class (P private, A commercial, N government, R trailer, PP light truck), not the department.
+
+**Dataset:** `[]`. Neither the current nor the older documented series contain regional codes.
+
+## Gaps
+
+- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. An official list without region codes was not found.
+- Sources before 1976 are missing.
+
+## Sources
+
+# Sources HN (retrieved 30.12.2026)
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
+- https://globallicenseplates.com/en/countries/honduras/
+- https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+
+## Codes
+
+No regional codes are recorded for this jurisdiction.

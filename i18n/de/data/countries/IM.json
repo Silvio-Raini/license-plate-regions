@@ -1,0 +1,5 @@
+[
+  {"country_code": "IM", "code": "MN", "position": "embedded", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Kennzeichnet die gesamte Insel. Aktuell z. B. BMN 123 A (der Buchstabe vor MN ist ein Serienbuchstabe); ältere Formen MN 1234 und 1234 MN."},
+  {"country_code": "IM", "code": "MAN", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Kennzeichnet die gesamte Insel. Formen u. a. MAN 1234, MAN 123 A, 1234 MAN; als Wunschkennzeichen weiterhin erhältlich."},
+  {"country_code": "IM", "code": "MANX", "position": "prefix", "code_type": "letters", "region_name": "Isle of Man", "parent_region": "Isle of Man", "is_active": true, "notes": "Kennzeichnet die gesamte Insel. MANX 1–999 bzw. 1–999 MANX als Wunschkennzeichen."}
+]

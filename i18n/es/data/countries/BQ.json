@@ -1,0 +1,5 @@
+[
+  {"country_code": "BQ", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Bonaire", "parent_region": "Niederlande", "is_active": true, "notes": "Los turismos comienzan con B; Los prefijos restantes (AB, BF, D, H, MF, TX, V, Z) identifican el tipo de vehículo."},
+  {"country_code": "BQ", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Sint Eustatius", "parent_region": "Niederlande", "is_active": true, "notes": "Los turismos comienzan con E."},
+  {"country_code": "BQ", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Saba", "parent_region": "Niederlande", "is_active": true, "notes": "Los turismos comienzan con S; R o D indican el tipo de vehículo."}
+]

@@ -1,0 +1,5 @@
+[
+  {"country_code": "BQ", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Bonaire", "parent_region": "Niederlande", "is_active": true, "notes": "Personenwagen beginnen mit B; übrige Präfixe (AB, BF, D, H, MF, TX, V, Z) kennzeichnen die Fahrzeugart."},
+  {"country_code": "BQ", "code": "E", "position": "prefix", "code_type": "letters", "region_name": "Sint Eustatius", "parent_region": "Niederlande", "is_active": true, "notes": "Personenwagen beginnen mit E."},
+  {"country_code": "BQ", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Saba", "parent_region": "Niederlande", "is_active": true, "notes": "Personenwagen beginnen mit S; R oder D kennzeichnen die Fahrzeugart."}
+]

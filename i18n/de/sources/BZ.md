@@ -1,0 +1,6 @@
+# Quellen BZ (abgerufen am 30.12.2026)
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize
+- https://globallicenseplates.com/en/countries/belize/region-codes/
+- https://www.dna.nl/belize.htm
+- https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf

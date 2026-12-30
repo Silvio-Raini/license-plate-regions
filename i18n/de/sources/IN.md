@@ -1,0 +1,23 @@
+# Quellen IN
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_India
+- https://en.wikipedia.org/wiki/List_of_Regional_Transport_Office_districts_in_India
+- https://en.wikipedia.org/wiki/List_of_Regional_Transport_Office_districts_in_Kerala
+- https://hi.wikipedia.org/wiki/भारत_में_क्षेत्रीय_परिवहन_कार्यालय_जिलों_की_सूची
+- https://trafficchallan.com/rto-codes/
+- https://trafficchallan.com/api/rto-codes.json
+- https://trafficchallan.com/rto-codes/maharashtra/
+- https://trafficchallan.com/rto-codes/assam/
+- https://trafficchallan.com/rto-codes/meghalaya/
+- https://vehiclesdb.com/rto-code
+- https://transport.maharashtra.gov.in/1203/Organization-Structure
+- https://www.coverfox.com/rto/andaman-and-nicobar-islands/
+- http://rtoaifmvd.in/andaman.php
+- https://rcmitra.com/rto/telangana
+- https://parivahansewa-in.com/number-plates/ts-number-plate/
+- https://rcmitra.com/rto/odisha
+- https://parivahansewa-in.com/rto/od-33-which-district/
+- https://study.odiaportal.in/2016/04/Odisha-RTO-Vehicle-Registration-Number-Codes.html
+- https://www.policybazaar.com/rto/uttarakhand/dehradun/
+- https://parivahansewa-in.com/rto/rto-office-dehradun/
+- https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto

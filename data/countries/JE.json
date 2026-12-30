@@ -1,0 +1,4 @@
+[
+  {"country_code": "JE", "code": "J", "position": "prefix", "code_type": "letters", "region_name": "Jersey", "parent_region": "Jersey", "is_active": true, "notes": "Features the entire island; J plus up to six digits (since around 1915)."},
+  {"country_code": "JE", "code": "JSY", "position": "prefix", "code_type": "letters", "region_name": "Jersey", "parent_region": "Jersey", "is_active": true, "notes": "Features the entire island; Series JSY 1 to JSY 999."}
+]

@@ -1,0 +1,34 @@
+# Sources AU (retrieved 30.12.2026)
+
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Australia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Australian_Capital_Territory
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_South_Wales
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Queensland
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Australia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tasmania
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Victoria
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Western_Australia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Northern_Territory
+- https://www.transport.wa.gov.au/licensing/plates/standard/district
+- https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/New-optional-plate-offering-for-much-loved-District-combinations-20211112
+- https://www.dna.nl/aus-wa-shires.htm
+- https://www.dna.nl/aus-nt.htm
+- https://www.dna.nl/aus-qld.htm
+- https://www.carnamah.com.au/car-registrations
+- https://www.plateshed.com/wa_shires/
+- https://warego.au/
+- http://www.plate-planet.com/bodypages/au-aust-waxshi.html
+- http://www.plate-planet.com/bodypages/au-aust-gld.html
+- https://www.slq.qld.gov.au/about/news-and-media/news/list-motor-owners-queensland
+- https://www.slq.qld.gov.au/discover/stories/part-1-queensland-registration-history-early-cars-cause-confusion
+- https://www.legislation.gov.au/F1996B00788/2014-06-17/2014-06-17/text/original/epub/OEBPS/document_1/document_1.html
+- https://www.nhvr.gov.au/road-access/registration/national-heavy-vehicle-plates
+- https://plateatlas.org/countries/au/
+- https://matriculasdelmundo.com/en/australia.html
+- https://www.legislation.act.gov.au/DownloadFile/ni/2025-571/current/PDF/2025-571.PDF
+- https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis_bay/community/bulletins/bulletins-2016/bulletin-2016-02
+- https://australianumberplates.com/northern-territory/
+- https://historicplates.com.au/sa-historic-plate-history
+- https://adelaideaz.com/articles/south-australia-first-australian-state-with-car-registration-in-1906--plates-become-valued
+- https://kapo.tg.ch/public/upload/assets/139205/License%20Plate%20Guide%20Oceania%202023%20ENG%20ROADPOL.pdf
+- http://www.worldlicenseplates.com/world/AU_QLND.html

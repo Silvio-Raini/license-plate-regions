@@ -1,0 +1,6 @@
+[
+  {"country_code": "GW", "code": "CA", "position": "suffix", "code_type": "letters", "region_name": "Bissau", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Histórico: información del autor y del libro, Centro Autonomo Bissau. La Wikipedia alemana dice que desde 1989 dos letras representan la región, sin lista."},
+  {"country_code": "GW", "code": "E", "position": "suffix", "code_type": "letters", "region_name": "Leste", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Históricamente: una letra E final para el este, capital según la lista del coleccionista Bafatá. Nombre administrativo portugués de la fuente: Este."},
+  {"country_code": "GW", "code": "N", "position": "suffix", "code_type": "letters", "region_name": "Norte", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Histórico: Letra N final para el norte, capital según la lista del coleccionista Teixeira Pinto."},
+  {"country_code": "GW", "code": "S", "position": "suffix", "code_type": "letters", "region_name": "Sul", "parent_region": "Guinea-Bissau", "is_active": false, "notes": "Históricamente: Letra final S para el sur, capital según la lista del coleccionista Bolama."}
+]

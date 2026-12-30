@@ -1,0 +1,6 @@
+[
+  {"country_code": "AX", "code": "ÅL", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Kraftfahrzeuge (Pkw, Motorräder, Mopeds, Traktoren); auch Grundlage der ÅLx-Serien."},
+  {"country_code": "AX", "code": "ÅS", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Anhänger (släpvagn)."},
+  {"country_code": "AX", "code": "ÅP", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Probe- und Händlerkennzeichen, rote Schrift."},
+  {"country_code": "AX", "code": "ÅF", "position": "prefix", "code_type": "letters", "region_name": "Landskapet Åland", "parent_region": "Finnland", "is_active": true, "notes": "Temporäre Überführungskennzeichen, rote Schrift."}
+]

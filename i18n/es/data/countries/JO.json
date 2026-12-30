@@ -1,0 +1,4 @@
+[
+  {"country_code": "JO", "code": "AQ", "position": "prefix", "code_type": "letters", "region_name": "Aqaba Special Economic Zone", "parent_region": "Jordanien", "is_active": true, "notes": "Desde la decisión del gabinete de julio de 2025, la identificación de los vehículos de la zona económica especial de Aqaba, con el texto سلfocة العقبة. Se aplica a los vehículos gubernamentales, no a los vehículos privados en la provincia de Aqaba."},
+  {"country_code": "JO", "code": "6", "position": "prefix", "code_type": "numbers", "region_name": "Aqaba Special Economic Zone", "parent_region": "Jordanien", "is_active": false, "notes": "Históricamente desde 2007: código numérico 6 para vehículos en la zona económica especial de Aqaba. Sustituido por AQ en 2025; Los códigos número 1 a 9 han sido liberados para señales privadas."}
+]

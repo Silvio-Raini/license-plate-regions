@@ -1,0 +1,4 @@
+[
+  {"country_code": "AI", "code": "CN", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Historisch vor 1967: Kennzeichen der Kolonie St. Christopher and Nevis."},
+  {"country_code": "AI", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Anguilla", "parent_region": "Vereinigtes Königreich", "is_active": false, "notes": "Seit 1967 für Anguilla; bis 2007 stand A vor der Nummer. Seither kennzeichnet der vordere Buchstabe die Fahrzeugart (P privat)."}
+]

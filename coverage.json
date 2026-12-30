@@ -1,0 +1,1463 @@
+{
+  "included": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AI",
+    "AL",
+    "AM",
+    "AO",
+    "AQ",
+    "AR",
+    "AS",
+    "AT",
+    "AU",
+    "AW",
+    "AX",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BQ",
+    "BR",
+    "BS",
+    "BT",
+    "BV",
+    "BW",
+    "BY",
+    "BZ",
+    "CA",
+    "CC",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "EH",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FK",
+    "FM",
+    "FO",
+    "FR",
+    "GA",
+    "GB",
+    "GD",
+    "GE",
+    "GG",
+    "GH",
+    "GI",
+    "GL",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GS",
+    "GT",
+    "GU",
+    "GW",
+    "GY",
+    "HK",
+    "HM",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IM",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JE",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KY",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MF",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MP",
+    "MR",
+    "MS",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NC",
+    "NE",
+    "NF",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NU",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PF",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PM",
+    "PN",
+    "PR",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SH",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SX",
+    "SY",
+    "SZ",
+    "TC",
+    "TD",
+    "TF",
+    "TG",
+    "TH",
+    "TJ",
+    "TK",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VG",
+    "VI",
+    "VN",
+    "VU",
+    "WF",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+  ],
+  "missing": [
+    "GF",
+    "GP",
+    "IO",
+    "MQ",
+    "RE",
+    "SJ",
+    "UM",
+    "US",
+    "YT"
+  ],
+  "counts": {
+    "AD": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "AE": {
+      "records": 17,
+      "active": 16,
+      "continent": "asia"
+    },
+    "AF": {
+      "records": 69,
+      "active": 68,
+      "continent": "asia"
+    },
+    "AG": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "AI": {
+      "records": 2,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "AL": {
+      "records": 36,
+      "active": 0,
+      "continent": "europe"
+    },
+    "AM": {
+      "records": 63,
+      "active": 0,
+      "continent": "europe"
+    },
+    "AO": {
+      "records": 57,
+      "active": 19,
+      "continent": "africa"
+    },
+    "AQ": {
+      "records": 0,
+      "active": 0,
+      "continent": "antarctica"
+    },
+    "AR": {
+      "records": 24,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "AS": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "AT": {
+      "records": 114,
+      "active": 106,
+      "continent": "europe"
+    },
+    "AU": {
+      "records": 529,
+      "active": 365,
+      "continent": "oceania"
+    },
+    "AW": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "AX": {
+      "records": 4,
+      "active": 4,
+      "continent": "europe"
+    },
+    "AZ": {
+      "records": 78,
+      "active": 78,
+      "continent": "europe"
+    },
+    "BA": {
+      "records": 45,
+      "active": 0,
+      "continent": "europe"
+    },
+    "BB": {
+      "records": 11,
+      "active": 11,
+      "continent": "north-america"
+    },
+    "BD": {
+      "records": 72,
+      "active": 72,
+      "continent": "asia"
+    },
+    "BE": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "BF": {
+      "records": 46,
+      "active": 45,
+      "continent": "africa"
+    },
+    "BG": {
+      "records": 182,
+      "active": 28,
+      "continent": "europe"
+    },
+    "BH": {
+      "records": 0,
+      "active": 0,
+      "continent": "asia"
+    },
+    "BI": {
+      "records": 1,
+      "active": 0,
+      "continent": "africa"
+    },
+    "BJ": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "BL": {
+      "records": 4,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "BM": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "BN": {
+      "records": 2,
+      "active": 0,
+      "continent": "asia"
+    },
+    "BO": {
+      "records": 9,
+      "active": 9,
+      "continent": "south-america"
+    },
+    "BQ": {
+      "records": 3,
+      "active": 3,
+      "continent": "north-america"
+    },
+    "BR": {
+      "records": 20055,
+      "active": 837,
+      "continent": "south-america"
+    },
+    "BS": {
+      "records": 35,
+      "active": 28,
+      "continent": "north-america"
+    },
+    "BT": {
+      "records": 8,
+      "active": 5,
+      "continent": "asia"
+    },
+    "BV": {
+      "records": 0,
+      "active": 0,
+      "continent": "antarctica"
+    },
+    "BW": {
+      "records": 31,
+      "active": 0,
+      "continent": "africa"
+    },
+    "BY": {
+      "records": 47,
+      "active": 8,
+      "continent": "europe"
+    },
+    "BZ": {
+      "records": 15,
+      "active": 14,
+      "continent": "north-america"
+    },
+    "CA": {
+      "records": 129,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "CC": {
+      "records": 3,
+      "active": 3,
+      "continent": "oceania"
+    },
+    "CD": {
+      "records": 94,
+      "active": 26,
+      "continent": "africa"
+    },
+    "CF": {
+      "records": 25,
+      "active": 16,
+      "continent": "africa"
+    },
+    "CG": {
+      "records": 26,
+      "active": 14,
+      "continent": "africa"
+    },
+    "CH": {
+      "records": 26,
+      "active": 26,
+      "continent": "europe"
+    },
+    "CI": {
+      "records": 10,
+      "active": 10,
+      "continent": "africa"
+    },
+    "CK": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "CL": {
+      "records": 23,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "CM": {
+      "records": 17,
+      "active": 10,
+      "continent": "africa"
+    },
+    "CN": {
+      "records": 547,
+      "active": 415,
+      "continent": "asia"
+    },
+    "CO": {
+      "records": 0,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "CR": {
+      "records": 8,
+      "active": 7,
+      "continent": "north-america"
+    },
+    "CU": {
+      "records": 19,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "CV": {
+      "records": 11,
+      "active": 9,
+      "continent": "africa"
+    },
+    "CW": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "CX": {
+      "records": 3,
+      "active": 2,
+      "continent": "oceania"
+    },
+    "CY": {
+      "records": 6,
+      "active": 0,
+      "continent": "europe"
+    },
+    "CZ": {
+      "records": 154,
+      "active": 28,
+      "continent": "europe"
+    },
+    "DE": {
+      "records": 769,
+      "active": 714,
+      "continent": "europe"
+    },
+    "DJ": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "DK": {
+      "records": 135,
+      "active": 0,
+      "continent": "europe"
+    },
+    "DM": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "DO": {
+      "records": 1,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "DZ": {
+      "records": 104,
+      "active": 58,
+      "continent": "africa"
+    },
+    "EC": {
+      "records": 24,
+      "active": 24,
+      "continent": "south-america"
+    },
+    "EE": {
+      "records": 32,
+      "active": 0,
+      "continent": "europe"
+    },
+    "EG": {
+      "records": 25,
+      "active": 25,
+      "continent": "africa"
+    },
+    "EH": {
+      "records": 11,
+      "active": 6,
+      "continent": "africa"
+    },
+    "ER": {
+      "records": 4,
+      "active": 0,
+      "continent": "africa"
+    },
+    "ES": {
+      "records": 63,
+      "active": 0,
+      "continent": "europe"
+    },
+    "ET": {
+      "records": 34,
+      "active": 10,
+      "continent": "africa"
+    },
+    "FI": {
+      "records": 23,
+      "active": 0,
+      "continent": "europe"
+    },
+    "FJ": {
+      "records": 2,
+      "active": 2,
+      "continent": "oceania"
+    },
+    "FK": {
+      "records": 0,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "FM": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "FO": {
+      "records": 2,
+      "active": 0,
+      "continent": "europe"
+    },
+    "FR": {
+      "records": 600,
+      "active": 101,
+      "continent": "europe"
+    },
+    "GA": {
+      "records": 24,
+      "active": 0,
+      "continent": "africa"
+    },
+    "GB": {
+      "records": 471,
+      "active": 441,
+      "continent": "europe"
+    },
+    "GD": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "GE": {
+      "records": 13,
+      "active": 0,
+      "continent": "europe"
+    },
+    "GG": {
+      "records": 1,
+      "active": 1,
+      "continent": "europe"
+    },
+    "GH": {
+      "records": 84,
+      "active": 36,
+      "continent": "africa"
+    },
+    "GI": {
+      "records": 1,
+      "active": 1,
+      "continent": "europe"
+    },
+    "GL": {
+      "records": 57,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "GM": {
+      "records": 12,
+      "active": 7,
+      "continent": "africa"
+    },
+    "GN": {
+      "records": 19,
+      "active": 8,
+      "continent": "africa"
+    },
+    "GQ": {
+      "records": 20,
+      "active": 7,
+      "continent": "africa"
+    },
+    "GR": {
+      "records": 408,
+      "active": 163,
+      "continent": "europe"
+    },
+    "GS": {
+      "records": 0,
+      "active": 0,
+      "continent": "antarctica"
+    },
+    "GT": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "GU": {
+      "records": 56,
+      "active": 23,
+      "continent": "oceania"
+    },
+    "GW": {
+      "records": 4,
+      "active": 0,
+      "continent": "africa"
+    },
+    "GY": {
+      "records": 0,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "HK": {
+      "records": 2,
+      "active": 1,
+      "continent": "asia"
+    },
+    "HM": {
+      "records": 0,
+      "active": 0,
+      "continent": "antarctica"
+    },
+    "HN": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "HR": {
+      "records": 47,
+      "active": 34,
+      "continent": "europe"
+    },
+    "HT": {
+      "records": 10,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "HU": {
+      "records": 529,
+      "active": 0,
+      "continent": "europe"
+    },
+    "ID": {
+      "records": 1377,
+      "active": 1373,
+      "continent": "asia"
+    },
+    "IE": {
+      "records": 91,
+      "active": 31,
+      "continent": "europe"
+    },
+    "IL": {
+      "records": 110,
+      "active": 0,
+      "continent": "asia"
+    },
+    "IM": {
+      "records": 3,
+      "active": 3,
+      "continent": "europe"
+    },
+    "IN": {
+      "records": 1793,
+      "active": 1349,
+      "continent": "asia"
+    },
+    "IQ": {
+      "records": 39,
+      "active": 20,
+      "continent": "asia"
+    },
+    "IR": {
+      "records": 1316,
+      "active": 889,
+      "continent": "asia"
+    },
+    "IS": {
+      "records": 27,
+      "active": 0,
+      "continent": "europe"
+    },
+    "IT": {
+      "records": 340,
+      "active": 216,
+      "continent": "europe"
+    },
+    "JE": {
+      "records": 2,
+      "active": 2,
+      "continent": "europe"
+    },
+    "JM": {
+      "records": 23,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "JO": {
+      "records": 2,
+      "active": 1,
+      "continent": "asia"
+    },
+    "JP": {
+      "records": 191,
+      "active": 138,
+      "continent": "asia"
+    },
+    "KE": {
+      "records": 70,
+      "active": 0,
+      "continent": "africa"
+    },
+    "KG": {
+      "records": 31,
+      "active": 9,
+      "continent": "asia"
+    },
+    "KH": {
+      "records": 51,
+      "active": 50,
+      "continent": "asia"
+    },
+    "KI": {
+      "records": 14,
+      "active": 4,
+      "continent": "oceania"
+    },
+    "KM": {
+      "records": 10,
+      "active": 3,
+      "continent": "africa"
+    },
+    "KN": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "KP": {
+      "records": 21,
+      "active": 13,
+      "continent": "asia"
+    },
+    "KR": {
+      "records": 289,
+      "active": 17,
+      "continent": "asia"
+    },
+    "KW": {
+      "records": 6,
+      "active": 0,
+      "continent": "asia"
+    },
+    "KY": {
+      "records": 1,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "KZ": {
+      "records": 156,
+      "active": 20,
+      "continent": "asia"
+    },
+    "LA": {
+      "records": 19,
+      "active": 18,
+      "continent": "asia"
+    },
+    "LB": {
+      "records": 9,
+      "active": 8,
+      "continent": "asia"
+    },
+    "LC": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "LI": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "LK": {
+      "records": 10,
+      "active": 0,
+      "continent": "asia"
+    },
+    "LR": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "LS": {
+      "records": 29,
+      "active": 11,
+      "continent": "africa"
+    },
+    "LT": {
+      "records": 55,
+      "active": 0,
+      "continent": "europe"
+    },
+    "LU": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "LV": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "LY": {
+      "records": 67,
+      "active": 62,
+      "continent": "africa"
+    },
+    "MA": {
+      "records": 143,
+      "active": 77,
+      "continent": "africa"
+    },
+    "MC": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "MD": {
+      "records": 59,
+      "active": 8,
+      "continent": "europe"
+    },
+    "ME": {
+      "records": 27,
+      "active": 25,
+      "continent": "europe"
+    },
+    "MF": {
+      "records": 6,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "MG": {
+      "records": 8,
+      "active": 6,
+      "continent": "africa"
+    },
+    "MH": {
+      "records": 1,
+      "active": 1,
+      "continent": "oceania"
+    },
+    "MK": {
+      "records": 36,
+      "active": 34,
+      "continent": "europe"
+    },
+    "ML": {
+      "records": 57,
+      "active": 47,
+      "continent": "africa"
+    },
+    "MM": {
+      "records": 345,
+      "active": 345,
+      "continent": "asia"
+    },
+    "MN": {
+      "records": 32,
+      "active": 29,
+      "continent": "asia"
+    },
+    "MO": {
+      "records": 2,
+      "active": 0,
+      "continent": "asia"
+    },
+    "MP": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "MR": {
+      "records": 13,
+      "active": 13,
+      "continent": "africa"
+    },
+    "MS": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "MT": {
+      "records": 2,
+      "active": 2,
+      "continent": "europe"
+    },
+    "MU": {
+      "records": 3,
+      "active": 2,
+      "continent": "africa"
+    },
+    "MV": {
+      "records": 1,
+      "active": 1,
+      "continent": "asia"
+    },
+    "MW": {
+      "records": 45,
+      "active": 31,
+      "continent": "africa"
+    },
+    "MX": {
+      "records": 40445,
+      "active": 40306,
+      "continent": "north-america"
+    },
+    "MY": {
+      "records": 99,
+      "active": 46,
+      "continent": "asia"
+    },
+    "MZ": {
+      "records": 32,
+      "active": 11,
+      "continent": "africa"
+    },
+    "NA": {
+      "records": 79,
+      "active": 43,
+      "continent": "africa"
+    },
+    "NC": {
+      "records": 1,
+      "active": 1,
+      "continent": "oceania"
+    },
+    "NE": {
+      "records": 16,
+      "active": 16,
+      "continent": "africa"
+    },
+    "NF": {
+      "records": 2,
+      "active": 1,
+      "continent": "oceania"
+    },
+    "NG": {
+      "records": 838,
+      "active": 777,
+      "continent": "africa"
+    },
+    "NI": {
+      "records": 19,
+      "active": 17,
+      "continent": "north-america"
+    },
+    "NL": {
+      "records": 25,
+      "active": 0,
+      "continent": "europe"
+    },
+    "NO": {
+      "records": 444,
+      "active": 74,
+      "continent": "europe"
+    },
+    "NP": {
+      "records": 30,
+      "active": 7,
+      "continent": "asia"
+    },
+    "NR": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "NU": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "NZ": {
+      "records": 178,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "OM": {
+      "records": 8,
+      "active": 0,
+      "continent": "asia"
+    },
+    "PA": {
+      "records": 97,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "PE": {
+      "records": 46,
+      "active": 19,
+      "continent": "south-america"
+    },
+    "PF": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "PG": {
+      "records": 21,
+      "active": 21,
+      "continent": "oceania"
+    },
+    "PH": {
+      "records": 77,
+      "active": 67,
+      "continent": "asia"
+    },
+    "PK": {
+      "records": 22,
+      "active": 19,
+      "continent": "asia"
+    },
+    "PL": {
+      "records": 1094,
+      "active": 703,
+      "continent": "europe"
+    },
+    "PM": {
+      "records": 3,
+      "active": 1,
+      "continent": "north-america"
+    },
+    "PN": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "PR": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "PS": {
+      "records": 35,
+      "active": 14,
+      "continent": "asia"
+    },
+    "PT": {
+      "records": 732,
+      "active": 22,
+      "continent": "europe"
+    },
+    "PW": {
+      "records": 16,
+      "active": 14,
+      "continent": "oceania"
+    },
+    "PY": {
+      "records": 19,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "QA": {
+      "records": 0,
+      "active": 0,
+      "continent": "asia"
+    },
+    "RO": {
+      "records": 155,
+      "active": 42,
+      "continent": "europe"
+    },
+    "RS": {
+      "records": 83,
+      "active": 74,
+      "continent": "europe"
+    },
+    "RU": {
+      "records": 173,
+      "active": 164,
+      "continent": "europe"
+    },
+    "RW": {
+      "records": 12,
+      "active": 0,
+      "continent": "africa"
+    },
+    "SA": {
+      "records": 2,
+      "active": 0,
+      "continent": "asia"
+    },
+    "SB": {
+      "records": 1,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "SC": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "SD": {
+      "records": 5,
+      "active": 5,
+      "continent": "africa"
+    },
+    "SE": {
+      "records": 44,
+      "active": 0,
+      "continent": "europe"
+    },
+    "SG": {
+      "records": 2,
+      "active": 1,
+      "continent": "asia"
+    },
+    "SH": {
+      "records": 2,
+      "active": 2,
+      "continent": "africa"
+    },
+    "SI": {
+      "records": 11,
+      "active": 11,
+      "continent": "europe"
+    },
+    "SK": {
+      "records": 113,
+      "active": 0,
+      "continent": "europe"
+    },
+    "SL": {
+      "records": 16,
+      "active": 0,
+      "continent": "africa"
+    },
+    "SM": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "SN": {
+      "records": 22,
+      "active": 14,
+      "continent": "africa"
+    },
+    "SO": {
+      "records": 12,
+      "active": 7,
+      "continent": "africa"
+    },
+    "SR": {
+      "records": 0,
+      "active": 0,
+      "continent": "south-america"
+    },
+    "SS": {
+      "records": 16,
+      "active": 0,
+      "continent": "africa"
+    },
+    "ST": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "SV": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "SX": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "SY": {
+      "records": 43,
+      "active": 0,
+      "continent": "asia"
+    },
+    "SZ": {
+      "records": 6,
+      "active": 4,
+      "continent": "africa"
+    },
+    "TC": {
+      "records": 7,
+      "active": 6,
+      "continent": "north-america"
+    },
+    "TD": {
+      "records": 55,
+      "active": 22,
+      "continent": "africa"
+    },
+    "TF": {
+      "records": 2,
+      "active": 0,
+      "continent": "antarctica"
+    },
+    "TG": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "TH": {
+      "records": 158,
+      "active": 155,
+      "continent": "asia"
+    },
+    "TJ": {
+      "records": 21,
+      "active": 8,
+      "continent": "asia"
+    },
+    "TK": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "TL": {
+      "records": 4,
+      "active": 1,
+      "continent": "asia"
+    },
+    "TM": {
+      "records": 14,
+      "active": 7,
+      "continent": "asia"
+    },
+    "TN": {
+      "records": 0,
+      "active": 0,
+      "continent": "africa"
+    },
+    "TO": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "TR": {
+      "records": 81,
+      "active": 81,
+      "continent": "europe"
+    },
+    "TT": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "TV": {
+      "records": 9,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "TW": {
+      "records": 26,
+      "active": 0,
+      "continent": "asia"
+    },
+    "TZ": {
+      "records": 43,
+      "active": 2,
+      "continent": "africa"
+    },
+    "UA": {
+      "records": 142,
+      "active": 126,
+      "continent": "europe"
+    },
+    "UG": {
+      "records": 39,
+      "active": 0,
+      "continent": "africa"
+    },
+    "UY": {
+      "records": 35,
+      "active": 27,
+      "continent": "south-america"
+    },
+    "UZ": {
+      "records": 129,
+      "active": 14,
+      "continent": "asia"
+    },
+    "VA": {
+      "records": 0,
+      "active": 0,
+      "continent": "europe"
+    },
+    "VC": {
+      "records": 0,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "VE": {
+      "records": 65,
+      "active": 24,
+      "continent": "south-america"
+    },
+    "VG": {
+      "records": 1,
+      "active": 0,
+      "continent": "north-america"
+    },
+    "VI": {
+      "records": 4,
+      "active": 3,
+      "continent": "north-america"
+    },
+    "VN": {
+      "records": 112,
+      "active": 80,
+      "continent": "asia"
+    },
+    "VU": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "WF": {
+      "records": 2,
+      "active": 1,
+      "continent": "oceania"
+    },
+    "WS": {
+      "records": 0,
+      "active": 0,
+      "continent": "oceania"
+    },
+    "XK": {
+      "records": 17,
+      "active": 7,
+      "continent": "europe"
+    },
+    "YE": {
+      "records": 33,
+      "active": 27,
+      "continent": "asia"
+    },
+    "ZA": {
+      "records": 562,
+      "active": 53,
+      "continent": "africa"
+    },
+    "ZM": {
+      "records": 60,
+      "active": 21,
+      "continent": "africa"
+    },
+    "ZW": {
+      "records": 13,
+      "active": 0,
+      "continent": "africa"
+    }
+  }
+}

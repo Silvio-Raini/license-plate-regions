@@ -1,0 +1,8 @@
+[
+  {"country_code": "KW", "code": "العاصمة", "position": "prefix", "code_type": "letters", "region_name": "Al Asimah", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name on the sign. Capital Governorate."},
+  {"country_code": "KW", "code": "حولي", "position": "prefix", "code_type": "letters", "region_name": "Hawalli", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name on the sign. Photo from a series 1995–2007 shows حولي."},
+  {"country_code": "KW", "code": "الأحمدي", "position": "prefix", "code_type": "letters", "region_name": "Al Ahmadi", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name at top of sign."},
+  {"country_code": "KW", "code": "الفروانية", "position": "prefix", "code_type": "letters", "region_name": "Al Farwaniyah", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name on the sign."},
+  {"country_code": "KW", "code": "الجهراء", "position": "prefix", "code_type": "letters", "region_name": "Al Jahra", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name on the sign. The ROADPOL guide writes الجهرة; the usual spelling of the governorate is الجهراء."},
+  {"country_code": "KW", "code": "مبارك الكبير", "position": "prefix", "code_type": "letters", "region_name": "Mubarak Al-Kabeer", "parent_region": "Kuwait", "is_active": false, "notes": "Historical December 1996 to February 2007: Governorate name on the sign."}
+]

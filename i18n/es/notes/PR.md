@@ -1,0 +1,20 @@
+# Puerto Rico (PR)
+
+## Sistema
+
+Las placas actuales de vehículos de pasajeros tienen el formato ABC 123. Las tres letras son una serie continua y no un código municipal. Wikipedia, página sobre Puerto Rico, describe la serie sin asignación comunitaria. Global License Plates establece específicamente que las letras de la serie no nombran una comunidad.
+
+La página de Wikipedia de los Territorios de EE. UU. afirma que el formato está codificado por municipio, pero no proporciona una tabla cartográfica. Esta reclamación no ha sido aceptada.
+
+## Entradas
+
+`PR.json` está vacío. No hay ningún código comunitario documentado en la placa estándar.
+
+## No incluido
+
+- Las inscripciones MUNICIPAL, ESTATAL, MOTORA, ARRASTRE y similares indican el tipo de vehículo o la autoridad, no un municipio.
+- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una señal de autoridad, no una lista comunitaria.
+
+## Lagunas
+
+- La codificación histórica de una comunidad no está documentada ni en una tabla ni en una lista oficial. La información contradictoria en la página del territorio sigue sin estar clara.

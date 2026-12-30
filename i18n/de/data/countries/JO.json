@@ -1,0 +1,4 @@
+[
+  {"country_code": "JO", "code": "AQ", "position": "prefix", "code_type": "letters", "region_name": "Aqaba Special Economic Zone", "parent_region": "Jordanien", "is_active": true, "notes": "Seit dem Kabinettsbeschluss vom Juli 2025 Kennung der Fahrzeuge der Sonderwirtschaftszone Akaba, mit dem Text سلطة العقبة. Gilt für Fahrzeuge der Behörde, nicht für private Fahrzeuge im Gouvernement Akaba."},
+  {"country_code": "JO", "code": "6", "position": "prefix", "code_type": "numbers", "region_name": "Aqaba Special Economic Zone", "parent_region": "Jordanien", "is_active": false, "notes": "Historisch ab 2007: Zahlencode 6 für Fahrzeuge der Sonderwirtschaftszone Akaba. 2025 durch AQ ersetzt; die Zahlencodes 1 bis 9 wurden für private Schilder freigegeben."}
+]
