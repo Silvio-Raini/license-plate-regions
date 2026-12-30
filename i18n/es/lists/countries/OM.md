@@ -45,8 +45,8 @@ Ocho códigos de distrito históricos de la serie introducida en 1986, todos con
 | A | embedded | letters | Muscat | Omán | no | Histórico, serie de 1986 a 2001, placas antiguas válidas hasta finales de febrero de 2002: código de distrito en el centro. Muscat. |
 | B | embedded | letters | Batinah | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Al Batinah, capital Suhar. |
 | D | embedded | letters | Dhakhiliya | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Ad Dakhiliyah, capital Nizwa. La lista de Wikipedia en inglés no menciona D; Moens 1998 y Wikipedia en alemán sí lo mencionan. |
-| DH | embedded | letters | Dhahira | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Ad Dhahirah o Buraimi. |
+| DH | embedded | letters | Dhahira | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Ad Dhahirah; Wikipedia en alemán menciona también la gobernación de Buraimi. |
 | J | embedded | letters | Dhofar | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Junubiyah/Dhofar, capital Salalah. |
 | M | embedded | letters | Musandam | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Musandam, capital Khasab. |
-| MCT | embedded | letters | Muscat Capital Town | Muscat | no | Histórico, hasta 2001: código propio para el área de la capital, además de A para Muscat. |
+| MCT | embedded | letters | Área de la capital de Mascate | Muscat | no | Histórico, hasta 2001: código propio para el área de la capital, además de A para Muscat. |
 | SH | embedded | letters | Sharqiya | Omán | no | Histórico, hasta 2001: código de distrito en el centro. Ash Sharqiyah, cuya capital es Sur. |

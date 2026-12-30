@@ -29,6 +29,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Actuellement, p. ex. BMN 123 A (la lettre précédant MN est une lettre de série) ; formes plus anciennes : MN 1234 et 1234 MN. |
-| MAN | prefix | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. Formes, entre autres : MAN 1234, MAN 123 A, 1234 MAN ; toujours disponible comme plaque personnalisée. |
-| MANX | prefix | letters | Isle of Man | Isle of Man | oui | Désigne l'ensemble de l'île. MANX 1–999 ou 1–999 MANX comme plaque personnalisée. |
+| MN | embedded | letters | Île de Man | Île de Man | oui | Désigne l'ensemble de l'île. Actuellement, p. ex. BMN 123 A (la lettre précédant MN est une lettre de série) ; formes plus anciennes : MN 1234 et 1234 MN. |
+| MAN | prefix | letters | Île de Man | Île de Man | oui | Désigne l'ensemble de l'île. Formes, entre autres : MAN 1234, MAN 123 A, 1234 MAN ; toujours disponible comme plaque personnalisée. |
+| MANX | prefix | letters | Île de Man | Île de Man | oui | Désigne l'ensemble de l'île. MANX 1–999 ou 1–999 MANX comme plaque personnalisée. |

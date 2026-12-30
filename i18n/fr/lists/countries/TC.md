@@ -33,10 +33,10 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| TC | prefix | letters | Turks and Caicos Islands | Royaume-Uni | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
-| Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : cactus. |
-| Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : plage ; la plaque d'exemple 19532 indique le nom de l'île. |
-| North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : champs verts. |
-| Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : vannerie. |
-| Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : salines. |
-| South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : langouste. |
+| TC | prefix | letters | Îles Turques-et-Caïques | Royaume-Uni | non | Préfixe territorial historique, utilisé entre autres en 1978 et sur des plaques plus anciennes de véhicules de location et de véhicules utilitaires. |
+| Grand Turk | prefix | letters | Grand Turk | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : cactus. |
+| Providenciales | prefix | letters | Providenciales | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : plage ; la plaque d'exemple 19532 indique le nom de l'île. |
+| North Caicos | prefix | letters | North Caicos | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : champs verts. |
+| Middle Caicos | prefix | letters | Middle Caicos | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : vannerie. |
+| Salt Cay | prefix | letters | Salt Cay | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : salines. |
+| South Caicos | prefix | letters | South Caicos | Îles Turques-et-Caïques | oui | Plaque propre à l'île depuis décembre 2022 ; motif à gauche : langouste. |

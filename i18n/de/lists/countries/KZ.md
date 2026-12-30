@@ -19,7 +19,7 @@
 - Regierung, Polizei, Militär und Diplomaten sind ausgelassen.
 
 **Lücken / Unsicherheiten:**
-- Welchen Code Einwohner der neuen Oblasts zwischen 2022 und Juli 2026 erhielten, sagen die abgerufenen Erlasse nicht.
+- Die Codes 18–20 werden in den neuen Oblasts laut Innenministerium (berichtet von zakon.kz) seit September 2022 ausgegeben; die abgerufenen Erlasse nennen sie erst in Befehl Nr. 484 vom 9. Juli 2026.
 - Die dreistelligen Ausländercodes bis 2012 stehen nur in der russischen Wikipedia. 605 und 617 sind dort je zwei Regionen zugeordnet.
 - Sowjetische Kürzel folgen der russischen und der deutschen Wikipedia. Abweichende Kürzel der englischen Wikipedia (unter anderem ГУ, ЗК, КЩ, ЮК) sind nicht aufgenommen.
 
@@ -33,6 +33,8 @@
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Казахстана
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
+- https://www.zakon.kz/sobytiia/6025657-avtovladeltsy-trekh-oblastei-stali-poluchat-gosnomera-s-novym-kodom.html
+- https://www.kt.kz/rus/society/nomernie_znaki_s_17m_regionom_nachali_vidavatj_v_shimkente_1153660150.html
 
 ## Kennzeichen
 
@@ -54,10 +56,10 @@
 | 14 | suffix | numbers | Pavlodar Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast. |
 | 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast. |
 | 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast. |
-| 17 | suffix | numbers | Shymkent | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Stadt republikanischer Bedeutung seit 2018. |
-| 18 | suffix | numbers | Abai Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. Code 18 diente 2020–2022 zeitweise der vorübergehenden Zulassung von Fahrzeugen aus der EAWU; diese Nutzung ist beendet und nicht geografisch. |
-| 19 | suffix | numbers | Zhetysu Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. |
-| 20 | suffix | numbers | Ulytau Region | Kasachstan | ja | Seit Ende 2012. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. |
+| 17 | suffix | numbers | Shymkent | Kasachstan | ja | Seit Juli 2018. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Stadt republikanischer Bedeutung seit 2018. |
+| 18 | suffix | numbers | Abai Region | Kasachstan | ja | Seit September 2022. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. Code 18 diente 2020–2022 zeitweise der vorübergehenden Zulassung von Fahrzeugen aus der EAWU; diese Nutzung ist beendet und nicht geografisch. |
+| 19 | suffix | numbers | Zhetysu Region | Kasachstan | ja | Seit September 2022. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. |
+| 20 | suffix | numbers | Ulytau Region | Kasachstan | ja | Seit September 2022. Einzeilig rechts im abgetrennten Feld; zweizeilig unten links unter Flagge und KZ. Oblast, gebildet 2022. Amtlich im Codeverzeichnis von Befehl Nr. 484 vom 09.07.2026. |
 | Z | prefix | letters | Astana | Kasachstan | nein | Historisch: 1993–2012 erster Buchstabe. Ausgabe der Buchstabenserie mit dem Wechsel 2012 beendet; Altzeichen blieben gültig. |
 | A | prefix | letters | Almaty | Kasachstan | nein | Historisch: 1993–2012 erster Buchstabe. Ausgabe der Buchstabenserie mit dem Wechsel 2012 beendet; Altzeichen blieben gültig. |
 | C | prefix | letters | Akmola Region | Kasachstan | nein | Historisch: 1993–2012. Ausgabe der Buchstabenserie mit dem Wechsel 2012 beendet; Altzeichen blieben gültig. |

@@ -8,4 +8,4 @@
 
 **Non enregistré :** `974D`, `974R` (observé), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` a été sauté dans la série et n'est pas un code régional.
 
-**Lacunes :** Jusqu'en novembre 2000, un projet de loi prévoyait `97A` et `97B` pour une scission. Ces codes n'ont pas été attribués. Aucun identifiant de commune trouvé. Aucun code de département attesté avant 1950.
+**Lacunes :** Jusqu'en novembre 2000, un projet de loi prévoyait la scission en deux départements. Francoplaque suppose que `97A` et `97B` auraient alors été utilisés. Ces codes n'ont pas été attribués. Aucun identifiant de commune trouvé. Aucun code de département attesté avant 1950.

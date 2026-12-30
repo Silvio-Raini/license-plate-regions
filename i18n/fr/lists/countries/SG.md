@@ -34,4 +34,4 @@ Système national sans lien régional : la première lettre désigne la classe d
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | PU | prefix | letters | Pulau Ubin | Singapour | oui | Obligatoire depuis le 1er février 2001 pour tous les véhicules de l'île de Pulau Ubin (plaque verte, caractères blancs). |
-| S | prefix | letters | Singapore | Straits Settlements | non | Historique : à l'origine, S désignait Singapour. Aujourd'hui, S désigne uniquement la classe du véhicule (véhicule privé). |
+| S | prefix | letters | Singapore | Établissements des détroits | non | Historique : à l'origine, S désignait Singapour. Aujourd'hui, S désigne uniquement la classe du véhicule (véhicule privé). |

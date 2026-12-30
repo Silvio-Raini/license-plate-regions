@@ -1,6 +1,6 @@
 [
   {"country_code": "BL", "code": "971", "position": "suffix", "code_type": "numbers", "region_name": "Saint-Barthélemy", "parent_region": "Francia", "is_active": false, "notes": "Histórico: código departamental de Guadalupe hasta el 29 de febrero de 2008. De 1962 al 16 de junio de 1978, 971 iba al principio."},
-  {"country_code": "BL", "code": "SB", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Francia", "is_active": false, "notes": "Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En casos aislados, SB iba después de 971."},
+  {"country_code": "BL", "code": "SB", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Francia", "is_active": false, "notes": "Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En el formato posterior, SB iba después de 971 en casos aislados."},
   {"country_code": "BL", "code": "ZY", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Francia", "is_active": false, "notes": "Histórico, del 15 de mayo de 1995 a 2007; serie de 11 ZY 971 a 9999 ZY 971."},
   {"country_code": "BL", "code": "ZYA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "Francia", "is_active": false, "notes": "Histórico, del 30 de abril de 2007 al 29 de febrero de 2008; última serie con 971."}
 ]

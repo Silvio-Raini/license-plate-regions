@@ -45,5 +45,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Isla Norfolk | sí | Actualmente figura como inscripción N·I o N.I en la parte superior de las placas amarillas; el número de serie en sí es puramente numérico. Históricamente, desde la Segunda Guerra Mundial hasta marzo de 1960, también se usó como prefijo delante del número, escrito NI o con las letras superpuestas. position prefix, porque el esquema no contempla una banda superior. |
-| N/I | prefix | letters | Norfolk Island | Isla Norfolk | no | Histórico, hasta marzo de 1960, formato N/I delante del número. Documentado solo en dna.nl. |
+| NI | prefix | letters | Isla Norfolk | Isla Norfolk | sí | Actualmente figura como inscripción N·I o N.I en la parte superior de las placas amarillas; el número de serie en sí es puramente numérico. Históricamente, desde la Segunda Guerra Mundial hasta marzo de 1960, también se usó como prefijo delante del número, escrito NI o con las letras superpuestas. position prefix, porque el esquema no contempla una banda superior. |
+| N/I | prefix | letters | Isla Norfolk | Isla Norfolk | no | Histórico, hasta marzo de 1960, formato N/I delante del número. Documentado solo en dna.nl. |

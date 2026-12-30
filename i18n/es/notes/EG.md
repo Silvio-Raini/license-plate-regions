@@ -6,7 +6,7 @@ Desde agosto de 2008, las placas privadas llevan dígitos y letras árabes. Las 
 El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce por el formato de tres dígitos y tres letras, y Guiza por el de cuatro dígitos y dos letras. Por eso no figuran como código en el conjunto de datos.
 
 ## Conjunto de datos
-25 registros, todos activos. Los equivalentes latinos de la autoridad de tráfico figuran en `notes`; desde el temprano cambio de sistema, en la propia placa solo aparecen las letras árabes.
+25 registros, todos activos. Los equivalentes latinos de la autoridad de tráfico figuran en `notes`; en la propia placa solo aparecen las letras árabes, ya que las latinas se suprimieron en los primeros tiempos del sistema introducido en 2008.
 
 ## No registrado
 - Ejército, policía, diplomáticos, placas aduaneras.

@@ -75,17 +75,17 @@ Péninsule : lettre de l'État + lettres de série + numéro. Sarawak : `Q` + le
 | QS | prefix | letters | Sibu et Mukah | Sarawak | non | Épuisé en 2026, successeur QE. |
 | QT | prefix | letters | Bintulu | Sarawak | non | Épuisé en 2023, successeur QD. |
 | SB | prefix | letters | Beaufort | Sabah | oui |  |
-| SJ | prefix | letters | West Coast (Kota Kinabalu) | Sabah | oui | Depuis juillet 2023, successeur de SY. |
+| SJ | prefix | letters | Côte ouest (Kota Kinabalu) | Sabah | oui | Depuis juillet 2023, successeur de SY. |
 | SK | prefix | letters | Kudat | Sabah | oui |  |
 | SM | prefix | letters | Sandakan | Sabah | oui |  |
 | SP | prefix | letters | Lahad Datu | Sabah | oui | Depuis 2026, successeur de SD. |
 | SU | prefix | letters | Keningau | Sabah | oui |  |
 | SW | prefix | letters | Tawau | Sabah | oui | Depuis 2019, successeur de ST. |
-| SA | prefix | letters | West Coast (Kota Kinabalu) | Sabah | non | Épuisé en 2018. |
+| SA | prefix | letters | Côte ouest (Kota Kinabalu) | Sabah | non | Épuisé en 2018. |
 | SD | prefix | letters | Lahad Datu | Sabah | non | Épuisé en 2026. |
 | SS | prefix | letters | Sandakan | Sabah | non | Épuisé en 2018. |
 | ST | prefix | letters | Tawau | Sabah | non | Épuisé en 2018. |
-| SY | prefix | letters | West Coast (Kota Kinabalu) | Sabah | non | Épuisé en 2023. |
+| SY | prefix | letters | Côte ouest (Kota Kinabalu) | Sabah | non | Épuisé en 2023. |
 | SL | prefix | letters | Labuan | Malaisie | non | Historique, d'environ 1980 au milieu des années 1990 (SLx #### S), remplacé par L. |
 | HA | prefix | letters | Perak | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
 | HB | prefix | letters | Selangor | Malaisie | oui | Préfixe de taxi (H = Hire, deuxième lettre = État ou territoire). |
@@ -122,7 +122,7 @@ Péninsule : lettre de l'État + lettres de série + numéro. Sarawak : `Q` + le
 | L | prefix | letters | Limbang | Sarawak | non | Historique. Des années 1980 environ à 1991. |
 | M | prefix | letters | Miri | Sarawak | non | Historique. Des années 1980 environ à 1991. |
 | S | prefix | letters | Sibu | Sarawak | non | Historique. Des années 1980 environ à 1991. |
-| A | prefix | letters | West Coast (Kota Kinabalu) | Sabah | non | Historique : lettre isolée du Bornéo du Nord, plus tard avec le suffixe S (par exemple J 214S). Successeur du code J. |
+| A | prefix | letters | Côte ouest (Kota Kinabalu) | Sabah | non | Historique : lettre isolée du Bornéo du Nord, plus tard avec le suffixe S (par exemple J 214S). Successeur du code J. |
 | B | prefix | letters | Beaufort | Sabah | non | Historique : lettre isolée du Bornéo du Nord, plus tard avec le suffixe S (par exemple J 214S). |
 | D | prefix | letters | Lahad Datu | Sabah | non | Historique : lettre isolée du Bornéo du Nord, plus tard avec le suffixe S (par exemple J 214S). |
 | J | prefix | letters | Jesselton (Kota Kinabalu) | Sabah | non | Historique : lettre isolée du Bornéo du Nord, plus tard avec le suffixe S (par exemple J 214S). Ville rebaptisée Kota Kinabalu en 1967/68. |

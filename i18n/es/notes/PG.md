@@ -14,4 +14,4 @@
 - W: Wikipedia «Wewak Province», otras listas «East Sepik». Señalado del mismo modo.
 - Enga: no hay ninguna letra propia documentada.
 - Los distintivos territoriales históricos TP (Territory of Papua), TNG (Territory of New Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe su posición exacta en la placa. Por ello, no se han registrado como objetos de tipo código.
-- La serie especial ABA/ABB de Bougainville de 2010 es una serie promocional, no un código provincial adicional aparte de U.
+- La serie especial ABA/ABB de Bougainville de 2010 formaba parte de una campaña de seguridad vial y no es un código provincial adicional aparte de U.

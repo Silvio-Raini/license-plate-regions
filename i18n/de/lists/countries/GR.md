@@ -27,7 +27,7 @@ AO mit Format `AO 000 00`. Die letzten zwei Ziffern bezeichnen den Halter (01–
 - 1956–1972 Bezirksbuchstaben im oberen Balken, in griechischer Schrift belassen (`embedded`).
 
 ## Nicht erfasst (nicht geografisch)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, Polizei, Militär, Feuerwehr, Küstenwache, Diplomaten, offshore (EY 1972–84), Staat (KY 1972–84), Lkw-Sonderreihen.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, Polizei, Militär, Feuerwehr, Küstenwache, Diplomaten, steuerbefreite Fahrzeuge von Offshore-Gesellschaften (EY 1972–84), Staat (KY 1972–84), Lkw-Sonderreihen.
 
 ## Widersprüche und Lücken
 - ZE, ZI, ZO: Wikipedia Athen, Blog Thessaloniki; übernommen ist Athen.

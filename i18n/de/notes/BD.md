@@ -14,6 +14,6 @@ Die Codes folgen der Gazette vom 27. Dezember 2022, nicht der ISO-Schreibweise. 
 Klassenbuchstaben, Seriennummern, Diplomaten-, Armee-, Polizei- und Kommunalschilder.
 
 ## Lücken
-- Die PDF der Gazette ließ sich nicht als Unicode-Bengali extrahieren. Die 72 Namen stammen aus dem Wikimedia-Textauszug derselben Gazette und wurden gegen diesen Auszug geprüft.
-- ROADPOL 2023 nennt nur vier Metro-Gebiete und ist älter als die Gazette von 2022.
+- Die PDF der Gazette ließ sich nicht als Unicode-Bengali extrahieren. Die 72 Namen stammen aus dem Wikimedia-Textauszug derselben Gazette.
+- ROADPOL 2023 nennt nur vier Metro-Gebiete statt der 8 aus der Gazette von 2022; die von ROADPOL beschriebenen Schildfarben entsprechen dem Stand vor 2012.
 - Ältere Schildnamen vor der Gazette von 2022 sind nicht als eigene historische Liste erfasst.

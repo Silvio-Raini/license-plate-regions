@@ -136,27 +136,27 @@
 | ZB | embedded | letters | County Cork | Munster | non | Historique (système antérieur à 1987, à partir de 1935). |
 | ZK | embedded | letters | County Cork | Munster | non | Historique (système antérieur à 1987, à partir de 1949). |
 | ZT | embedded | letters | County Cork | Munster | non | Historique (système antérieur à 1987, à partir de 1953). |
-| PI | embedded | letters | Cork City | Munster | non | Historique (système antérieur à 1987, à partir de 1903). |
-| ZF | embedded | letters | Cork City | Munster | non | Historique (système antérieur à 1987, à partir de 1946). |
+| PI | embedded | letters | Ville de Cork | Munster | non | Historique (système antérieur à 1987, à partir de 1903). |
+| ZF | embedded | letters | Ville de Cork | Munster | non | Historique (système antérieur à 1987, à partir de 1946). |
 | IH | embedded | letters | County Donegal | Ulster | non | Historique (système antérieur à 1987, à partir de 1903). |
 | ZP | embedded | letters | County Donegal | Ulster | non | Historique (système antérieur à 1987, à partir de 1952). |
 | IK | embedded | letters | County Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1903). |
 | Z | prefix | letters | County Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1927). |
 | ZE | embedded | letters | County Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1938). |
-| RI | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1903). |
-| YI | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1921). |
-| ZI | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1927). |
-| ZA | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1933). |
-| ZC | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1937). |
-| ZD | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1940). |
-| ZH | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1947). |
-| ZJ | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1949). |
-| ZL | embedded | letters | Dublin City | Leinster | non | Historique (système antérieur à 1987, à partir de 1950). |
-| ZO | embedded | letters | Dublin City and County | Leinster | non | Historique (système antérieur à 1987, à partir de 1952). |
-| ZU | embedded | letters | Dublin City and County | Leinster | non | Historique (système antérieur à 1987, à partir de 1953). |
-| SI | embedded | letters | Dublin City and County | Leinster | non | Historique (système antérieur à 1987, à partir de 1982). |
-| ZG | embedded | letters | Dublin City and County | Leinster | non | Historique (système antérieur à 1987, à partir de 1983). |
-| ZS | embedded | letters | Dublin City and County | Leinster | non | Historique (système antérieur à 1987, à partir de 1984). |
+| RI | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1903). |
+| YI | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1921). |
+| ZI | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1927). |
+| ZA | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1933). |
+| ZC | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1937). |
+| ZD | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1940). |
+| ZH | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1947). |
+| ZJ | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1949). |
+| ZL | embedded | letters | Ville de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1950). |
+| ZO | embedded | letters | Ville et comté de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1952). |
+| ZU | embedded | letters | Ville et comté de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1953). |
+| SI | embedded | letters | Ville et comté de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1982). |
+| ZG | embedded | letters | Ville et comté de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1983). |
+| ZS | embedded | letters | Ville et comté de Dublin | Leinster | non | Historique (système antérieur à 1987, à partir de 1984). |
 | IM | embedded | letters | County Galway | Connacht | non | Historique (système antérieur à 1987, à partir de 1904). |
 | ZM | embedded | letters | County Galway | Connacht | non | Historique (système antérieur à 1987, à partir de 1950). |
 | IN | embedded | letters | County Kerry | Munster | non | Historique (système antérieur à 1987, à partir de 1903). |
@@ -168,7 +168,7 @@
 | IT | embedded | letters | County Leitrim | Connacht | non | Historique (système antérieur à 1987, 1903–1986). |
 | IU | embedded | letters | County Limerick | Munster | non | Historique (système antérieur à 1987, à partir de 1903). |
 | IV | embedded | letters | County Limerick | Munster | non | Historique (système antérieur à 1987, à partir de 1982). |
-| TI | embedded | letters | Limerick City | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
+| TI | embedded | letters | Ville de Limerick | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
 | IX | embedded | letters | County Longford | Leinster | non | Historique (système antérieur à 1987, 1903–1986). |
 | IY | embedded | letters | County Louth | Leinster | non | Historique (système antérieur à 1987, à partir de 1903). |
 | ZY | embedded | letters | County Louth | Leinster | non | Historique (système antérieur à 1987, à partir de 1954). |
@@ -184,9 +184,9 @@
 | HI | embedded | letters | County Tipperary South Riding | Munster | non | Historique (système antérieur à 1987, à partir de 1903). |
 | GI | embedded | letters | County Tipperary South Riding | Munster | non | Historique (système antérieur à 1987, à partir de 1985). |
 | KI | embedded | letters | County Waterford | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
-| WI | embedded | letters | Waterford City | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
+| WI | embedded | letters | Ville de Waterford | Munster | non | Historique (système antérieur à 1987, 1904–1986). |
 | LI | embedded | letters | County Westmeath | Leinster | non | Historique (système antérieur à 1987, 1903–1986). |
 | MI | embedded | letters | County Wexford | Leinster | non | Historique (système antérieur à 1987, à partir de 1904). |
 | ZR | embedded | letters | County Wexford | Leinster | non | Historique (système antérieur à 1987, à partir de 1952). |
 | NI | embedded | letters | County Wicklow | Leinster | non | Historique (système antérieur à 1987, 1904–1986). |
-| ZV | prefix | letters | Dublin City and County | Leinster | oui | Dublin depuis 1985 ; peut aujourd'hui être choisi dans tout le pays comme autre possibilité pour les véhicules de plus de 30 ans lors de leur première immatriculation en Irlande (sans signification régionale). |
+| ZV | prefix | letters | Ville et comté de Dublin | Leinster | oui | Dublin depuis 1985 ; peut aujourd'hui être choisi dans tout le pays comme autre possibilité pour les véhicules de plus de 30 ans lors de leur première immatriculation en Irlande (sans signification régionale). |

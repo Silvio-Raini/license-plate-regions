@@ -29,11 +29,12 @@
 - https://globallicenseplates.com/en/countries/mauritius/
 - https://globallicenseplates.com/en/countries/rodrigues-island/
 - http://worldlicenseplates.com/world/IN_MAUR.html
+- https://rendszam.guru/data/ms/years.html
 
 ## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| R | embedded | letters | Rodrigues | Mauricio | sí | Desde la serie de 1992, R va entre el número y el código de mes, p. ej. 26 R MY 16. Entre los vehículos importados, las motocicletas llevan también RZ. La R puede aparecer por error detrás del código de mes y sigue siendo válida. Fuentes: rendszam.guru, plateatlas, globallicenseplates. |
-| RZ | embedded | letters | Rodrigues | Mauricio | sí | Rodrigues, motocicletas importadas: RZ antes de la letra del año. Fuente: rendszam.guru. |
+| R | embedded | letters | Rodrigues | Mauricio | sí | Desde la serie de 1992, R va entre el número y el código de mes, p. ej. 26 R MY 16. Las motocicletas importadas llevan también RZ. La R puede aparecer por error detrás del código de mes y sigue siendo válida. Fuentes: rendszam.guru, plateatlas, globallicenseplates. |
+| RZ | embedded | letters | Rodrigues | Mauricio | sí | Rodrigues, motocicletas importadas: las motocicletas tienen un formato propio, sin código de mes ni dígitos del año; RZ va entre el número y la letra del año. Fuente: rendszam.guru. |
 | ROD | prefix | letters | Rodrigues | Mauricio | no | Serie especial histórica ROD más número, desde la época colonial hasta el cambio de sistema. Reabierta en 2013 para los números de la antigua serie aún no asignados, desde entonces solo como serie de pago. Fuente: rendszam.guru. |

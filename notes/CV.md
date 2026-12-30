@@ -8,4 +8,4 @@
 
 **Not recorded:** `FA` military, `CD` diplomats, `CMP` municipality of Praia, `PR CV` President, `G` at the end of government plates.
 
-**Gaps:** Author and Book Info marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.
+**Gaps:** The collector's list “Where's That Vehicle Come From?” marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.

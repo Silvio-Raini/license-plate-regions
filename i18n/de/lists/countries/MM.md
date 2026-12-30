@@ -26,7 +26,7 @@ Zulassung durch die Road Transport Administration Department. Seit dem 1.7.2021 
 - SHN-4 steht in der Liste als ခင်ချို. City Population nennt die Township Nawnghkio mit နောင်ချို. Die Gleichsetzung ist nicht belegt; `region_name` wiederholt den Code.
 
 ## Nicht erfasst
-- Diplomaten (CD), UN, IO, religiöse Serien RLG und Leichenwagen HSE.
+- Diplomaten (CD), Vereinte Nationen (UN), andere internationale Organisationen (IO), religiöse Serien RLG und Leichenwagen HSE.
 - Wa-State-Schilder, die mit W beginnen und ein eigenes Design haben.
 - Serienbuchstaben und Farben der Fahrzeugklasse.
 

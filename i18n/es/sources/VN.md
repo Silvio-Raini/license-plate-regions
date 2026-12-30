@@ -14,3 +14,7 @@
 - https://dulieuphapluat.vn/cong-cu/bien-so-xe/so-48.html
 - https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/bien-so-xe-tp-hue-sau-sap-nhap-nam-2025-ra-sao-chinh-thuc-bien-so-xe-tp-hue-tu-ngay-0172025-ky-tu-g-228222.html
 - https://www.csgt.vn/tintuc/dang-ky-xe-nhu-the-nao-sau-ngay-172025.html
+- https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/o-to-va-viec-luu-thong-o-to-o-dong-duong-dau-the-ky-20.htm
+- http://www.worldlicenseplates.com/world/AS_FRIC.html
+- https://rendszam.guru/data/f/ecf/if/index.html
+- https://vnexpress.net/bien-so-oto-xe-may-ha-noi-them-dau-40-2996673.html

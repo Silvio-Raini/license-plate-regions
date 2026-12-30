@@ -46,7 +46,7 @@
 | FTC | prefix | letters | Phoenix Islands | Kiribati | no | Historical. Only matriculasdelmundo, which assigns it to the Phoenix Islands. Independently of this, FTC is documented for Funafuti in Tuvalu. The Kiribati assignment is therefore uncertain. |
 | KMA | prefix | letters | Line Islands | Kiribati | no | Historical. Only matriculasdelmundo. |
 | NON | prefix | letters | Nonouti | Kiribati | no | Historical. Only matriculasdelmundo. |
-| GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | no | Historical. Historical: colonial plates began with GE. It applied to the joint colony, which also included the later Ellice Islands. |
+| GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | no | Historical. Historical: colonial plates began with GE. It applied to the joint colony, which also included the Ellice Islands (later Tuvalu). |
 | B | prefix | letters | Betio Town Council | Kiribati | yes | Current. First letter since 2010. The second letter indicates the vehicle class. |
 | T | prefix | letters | Teinainano Urban Council | Kiribati | yes | Current. South Tarawa. First letter since 2010. |
 | X | prefix | letters | Kiritimati | Kiribati | yes | Current. First letter since 2010 according to German Wikipedia. |

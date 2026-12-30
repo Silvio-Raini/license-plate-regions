@@ -11,7 +11,7 @@
 # Philippines (PH)
 
 ## Current system
-Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter of government plates has carried the same regional letter.
+Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter on government plates has indicated the region, using the same regional letters.
 
 ## Dataset
 - Current regional letters, checked against English Wikipedia and AutoIndustriya (2023). On motorcycles the regional letter is the first letter, even if it is not at the beginning.

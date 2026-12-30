@@ -48,6 +48,7 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montana
 - https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Vereinigte_Staaten)
+- https://www.staradvertiser.com/2023/10/01/hawaii-news/kokua-line/kokua-line-will-rainbow-license-plate-be-extended/
 
 ## Partie 2
 
@@ -95,3 +96,6 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming
 - https://dot.state.wy.us/home/titles_plates_registration/prefixes.html
 - https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1677/1681/1683
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Passenger
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Branch+Offices
+- https://dlr.sd.gov/lmic/lb/2025/lbart_dec2025_population.aspx

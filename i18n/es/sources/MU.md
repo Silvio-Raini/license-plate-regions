@@ -7,3 +7,4 @@
 - https://globallicenseplates.com/en/countries/mauritius/
 - https://globallicenseplates.com/en/countries/rodrigues-island/
 - http://worldlicenseplates.com/world/IN_MAUR.html
+- https://rendszam.guru/data/ms/years.html

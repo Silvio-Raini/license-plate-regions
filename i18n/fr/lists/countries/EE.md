@@ -22,7 +22,7 @@
 
 **Lacunes / incertitudes :**
 - Les sources divergent sur la question de savoir si les codes de comté sont restés formellement en vigueur après 1996.
-- Non enregistrés : plaques portant des noms de localités 1920–1928, codes de république soviétique (ER, ЭT, ЕА/ЭС, etc.), plaques de l'occupation allemande (Est, RO), armée (K).
+- Non enregistrés : plaques portant des noms de localités 1920–1928, codes de république soviétique (ER, ЭТ, ЕА/ЭС, etc.), plaques de l'occupation allemande (Est, RO), armée (K).
 
 ## Sources
 

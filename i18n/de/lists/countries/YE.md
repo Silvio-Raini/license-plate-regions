@@ -65,12 +65,12 @@ Das nationale Format gilt vor allem in den nördlichen Gebieten unter dem Oberst
 | ١٧ | prefix | numbers | Al Mahrah | Jemen | nein | Östliche Ziffern auf dem Schild; westliche Entsprechung 17. Numerischer Code. Eigene Schilder mit المهرة und dem Buchstaben M. |
 | ١٨ | prefix | numbers | Al Jawf | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 18. Nationales Format. |
 | ١٩ | prefix | numbers | Amran | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 19. Nationales Format. |
-| ٢٠ | prefix | numbers | Dhale | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 20. Nationales Format. |
+| ٢٠ | prefix | numbers | Dhale | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 20. Nationales Format, soweit dort noch ausgegeben. |
 | ٢١ | prefix | numbers | Raymah | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 21. Nationales Format. |
 | ٢٢ | prefix | numbers | Socotra | Jemen | ja | Östliche Ziffern auf dem Schild; westliche Entsprechung 22. Sokotra. Nationales Format, soweit dort noch ausgegeben. |
 | عدن | prefix | letters | Aden | Jemen | ja | Seit 2021 auf Aden-Schildern, zusammen mit dem englischen Wort Aden. Ersetzt den Zahlencode 3. Ausgabe durch die Verwaltung in Aden unter dem Südübergangsrat; völkerrechtlich Republik Jemen. |
 | Aden | prefix | letters | Aden | Jemen | ja | Englischer Name auf den Aden-Schildern seit 2021. |
-| تعز | embedded | letters | Taiz | Jemen | ja | Auf Übergangsschildern der Verkehrspolizei Taiz, neben مؤقت. De-facto-Ausgabeformat, kein nationales Neuschild. |
+| تعز | embedded | letters | Taiz | Jemen | ja | Auf Übergangsschildern der Verkehrspolizei Taiz, neben مؤقت. De facto vom Gouvernement ausgegebenes Format, kein neu eingeführtes nationales Format. |
 | حضرموت | embedded | letters | Hadhramaut | Jemen | ja | Gouvernementsname auf den eigenen Schildern von Hadramaut. |
 | H | prefix | letters | Hadhramaut | Jemen | ja | Buchstabe auf dem linken Streifen der Hadramaut-Schilder. Die Farbe des Streifens kennzeichnet die Fahrzeugklasse. |
 | شبوة | embedded | letters | Shabwah | Jemen | ja | Seit Februar 2020 auf den eigenen Schildern von Schabwa. |

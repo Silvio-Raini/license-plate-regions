@@ -65,7 +65,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 
 ### Sistemas históricos
 
-- Nebraska 1951: códigos de letras y después de nuevo números. Dígitos apilados: 5/9 para Sarpy y 2/1 para Scotts Bluff.
+- Nebraska: códigos de letras en 1951 y después de nuevo números. Más tarde, números de condado apilados: 5/9 para Sarpy (desde la base 1972–75 hasta 2001) y 2/1 para Scotts Bluff (solo 1976–83).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: códigos de letras, rangos desglosados por completo.
 - New Jersey 1926–1938: letras sueltas; 1939–1958: bloques de dos letras.
 - New Mexico: números 1947–1974 y después nombre del condado en la pegatina superior hasta después de 1996. Cibola no se creó hasta 1981.
@@ -79,7 +79,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 - En Oklahoma, Tennessee y South Dakota, un mismo número puede designar condados distintos según el periodo. Cada periodo figura en `notes`.
 - New Jersey 1939: allaboutlicenseplates y la lista de Moini difieren en varios límites de bloque. Ambas asignaciones están incluidas y señaladas en `notes`.
 - South Dakota: Wikipedia recoge Shannon / Oglala Lakota. allaboutlicenseplates sitúa el cambio de nombre en 2023 y menciona los códigos adicionales HG, LC y UO para 1976–1980.
-- Pegatinas de Oklahoma: según Wikipedia, las abreviaturas de condado figuran en la pegatina desde 2010 y dejaron de expedirse en 2024. allaboutlicenseplates sitúa el inicio de las pegatinas en 2011. `is_active` es false porque las abreviaturas ya no se asignan.
+- Pegatinas de Oklahoma: según Wikipedia, las abreviaturas de condado figuraron en la pegatina a partir de 2010; desde 2024 ya no se expiden. allaboutlicenseplates sitúa el inicio de las pegatinas en 2011. `is_active` es false porque las abreviaturas ya no se asignan.
 - Tennessee: Wikipedia fecha los bloques de números posteriores en 1976–1983 y 1983–1988, y allaboutlicenseplates en 1977–1983 y 1984–1988. Los números en sí coinciden; se utilizan los años de Wikipedia.
 - New York: en la tabla de Wikipedia, CTT figura tanto para Cattaraugus como para St. Lawrence.
 
@@ -91,5 +91,5 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 - New Mexico y South Dakota: la inscripción exacta del nombre del condado en la pegatina (con o sin «County») no está documentada mediante una foto de la placa. Se ha incluido el nombre del condado.
 - Virginia: la lista de códigos de tipo consultada menciona, entre otros, CH para Chesterfield County y CK para Chesapeake City. Se trata de una lista de placas especiales, no de un sistema completo por condados, por lo que esos códigos no se han incorporado como códigos de condado.
 - Wisconsin: las placas tribales, entre ellas la de Menominee, no son códigos de condado de la serie estándar. No se ha incorporado una lista completa de tribus.
-- South Dakota: Armstrong County y Washington County no tenían números propios; la asignación se hacía desde otros condados. allaboutlicenseplates menciona además los códigos sin aclarar BB, MB, MF, MG, MK y MM.
+- South Dakota: Armstrong County y Washington County no tenían números propios; sus placas se expedían desde otros condados. allaboutlicenseplates menciona además los códigos sin aclarar BB, MB, MF, MG, MK y MM.
 - Ohio antes de 1983: las series se asignaban en bloques por condado; no se ha consultado ninguna lista de bloques.

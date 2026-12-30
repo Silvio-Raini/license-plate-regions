@@ -1,6 +1,6 @@
 # World list
 
-- Records: 122,282 (54,178 active, 68,104 inactive)
+- Records: 122,277 (54,178 active, 68,099 inactive)
 - Data: [`world.json`](../data/world.json)
 
 ## Continent lists
@@ -27,7 +27,7 @@
 - [Argentina (AR)](countries/AR.md) — 24 records
 - [American Samoa (AS)](countries/AS.md) — 0 records
 - [Austria (AT)](countries/AT.md) — 114 records
-- [Australia (AU)](countries/AU.md) — 529 records
+- [Australia (AU)](countries/AU.md) — 528 records
 - [Aruba (AW)](countries/AW.md) — 0 records
 - [Åland (AX)](countries/AX.md) — 4 records
 - [Azerbaijan (AZ)](countries/AZ.md) — 78 records
@@ -119,7 +119,7 @@
 - [Ireland (IE)](countries/IE.md) — 91 records
 - [Israel (IL)](countries/IL.md) — 110 records
 - [Isle of Man (IM)](countries/IM.md) — 3 records
-- [India (IN)](countries/IN.md) — 1,793 records
+- [India (IN)](countries/IN.md) — 1,789 records
 - [British Indian Ocean Territory (IO)](countries/IO.md) — 4 records
 - [Iraq (IQ)](countries/IQ.md) — 39 records
 - [Iran (IR)](countries/IR.md) — 1,316 records
@@ -405,7 +405,7 @@ Since 16 February 2011, national format `AB 123 CD` with no regional link. The b
 - 1955 to about 1996: format `Axx-00-00`. Portuguese Wikipedia and Viegas interpret the two letters after A as a zone. rendszam.guru interprets A and the second letter as the registration office; the source excludes K, Q and W as the second letter. In both interpretations, BB falls under Benguela.
 - Before 1955: initial letter; L for Luanda is documented.
 
-**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipalities was found, so no sample of them was included.
+**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipality codes was found, so no sample of them was included either.
 
 ## Gaps
 
@@ -535,10 +535,12 @@ For stations of other countries (e.g. Russia, China, Italy, India), the plates t
 
 ## Gaps
 
-- No complete official historical list of WA codes after GU, apart from the observed Carnamah prefixes up to about 1928.
+- No complete official historical list of WA codes after GU; in its place, the prefixes observed in the Carnamah index up to about 1928 are recorded.
 - Queensland: the missing letters `I`, `L`, `O` and further districts are not mentioned in the SLQ list. `S` Sandgate is not documented there.
 - The official list does not say whether `G` Greenough and `GN` Geraldton are still issued for new registrations after the merger; both still appear there and are listed as active.
 - Victoria taxi `R`: Wikipedia names the zone, and the passage is marked in the article as lacking evidence.
+
+- **Unresolved:** Until when the separate plates of North Australia and Central Australia (`NA`, `CA`) were used. The Wikipedia article on NT plates gives 1933, but reunification took place in 1931; for the start of NT plates, sources give 1930 (dna.nl), 1931 (Wikipedia article on Australia) or 1940 (australianumberplates.com).
 
 ### Aruba (AW)
 
@@ -637,8 +639,8 @@ The codes follow the Gazette of 27 December 2022, not the ISO spelling. Differen
 Class letters, serial numbers, and diplomatic, army, police and municipal plates.
 
 ## Gaps
-- The PDF of the Gazette could not be extracted as Unicode Bengali. The 72 names come from the Wikimedia text extract of the same Gazette and were checked against that extract.
-- ROADPOL 2023 lists only four metro areas and is older than the 2022 Gazette.
+- The PDF of the Gazette could not be extracted as Unicode Bengali. The 72 names come from the Wikimedia text extract of the same Gazette.
+- ROADPOL 2023 lists only four metro areas instead of the 8 in the 2022 Gazette; the plate colours it describes reflect the situation before 2012.
 - Older plate names from before the 2022 Gazette are not recorded as a separate historical list.
 
 ### Belgium (BE)
@@ -790,7 +792,7 @@ Only the two documented historical office letters `B` and `K`, both `is_active: 
 - Mercosur format: announced, but not generally introduced for ordinary vehicles. matriculasdelmundo mentions it only for certain international trucks since April 2017 and does not mention a department letter there.
 
 **Gaps:**
-- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and it has not been adopted as a single-item list.
+- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and this single example has not been included in the dataset.
 - Regarding the 1987 series, Gaja writes that O, Ñ and Q were not used. The department table on the same page and all other lists give O for Oruro.
 
 ### Caribbean Netherlands (BQ)
@@ -843,7 +845,7 @@ Only the two documented historical office letters `B` and `K`, both `is_active: 
 - No complete current list of prefixes for the Family Islands (Eleuthera, Exuma, Cat Island and others) has been officially published.
 - New Providence prefixes other than AD, AH and AJ are not individually documented.
 - Exact spelling on plates for the islands not listed by OpenVan.
-- Whether current plates still bear NASSAU.
+- NASSAU is not documented in the series issued since 2016, which bears NEW PROVIDENCE; a few older plates with NASSAU were still in use in 2024.
 
 ### Bhutan (BT)
 
@@ -941,13 +943,13 @@ Before about 1995: second letter W, C or E for West, Central, East. No letter fo
 
 129 records, all historical. No current geographic codes.
 
-**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential nationwide. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
+**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential within each province or territory. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
 
 **Historical codes recorded:**
 - Nova Scotia 1931–1952: first digit 2–9 = county group. 1952 plates remained valid until 1956; new plates from 1953 onward began with 10.
 - New Brunswick 1931–1936: letter prefix = issuing office. The prefixes were dropped in 1937; after that, offices were supplied with number blocks.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange on 31 March 2021. Passenger car plates never had county codes.
+- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange deadline on 31 March 2021. Passenger car plates never had county codes.
 - Yukon 1976–1981: first letter = place of issue.
 - British Columbia: overflow prefixes 1941–1948, letters of the Totem series 1952–1954, first letter 1970–1972.
 - Alberta 1965: first letter J, K, L.
@@ -1004,7 +1006,7 @@ Before about 1995: second letter W, C or E for West, Central, East. No letter fo
 
 ## Gaps
 
-rendszam.guru says that after the 1963 reform creating 22 provincettes, plates no longer carried any territorial indication. Wikipedia says that the Belgian style with provincial letters continued until 1979. No list of codes was found for 1963–1979 or for the 22 provincettes. The assignment of the blank 1958 cells appears only in this one table. Europlate gives T for Kasaï without a number range. A seller's description gives P for Léopoldville. rendszam.guru suspects that the first two digits on police plates are a provincial code, but gives no list. The 1996 decree describes motorcycle plates with two letters without saying whether these letters are the regional codes.
+rendszam.guru says that after the 1963 reform creating 22 provincettes, plates no longer carried any territorial indication. Wikipedia says that the Belgian style with provincial letters continued until 1979. No list of codes was found for 1963–1979 or for the 22 provincettes. The 1958 assignment, including that inferred from the blank cells, rests solely on the rendszam.guru table. Europlate gives T for Kasaï without a number range. A seller's description gives P for Léopoldville. rendszam.guru suspects that the first two digits on police plates are a provincial code, but gives no list. The 1996 decree describes motorcycle plates with two letters without saying whether these letters are the regional codes.
 
 ### Central African Republic (CF)
 
@@ -1134,7 +1136,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 
 ## Special cases
 - `青O`: assigned to the public since August 2010, first in Xining. dataonmap still lists the code as a police series.
-- `沪R`: the Chongming city page and the English Wikipedia give the island code; the Chinese list of civilian plates and dataonmap do not list it.
+- `沪R`: the Chongming city page and the English Wikipedia give the island code; the Chinese Wikipedia article on civilian plates and dataonmap do not list it.
 - Chongqing: since 18 May 2017, `渝A`, `渝B` and `渝D` have been available for selection throughout the city. According to the Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` stopped being assigned for new registrations around 2018. The English Wikipedia, by contrast, says these letters can also be freely chosen.
 - `30`, `60` and `90` were reserved for Taiwan. The increment of plus 60 was ordered in 1983 for provinces and cities; not every province used up the series.
 
@@ -1192,7 +1194,7 @@ The place legend remains in effect (as of December 2026). The bill “Una placa,
 
 **Historical, cannot be recorded as a complete list:**
 - Before 1972, departamentos and municipios issued their own plates. 1967–1972: one letter for departamento capitals, two for municipal traffic offices. No complete list of letters.
-- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For public service vehicles, Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
+- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For commercial passenger and freight transport vehicles (servicio público), Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
 - From 1988: initially, opening series that evoked the city (among others BAA Bogotá, MLA Medellín, CAA Cali). Later abandoned.
 - Bogotá legends: BOGOTA D.E. until 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. since 2000.
 
@@ -1251,7 +1253,7 @@ The place legend remains in effect (as of December 2026). The bill “Una placa,
 
 **Not recorded:** `FA` military, `CD` diplomats, `CMP` municipality of Praia, `PR CV` President, `G` at the end of government plates.
 
-**Gaps:** Author and Book Info marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.
+**Gaps:** The collector's list “Where's That Vehicle Come From?” marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.
 
 ### Curaçao (CW)
 
@@ -1308,7 +1310,7 @@ Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 **Special cases**
 - Historically, Prague is listed only as `A` (series AB–AZ, not broken down individually); mopeds `P`.
-- FI, OM: allocated but never used. KR: according to feudal.cz, only in the initial allocation. US: according to English Wikipedia, never issued. All are listed with an explanatory remark in `notes`.
+- FI, OM: allocated but never used. KR: according to feudal.cz, only in the initial allocation. US: according to English Wikipedia, never issued. All four are included in the dataset, each with an explanatory remark in the `notes` field.
 - Gottwaldov (GT, GV) has been called Zlín (ZL) again since 1990.
 
 **Gaps**
@@ -1330,7 +1332,7 @@ Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 769 codes: 714 active, 55 inactive.
 
-- Inactive: 52 codes being phased out, plus OVP, UER and WBG (according to the KBA, designated but not issued).
+- Inactive: 52 codes listed by the KBA as being phased out, plus OVP, UER and WBG (according to the KBA, designated but not issued; as a result, OVP and UER are in practice also being phased out).
 - 28 active codes are additionally being phased out in a former district (e.g. AM, C, L, HZ). This is noted in `notes`.
 
 ## Modelling
@@ -1354,7 +1356,7 @@ Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 ## Gaps
 
-- The latest KBA list (as of 5 December 2026) could not be retrieved. The text of the edition of 16 April 2026 was used; only section A was compared with the version of 5 December 2026 (identical).
+- The latest KBA list (as of 5 December 2026) could not be retrieved in full. The text of the edition of 16 April 2026 was used; only section A was compared with the version of 5 December 2026 (identical).
 - Data on reintroduction and abolition, as well as “Derived from”, come solely from Wikipedia.
 
 ### Djibouti (DJ)
@@ -1399,11 +1401,11 @@ Only the pre-1930 district letters (N, LL, F, L, P, K), all `is_active: false`.
 
 **Current:** Since 2003 (Decreto 726-03), the first letter has indicated the vehicle type, not the province. A 2008 law requiring province names and province colors has not been implemented on the plates in current use.
 
-**Historical:** 1996–2003, format LA-B123. The second letter indicated the Collecturía. Only B = Santo Domingo is documented. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
+**Historical:** 1996–2003, format LA-B123. The second letter indicated the Colecturía. Only B = Santo Domingo is documented. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
 
-**Special cases:** ED and EM are municipal government plates and are not recorded.
+**Special cases:** ED and EM are tax-exempt state plates for vehicles of municipal administrations and are not recorded.
 
-**Gaps:** Complete list of letters for the Collecturías 1996–2003. Older series before 1996 without documented regional letters.
+**Gaps:** Complete list of letters for the Colecturías 1996–2003. Older series before 1996 without documented regional letters.
 
 ### Algeria (DZ)
 
@@ -1419,7 +1421,7 @@ Purely numeric since 1975: serial number, three-digit group (vehicle class and y
 - `59`–`69`: laid down in the Journal officiel of 15 July 2026, to be assigned from 1 January 2027. Not yet in use on 30 December 2026, hence `is_active: false`.
 - `91`–`94`: French département codes, 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B`: département codes, 1957–1963.
-- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`, `U`: letter prefixes from 1963 until the changeover in 1975.
+- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`: letter prefixes from 1963 until the changeover in 1975.
 
 ## Not recorded
 - `AL`: country identifier until 1951, not a regional code. The digit following it denoted series, not the three départements.
@@ -1466,7 +1468,7 @@ Purely numeric since 1975: serial number, three-digit group (vehicle class and y
 
 **Gaps / uncertainties:**
 - Sources differ on whether the county codes formally continued after 1996.
-- Not recorded: plates bearing place names 1920–1928, Soviet republic codes (ER, ЭT, ЕА/ЭС, etc.), German occupation plates (Est, RO), military (K).
+- Not recorded: plates bearing place names 1920–1928, Soviet republic codes (ER, ЭТ, ЕА/ЭС, etc.), German occupation plates (Est, RO), military (K).
 
 ### Egypt (EG)
 
@@ -1478,7 +1480,7 @@ Since August 2008, private plates have carried digits and Arabic letters. The le
 Cairo and Giza have no fixed identifying letter. Cairo can be recognized by the format of three digits and three letters, Giza by four digits and two letters. They therefore do not appear as codes in the dataset.
 
 ## Dataset
-25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; since the early changeover, only the Arabic letters have appeared on the plate itself.
+25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; only the Arabic letters appear on the plate itself, as the Latin ones were dropped in the early period of the system introduced in 2008.
 
 ## Not recorded
 - Army, police, diplomats, customs plates.
@@ -1513,7 +1515,7 @@ Historical:
 ## Sahrawi plates
 Since 1976, private plates have carried the prefix `SH` and government plates `GSH`, followed by digits. Here `SH` is the country identifier on Sahrawi plates and at the same time the historical Spanish provincial code. `SH` is not listed as a separate active record because it denotes the whole territory and not a subregion.
 
-The German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
+The German Wikipedia and the English and Spanish Wikipedia pages on the plates of the Sahrawi Arab Democratic Republic describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
 
 ## Not recorded
 - `GSH`, Polisario military plates, `MIN` for MINURSO.
@@ -1534,7 +1536,7 @@ The German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx 
 
 **Not recorded:** Category digits, government, police, military, diplomats, `B.A.E`.
 
-**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says whether the short form `ER` already appeared on civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
+**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says that the short form `ER` already appeared on regular civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
 
 ### Spain (ES)
 
@@ -1785,7 +1787,7 @@ For Nyanga, Ogooué-Ivindo and Ogooué-Lolo in the 1962 system, rendszam.guru ha
 
 **Not recorded:** `UA` (tax-exempt airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
-**Gaps and contradictions, therefore not included:**
+**Gaps and contradictions (not included, except `12`):**
 - `12`: early lists (authorandbookinfo, nrpl.dk) give Qullissat; dna.nl and the ROADPOL guide give Ilulissat. The record follows the early district list and notes the later assignment.
 - `20`: dna.nl and the ROADPOL guide give both Qaqortoq and Nuuk; a collector's list on nrpl.dk gives Kangerlussuaq.
 - `21`: dna.nl and ROADPOL give Nanortalik; the collector's list gives Nuuk.
@@ -1814,13 +1816,13 @@ For Nyanga, Ogooué-Ivindo and Ogooué-Lolo in the 1962 system, rendszam.guru ha
 
 # Guinea (GN)
 
-**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small characters on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list.
+**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small characters on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list as the Arrêté.
 
 **Historical 1994–2021:** Wikipedia documents only `RC` for Conakry. For 1994, Matriculas del Mundo gives the natural regions `GF`, `GM`, `HG`, `MG` and `RC`. World License Plates gives `BO`, `CO`, `NZ`, `MG`, `RC`. These letters are included, each with a source reference. The allocations partly contradict each other (natural region versus prefecture).
 
 **Historical 1986–1994:** Matriculas del Mundo: `CO`, `KA`, `KI`, `LA`, `NZ`.
 
-**Not recorded:** `CD`, `PAT`, `IT`, `HCR`, `EP`, government colours. The AOF identifier `G` and the territory code `4` denote French Guinea as a whole, not an internal region.
+**Not recorded:** `CD`, `PAT`, `IT`, `HCR`, `EP`, plates in the colours for government vehicles. The AOF identifier `G` and the territory code `4` denote French Guinea as a whole, not an internal region.
 
 **Gaps:** Which letter codes besides `RC` were actually issued between 1994 and 2021; the period of `BO`; whether `NZ` meant the natural region or the prefecture of Nzérékoré. French Wikipedia additionally lists Siguiri and Beyla without codes.
 
@@ -1858,6 +1860,8 @@ For Nyanga, Ogooué-Ivindo and Ogooué-Lolo in the 1962 system, rendszam.guru ha
 
 Djibloho, formed from Wele-Nzas in 2017, has no plate code in Wikipedia, OpenVan or globallicenseplates. rendszam.guru gives DJ; not included for lack of a second confirmation. According to rendszam.guru, no plates were issued on Annobón under the 1980 system. matriculasdelmundo mentions an early code GE; only rendszam.guru gives a more precise date.
 
+- **Unresolved:** Start of TEG. According to Spanish Wikipedia, TEG was introduced by an order of 30 September 1929; according to rendszam.guru, it replaced GE only in the mid-1930s. The order of 30 September 1929 published in the Gaceta de Madrid concerns only driving licences and names no code.
+
 ### Greece (GR)
 
 # Greece (GR)
@@ -1879,7 +1883,7 @@ AO in the format `AO 000 00`. The last two digits denote the holder (01–20 mon
 - 1956–1972 district letters in the upper bar, kept in Greek script (`embedded`).
 
 ## Not recorded (not geographic)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, diplomats, offshore (EY 1972–84), state (KY 1972–84), special series for trucks.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, diplomats, tax-exempt vehicles of offshore companies (EY 1972–84), state (KY 1972–84), special series for trucks.
 
 ## Contradictions and gaps
 - ZE, ZI, ZO: Wikipedia gives Athens, the blog Thessaloniki; Athens has been adopted.
@@ -1921,7 +1925,7 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, dip
 
 **Current:** Since 27 February 2009, two-letter village prefixes, format AB 1234.
 
-**Historical:** Since 1994, three-letter village prefixes. Trucks using the same baseplate bore the geographic suffixes FAP, FSO, MLL, PDE, TFL, TLP.
+**Historical:** From 1994 to 2009, three-letter village prefixes. Trucks using the same baseplate bore the geographic suffixes FAP, FSO, MLL, PDE, TFL, TLP.
 
 **Discrepancy:** The Wikipedia table for the 2009 baseplate contains 22 codes and omits Chalan Pago. CP is taken from allaboutlicenseplates. Harmon HAR and Malojloj MAL had already been discontinued on the 1994 baseplate.
 
@@ -1939,13 +1943,13 @@ TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire service, coast guard, dip
 
 **Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.
+**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese names of the regions these codes stood for.
 
 ### Guyana (GY)
 
 # Guyana (GY)
 
-**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under FR.
+**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under GF and FR.
 
 **Historical:** No regional plate codes were found for British Guiana either. Hence `[]`.
 
@@ -1992,7 +1996,7 @@ Separate system run by the Transport Department, independent of mainland China a
 
 ## Gaps
 
-- The English Wikipedia and Global License Plates describe the systems from 1976 and 1999 respectively. No official list without regional codes was found.
+- Global License Plates describes the systems from 1976 onwards, the English Wikipedia from 1999 onwards. No official list without regional codes was found.
 - Sources for the period before 1976 are lacking.
 
 ### Croatia (HR)
@@ -2040,7 +2044,7 @@ Separate system run by the Transport Department, independent of mainland China a
 **Contradictions in the sources**
 - totalcar.hu interprets the two digits of 1922 as the year of issue; two other sources interpret them as district blocks. The district blocks have been adopted.
 - 80–94: one source assigns the block to Budapest, another to the surrounding area.
-- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably CU). AQ and BQ, which are derived solely from stated ranges, are absent.
+- VK (Újvidék) instead of a duplicate VI; NF (Sepsiszentgyörgy, bus) instead of MP; CY for the area surrounding Budapest omitted (probably an error for CU). AQ and BQ, which are derived solely from stated ranges, are absent.
 - The later use of C and J series for Budapest is noted in `notes`, without a second record.
 
 **Gaps**
@@ -2157,7 +2161,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 - Madhya Pradesh: Wikipedia does not list `MP 23`–`MP 27`, `MP 29` or `MP 55`–`MP 59`.
 - Himachal subcodes of the form `HP 08AA` are included because Wikipedia lists them as separate office codes.
 - Complete pre-1989 three-letter district codes are missing except for Rajasthan and Kerala.
-- Whether every Odisha office number newly created after 2012 was still assigned under `OR` is not individually documented; the `OR` codes are based on the information that only the letters were replaced in the change to `OD`.
+- When `OR` changed to `OD` on 1 September 2012, Odisha had 31 RTO regions. The offices numbered 32 to 35 were set up only later; `OR 32` to `OR 35` appear only in unofficial lists and were never assigned, so they are not recorded.
 - Jammu and Kashmir, Ladakh and Arunachal Pradesh are disputed; the note is in `notes`.
 
 ### British Indian Ocean Territory (IO)
@@ -2213,7 +2217,7 @@ Format `GG X #####`: two digits for the governorate, one Latin series letter, up
 **Gaps / uncertainties:**
 - Code ۷۰: Persian and German Wikipedia assign it to Tehran; English Wikipedia lists 70 as unassigned. Included with the letters from the city row in the Persian version.
 - Code ۳۹: the Persian index and German Wikipedia give Kermanshah, the Persian county table does not mention 39, and English Wikipedia lists 39 as unassigned. County letters for 39 are missing.
-- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian and English Wikipedia list 80 and 90 as reserved and unassigned respectively; there, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
+- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian Wikipedia lists 80 and 90 as reserved, English Wikipedia as unassigned; in both, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
 - The county letters are taken from English Wikipedia. The Persian county tables differ in a few additional letters and series boundaries and have not been fully cross-checked against the English list.
 - The motorcycle list on Persian Wikipedia is longer than the ranges on English Wikipedia. In that list, 711, 712 and 872 appear under more than one province.
 - There is no complete list of codes for the historical plates with city names that preceded the national plates.
@@ -2359,7 +2363,7 @@ Since 1 April 2004, plates have carried the province name twice: in Khmer on the
 ## Not recorded
 - State plates រដ្ឋ-01 to រដ្ឋ-61 (authorities and provincial administrations).
 - Police (នគរបាល), royal household, CD, ONG and OI.
-- Series digit and letters of the vehicle class.
+- Vehicle class digit and series letters.
 
 ## Gaps
 - 1994–2004: only the abbreviation ភព for Phnom Penh is documented. No complete list of the province abbreviations of that time was found.
@@ -2481,7 +2485,7 @@ Six historical governorate names from the series introduced in December 1996, al
 - Government, police, military and diplomats are omitted.
 
 **Gaps / uncertainties:**
-- The retrieved decrees do not say which code residents of the new oblasts received between 2022 and July 2026.
+- According to the Ministry of Internal Affairs (as reported by zakon.kz), codes 18–20 have been issued in the new oblasts since September 2022; among the retrieved decrees, they first appear in Order No. 484 of 9 July 2026.
 - The three-digit codes for foreigners used until 2012 appear only in the Russian Wikipedia. There, 605 and 617 are each assigned to two regions.
 - Soviet abbreviations follow the Russian and German Wikipedia. Divergent abbreviations in the English Wikipedia (including ГУ, ЗК, КЩ, ЮК) are not included.
 
@@ -2750,7 +2754,7 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 
 ## Contradictions and gaps
 - Ceadîr-Lunga: en.wikipedia and ru.ruwiki give CG, ro.wikipedia CE. CG has been adopted.
-- The 1999–2002 attributions for DB (special administrative unit) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
+- The attributions for DB (special administrative unit 1999–2002) and TG (city of Bender 2002–2015) rely mainly on ru.ruwiki.
 - The Soviet series (e.g. МД, МВ) applied throughout the republic and are not recorded.
 - Romanian interwar codes for territory that is now Moldovan (Bț, Chș, Ch, Oh, Sor, Tgh) are in `RO.json`.
 
@@ -2831,7 +2835,7 @@ Since 2015, national format `ABC 123` with no regional significance (current sta
 **Vélomoteurs:** Leading regional digit, Bamako with `D`. The digits 2 to 20 are assigned to the table numbers in the same regulation. Digit 1 appears only as an example without a region name and is therefore not listed as a current vélomoteur code.
 
 **Historical:**
-- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. Where the digit now denotes a different region on vélomoteurs, the historical meaning is given in the notes. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
+- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. For digits 2 to 7, the historical meaning is given in the notes of the respective vélomoteur record. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
 - 1999–2024: suffix `MD` and `M1` to `M8`.
 
 **Not recorded:** State series `K`, diplomats. The AOF letter `F` and the territory code `3` denote French Sudan as a whole.
@@ -2858,7 +2862,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 - SHN-4 appears in the list as ခင်ချို. City Population gives the township of Nawnghkio with နောင်ချို. The identification of the two is not documented; `region_name` repeats the code.
 
 ## Not recorded
-- Diplomats (CD), UN, IO, religious series RLG and hearses HSE.
+- Diplomats (CD), United Nations (UN), other international organizations (IO), religious series RLG and hearses HSE.
 - Wa State plates, which begin with W and have their own design.
 - Series letters and colors of the vehicle class.
 
@@ -2878,7 +2882,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 **Special cases:**
 - Ulaanbaatar has five codes, and Baganuur (БР) and Nalaikh (НА) have their own; the city of Sükhbaatar (СБ) is distinct from the province (СҮ).
 - The draft standard MNS 4410:2026 (consultation until 25 July 2026) provides for plates with no regional reference; old numbers would remain valid. There is no evidence that it has entered into force. The registration regulations of September 2026 still refer to MNS 4410:2002.
-- A policy change concerning assignment in Ulaanbaatar is under way in December 2026; it does not affect the codes themselves.
+- The rules limiting assignment in Ulaanbaatar are being revised in December 2026; this does not affect the codes themselves.
 
 **Gaps / uncertainties:**
 - ГО, ЧО, ЭТ: documented only by German Wikipedia.
@@ -2890,7 +2894,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 # Macau (MO)
 
 ## Current system
-A single system for the whole territory, now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
+A single system for the whole territory; license plates are now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
 
 ## Dataset
 - `M`: historical territory identification letter.
@@ -2903,7 +2907,7 @@ A single system for the whole territory, now issued by the transport authority (
 
 ## Gaps
 - No separate historical prefix is documented for Coloane.
-- The exact end year of the Taipa plates is documented only as the “1960s”.
+- The exact end year of the Taipa plates is unknown; their end is documented only as the “1960s”.
 
 ### Northern Mariana Islands (MP)
 
@@ -3187,10 +3191,10 @@ Before 1992 there were regional and city codes. The following are documented and
 - BA and LA, as given in a Wikipedia table, have not been adopted as separate civilian codes; in the current format, the state appears on the plate by name.
 
 ## Gaps
-- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, based solely on a vehicle having been photographed in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
+- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, documented only by a photo of a vehicle in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
 - Not adopted from the 2010 list because the place given is ambiguous: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - The 2010 list assigns KAA to Oka or Akoko South and KAK to Ikare or Akoko North East. Later Ondo lists assign KAA to Ikare and KAK to Oka. The later assignment has been adopted as current; any earlier change of meaning is not listed separately as a historical record.
-- The only evidence as to whether EKD and DWN were still issued after 2011 comes from 2020 lists, not from an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
+- Continued issue of EKD and DWN after 2011 is documented only by 2020 lists, not by an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
 - No complete official FRSC list of LGA codes could be retrieved.
 
 ### Nicaragua (NI)
@@ -3272,7 +3276,7 @@ The 14 zones were dissolved in 2015. Old plates begin with the zone code in Deva
 ## Gaps
 - A complete list of the transport office numbers on the Devanagari provincial plate is lacking. Only the example ०१ for Bagmati is documented.
 - Abbreviations for the other six provinces on the pattern of बा.प्र. are not documented.
-- Numbered province names such as प्रदेश १ from the period before the provinces were named are not documented as a plate list and are not included.
+- For numbered province names such as प्रदेश १ from the period before the provinces were named, no list of the forms used on plates is documented; they are not included.
 - Whether Devanagari provincial plates are still issued for new registrations in 2026 depends on the reported court decision.
 
 ### Nauru (NR)
@@ -3304,12 +3308,12 @@ The 14 zones were dissolved in 2015. Old plates begin with the zone code in Deva
 
 **Not recorded:**
 - Authority codes AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. These are ministries and state enterprises, not regions.
-- Diplomatic series CC, DC, FC, CCC, DCC, Crown CR and the Governor-General's vehicle without plates.
+- Diplomatic series CC, DC, FC, CCC, DCC, prefix CR (Crown) and the Governor-General's vehicle without plates.
 - MN was skipped in the national series in 1985 because the combination was reserved for the Cook Islands. This is not a New Zealand regional code. Malvern County Council had the code MN in 1924; that is a separate historical record.
 
 **Gaps:**
 - Wikipedia gives only examples of later territorial allocations of the letter series from 1964 onwards (AA Southland, AF Dunedin, AI South Canterbury, CE Manawatu-Wanganui, HB Hawke's Bay, OG Wellington, ZI Auckland). No complete mapping was found, so none was added.
-- For Tauranga, the 1924 Gazette lists only TA 401 to 1.000. The list does not say who held the numbers 1 to 400.
+- For Tauranga, the 1924 Gazette lists only TA 401 to 1,000. The list does not say who held the numbers 1 to 400.
 - Earlier Gazette lists from 1915, 1919 and 1921 were only spot-checked against 1923/1924. Differing older codes that no longer appear in 1923 and 1924 are not fully recorded. Exception: Auckland City F appears only in 1923 and is recorded.
 - Whether the dots used in the Gazette appeared on the plate is not documented for every authority. The 1905 specimen plate shows the provincial letter without a dot.
 - The original page of the 1924 Gazette spells it Kowai County Council; this form has been adopted.
@@ -3412,14 +3416,14 @@ Eight historical district codes of the series introduced in 1986, all `is_active
 - W: Wikipedia “Wewak Province”, other lists “East Sepik”. Pointed out in the same way.
 - Enga: no separate letter documented.
 - The historical territorial marks TP (Territory of Papua), TNG (Territory of New Guinea) and TP&NG are mentioned on Wikipedia, but their exact position on the plate is not described there. Therefore not recorded as a code object.
-- The 2010 Bougainville special series ABA/ABB is a promotional series, not an additional provincial code alongside U.
+- The 2010 Bougainville special series ABA/ABB was part of a road safety campaign and is not an additional provincial code alongside U.
 
 ### Philippines (PH)
 
 # Philippines (PH)
 
 ## Current system
-Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter of government plates has carried the same regional letter.
+Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter on government plates has indicated the region, using the same regional letters.
 
 ## Dataset
 - Current regional letters, checked against English Wikipedia and AutoIndustriya (2023). On motorcycles the regional letter is the first letter, even if it is not at the beginning.
@@ -3591,7 +3595,7 @@ Two systems. In the West Bank, since July 2018, five digits and a final letter f
 
 **Gaps:**
 - For Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol and the current Airai plate, neither a letter code nor a quoted header is documented in the sources read.
-- Hatohobei: English Wikipedia says there are only government plates; the Spanish website estimates that there are currently no plates.
+- Hatohobei: English Wikipedia says there are only government plates; the Spanish overview matriculasdelmundo.com estimates that there are currently no plates.
 - Koror: 2K and the pattern digit–K–four digits contradict each other.
 - NIS appears in only one source.
 
@@ -3641,7 +3645,7 @@ Older series (from the 1950s onwards, embossed in 1997–2011) likewise showed o
 
 **Not recorded:** `974D`, `974R` (observed), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` was skipped in the series and is not a regional code.
 
-**Gaps:** Until November 2000, a bill provided for `97A` and `97B` for a split. These codes were not issued. No municipality identifier found. No département code documented before 1950.
+**Gaps:** Until November 2000, a bill provided for a split into two départements. Francoplaque assumes that `97A` and `97B` would have been used for them. These codes were not issued. No municipality identifier found. No département code documented before 1950.
 
 ### Romania (RO)
 
@@ -3712,7 +3716,7 @@ Older series (from the 1950s onwards, embossed in 1997–2011) likewise showed o
 
 **Not recorded:** `CD`, `IT`, government series with `A`, motorcycle prefix `W`.
 
-**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. The only evidence as to whether `K` was actually issued comes from a single source.
+**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. Actual issue of `K` is documented by only a single source.
 
 ### Saudi Arabia (SA)
 
@@ -3721,7 +3725,7 @@ Older series (from the 1950s onwards, embossed in 1997–2011) likewise showed o
 ## Current system
 Since 2006, a national system with no regional code. Up to four digits and three letters from a fixed set of 17 Arabic letters, in each case accompanied by a Latin transliteration and Western digits. The stripe bearing the coat of arms and `KSA` indicates the vehicle class, not the place. The plates are manufactured centrally.
 
-From 1972 onwards, the sources no longer give anything but `السعودية` or, later, `السعودية` together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
+From 1972 onwards, the sources give only `السعودية`, which also appears later together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
 
 ## Dataset
 Two historically documented city names, both `is_active: false`:
@@ -3888,7 +3892,7 @@ National system with no regional link: the first letter denotes the vehicle clas
 
 # Sierra Leone (SL)
 
-**Current:** Since 1999, a format of three letters and three digits, without a district prefix. German Wikipedia says that a two-character code of the registration office appears above `PR` or `COM`. No list of these codes was found. Hence no current codes in the array.
+**Current:** Since 1999, a format of three letters and three digits, without a district prefix. German Wikipedia says that a two-letter code of the registration office appears above `PR` or `COM`. No list of these codes was found. Hence no current codes in the array.
 
 **Historical:**
 - District prefixes until 1999; the lists from Statoids and Author and Book Info are identical. Olav confirms `WU` for Western Area Urban. According to Statoids, Sherbro Urban had no plate code.
@@ -3898,7 +3902,7 @@ National system with no regional link: the first letter denotes the vehicle clas
 
 **Not recorded:** `GV`, `NGO`, `CD`, dealers.
 
-**Gaps:** Current two-character registration office codes; complete list of the single-letter province codes; codes of the districts created after 1999, in case the old system continued locally.
+**Gaps:** Current two-letter registration office codes; complete list of the single-letter province codes; codes of the districts created after 1999, in case the old system continued locally.
 
 ### San Marino (SM)
 
@@ -3937,7 +3941,7 @@ National system with no regional link: the first letter denotes the vehicle clas
 
 **Not recorded:** `GD`, `POL`, military, diplomats, government plates of the member states, `HSS`, `PR`, `GT`.
 
-**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. As to whether Puntland still uses `PL` or `P`/`L` as a code after 2015, the page retrieved does not describe it as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
+**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. For Puntland after 2015, the page retrieved describes neither `PL` nor `P`/`L` as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
 
 ### Suriname (SR)
 
@@ -4023,7 +4027,7 @@ Since 1 October 2024, a national seven-digit series without governorate names. T
 ## Dataset
 All 43 records are historical (`is_active: false`).
 - 14 governorate names of the 1997 series. Spelling follows ROADPOL and globallicenseplates. The English Wikipedia writes some names with a Persian yeh.
-- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated on 10 December 2024.
+- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024.
 - 15 codes of the Syrian Interim Government. Placed under the authority of Damascus on 30 January 2025. The territory was under Turkish occupation; Syria under international law. Plates were still sighted in August 2026.
 - Codes of the Autonomous Administration of North and East Syria. The transport authority in al-Hasakah suspended the issuing of plates on 31 August 2026.
 
@@ -4338,7 +4342,7 @@ All records are historical (`is_active: false`):
 
 **Not recorded:** `P` in the series from 1952 (government), `UEB`, `LG`, `UG`, diplomats, military, current dealer plates.
 
-**Gaps:** For the period before 1952, `B` Bubulu, `L` Lira, `MI` Masindi and `T` Tororo appear only in Saben 1947; rendszam.guru calls `MI` doubtful. Saben 1960 attributes the embedded `J` to Masindi, rendszam.guru 1967 to Sebei. The tables from 1952 to 1963 list no `J`. Whether the dealer plates of 1986 and 1994 carried the old or the later abbreviations is hinted at on the index page only by the link to the pre-1952 list. The exact year of the change from the old abbreviations to the series with `U` lies between the 1947 directory and the date 1952 given by rendszam.guru; Saben 1960 describes the U series as current.
+**Gaps:** For the period before 1952, `B` Bubulu, `L` Lira, `MI` Masindi and `T` Tororo appear only in Saben 1947; rendszam.guru calls `MI` doubtful. Saben 1960 attributes the embedded `J` to Masindi, the rendszam.guru table for 1967 to Sebei. The tables from 1952 to 1963 list no `J`. Whether the dealer plates of 1986 and 1994 carried the old or the later abbreviations is hinted at on the index page only by the link to the pre-1952 list. The exact year of the change from the old abbreviations to the series with `U` lies between the 1947 directory and the date 1952 given by rendszam.guru; Saben 1960 describes the U series as current.
 
 ### United States Minor Outlying Islands (UM)
 
@@ -4427,7 +4431,7 @@ States without a record of their own in the JSON file have neither current nor h
 
 ### Historical systems
 
-- Nebraska 1951: letter codes, then numbers again. Stacked 5/9 for Sarpy and 2/1 for Scotts Bluff.
+- Nebraska: letter codes in 1951, then numbers again. Later, stacked county numbers: 5/9 for Sarpy (from the 1972–75 base until 2001) and 2/1 for Scotts Bluff (1976–83 only).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: letter codes, ranges expanded in full.
 - New Jersey 1926–1938: single letters; 1939–1958: two-letter blocks.
 - New Mexico: numbers 1947–1974, then the county name on the upper sticker until after 1996. Cibola was not created until 1981.
@@ -4441,7 +4445,7 @@ States without a record of their own in the JSON file have neither current nor h
 - In Oklahoma, Tennessee and South Dakota, the same number can refer to different counties depending on the period. Each period is given in `notes`.
 - New Jersey 1939: allaboutlicenseplates and the Moini list differ on several block boundaries. Both assignments are included and marked in `notes`.
 - South Dakota: Wikipedia lists Shannon / Oglala Lakota. allaboutlicenseplates dates the renaming to 2023 and gives the additional codes HG, LC and UO for 1976–1980.
-- Oklahoma stickers: Wikipedia says county abbreviations have appeared on the sticker since 2010 and have not been issued since 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
+- Oklahoma stickers: According to Wikipedia, county abbreviations appeared on the sticker from 2010; they stopped being issued in 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
 - Tennessee: Wikipedia dates the later number blocks to 1976–1983 and 1983–1988, allaboutlicenseplates to 1977–1983 and 1984–1988. The numbers themselves match; the Wikipedia years are used.
 - New York: in the Wikipedia table, CTT appears under both Cattaraugus and St. Lawrence.
 
@@ -4591,10 +4595,10 @@ Registration is handled by the Ministry of Public Security. The first two digits
 - Reserved codes that have never been assigned: 42, 44, 45, 46, 87, 91, 96.
 
 ## Gaps
-- French colonial period: three-letter locality codes (XXX1111); no complete list was found.
+- French colonial period: regional codes of one or two letters; no complete list was found.
 - 1978–1984: plates with digits and three letters from the city name; no complete list of the letter codes was found.
-- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older compilation source and has not been adopted.
-- The claim that 40 was a code for Hà Tây before 2014 contradicts the official assignment of 33 to Hà Tây and was not adopted.
+- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older collector's list and has not been adopted.
+- The claim that code 40, allocated to Hà Nội since 2014, was previously a code for Hà Tây contradicts the official assignment of 33 to Hà Tây and was not adopted.
 
 ### Vanuatu (VU)
 
@@ -4711,7 +4715,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 
 **Historical:** Northern Rhodesia and the 1964 series, prefix codes of the registration offices. Where the 1964 page gives only the province, the more precise name from the Northern Rhodesian table is used. From 1975 the same letter may have a different meaning; the records are distinguished by period and note.
 
-**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code confuse the third serial letter with the district.
+**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code treat the first letter, which is a serial letter, as part of the district code.
 
 **Gaps:** `EF`, `EV` and `EZ` appear in the tables without area names and have been omitted. `BG` and `MB` are mentioned, but with no meaning given. The English Wikipedia page contains no list of codes.
 
@@ -4719,7 +4723,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 
 # Zimbabwe (ZW)
 
-**Current:** Since 2006, a format of three letters plus four digits, centralized and without a local code. From 1971 to 2006, a number series with a check letter; the last letter was a check digit, not a region.
+**Current:** Since 2006, a format of three letters plus four digits, centralized and without a local code. From 1971 to 2006, a number series with a check letter; the last letter was a check character, not a region.
 
 **Historical:** The registration offices of Southern Rhodesia and Rhodesia used a letter until the 1971 series. Before 1959 it came at the start, and from 1959 after the national `R`. The offices were larger than districts and smaller than divisions; rendszam.guru does not know their exact extent.
 
@@ -4914,6 +4918,9 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://adelaideaz.com/articles/south-australia-first-australian-state-with-car-registration-in-1906--plates-become-valued
 - https://kapo.tg.ch/public/upload/assets/139205/License%20Plate%20Guide%20Oceania%202023%20ENG%20ROADPOL.pdf
 - http://www.worldlicenseplates.com/world/AU_QLND.html
+- https://en.wikipedia.org/wiki/Central_Australia_(territory)
+- https://en.wikipedia.org/wiki/North_Australia
+- https://en.wikipedia.org/wiki/Shire_of_Trayning
 
 ### Aruba (AW)
 
@@ -5144,6 +5151,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ### Bhutan (BT)
 
@@ -5201,6 +5209,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://globallicenseplates.com/en/countries/belize/region-codes/
 - https://www.dna.nl/belize.htm
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://commons.wikimedia.org/wiki/File:BELIZE_c.2010_-TWIN_TOWNS_LICENSE_PLATE_-SAN_IGNACIO_and_SANTA_ELENA_-_Flickr_-_woody1778a.jpg
 
 ### Canada (CA)
 
@@ -5690,6 +5699,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cape_Verde
 - https://matriculasdelmundo.com/cabo-verde.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
+- http://authorandbookinfo.com/kingkong/where/cv.htm
 
 ### Curaçao (CW)
 
@@ -5801,6 +5811,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://www.diariolibre.com/actualidad/ciudad/el-significado-oculto-de-la-placa-de-su-vehiculo-YF4034076
 - http://plate-planet.com/bodypages/ca-domr.html
 - https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca3364-cmo-se-identifican-las-diferentes-placas-de-los-vehculos-que-circulan-en-el-pas/5f3c17608cd858ce879a590a
+- https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca2031-qu-son-las-placas-exoneradas-estatales/5f3c17668cd858ce879ba760
 
 ### Algeria (DZ)
 
@@ -5919,6 +5930,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://www.thereporterethiopia.com/51124/
 - https://capitalethiopia.com/2026/12/13/ethiopia-lacks-reliable-national-count-of-vehicles-and-drivers-minister-says/
 - https://justice.gov.et/en/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/
+- https://rendszam.guru/data/eth/derg/index.html
 
 ### Finland (FI)
 
@@ -6292,6 +6304,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ### Haiti (HT)
 
@@ -6317,6 +6331,9 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://web.archive.org/web/2023id_/https://telex.hu/eszkombajn/2022/06/27/magyarorszag-rendszam-tortenelem-rudnay-bela-1901-1958
 - https://web.archive.org/web/2016id_/http://totalcar.hu/magazin/szerelem/rendsz02/
 - https://www.origo.hu/auto/20180517-a-magyar-rendszamok-tortenete.html
+- https://en.wikipedia.org/wiki/Northern_Transylvania
+- https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories
+- https://avalon.law.yale.edu/wwii/hungary.asp
 
 ### Indonesia (ID)
 
@@ -6442,6 +6459,10 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://www.policybazaar.com/rto/uttarakhand/dehradun/
 - https://parivahansewa-in.com/rto/rto-office-dehradun/
 - https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto
+- https://timesofindia.indiatimes.com/city/bhubaneswar/new-number-plates-in-odisha-from-today/articleshow/16099553.cms
+- https://www.newindianexpress.com/states/odisha/2012/Sep/01/vehicle-registration-number-od-to-replace-or-from-today-402096.html
+- https://sambadenglish.com/second-rto-office-inaugurated-city/
+- https://www.telegraphindia.com/odisha/transport-office-to-get-new-address-second-rto-to-be-inaugurated-on-jan-17/cid/225186
 
 ### British Indian Ocean Territory (IO)
 
@@ -6563,6 +6584,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kenya
 - https://archive.org/details/sabens-directory-uganda-1947
 - https://archive.org/stream/sabens-directory-uganda-1947/SabensDirectoryUganda1947_djvu.txt
+- https://www.oocities.org/motorcity/flats/2014/kenyaregistrations.html
 
 ### Kyrgyzstan (KG)
 
@@ -6683,6 +6705,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Казахстана
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
+- https://www.zakon.kz/sobytiia/6025657-avtovladeltsy-trekh-oblastei-stali-poluchat-gosnomera-s-novym-kodom.html
+- https://www.kt.kz/rus/society/nomernie_znaki_s_17m_regionom_nachali_vidavatj_v_shimkente_1153660150.html
 
 ### Laos (LA)
 
@@ -6849,6 +6873,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova
 
 ### Montenegro (ME)
 
@@ -7012,6 +7037,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://globallicenseplates.com/en/countries/mauritius/
 - https://globallicenseplates.com/en/countries/rodrigues-island/
 - http://worldlicenseplates.com/world/IN_MAUR.html
+- https://rendszam.guru/data/ms/years.html
 
 ### Maldives (MV)
 
@@ -7039,6 +7065,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
+- https://www.malawilaws.com/regional-and-district-boundaries-and-place-names-subsidiary-legislation/
+- http://www.statoids.com/umw.html
 
 ### Mexico (MX)
 
@@ -7216,6 +7244,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://www.dna.nl/nigeria.htm
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
+- https://deltastate.gov.ng/about-delta/
 
 ### Nicaragua (NI)
 
@@ -7383,6 +7412,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://excise.balochistan.gov.pk/wp-content/uploads/2025/08/Numberplate-search1.html
 - https://mtmis.com.pk/mtmis-gilgit-baltistan/
 - https://toolsforpakistanies.com/autotax/code/ajk/
+- https://tribune.com.pk/story/2260176/universal-vehicle-registration-numbers-launched-in-punjab
 
 ### Poland (PL)
 
@@ -7494,6 +7524,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://francoplaque.fr/site_html/f_rec1f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://www.senat.fr/seances/s200011/s20001107/sc20001107062.html
+- https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/cp20001116a.html
 
 ### Romania (RO)
 
@@ -7791,9 +7823,11 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Syrian_Salvation_Government
 - https://hawarnews.com/en/hasakah-transport-directorate-suspends-services-ahead-of-integration-with-transport-ministry
 - https://hawarnews.com/en/delayed-transport-integration-leaves-hasakah-transactions-suspended
-- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
+- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/
 - https://www.reddit.com/r/LICENSEPLATES/comments/1xgtj43/various_plate_types_across_syria_22/
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
+- https://www.bamf.de/SharedDocs/Anlagen/DE/Behoerde/Informationszentrum/BriefingNotes/2025/Zusammenfassungen/briefingnotes-zf-hj-1-2025-syrien.pdf?__blob=publicationFile&v=3
+- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
 
 ### Eswatini (SZ)
 
@@ -7991,6 +8025,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (official source, could not be retrieved)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ### Uganda (UG)
 
@@ -8086,6 +8122,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montana
 - https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Vereinigte_Staaten)
+- https://www.staradvertiser.com/2023/10/01/hawaii-news/kokua-line/kokua-line-will-rainbow-license-plate-be-extended/
 
 ## Part 2
 
@@ -8133,6 +8170,9 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming
 - https://dot.state.wy.us/home/titles_plates_registration/prefixes.html
 - https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1677/1681/1683
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Passenger
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Branch+Offices
+- https://dlr.sd.gov/lmic/lb/2025/lbart_dec2025_population.aspx
 
 ### Uruguay (UY)
 
@@ -8247,6 +8287,10 @@ The national format applies mainly in the northern areas under the Supreme Polit
 - https://dulieuphapluat.vn/cong-cu/bien-so-xe/so-48.html
 - https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/bien-so-xe-tp-hue-sau-sap-nhap-nam-2025-ra-sao-chinh-thuc-bien-so-xe-tp-hue-tu-ngay-0172025-ky-tu-g-228222.html
 - https://www.csgt.vn/tintuc/dang-ky-xe-nhu-the-nao-sau-ngay-172025.html
+- https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/o-to-va-viec-luu-thong-o-to-o-dong-duong-dau-the-ky-20.htm
+- http://www.worldlicenseplates.com/world/AS_FRIC.html
+- https://rendszam.guru/data/f/ecf/if/index.html
+- https://vnexpress.net/bien-so-oto-xe-may-ha-noi-them-dau-40-2996673.html
 
 ### Vanuatu (VU)
 
@@ -8784,18 +8828,18 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | AU | NORTHERN TERRITORY | prefix | letters | Northern Territory | Australia | no | Full name in the slogan Northern Territory: Outback Australia of the 1979–2011 series. Then shortened. |
 | AU | NT | prefix | letters | Northern Territory | Australia | yes | Territory abbreviation. In 1933–1953, NT on a white band on the left. Currently NT or N.T. on motorcycle and small plates and in the slogan N.T. OUTBACK AUSTRALIA. |
 | AU | N.T. | prefix | letters | Northern Territory | Australia | yes | Spelling with dots, documented from 1940 and on current plates as N.T. OUTBACK AUSTRALIA. |
-| AU | N/T | prefix | letters | Northern Territory | Australia | no | Historical spelling. australianumberplates.com and dna.nl: from 1940 and July 1930 respectively, N.T. or N/T. |
+| AU | N/T | prefix | letters | Northern Territory | Australia | no | Historical spelling. australianumberplates.com: N.T. or N/T from 1940. dna.nl: NT or N/T from July 1930. |
 | AU | C | prefix | letters | Northern Territory | Australia | yes | First letter of the general NT series since 2011, format Ca·nn·aa. Not the district code C of Carnarvon. |
-| AU | NA | prefix | letters | North Australia | Australia | no | Historical. Wikipedia: North Australia and Central Australia had their own plates until reunification in 1933. |
-| AU | CA | prefix | letters | Central Australia | Australia | no | Historical. Wikipedia: its own plates until 1933. Not the current NT series, which begins with C. |
+| AU | NA | prefix | letters | North Australia | Australia | no | Historical. Wikipedia: North Australia and Central Australia had their own plates until 1933. The territories were reunified in 1931. |
+| AU | CA | prefix | letters | Central Australia | Australia | no | Historical. Wikipedia: its own plates until 1933. Reunified with North Australia in 1931. Not the current NT series, which begins with C. |
 | AU | N/A | prefix | letters | North Australia | Australia | no | Historical. australianumberplates.com: from 1 July 1930, N/A on the left of the plate. dna.nl: N/A 123 from about 1925 to June 1930. |
 | AU | C/A | prefix | letters | Central Australia | Australia | no | Historical. australianumberplates.com: from 1 July 1930, C/A on the left of the plate. No surviving collector's specimen known. |
-| AU | ALICE SPRINGS | prefix | letters | Alice Springs | Northern Territory | yes | Place name on optional personalized regional plates, inscription THE RED CENTRE ALICE SPRINGS N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
-| AU | ARNHEM LAND | prefix | letters | Arnhem Land | Northern Territory | yes | Place name on optional personalized regional plates, inscription BEST KEPT SECRET ARNHEM LAND N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
-| AU | DARWIN | prefix | letters | Darwin | Northern Territory | yes | Place name on optional personalized regional plates, inscription BARRA COUNTRY DARWIN N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
-| AU | KATHERINE | prefix | letters | Katherine | Northern Territory | yes | Place name on optional personalized regional plates, inscription CATTLE COUNTRY KATHERINE N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
-| AU | PALMERSTON | prefix | letters | Palmerston | Northern Territory | yes | Place name on optional personalized regional plates, inscription CITY OF THE FUTURE PALMERSTON N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
-| AU | TENNANT CREEK | prefix | letters | Tennant Creek | Northern Territory | yes | Place name on optional personalized regional plates, inscription GOLD COUNTRY TENNANT CREEK N.T. ROADPOL guide 2023. New issue not listed individually by the authorities. |
+| AU | ALICE SPRINGS | prefix | letters | Alice Springs | Northern Territory | yes | Place name on optional personalized regional plates, inscription THE RED CENTRE ALICE SPRINGS N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
+| AU | ARNHEM LAND | prefix | letters | Arnhem Land | Northern Territory | yes | Place name on optional personalized regional plates, inscription BEST KEPT SECRET ARNHEM LAND N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
+| AU | DARWIN | prefix | letters | Darwin | Northern Territory | yes | Place name on optional personalized regional plates, inscription BARRA COUNTRY DARWIN N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
+| AU | KATHERINE | prefix | letters | Katherine | Northern Territory | yes | Place name on optional personalized regional plates, inscription CATTLE COUNTRY KATHERINE N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
+| AU | PALMERSTON | prefix | letters | Palmerston | Northern Territory | yes | Place name on optional personalized regional plates, inscription CITY OF THE FUTURE PALMERSTON N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
+| AU | TENNANT CREEK | prefix | letters | Tennant Creek | Northern Territory | yes | Place name on optional personalized regional plates, inscription GOLD COUNTRY TENNANT CREEK N.T. ROADPOL guide 2023. New issue of this individual design does not appear in any official list. |
 | AU | B | prefix | letters | Bendigo | Victoria | yes | Prestige series B-0001 to B-4999 with Bendigo city insert. Wikipedia Victoria. |
 | AU | B | prefix | letters | Ballarat | Victoria | yes | Prestige series B-5001 to B-9999 with Ballarat city insert. Wikipedia Victoria. |
 | AU | M | prefix | letters | Melbourne | Victoria | yes | Metropolitan taxi zone, format M-nnnn and nnnn-M. Wikipedia Victoria. |
@@ -8949,7 +8993,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | AU | YA | prefix | letters | Yalgoo | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. |
 | AU | YL | prefix | letters | Yilgarn | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. Wikipedia: around Southern Cross. |
 | AU | GNG | prefix | letters | Geraldton-Greenough | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. Wikipedia: formerly G and GN. |
-| AU | CGG | prefix | letters | Greater Geraldton | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. Official list. warego: City of Greater Geraldton. |
+| AU | CGG | prefix | letters | Greater Geraldton | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. Official list: Greater Geraldton. warego: City of Greater Geraldton. |
 | AU | BHT | prefix | letters | Broomehill-Tambellup | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. |
 | AU | KR | prefix | letters | Karratha | Western Australia | yes | Western Australia district series, prefix of the Local Government Area. Official Transport WA list, page dated 5 August 2026. Official list: Karratha City. warego also gives KR for the district series; optional Town plate listed there as K. |
 | AU | TB | prefix | letters | Tableland | Western Australia | no | Wikipedia and warego: no longer issued; Tableland merged with Ashburton to form West Pilbara. Not on the official list of August 2026. Carnamah index: TB also for the Tableland Road Board. |
@@ -9118,7 +9162,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | AU | M | suffix | letters | Moora | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MA | suffix | letters | Mount Magnet | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MBL | suffix | letters | Mukinbudin - Bonnie Rock - Lake Brown | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
-| AU | MD | suffix | letters | Merredin [## MD] | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
+| AU | MD | suffix | letters | Merredin | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MDG | suffix | letters | Mundaring | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MEL | suffix | letters | City of Melville | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MH | suffix | letters | Mandurah | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
@@ -9127,7 +9171,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | AU | MM | suffix | letters | Mount Marshall | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MO | suffix | letters | Morawa | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MP | suffix | letters | Mosman Park | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
-| AU | MR | suffix | letters | Margaret River [## MR] | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
+| AU | MR | suffix | letters | Margaret River | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MR | suffix | letters | Moora | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MRR | suffix | letters | Moore River Region | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | MRW | suffix | letters | Margaret River Wine Region | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
@@ -9197,82 +9241,81 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | AU | YL | suffix | letters | Shire of Yilgarn (Southern Cross) | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | YLP | suffix | letters | Yarloop | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
 | AU | YORK | suffix | letters | York | Western Australia | yes | Optional Town or Shire plate, format nnn with the locality code on the right. warego.au, section Town and Shire Councils. The transport authority confirms the existence of such Local Authority plates but does not publish a list of codes; continued new issue of this individual code is not officially confirmed. |
-| AU | BA | prefix | letters | Bayswater Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Bayswater Road Board. Observed registration, not an official allocation list. |
-| AU | BW | prefix | letters | Bayswater Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Bayswater Road Board. Observed registration, not an official allocation list. |
-| AU | BP | prefix | letters | Belmont Park Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Belmont Park Road Board. Observed registration, not an official allocation list. |
-| AU | LB | prefix | letters | Lower Blackwood Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Lower Blackwood Road Board. Observed registration, not an official allocation list. |
-| AU | BU | prefix | letters | Upper Blackwood Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Upper Blackwood Road Board. Observed registration, not an official allocation list. |
-| AU | UB | prefix | letters | Upper Blackwood Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Upper Blackwood Road Board. Observed registration, not an official allocation list. |
-| AU | B | prefix | letters | Boulder Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Boulder Municipality. Observed registration, not an official allocation list. |
-| AU | BKTB | prefix | letters | Brookton Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Brookton Road Board. Observed registration, not an official allocation list. |
-| AU | B | prefix | letters | Bunbury Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Bunbury Road Board. Observed registration, not an official allocation list. |
-| AU | BN | prefix | letters | Busselton Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Busselton Municipality. Observed registration, not an official allocation list. |
-| AU | CN | prefix | letters | Carnarvon Municipal Council | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Carnarvon Municipal Council. Observed registration, not an official allocation list. |
-| AU | C | prefix | letters | Claremont Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Claremont Municipality. Observed registration, not an official allocation list. |
-| AU | CL | prefix | letters | Claremont Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Claremont Road Board. Observed registration, not an official allocation list. |
-| AU | NECRB | prefix | letters | North East Coolgardie Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under North East Coolgardie Road Board. Observed registration, not an official allocation list. |
-| AU | CM | prefix | letters | Collie Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Collie Municipality. Observed registration, not an official allocation list. |
-| AU | CMC | prefix | letters | Coolgardie Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Coolgardie Municipality. Observed registration, not an official allocation list. |
-| AU | CB | prefix | letters | Cottesloe Beach Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Cottesloe Beach Road Board. Observed registration, not an official allocation list. |
-| AU | CE | prefix | letters | Cottesloe Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Cottesloe Municipality. Observed registration, not an official allocation list. |
-| AU | EF | prefix | letters | East Fremantle Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under East Fremantle Municipality. Observed registration, not an official allocation list. |
-| AU | UG | prefix | letters | Upper Gascoyne Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Upper Gascoyne Road Board. Observed registration, not an official allocation list. |
-| AU | G | prefix | letters | Geraldton Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Geraldton Road Board. Observed registration, not an official allocation list. |
-| AU | GW | prefix | letters | Guildford West Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Guildford West Road Board. Observed registration, not an official allocation list. |
-| AU | G | prefix | letters | Guildford Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Guildford Municipality. Observed registration, not an official allocation list. |
-| AU | UIRB | prefix | letters | Upper Irwin Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Upper Irwin Road Board. Observed registration, not an official allocation list. |
-| AU | J | prefix | letters | Jandakot Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Jandakot Road Board. Observed registration, not an official allocation list. |
-| AU | K | prefix | letters | Kalgoorlie Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Kalgoorlie Road Board. Observed registration, not an official allocation list. |
-| AU | KAN | prefix | letters | Kanowna Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Kanowna Municipality. Observed registration, not an official allocation list. |
-| AU | KN | prefix | letters | Kanowna Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Kanowna Road Board. Observed registration, not an official allocation list. |
-| AU | K | prefix | letters | Kellerberrin Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Kellerberrin Road Board. Observed registration, not an official allocation list. |
-| AU | WKRB | prefix | letters | West Kimberley Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under West Kimberley Road Board. Observed registration, not an official allocation list. |
-| AU | KK | prefix | letters | Kookynie Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Kookynie Road Board. Observed registration, not an official allocation list. |
-| AU | L | prefix | letters | Lake Grace Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Lake Grace Road Board. Observed registration, not an official allocation list. |
-| AU | LA | prefix | letters | Lawlers Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Lawlers Road Board. Observed registration, not an official allocation list. |
-| AU | LM | prefix | letters | Leonora Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Leonora Municipality. Observed registration, not an official allocation list. |
-| AU | MB | prefix | letters | Marble Bar Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Marble Bar Road Board. Observed registration, not an official allocation list. |
-| AU | ME | prefix | letters | Marradong Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Marradong Road Board. Observed registration, not an official allocation list. |
-| AU | MR | prefix | letters | Marradong Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Marradong Road Board. Observed registration, not an official allocation list. |
-| AU | ME | prefix | letters | Meckering Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Meckering Road Board. Observed registration, not an official allocation list. |
-| AU | MRB | prefix | letters | Melville Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Melville Road Board. Observed registration, not an official allocation list. |
-| AU | MV | prefix | letters | Melville Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Melville Road Board. Observed registration, not an official allocation list. |
-| AU | M | prefix | letters | Menzies Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Menzies Road Board. Observed registration, not an official allocation list. |
-| AU | MJ | prefix | letters | Midland Junction Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Midland Junction Municipality. Observed registration, not an official allocation list. |
-| AU | MAMC | prefix | letters | Mount Magnet Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Mount Magnet Municipality. Observed registration, not an official allocation list. |
-| AU | ML | prefix | letters | Mount Malcolm Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Mount Malcolm Road Board. Observed registration, not an official allocation list. |
-| AU | MG | prefix | letters | Mount Margaret Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Mount Margaret Road Board. Observed registration, not an official allocation list. |
-| AU | MU | prefix | letters | Mullewa Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Mullewa Road Board. Observed registration, not an official allocation list. |
-| AU | M | prefix | letters | Murray Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Murray Road Board. Observed registration, not an official allocation list. |
-| AU | NN | prefix | letters | Nannine Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Nannine Road Board. Observed registration, not an official allocation list. |
-| AU | BL | prefix | letters | Nannup Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Nannup Road Board. Observed registration, not an official allocation list. |
-| AU | NA | prefix | letters | Narrogin Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Narrogin Road Board. Observed registration, not an official allocation list. |
-| AU | DRB | prefix | letters | Nelson Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Nelson Road Board. Observed registration, not an official allocation list. |
-| AU | NE | prefix | letters | Nelson Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Nelson Road Board. Observed registration, not an official allocation list. |
-| AU | NG | prefix | letters | Ningham Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Ningham Road Board. Observed registration, not an official allocation list. |
-| AU | NG | prefix | letters | Ninghan Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Ninghan Road Board. Observed registration, not an official allocation list. |
-| AU | NM | prefix | letters | Norseman Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Norseman Municipality. Observed registration, not an official allocation list. |
-| AU | DD | prefix | letters | Norseman Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Norseman Road Board. Observed registration, not an official allocation list. |
-| AU | NF | prefix | letters | North Fremantle Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under North Fremantle Municipality. Observed registration, not an official allocation list. |
-| AU | PG | prefix | letters | Peppermint Grove Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Peppermint Grove Road Board. Observed registration, not an official allocation list. |
-| AU | PM | prefix | letters | Perenjori-Morawa Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Perenjori-Morawa Road Board. Observed registration, not an official allocation list. |
-| AU | P | prefix | letters | Perth Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Perth Municipality. Observed registration, not an official allocation list. |
-| AU | PR | prefix | letters | Phillips River Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Phillips River Road Board. Observed registration, not an official allocation list. |
-| AU | QP | prefix | letters | Queen's Park Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Queen's Park Municipality. Observed registration, not an official allocation list. |
-| AU | QP | prefix | letters | Queen's Park Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Queen's Park Road Board. Observed registration, not an official allocation list. |
-| AU | RE | prefix | letters | Roe Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Roe Road Board. Observed registration, not an official allocation list. |
-| AU | SJRB | prefix | letters | Serpentine Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Serpentine Road Board. Observed registration, not an official allocation list. |
-| AU | SP | prefix | letters | South Perth Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under South Perth Municipality. Observed registration, not an official allocation list. |
-| AU | SX | prefix | letters | Southern Cross Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Southern Cross Municipality. Observed registration, not an official allocation list. |
-| AU | S | prefix | letters | Subiaco Municipality | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Subiaco Municipality. Observed registration, not an official allocation list. |
-| AU | SRB | prefix | letters | Sussex Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Sussex Road Board. Observed registration, not an official allocation list. |
-| AU | SU | prefix | letters | Sussex Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Sussex Road Board. Observed registration, not an official allocation list. |
-| AU | SRB | prefix | letters | Swan Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Swan Road Board. Observed registration, not an official allocation list. |
-| AU | T | prefix | letters | Tambellup Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Tambellup Road Board. Observed registration, not an official allocation list. |
-| AU | IU | prefix | letters | Upper Irwin Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Upper Irwin Road Board. Observed registration, not an official allocation list. |
-| AU | WA | prefix | letters | Warren Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Warren Road Board. Observed registration, not an official allocation list. |
-| AU | WG | prefix | letters | West Guildford Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under West Guildford Road Board. Observed registration, not an official allocation list. |
-| AU | W | prefix | letters | Williams Road Board | Western Australia | no | Historical, in the Carnamah index of WA registrations; plates with this prefix under Williams Road Board. Observed registration, not an official allocation list. |
+| AU | BA | prefix | letters | Bayswater Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Bayswater Road Board. Observed registration, not an official allocation list. |
+| AU | BW | prefix | letters | Bayswater Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Bayswater Road Board. Observed registration, not an official allocation list. |
+| AU | BP | prefix | letters | Belmont Park Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Belmont Park Road Board. Observed registration, not an official allocation list. |
+| AU | LB | prefix | letters | Lower Blackwood Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Lower Blackwood Road Board. Observed registration, not an official allocation list. |
+| AU | BU | prefix | letters | Upper Blackwood Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Upper Blackwood Road Board. Observed registration, not an official allocation list. |
+| AU | UB | prefix | letters | Upper Blackwood Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Upper Blackwood Road Board. Observed registration, not an official allocation list. |
+| AU | B | prefix | letters | Boulder Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Boulder Municipality. Observed registration, not an official allocation list. |
+| AU | BKTB | prefix | letters | Brookton Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Brookton Road Board. Observed registration, not an official allocation list. |
+| AU | B | prefix | letters | Bunbury Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Bunbury Road Board. Observed registration, not an official allocation list. |
+| AU | BN | prefix | letters | Busselton Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Busselton Municipality. Observed registration, not an official allocation list. |
+| AU | CN | prefix | letters | Carnarvon Municipal Council | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Carnarvon Municipal Council. Observed registration, not an official allocation list. |
+| AU | C | prefix | letters | Claremont Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Claremont Municipality. Observed registration, not an official allocation list. |
+| AU | CL | prefix | letters | Claremont Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Claremont Road Board. Observed registration, not an official allocation list. |
+| AU | NECRB | prefix | letters | North East Coolgardie Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority North East Coolgardie Road Board. Observed registration, not an official allocation list. |
+| AU | CM | prefix | letters | Collie Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Collie Municipality. Observed registration, not an official allocation list. |
+| AU | CMC | prefix | letters | Coolgardie Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Coolgardie Municipality. Observed registration, not an official allocation list. |
+| AU | CB | prefix | letters | Cottesloe Beach Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Cottesloe Beach Road Board. Observed registration, not an official allocation list. |
+| AU | CE | prefix | letters | Cottesloe Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Cottesloe Municipality. Observed registration, not an official allocation list. |
+| AU | EF | prefix | letters | East Fremantle Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority East Fremantle Municipality. Observed registration, not an official allocation list. |
+| AU | UG | prefix | letters | Upper Gascoyne Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Upper Gascoyne Road Board. Observed registration, not an official allocation list. |
+| AU | G | prefix | letters | Geraldton Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Geraldton Road Board. Observed registration, not an official allocation list. |
+| AU | GW | prefix | letters | Guildford West Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Guildford West Road Board. Observed registration, not an official allocation list. |
+| AU | G | prefix | letters | Guildford Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Guildford Municipality. Observed registration, not an official allocation list. |
+| AU | UIRB | prefix | letters | Upper Irwin Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Upper Irwin Road Board. Observed registration, not an official allocation list. |
+| AU | J | prefix | letters | Jandakot Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Jandakot Road Board. Observed registration, not an official allocation list. |
+| AU | K | prefix | letters | Kalgoorlie Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Kalgoorlie Road Board. Observed registration, not an official allocation list. |
+| AU | KAN | prefix | letters | Kanowna Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Kanowna Municipality. Observed registration, not an official allocation list. |
+| AU | KN | prefix | letters | Kanowna Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Kanowna Road Board. Observed registration, not an official allocation list. |
+| AU | K | prefix | letters | Kellerberrin Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Kellerberrin Road Board. Observed registration, not an official allocation list. |
+| AU | WKRB | prefix | letters | West Kimberley Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority West Kimberley Road Board. Observed registration, not an official allocation list. |
+| AU | KK | prefix | letters | Kookynie Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Kookynie Road Board. Observed registration, not an official allocation list. |
+| AU | L | prefix | letters | Lake Grace Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Lake Grace Road Board. Observed registration, not an official allocation list. |
+| AU | LA | prefix | letters | Lawlers Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Lawlers Road Board. Observed registration, not an official allocation list. |
+| AU | LM | prefix | letters | Leonora Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Leonora Municipality. Observed registration, not an official allocation list. |
+| AU | MB | prefix | letters | Marble Bar Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Marble Bar Road Board. Observed registration, not an official allocation list. |
+| AU | ME | prefix | letters | Marradong Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Marradong Road Board. Observed registration, not an official allocation list. |
+| AU | MR | prefix | letters | Marradong Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Marradong Road Board. Observed registration, not an official allocation list. |
+| AU | ME | prefix | letters | Meckering Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Meckering Road Board. Observed registration, not an official allocation list. |
+| AU | MRB | prefix | letters | Melville Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Melville Road Board. Observed registration, not an official allocation list. |
+| AU | MV | prefix | letters | Melville Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Melville Road Board. Observed registration, not an official allocation list. |
+| AU | M | prefix | letters | Menzies Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Menzies Road Board. Observed registration, not an official allocation list. |
+| AU | MJ | prefix | letters | Midland Junction Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Midland Junction Municipality. Observed registration, not an official allocation list. |
+| AU | MAMC | prefix | letters | Mount Magnet Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Mount Magnet Municipality. Observed registration, not an official allocation list. |
+| AU | ML | prefix | letters | Mount Malcolm Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Mount Malcolm Road Board. Observed registration, not an official allocation list. |
+| AU | MG | prefix | letters | Mount Margaret Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Mount Margaret Road Board. Observed registration, not an official allocation list. |
+| AU | MU | prefix | letters | Mullewa Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Mullewa Road Board. Observed registration, not an official allocation list. |
+| AU | M | prefix | letters | Murray Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Murray Road Board. Observed registration, not an official allocation list. |
+| AU | NN | prefix | letters | Nannine Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Nannine Road Board. Observed registration, not an official allocation list. |
+| AU | BL | prefix | letters | Nannup Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Nannup Road Board. Observed registration, not an official allocation list. |
+| AU | NA | prefix | letters | Narrogin Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Narrogin Road Board. Observed registration, not an official allocation list. |
+| AU | DRB | prefix | letters | Nelson Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Nelson Road Board. Observed registration, not an official allocation list. |
+| AU | NE | prefix | letters | Nelson Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Nelson Road Board. Observed registration, not an official allocation list. |
+| AU | NG | prefix | letters | Ninghan Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Ninghan Road Board. The index sometimes also spells it Ningham. Observed registration, not an official allocation list. |
+| AU | NM | prefix | letters | Norseman Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Norseman Municipality. Observed registration, not an official allocation list. |
+| AU | DD | prefix | letters | Norseman Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Norseman Road Board. Observed registration, not an official allocation list. |
+| AU | NF | prefix | letters | North Fremantle Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority North Fremantle Municipality. Observed registration, not an official allocation list. |
+| AU | PG | prefix | letters | Peppermint Grove Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Peppermint Grove Road Board. Observed registration, not an official allocation list. |
+| AU | PM | prefix | letters | Perenjori-Morawa Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Perenjori-Morawa Road Board. Observed registration, not an official allocation list. |
+| AU | P | prefix | letters | Perth Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Perth Municipality. Observed registration, not an official allocation list. |
+| AU | PR | prefix | letters | Phillips River Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Phillips River Road Board. Observed registration, not an official allocation list. |
+| AU | QP | prefix | letters | Queen's Park Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Queen's Park Municipality. Observed registration, not an official allocation list. |
+| AU | QP | prefix | letters | Queen's Park Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Queen's Park Road Board. Observed registration, not an official allocation list. |
+| AU | RE | prefix | letters | Roe Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Roe Road Board. Observed registration, not an official allocation list. |
+| AU | SJRB | prefix | letters | Serpentine Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Serpentine Road Board. Observed registration, not an official allocation list. |
+| AU | SP | prefix | letters | South Perth Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority South Perth Municipality. Observed registration, not an official allocation list. |
+| AU | SX | prefix | letters | Southern Cross Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Southern Cross Municipality. Observed registration, not an official allocation list. |
+| AU | S | prefix | letters | Subiaco Municipality | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Subiaco Municipality. Observed registration, not an official allocation list. |
+| AU | SRB | prefix | letters | Sussex Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Sussex Road Board. Observed registration, not an official allocation list. |
+| AU | SU | prefix | letters | Sussex Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Sussex Road Board. Observed registration, not an official allocation list. |
+| AU | SRB | prefix | letters | Swan Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Swan Road Board. Observed registration, not an official allocation list. |
+| AU | T | prefix | letters | Tambellup Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Tambellup Road Board. Observed registration, not an official allocation list. |
+| AU | IU | prefix | letters | Upper Irwin Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Upper Irwin Road Board. Observed registration, not an official allocation list. |
+| AU | WA | prefix | letters | Warren Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Warren Road Board. Observed registration, not an official allocation list. |
+| AU | WG | prefix | letters | West Guildford Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority West Guildford Road Board. Observed registration, not an official allocation list. |
+| AU | W | prefix | letters | Williams Road Board | Western Australia | no | Historical. The Carnamah index of WA registrations lists plates with this prefix for the authority Williams Road Board. Observed registration, not an official allocation list. |
 | AX | ÅL | prefix | letters | Landskapet Åland | Finland | yes | Motor vehicles (passenger cars, motorcycles, mopeds, tractors); also the basis of the ÅLx series. |
 | AX | ÅS | prefix | letters | Landskapet Åland | Finland | yes | Trailers (släpvagn). |
 | AX | ÅP | prefix | letters | Landskapet Åland | Finland | yes | Test and dealer plates, red lettering. |
@@ -9713,7 +9756,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | BG | КнВ | prefix | letters | Kyustendil | Bulgaria | no | Historical. Series code (code plus series letter), assigned up to 1986. |
 | BI | L | embedded | letters | Urundi | Burundi | no | Historical. From the late 1950s onwards in the Trust Territory of Ruanda-Urundi: the letter L indicated Urundi, the southern part of the territory. Format R/U L.9999. Source: rendszam.guru. |
 | BL | 971 | suffix | numbers | Saint-Barthélemy | France | no | Historical: department code of Guadeloupe until 29 February 2008. From 1962 to 16 June 1978, 971 came first. |
-| BL | SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In isolated cases SB followed 971. |
+| BL | SB | embedded | letters | Saint-Barthélemy | France | no | Historical, 1962 to May 1995. Format 971 SB … in 1962–1978; thereafter … SB 971. In the later format, SB followed 971 in isolated cases. |
 | BL | ZY | embedded | letters | Saint-Barthélemy | France | no | Historical, 15 May 1995 to 2007; series from 11 ZY 971 to 9999 ZY 971. |
 | BL | ZYA | embedded | letters | Saint-Barthélemy | France | no | Historical, 30 April 2007 to 29 February 2008; last series with 971. |
 | BN | B | prefix | letters | Brunei-Muara | Brunei | no | Historical until 2006: Brunei-Muara registration office. The letter is still assigned, with no regional significance. |
@@ -29917,7 +29960,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | BZ | BMP | prefix | letters | Belmopan | Cayo | yes | Locality code of the capital, stacked on the left. |
 | BZ | BVO | prefix | letters | Benque Viejo del Carmen | Cayo | yes | Locality code, stacked on the left. |
 | BZ | SI | prefix | letters | San Ignacio | Cayo | yes | On the Twin Towns plate, shared with Santa Elena, SI is on the left and SE on the right. |
-| BZ | SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is to the right of SI. Documented as a separate code only together with SI. |
+| BZ | SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is on the right edge, after the number. Documented as a separate code only together with SI. |
 | BZ | DGA | prefix | letters | Dangriga | Stann Creek | yes | Locality code, also on the optional graphic plate. |
 | BZ | PG | prefix | letters | Punta Gorda | Toledo | yes | Locality code, also on the optional graphic plate. |
 | BZ | CRZ | prefix | letters | Corozal | Belize | no | Historical. Only dna.nl gives CRZ as the old Corozal code alongside the present-day CZL. No second source. |
@@ -30045,11 +30088,11 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | CA | F | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
 | CA | G | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
 | CA | H | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter for the Lower Mainland. |
-| CA | J | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter mainly for the Lower Mainland. Later J blocks were distributed from New Westminster or nationwide. |
+| CA | J | prefix | letters | Lower Mainland | British Columbia | no | Historical 1970–1972: first letter mainly for the Lower Mainland. Later J blocks were distributed from New Westminster or province-wide. |
 | CA | K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Historical 1970–1972: first letter for Okanagan and the Kootenays. As an exception, Cranbrook received the BKA block. |
-| CA | J | prefix | letters | Southern Alberta | Alberta | no | Historical 1965: first letter of the JA–JZ series for southern Alberta. A 1965 Canadian Press report confirms J for southern Alberta. It is not documented whether the meaning was the same in 1968 and 1971. |
-| CA | K | prefix | letters | Calgary | Alberta | no | Historical 1965: first letter of the KA–KZ series for Calgary. A 1965 Canadian Press report confirms K for Calgary. It is not documented whether the meaning was the same in 1968 and 1971. |
-| CA | L | prefix | letters | Edmonton | Alberta | no | Historical 1965: first letter of the LA–LZ series for Edmonton. A 1965 Canadian Press report confirms L for Edmonton. It is not documented whether the meaning was the same in 1968 and 1971. |
+| CA | J | prefix | letters | Southern Alberta | Alberta | no | Historical 1965: first letter of the JA–JZ series for southern Alberta. A 1965 Canadian Press report confirms J for southern Alberta. It is not documented whether J had the same meaning in 1968 and 1971. |
+| CA | K | prefix | letters | Calgary | Alberta | no | Historical 1965: first letter of the KA–KZ series for Calgary. A 1965 Canadian Press report confirms K for Calgary. It is not documented whether K had the same meaning in 1968 and 1971. |
+| CA | L | prefix | letters | Edmonton | Alberta | no | Historical 1965: first letter of the LA–LZ series for Edmonton. A 1965 Canadian Press report confirms L for Edmonton. It is not documented whether L had the same meaning in 1968 and 1971. |
 | CC | C | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | Since 1 July 1992, prefix of the general passenger car series, format C•123, with COCOS (KEELING) ISLANDS at the bottom. Motorcycle plates bear only digits and the territory name. |
 | CC | CO | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | General series from 30 November 1969 to 11 February 1977, format CO-12. plates.gaja.hu: combinations from the 1969 series can be newly issued as Old series in the format CO-999. |
 | CC | COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Cocos (Keeling) Islands | yes | Territory name at the bottom of plates since 1992, including motorcycle plates without the prefix C. position prefix, because the schema has no bottom band. |
@@ -31051,7 +31094,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | CO | YUMBO | suffix | letters | Yumbo | Valle del Cauca | yes | Spelling from the collectors' catalog. |
 | CO | ZARZAL | suffix | letters | Zarzal | Valle del Cauca | yes | Spelling from the collectors' catalog. |
 | CO | ZIPAQUIRA | suffix | letters | Zipaquirá | Cundinamarca | yes | Spelling from the collectors' catalog. |
-| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, student and special transport: prefix before B, e.g. SJB. Taxi: after the T, e.g. TSJ, embedded in that position. SEETAXI: after SE, e.g. SEA. Private ABC-123 plates carry no province code. |
+| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, student and special transport: prefix before B, e.g. SJB. Taxi: after the T, e.g. TSJ, embedded in that position. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
 | CR | A | prefix | letters | Alajuela | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B, e.g. AB. Taxi: after T. SEETAXI: after SE, e.g. SEA. Private ABC-123 plates carry no province code. |
 | CR | C | prefix | letters | Cartago | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B. Taxi: after T. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
 | CR | H | prefix | letters | Heredia | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus: prefix before B. Taxi: after T. SEETAXI: after SE. Private ABC-123 plates carry no province code. |
@@ -31078,10 +31121,10 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | CU | Z | embedded | letters | Matanzas | Cuba | no | Historical 1974–1978: private vehicles ZA–ZZ. |
 | CU | L | embedded | letters | Las Villas | Cuba | no | Historical 1974–1978: state vehicles LA–LZ. |
 | CU | Y | embedded | letters | Camagüey | Cuba | no | Historical 1974–1978: private vehicles YA–YZ. |
-| CV | BR | prefix | letters | Brava | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. Author and Book Info puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
+| CV | BR | prefix | letters | Brava | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. The collector's list “Where's That Vehicle Come From?” puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
 | CV | BV | prefix | letters | Boa Vista | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | FG | prefix | letters | Fogo | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. |
-| CV | MA | prefix | letters | Maio | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. Author and Book Info puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
+| CV | MA | prefix | letters | Maio | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. The collector's list “Where's That Vehicle Come From?” puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
 | CV | SA | prefix | letters | Santo Antão | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | SL | prefix | letters | Sal | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | SN | prefix | letters | São Nicolau | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
@@ -32156,7 +32199,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | DK | ZH | prefix | letters | Esbjerg | Ribe Amt | no | Historical: two-letter system, from 1958 until centralization on 1 January 1969. |
 | DK | ZN | prefix | letters | Ribe | Ribe Amt | no | Historical: two-letter system, from 1958 until centralization on 1 October 1968. |
 | DK | ZR | prefix | letters | Holsted | Ribe Amt | no | Historical: two-letter system, from 1958 until centralization on 1 October 1968. |
-| DO | B | embedded | letters | Santo Domingo | Dominican Republic | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Collecturías is lacking. |
+| DO | B | embedded | letters | Santo Domingo | Dominican Republic | no | Historical 1996–2003, format LA-B123: second letter stands for Santo Domingo according to Plate Planet. A complete list of Colecturías is lacking. |
 | DZ | 01 | suffix | numbers | Adrar | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
 | DZ | 02 | suffix | numbers | Chlef | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
 | DZ | 03 | suffix | numbers | Laghouat | Algeria | yes | Wilaya number at the end of the plate, system in use since 1975. |
@@ -32355,7 +32398,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | EH | AOE | prefix | letters | África Occidental Española | Western Sahara | no | Historical, until 1951: Spanish code for Spanish West Africa. It also covered Ifni, not just what later became Western Sahara. Subsequently replaced by I and SHA respectively. Ifni is in the MA file. |
 | ER | ERITREA | prefix | letters | Eritrea | Eritrea | no | Historical. Italian colony, name written in full at the start of the plate. The English Wikipedia gives ERITREA, later ER. rendszam.guru describes the spelling Eritrea for the colony up to 1936. Source: Wikipedia Eritrea and Ethiopia; rendszam.guru, Colonia Eritrea. |
 | ER | ER | prefix | letters | Eritrea | Eritrea | no | Historical. Italian East Africa 1936–1941, Eritrea Governorate, format with an AOI field. The same abbreviation ER appears today on plates as the country identifier and is not a regional code. Source: rendszam.guru, AOI code table; Wikipedia. |
-| ER | አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with a trailing dot. Introduced in 1942 under British military administration and, according to rendszam.guru, in use into the 1980s. From 1952 Eritrea was an Ethiopian region; the code is therefore listed under ER, not under ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
+| ER | አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with a trailing dot. Introduced in 1942 under British military administration and, according to rendszam.guru, in use into the 1980s. From 1952 Eritrea was an Ethiopian region; the code is nevertheless listed under ER, not under ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
 | ER | አሥ | prefix | letters | Eritrea | Ethiopia | no | Historical. The same marking for Eritrea without the final dot. The Derg table states that the dot is missing from the 1983 series. Not the same code as አሥ·. Source: rendszam.guru, Derg code table. |
 | ES | VI | prefix | letters | Araba/Álava | País Vasco | no | Historical until September 2000 (nationwide system 0000 BBB since then). Code derived from Vitoria. |
 | ES | AB | prefix | letters | Albacete | Castilla-La Mancha | no | Historical until September 2000 (nationwide system 0000 BBB since then). |
@@ -32422,7 +32465,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ES | TE | prefix | letters | Santa Cruz de Tenerife | Canarias | no | Historical until 1926 (province of Canarias); TE now stands for Teruel. |
 | ET | AA | suffix | letters | Addis Ababa | Ethiopia | no | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አአ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Since 11 June 2026, Addis Ababa has been issuing new national ETH plates without a regional code. The regional code is therefore no longer regarded as being assigned for new registrations. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | AF | suffix | letters | Afar | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አፋ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
-| ET | AM | suffix | letters | Amhara | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Amhara started with ETH plates in several zones in September 2026. Whether regional codes are still issued there is not documented nationwide. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
+| ET | AM | suffix | letters | Amhara | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Amhara started with ETH plates in several zones in September 2026. Whether regional codes are still issued in Amhara is not documented. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | BG | suffix | letters | Benishangul-Gumuz | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ቤጉ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | DR | suffix | letters | Dire Dawa | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ድሬ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. rendszam.guru lists DR. OpenVan.camp lists DD; DD was not adopted because the detailed code table gives DR. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | GM | suffix | letters | Gambela | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ጋም after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
@@ -32432,29 +32475,29 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ET | SM | suffix | letters | Somali | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ሶማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | SP | suffix | letters | Southern Nations, Nationalities, and Peoples' Region | Ethiopia | no | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ጸሕ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. OpenVan.camp: the region was split up in 2020–2023; the code reportedly now appears only on old plates. Therefore not listed as active. Codes for the successor regions are not included in the lists retrieved. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | TG | suffix | letters | Tigray | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ትግ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
-| ET | ሐረ | prefix | letters | Hararge | Ethiopia | no | Historical. Empire from 1942, code derived from Harar. Retained under the Derg, the PDRE and the transitional government. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | መቀ | prefix | letters | Tigray | Ethiopia | no | Historical. Empire, code derived from Mekelle. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ነቀ | prefix | letters | Welega | Ethiopia | no | Historical. Empire, code derived from Nekemte. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አም | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. From 1965, after the seat was moved to Arba Minch. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አሰ | prefix | letters | Arsi | Ethiopia | no | Historical. Empire, code derived from Asela. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አአ | prefix | letters | Shewa, later also Addis Ababa | Ethiopia | no | Historical. Empire: Shewa, code derived from Addis Ababa. From 1981 Addis Ababa was a separate region, and the code remained. Until 2002. Not the same code as today's Latin AA; this is the Ge'ez spelling used in the older series. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ይር | prefix | letters | Sidamo | Ethiopia | no | Historical. Until 1978, code derived from Yirgalem. Afterwards አዋ. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ደማ | prefix | letters | Gojjam | Ethiopia | no | Historical. Empire, code derived from Debre Markos. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ደሴ | prefix | letters | Wello | Ethiopia | no | Historical. Empire, code derived from Dessie. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጎሬ | prefix | letters | Illubabor | Ethiopia | no | Historical. Until 1978, code derived from Gore. Afterwards መቱ. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ኀበ | prefix | letters | Bale | Ethiopia | no | Historical. From 1960, separated from Hararge. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጎን | prefix | letters | Begemder, later Gonder | Ethiopia | no | Historical. Empire: Begemder, later Gonder region. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጂማ | prefix | letters | Kaffa | Ethiopia | no | Historical. Empire, code derived from Jimma. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጨን | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. Until 1965, code derived from Chencha. Afterwards አም. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | መቱ | prefix | letters | Illubabor | Ethiopia | no | Historical. From 1978, code derived from Metu. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አዋ | prefix | letters | Sidamo | Ethiopia | no | Historical. From 1978, code derived from Awasa. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ዓሰ | prefix | letters | Assab | Ethiopia | no | Historical. A separate region from 1981, split off from Eritrea. The code denoted the Ethiopian region of Assab. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ሐረ | prefix | letters | Hararge | Ethiopia | no | Historical. Empire from 1942, code derived from Harar. Retained under the Derg, the PDRE and the transitional government. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | መቀ | prefix | letters | Tigray | Ethiopia | no | Historical. Empire, code derived from Mekelle. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ነቀ | prefix | letters | Welega | Ethiopia | no | Historical. Empire, code derived from Nekemte. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አም | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. From 1965, after the seat was moved to Arba Minch. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አሰ | prefix | letters | Arsi | Ethiopia | no | Historical. Empire, code derived from Asela. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አአ | prefix | letters | Shewa, later also Addis Ababa | Ethiopia | no | Historical. Empire: Shewa, code derived from Addis Ababa. From 1981 Addis Ababa was a separate region, and the code remained. Until 2002. Not the same code as today's Latin AA; this is the Ge'ez spelling used in the older series. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ይር | prefix | letters | Sidamo | Ethiopia | no | Historical. Until 1978, code derived from Yirgalem. Afterwards አዋ. Source: rendszam.guru. Code at the beginning, also under the military government; the preceding category digit was only introduced in 1983. |
+| ET | ደማ | prefix | letters | Gojjam | Ethiopia | no | Historical. Empire, code derived from Debre Markos. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ደሴ | prefix | letters | Wello | Ethiopia | no | Historical. Empire, code derived from Dessie. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጎሬ | prefix | letters | Illubabor | Ethiopia | no | Historical. Until 1978, code derived from Gore. Afterwards መቱ. Source: rendszam.guru. Code at the beginning, also under the military government; the preceding category digit was only introduced in 1983. |
+| ET | ኀበ | prefix | letters | Bale | Ethiopia | no | Historical. From 1960, separated from Hararge. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጎን | prefix | letters | Begemder, later Gonder | Ethiopia | no | Historical. Empire: Begemder, later Gonder region. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጂማ | prefix | letters | Kaffa | Ethiopia | no | Historical. Empire, code derived from Jimma. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጨን | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. Until 1965, code derived from Chencha. Afterwards አም. Source: rendszam.guru. Imperial era: code at the beginning. |
+| ET | መቱ | prefix | letters | Illubabor | Ethiopia | no | Historical. From 1978, code derived from Metu. Until 2002. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
+| ET | አዋ | prefix | letters | Sidamo | Ethiopia | no | Historical. From 1978, code derived from Awasa. Until 2002. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
+| ET | ዓሰ | prefix | letters | Assab | Ethiopia | no | Historical. A separate region from 1981, split off from Eritrea. The code denoted the Ethiopian region of Assab. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
 | ET | AA | prefix | letters | Addis Abeba | Ethiopia | no | Historical. Italian East Africa 1936–1941, the capital only. The source does not specify whether its position on the plate was prefix or suffix; listed as a prefix of the colonial series. Source: rendszam.guru. |
 | ET | AM | prefix | letters | Governatorato di Amara | Ethiopia | no | Historical. Italian East Africa 1936–1941. Source: rendszam.guru. |
 | ET | GS | prefix | letters | Governatorato di Galla e Sidama | Ethiopia | no | Historical. Italian East Africa according to rendszam.guru. English Wikipedia gives OS for Oromo e Sidama. GS is included; OS is mentioned as a contradiction in the notes and is not listed as a second record. Source: rendszam.guru. |
 | ET | HA | prefix | letters | Governatorato di Harar | Ethiopia | no | Historical. Italian East Africa. Wikipedia spells it Harrar. Source: rendszam.guru. |
 | ET | SC | prefix | letters | Governatorato dello Scioa | Ethiopia | no | Historical. Italian East Africa. Addis Ababa had its own code, AA. Source: rendszam.guru. |
-| FI | A | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter 1915–1989. First identifying letter of the city of Helsinki. |
+| FI | A | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter 1922–1989. First identifying letter of the city of Helsinki, already used there on city plates from 1915. |
 | FI | B | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter about 1952–1989. |
 | FI | C | prefix | letters | Helsingin kaupunki | Finland | no | Historical: provincial letter in the early 1960s. Rare (series CA, CB, CE); CC/CD were reserved for diplomats. |
 | FI | E | prefix | letters | Turun ja Porin lääni | Finland | no | Historical: provincial letter about 1954–1989. |
@@ -33081,16 +33124,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | FR | X | suffix | letters | Arrondissement minéralogique de Paris | France | no | Historical 1901–1928: mining district, letter after the number (follow-up series doubled or with a digit, e.g. MM, T3). |
 | FR | Y | suffix | letters | Arrondissement minéralogique de Rouen | France | no | Historical 1901–1928: mining district, letter after the number (follow-up series doubled or with a digit, e.g. MM, T3). |
 | FR | Z | suffix | letters | Arrondissement minéralogique de Rouen | France | no | Historical 1901–1928: mining district, letter after the number (follow-up series doubled or with a digit, e.g. MM, T3). |
-| GA | G1 | embedded | alphanumeric | Estuaire | Gabon | no | Historical until 2013, format 1234 G1 A. Wikipedia writes Gouna for G4; this refers to Ngounié. |
+| GA | G1 | embedded | alphanumeric | Estuaire | Gabon | no | Historical until 2013, format 1234 G1 A. |
 | GA | G2 | embedded | alphanumeric | Haut-Ogooué | Gabon | no | Historical, until 2013. |
 | GA | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabon | no | Historical, until 2013. |
-| GA | G4 | embedded | alphanumeric | Ngounié | Gabon | no | Historical, until 2013. |
+| GA | G4 | embedded | alphanumeric | Ngounié | Gabon | no | Historical, until 2013. Wikipedia writes Gouna for G4; this refers to Ngounié. |
 | GA | G5 | embedded | alphanumeric | Nyanga | Gabon | no | Historical, until 2013. |
 | GA | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabon | no | Historical, until 2013. |
 | GA | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabon | no | Historical, until 2013. |
 | GA | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabon | no | Historical, until 2013. |
 | GA | G9 | embedded | alphanumeric | Woleu-Ntem | Gabon | no | Historical, until 2013. |
-| GA | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Historical, city code. kingkong and matriculasdelmundo, the latter for 1972–1989. |
+| GA | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Historical, city code. kingkong and matriculasdelmundo (the latter for 1972–1989). |
 | GA | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | no | Historical, city code. Only kingkong. |
 | GA | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | no | Historical, city code. Only kingkong. The source spells it Lambraéné. |
 | GA | GM4 | embedded | alphanumeric | Mouila | Ngounié | no | Historical, city code. Only kingkong. |
@@ -33576,19 +33619,19 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | GB | XI | embedded | letters | Belfast | Northern Ireland | no | Northern Ireland, format e.g. AXI 1234. Being phased out: series closed (issued 1921–1993), existing plates and transfers only. |
 | GB | XZ | embedded | letters | County Armagh | Northern Ireland | yes | Northern Ireland, format e.g. AXZ 1234. Series currently being issued. |
 | GB | YZ | embedded | letters | County Londonderry | Northern Ireland | yes | Northern Ireland, format e.g. AYZ 1234. Series currently being issued. |
-| GE | A | prefix | letters | Tbilisi | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest; part of Georgia under international law; under Russian occupation, breakaway authorities issue their own plates. The Georgian-language Wikipedia differs, giving G instead of C |
-| GE | D | prefix | letters | Kutaisi | Imereti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | E | prefix | letters | Rustavi | Kvemo Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest; documented by only one source |
-| GE | M | prefix | letters | Guria | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest; documented by only one source |
-| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | O | prefix | letters | Gori | Shida Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | R | prefix | letters | Telavi | Kakheti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
-| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest |
+| GE | A | prefix | letters | Tbilisi | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. Part of Georgia under international law; under Russian occupation, breakaway authorities issue their own plates. The Georgian-language Wikipedia differs, giving G instead of C. |
+| GE | D | prefix | letters | Kutaisi | Imereti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | E | prefix | letters | Rustavi | Kvemo Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. Documented by only one source. |
+| GE | M | prefix | letters | Guria | Georgia | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. Documented by only one source. |
+| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | O | prefix | letters | Gori | Shida Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | R | prefix | letters | Telavi | Kakheti | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
+| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | no | Historical: first letter of the AAA-123 format from 1993; regional link abandoned in 2004 at the latest. |
 | GF | 973 | blue_band_right | numbers | Guyane | France | yes | SIV since 15 April 2009, format AB-123-CD. The identifiant territorial is mandatory and may be freely chosen; it appears in the blue band on the right. The plate follows the French system. No municipal identifier in the standard series. |
 | GF | 973 | suffix | numbers | Guyane | France | no | From 12 July 1950 to 13 October 2009 at the end of the number, for example 1 A 973. Last standard series according to Francoplaque: 542 AQG 973. From October 1996 onwards, the 9 and 7 could be placed one above the other. Being phased out on vehicles that have not been re-registered in the SIV. |
 | GG | AY | prefix | letters | Alderney | Bailiwick of Guernsey | yes | Island of Alderney; AY plus up to four digits. Guernsey itself uses digits only. |
@@ -34252,13 +34295,13 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | GU | YG | prefix | letters | Yigo | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
 | GU | YN | prefix | letters | Yona | Guam | yes | Since 27 February 2009, format AB 1234. Prefix in the same character size as the digits. |
 | GW | CA | suffix | letters | Bissau | Guinea-Bissau | no | Historical: Author and Book Info, Centro Autónomo Bissau. German Wikipedia says that two letters have stood for the region since 1989, but gives no list. |
-| GW | E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Portuguese administrative designation in the source: East. |
+| GW | E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Designation in the English-language source: East. |
 | GW | N | suffix | letters | Norte | Guinea-Bissau | no | Historical: final letter N for the North, main town Teixeira Pinto according to the collector's list. |
 | GW | S | suffix | letters | Sul | Guinea-Bissau | no | Historical: final letter S for the South, main town Bolama according to the collector's list. |
 | HK | DB | prefix | letters | Discovery Bay | Hong Kong | yes | Usual prefix of the permit number for golf carts and other village vehicles in Discovery Bay (Lantau). The Transport Department requires a separate certificate for vehicles in Discovery Bay; the regulation Cap. 374N does not mention the prefix DB. Not an ordinary registration plate; the number is displayed on the vehicle. Hong Kong has been a Special Administrative Region of the People's Republic of China since 1997 and has its own registration system. |
 | HK | HK | prefix | letters | Hong Kong | Hong Kong | no | Historical 1949–1960: prefix HK for Hong Kong, because purely numeric plates were no longer sufficient. Not a district code. Plates without a prefix remained in use in parallel until 1959. HK was not continued later as an ordinary series; the H letter group did not follow until 1997, without HK. |
 | HR | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | yes | Towns in the registration district: Bjelovar, Čazma, Garešnica. |
-| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | yes | Towns in the registration district: Beli Manastir. The same code was also used in the Republika Srpska Krajina in 1992–1998 (with its own plate design). |
+| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | yes | Towns in the registration district: Beli Manastir. The same code was also used in the Republika Srpska Krajina in 1992–1995 (with its own plate design); these plates remained in use here until Croatian plates were introduced in 1997. |
 | HR | ČK | prefix | letters | Čakovec | Međimurska županija | yes | Towns in the registration district: Čakovec, Mursko Središće, Prelog. |
 | HR | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | yes | Towns in the registration district: Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | HR | DE | prefix | letters | Delnice | Primorsko-goranska županija | yes | Towns in the registration district: Čabar, Delnice. |
@@ -34286,7 +34329,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HR | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | yes | Towns in the registration district: Drniš, Knin, Skradin, Šibenik, Vodice. |
 | HR | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | yes | Towns in the registration district: Otok, Vinkovci. |
 | HR | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | yes | Towns in the registration district: Virovitica. |
-| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | yes | Towns in the registration district: Ilok, Vukovar. The same code was also used in the Republika Srpska Krajina in 1992–1998 (with its own plate design). |
+| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | yes | Towns in the registration district: Ilok, Vukovar. The same code was also used in the Republika Srpska Krajina in 1992–1995 (with its own plate design); these plates remained in use here until Croatian plates were introduced in 1997. |
 | HR | VŽ | prefix | letters | Varaždin | Varaždinska županija | yes | Towns in the registration district: Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | HR | ZD | prefix | letters | Zadar | Zadarska županija | yes | Towns in the registration district: Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | HR | ZG | prefix | letters | Zagreb | Grad Zagreb | yes | Towns in the registration district: Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. The area extends beyond the city of Zagreb into Zagrebačka županija. |
@@ -34488,31 +34531,31 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | FA | prefix | letters | Budapest | Hungary | no | Historical 1933–1945: motorcycle. |
 | HU | VA | prefix | letters | Budapest | Hungary | no | Historical 1933–1945: motorcycle. |
 | HU | VV | prefix | letters | Budapest | Hungary | no | Historical 1933–1945: passenger car. |
-| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: truck. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: truck. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (public stand). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (operating from a depot). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: bus. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: truck. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: truck. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (public stand). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (operating from a depot). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: bus. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | DA | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | DB | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | DC | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34523,16 +34566,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | DN | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | DR | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | DS | prefix | letters | debreceni gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | EF | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | EG | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | EI | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | EN | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | EP | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | EW | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | FR | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | FT | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | FV | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | FX | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | EF | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | EG | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | EI | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | EN | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | EP | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | EW | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | FR | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | FT | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | FV | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | FX | prefix | letters | dési gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | HA | prefix | letters | egri gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | HB | prefix | letters | egri gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | HC | prefix | letters | egri gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34563,16 +34606,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | RI | prefix | letters | győri gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | RL | prefix | letters | győri gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | RM | prefix | letters | győri gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | JA | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JB | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: truck. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JC | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JD | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JE | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JK | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (public stand). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JM | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (operating from a depot). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JN | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: bus. According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JR | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
-| HU | JS | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). According to the overview table on magyarjarmu.hu, also or later used for Budapest. |
+| HU | JA | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JB | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: truck. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JC | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JD | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JE | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: motorcycle. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JK | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (public stand). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JM | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: taxi (operating from a depot). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JN | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: bus. Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JR | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
+| HU | JS | prefix | letters | jászberényi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). Assigned to Budapest according to the later overview table on magyarjarmu.hu. |
 | HU | KA | prefix | letters | kaposvári gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | KB | prefix | letters | kaposvári gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | KC | prefix | letters | kaposvári gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34603,16 +34646,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | TM | prefix | letters | kecskeméti gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | TN | prefix | letters | kecskeméti gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | TO | prefix | letters | kecskeméti gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | CV | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): passenger car. |
 | HU | CX | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): truck. |
 | HU | CY | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): special vehicle. |
@@ -34623,16 +34666,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | EO | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): commercial truck (public stand). |
 | HU | ET | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): commercial truck (operating from a depot). |
 | HU | OZ | prefix | letters | komáromi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, city now divided between Hungary and Slovakia): motorcycle. |
-| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
-| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
+| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
+| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
 | HU | MA | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | MB | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | MC | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34643,16 +34686,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | MO | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | MR | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | MS | prefix | letters | miskolci gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | ZA | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | ZB | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | ZC | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34663,16 +34706,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | ZO | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | ZS | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | ZU | prefix | letters | nagykanizsai gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | UA | prefix | letters | nyíregyházi gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | UB | prefix | letters | nyíregyházi gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | UC | prefix | letters | nyíregyházi gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34693,16 +34736,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | PK | prefix | letters | pécsi gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | PS | prefix | letters | pécsi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | PT | prefix | letters | pécsi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | NA | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | NB | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | NC | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34713,26 +34756,26 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | NK | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | NL | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | NO | prefix | letters | soproni gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | VM | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): passenger car. |
-| HU | VN | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): truck. |
-| HU | VO | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): special vehicle. |
-| HU | VP | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): motorcycle. |
-| HU | VR | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): motorcycle. |
-| HU | VS | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): taxi (public stand). |
-| HU | VT | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): taxi (operating from a depot). |
-| HU | VU | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): bus. |
-| HU | VX | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): commercial truck (public stand). |
-| HU | VY | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): commercial truck (operating from a depot). |
-| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | VM | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): passenger car. |
+| HU | VN | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): truck. |
+| HU | VO | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): special vehicle. |
+| HU | VP | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): motorcycle. |
+| HU | VR | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): motorcycle. |
+| HU | VS | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): taxi (public stand). |
+| HU | VT | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): taxi (operating from a depot). |
+| HU | VU | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): bus. |
+| HU | VX | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): commercial truck (public stand). |
+| HU | VY | prefix | letters | szabadkai gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): commercial truck (operating from a depot). |
+| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | SA | prefix | letters | szegedi gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | SB | prefix | letters | szegedi gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | SC | prefix | letters | szegedi gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34773,16 +34816,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | OM | prefix | letters | szombathelyi gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | OP | prefix | letters | szombathelyi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | OS | prefix | letters | szombathelyi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | EA | prefix | letters | székesfehérvári gépjárműkerület | Hungary | no | Historical 1933–1945: passenger car. |
 | HU | EB | prefix | letters | székesfehérvári gépjárműkerület | Hungary | no | Historical 1933–1945: truck. |
 | HU | EC | prefix | letters | székesfehérvári gépjárműkerület | Hungary | no | Historical 1933–1945: special vehicle. |
@@ -34813,16 +34856,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | FO | prefix | letters | veszprémi gépjárműkerület | Hungary | no | Historical 1933–1945: bus. |
 | HU | FP | prefix | letters | veszprémi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (public stand). |
 | HU | FS | prefix | letters | veszprémi gépjárműkerület | Hungary | no | Historical 1933–1945: commercial truck (operating from a depot). |
-| HU | PN | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): passenger car. |
-| HU | PO | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): truck. |
-| HU | PP | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): special vehicle. |
-| HU | PU | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | RP | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): motorcycle. |
-| HU | SF | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (public stand). |
-| HU | SL | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): taxi (operating from a depot). |
-| HU | SN | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): bus. |
-| HU | SO | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (public stand). |
-| HU | SR | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Romania): commercial truck (operating from a depot). |
+| HU | PN | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): passenger car. |
+| HU | PO | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): truck. |
+| HU | PP | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): special vehicle. |
+| HU | PU | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | RP | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): motorcycle. |
+| HU | SF | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (public stand). |
+| HU | SL | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): taxi (operating from a depot). |
+| HU | SN | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): bus. |
+| HU | SO | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (public stand). |
+| HU | SR | prefix | letters | zilahi gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1940–1945, now Romania): commercial truck (operating from a depot). |
 | HU | MV | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): taxi (public stand). |
 | HU | MX | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): taxi (operating from a depot). |
 | HU | MY | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): bus. |
@@ -34833,16 +34876,16 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | HU | TS | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): motorcycle. |
 | HU | TU | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): motorcycle. |
 | HU | ZF | prefix | letters | érsekújvári gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Slovakia): commercial truck (operating from a depot). |
-| HU | VB | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): passenger car. |
-| HU | VC | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): truck. |
-| HU | VD | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): special vehicle. |
-| HU | VE | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): motorcycle. |
-| HU | VF | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): motorcycle. |
-| HU | VG | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): taxi (public stand). |
-| HU | VH | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): taxi (operating from a depot). |
-| HU | VI | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): bus. |
-| HU | VK | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): commercial truck (public stand). |
-| HU | VL | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1938–1945, now Serbia): commercial truck (operating from a depot). |
+| HU | VB | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): passenger car. |
+| HU | VC | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): truck. |
+| HU | VD | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): special vehicle. |
+| HU | VE | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): motorcycle. |
+| HU | VF | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): motorcycle. |
+| HU | VG | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): taxi (public stand). |
+| HU | VH | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): taxi (operating from a depot). |
+| HU | VI | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): bus. |
+| HU | VK | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): commercial truck (public stand). |
+| HU | VL | prefix | letters | újvidéki gépjárműkerület | Hungary | no | Historical 1933–1945 (territory again part of Hungary in 1941–1945, now Serbia): commercial truck (operating from a depot). |
 | ID | BL | prefix | letters | Aceh | Indonesia | yes | Province code according to Perpol 7/2021 and the Wikipedia tables. |
 | ID | BB | prefix | letters | Sumatera Utara bagian Barat | Sumatera Utara | yes | Western part, former Tapanuli Residency. |
 | ID | BK | prefix | letters | Sumatera Utara bagian Timur | Sumatera Utara | yes | Eastern part, including Medan. |
@@ -36429,7 +36472,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | AD | prefix | letters | Andhra State | India | no | Historical two-letter code before 1 July 1989. |
 | IN | AI | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
 | IN | AJ | prefix | letters | Ajmer State | India | no | Historical two-letter code before 1 July 1989. |
-| IN | AN | prefix | letters | Andaman and Nicobar Islands | India | yes | State code since 1 July 1989. |
+| IN | AN | prefix | letters | Andaman and Nicobar Islands | India | yes | Code of the union territory since 1 July 1989. |
 | IN | AP | prefix | letters | Andhra Pradesh | India | yes | State code since 1 July 1989. |
 | IN | AR | prefix | letters | Arunachal Pradesh | India | yes | State code since 1 July 1989. Arunachal Pradesh is administered by India; China claims the territory. |
 | IN | AS | prefix | letters | Assam | India | yes | State code since 1 July 1989. |
@@ -36580,7 +36623,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | MZ | prefix | letters | Mizoram | India | yes | State code since 1 July 1989. |
 | IN | NL | prefix | letters | Nagaland | India | yes | State code since 1 July 1989. |
 | IN | OD | prefix | letters | Odisha | India | yes | State code since 1 September 2012, replaces OR. |
-| IN | OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 30 August 2012; the state name and code became Odisha/OD. |
+| IN | OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 31 August 2012; the state name and code became Odisha/OD. |
 | IN | PB | prefix | letters | Punjab | India | yes | State code since 1 July 1989. |
 | IN | PC | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
 | IN | PJ | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
@@ -36905,9 +36948,9 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | DD 03 | prefix | alphanumeric | Daman | Dadra and Nagar Haveli and Daman and Diu | yes |  |
 | IN | DL 1 | prefix | alphanumeric | Mall Road, Vishwavidyalaya | Delhi | yes | Delhi writes the office number without a leading zero. |
 | IN | DL 10 | prefix | alphanumeric | Raja Garden | Delhi | yes | Delhi writes the office number without a leading zero. |
-| IN | DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY |
+| IN | DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY. |
 | IN | DL 12 | prefix | alphanumeric | DTC Depot, Vasant Vihar | Delhi | yes | Delhi writes the office number without a leading zero. |
-| IN | DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494) |
+| IN | DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494). |
 | IN | DL 14 | prefix | alphanumeric | Surajmal Vihar | Delhi | yes | East Delhi District-II, same zone as DL 13. Documented by the Delhi transport directory (vehiclesdb, transport department) and trafficchallan; the English Wikipedia list ends at DL 13. |
 | IN | DL 2 | prefix | alphanumeric | Indraprastha Depot | Delhi | yes | Delhi writes the office number without a leading zero. |
 | IN | DL 3 | prefix | alphanumeric | DDA Market, Sheikh Sarai | Delhi | yes | Delhi writes the office number without a leading zero. |
@@ -37595,10 +37638,6 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | OR 29 | prefix | alphanumeric | Kendrapara | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | OR 30 | prefix | alphanumeric | Malkangiri | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | OR 31 | prefix | alphanumeric | Subarnapur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 32 | prefix | alphanumeric | Bhanjanagar | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 33 | prefix | alphanumeric | Bhubaneswar-II | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 34 | prefix | alphanumeric | Jajpur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 35 | prefix | alphanumeric | Talcher | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | PB 02 | prefix | alphanumeric | Amritsar (1) | Punjab | yes |  |
 | IN | PB 03 | prefix | alphanumeric | Bathinda | Punjab | yes |  |
 | IN | PB 04 | prefix | alphanumeric | Faridkot | Punjab | yes |  |
@@ -37773,7 +37812,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | TG 06 | prefix | alphanumeric | Mahbubnagar | Telangana | yes |  |
 | IN | TG 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | yes |  |
 | IN | TG 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | yes |  |
-| IN | TG 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | yes |  |
+| IN | TG 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | yes |  |
 | IN | TG 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | yes |  |
 | IN | TG 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | yes |  |
 | IN | TG 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | yes |  |
@@ -37964,7 +38003,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | no | Historical until 14 March 2024; same office number as TG 06. Existing TS plates remain valid. |
 | IN | TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 07. Existing TS plates remain valid. |
 | IN | TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 08. Existing TS plates remain valid. |
-| IN | TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
+| IN | TS 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
 | IN | TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 10. Existing TS plates remain valid. |
 | IN | TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 11. Existing TS plates remain valid. |
 | IN | TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 12. Existing TS plates remain valid. |
@@ -38219,7 +38258,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IN | WB 99 | prefix | alphanumeric | Kandi (Private and Commercial vehicles) | West Bengal | yes |  |
 | IO | BIOT | prefix | letters | British Indian Ocean Territory | United Kingdom | no | On police and customs plates, photographed as BIOT 2, BIOT 3, BIOT 5 and BIOT 8. The police photo is dated 21 October 2008. A triangular plate shows B.I.O.T. below DIEGO GARCIA. Ongoing new issue not officially documented. No British regional system. The Chagos treaty with Mauritius of 22 May 2025 is not in force. ISO remains IO. |
 | IO | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | On contractor plates, format DG- followed by digits. Documented by DG-93307 and DG-94516; the second photo is labelled 2006 in the gallery. Ongoing issue not documented. |
-| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name above the number, on two lines DIEGO and GARCIA above 10. Francoplaque lists the plate under “before 1984”. At the top of the plate, recorded here as a prefix. |
+| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name on two lines (DIEGO above GARCIA), with the number 10 below. Francoplaque lists the plate under “before 1984”. At the top of the plate, recorded here as a prefix. |
 | IO | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name below the number. 1970s bicycle plate with 7670. Plate NGC-1 with DIEGO GARCIA '05 below. Ongoing issue not documented. |
 | IQ | 11 | prefix | numbers | Baghdad | Iraq | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: بغداد. |
 | IQ | 12 | prefix | numbers | Nineveh | Iraq | yes | Since June 2024 in federal Iraq. Arabic name of the governorate: نينوى. |
@@ -39106,8 +39145,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | IR | ۷۸ ق | embedded | alphanumeric | Firuzkuh | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ق. Western digits: 78 ق. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ ل | embedded | alphanumeric | Pakdasht | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ل. Western digits: 78 ل. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ م | embedded | alphanumeric | Robat Karim Baharestan | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter م. Western digits: 78 م. Source for the letter assignment: English Wikipedia. |
-| IR | ۷۸ ن | embedded | alphanumeric | Ray | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ن. Western digits: 78 ن. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 20 |
-| IR | ۷۸ و | embedded | alphanumeric | Shemiranat | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter و. Western digits: 78 و. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 1 |
+| IR | ۷۸ ن | embedded | alphanumeric | Ray | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ن. Western digits: 78 ن. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 20. |
+| IR | ۷۸ و | embedded | alphanumeric | Shemiranat | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter و. Western digits: 78 و. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 1. |
 | IR | ۷۸ هـ | embedded | alphanumeric | Shahriar Malard Qods | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter هـ. Western digits: 78 هـ. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ ی | embedded | alphanumeric | Eslamshahr | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ی. Western digits: 78 ی. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۹ ب | embedded | alphanumeric | Qazvin Alborz | Qazvin | yes | Private plate. Province code ۷۹ (79), county letter ب. Western digits: 79 ب. Source for the letter assignment: English Wikipedia. |
@@ -40165,13 +40204,13 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | KE | B | prefix | letters | Nairobi Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru: Nairobi in the order B, T, H, W. Also Saben and Wikipedia. |
 | KE | C | prefix | letters | Nakuru Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | D | prefix | letters | Kericho Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
-| KE | E | prefix | letters | Kisumu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Wikipedia. Saben writes Kisumu. |
+| KE | E | prefix | letters | Kisumu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | F | prefix | letters | Eldoret Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | G | prefix | letters | Nyeri Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | H | prefix | letters | Nairobi Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | J | prefix | letters | Kitale Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | K | prefix | letters | Fort Hall Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Saben: Fort Hall. Wikipedia gives Murang'a (Fort Hall). |
-| KE | L | prefix | letters | Kisii Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Wikipedia. Saben writes Kisii. |
+| KE | L | prefix | letters | Kisii Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | M | prefix | letters | Eldama Ravine | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. Only Saben's Commercial Directory 1947/48. rendszam.guru and Wikipedia do not list M. |
 | KE | N | prefix | letters | Kiambu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | P | prefix | letters | Rumuruti | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. Only Saben's Commercial Directory 1947/48. rendszam.guru and Wikipedia do not list P. |
@@ -40228,9 +40267,9 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | KE | KV | embedded | letters | Nairobi Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1978. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KE | KJ | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1966. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KE | KL | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1967. A few series went to Eldoret and Kitale; which ones is unknown. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KS | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from late 1979, with the unused numbers not tied to a district. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KT | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from mid-1981. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KU | embedded | letters | Kisumu Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from September 1982. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KS | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. According to the rendszam.guru code table, the unused numbers of this series were issued centrally from late 1979, not tied to an area; Wikipedia dates the centralization to 1980. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KT | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Regional until 1980. According to rendszam.guru, the unused numbers of this series were issued centrally from mid-1981, not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KU | embedded | letters | Kisumu Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Regional until 1980. According to rendszam.guru, the unused numbers of this series were issued centrally from September 1982, not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KG | 01 | prefix | numbers | Bishkek | Kyrgyzstan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
 | KG | 02 | prefix | numbers | Osh | Kyrgyzstan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
 | KG | 03 | prefix | numbers | Batken Region | Kyrgyzstan | yes | In the left-hand field since 1 June 2016. On 2016–2025 plates, the code is above the flag and KG; from the end of 2025, the flag and KG are supposed to be above the code. A photo of a 2016–2025 plate confirms the position on the left. |
@@ -40322,7 +40361,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | KI | FTC | prefix | letters | Phoenix Islands | Kiribati | no | Historical. Only matriculasdelmundo, which assigns it to the Phoenix Islands. Independently of this, FTC is documented for Funafuti in Tuvalu. The Kiribati assignment is therefore uncertain. |
 | KI | KMA | prefix | letters | Line Islands | Kiribati | no | Historical. Only matriculasdelmundo. |
 | KI | NON | prefix | letters | Nonouti | Kiribati | no | Historical. Only matriculasdelmundo. |
-| KI | GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | no | Historical. Historical: colonial plates began with GE. It applied to the joint colony, which also included the later Ellice Islands. |
+| KI | GE | prefix | letters | Gilbert and Ellice Islands | Kiribati | no | Historical. Historical: colonial plates began with GE. It applied to the joint colony, which also included the Ellice Islands (later Tuvalu). |
 | KI | B | prefix | letters | Betio Town Council | Kiribati | yes | Current. First letter since 2010. The second letter indicates the vehicle class. |
 | KI | T | prefix | letters | Teinainano Urban Council | Kiribati | yes | Current. South Tarawa. First letter since 2010. |
 | KI | X | prefix | letters | Kiritimati | Kiribati | yes | Current. First letter since 2010 according to German Wikipedia. |
@@ -40358,23 +40397,23 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | KP | 전남 | prefix | letters | Jolla-namdo | North Korea (territorial claim) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
 | KP | 전북 | prefix | letters | Jolla-bukto | North Korea (territorial claim) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
 | KP | 금강산 | prefix | letters | Kumgangsan (tourist region) | Kangwon-do | no | Special plate of the tourist zone, white lettering on green; tourism suspended. |
-| KR | 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
-| KR | 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Since 1 July 2012. Also on motorcycle plates, without a district name. |
-| KR | 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
-| KR | 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
-| KR | 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
-| KR | 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
+| KR | 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
+| KR | 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles. Since 1 July 2012. Also on motorcycle plates, without a district name. |
+| KR | 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
+| KR | 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
+| KR | 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
+| KR | 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
 | KR | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | KR | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | KR | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
@@ -40670,10 +40709,10 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | KZ | 14 | suffix | numbers | Pavlodar Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | KZ | 15 | suffix | numbers | North Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | KZ | 16 | suffix | numbers | East Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
-| KZ | 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
-| KZ | 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
-| KZ | 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
-| KZ | 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| KZ | 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since July 2018. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
+| KZ | 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
+| KZ | 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| KZ | 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
 | KZ | Z | prefix | letters | Astana | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | KZ | A | prefix | letters | Almaty | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | KZ | C | prefix | letters | Akmola Region | Kazakhstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
@@ -40848,7 +40887,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | LK | UP | prefix | letters | Uva Province | Sri Lanka | no | Two letters on the left below the national emblem, system from 2000. No longer used for new registrations: one source says they were discontinued for registrations after 1 January 2023, while the Sunday Observer cites the Gazette of 5 October 2023 and their complete abolition from 1 January 2025. Existing plates remain valid. The English and German Wikipedia still list the abbreviations as the current system. |
 | LK | WP | prefix | letters | Western Province | Sri Lanka | no | Two letters on the left below the national emblem, system from 2000. No longer used for new registrations: one source says they were discontinued for registrations after 1 January 2023, while the Sunday Observer cites the Gazette of 5 October 2023 and their complete abolition from 1 January 2025. Existing plates remain valid. The English and German Wikipedia still list the abbreviations as the current system. |
 | LK | NE | prefix | letters | North Eastern Province | Sri Lanka | no | Historical. The North Eastern Province existed from 1988 until it was divided on 1 January 2007. The abbreviation is given by a license plate directory and a decoder; the license plate articles in the English and German Wikipedia do not list it. The same directory page gives Sabaragamuwa as SB instead of SG and omits NP, so it is of limited reliability. |
-| LS | A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, thereafter M in addition. Other sources continue to list A. |
+| LS | A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, M from 2013. Other sources continue to list A. |
 | LS | LA | prefix | letters | Maseru | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Maseru. |
 | LS | BA | prefix | letters | Maseru | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Maseru. |
 | LS | B | prefix | letters | Butha-Buthe | Lesotho | yes | District letter since 1979. Main town: Butha-Buthe. |
@@ -40876,7 +40915,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | LS | LJ | prefix | letters | Mokhotlong | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Mokhotlong. |
 | LS | BJ | prefix | letters | Mokhotlong | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Mokhotlong. |
 | LS | K | prefix | letters | Thaba-Tseka | Lesotho | yes | District letter. The district of Thaba-Tseka was created in 1980 and is absent from the BA–BJ and LA–LJ series. |
-| LS | M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013, after the A series ran out. Not included in the other lists retrieved. |
+| LS | M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013 (previously A). Not included in the other lists retrieved. |
 | LT | A | prefix | letters | Alytaus miestas | Lithuania | no | Historical: interwar plates 1932–1940. |
 | LT | Aa | prefix | letters | Alytaus apskritis | Lithuania | no | Historical: interwar plates 1932–1940. |
 | LT | B | prefix | letters | Biržų miestas | Lithuania | no | Historical: interwar plates 1932–1940. Code of Biržai county until 1932. |
@@ -41187,7 +41226,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MD | ST | prefix | letters | Strășeni | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | MD | SV | prefix | letters | Ștefan Vodă | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | MD | TG | prefix | letters | Județul Tighina | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. 1999–2003. |
-| MD | TG | prefix | letters | Bender | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 2002–2015 for the city of Bender (according to ru.ruwiki). Territory on the left bank of the Dniester (Transnistria); Moldovan plates rarely issued there. |
+| MD | TG | prefix | letters | Bender | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 2002–2015 for the city of Bender (according to ru.ruwiki). City on the right bank of the Dniester under Transnistrian control; Moldovan plates rarely issued there. |
 | MD | TL | prefix | letters | Telenești | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. |
 | MD | TR | prefix | letters | Taraclia | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. In 1999–2003 also Județul Taraclia. |
 | MD | TS | prefix | letters | Tiraspol | Republic of Moldova | no | Regional code in the 1992–2015 format; no longer assigned since 2015, old plates remain valid. Territory on the left bank of the Dniester (Transnistria); Moldovan plates rarely issued there. |
@@ -41244,37 +41283,37 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MG | R | embedded | letters | Région de Morondava | Faritanin' i Toliara | no | Historical, until 1967, thereafter U. Exact area of issue unknown according to the source. Sources: rendszam.guru. |
 | MH | MAJURO ATOLL | suffix | letters | Majuro | Marshall Islands | yes | Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numeric. For other atolls, the source does not say whether every current plate bears this inscription. |
 | MK | BE | prefix | letters | Berovo | North Macedonia | yes | Introduced in 2013. |
-| MK | BT | prefix | letters | Bitola | North Macedonia | yes | Issued since independence (1993). Also covers: Mogila, Novaci. |
+| MK | BT | prefix | letters | Bitola | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Mogila, Novaci. |
 | MK | DB | prefix | letters | Debar | North Macedonia | yes | Introduced in 2015. Also covers: Centar Župa. |
 | MK | DE | prefix | letters | Delčevo | North Macedonia | yes | Introduced in 2013. |
 | MK | DH | prefix | letters | Demir Hisar | North Macedonia | yes | Introduced in 2019. |
 | MK | DK | prefix | letters | Demir Kapija | North Macedonia | yes | Introduced in 2015. |
 | MK | GE | prefix | letters | Gevgelija | North Macedonia | yes | Introduced in 2012. Also covers: Bogdanci, Dojran. |
-| MK | GV | prefix | letters | Gostivar | North Macedonia | yes | Issued since independence (1993). Also covers: Vrapčište, Mavrovo i Rostuše. |
+| MK | GV | prefix | letters | Gostivar | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Vrapčište, Mavrovo i Rostuše. |
 | MK | KA | prefix | letters | Kavadarci | North Macedonia | yes | Introduced in 2012. Also covers: Rosoman. |
 | MK | KI | prefix | letters | Kičevo | North Macedonia | yes | Introduced in 2012. |
 | MK | KO | prefix | letters | Kočani | North Macedonia | yes | Introduced in 2012. Also covers: Zrnovci, Češinovo-Obleševo. |
 | MK | KP | prefix | letters | Kriva Palanka | North Macedonia | yes | Introduced in 2012. Also covers: Rankovce. |
 | MK | KR | prefix | letters | Kratovo | North Macedonia | yes | Introduced in 2015. |
 | MK | KS | prefix | letters | Kruševo | North Macedonia | yes | Introduced in 2019. |
-| MK | KU | prefix | letters | Kumanovo | North Macedonia | yes | Issued since independence (1993). Also covers: Lipkovo, Staro Nagoričane. |
+| MK | KU | prefix | letters | Kumanovo | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Lipkovo, Staro Nagoričane. |
 | MK | MB | prefix | letters | Makedonski Brod | North Macedonia | yes | Introduced in 2015. Also covers: Plasnica. |
 | MK | MK | prefix | letters | Makedonska Kamenica | North Macedonia | yes | Introduced in 2015. |
 | MK | NE | prefix | letters | Negotino | North Macedonia | yes | Introduced in 2013. |
-| MK | OH | prefix | letters | Ohrid | North Macedonia | yes | Issued since independence (1993). Also covers: Debrca. |
+| MK | OH | prefix | letters | Ohrid | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Debrca. |
 | MK | PE | prefix | letters | Pehčevo | North Macedonia | yes | Introduced in 2020. Until 2020, Pehčevo belonged to the BE area. |
-| MK | PP | prefix | letters | Prilep | North Macedonia | yes | Issued since independence (1993). Also covers: Dolneni, Krivogaštani. |
+| MK | PP | prefix | letters | Prilep | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Dolneni, Krivogaštani. |
 | MK | PS | prefix | letters | Probištip | North Macedonia | yes | Introduced in 2015. |
 | MK | RA | prefix | letters | Radoviš | North Macedonia | yes | Introduced in 2012. Also covers: Konče. |
 | MK | RE | prefix | letters | Resen | North Macedonia | yes | Introduced in 2013. |
-| MK | SK | prefix | letters | Skopje | North Macedonia | yes | Issued since independence (1993). Also covers: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| MK | SK | prefix | letters | Skopje | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | MK | SN | prefix | letters | Sveti Nikole | North Macedonia | yes | Introduced in 2013. Also covers: Lozovo. |
-| MK | SR | prefix | letters | Strumica | North Macedonia | yes | Issued since independence (1993). Also covers: Bosilovo, Vasilevo, Novo Selo. |
+| MK | SR | prefix | letters | Strumica | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Bosilovo, Vasilevo, Novo Selo. |
 | MK | ST | prefix | letters | Štip | North Macedonia | yes | Introduced in 2012. Also covers: Karbinci. Replaced the code ŠT in 2012. |
 | MK | SU | prefix | letters | Struga | North Macedonia | yes | Introduced in 2012. |
-| MK | TE | prefix | letters | Tetovo | North Macedonia | yes | Issued since independence (1993). Also covers: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| MK | TE | prefix | letters | Tetovo | North Macedonia | yes | Used since Macedonian plates were introduced in 1993. Also covers: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | MK | VA | prefix | letters | Valandovo | North Macedonia | yes | Introduced in 2015. |
-| MK | VE | prefix | letters | Veles | North Macedonia | yes | Issued since independence (1993). Also covers: Gradsko, Čaška. |
+| MK | VE | prefix | letters | Veles | North Macedonia | yes | Replaced the code TV around 1996/1999 (year uncertain). Also covers: Gradsko, Čaška. |
 | MK | VI | prefix | letters | Vinica | North Macedonia | yes | Introduced in 2013. |
 | MK | VV | prefix | letters | Vevčani | North Macedonia | yes | Introduced in 2013. |
 | MK | ŠT | prefix | letters | Štip | North Macedonia | no | Historical, until 2012 (replaced by ST). |
@@ -41713,7 +41752,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MN | ГО | suffix | letters | Govi-Altai | Mongolia | no | Historical: missing from current lists; documented only by de.wikipedia. Now ГА. |
 | MN | ЧО | suffix | letters | Choibalsan (city) | Dornod | no | Historical: missing from current lists; documented only by de.wikipedia. |
 | MN | ЭТ | suffix | letters | Erdenet (city) | Orkhon | no | Historical: missing from current lists; documented only by de.wikipedia. |
-| MO | M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have started with AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
+| MO | M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have been issued starting from AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
 | MO | T | prefix | letters | Taipa | Macau | no | Historical, into the 1960s: separate prefix for vehicles on the island of Taipa (then Concelho das Ilhas). Later transferred to the M system, in forms including M-1x-xx. Not to be confused with today's prefix T for temporarily imported vehicles. |
 | MQ | 972 | blue_band_right | numbers | Martinique | France | yes | SIV since 15 April 2009, format AB-123-CD. The identifiant territorial is mandatory and may be freely chosen; it appears in the blue band on the right. The plate follows the French system. No municipal identifier in the standard series. |
 | MQ | 972 | suffix | numbers | Martinique | France | no | From 1950 to 13 October 2009 at the end of the number, for example 1 A 972. Last standard series according to Francoplaque: 489 BCQ 972. From October 1996 onwards, the 9 and 7 could be placed one above the other. Being phased out on vehicles that have not been re-registered in the SIV. |
@@ -41732,8 +41771,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MR | 12 | suffix | numbers | Inchiri | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
 | MT | M | suffix | letters | Malta | Malta | yes | Taxis only: island letter at the end (TAXI 001 M). |
 | MT | G | suffix | letters | Għawdex | Malta | yes | Taxis on Gozo only: island letter at the end (TAXI 001 G). |
-| MU | R | embedded | letters | Rodrigues | Mauritius | yes | Since the 1992 series, R has stood between the number and the month code, e.g. 26 R MY 16. For imported vehicles, motorcycles also carry RZ. The R may erroneously appear after the month code and remains valid. Sources: rendszam.guru, plateatlas, globallicenseplates. |
-| MU | RZ | embedded | letters | Rodrigues | Mauritius | yes | Rodrigues, imported motorcycles: RZ before the year letter. Source: rendszam.guru. |
+| MU | R | embedded | letters | Rodrigues | Mauritius | yes | Since the 1992 series, R has stood between the number and the month code, e.g. 26 R MY 16. Imported motorcycles also carry RZ. The R may erroneously appear after the month code and remains valid. Sources: rendszam.guru, plateatlas, globallicenseplates. |
+| MU | RZ | embedded | letters | Rodrigues | Mauritius | yes | Rodrigues, imported motorcycles: motorcycles have their own format without a month code or year digits; RZ stands between the number and the year letter. Source: rendszam.guru. |
 | MU | ROD | prefix | letters | Rodrigues | Mauritius | no | Historical special series ROD plus number, from the colonial era until the changeover. Reopened in 2013 for numbers of the old series not yet assigned, now only as a purchasable series. Source: rendszam.guru. |
 | MV | A | prefix | letters | Malé | Maldives | yes | First letter, top left. Olav's Plates (photos from December 2004) and ROADPOL 2023 read A as Malé. English and German Wikipedia as well as Matriculas describe the same letter as a series character and mention no regional code. Two Commons photos from the Malé area show AB1A. The last letter of the top line and the letter of the bottom line are the series and the vehicle class respectively, not the island. |
 | MW | B | prefix | letters | Southern Region | Malawi | yes | Official regional series. The second letter is a series letter, not a separate district. Listed as B series in the Second Schedule. rendszam.guru assigns B* to Blantyre district; the form additionally lists BT for Blantyre. |
@@ -41754,7 +41793,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MW | SA | prefix | letters | Salima | Malawi | yes | District code according to the Second Schedule. |
 | MW | DZ | prefix | letters | Dedza | Malawi | yes | District code according to the Second Schedule. |
 | MW | NU | prefix | letters | Ntcheu | Malawi | yes | District code according to the Second Schedule. Ncheu until 1971. |
-| MW | MH | prefix | letters | Mangochi | Malawi | yes | District code according to the Second Schedule. Renamed from Fort Johnson in 1971. |
+| MW | MH | prefix | letters | Mangochi | Malawi | yes | District code according to the Second Schedule. Renamed from Fort Johnston in 1971. |
 | MW | MHG | prefix | letters | Machinga | Malawi | yes | District code according to the Second Schedule. |
 | MW | ZA | prefix | letters | Zomba | Malawi | yes | District code according to the Second Schedule. |
 | MW | MN | prefix | letters | Mwanza | Malawi | yes | District since 1971, separated from Blantyre. Second Schedule. |
@@ -41768,7 +41807,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MW | BLK | prefix | letters | Balaka | Malawi | yes | District since 1998, formed from Machinga. Second Schedule. |
 | MW | NN | prefix | letters | Neno | Malawi | yes | On form MVRA/01-2015 and on rendszam.guru. Neno is missing from the Second Schedule retrieved. District since 2003, formed from Mwanza. |
 | MW | CR | prefix | letters | Chiradzulu district | Malawi | no | Historical. Replaced by CZ in 1998. Temporarily not issued in 1969–1970, because the district was absorbed into Blantyre. Source: rendszam.guru. |
-| MW | FJ | prefix | letters | Fort Johnson district | Malawi | no | Historical until 1971, thereafter MH Mangochi. Nyasaland and Malawi. Source: rendszam.guru. |
+| MW | FJ | prefix | letters | Fort Johnston district | Malawi | no | Historical until 1971, thereafter MH Mangochi. Nyasaland and Malawi. Source: rendszam.guru. |
 | MW | CE | prefix | letters | Chinteche district | Nyasaland | no | Historical. Formed from West Nyasa in 1943, renamed Nkhata Bay in 1958 with the new code NB. Source: rendszam.guru. |
 | MW | CO | prefix | letters | Cholo district | Nyasaland | no | Historical. Later Thyolo, code TO. Source: rendszam.guru. |
 | MW | CS | prefix | letters | Central Shire district | Nyasaland | no | Historical until 1943, then absorbed into Blantyre. Source: rendszam.guru. |
@@ -41778,7 +41817,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MW | LS | prefix | letters | Lower Shire district / Lower River district | Nyasaland | no | Historical. Alternative spelling of LR; it is unknown which form was issued. Source: rendszam.guru. |
 | MW | NN | prefix | letters | North Nyasa district | Nyasaland | no | Historical until 1943, then Karonga with code KA. Not the same code as the present-day Neno NN. Source: rendszam.guru. |
 | MW | PH | prefix | letters | Port Herald district | Nyasaland | no | Historical from 1938. Later Nsanje. In describing the division, the code table erroneously gives CK; the district's own record reads PH. Source: rendszam.guru. |
-| MW | SN | prefix | letters | South Nyasa district | Nyasaland | no | Historical until 1943, then Fort Johnson FJ. Source: rendszam.guru. |
+| MW | SN | prefix | letters | South Nyasa district | Nyasaland | no | Historical until 1943, then Fort Johnston FJ. Source: rendszam.guru. |
 | MW | US | prefix | letters | Upper Shire district | Nyasaland | no | Historical, until 1943. The successor districts Liwonde and Kasupe received codes that the source does not know. |
 | MW | WN | prefix | letters | West Nyasa district | Nyasaland | no | Historical until 1943, then Chinteche CE. Source: rendszam.guru. |
 | MX | 01 | suffix | numbers | Aguascalientes | México | yes | Código fiscal federal. Listed as column D in NOM-EM-001-SCT-2-2000; on the plate since the system introduced around 1998/2000, usually at the bottom next to the state name. Not part of the serial number. |
@@ -41993,23 +42032,23 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | MX | Z | suffix | letters | Zacatecas | México | no | Historical, used as a suffix in 1962–63. The same abbreviations were used as prefixes again in 1964–65. Series observed by Turnbull. A single collector source. The Distrito Federal remained purely numeric. |
 | MX | A | prefix | letters | Aguascalientes | México | no | Historical, 1940–1953, passenger cars. Observed in 1940 and 1942–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | B | prefix | letters | Baja California | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | C | prefix | letters | Coahuila | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1942, 1943, 1945 and 1947–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | C | prefix | letters | Coahuila | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1942, 1943, 1945 and 1947–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | D | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940–1949, among other years. From 1951 the DF again used purely numeric passenger car series. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | E | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940, 1943, 1945 and 1947, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | F | prefix | letters | Ciudad de México | México | no | Historical, 1940–1953, passenger cars. Observed for the Distrito Federal in 1940, 1941, 1943, 1944, 1947 and 1950, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Observed for both states in 1947–1950, among other years. The origin of an individual plate often cannot be determined. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | H | prefix | letters | Hidalgo | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941 and 1949–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | H | prefix | letters | Hidalgo | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941 and 1949–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | J | prefix | letters | Jalisco | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1947 and 1950–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | K | prefix | letters | Chihuahua | México | no | Historical, 1940–1953, passenger cars. Observed in 1941–1953, among other years. Only assumed for 1940; this assumption has not been adopted. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | L | prefix | letters | Nuevo León | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941, 1946–1950, 1952 and 1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | M | prefix | letters | Estado de México | México | no | Historical, 1940–1953, passenger cars. Observed in 1941, 1943–1945, 1947–1951 and 1953, among other years. Only assumed for 1940. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | N | prefix | letters | Nayarit | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1946 and 1949–1950, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | K | prefix | letters | Chihuahua | México | no | Historical, 1940–1953, passenger cars. Observed in 1941–1953. Only assumed for 1940; this assumption has not been adopted. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | L | prefix | letters | Nuevo León | México | no | Historical, 1940–1953, passenger cars. Observed in 1940, 1941, 1946–1950, 1952 and 1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | M | prefix | letters | Estado de México | México | no | Historical, 1940–1953, passenger cars. Observed in 1941, 1943–1945, 1947–1951 and 1953. Only assumed for 1940. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | N | prefix | letters | Nayarit | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1942, 1944–1946 and 1949–1950. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | O | prefix | letters | Oaxaca | México | no | Historical, 1940–1953, passenger cars. Observed in 1947 and 1950–1951, as well as 1953. Not sighted for 1940–1946. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Both states have been observed with P, Puebla in the low number range and San Luis Potosí in the high one. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Querétaro observed in 1951–1952, Quintana Roo in 1952 with Q10-033. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | S | prefix | letters | Sonora | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1943 and 1947–1953, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | S | prefix | letters | Sonora | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1943 and 1947–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | T | prefix | letters | Tamaulipas | México | no | Historical, 1940–1953, passenger cars. Observed in 1940–1953. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
-| MX | U | prefix | letters | Durango | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1953, among other years. Only assumed for 1940–1941. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
+| MX | U | prefix | letters | Durango | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1953. Only assumed for 1940–1941. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | V | prefix | letters | Chiapas / Veracruz | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Chiapas observed in 1949, Veracruz in 1948 and 1951. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | X | prefix | letters | Sinaloa | México | no | Historical, 1940–1953, passenger cars. Observed in 1942–1946 and 1949–1951, among other years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
 | MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Historical, 1940–1953, passenger cars. Shared prefix. Morelos, Colima, Yucatán and Campeche have been observed with Y in certain years. Source: Turnbull. For 1940–1946, the state name was absent from the plate. Baja California Sur and Tabasco are unknown. I, R and W have been sighted but are not assigned to any state. |
@@ -82674,7 +82713,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | NG | WWR | prefix | letters | Warri South | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | NG | GBJ | prefix | letters | Warri South West | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | NG | DET | prefix | letters | Ethiope West | Delta | no | Historical. Documented for Ethiope West (Oghara) in 2010 and 2020. Current lists give GRA. |
-| NG | DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibo) in 2010 and 2020. Current lists give AYB. |
+| NG | DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibu) in 2010 and 2020. Current lists give AYB. |
 | NG | WAR | suffix | letters | Warri South | Delta | no | Historical. Documented for Warri South in 2010. Current lists give WWR. |
 | NG | ENC | prefix | letters | Enugu | East Central | no | Historical. Documented for vehicles from Enugu in the former East Central Region, e.g. ENC 162. |
 | NG | AKL | prefix | letters | Abakaliki | Ebonyi | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
@@ -83824,148 +83863,148 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | NZ | AO | prefix | letters | Akaroa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | AKT | prefix | letters | Akitio County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | ASH | prefix | letters | Ashburton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | C | prefix | letters | Ashburton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1.500 to 2.000 only. The same letter C applies to other authorities in other number ranges and to the 1905 province of Canterbury. |
+| NZ | C | prefix | letters | Ashburton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1,500 to 2,000 only. The same letter C applies to other authorities in other number ranges and to the 1905 province of Canterbury. |
 | NZ | NC | prefix | letters | Ashley County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | A | prefix | letters | Auckland City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 20.000. Gazette 1915 and 1919 also A. The 1923 list assigns F to Auckland City; see separate record. |
-| NZ | F | prefix | letters | Auckland City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list of 19 March 1923. The Gazette places dots between the letters; given here without dots. Only the 1923 Gazette list: F, numbers 1 to 12.000. In 1915, 1919 and 1924 it is A. |
+| NZ | A | prefix | letters | Auckland City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 20,000. Gazette 1915 and 1919 also A. The 1923 list assigns F to Auckland City; see separate record. |
+| NZ | F | prefix | letters | Auckland City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list of 5 April 1923. The Gazette places dots between the letters; given here without dots. Only the 1923 Gazette list: F, numbers 1 to 12,000. In 1915, 1919 and 1924 it is A. |
 | NZ | AMR | prefix | letters | Amuri County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | AWK | prefix | letters | Awakino County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | AC | prefix | letters | Awatere County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 1.000. |
+| NZ | AC | prefix | letters | Awatere County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 1,000. |
 | NZ | BIC | prefix | letters | Bay of Islands County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | BC | prefix | letters | Bruce County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | BUL | prefix | letters | Buller County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | BC | prefix | letters | Bruce County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | BUL | prefix | letters | Buller County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | CP | prefix | letters | Castlepoint County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | CT | prefix | letters | Cheviot County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | CH | prefix | letters | Christchurch City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: 1 to 10.000, then 1A to 999A, 1B to 999B and likewise with each further letter. The 1923 list gave 1 to 12.500 and 1A to 5.000A. |
+| NZ | CH | prefix | letters | Christchurch City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: 1 to 10,000, then 1A to 999A, 1B to 999B and likewise with each further letter. The 1923 list gave 1 to 12,500 and 1A to 5,000A. |
 | NZ | CF | prefix | letters | Clifton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | CC | prefix | letters | Clutha County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
+| NZ | CC | prefix | letters | Clutha County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
 | NZ | CW | prefix | letters | Collingwood County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | CK | prefix | letters | Cook County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 500. |
+| NZ | CK | prefix | letters | Cook County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 500. |
 | NZ | CL | prefix | letters | Coromandel County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | DV | prefix | letters | Dannevirke County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | D | prefix | letters | Dunedin City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 10.000. |
+| NZ | D | prefix | letters | Dunedin City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 10,000. |
 | NZ | EG | prefix | letters | Egmont County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | EKA | prefix | letters | Eketahuna County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. The 1923 list spells the authority “Ekatahuna”. |
+| NZ | EKA | prefix | letters | Eketahuna County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. The 1923 list spells the authority “Ekatahuna”. |
 | NZ | EC | prefix | letters | Ellesmere County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 750. |
-| NZ | E | prefix | letters | Eltham County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
+| NZ | E | prefix | letters | Eltham County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
 | NZ | EY | prefix | letters | Eyre County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | F | prefix | letters | Featherston County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. In 1923 the same letter F also stands for Auckland City. |
+| NZ | F | prefix | letters | Featherston County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. In 1923 the same letter F also stands for Auckland City. |
 | NZ | FN | prefix | letters | Franklin County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | C | prefix | letters | Geraldine County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Only numbers 2.001 to 2.200 and 3.801 to 4.000. |
-| NZ | GD | prefix | letters | Geraldine County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 1.000. |
-| NZ | G | prefix | letters | Gisborne Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
-| NZ | GM | prefix | letters | Greymouth Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 500. |
-| NZ | HN | prefix | letters | Hamilton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 9.999. 1923 list: 1 to 5.000. |
-| NZ | HA | prefix | letters | Hastings Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 3.000. |
+| NZ | C | prefix | letters | Geraldine County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Only numbers 2,001 to 2,200 and 3,801 to 4,000. |
+| NZ | GD | prefix | letters | Geraldine County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 1,000. |
+| NZ | G | prefix | letters | Gisborne Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
+| NZ | GM | prefix | letters | Greymouth Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 500. |
+| NZ | HN | prefix | letters | Hamilton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 9,999. 1923 list: 1 to 5,000. |
+| NZ | HA | prefix | letters | Hastings Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 3,000. |
 | NZ | HP | prefix | letters | Hauraki Plains County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | HW | prefix | letters | Hawera County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 500 to 4.000. 1923 list: 500 to 3.000. |
+| NZ | HW | prefix | letters | Hawera County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 500 to 4,000. 1923 list: 500 to 3,000. |
 | NZ | H | prefix | letters | Hawke's Bay County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Only numbers 151 to 500 and from 900 upwards. Other H ranges belong to Waipawa; H was also the provincial letter of Hawke's Bay in 1905. |
 | NZ | HO | prefix | letters | Hawke's Bay County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 151 to 500 only. Other HO ranges belong to Horowhenua. |
-| NZ | HC | prefix | letters | Heathcote County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 250. |
+| NZ | HC | prefix | letters | Heathcote County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 250. |
 | NZ | HB | prefix | letters | Hobson County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | HK | prefix | letters | Hokianga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | HO | prefix | letters | Horowhenua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Only numbers 1 to 150 and, according to the 1924 Gazette, 501 to 3.000. 1923 list: 501 to 1.250. HO 151 to 500 belongs to Hawke's Bay. |
+| NZ | HK | prefix | letters | Hokianga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | HO | prefix | letters | Horowhenua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Only numbers 1 to 150 and, according to the 1924 Gazette, 501 to 3,000. 1923 list: 501 to 1,250. HO 151 to 500 belongs to Hawke's Bay. |
 | NZ | HBC | prefix | letters | Hutt Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | W | prefix | letters | Hutt County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500 only. Other W ranges belong to Masterton, Wellington City and Rangitikei. |
 | NZ | HCC | prefix | letters | Hutt County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | IG | prefix | letters | Inangahua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | ING | prefix | letters | Inglewood County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | INS | prefix | letters | Invercargill Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 5.000. The 1923 list split the numbers into 1 to 600 and 601 to 2.000. |
+| NZ | INS | prefix | letters | Invercargill Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 5,000. The 1923 list gave the separate ranges 1 to 600 and 601 to 2,000. |
 | NZ | KC | prefix | letters | Kaikoura County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | K | prefix | letters | Kairanga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3.000. 1923 list: 1 to 2.000. |
-| NZ | KIE | prefix | letters | Kaitieke County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 250. |
+| NZ | K | prefix | letters | Kairanga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3,000. 1923 list: 1 to 2,000. |
+| NZ | KIE | prefix | letters | Kaitieke County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 250. |
 | NZ | KWA | prefix | letters | Kawhia County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | KW | prefix | letters | Kiwitea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 250. |
+| NZ | KW | prefix | letters | Kiwitea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 250. |
 | NZ | KCB | prefix | letters | Kowai County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
 | NZ | LK | prefix | letters | Lake County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 300. |
-| NZ | C | prefix | letters | Levels County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2.701 to 3.200 only. |
-| NZ | LC | prefix | letters | Levels County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.500. |
-| NZ | C | prefix | letters | Mackenzie County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 3.201 to 3.300 only. |
+| NZ | C | prefix | letters | Levels County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2,701 to 3,200 only. |
+| NZ | LC | prefix | letters | Levels County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,500. |
+| NZ | C | prefix | letters | Mackenzie County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 3,201 to 3,300 only. |
 | NZ | MK | prefix | letters | Mackenzie County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | MKR | prefix | letters | Makara County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | MN | prefix | letters | Malvern County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. Not to be confused with the later blocking of the MN series for the Cook Islands. |
 | NZ | MC | prefix | letters | Manawatu County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
 | NZ | MGI | prefix | letters | Mangonui County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. The PDF text recognition read “Mongonui”; the original page shows Mangonui. |
 | NZ | MO | prefix | letters | Maniototo County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 100. |
-| NZ | MU | prefix | letters | Manukau County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 1.000. |
-| NZ | MAR | prefix | letters | Marlborough County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. Not included in the 1923 list. |
-| NZ | W | prefix | letters | Masterton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 501 to 1.000 only. |
-| NZ | MS | prefix | letters | Masterton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.500. 1923 list: 1 to 2.000. |
-| NZ | M | prefix | letters | Masterton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 251 to 1.500 only. M was also the provincial letter of Marlborough in 1905. |
+| NZ | MU | prefix | letters | Manukau County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 1,000. |
+| NZ | MAR | prefix | letters | Marlborough County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. Not included in the 1923 list. |
+| NZ | W | prefix | letters | Masterton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 501 to 1,000 only. |
+| NZ | MS | prefix | letters | Masterton Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,500. 1923 list: 1 to 2,000. |
+| NZ | M | prefix | letters | Masterton County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 251 to 1,500 only. M was also the provincial letter of Marlborough in 1905. |
 | NZ | MA | prefix | letters | Matakaoa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | MM | prefix | letters | Matamata County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
+| NZ | MM | prefix | letters | Matamata County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
 | NZ | MV | prefix | letters | Mauriceville County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
 | NZ | MRN | prefix | letters | Murchison County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
-| NZ | NA | prefix | letters | Napier Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
-| NZ | NN | prefix | letters | Nelson City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | NP | prefix | letters | New Plymouth Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 3.000. |
+| NZ | NA | prefix | letters | Napier Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
+| NZ | NN | prefix | letters | Nelson City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | NP | prefix | letters | New Plymouth Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 3,000. |
 | NZ | OU | prefix | letters | Oamaru Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | OHR | prefix | letters | Ohinemuri County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 250. |
+| NZ | OHR | prefix | letters | Ohinemuri County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 250. |
 | NZ | OR | prefix | letters | Ohura County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | OP | prefix | letters | Opotiki County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | OW | prefix | letters | Oroua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3.000. 1923 list: 1 to 1.500. |
+| NZ | OW | prefix | letters | Oroua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3,000. 1923 list: 1 to 1,500. |
 | NZ | OME | prefix | letters | Otamatea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | OTO | prefix | letters | Otorohanga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | OTO | prefix | letters | Otorohanga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | OX | prefix | letters | Oxford County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
-| NZ | PHA | prefix | letters | Pahiatua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.500. |
+| NZ | PHA | prefix | letters | Pahiatua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,500. |
 | NZ | PN | prefix | letters | Palmerston North Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | PA | prefix | letters | Paparoa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.500. |
+| NZ | PA | prefix | letters | Paparoa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,500. |
 | NZ | PC | prefix | letters | Patea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | P | prefix | letters | Petone Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 500 to 2.000 only. |
+| NZ | P | prefix | letters | Petone Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 500 to 2,000 only. |
 | NZ | PK | prefix | letters | Piako County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
 | NZ | RAG | prefix | letters | Raglan County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | RGAC | prefix | letters | Rangiora County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | RG | prefix | letters | Rangiora County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
-| NZ | W | prefix | letters | Rangitikei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2.001 to 2.500 only. |
-| NZ | R | prefix | letters | Rangitikei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3.000. 1923 list: 1 to 1.500. |
+| NZ | RG | prefix | letters | Rangiora County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
+| NZ | W | prefix | letters | Rangitikei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2,001 to 2,500 only. |
+| NZ | R | prefix | letters | Rangitikei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 3,000. 1923 list: 1 to 1,500. |
 | NZ | RCC | prefix | letters | Rodney County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | RO | prefix | letters | Rotorua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 500. |
+| NZ | RO | prefix | letters | Rotorua County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 500. |
 | NZ | S | prefix | letters | Selwyn County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. S was also the provincial letter of Southland in 1905. |
-| NZ | SO | prefix | letters | Southland County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 9.999. 1923 list: 1 to 800. |
-| NZ | SC | prefix | letters | Springs County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | SD | prefix | letters | Stratford County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
+| NZ | SO | prefix | letters | Southland County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 9,999. 1923 list: 1 to 800. |
+| NZ | SC | prefix | letters | Springs County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | SD | prefix | letters | Stratford County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
 | NZ | TWC | prefix | letters | Tawera County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 300. |
-| NZ | TC | prefix | letters | Taieri County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 500. |
+| NZ | TC | prefix | letters | Taieri County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 500. |
 | NZ | TAK | prefix | letters | Takaka County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | T | prefix | letters | Taranaki County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. T was also the provincial letter of Taranaki in 1905. |
-| NZ | TA | prefix | letters | Tauranga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 401 to 1.000 only. The Gazette names no holder of the numbers 1 to 400. |
+| NZ | T | prefix | letters | Taranaki County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. T was also the provincial letter of Taranaki in 1905. |
+| NZ | TA | prefix | letters | Tauranga County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 401 to 1,000 only. The Gazette names no holder of the numbers 1 to 400. |
 | NZ | THB | prefix | letters | Thames Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | THC | prefix | letters | Thames County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | C | prefix | letters | Timaru Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2.201 to 2.700 only. |
+| NZ | C | prefix | letters | Timaru Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 2,201 to 2,700 only. |
 | NZ | TBC | prefix | letters | Timaru Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
 | NZ | TU | prefix | letters | Tuapeka County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
-| NZ | TAU | prefix | letters | Taumarunui County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | TAU | prefix | letters | Taumarunui County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | UA | prefix | letters | Uawa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | VO | prefix | letters | Vincent County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 500. |
+| NZ | VO | prefix | letters | Vincent County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 500. |
 | NZ | WAU | prefix | letters | Waiapu County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
 | NZ | WHO | prefix | letters | Waihemo County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
-| NZ | WBC | prefix | letters | Waihi Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 250. |
+| NZ | WBC | prefix | letters | Waihi Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 250. |
 | NZ | WO | prefix | letters | Waikato County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 200. |
 | NZ | WK | prefix | letters | Waikohu County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | C | prefix | letters | Waimairi County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: only numbers 6.001 to 6.500. 1923 list: 6.001 to 6.200. |
+| NZ | C | prefix | letters | Waimairi County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: only numbers 6,001 to 6,500. 1923 list: 6,001 to 6,200. |
 | NZ | WIB | prefix | letters | Waimarino County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | C | prefix | letters | Waimate County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 3.301 to 3.800 only. |
-| NZ | WE | prefix | letters | Waimate County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | C | prefix | letters | Waimate County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 3,301 to 3,800 only. |
+| NZ | WE | prefix | letters | Waimate County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | WW | prefix | letters | Waimate West County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
-| NZ | WM | prefix | letters | Waimea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2.000. |
-| NZ | WP | prefix | letters | Waipa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | WM | prefix | letters | Waimea County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 2,000. |
+| NZ | WP | prefix | letters | Waipa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | WPR | prefix | letters | Waipara County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | H | prefix | letters | Waipawa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 600 to 650 only. |
-| NZ | WI | prefix | letters | Waipawa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2.000. 1923 list: 1 to 1.000. |
-| NZ | WSC | prefix | letters | Wairarapa South County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. The list prints “Wairarapa S. County Council”. |
+| NZ | WI | prefix | letters | Waipawa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 2,000. 1923 list: 1 to 1,000. |
+| NZ | WSC | prefix | letters | Wairarapa South County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. The list prints “Wairarapa S. County Council”. |
 | NZ | WCC | prefix | letters | Wairewa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | WA | prefix | letters | Waitemata County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | WAI | prefix | letters | Wairoa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | WTO | prefix | letters | Waitomo County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | WL | prefix | letters | Wallace County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
-| NZ | WG | prefix | letters | Wanganui Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 6.000. 1923 list: 1 to 3.500. |
+| NZ | WTO | prefix | letters | Waitomo County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | WL | prefix | letters | Wallace County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
+| NZ | WG | prefix | letters | Wanganui Borough Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 6,000. 1923 list: 1 to 3,500. |
 | NZ | WC | prefix | letters | Wanganui County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | WEB | prefix | letters | Weber County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 250. |
-| NZ | W | prefix | letters | Wellington City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1.001 to 2.000 only. W was also the provincial letter of Wellington in 1905. |
+| NZ | W | prefix | letters | Wellington City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1,001 to 2,000 only. W was also the provincial letter of Wellington in 1905. |
 | NZ | WN | prefix | letters | Wellington City Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers from 1 upwards. |
 | NZ | WD | prefix | letters | Westland County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
-| NZ | WH | prefix | letters | Whakatane County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1.000. 1923 list: 1 to 500. |
-| NZ | WR | prefix | letters | Whangarei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1.000. |
+| NZ | WH | prefix | letters | Whakatane County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Gazette 1924: numbers 1 to 1,000. 1923 list: 1 to 500. |
+| NZ | WR | prefix | letters | Whangarei County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 1,000. |
 | NZ | WAC | prefix | letters | Whangaroa County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | WDV | prefix | letters | Woodville County Council | New Zealand | no | Historical; regional assignment ended under the Motor-vehicles Act 1924 with effect from 1 January 1925. Gazette list dated 15 May 1924, Motor Regulation Act 1908. The Gazette places dots between the letters; given here without dots. Numbers 1 to 500. |
 | NZ | 422601-441700 | prefix | numbers | Whangarei | New Zealand | no | Historical: last annual issue of non-permanent plates, 1961, format nnn•nnn. The number range indicated the place of issue. 19,100 plates. The code is the range without the middle dot, not a printed regional identifier. |
@@ -83992,7 +84031,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | OM | A | embedded | letters | Muscat | Oman | no | Historical, series from 1986 to 2001, old plates valid until the end of February 2002: district code in the middle. Muscat. |
 | OM | B | embedded | letters | Batinah | Oman | no | Historical, until 2001: district code in the middle. Al Batinah, main town Suhar. |
 | OM | D | embedded | letters | Dhakhiliya | Oman | no | Historical, until 2001: district code in the middle. Ad Dakhiliyah, main town Nizwa. The English Wikipedia list does not mention D; Moens 1998 and German Wikipedia do. |
-| OM | DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah or Buraimi. |
+| OM | DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah; German Wikipedia also names Buraimi Governorate. |
 | OM | J | embedded | letters | Dhofar | Oman | no | Historical, until 2001: district code in the middle. Junubiyah/Dhofar, main town Salalah. |
 | OM | M | embedded | letters | Musandam | Oman | no | Historical, until 2001: district code in the middle. Musandam, main town Khasab. |
 | OM | MCT | embedded | letters | Muscat Capital Town | Muscat | no | Historical, until 2001: separate code for the capital area alongside A for Muscat. |
@@ -84114,32 +84153,32 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | PE | Y | prefix | letters | Ica | Peru | yes | Zona Registral XI. Since DS 004-2014, Ica only; previously also Ayacucho and Huancavelica. Since 1 December 2026, also the first letter on motorcycle plates. Previously, until 30 November 2026, the last letter (sixth character) for motorcycles. |
 | PE | Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since 1 December 2026, also the first letter on motorcycle plates. Previously, until 30 November 2026, the last letter (sixth character) for motorcycles. |
 | PE | Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | no | Historical. First letter from January 2010; Ayacucho and Huancavelica later assigned to other zones (DS 004-2014, Zona XIV in late 2015). At the time, the last letter on motorcycles. |
-| PE | A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PE | N | embedded | letters | Pasco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PE | Y | embedded | letters | Loreto / Ucayali | Peru | no | Historical 1974–2009. Second letter for Loreto and Ucayali; the first letter denoted the vehicle type. |
-| PE | Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PG | B | prefix | letters | National Capital District | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Port Moresby. First letter of the series since about 1993. |
 | PG | C | prefix | letters | Central Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
 | PG | D | prefix | letters | Western Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: Western (Fly) Province. |
@@ -84159,7 +84198,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | PG | S | prefix | letters | Southern Highlands Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
 | PG | T | prefix | letters | Hela Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since the province was established; Wikipedia lists T among the provincial letters. |
 | PG | U | prefix | letters | Autonomous Region of Bougainville | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Bouganville”. |
-| PG | V | prefix | letters | West Sepik Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik, formerly Sandaun. |
+| PG | V | prefix | letters | West Sepik Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik; ISO formerly listed the province as Sandaun. |
 | PG | W | prefix | letters | Wewak Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Wewak Province”. Wewak is the capital of East Sepik. Other secondary sources equate W with East Sepik. The official name of the province is East Sepik. |
 | PH | A | prefix | letters | Ilocos Region | Philippines | yes | Since 2018, motorcycles only; passenger cars in the Ilocos Region use I. |
 | PH | A | prefix | letters | Ilocos Region and Cordillera Administrative Region | Philippines | no | Historical, 1981–2014, as the first letter. |
@@ -84238,7 +84277,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | PH | 17 | prefix | numbers | Bangsamoro | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
 | PH | 18 | prefix | numbers | Metro Manila | Philippines | yes | First two digits of the MV file number, alongside 13; for a time used as a temporary number for public utility vehicles. |
 | PH | 1 | prefix | numbers | Manila | Philippines | no | Historical, 1933–1960: territorial code. Manila dropped the 1 from 1942 onward. |
-| PK | PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A nationwide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
+| PK | PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A province-wide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
 | PK | Sindh | prefix | letters | Sindh | Pakistan | yes | Wikipedia: “Sindh” appears at the top. ROADPOL 2023, by contrast, places the name at the bottom edge. The series letters are not district codes. |
 | PK | Balochistan | prefix | letters | Balochistan | Pakistan | yes | Province name at the top. Below it is the name of the issuing city. Wikipedia and ROADPOL 2023. |
 | PK | Khyber Pakhtunkhwa | prefix | letters | Khyber Pakhtunkhwa | Pakistan | yes | Wikipedia and ROADPOL: the province name appears at the top of car plates. A ROADPOL caption shows it in capital letters. |
@@ -85425,22 +85464,22 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | PT | HO | prefix | letters | Horta | Açores | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
 | PT | MA | prefix | letters | Funchal | Madeira | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
 | PT | MD | prefix | letters | Funchal | Madeira | no | Historical, 1962–1992: AA-00-00 series of the island administration. |
-| PT | ZA | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZB | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZC | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZD | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZE | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZF | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZG | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZH | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZI | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZL | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZM | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZN | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZO | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | ZP | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | EV | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for automobiles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
-| PT | EM | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for motorcycles of the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZA | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZB | prefix | letters | Braga | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZC | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZD | prefix | letters | Vila Real | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZE | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZF | prefix | letters | Aveiro | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZG | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZH | prefix | letters | Guarda | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZI | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZL | prefix | letters | Santarém | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZM | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZN | prefix | letters | Setúbal | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZO | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | ZP | prefix | letters | Faro | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | EV | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for registering automobiles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
+| PT | EM | prefix | letters | Évora | Portugal | no | Historical (1970s): reserved for registering motorcycles at the regional registration office; according to pt.wiki, mostly not used as a zone identifier. |
 | PT | AA | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |
 | PT | AB | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |
 | PT | AC | prefix | letters | Zona de Lisboa | Portugal | no | Historical: series reserved for the zone from 1937 (AA-00-00); the separation by zone was abolished in the early 1980s, and not every series had been issued before then. |
@@ -86585,7 +86624,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | RW | K | prefix | letters | Préfecture de Umutara | Rwanda | no | Historical, from 1962 until the 2007 series. A single prefecture letter in 1962; from 1970/1979 the first of two letters (e.g. AB Kigali, BB Gitarama). In 1995 the prefecture letter appeared as a suffix (R/R 99.99.T). On motorcycles, the second letter was the area code. National series RAA without a region since 2007. Prefectures abolished in 2006. K is documented only on rendszam.guru; kingkong and plate-planet give A to J. |
 | RW | X | embedded | letters | Rwanda | Rwanda | no | Trust Territory of Ruanda-Urundi, late 1950s: X for Ruanda, the northern part of the territory. Before that, according to the source, X applied to the whole territory. Now listed under RW because the code denoted the Rwandan part of the territory. Source: rendszam.guru. |
 | SA | جدة | prefix | letters | Jeddah | Saudi Arabia | no | Historical: city name on the left of a cast plate; on the right, the class designation خاص and the number ٩٠٥. The Arabic Wikipedia gives, from 1955 onwards, the name of the issuing city; from 1972 onwards only السعودية appears. |
-| SA | الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the numbers ١١٨٥. Collectors date such cast plates to 1955–1962. |
+| SA | الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the number ١١٨٥. Collectors date such cast plates to 1955–1962. |
 | SB | BSI | prefix | letters | British Solomon Islands | Solomon Islands | no | Historical: plates of the British protectorate bore BSI. worldlicenseplates: BSI = British Solomon Islands. The exact period of use is not dated there. |
 | SD | KH | embedded | letters | Khartoum | Sudan | yes | Since 2009. Latin state code in the left-hand field, below the Arabic خ. It is preceded by a digit whose meaning the sources do not explain. |
 | SD | خ | embedded | letters | Khartoum | Sudan | yes | Since 2009. Arabic state code in the left-hand field, above the Latin KH. Older, purely Arabic plates also carried خ for Khartoum. |
@@ -86783,34 +86822,34 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | SL | WU | prefix | letters | Western Urban | Western Area | no | Historical, from about the 1970s to 1999: two letters at the beginning, the first for the province and the second for the district. Since 1999, no longer part of the ABC 123 series. |
 | SL | N | prefix | letters | Northern Province | Sierra Leone | no | Historical, until about 1970: a single initial letter. Matriculas del Mundo gives N for the northern region. |
 | SL | F | prefix | letters | Western Province | Sierra Leone | no | Historical, until about 1970: a single initial letter. Matriculas del Mundo gives F for Western Province, not W. |
-| SN | DK | suffix | letters | Dakar | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | DB | suffix | letters | Diourbel | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | FK | suffix | letters | Fatick | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | KA | suffix | letters | Kaffrine | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | KL | suffix | letters | Kaolack | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | KE | suffix | letters | Kédougou | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | KD | suffix | letters | Kolda | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | LG | suffix | letters | Louga | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | MT | suffix | letters | Matam | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2002. |
-| SN | SL | suffix | letters | Saint-Louis | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | SE | suffix | letters | Sédhiou | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | TC | suffix | letters | Tambacounda | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | TH | suffix | letters | Thiès | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Cap-Vert until 1984, thereafter Région de Dakar. Appears on the plate as a digit after the country letter S; also read as S1. |
+| SN | DK | suffix | letters | Dakar | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | DB | suffix | letters | Diourbel | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | FK | suffix | letters | Fatick | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | KA | suffix | letters | Kaffrine | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | KL | suffix | letters | Kaolack | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | KE | suffix | letters | Kédougou | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | KD | suffix | letters | Kolda | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | LG | suffix | letters | Louga | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | MT | suffix | letters | Matam | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2002. |
+| SN | SL | suffix | letters | Saint-Louis | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | SE | suffix | letters | Sédhiou | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | TC | suffix | letters | Tambacounda | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | TH | suffix | letters | Thiès | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Cap-Vert until 1984, thereafter Région de Dakar. Appears on the plate as a digit after the country letter S; also read as S1. |
 | SN | 2 | embedded | numbers | Casamance | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Casamance. Remained in use after the 1984 division; no new codes for Kolda and Ziguinchor until 1989. |
 | SN | 3 | embedded | numbers | Diourbel | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Diourbel. |
-| SN | 4 | embedded | numbers | Fleuve | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Fleuve until 1984, thereafter Région de Saint-Louis. |
-| SN | 5 | embedded | numbers | Sénégal oriental | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Sénégal Oriental until 1984, thereafter Région de Tambacounda. |
-| SN | 6 | embedded | numbers | Sine-Saloum | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Sine-Saloum. Remained in use for the former territory after the 1984 division, until 1989. |
+| SN | 4 | embedded | numbers | Fleuve | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Fleuve until 1984, thereafter Région de Saint-Louis. |
+| SN | 5 | embedded | numbers | Sénégal oriental | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Sénégal Oriental until 1984, thereafter Région de Tambacounda. |
+| SN | 6 | embedded | numbers | Sine-Saloum | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Sine-Saloum. Remained in use for the former territory after the 1984 division, until 1989. |
 | SN | 7 | embedded | numbers | Thiès | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Thiès. |
 | SN | 8 | embedded | numbers | Louga | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Louga, created on 26 June 1976 from the north of Diourbel. |
-| SO | AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | SO | SX | prefix | letters | Saaxil | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | SO | JH | prefix | letters | Jowhar | Hirshabelle | yes | On Hirshabelle plates since November 2023. Two small letters before the year denote the place of issue. So far only JH for Jowhar is documented. Source: rendszam.guru, Hirshabelle. |
 | SO | P.L. | prefix | letters | Puntland | Somalia | no | Historical, 1998 series. On the plates, P.L. appeared before SOMALIYA or SOMALIA. Later Puntland series show the name written out in full, with no regional code in the number. Source: rendszam.guru, Puntland. |
 | SO | SOMALIA | prefix | letters | Somalia italiana | Somalia | no | Historical. Italian colony, name written out in full at the beginning. Wikipedia gives SOMALIA, later SOM. No subdivision by commissariati. Source: rendszam.guru, Colonia della Somalia Italiana; Wikipedia. |
@@ -86847,8 +86886,8 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | SY | ريف دمشق | prefix | letters | Rif Dimashq | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | SY | السويداء | prefix | letters | As-Suwayda | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | SY | طرطوس | prefix | letters | Tartus | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
-| SY | IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
-| SY | ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
+| SY | IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
+| SY | ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
 | SY | AFR | prefix | letters | Afrin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to عفرين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | SY | AHT | prefix | letters | Akhtarin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to اخترين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | SY | BAB | prefix | letters | Al-Bab | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to الباب. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
@@ -87131,7 +87170,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | TL | TP | prefix | letters | Timor Português | Portugal | no | Historical, until 1975: alternative colonial identifier used alongside T. |
 | TM | AG | suffix | letters | Ashgabat | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. City. |
 | TM | AH | suffix | letters | Ahal Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
-| TM | AK | suffix | letters | Arkadag | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. City with special status since 2023. The English Wikipedia article on Arkadag gives the registration AK; so does the Russian Wikipedia article on license plates. The German Wikipedia article on license plates does not list AK. |
+| TM | AK | suffix | letters | Arkadag | Turkmenistan | yes | In the system in use since 1994, at the end of the passenger car combination. Motorcycles carry the regional letters at the beginning. City with special status since 2023. The English Wikipedia article on Arkadag gives the registration AK; so does the Russian Wikipedia article on license plates. The German Wikipedia article on license plates does not list AK. |
 | TM | BN | suffix | letters | Balkan Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. Not BL; BL was the Soviet code from 1991. |
 | TM | DZ | suffix | letters | Dashoguz Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
 | TM | LB | suffix | letters | Lebap Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
@@ -87263,50 +87302,50 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | TZ | Z | prefix | letters | Zanzibar | Tanzania | yes | Active since 2008, format Z plus number plus series letters; a third series letter was added in 2025. The series from the 1930s onwards already began with Z, followed by series letters, not districts. Source: rendszam.guru, Zanzibar; Wikipedia. |
 | TZ | AR | prefix | letters | Arusha | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Arusha division. Thereafter Arusha Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | BK | prefix | letters | Bukoba | West Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Bukoba division. Thereafter Kagera Region, called West Lake Region until 1984. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | BO | prefix | letters | Bagamoyo | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Coast Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | CH | prefix | letters | Chunya | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | BO | prefix | letters | Bagamoyo | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Coast Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | CH | prefix | letters | Chunya | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | DO | prefix | letters | Dodoma | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Dodoma division. Thereafter Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | DS | prefix | letters | Dar es Salaam | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Dar es Salaam province. Thereafter Coast Region. Replaced by TD in the 1970s. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | DS | prefix | letters | Dar es Salaam | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Until 1966, Dar es Salaam province. Thereafter Coast Region. Replaced by TD in the 1970s. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | IR | prefix | letters | Iringa | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Iringa division. Thereafter Iringa Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KA | prefix | letters | Kilosa | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KA | prefix | letters | Kilosa | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | KG | prefix | letters | Kigoma | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Kigoma division. Thereafter Kigoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KI | prefix | letters | Kondoa-Irangi | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KL | prefix | letters | Kilwa | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KI | prefix | letters | Kondoa-Irangi | Central province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KL | prefix | letters | Kilwa | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | LD | prefix | letters | Lindi | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Lindi division. Not issued from 1966 to 1972, then used again for Lindi Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MB | prefix | letters | Mbeya | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mbeya division. Thereafter Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | ME | prefix | letters | Masai | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MF | prefix | letters | Mafia | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | ME | prefix | letters | Masai | Northern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MF | prefix | letters | Mafia | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MG | prefix | letters | Morogoro | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Morogoro division. Thereafter Morogoro Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MH | prefix | letters | Mahenge | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. Only Saben's Commercial Directory 1947/48. rendszam.guru and kingkong do not list MH. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MI | prefix | letters | Masasi | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MK | prefix | letters | Mikondani | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MH | prefix | letters | Mahenge | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Only Saben's Commercial Directory 1947/48. rendszam.guru and kingkong do not list MH. Source: Saben 1947. |
+| TZ | MI | prefix | letters | Masasi | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MK | prefix | letters | Mikondani | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MS | prefix | letters | Moshi | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Moshi division. Thereafter Kilimanjaro Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MT | prefix | letters | Mtwara | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mtwara division. Thereafter Mtwara Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MU | prefix | letters | Musoma | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Musoma division. Thereafter Mara Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MZ | prefix | letters | Mwanza | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mwanza division. Thereafter Mwanza Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | PG | prefix | letters | Pangani | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RG | prefix | letters | Rungwe | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: Rungwe division, no longer issued after 1966. Saben 1947 and kingkong give the code RW for Rungwe, not RG. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RI | prefix | letters | Rufiji | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RW | prefix | letters | Rungwe | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Saben 1947 and kingkong: RW Rungwe. rendszam.guru lists RW as Rukwa from 1971. This record covers the older attribution. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | PG | prefix | letters | Pangani | Tanga province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RG | prefix | letters | Rungwe | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. rendszam.guru: Rungwe division, no longer issued after 1966. Saben 1947 and kingkong give the code RW for Rungwe, not RG. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RI | prefix | letters | Rufiji | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RW | prefix | letters | Rungwe | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Saben 1947 and kingkong: RW Rungwe. rendszam.guru lists RW as Rukwa from 1971. This record covers the older attribution. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | RW | prefix | letters | Rukwa | Tanzania | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: from 1971 for the newly formed Rukwa Region. kingkong still gives RW as Rungwe. Not the same record as RW Rungwe. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | SG | prefix | letters | Songea | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Songea division. Thereafter Ruvuma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | SH | prefix | letters | Shinyanga | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | SH | prefix | letters | Shinyanga | Lake province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | SI | prefix | letters | Singida | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Singida division. Thereafter Singida Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TA | prefix | letters | Tanga | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Tanga division. Thereafter Tanga Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TB | prefix | letters | Tabora | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Tabora division. Thereafter Tabora Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | TD | prefix | letters | Dar es Salaam | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: from the early 1970s, Coast and Dar es Salaam, after DS was exhausted. kingkong: TD Dar-es-Salaam. The later dealer series TD is a different code. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | TD | prefix | letters | Dar es Salaam | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. rendszam.guru: from the early 1970s, Coast and Dar es Salaam, after DS was exhausted. kingkong: TD Dar-es-Salaam. The later dealer series TD is a different code. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TZ | prefix | letters | Dar es Salaam and Pwani | Tanzania | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: for Pwani and Dar es Salaam after TD was exhausted. kingkong reads TZ as Tanzania. The temporary TZ series of 1982 was a different use. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UF | prefix | letters | Ufipa | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UJ | prefix | letters | Ujiji | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UL | prefix | letters | Ulanga | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | US | prefix | letters | Usambara | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. kingkong: Usambara-Lushoto. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UF | prefix | letters | Ufipa | Western province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UJ | prefix | letters | Ujiji | Western province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UL | prefix | letters | Ulanga | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | US | prefix | letters | Usambara | Tanga province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. kingkong: Usambara-Lushoto. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | ZNZ | prefix | letters | Zanzibar | Tanzania | no | Historical, from about 1980 to 2008. rendszam.guru: ZNZ for the island of Zanzibar. Europlate: the series ran from the 1980s until 2008 and was then replaced. Source: rendszam.guru, Zanzibar; Europlate blog 2013; Wikipedia. |
 | TZ | PBA | prefix | letters | Pemba | Zanzibar | no | Historical, until 2008. Wikipedia: older Pemba plates with PBA and four digits. Europlate: Pemba's separate marking was dropped with the 2008 series. rendszam.guru gives PBA for Pemba. Source: Wikipedia; Europlate; rendszam.guru. |
 | UA | AK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Since 2021; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Officially designated since 2021 under MVS Order 166; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | TK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | MK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now on temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now officially designated for temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | AB | prefix | letters | Vinnytska oblast | Ukraine | yes |  |
 | UA | KB | prefix | letters | Vinnytska oblast | Ukraine | yes |  |
 | UA | IM | prefix | letters | Vinnytska oblast | Ukraine | yes | Since 2023 |
@@ -87437,7 +87476,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | UA | IH | prefix | letters | Sevastopol | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | OH | prefix | letters | Sevastopol | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | PH | prefix | letters | Sevastopol | Ukraine | no | Never issued, according to an analysis of the register (NAGLYAD); part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| UA | 27 | prefix | numbers | Sevastopol | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now on temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| UA | 27 | prefix | numbers | Sevastopol | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now officially designated for temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | UA | MM | prefix | letters | Vinnytska oblast | Ukraine | no | Historical, 2021-2023; replaced by IM under MVS Order 354 |
 | UA | OK | prefix | letters | Vinnytska oblast | Ukraine | no | Historical, 2021-2023; replaced by PI under MVS Order 354 |
 | UA | ME | prefix | letters | Kyivska oblast | Ukraine | no | Historical, 2021-2023; replaced by EE under MVS Order 354 |
@@ -94782,25 +94821,25 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | US | K | prefix | letters | Kauaʻi County | Hawaii | yes | Current: initial letter K. |
 | US | M | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. |
 | US | L | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. L since 1951. |
-| US | A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| US | E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| US | W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| US | Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
+| US | A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| US | E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| US | W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| US | Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
 | US | O | embedded | letters | City and County of Honolulu | Hawaii | no | 1940: Honolulu used O as the second letter and the numbers 5000–9999. |
 | US | H | embedded | letters | Hawaiʻi County | Hawaii | no | 1940: Hawaiʻi County used H and the numbers 2000–2999. The current prefix record is separate. |
 | US | M | embedded | letters | Maui County | Hawaii | no | 1940: Maui County used M and the numbers 3000–3999. |
@@ -106369,26 +106408,26 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | US | LT | prefix | letters | Ocean County | New Jersey | no | LT for Ocean County 1952–1958 according to allaboutlicenseplates. |
 | US | ZV | prefix | letters | Cape May County | New Jersey | no | ZV for Cape May County 1939–1945 according to allaboutlicenseplates. Moini lists ZV–ZZ for Cape May in 1939. |
 | US | ZV | prefix | letters | Cumberland County | New Jersey | no | ZV for Cumberland County 1949–1958 according to allaboutlicenseplates. |
-| US | AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| US | AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
+| US | AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| US | AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
 | US | LU | prefix | letters | Mercer County | New Jersey | no | Moini 1939: LA–LU for Mercer. allaboutlicenseplates: LU–LZ for Ocean. |
 | US | SI | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
 | US | SJ | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
-| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
+| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
 | US | WS | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
 | US | YA | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
 | US | YB | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
@@ -129580,7 +129619,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | US | 65 | prefix | numbers | Oglala Lakota County | South Dakota | yes | County number 1956–1975 and again since 1987; current. Wikipedia lists Shannon / Oglala Lakota; allaboutlicenseplates gives 2023 for the renaming. |
 | US | SN | prefix | letters | Oglala Lakota County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | US | Shannon | prefix | letters | Oglala Lakota County | South Dakota | no | County name on a sticker at the top, 1981–1986. The sticker period predates the renaming; Wikipedia gives Shannon. |
-| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975 and again since 1987; historical. County until 1983, then absorbed into Jackson County. |
+| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975; historical. County until 1983, then absorbed into Jackson County. The number was dropped when county numbers were reintroduced in 1987. |
 | US | WB | prefix | letters | Washabaugh County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | US | 67 | prefix | numbers | Todd County | South Dakota | yes | County number 1956–1975 and again since 1987; current. |
 | US | TD | prefix | letters | Todd County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
@@ -129992,12 +130031,12 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | YE | ١٧ | prefix | numbers | Al Mahrah | Yemen | no | Eastern Arabic digits on the plate; Western equivalent: 17. Numeric code. Separate plates bearing المهرة and the letter M. |
 | YE | ١٨ | prefix | numbers | Al Jawf | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 18. National format. |
 | YE | ١٩ | prefix | numbers | Amran | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 19. National format. |
-| YE | ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format. |
+| YE | ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format, insofar as it is still issued there. |
 | YE | ٢١ | prefix | numbers | Raymah | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 21. National format. |
 | YE | ٢٢ | prefix | numbers | Socotra | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 22. Socotra. National format, insofar as it is still issued there. |
 | YE | عدن | prefix | letters | Aden | Yemen | yes | On Aden plates since 2021, together with the English word Aden. Replaces the numeric code 3. Issued by the administration in Aden under the Southern Transitional Council; Republic of Yemen under international law. |
 | YE | Aden | prefix | letters | Aden | Yemen | yes | English name on Aden plates since 2021. |
-| YE | تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto, not a new national plate. |
+| YE | تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto by the governorate, not a newly introduced national format. |
 | YE | حضرموت | embedded | letters | Hadhramaut | Yemen | yes | Governorate name on Hadhramaut's own plates. |
 | YE | H | prefix | letters | Hadhramaut | Yemen | yes | Letter on the left-hand strip of Hadhramaut plates. The color of the strip indicates the vehicle class. |
 | YE | شبوة | embedded | letters | Shabwah | Yemen | yes | On Shabwa's own plates since February 2020. |
@@ -130115,7 +130154,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ZA | CCN | prefix | letters | Uitenhage | Cape Province | no | Historical, Cape Province. Eastern Cape. Also Despatch. Now part of Nelson Mandela Bay. |
 | ZA | CCR | prefix | letters | Victoria West | Cape Province | no | Historical, Cape Province. Northern Cape. Also Loxton and Vosburg. |
 | ZA | CCS | prefix | letters | Vryburg | Cape Province | no | Historical, Cape Province. North West. Also Reivilo. Formerly Stellaland and British Bechuanaland. |
-| ZA | CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Historical. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
+| ZA | CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
 | ZA | CCU | prefix | letters | Dordrecht | Cape Province | no | Historical, Cape Province. Eastern Cape |
 | ZA | CCV | prefix | letters | Butterworth | Cape Province | no | Historical, Cape Province. Eastern Cape. Later Transkei, code XB. |
 | ZA | CCY | prefix | letters | Umtata | Cape Province | no | Historical, Cape Province. Eastern Cape. Now Mthatha. Later Transkei, code XA. |
@@ -130364,7 +130403,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ZA | NOW | prefix | letters | Nquthu | Natal | no | Historical. Spelled Noledwe on the Afrikaans Wikipedia. Documented only there. |
 | ZA | NQ | prefix | letters | Nquthu | Natal | no | Historical. Only on the Afrikaans Wikipedia. Later NTU. |
 | ZA | NUC | prefix | letters | Utrecht | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
-| ZA | NUK | prefix | letters | Umzimkulu | Natal | no | Historical. Lower Umzimkulu. Only on the Afrikaans Wikipedia. |
+| ZA | NUK | prefix | letters | Lower Umzimkulu | Natal | no | Historical. Lower Umzimkulu district (Afrikaans: Onder-Umzimkulu). Only on the Afrikaans Wikipedia. |
 | ZA | NY | prefix | letters | Vryheid | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
 | ZA | OA | prefix | letters | Bethlehem | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OAB | prefix | letters | Reitz | Orange Free State | no | Historical, Orange Free State, until 1994. |
@@ -130392,7 +130431,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ZA | OHB | prefix | letters | Villiers | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OHS | prefix | letters | Harrismith | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OIC | prefix | letters | Warden | Orange Free State | no | Historical, Orange Free State, until 1994. |
-| ZA | OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. Letter code, not an ordinary local abbreviation. |
+| ZA | OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. The prefix spells the English word “oil”, because oil is produced from coal in Sasolburg. |
 | ZA | OJ | prefix | letters | Heilbron | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OK | prefix | letters | Hoopstad | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OKB | prefix | letters | Bultfontein | Orange Free State | no | Historical, Orange Free State, until 1994. |
@@ -130579,7 +130618,7 @@ The national format applies mainly in the northern areas under the Supreme Polit
 | ZM | F | embedded | letters | Mufulira | Copperbelt Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AFA to AFZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | G | embedded | letters | Chingola/Chililabombwe | Copperbelt Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AGA to AGZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | H | embedded | letters | Kabwe/Mumbwa | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AHA to AHZ. The heading on rendszam.guru wrongly gives Southern province; the districts of Kabwe and Mumbwa listed there are in Central. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | I | embedded | letters | Mkushi/Serenje | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AIA to AIZ. rendszam.guru later lists Luano and Chitambo. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | I | embedded | letters | Mkushi/Serenje | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AIA to AIZ. rendszam.guru additionally lists the districts of Luano and Chitambo, which were created later. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | J | embedded | letters | Livingstone/Kalomo | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AJA to AJZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | K | embedded | letters | Choma/Namwala | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AKA to AKZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | L | embedded | letters | Mazabuka | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: ALA to ALZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |

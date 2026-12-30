@@ -2,13 +2,13 @@
 
 129 entrées, toutes historiques. Aucun code géographique actuel.
 
-**Actuel :** Chaque province et chaque territoire attribue ses propres séries. Le nom de la province ou du territoire sur la plaque indique l'autorité compétente ; ce n'est pas un code régional, il n'est donc pas enregistré. Les séries des voitures particulières sont séquentielles à l'échelle nationale. L'Ontario, le Québec, la Saskatchewan, le Manitoba, l'Alberta, Newfoundland and Labrador, les Northwest Territories et le Nunavut n'ont aucun code de localité actuel dans les sources examinées.
+**Actuel :** Chaque province et chaque territoire attribue ses propres séries. Le nom de la province ou du territoire sur la plaque indique l'autorité compétente ; ce n'est pas un code régional, il n'est donc pas enregistré. Les séries des voitures particulières sont séquentielles à l'échelle de chaque province ou territoire. L'Ontario, le Québec, la Saskatchewan, le Manitoba, l'Alberta, Newfoundland and Labrador, les Northwest Territories et le Nunavut n'ont aucun code de localité actuel dans les sources examinées.
 
 **Codes historiques enregistrés :**
 - Nova Scotia 1931–1952 : premier chiffre 2–9 = groupe de comtés. Les plaques de 1952 sont restées valables jusqu'en 1956 ; les nouvelles plaques à partir de 1953 commençaient par 10.
 - New Brunswick 1931–1936 : préfixe alphabétique = bureau de délivrance. Les préfixes ont été supprimés en 1937 ; par la suite, les bureaux ont été approvisionnés par blocs de numéros.
 - Prince Edward Island 1993–1997 : K, P, Q = Kings, Prince, Queens County.
-- Québec : plaques de taxi avec numéro d'agglomération 01–57 de 1977 jusqu'à l'échange du 31 mars 2021. Les plaques des voitures particulières n'ont jamais porté de code de comté.
+- Québec : plaques de taxi avec numéro d'agglomération 01–57 de 1977 jusqu'à la fin du délai d'échange le 31 mars 2021. Les plaques des voitures particulières n'ont jamais porté de code de comté.
 - Yukon 1976–1981 : première lettre = lieu de délivrance.
 - British Columbia : préfixes de débordement 1941–1948, lettres de la série Totem 1952–1954, première lettre 1970–1972.
 - Alberta 1965 : première lettre J, K, L.

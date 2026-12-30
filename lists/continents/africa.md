@@ -80,7 +80,7 @@
 - 1955 to about 1996: format `Axx-00-00`. Portuguese Wikipedia and Viegas interpret the two letters after A as a zone. rendszam.guru interprets A and the second letter as the registration office; the source excludes K, Q and W as the second letter. In both interpretations, BB falls under Benguela.
 - Before 1955: initial letter; L for Luanda is documented.
 
-**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipalities was found, so no sample of them was included.
+**Not recorded:** CD, CC, GG, GP, CTT, OP and SP. Motorcycle codes denote municipalities; the decree gives only VNA as an example. No complete list of municipality codes was found, so no sample of them was included either.
 
 ## Gaps
 
@@ -168,7 +168,7 @@ Sources: [BW](../../sources/BW.md)
 
 ## Gaps
 
-rendszam.guru says that after the 1963 reform creating 22 provincettes, plates no longer carried any territorial indication. Wikipedia says that the Belgian style with provincial letters continued until 1979. No list of codes was found for 1963–1979 or for the 22 provincettes. The assignment of the blank 1958 cells appears only in this one table. Europlate gives T for Kasaï without a number range. A seller's description gives P for Léopoldville. rendszam.guru suspects that the first two digits on police plates are a provincial code, but gives no list. The 1996 decree describes motorcycle plates with two letters without saying whether these letters are the regional codes.
+rendszam.guru says that after the 1963 reform creating 22 provincettes, plates no longer carried any territorial indication. Wikipedia says that the Belgian style with provincial letters continued until 1979. No list of codes was found for 1963–1979 or for the 22 provincettes. The 1958 assignment, including that inferred from the blank cells, rests solely on the rendszam.guru table. Europlate gives T for Kasaï without a number range. A seller's description gives P for Léopoldville. rendszam.guru suspects that the first two digits on police plates are a provincial code, but gives no list. The 1996 decree describes motorcycle plates with two letters without saying whether these letters are the regional codes.
 
 Sources: [CD](../../sources/CD.md)
 
@@ -258,7 +258,7 @@ Sources: [CM](../../sources/CM.md)
 
 **Not recorded:** `FA` military, `CD` diplomats, `CMP` municipality of Praia, `PR CV` President, `G` at the end of government plates.
 
-**Gaps:** Author and Book Info marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.
+**Gaps:** The collector's list “Where's That Vehicle Come From?” marks `BR` and `MA` as uncertain. No official list of islands from the transport authority was retrieved.
 
 Sources: [CV](../../sources/CV.md)
 
@@ -288,7 +288,7 @@ Purely numeric since 1975: serial number, three-digit group (vehicle class and y
 - `59`–`69`: laid down in the Journal officiel of 15 July 2026, to be assigned from 1 January 2027. Not yet in use on 30 December 2026, hence `is_active: false`.
 - `91`–`94`: French département codes, 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B`: département codes, 1957–1963.
-- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`, `U`: letter prefixes from 1963 until the changeover in 1975.
+- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`: letter prefixes from 1963 until the changeover in 1975.
 
 ## Not recorded
 - `AL`: country identifier until 1951, not a regional code. The digit following it denoted series, not the three départements.
@@ -312,7 +312,7 @@ Since August 2008, private plates have carried digits and Arabic letters. The le
 Cairo and Giza have no fixed identifying letter. Cairo can be recognized by the format of three digits and three letters, Giza by four digits and two letters. They therefore do not appear as codes in the dataset.
 
 ## Dataset
-25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; since the early changeover, only the Arabic letters have appeared on the plate itself.
+25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; only the Arabic letters appear on the plate itself, as the Latin ones were dropped in the early period of the system introduced in 2008.
 
 ## Not recorded
 - Army, police, diplomats, customs plates.
@@ -349,7 +349,7 @@ Historical:
 ## Sahrawi plates
 Since 1976, private plates have carried the prefix `SH` and government plates `GSH`, followed by digits. Here `SH` is the country identifier on Sahrawi plates and at the same time the historical Spanish provincial code. `SH` is not listed as a separate active record because it denotes the whole territory and not a subregion.
 
-The German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
+The German Wikipedia and the English and Spanish Wikipedia pages on the plates of the Sahrawi Arab Democratic Republic describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
 
 ## Not recorded
 - `GSH`, Polisario military plates, `MIN` for MINURSO.
@@ -372,7 +372,7 @@ Sources: [EH](../../sources/EH.md)
 
 **Not recorded:** Category digits, government, police, military, diplomats, `B.A.E`.
 
-**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says whether the short form `ER` already appeared on civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
+**Gaps:** rendszam.guru gives the AOI code `MA` for Massawa, but says that some sources hold that it was never issued. It is therefore not included. Only Wikipedia, and not the colonial page on rendszam.guru, says that the short form `ER` already appeared on regular civilian plates before 1936. No regional code within Eritrea is documented in any of the sources retrieved.
 
 Sources: [ER](../../sources/ER.md)
 
@@ -451,13 +451,13 @@ Sources: [GM](../../sources/GM.md)
 
 # Guinea (GN)
 
-**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small characters on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list.
+**Current:** Arrêté A/2021/1118 of 18 May 2021 sets the regional codes: 01 Boké, 02 Conakry, 03 Faranah, 04 Kankan, 05 Kindia, 06 Labé, 07 Mamou, 08 Nzérékoré. The code appears in small characters on the right. French Wikipedia fills in only 01, 02 and 05; the Arrêté is authoritative, and English Wikipedia gives the same list as the Arrêté.
 
 **Historical 1994–2021:** Wikipedia documents only `RC` for Conakry. For 1994, Matriculas del Mundo gives the natural regions `GF`, `GM`, `HG`, `MG` and `RC`. World License Plates gives `BO`, `CO`, `NZ`, `MG`, `RC`. These letters are included, each with a source reference. The allocations partly contradict each other (natural region versus prefecture).
 
 **Historical 1986–1994:** Matriculas del Mundo: `CO`, `KA`, `KI`, `LA`, `NZ`.
 
-**Not recorded:** `CD`, `PAT`, `IT`, `HCR`, `EP`, government colours. The AOF identifier `G` and the territory code `4` denote French Guinea as a whole, not an internal region.
+**Not recorded:** `CD`, `PAT`, `IT`, `HCR`, `EP`, plates in the colours for government vehicles. The AOF identifier `G` and the territory code `4` denote French Guinea as a whole, not an internal region.
 
 **Gaps:** Which letter codes besides `RC` were actually issued between 1994 and 2021; the period of `BO`; whether `NZ` meant the natural region or the prefecture of Nzérékoré. French Wikipedia additionally lists Siguiri and Beyla without codes.
 
@@ -481,6 +481,8 @@ Sources: [GN](../../sources/GN.md)
 
 Djibloho, formed from Wele-Nzas in 2017, has no plate code in Wikipedia, OpenVan or globallicenseplates. rendszam.guru gives DJ; not included for lack of a second confirmation. According to rendszam.guru, no plates were issued on Annobón under the 1980 system. matriculasdelmundo mentions an early code GE; only rendszam.guru gives a more precise date.
 
+- **Unresolved:** Start of TEG. According to Spanish Wikipedia, TEG was introduced by an order of 30 September 1929; according to rendszam.guru, it replaced GE only in the mid-1930s. The order of 30 September 1929 published in the Gaceta de Madrid concerns only driving licences and names no code.
+
 Sources: [GQ](../../sources/GQ.md)
 
 ### Guinea-Bissau (GW)
@@ -493,7 +495,7 @@ Sources: [GQ](../../sources/GQ.md)
 
 **Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.
+**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese names of the regions these codes stood for.
 
 Sources: [GW](../../sources/GW.md)
 
@@ -667,7 +669,7 @@ Sources: [MG](../../sources/MG.md)
 **Vélomoteurs:** Leading regional digit, Bamako with `D`. The digits 2 to 20 are assigned to the table numbers in the same regulation. Digit 1 appears only as an example without a region name and is therefore not listed as a current vélomoteur code.
 
 **Historical:**
-- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. Where the digit now denotes a different region on vélomoteurs, the historical meaning is given in the notes. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
+- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. For digits 2 to 7, the historical meaning is given in the notes of the respective vélomoteur record. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
 - 1999–2024: suffix `MD` and `M1` to `M8`.
 
 **Not recorded:** State series `K`, diplomats. The AOF letter `F` and the territory code `3` denote French Sudan as a whole.
@@ -806,10 +808,10 @@ Before 1992 there were regional and city codes. The following are documented and
 - BA and LA, as given in a Wikipedia table, have not been adopted as separate civilian codes; in the current format, the state appears on the plate by name.
 
 ## Gaps
-- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, based solely on a vehicle having been photographed in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
+- There is no complete list of codes for the period before 1992. Not adopted: OO, only presumed to stand for Abuja; Z, documented only by a photo of a vehicle in Zaria; WAC, described as an Oyo plate but not identified as a locality code; OG…E for Ake Abeokuta, because the region and locality letters are documented only together; LAB, unidentified.
 - Not adopted from the 2010 list because the place given is ambiguous: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - The 2010 list assigns KAA to Oka or Akoko South and KAK to Ikare or Akoko North East. Later Ondo lists assign KAA to Ikare and KAK to Oka. The later assignment has been adopted as current; any earlier change of meaning is not listed separately as a historical record.
-- The only evidence as to whether EKD and DWN were still issued after 2011 comes from 2020 lists, not from an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
+- Continued issue of EKD and DWN after 2011 is documented only by 2020 lists, not by an official list of replacements. They are listed as historical because the 2025 and 2026 directories give AKA and SGD.
 - No complete official FRSC list of LGA codes could be retrieved.
 
 Sources: [NG](../../sources/NG.md)
@@ -826,7 +828,7 @@ Sources: [NG](../../sources/NG.md)
 
 **Not recorded:** `974D`, `974R` (observed), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` was skipped in the series and is not a regional code.
 
-**Gaps:** Until November 2000, a bill provided for `97A` and `97B` for a split. These codes were not issued. No municipality identifier found. No département code documented before 1950.
+**Gaps:** Until November 2000, a bill provided for a split into two départements. Francoplaque assumes that `97A` and `97B` would have been used for them. These codes were not issued. No municipality identifier found. No département code documented before 1950.
 
 Sources: [RE](../../sources/RE.md)
 
@@ -840,7 +842,7 @@ Sources: [RE](../../sources/RE.md)
 
 **Not recorded:** `CD`, `IT`, government series with `A`, motorcycle prefix `W`.
 
-**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. The only evidence as to whether `K` was actually issued comes from a single source.
+**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. Actual issue of `K` is documented by only a single source.
 
 Sources: [RW](../../sources/RW.md)
 
@@ -902,7 +904,7 @@ Sources: [SH](../../sources/SH.md)
 
 # Sierra Leone (SL)
 
-**Current:** Since 1999, a format of three letters and three digits, without a district prefix. German Wikipedia says that a two-character code of the registration office appears above `PR` or `COM`. No list of these codes was found. Hence no current codes in the array.
+**Current:** Since 1999, a format of three letters and three digits, without a district prefix. German Wikipedia says that a two-letter code of the registration office appears above `PR` or `COM`. No list of these codes was found. Hence no current codes in the array.
 
 **Historical:**
 - District prefixes until 1999; the lists from Statoids and Author and Book Info are identical. Olav confirms `WU` for Western Area Urban. According to Statoids, Sherbro Urban had no plate code.
@@ -912,7 +914,7 @@ Sources: [SH](../../sources/SH.md)
 
 **Not recorded:** `GV`, `NGO`, `CD`, dealers.
 
-**Gaps:** Current two-character registration office codes; complete list of the single-letter province codes; codes of the districts created after 1999, in case the old system continued locally.
+**Gaps:** Current two-letter registration office codes; complete list of the single-letter province codes; codes of the districts created after 1999, in case the old system continued locally.
 
 Sources: [SL](../../sources/SL.md)
 
@@ -947,7 +949,7 @@ Sources: [SN](../../sources/SN.md)
 
 **Not recorded:** `GD`, `POL`, military, diplomats, government plates of the member states, `HSS`, `PR`, `GT`.
 
-**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. As to whether Puntland still uses `PL` or `P`/`L` as a code after 2015, the page retrieved does not describe it as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
+**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. For Puntland after 2015, the page retrieved describes neither `PL` nor `P`/`L` as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
 
 Sources: [SO](../../sources/SO.md)
 
@@ -1098,7 +1100,7 @@ Sources: [TZ](../../sources/TZ.md)
 
 **Not recorded:** `P` in the series from 1952 (government), `UEB`, `LG`, `UG`, diplomats, military, current dealer plates.
 
-**Gaps:** For the period before 1952, `B` Bubulu, `L` Lira, `MI` Masindi and `T` Tororo appear only in Saben 1947; rendszam.guru calls `MI` doubtful. Saben 1960 attributes the embedded `J` to Masindi, rendszam.guru 1967 to Sebei. The tables from 1952 to 1963 list no `J`. Whether the dealer plates of 1986 and 1994 carried the old or the later abbreviations is hinted at on the index page only by the link to the pre-1952 list. The exact year of the change from the old abbreviations to the series with `U` lies between the 1947 directory and the date 1952 given by rendszam.guru; Saben 1960 describes the U series as current.
+**Gaps:** For the period before 1952, `B` Bubulu, `L` Lira, `MI` Masindi and `T` Tororo appear only in Saben 1947; rendszam.guru calls `MI` doubtful. Saben 1960 attributes the embedded `J` to Masindi, the rendszam.guru table for 1967 to Sebei. The tables from 1952 to 1963 list no `J`. Whether the dealer plates of 1986 and 1994 carried the old or the later abbreviations is hinted at on the index page only by the link to the pre-1952 list. The exact year of the change from the old abbreviations to the series with `U` lies between the 1947 directory and the date 1952 given by rendszam.guru; Saben 1960 describes the U series as current.
 
 Sources: [UG](../../sources/UG.md)
 
@@ -1150,7 +1152,7 @@ Sources: [ZA](../../sources/ZA.md)
 
 **Historical:** Northern Rhodesia and the 1964 series, prefix codes of the registration offices. Where the 1964 page gives only the province, the more precise name from the Northern Rhodesian table is used. From 1975 the same letter may have a different meaning; the records are distinguished by period and note.
 
-**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code confuse the third serial letter with the district.
+**Not recorded:** `ZP`, `PS`, `NRG`, `AB`, trailer `T`, diplomats. Amateur lists that read `AA` Lusaka or `AB` Lusaka Rural as a separate code treat the first letter, which is a serial letter, as part of the district code.
 
 **Gaps:** `EF`, `EV` and `EZ` appear in the tables without area names and have been omitted. `BG` and `MB` are mentioned, but with no meaning given. The English Wikipedia page contains no list of codes.
 
@@ -1160,7 +1162,7 @@ Sources: [ZM](../../sources/ZM.md)
 
 # Zimbabwe (ZW)
 
-**Current:** Since 2006, a format of three letters plus four digits, centralized and without a local code. From 1971 to 2006, a number series with a check letter; the last letter was a check digit, not a region.
+**Current:** Since 2006, a format of three letters plus four digits, centralized and without a local code. From 1971 to 2006, a number series with a check letter; the last letter was a check character, not a region.
 
 **Historical:** The registration offices of Southern Rhodesia and Rhodesia used a letter until the 1971 series. Before 1959 it came at the start, and from 1959 after the national `R`. The offices were larger than districts and smaller than divisions; rendszam.guru does not know their exact extent.
 
@@ -1340,6 +1342,7 @@ Sources: [ZW](../../sources/ZW.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cape_Verde
 - https://matriculasdelmundo.com/cabo-verde.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
+- http://authorandbookinfo.com/kingkong/where/cv.htm
 
 ### Djibouti (DJ)
 
@@ -1424,6 +1427,7 @@ Sources: [ZW](../../sources/ZW.md)
 - https://www.thereporterethiopia.com/51124/
 - https://capitalethiopia.com/2026/12/13/ethiopia-lacks-reliable-national-count-of-vehicles-and-drivers-minister-says/
 - https://justice.gov.et/en/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/
+- https://rendszam.guru/data/eth/derg/index.html
 
 ### Gabon (GA)
 
@@ -1528,6 +1532,7 @@ Sources: [ZW](../../sources/ZW.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kenya
 - https://archive.org/details/sabens-directory-uganda-1947
 - https://archive.org/stream/sabens-directory-uganda-1947/SabensDirectoryUganda1947_djvu.txt
+- https://www.oocities.org/motorcity/flats/2014/kenyaregistrations.html
 
 ### Comoros (KM)
 
@@ -1632,6 +1637,7 @@ Sources: [ZW](../../sources/ZW.md)
 - https://globallicenseplates.com/en/countries/mauritius/
 - https://globallicenseplates.com/en/countries/rodrigues-island/
 - http://worldlicenseplates.com/world/IN_MAUR.html
+- https://rendszam.guru/data/ms/years.html
 
 ### Malawi (MW)
 
@@ -1646,6 +1652,8 @@ Sources: [ZW](../../sources/ZW.md)
 - https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
+- https://www.malawilaws.com/regional-and-district-boundaries-and-place-names-subsidiary-legislation/
+- http://www.statoids.com/umw.html
 
 ### Mozambique (MZ)
 
@@ -1771,6 +1779,7 @@ Sources: [ZW](../../sources/ZW.md)
 - https://www.dna.nl/nigeria.htm
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
+- https://deltastate.gov.ng/about-delta/
 
 ### La Réunion (RE)
 
@@ -1781,6 +1790,8 @@ Sources: [ZW](../../sources/ZW.md)
 - https://francoplaque.fr/site_html/f_rec1f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://www.senat.fr/seances/s200011/s20001107/sc20001107062.html
+- https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/cp20001116a.html
 
 ### Rwanda (RW)
 
@@ -2347,10 +2358,10 @@ Sources: [ZW](../../sources/ZW.md)
 | CM | N | prefix | letters | Province du Nord | Cameroon | no | Historical, pre-1985 system. Europlate confirms N for the North Region. |
 | CM | O | prefix | letters | Province de l'Ouest | Cameroon | no | Historical, pre-1985 system. |
 | CM | W | prefix | letters | North-West and South-West Province | Cameroon | no | Historical, until 1985. rendszam.guru: shared code of the former British territories. kingkong allocates W to Sud-Ouest only. Europlate: W = Western Region, Buea, plate W 2326 A from 1963. |
-| CV | BR | prefix | letters | Brava | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. Author and Book Info puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
+| CV | BR | prefix | letters | Brava | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. The collector's list “Where's That Vehicle Come From?” puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
 | CV | BV | prefix | letters | Boa Vista | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | FG | prefix | letters | Fogo | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. |
-| CV | MA | prefix | letters | Maio | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. Author and Book Info puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
+| CV | MA | prefix | letters | Maio | Ilhas de Sotavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with S as the third letter. The collector's list “Where's That Vehicle Come From?” puts a question mark next to this code; the English Wikipedia and Matriculas del Mundo list it without reservation. |
 | CV | SA | prefix | letters | Santo Antão | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | SL | prefix | letters | Sal | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
 | CV | SN | prefix | letters | São Nicolau | Ilhas de Barlavento | yes | Island code since about 1993, format AB-12-CD. Before 1993, the island belonged to the group with B as the third letter. |
@@ -2500,11 +2511,11 @@ Sources: [ZW](../../sources/ZW.md)
 | EH | AOE | prefix | letters | África Occidental Española | Western Sahara | no | Historical, until 1951: Spanish code for Spanish West Africa. It also covered Ifni, not just what later became Western Sahara. Subsequently replaced by I and SHA respectively. Ifni is in the MA file. |
 | ER | ERITREA | prefix | letters | Eritrea | Eritrea | no | Historical. Italian colony, name written in full at the start of the plate. The English Wikipedia gives ERITREA, later ER. rendszam.guru describes the spelling Eritrea for the colony up to 1936. Source: Wikipedia Eritrea and Ethiopia; rendszam.guru, Colonia Eritrea. |
 | ER | ER | prefix | letters | Eritrea | Eritrea | no | Historical. Italian East Africa 1936–1941, Eritrea Governorate, format with an AOI field. The same abbreviation ER appears today on plates as the country identifier and is not a regional code. Source: rendszam.guru, AOI code table; Wikipedia. |
-| ER | አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with a trailing dot. Introduced in 1942 under British military administration and, according to rendszam.guru, in use into the 1980s. From 1952 Eritrea was an Ethiopian region; the code is therefore listed under ER, not under ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
+| ER | አሥ· | prefix | letters | Eritrea | Eritrea | no | Historical. Ge'ez code with a trailing dot. Introduced in 1942 under British military administration and, according to rendszam.guru, in use into the 1980s. From 1952 Eritrea was an Ethiopian region; the code is nevertheless listed under ER, not under ET. Source: rendszam.guru, British military administration and Ethiopian code tables. |
 | ER | አሥ | prefix | letters | Eritrea | Ethiopia | no | Historical. The same marking for Eritrea without the final dot. The Derg table states that the dot is missing from the 1983 series. Not the same code as አሥ·. Source: rendszam.guru, Derg code table. |
 | ET | AA | suffix | letters | Addis Ababa | Ethiopia | no | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አአ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Since 11 June 2026, Addis Ababa has been issuing new national ETH plates without a regional code. The regional code is therefore no longer regarded as being assigned for new registrations. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | AF | suffix | letters | Afar | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አፋ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
-| ET | AM | suffix | letters | Amhara | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Amhara started with ETH plates in several zones in September 2026. Whether regional codes are still issued there is not documented nationwide. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
+| ET | AM | suffix | letters | Amhara | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code አማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Amhara started with ETH plates in several zones in September 2026. Whether regional codes are still issued in Amhara is not documented. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | BG | suffix | letters | Benishangul-Gumuz | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ቤጉ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | DR | suffix | letters | Dire Dawa | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ድሬ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. rendszam.guru lists DR. OpenVan.camp lists DD; DD was not adopted because the detailed code table gives DR. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | GM | suffix | letters | Gambela | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ጋም after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
@@ -2514,38 +2525,38 @@ Sources: [ZW](../../sources/ZW.md)
 | ET | SM | suffix | letters | Somali | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ሶማ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | SP | suffix | letters | Southern Nations, Nationalities, and Peoples' Region | Ethiopia | no | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ጸሕ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. OpenVan.camp: the region was split up in 2020–2023; the code reportedly now appears only on old plates. Therefore not listed as active. Codes for the successor regions are not included in the lists retrieved. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
 | ET | TG | suffix | letters | Tigray | Ethiopia | yes | Series from 2002 until the changeover: Latin-script code on the right edge, Ge'ez code ትግ after the category digit. National ETH plates since 11 June 2026, starting in Addis Ababa; in December 2026 the rollout stood at about 10 percent. Outside the offices that have already changed over, regional plates can still be issued during the transition period. Source: rendszam.guru; transition: Capital Ethiopia, 13 December 2026, and OpenVan.camp. |
-| ET | ሐረ | prefix | letters | Hararge | Ethiopia | no | Historical. Empire from 1942, code derived from Harar. Retained under the Derg, the PDRE and the transitional government. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | መቀ | prefix | letters | Tigray | Ethiopia | no | Historical. Empire, code derived from Mekelle. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ነቀ | prefix | letters | Welega | Ethiopia | no | Historical. Empire, code derived from Nekemte. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አም | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. From 1965, after the seat was moved to Arba Minch. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አሰ | prefix | letters | Arsi | Ethiopia | no | Historical. Empire, code derived from Asela. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አአ | prefix | letters | Shewa, later also Addis Ababa | Ethiopia | no | Historical. Empire: Shewa, code derived from Addis Ababa. From 1981 Addis Ababa was a separate region, and the code remained. Until 2002. Not the same code as today's Latin AA; this is the Ge'ez spelling used in the older series. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ይር | prefix | letters | Sidamo | Ethiopia | no | Historical. Until 1978, code derived from Yirgalem. Afterwards አዋ. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ደማ | prefix | letters | Gojjam | Ethiopia | no | Historical. Empire, code derived from Debre Markos. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ደሴ | prefix | letters | Wello | Ethiopia | no | Historical. Empire, code derived from Dessie. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጎሬ | prefix | letters | Illubabor | Ethiopia | no | Historical. Until 1978, code derived from Gore. Afterwards መቱ. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ኀበ | prefix | letters | Bale | Ethiopia | no | Historical. From 1960, separated from Hararge. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጎን | prefix | letters | Begemder, later Gonder | Ethiopia | no | Historical. Empire: Begemder, later Gonder region. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጂማ | prefix | letters | Kaffa | Ethiopia | no | Historical. Empire, code derived from Jimma. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ጨን | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. Until 1965, code derived from Chencha. Afterwards አም. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | መቱ | prefix | letters | Illubabor | Ethiopia | no | Historical. From 1978, code derived from Metu. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | አዋ | prefix | letters | Sidamo | Ethiopia | no | Historical. From 1978, code derived from Awasa. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
-| ET | ዓሰ | prefix | letters | Assab | Ethiopia | no | Historical. A separate region from 1981, split off from Eritrea. The code denoted the Ethiopian region of Assab. Source: rendszam.guru. Imperial era: code at the beginning. Under the military government, the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ሐረ | prefix | letters | Hararge | Ethiopia | no | Historical. Empire from 1942, code derived from Harar. Retained under the Derg, the PDRE and the transitional government. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | መቀ | prefix | letters | Tigray | Ethiopia | no | Historical. Empire, code derived from Mekelle. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ነቀ | prefix | letters | Welega | Ethiopia | no | Historical. Empire, code derived from Nekemte. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አም | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. From 1965, after the seat was moved to Arba Minch. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አሰ | prefix | letters | Arsi | Ethiopia | no | Historical. Empire, code derived from Asela. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | አአ | prefix | letters | Shewa, later also Addis Ababa | Ethiopia | no | Historical. Empire: Shewa, code derived from Addis Ababa. From 1981 Addis Ababa was a separate region, and the code remained. Until 2002. Not the same code as today's Latin AA; this is the Ge'ez spelling used in the older series. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ይር | prefix | letters | Sidamo | Ethiopia | no | Historical. Until 1978, code derived from Yirgalem. Afterwards አዋ. Source: rendszam.guru. Code at the beginning, also under the military government; the preceding category digit was only introduced in 1983. |
+| ET | ደማ | prefix | letters | Gojjam | Ethiopia | no | Historical. Empire, code derived from Debre Markos. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ደሴ | prefix | letters | Wello | Ethiopia | no | Historical. Empire, code derived from Dessie. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጎሬ | prefix | letters | Illubabor | Ethiopia | no | Historical. Until 1978, code derived from Gore. Afterwards መቱ. Source: rendszam.guru. Code at the beginning, also under the military government; the preceding category digit was only introduced in 1983. |
+| ET | ኀበ | prefix | letters | Bale | Ethiopia | no | Historical. From 1960, separated from Hararge. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጎን | prefix | letters | Begemder, later Gonder | Ethiopia | no | Historical. Empire: Begemder, later Gonder region. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጂማ | prefix | letters | Kaffa | Ethiopia | no | Historical. Empire, code derived from Jimma. Until 2002. Source: rendszam.guru. Imperial era: code at the beginning. From 1983 the category digit preceded it, so the code was embedded; the prefix position of the imperial era is given here. |
+| ET | ጨን | prefix | letters | Gamu Gofa | Ethiopia | no | Historical. Until 1965, code derived from Chencha. Afterwards አም. Source: rendszam.guru. Imperial era: code at the beginning. |
+| ET | መቱ | prefix | letters | Illubabor | Ethiopia | no | Historical. From 1978, code derived from Metu. Until 2002. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
+| ET | አዋ | prefix | letters | Sidamo | Ethiopia | no | Historical. From 1978, code derived from Awasa. Until 2002. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
+| ET | ዓሰ | prefix | letters | Assab | Ethiopia | no | Historical. A separate region from 1981, split off from Eritrea. The code denoted the Ethiopian region of Assab. Source: rendszam.guru. Until 1982 the code was at the beginning. From 1983 the category digit preceded it, so the code was embedded; the earlier prefix position is given here. |
 | ET | AA | prefix | letters | Addis Abeba | Ethiopia | no | Historical. Italian East Africa 1936–1941, the capital only. The source does not specify whether its position on the plate was prefix or suffix; listed as a prefix of the colonial series. Source: rendszam.guru. |
 | ET | AM | prefix | letters | Governatorato di Amara | Ethiopia | no | Historical. Italian East Africa 1936–1941. Source: rendszam.guru. |
 | ET | GS | prefix | letters | Governatorato di Galla e Sidama | Ethiopia | no | Historical. Italian East Africa according to rendszam.guru. English Wikipedia gives OS for Oromo e Sidama. GS is included; OS is mentioned as a contradiction in the notes and is not listed as a second record. Source: rendszam.guru. |
 | ET | HA | prefix | letters | Governatorato di Harar | Ethiopia | no | Historical. Italian East Africa. Wikipedia spells it Harrar. Source: rendszam.guru. |
 | ET | SC | prefix | letters | Governatorato dello Scioa | Ethiopia | no | Historical. Italian East Africa. Addis Ababa had its own code, AA. Source: rendszam.guru. |
-| GA | G1 | embedded | alphanumeric | Estuaire | Gabon | no | Historical until 2013, format 1234 G1 A. Wikipedia writes Gouna for G4; this refers to Ngounié. |
+| GA | G1 | embedded | alphanumeric | Estuaire | Gabon | no | Historical until 2013, format 1234 G1 A. |
 | GA | G2 | embedded | alphanumeric | Haut-Ogooué | Gabon | no | Historical, until 2013. |
 | GA | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabon | no | Historical, until 2013. |
-| GA | G4 | embedded | alphanumeric | Ngounié | Gabon | no | Historical, until 2013. |
+| GA | G4 | embedded | alphanumeric | Ngounié | Gabon | no | Historical, until 2013. Wikipedia writes Gouna for G4; this refers to Ngounié. |
 | GA | G5 | embedded | alphanumeric | Nyanga | Gabon | no | Historical, until 2013. |
 | GA | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabon | no | Historical, until 2013. |
 | GA | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabon | no | Historical, until 2013. |
 | GA | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabon | no | Historical, until 2013. |
 | GA | G9 | embedded | alphanumeric | Woleu-Ntem | Gabon | no | Historical, until 2013. |
-| GA | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Historical, city code. kingkong and matriculasdelmundo, the latter for 1972–1989. |
+| GA | GL1 | embedded | alphanumeric | Libreville | Estuaire | no | Historical, city code. kingkong and matriculasdelmundo (the latter for 1972–1989). |
 | GA | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | no | Historical, city code. Only kingkong. |
 | GA | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | no | Historical, city code. Only kingkong. The source spells it Lambraéné. |
 | GA | GM4 | embedded | alphanumeric | Mouila | Ngounié | no | Historical, city code. Only kingkong. |
@@ -2696,24 +2707,24 @@ Sources: [ZW](../../sources/ZW.md)
 | GQ | L | suffix | letters | Litoral | Río Muni | no | Historical, in the 1980 system: suffix after the prefix RM. |
 | GQ | WN | suffix | letters | Wele-Nzas | Río Muni | no | Historical, in the 1980 system: suffix after the prefix RM. Later kept in use as a prefix. |
 | GW | CA | suffix | letters | Bissau | Guinea-Bissau | no | Historical: Author and Book Info, Centro Autónomo Bissau. German Wikipedia says that two letters have stood for the region since 1989, but gives no list. |
-| GW | E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Portuguese administrative designation in the source: East. |
+| GW | E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Designation in the English-language source: East. |
 | GW | N | suffix | letters | Norte | Guinea-Bissau | no | Historical: final letter N for the North, main town Teixeira Pinto according to the collector's list. |
 | GW | S | suffix | letters | Sul | Guinea-Bissau | no | Historical: final letter S for the South, main town Bolama according to the collector's list. |
 | IO | BIOT | prefix | letters | British Indian Ocean Territory | United Kingdom | no | On police and customs plates, photographed as BIOT 2, BIOT 3, BIOT 5 and BIOT 8. The police photo is dated 21 October 2008. A triangular plate shows B.I.O.T. below DIEGO GARCIA. Ongoing new issue not officially documented. No British regional system. The Chagos treaty with Mauritius of 22 May 2025 is not in force. ISO remains IO. |
 | IO | DG | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | On contractor plates, format DG- followed by digits. Documented by DG-93307 and DG-94516; the second photo is labelled 2006 in the gallery. Ongoing issue not documented. |
-| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name above the number, on two lines DIEGO and GARCIA above 10. Francoplaque lists the plate under “before 1984”. At the top of the plate, recorded here as a prefix. |
+| IO | DIEGO GARCIA | prefix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name on two lines (DIEGO above GARCIA), with the number 10 below. Francoplaque lists the plate under “before 1984”. At the top of the plate, recorded here as a prefix. |
 | IO | DIEGO GARCIA | suffix | letters | Diego Garcia | British Indian Ocean Territory | no | Place name below the number. 1970s bicycle plate with 7670. Plate NGC-1 with DIEGO GARCIA '05 below. Ongoing issue not documented. |
 | KE | A | prefix | letters | Mombasa Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Saben 1947/48. |
 | KE | B | prefix | letters | Nairobi Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru: Nairobi in the order B, T, H, W. Also Saben and Wikipedia. |
 | KE | C | prefix | letters | Nakuru Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | D | prefix | letters | Kericho Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
-| KE | E | prefix | letters | Kisumu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Wikipedia. Saben writes Kisumu. |
+| KE | E | prefix | letters | Kisumu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | F | prefix | letters | Eldoret Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | G | prefix | letters | Nyeri Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | H | prefix | letters | Nairobi Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | J | prefix | letters | Kitale Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | K | prefix | letters | Fort Hall Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Saben: Fort Hall. Wikipedia gives Murang'a (Fort Hall). |
-| KE | L | prefix | letters | Kisii Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru and Wikipedia. Saben writes Kisii. |
+| KE | L | prefix | letters | Kisii Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | M | prefix | letters | Eldama Ravine | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. Only Saben's Commercial Directory 1947/48. rendszam.guru and Wikipedia do not list M. |
 | KE | N | prefix | letters | Kiambu Registration District | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. rendszam.guru, Saben, Wikipedia. |
 | KE | P | prefix | letters | Rumuruti | Kenya | no | Historical, series from about 1920, one letter plus number. The codes denoted registration districts, not present-day counties. Only Saben's Commercial Directory 1947/48. rendszam.guru and Wikipedia do not list P. |
@@ -2770,9 +2781,9 @@ Sources: [ZW](../../sources/ZW.md)
 | KE | KV | embedded | letters | Nairobi Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1978. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KE | KJ | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1966. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KE | KL | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1967. A few series went to Eldoret and Kitale; which ones is unknown. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KS | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from late 1979, with the unused numbers not tied to a district. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KT | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from mid-1981. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
-| KE | KU | embedded | letters | Kisumu Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Centralized from September 1982. Regional until 1980, thereafter centralized and not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KS | embedded | letters | Nakuru Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. According to the rendszam.guru code table, the unused numbers of this series were issued centrally from late 1979, not tied to an area; Wikipedia dates the centralization to 1980. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KT | embedded | letters | Mombasa Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Regional until 1980. According to rendszam.guru, the unused numbers of this series were issued centrally from mid-1981, not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
+| KE | KU | embedded | letters | Kisumu Registration District | Kenya | no | Historical, series from 1950, format K plus area letter plus series letter plus number. The leading K is the country identifier. From 1977. Regional until 1980. According to rendszam.guru, the unused numbers of this series were issued centrally from September 1982, not tied to an area. Source: rendszam.guru, code table of the series; Kenya index 1964 and 1980; Wikipedia. |
 | KM | 71 | suffix | numbers | Ndzuwani (Anjouan) | Comoros | yes | Since the series of around 1993. The last two digits correspond to the telephone area code. Sources: rendszam.guru, kingkong, Comoresinfos 2012. |
 | KM | 72 | suffix | numbers | Mwali (Mohéli) | Comoros | yes | Since the series of around 1993. Sources: rendszam.guru, kingkong. |
 | KM | 73 | suffix | numbers | Ngazidja (Grande Comore) | Comoros | yes | Since the series of around 1993. On Grande Comore, 999 Z 73 was followed by the series 001 AA 73. Sources: rendszam.guru, Comoresinfos 2012. |
@@ -2783,7 +2794,7 @@ Sources: [ZW](../../sources/ZW.md)
 | KM | NDC | suffix | letters | Ndzuwani (Anjouan) | Comoros | no | Temporary 1978 series. Source: rendszam.guru. |
 | KM | NGC | suffix | letters | Ngazidja (Grande Comore) | Comoros | no | Temporary 1978 series. Source: rendszam.guru. |
 | KM | C | suffix | letters | Comores | Comoros | no | Colonial period: the Comoros were a dependency within Madagascar; plates with the suffix C. Also applied on Mayotte, which is now recorded under FR. Source: rendszam.guru, codes of the colony of Madagascar. |
-| LS | A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, thereafter M in addition. Other sources continue to list A. |
+| LS | A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, M from 2013. Other sources continue to list A. |
 | LS | LA | prefix | letters | Maseru | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Maseru. |
 | LS | BA | prefix | letters | Maseru | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Maseru. |
 | LS | B | prefix | letters | Butha-Buthe | Lesotho | yes | District letter since 1979. Main town: Butha-Buthe. |
@@ -2811,7 +2822,7 @@ Sources: [ZW](../../sources/ZW.md)
 | LS | LJ | prefix | letters | Mokhotlong | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Mokhotlong. |
 | LS | BJ | prefix | letters | Mokhotlong | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Mokhotlong. |
 | LS | K | prefix | letters | Thaba-Tseka | Lesotho | yes | District letter. The district of Thaba-Tseka was created in 1980 and is absent from the BA–BJ and LA–LJ series. |
-| LS | M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013, after the A series ran out. Not included in the other lists retrieved. |
+| LS | M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013 (previously A). Not included in the other lists retrieved. |
 | LY | 1 | prefix | numbers | Sabha | Sabha | yes | Municipality code at the start of the plate, series in use since 2013. The same municipality number was already in use in 1998–2012; at that time, it was additionally preceded by a subdistrict code. |
 | LY | 2 | prefix | numbers | Bayda | Jabal al Akhdar | yes | Municipality code at the start of the plate, series in use since 2013. The same municipality number was already in use in 1998–2012; at that time, it was additionally preceded by a subdistrict code. |
 | LY | 3 | prefix | numbers | Misrata | Misrata | yes | Municipality code at the start of the plate, series in use since 2013. The same municipality number was already in use in 1998–2012; at that time, it was additionally preceded by a subdistrict code. |
@@ -3100,8 +3111,8 @@ Sources: [ZW](../../sources/ZW.md)
 | MR | 10 | suffix | numbers | Guidimaka | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. The decree and German Wikipedia spell it Guidimaka. |
 | MR | 11 | suffix | numbers | Tiris Zemmour | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
 | MR | 12 | suffix | numbers | Inchiri | Mauritania | yes | Suffix, two digits for the region of residence. Introduced by Decree 80-104 of 30 June 1980, annex with codes 00 to 12. |
-| MU | R | embedded | letters | Rodrigues | Mauritius | yes | Since the 1992 series, R has stood between the number and the month code, e.g. 26 R MY 16. For imported vehicles, motorcycles also carry RZ. The R may erroneously appear after the month code and remains valid. Sources: rendszam.guru, plateatlas, globallicenseplates. |
-| MU | RZ | embedded | letters | Rodrigues | Mauritius | yes | Rodrigues, imported motorcycles: RZ before the year letter. Source: rendszam.guru. |
+| MU | R | embedded | letters | Rodrigues | Mauritius | yes | Since the 1992 series, R has stood between the number and the month code, e.g. 26 R MY 16. Imported motorcycles also carry RZ. The R may erroneously appear after the month code and remains valid. Sources: rendszam.guru, plateatlas, globallicenseplates. |
+| MU | RZ | embedded | letters | Rodrigues | Mauritius | yes | Rodrigues, imported motorcycles: motorcycles have their own format without a month code or year digits; RZ stands between the number and the year letter. Source: rendszam.guru. |
 | MU | ROD | prefix | letters | Rodrigues | Mauritius | no | Historical special series ROD plus number, from the colonial era until the changeover. Reopened in 2013 for numbers of the old series not yet assigned, now only as a purchasable series. Source: rendszam.guru. |
 | MW | B | prefix | letters | Southern Region | Malawi | yes | Official regional series. The second letter is a series letter, not a separate district. Listed as B series in the Second Schedule. rendszam.guru assigns B* to Blantyre district; the form additionally lists BT for Blantyre. |
 | MW | CA | prefix | letters | Central Region | Malawi | yes | In the Second Schedule as the regional series of the Central Region. rendszam.guru states that the series is exhausted and has been replaced by B*. The Schedule still lists CA; it is therefore listed as active, and the contradiction remains. |
@@ -3121,7 +3132,7 @@ Sources: [ZW](../../sources/ZW.md)
 | MW | SA | prefix | letters | Salima | Malawi | yes | District code according to the Second Schedule. |
 | MW | DZ | prefix | letters | Dedza | Malawi | yes | District code according to the Second Schedule. |
 | MW | NU | prefix | letters | Ntcheu | Malawi | yes | District code according to the Second Schedule. Ncheu until 1971. |
-| MW | MH | prefix | letters | Mangochi | Malawi | yes | District code according to the Second Schedule. Renamed from Fort Johnson in 1971. |
+| MW | MH | prefix | letters | Mangochi | Malawi | yes | District code according to the Second Schedule. Renamed from Fort Johnston in 1971. |
 | MW | MHG | prefix | letters | Machinga | Malawi | yes | District code according to the Second Schedule. |
 | MW | ZA | prefix | letters | Zomba | Malawi | yes | District code according to the Second Schedule. |
 | MW | MN | prefix | letters | Mwanza | Malawi | yes | District since 1971, separated from Blantyre. Second Schedule. |
@@ -3135,7 +3146,7 @@ Sources: [ZW](../../sources/ZW.md)
 | MW | BLK | prefix | letters | Balaka | Malawi | yes | District since 1998, formed from Machinga. Second Schedule. |
 | MW | NN | prefix | letters | Neno | Malawi | yes | On form MVRA/01-2015 and on rendszam.guru. Neno is missing from the Second Schedule retrieved. District since 2003, formed from Mwanza. |
 | MW | CR | prefix | letters | Chiradzulu district | Malawi | no | Historical. Replaced by CZ in 1998. Temporarily not issued in 1969–1970, because the district was absorbed into Blantyre. Source: rendszam.guru. |
-| MW | FJ | prefix | letters | Fort Johnson district | Malawi | no | Historical until 1971, thereafter MH Mangochi. Nyasaland and Malawi. Source: rendszam.guru. |
+| MW | FJ | prefix | letters | Fort Johnston district | Malawi | no | Historical until 1971, thereafter MH Mangochi. Nyasaland and Malawi. Source: rendszam.guru. |
 | MW | CE | prefix | letters | Chinteche district | Nyasaland | no | Historical. Formed from West Nyasa in 1943, renamed Nkhata Bay in 1958 with the new code NB. Source: rendszam.guru. |
 | MW | CO | prefix | letters | Cholo district | Nyasaland | no | Historical. Later Thyolo, code TO. Source: rendszam.guru. |
 | MW | CS | prefix | letters | Central Shire district | Nyasaland | no | Historical until 1943, then absorbed into Blantyre. Source: rendszam.guru. |
@@ -3145,7 +3156,7 @@ Sources: [ZW](../../sources/ZW.md)
 | MW | LS | prefix | letters | Lower Shire district / Lower River district | Nyasaland | no | Historical. Alternative spelling of LR; it is unknown which form was issued. Source: rendszam.guru. |
 | MW | NN | prefix | letters | North Nyasa district | Nyasaland | no | Historical until 1943, then Karonga with code KA. Not the same code as the present-day Neno NN. Source: rendszam.guru. |
 | MW | PH | prefix | letters | Port Herald district | Nyasaland | no | Historical from 1938. Later Nsanje. In describing the division, the code table erroneously gives CK; the district's own record reads PH. Source: rendszam.guru. |
-| MW | SN | prefix | letters | South Nyasa district | Nyasaland | no | Historical until 1943, then Fort Johnson FJ. Source: rendszam.guru. |
+| MW | SN | prefix | letters | South Nyasa district | Nyasaland | no | Historical until 1943, then Fort Johnston FJ. Source: rendszam.guru. |
 | MW | US | prefix | letters | Upper Shire district | Nyasaland | no | Historical, until 1943. The successor districts Liwonde and Kasupe received codes that the source does not know. |
 | MW | WN | prefix | letters | West Nyasa district | Nyasaland | no | Historical until 1943, then Chinteche CE. Source: rendszam.guru. |
 | MZ | CA | suffix | letters | Província de Cabo Delgado | Mozambique | yes | Since the 2010 series, format AAA 999 XX. English Wikipedia and rendszam.guru give the same list. Cabo Delgado is CA; CD is not a provincial code. |
@@ -3494,7 +3505,7 @@ Sources: [ZW](../../sources/ZW.md)
 | NG | WWR | prefix | letters | Warri South | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | NG | GBJ | prefix | letters | Warri South West | Delta | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
 | NG | DET | prefix | letters | Ethiope West | Delta | no | Historical. Documented for Ethiope West (Oghara) in 2010 and 2020. Current lists give GRA. |
-| NG | DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibo) in 2010 and 2020. Current lists give AYB. |
+| NG | DNB | prefix | letters | Ika North East | Delta | no | Historical. Documented for Ika North East (Owa-Oyibu) in 2010 and 2020. Current lists give AYB. |
 | NG | WAR | suffix | letters | Warri South | Delta | no | Historical. Documented for Warri South in 2010. Current lists give WWR. |
 | NG | ENC | prefix | letters | Enugu | East Central | no | Historical. Documented for vehicles from Enugu in the former East Central Region, e.g. ENC 162. |
 | NG | AKL | prefix | letters | Abakaliki | Ebonyi | yes | Prefix since 2011; from 1992 to 2011, the same LGA code appeared at the end. |
@@ -4150,34 +4161,34 @@ Sources: [ZW](../../sources/ZW.md)
 | SL | WU | prefix | letters | Western Urban | Western Area | no | Historical, from about the 1970s to 1999: two letters at the beginning, the first for the province and the second for the district. Since 1999, no longer part of the ABC 123 series. |
 | SL | N | prefix | letters | Northern Province | Sierra Leone | no | Historical, until about 1970: a single initial letter. Matriculas del Mundo gives N for the northern region. |
 | SL | F | prefix | letters | Western Province | Sierra Leone | no | Historical, until about 1970: a single initial letter. Matriculas del Mundo gives F for Western Province, not W. |
-| SN | DK | suffix | letters | Dakar | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | DB | suffix | letters | Diourbel | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | FK | suffix | letters | Fatick | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | KA | suffix | letters | Kaffrine | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | KL | suffix | letters | Kaolack | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | KE | suffix | letters | Kédougou | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | KD | suffix | letters | Kolda | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | LG | suffix | letters | Louga | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | MT | suffix | letters | Matam | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2002. |
-| SN | SL | suffix | letters | Saint-Louis | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | SE | suffix | letters | Sédhiou | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
-| SN | TC | suffix | letters | Tambacounda | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | TH | suffix | letters | Thiès | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region code. Since 2019, on the right above the département digits. In 1989–2019 the same code appeared at the beginning of the blue plates. |
-| SN | 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Cap-Vert until 1984, thereafter Région de Dakar. Appears on the plate as a digit after the country letter S; also read as S1. |
+| SN | DK | suffix | letters | Dakar | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | DB | suffix | letters | Diourbel | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | FK | suffix | letters | Fatick | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | KA | suffix | letters | Kaffrine | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | KL | suffix | letters | Kaolack | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | KE | suffix | letters | Kédougou | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | KD | suffix | letters | Kolda | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | LG | suffix | letters | Louga | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | MT | suffix | letters | Matam | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2002. |
+| SN | SL | suffix | letters | Saint-Louis | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | SE | suffix | letters | Sédhiou | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. Region created in 2008. |
+| SN | TC | suffix | letters | Tambacounda | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | TH | suffix | letters | Thiès | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region code. Since 2019, on the right above the département number. In 1989–2019 the same code appeared at the beginning of the blue plates. |
+| SN | 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Cap-Vert until 1984, thereafter Région de Dakar. Appears on the plate as a digit after the country letter S; also read as S1. |
 | SN | 2 | embedded | numbers | Casamance | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Casamance. Remained in use after the 1984 division; no new codes for Kolda and Ziguinchor until 1989. |
 | SN | 3 | embedded | numbers | Diourbel | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Diourbel. |
-| SN | 4 | embedded | numbers | Fleuve | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Fleuve until 1984, thereafter Région de Saint-Louis. |
-| SN | 5 | embedded | numbers | Sénégal oriental | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Sénégal Oriental until 1984, thereafter Région de Tambacounda. |
-| SN | 6 | embedded | numbers | Sine-Saloum | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Sine-Saloum. Remained in use for the former territory after the 1984 division, until 1989. |
+| SN | 4 | embedded | numbers | Fleuve | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Fleuve until 1984, thereafter Région de Saint-Louis. |
+| SN | 5 | embedded | numbers | Sénégal oriental | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Sénégal Oriental until 1984, thereafter Région de Tambacounda. |
+| SN | 6 | embedded | numbers | Sine-Saloum | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région du Sine-Saloum. Remained in use for the former territory after the 1984 division, until 1989. |
 | SN | 7 | embedded | numbers | Thiès | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Thiès. |
 | SN | 8 | embedded | numbers | Louga | Sénégal | no | Historical 1960–1989. Format, e.g. 9999 S 1A: the region digit follows the country letter S. Région de Louga, created on 26 June 1976 from the north of Diourbel. |
-| SO | AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | SO | SX | prefix | letters | Saaxil | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SO | TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SO | TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | SO | JH | prefix | letters | Jowhar | Hirshabelle | yes | On Hirshabelle plates since November 2023. Two small letters before the year denote the place of issue. So far only JH for Jowhar is documented. Source: rendszam.guru, Hirshabelle. |
 | SO | P.L. | prefix | letters | Puntland | Somalia | no | Historical, 1998 series. On the plates, P.L. appeared before SOMALIYA or SOMALIA. Later Puntland series show the name written out in full, with no regional code in the number. Source: rendszam.guru, Puntland. |
 | SO | SOMALIA | prefix | letters | Somalia italiana | Somalia | no | Historical. Italian colony, name written out in full at the beginning. Wikipedia gives SOMALIA, later SOM. No subdivision by commissariati. Source: rendszam.guru, Colonia della Somalia Italiana; Wikipedia. |
@@ -4265,43 +4276,43 @@ Sources: [ZW](../../sources/ZW.md)
 | TZ | Z | prefix | letters | Zanzibar | Tanzania | yes | Active since 2008, format Z plus number plus series letters; a third series letter was added in 2025. The series from the 1930s onwards already began with Z, followed by series letters, not districts. Source: rendszam.guru, Zanzibar; Wikipedia. |
 | TZ | AR | prefix | letters | Arusha | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Arusha division. Thereafter Arusha Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | BK | prefix | letters | Bukoba | West Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Bukoba division. Thereafter Kagera Region, called West Lake Region until 1984. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | BO | prefix | letters | Bagamoyo | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Coast Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | CH | prefix | letters | Chunya | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | BO | prefix | letters | Bagamoyo | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Coast Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | CH | prefix | letters | Chunya | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | DO | prefix | letters | Dodoma | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Dodoma division. Thereafter Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | DS | prefix | letters | Dar es Salaam | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Dar es Salaam province. Thereafter Coast Region. Replaced by TD in the 1970s. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | DS | prefix | letters | Dar es Salaam | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Until 1966, Dar es Salaam province. Thereafter Coast Region. Replaced by TD in the 1970s. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | IR | prefix | letters | Iringa | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Iringa division. Thereafter Iringa Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KA | prefix | letters | Kilosa | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KA | prefix | letters | Kilosa | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | KG | prefix | letters | Kigoma | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Kigoma division. Thereafter Kigoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KI | prefix | letters | Kondoa-Irangi | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | KL | prefix | letters | Kilwa | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KI | prefix | letters | Kondoa-Irangi | Central province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. The area became part of Dodoma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | KL | prefix | letters | Kilwa | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | LD | prefix | letters | Lindi | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Lindi division. Not issued from 1966 to 1972, then used again for Lindi Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MB | prefix | letters | Mbeya | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mbeya division. Thereafter Mbeya Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | ME | prefix | letters | Masai | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MF | prefix | letters | Mafia | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | ME | prefix | letters | Masai | Northern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MF | prefix | letters | Mafia | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MG | prefix | letters | Morogoro | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Morogoro division. Thereafter Morogoro Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MH | prefix | letters | Mahenge | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. Only Saben's Commercial Directory 1947/48. rendszam.guru and kingkong do not list MH. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MI | prefix | letters | Masasi | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | MK | prefix | letters | Mikondani | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MH | prefix | letters | Mahenge | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Only Saben's Commercial Directory 1947/48. rendszam.guru and kingkong do not list MH. Source: Saben 1947. |
+| TZ | MI | prefix | letters | Masasi | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | MK | prefix | letters | Mikondani | Southern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MS | prefix | letters | Moshi | Northern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Moshi division. Thereafter Kilimanjaro Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MT | prefix | letters | Mtwara | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mtwara division. Thereafter Mtwara Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MU | prefix | letters | Musoma | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Musoma division. Thereafter Mara Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | MZ | prefix | letters | Mwanza | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Mwanza division. Thereafter Mwanza Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | PG | prefix | letters | Pangani | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RG | prefix | letters | Rungwe | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: Rungwe division, no longer issued after 1966. Saben 1947 and kingkong give the code RW for Rungwe, not RG. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RI | prefix | letters | Rufiji | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | RW | prefix | letters | Rungwe | Iringa province | no | Historical, until the 2007 national series. Format: two letters plus number. Saben 1947 and kingkong: RW Rungwe. rendszam.guru lists RW as Rukwa from 1971. This record covers the older attribution. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | PG | prefix | letters | Pangani | Tanga province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RG | prefix | letters | Rungwe | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. rendszam.guru: Rungwe division, no longer issued after 1966. Saben 1947 and kingkong give the code RW for Rungwe, not RG. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RI | prefix | letters | Rufiji | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | RW | prefix | letters | Rungwe | Iringa province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. Saben 1947 and kingkong: RW Rungwe. rendszam.guru lists RW as Rukwa from 1971. This record covers the older attribution. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | RW | prefix | letters | Rukwa | Tanzania | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: from 1971 for the newly formed Rukwa Region. kingkong still gives RW as Rungwe. Not the same record as RW Rungwe. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | SG | prefix | letters | Songea | Southern province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Songea division. Thereafter Ruvuma Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | SH | prefix | letters | Shinyanga | Lake province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | SH | prefix | letters | Shinyanga | Lake province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | SI | prefix | letters | Singida | Central province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Singida division. Thereafter Singida Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TA | prefix | letters | Tanga | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Tanga division. Thereafter Tanga Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TB | prefix | letters | Tabora | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. Until 1966, Tabora division. Thereafter Tabora Region. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | TD | prefix | letters | Dar es Salaam | Tanganyika | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: from the early 1970s, Coast and Dar es Salaam, after DS was exhausted. kingkong: TD Dar-es-Salaam. The later dealer series TD is a different code. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | TD | prefix | letters | Dar es Salaam | Tanganyika | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. rendszam.guru: from the early 1970s, Coast and Dar es Salaam, after DS was exhausted. kingkong: TD Dar-es-Salaam. The later dealer series TD is a different code. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | TZ | prefix | letters | Dar es Salaam and Pwani | Tanzania | no | Historical, until the 2007 national series. Format: two letters plus number. rendszam.guru: for Pwani and Dar es Salaam after TD was exhausted. kingkong reads TZ as Tanzania. The temporary TZ series of 1982 was a different use. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UF | prefix | letters | Ufipa | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UJ | prefix | letters | Ujiji | Western province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | UL | prefix | letters | Ulanga | Eastern province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
-| TZ | US | prefix | letters | Usambara | Tanga province | no | Historical, until the 2007 national series. Format: two letters plus number. No longer issued after 1966. kingkong: Usambara-Lushoto. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UF | prefix | letters | Ufipa | Western province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UJ | prefix | letters | Ujiji | Western province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | UL | prefix | letters | Ulanga | Eastern province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. Not in the 1947 Saben list. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
+| TZ | US | prefix | letters | Usambara | Tanga province | no | Historical; the system of area codes was in use until the 2007 national series. Format: two letters plus number. No longer issued after 1966. kingkong: Usambara-Lushoto. Source: rendszam.guru, Tanganyika code table; Saben 1947 where listed there; kingkong. |
 | TZ | ZNZ | prefix | letters | Zanzibar | Tanzania | no | Historical, from about 1980 to 2008. rendszam.guru: ZNZ for the island of Zanzibar. Europlate: the series ran from the 1980s until 2008 and was then replaced. Source: rendszam.guru, Zanzibar; Europlate blog 2013; Wikipedia. |
 | TZ | PBA | prefix | letters | Pemba | Zanzibar | no | Historical, until 2008. Wikipedia: older Pemba plates with PBA and four digits. Europlate: Pemba's separate marking was dropped with the 2008 series. rendszam.guru gives PBA for Pemba. Source: Wikipedia; Europlate; rendszam.guru. |
 | UG | A | prefix | letters | Arua | Northern province | no | Historical, pre-1952 system, letter or pair of letters at the beginning. West Nile district. rendszam.guru and Saben 1947. The dealer plates of 1986 and 1994 ended in these old area codes; the current dealer series has no district code. |
@@ -4452,7 +4463,7 @@ Sources: [ZW](../../sources/ZW.md)
 | ZA | CCN | prefix | letters | Uitenhage | Cape Province | no | Historical, Cape Province. Eastern Cape. Also Despatch. Now part of Nelson Mandela Bay. |
 | ZA | CCR | prefix | letters | Victoria West | Cape Province | no | Historical, Cape Province. Northern Cape. Also Loxton and Vosburg. |
 | ZA | CCS | prefix | letters | Vryburg | Cape Province | no | Historical, Cape Province. North West. Also Reivilo. Formerly Stellaland and British Bechuanaland. |
-| ZA | CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Historical. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
+| ZA | CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
 | ZA | CCU | prefix | letters | Dordrecht | Cape Province | no | Historical, Cape Province. Eastern Cape |
 | ZA | CCV | prefix | letters | Butterworth | Cape Province | no | Historical, Cape Province. Eastern Cape. Later Transkei, code XB. |
 | ZA | CCY | prefix | letters | Umtata | Cape Province | no | Historical, Cape Province. Eastern Cape. Now Mthatha. Later Transkei, code XA. |
@@ -4701,7 +4712,7 @@ Sources: [ZW](../../sources/ZW.md)
 | ZA | NOW | prefix | letters | Nquthu | Natal | no | Historical. Spelled Noledwe on the Afrikaans Wikipedia. Documented only there. |
 | ZA | NQ | prefix | letters | Nquthu | Natal | no | Historical. Only on the Afrikaans Wikipedia. Later NTU. |
 | ZA | NUC | prefix | letters | Utrecht | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
-| ZA | NUK | prefix | letters | Umzimkulu | Natal | no | Historical. Lower Umzimkulu. Only on the Afrikaans Wikipedia. |
+| ZA | NUK | prefix | letters | Lower Umzimkulu | Natal | no | Historical. Lower Umzimkulu district (Afrikaans: Onder-Umzimkulu). Only on the Afrikaans Wikipedia. |
 | ZA | NY | prefix | letters | Vryheid | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
 | ZA | OA | prefix | letters | Bethlehem | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OAB | prefix | letters | Reitz | Orange Free State | no | Historical, Orange Free State, until 1994. |
@@ -4729,7 +4740,7 @@ Sources: [ZW](../../sources/ZW.md)
 | ZA | OHB | prefix | letters | Villiers | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OHS | prefix | letters | Harrismith | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OIC | prefix | letters | Warden | Orange Free State | no | Historical, Orange Free State, until 1994. |
-| ZA | OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. Letter code, not an ordinary local abbreviation. |
+| ZA | OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. The prefix spells the English word “oil”, because oil is produced from coal in Sasolburg. |
 | ZA | OJ | prefix | letters | Heilbron | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OK | prefix | letters | Hoopstad | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | ZA | OKB | prefix | letters | Bultfontein | Orange Free State | no | Historical, Orange Free State, until 1994. |
@@ -4916,7 +4927,7 @@ Sources: [ZW](../../sources/ZW.md)
 | ZM | F | embedded | letters | Mufulira | Copperbelt Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AFA to AFZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | G | embedded | letters | Chingola/Chililabombwe | Copperbelt Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AGA to AGZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | H | embedded | letters | Kabwe/Mumbwa | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AHA to AHZ. The heading on rendszam.guru wrongly gives Southern province; the districts of Kabwe and Mumbwa listed there are in Central. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
-| ZM | I | embedded | letters | Mkushi/Serenje | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AIA to AIZ. rendszam.guru later lists Luano and Chitambo. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
+| ZM | I | embedded | letters | Mkushi/Serenje | Central Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AIA to AIZ. rendszam.guru additionally lists the districts of Luano and Chitambo, which were created later. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | J | embedded | letters | Livingstone/Kalomo | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AJA to AJZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | K | embedded | letters | Choma/Namwala | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: AKA to AKZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |
 | ZM | L | embedded | letters | Mazabuka | Southern Province | yes | Since 1975, format ATA 9999: the second letter is the area code; the first and third are serial letters. Third Schedule: ALA to ALZ. The 2017 series with the suffix ZM does not change the area code. Sources: Roads and Road Traffic Act, Third Schedule; rendszam.guru. |

@@ -6,4 +6,4 @@
 
 **Nicht erfasst:** `GD`, `POL`, Militär, Diplomaten, Regierungskennzeichen der Teilstaaten, `HSS`, `PR`, `GT`.
 
-**Lücken:** Weitere Ausgabeorte von Hirshabelle außer `JH` sind unbekannt. Die Codierung der Khaatumo-Tafeln seit Ende 2023 ist bei rendszam.guru unbekannt. Ob Puntland nach 2015 noch `PL` oder `P`/`L` als Code führt, ist auf der abgerufenen Seite nicht als Regionscode der Nummer beschrieben; die Serie 2015 ist `AA999`. Der von Wikipedia zitierte Somaliland-Standard-Artikel vom 10. September 2018 enthält im Abruf keine Codeliste; die sechs Codes stehen bei Wikipedia und rendszam.guru.
+**Lücken:** Weitere Ausgabeorte von Hirshabelle außer `JH` sind unbekannt. Die Codierung der Khaatumo-Tafeln seit Ende 2023 ist bei rendszam.guru unbekannt. Für Puntland beschreibt die abgerufene Seite nach 2015 weder `PL` noch `P`/`L` als Regionscode in der Nummer; die Serie 2015 ist `AA999`. Der von Wikipedia zitierte Somaliland-Standard-Artikel vom 10. September 2018 enthält im Abruf keine Codeliste; die sechs Codes stehen bei Wikipedia und rendszam.guru.

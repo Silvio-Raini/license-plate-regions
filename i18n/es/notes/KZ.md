@@ -9,6 +9,6 @@
 - Se omiten el gobierno, la policía, el ejército y los diplomáticos.
 
 **Lagunas / incertidumbres:**
-- Los decretos consultados no indican qué código recibieron los habitantes de los nuevos óblasts entre 2022 y julio de 2026.
+- Según el Ministerio del Interior (citado por zakon.kz), los códigos 18–20 se asignan en los nuevos óblasts desde septiembre de 2022; entre los decretos consultados, aparecen por primera vez en la Orden n.º 484 del 9 de julio de 2026.
 - Los códigos de tres dígitos para extranjeros utilizados hasta 2012 solo figuran en la Wikipedia en ruso. Allí, 605 y 617 se asignan cada uno a dos regiones.
 - Las abreviaturas soviéticas siguen la Wikipedia en ruso y en alemán. No se incluyen las abreviaturas divergentes de la Wikipedia en inglés (entre otras, ГУ, ЗК, КЩ, ЮК).

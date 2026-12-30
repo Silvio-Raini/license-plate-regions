@@ -19,7 +19,7 @@ Historical:
 ## Sahrawi plates
 Since 1976, private plates have carried the prefix `SH` and government plates `GSH`, followed by digits. Here `SH` is the country identifier on Sahrawi plates and at the same time the historical Spanish provincial code. `SH` is not listed as a separate active record because it denotes the whole territory and not a subregion.
 
-The German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
+The German Wikipedia and the English and Spanish Wikipedia pages on the plates of the Sahrawi Arab Democratic Republic describe the format `SH xx xxxx`, but do not say that the first two digits represent a region. Only matriculasdelmundo gives `40` for Laâyoune, and it marks `10` and `30` with question marks itself. These digits are therefore not included.
 
 ## Not recorded
 - `GSH`, Polisario military plates, `MIN` for MINURSO.

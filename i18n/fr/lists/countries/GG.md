@@ -31,4 +31,4 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | oui | Île d'Alderney ; AY suivi de quatre chiffres au maximum. Guernsey proprement dit n'utilise que des chiffres. |
+| AY | prefix | letters | Alderney | Bailliage de Guernesey | oui | Île d'Alderney ; AY suivi de quatre chiffres au maximum. Guernsey proprement dit n'utilise que des chiffres. |

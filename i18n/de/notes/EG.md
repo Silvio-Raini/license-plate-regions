@@ -6,7 +6,7 @@ Seit August 2008 tragen Privatschilder Ziffern und arabische Buchstaben. Die Buc
 Kairo und Gizeh haben keinen festen Kennbuchstaben. Kairo erkennt man am Format drei Ziffern und drei Buchstaben, Gizeh an vier Ziffern und zwei Buchstaben. Deshalb stehen sie nicht als Code im Datensatz.
 
 ## Datensatz
-25 Einträge, alle aktiv. Lateinische Entsprechungen der Verkehrsbehörde stehen in `notes`; auf dem Schild selbst stehen seit der frühen Umstellung nur die arabischen Buchstaben.
+25 Einträge, alle aktiv. Lateinische Entsprechungen der Verkehrsbehörde stehen in `notes`; auf dem Schild selbst stehen nur die arabischen Buchstaben, seit die lateinischen in der Anfangszeit des 2008 eingeführten Systems entfielen.
 
 ## Nicht erfasst
 - Armee, Polizei, Diplomaten, Zollschilder.

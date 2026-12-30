@@ -39,23 +39,23 @@
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | suffix | numbers | Dushanbe | Tadjikistan | non | Depuis 2010, en fin de plaque. Asia-Plus, 17 janvier 2023 : les combinaisons de lettres du code 01 à Douchanbé étaient épuisées et les nouvelles immatriculations ont reçu 10. Wikipédia en tadjik : 05 et 10 à partir de 2023. Wikipédia en anglais continue de répertorier 01 pour Douchanbé. |
-| 02 | suffix | numbers | Sughd Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : dans les régions, l'attribution de 02, 03 et 04 se poursuivait. |
-| 03 | suffix | numbers | Khatlon Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : l'attribution se poursuivait. |
+| 02 | suffix | numbers | Région de Sughd | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : dans les régions, l'attribution de 02, 03 et 04 se poursuivait. |
+| 03 | suffix | numbers | Région de Khatlon | Tadjikistan | oui | Depuis 2010, en fin de plaque. Asia-Plus 2023 : l'attribution se poursuivait. |
 | 04 | suffix | numbers | Gorno-Badakhshan | Tadjikistan | oui | Depuis 2010, en fin de plaque. Province autonome du Haut-Badakhchan. Asia-Plus 2023 : l'attribution se poursuivait. |
 | 05 | suffix | numbers | Dushanbe | Tadjikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en tadjik et Asia-Plus 2023 : toujours en usage. |
-| 06 | suffix | numbers | Sughd Region | Tadjikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en anglais et en russe. La courte page en tadjik n'indique que 02 pour Sughd. |
-| 07 | suffix | numbers | Districts of Republican Subordination | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
-| 08 | suffix | numbers | Districts of Republican Subordination | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
+| 06 | suffix | numbers | Région de Sughd | Tadjikistan | oui | Depuis 2010, en fin de plaque. Wikipédia en anglais et en russe. La courte page en tadjik n'indique que 02 pour Sughd. |
+| 07 | suffix | numbers | Districts de subordination républicaine | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
+| 08 | suffix | numbers | Districts de subordination républicaine | Tadjikistan | oui | Depuis 2010, en fin de plaque. Les sources consultées ne répartissent pas 07 et 08 entre l'ouest et l'est. |
 | 10 | suffix | numbers | Dushanbe | Tadjikistan | oui | Depuis janvier 2023 à la place de 01, car les combinaisons du code 01 étaient épuisées (Asia-Plus, Inspection d'État de la circulation). Wikipédia en russe et en tadjik. |
-| 20 | suffix | numbers | Sughd Region | Tadjikistan | non | Uniquement Wikipédia en russe et les catalogues fondés sur cette source. Les pages en anglais et en tadjik ainsi qu'Asia-Plus 2023 ne mentionnent pas 20. Il n'est pas confirmé qu'il soit actuellement attribué ; le code n'est donc pas répertorié comme actif. |
+| 20 | suffix | numbers | Région de Sughd | Tadjikistan | non | Uniquement Wikipédia en russe et les catalogues fondés sur cette source. Les pages en anglais et en tadjik ainsi qu'Asia-Plus 2023 ne mentionnent pas 20. Il n'est pas confirmé qu'il soit actuellement attribué ; le code n'est donc pas répertorié comme actif. |
 | 01 | suffix | numbers | Dushanbe | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. Le code 01 s'appliquait alors aussi aux districts de subordination républicaine. Même code numérique que dans la série introduite en 2010 ; entrée distincte, car 01 couvrait alors aussi les districts de subordination républicaine. |
-| 02 | suffix | numbers | Sughd Region | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
-| 03 | suffix | numbers | Khatlon Region | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
+| 02 | suffix | numbers | Région de Sughd | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
+| 03 | suffix | numbers | Région de Khatlon | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
 | 04 | suffix | numbers | Gorno-Badakhshan | Tadjikistan | non | Historique : 1996–2010 dans le champ de droite, avec РТ en dessous. |
 | ДБ | suffix | letters | Dushanbe | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. Wikipédia en russe indique ДБ pour les districts de subordination républicaine également. |
 | СБ | suffix | letters | Dushanbe | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique ; nom plus ancien : Stalinabad. Wikipédia en russe indique СБ pour les districts de subordination républicaine également. |
-| ЛБ | suffix | letters | Sughd Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, oblast de Leninabad. |
-| ХТ | suffix | letters | Khatlon Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, à partir de 1988. |
+| ЛБ | suffix | letters | Région de Sughd | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, oblast de Leninabad. |
+| ХТ | suffix | letters | Région de Khatlon | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, à partir de 1988. |
 | ГБ | suffix | letters | Gorno-Badakhshan | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique. |
-| КЮ | suffix | letters | Kulob Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
-| ТД | suffix | letters | Kurgan-Tyube Region | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. Wikipédia en anglais, en russe et en allemand : ТД. |
+| КЮ | suffix | letters | Région de Kulob | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. |
+| ТД | suffix | letters | Région de Kurgan-Tyube | Tadjikistan | non | Historique jusqu'en 1996, code cyrillique à la fin de la plaque. Soviétique, jusqu'en 1988. Wikipédia en anglais, en russe et en allemand : ТД. |

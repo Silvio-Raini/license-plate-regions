@@ -21,5 +21,5 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 - Madhya Pradesh: Wikipedia does not list `MP 23`–`MP 27`, `MP 29` or `MP 55`–`MP 59`.
 - Himachal subcodes of the form `HP 08AA` are included because Wikipedia lists them as separate office codes.
 - Complete pre-1989 three-letter district codes are missing except for Rajasthan and Kerala.
-- Whether every Odisha office number newly created after 2012 was still assigned under `OR` is not individually documented; the `OR` codes are based on the information that only the letters were replaced in the change to `OD`.
+- When `OR` changed to `OD` on 1 September 2012, Odisha had 31 RTO regions. The offices numbered 32 to 35 were set up only later; `OR 32` to `OR 35` appear only in unofficial lists and were never assigned, so they are not recorded.
 - Jammu and Kashmir, Ladakh and Arunachal Pradesh are disputed; the note is in `notes`.

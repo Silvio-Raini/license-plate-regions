@@ -53,7 +53,7 @@
 | AR | suffix | letters | Aranos | Hardap | oui | Bureau d'immatriculation actuel. |
 | B | suffix | letters | Bethanie | ǁKaras | oui | Bureau d'immatriculation actuel. S'écrit aussi Bethanien. |
 | BK | suffix | letters | Bukalo | Zambezi | oui | Depuis 2023. |
-| DV | suffix | letters | Divundu | Kavango East | oui | Depuis 2019. |
+| DV | suffix | letters | Divundu | Kavango oriental | oui | Depuis 2019. |
 | EN | suffix | letters | Eenhana | Ohangwena | oui | Bureau d'immatriculation actuel. |
 | G | suffix | letters | Grootfontein | Otjozondjupa | oui | Bureau d'immatriculation actuel. |
 | GO | suffix | letters | Gobabis | Omaheke | oui | Bureau d'immatriculation actuel. |
@@ -70,7 +70,7 @@
 | MA | suffix | letters | Maltahöhe | Hardap | oui | Bureau d'immatriculation actuel. |
 | MT | suffix | letters | Omuthiya | Oshikoto | oui | Depuis 2019. |
 | ND | suffix | letters | Ondangwa | Oshana | oui | Bureau d'immatriculation actuel. |
-| NK | suffix | letters | Nkurenkuru | Kavango West | oui | Depuis 2016. |
+| NK | suffix | letters | Nkurenkuru | Kavango occidental | oui | Depuis 2016. |
 | OA | suffix | letters | Okahao | Omusati | oui | Depuis 2022. |
 | OH | suffix | letters | Okahandja | Otjozondjupa | oui | Bureau d'immatriculation actuel. |
 | OJ | suffix | letters | Outjo | Kunene | oui | Bureau d'immatriculation actuel. |
@@ -83,7 +83,7 @@
 | OV | suffix | letters | Otavi | Otjozondjupa | oui | Bureau d'immatriculation actuel. |
 | R | suffix | letters | Rehoboth | Hardap | oui | Bureau d'immatriculation actuel. |
 | RC | suffix | letters | Ruacana | Omusati | oui | Depuis 2016. |
-| RU | suffix | letters | Rundu | Kavango East | oui | Bureau d'immatriculation actuel. |
+| RU | suffix | letters | Rundu | Kavango oriental | oui | Bureau d'immatriculation actuel. |
 | S | suffix | letters | Swakopmund | Erongo | oui | Bureau d'immatriculation actuel. |
 | SH | suffix | letters | Oshakati | Oshana | oui | Bureau d'immatriculation actuel. |
 | T | suffix | letters | Tsumeb | Oshikoto | oui | Bureau d'immatriculation actuel. |
@@ -121,7 +121,7 @@
 | SW | prefix | letters | Windhoek | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui W. |
 | SX | prefix | letters | Gobabis | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui GO. |
 | SY | prefix | letters | Omaruru | Sud-Ouest africain | non | Historique 1968–1990. Aujourd'hui OM. |
-| ECZ | prefix | letters | Caprivi Strip | Sud-Ouest africain | non | Historique. Caprivi, aujourd'hui région de Zambezi avec le code KM. |
+| ECZ | prefix | letters | Bande de Caprivi | Sud-Ouest africain | non | Historique. Caprivi, aujourd'hui région de Zambezi avec le code KM. |
 | W | prefix | letters | Windhoek | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. Préfixe sans lettre désignant le pays. |
 | L | prefix | letters | Lüderitz | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. |
 | R | prefix | letters | Rehoboth | Sud-Ouest africain | non | Historique jusqu'en 1968, avant le système S. |

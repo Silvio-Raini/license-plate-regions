@@ -32,7 +32,7 @@ In den meisten Gebieten kennzeichnet der erste Serienbuchstabe den Kreis (`posit
 - In der Wikipedia-Tabelle selbst widersprüchlich und deshalb weggelassen: AG K und AG O, DR D, KT J und KT S.
 - PG: Mamberamo Tengah und Yalimo ohne Buchstaben (`-*`). PS: Asmat und Mappi ohne Buchstaben.
 - Alte PA-Buchstaben der 2024 abgespaltenen Kreise sind in der aktuellen PA-Tabelle nicht mehr geführt und nicht rekonstruiert.
-- Perpol 7/2021 legt Mojokerto und Jombang unter W; die Schildtabellen und die englische Wikipedia legen sie unter S. Die Schildtabellen sind übernommen.
+- Perpol 7/2021 ordnet Mojokerto und Jombang W zu; die Schildtabellen und die englische Wikipedia ordnen sie S zu. Die Schildtabellen sind übernommen.
 - Ibu Kota Nusantara hat kein eigenes Kürzel in den geprüften Quellen; das Gebiet liegt unter KT.
 - Ob die Becak- und Kutschen-Kürzel 2026 noch neu ausgegeben werden, ist nicht gesondert bestätigt.
 

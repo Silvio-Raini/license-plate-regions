@@ -16,7 +16,7 @@ Desde agosto de 2008, las placas privadas llevan dígitos y letras árabes. Las 
 El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce por el formato de tres dígitos y tres letras, y Guiza por el de cuatro dígitos y dos letras. Por eso no figuran como código en el conjunto de datos.
 
 ## Conjunto de datos
-25 registros, todos activos. Los equivalentes latinos de la autoridad de tráfico figuran en `notes`; desde el temprano cambio de sistema, en la propia placa solo aparecen las letras árabes.
+25 registros, todos activos. Los equivalentes latinos de la autoridad de tráfico figuran en `notes`; en la propia placa solo aparecen las letras árabes, ya que las latinas se suprimieron en los primeros tiempos del sistema introducido en 2008.
 
 ## No registrado
 - Ejército, policía, diplomáticos, placas aduaneras.
@@ -64,8 +64,8 @@ El Cairo y Guiza no tienen una letra identificativa fija. El Cairo se reconoce p
 | ط ع | suffix | letters | Port Said | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T E. |
 | ط ص | suffix | letters | Ismailia | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T C. |
 | ط س | suffix | letters | Suez | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T S. |
-| ط ر | suffix | letters | Red Sea | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
-| ط أ | suffix | letters | North Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
-| ط ج | suffix | letters | South Sinai | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
+| ط ر | suffix | letters | Mar Rojo | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T R. |
+| ط أ | suffix | letters | Sinaí del Norte | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T A. |
+| ط ج | suffix | letters | Sinaí del Sur | Egipto | sí | Desde 2008. Primera letra ط, segunda letra para la gobernación. Equivalente latino: T G. |
 | ج هـ | suffix | letters | Matrouh | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G H. |
-| ج ب | suffix | letters | New Valley | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |
+| ج ب | suffix | letters | Nuevo Valle | Egipto | sí | Desde 2008. Primera letra ج, segunda letra para la gobernación. Equivalente latino: G B. |

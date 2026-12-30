@@ -45,5 +45,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Île Norfolk | oui | Figure actuellement sous la forme de l'inscription N·I ou N.I en haut des plaques jaunes ; le numéro d'ordre lui-même est purement numérique. Historiquement, de la Seconde Guerre mondiale à mars 1960, également utilisé comme préfixe devant le numéro, écrit NI ou en lettres superposées. position prefix, car le schéma ne prévoit pas de bande supérieure. |
-| N/I | prefix | letters | Norfolk Island | Île Norfolk | non | Historique, jusqu'en mars 1960, format N/I devant le numéro. Attesté uniquement sur dna.nl. |
+| NI | prefix | letters | Île Norfolk | Île Norfolk | oui | Figure actuellement sous la forme de l'inscription N·I ou N.I en haut des plaques jaunes ; le numéro d'ordre lui-même est purement numérique. Historiquement, de la Seconde Guerre mondiale à mars 1960, également utilisé comme préfixe devant le numéro, écrit NI ou en lettres superposées. position prefix, car le schéma ne prévoit pas de bande supérieure. |
+| N/I | prefix | letters | Île Norfolk | Île Norfolk | non | Historique, jusqu'en mars 1960, format N/I devant le numéro. Attesté uniquement sur dna.nl. |

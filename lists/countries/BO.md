@@ -22,7 +22,7 @@
 - Mercosur format: announced, but not generally introduced for ordinary vehicles. matriculasdelmundo mentions it only for certain international trucks since April 2017 and does not mention a department letter there.
 
 **Gaps:**
-- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and it has not been adopted as a single-item list.
+- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and this single example has not been included in the dataset.
 - Regarding the 1987 series, Gaja writes that O, Ñ and Q were not used. The department table on the same page and all other lists give O for Oruro.
 
 ## Sources

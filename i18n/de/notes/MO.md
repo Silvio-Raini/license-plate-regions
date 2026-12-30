@@ -1,7 +1,7 @@
 # Macau (MO)
 
 ## Aktuelles System
-Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
+Ein System für das ganze Gebiet; die Kennzeichen vergibt heute die Verkehrsbehörde (DSAT). Format zwei Buchstaben und zwei Ziffernpaare, etwa `AB-12-34`. Die Buchstaben sind laufende Serien und bezeichnen keinen Stadtteil. Macau ist seit 1999 Sonderverwaltungszone der Volksrepublik China.
 
 ## Datensatz
 - `M`: historischer Gebietskennbuchstabe.
@@ -14,4 +14,4 @@ Ein System für das ganze Gebiet, heute ausgestellt von der Verkehrsbehörde (DS
 
 ## Lücken
 - Für Coloane ist kein eigenes historisches Präfix belegt.
-- Das genaue Endjahr der Taipa-Schilder ist nur als „1960er Jahre“ belegt.
+- Das genaue Endjahr der Taipa-Schilder ist unbekannt; belegt ist nur der Zeitraum „1960er Jahre“.

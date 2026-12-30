@@ -16,7 +16,7 @@ Since 1 October 2024, a national seven-digit series without governorate names. T
 ## Dataset
 All 43 records are historical (`is_active: false`).
 - 14 governorate names of the 1997 series. Spelling follows ROADPOL and globallicenseplates. The English Wikipedia writes some names with a Persian yeh.
-- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated on 10 December 2024.
+- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024.
 - 15 codes of the Syrian Interim Government. Placed under the authority of Damascus on 30 January 2025. The territory was under Turkish occupation; Syria under international law. Plates were still sighted in August 2026.
 - Codes of the Autonomous Administration of North and East Syria. The transport authority in al-Hasakah suspended the issuing of plates on 31 August 2026.
 
@@ -44,9 +44,11 @@ Quneitra: large parts are under Israeli control; the Golan Heights have been ann
 - https://en.wikipedia.org/wiki/Syrian_Salvation_Government
 - https://hawarnews.com/en/hasakah-transport-directorate-suspends-services-ahead-of-integration-with-transport-ministry
 - https://hawarnews.com/en/delayed-transport-integration-leaves-hasakah-transactions-suspended
-- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
+- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/
 - https://www.reddit.com/r/LICENSEPLATES/comments/1xgtj43/various_plate_types_across_syria_22/
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
+- https://www.bamf.de/SharedDocs/Anlagen/DE/Behoerde/Informationszentrum/BriefingNotes/2025/Zusammenfassungen/briefingnotes-zf-hj-1-2025-syrien.pdf?__blob=publicationFile&v=3
+- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
 
 ## License plate codes
 
@@ -66,8 +68,8 @@ Quneitra: large parts are under Israeli control; the Golan Heights have been ann
 | ريف دمشق | prefix | letters | Rif Dimashq | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | السويداء | prefix | letters | As-Suwayda | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | طرطوس | prefix | letters | Tartus | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
-| IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
-| ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
+| IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
+| ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
 | AFR | prefix | letters | Afrin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to عفرين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | AHT | prefix | letters | Akhtarin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to اخترين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | BAB | prefix | letters | Al-Bab | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to الباب. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |

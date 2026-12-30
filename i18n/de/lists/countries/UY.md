@@ -19,7 +19,7 @@
 **Nicht erfasst:**
 - Sonderzeichenfolgen für Fahrzeugart oder Behörde (TX, OF, CD und weitere).
 - Der ausgeschriebene Ortsname auf älteren Schildern, etwa PANDO auf dem Schild 70-660 oder MELO auf dem Schild E M-55411, und der Municipio-Name unter Maldonado- und laut matriculasdelmundo auch Rocha-Kennzeichen: kein Code.
-- Die DGI-Liste „Códigos de Departamento y Localidad“. Montevideo ist dort V, auf Kennzeichen S. Fray Bentos ist dort FU, das Kennzeichenbeispiel ist JFB. Cerrillos ist dort CA, licenseplatemania setzt für Canelones den zweiten Buchstaben C. Pando ist dort NA, ein als in Pando ausgegebenes Schild lautet AGD 791. Juan Lacaze ist dort MA, licenseplatemania setzt auf älteren Colonia-Bussen F.
+- Die DGI-Liste „Códigos de Departamento y Localidad“. Montevideo ist dort V, auf Kennzeichen S. Fray Bentos ist dort FU, das Kennzeichenbeispiel ist JFB. Cerrillos ist dort CA, licenseplatemania setzt für Canelones den zweiten Buchstaben C. Pando ist dort NA, ein als in Pando ausgegeben beschriebenes Schild lautet AGD 791. Juan Lacaze ist dort MA, licenseplatemania setzt auf älteren Colonia-Bussen F.
 - Die Wahlserien der Municipios von Canelones (CAA, CDA und weitere) sind Serien der Credencial Cívica, keine Kennzeichencodes.
 
 **Lücken:**

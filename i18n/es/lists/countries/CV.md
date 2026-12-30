@@ -18,7 +18,7 @@
 
 **No registrado:** `FA` fuerzas armadas, `CD` diplomáticos, `CMP` municipio de Praia, `PR CV` presidente, `G` al final de las placas gubernamentales.
 
-**Lagunas:** Author and Book Info marca `BR` y `MA` como inciertos. No se ha consultado ninguna lista oficial de islas de la autoridad de transporte.
+**Lagunas:** La lista de coleccionista «Where's That Vehicle Come From?» marca `BR` y `MA` como inciertos. No se ha consultado ninguna lista oficial de islas de la autoridad de transporte.
 
 ## Fuentes
 
@@ -27,15 +27,16 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cape_Verde
 - https://matriculasdelmundo.com/cabo-verde.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
+- http://authorandbookinfo.com/kingkong/where/cv.htm
 
 ## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BR | prefix | letters | Brava | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. Author and Book Info pone un signo de interrogación junto a este código; Wikipedia en inglés y Matriculas del Mundo lo recogen sin reservas. |
+| BR | prefix | letters | Brava | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. La lista de coleccionista «Where's That Vehicle Come From?» pone un signo de interrogación junto a este código; Wikipedia en inglés y Matriculas del Mundo lo recogen sin reservas. |
 | BV | prefix | letters | Boa Vista | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |
 | FG | prefix | letters | Fogo | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. |
-| MA | prefix | letters | Maio | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. Author and Book Info pone un signo de interrogación junto a este código; Wikipedia en inglés y Matriculas del Mundo lo recogen sin reservas. |
+| MA | prefix | letters | Maio | Ilhas de Sotavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era S. La lista de coleccionista «Where's That Vehicle Come From?» pone un signo de interrogación junto a este código; Wikipedia en inglés y Matriculas del Mundo lo recogen sin reservas. |
 | SA | prefix | letters | Santo Antão | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |
 | SL | prefix | letters | Sal | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |
 | SN | prefix | letters | São Nicolau | Ilhas de Barlavento | sí | Código insular desde aproximadamente 1993, formato AB-12-CD. Antes de 1993, la isla pertenecía al grupo cuya tercera letra era B. |

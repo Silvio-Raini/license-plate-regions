@@ -41,11 +41,11 @@ Depuis 1998, la plaque privée commence par une lettre latine désignant le bure
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | B | prefix | letters | Beirut | Beirut | oui | Bureau d'immatriculation de Beyrouth. La lettre arabe ب figure en outre sur la plaque. |
-| Y | prefix | letters | Aley | Mount Lebanon | oui | Bureau d'immatriculation d'Aley. Wikipédia et globallicenseplates citent Y. La liste 2026 de matriculasdelmundo et le guide ROADPOL de 2023 ne citent pas Y. Aucune lettre arabe n'est indiquée pour Y dans les sources consultées. |
-| G | prefix | letters | Jounieh | Mount Lebanon | oui | Bureau d'immatriculation de Jounieh. La lettre arabe ج figure en outre sur la plaque. |
+| Y | prefix | letters | Aley | Mont-Liban | oui | Bureau d'immatriculation d'Aley. Wikipédia et globallicenseplates citent Y. La liste 2026 de matriculasdelmundo et le guide ROADPOL de 2023 ne citent pas Y. Aucune lettre arabe n'est indiquée pour Y dans les sources consultées. |
+| G | prefix | letters | Jounieh | Mont-Liban | oui | Bureau d'immatriculation de Jounieh. La lettre arabe ج figure en outre sur la plaque. |
 | N | prefix | letters | Nabatieh | Nabatieh | oui | Bureau d'immatriculation de Nabatieh. La lettre arabe ن figure en outre sur la plaque. |
-| O | prefix | letters | Ouzai | Mount Lebanon | oui | Bureau d'immatriculation d'Ouzai. La lettre arabe و figure en outre sur la plaque. |
-| S | prefix | letters | Sidon | South Lebanon | oui | Wikipédia et globallicenseplates attribuent S à Sidon. Le guide ROADPOL et matriculasdelmundo indiquent Sour/Tyre. Les deux localités se trouvent dans le gouvernorat du Liban-Sud. La lettre arabe س figure en outre sur la plaque. |
-| T | prefix | letters | Tripoli | North Lebanon | oui | Bureau d'immatriculation de Tripoli. La lettre arabe ط figure en outre sur la plaque. |
+| O | prefix | letters | Ouzai | Mont-Liban | oui | Bureau d'immatriculation d'Ouzai. La lettre arabe و figure en outre sur la plaque. |
+| S | prefix | letters | Sidon | Liban-Sud | oui | Wikipédia et globallicenseplates attribuent S à Sidon. Le guide ROADPOL et matriculasdelmundo indiquent Sour/Tyre. Les deux localités se trouvent dans le gouvernorat du Liban-Sud. La lettre arabe س figure en outre sur la plaque. |
+| T | prefix | letters | Tripoli | Liban-Nord | oui | Bureau d'immatriculation de Tripoli. La lettre arabe ط figure en outre sur la plaque. |
 | K | prefix | letters | Baalbek | Baalbek-Hermel | non | globallicenseplates : ancien code de Baalbek, actuellement non utilisé, gouvernorat de Baalbek-Hermel. Wikipédia cite le même code et rattache Baalbek au gouvernorat de la Bekaa. K manque dans le guide ROADPOL de 2023. |
 | Z | prefix | letters | Zahle | Beqaa | oui | Bureau d'immatriculation de Zahle. La lettre arabe ز figure en outre sur la plaque. |

@@ -29,12 +29,12 @@ Seit dem 1.4.2004 tragen die Schilder den Provinznamen zweimal: Khmer in der obe
 ## Nicht erfasst
 - Staatsschilder រដ្ឋ-01 bis រដ្ឋ-61 (Behörden und Provinzverwaltungen).
 - Polizei (នគរបាល), Königshaus, CD, ONG und OI.
-- Serienziffer und Buchstaben der Fahrzeugklasse.
+- Ziffer der Fahrzeugklasse und Serienbuchstaben.
 
 ## Lücken
 - 1994–2004: belegt ist nur die Abkürzung ភព für Phnom Penh. Eine vollständige Liste der damaligen Provinzabkürzungen fand sich nicht.
 - 1990–1994: die ersten beiden Khmer-Zeichen kennzeichneten die Provinz; die Zeichen selbst sind nicht vollständig belegt. Für Ausländer war PP für Phnom Penh in Gebrauch; eine vollständige Liste fehlt.
-- plateatlas führt die vollen Verwaltungsnamen (z. B. បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) und sagt selbst, dass noch kein Fotoabgleich erfolgt ist. Übernommen sind die Schildformen aus der Wikipedia-Tabelle, für Phnom Penh, Siem Reap und Kandal zusätzlich durch Fotos.
+- plateatlas führt die vollen Verwaltungsnamen (z. B. បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) und sagt selbst, dass noch kein Fotoabgleich erfolgt ist. Übernommen sind die Schildformen aus der Wikipedia-Tabelle, für Phnom Penh, Siem Reap und Kandal zusätzlich durch Fotos bestätigt.
 
 ## Quellen
 

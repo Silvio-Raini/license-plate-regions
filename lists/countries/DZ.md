@@ -20,7 +20,7 @@ Purely numeric since 1975: serial number, three-digit group (vehicle class and y
 - `59`–`69`: laid down in the Journal officiel of 15 July 2026, to be assigned from 1 January 2027. Not yet in use on 30 December 2026, hence `is_active: false`.
 - `91`–`94`: French département codes, 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B`: département codes, 1957–1963.
-- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`, `U`: letter prefixes from 1963 until the changeover in 1975.
+- `A`–`T`, excluding `I`, `N`, `O`, `P`, `Q`: letter prefixes from 1963 until the changeover in 1975.
 
 ## Not recorded
 - `AL`: country identifier until 1951, not a regional code. The digit following it denoted series, not the three départements.

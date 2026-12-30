@@ -39,16 +39,18 @@
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (amtliche Quelle, nicht abrufbar)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ## Kennzeichen
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | AK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Seit 2021; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Seit 2021 per MVS-Erlass 166 amtlich vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | TK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | MK | prefix | letters | Avtonomna Respublika Krym | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute auf Überführungs-, Wunsch- und Polizeikennzeichen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute amtlich für Überführungs-, Wunsch- und Polizeikennzeichen vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | AB | prefix | letters | Vinnytska oblast | Ukraine | ja |  |
 | KB | prefix | letters | Vinnytska oblast | Ukraine | ja |  |
 | IM | prefix | letters | Vinnytska oblast | Ukraine | ja | Seit 2023 |
@@ -179,7 +181,7 @@
 | IH | prefix | letters | Sevastopol | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | OH | prefix | letters | Sevastopol | Ukraine | nein | Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | PH | prefix | letters | Sevastopol | Ukraine | nein | Laut Registerauswertung (NAGLYAD) nie ausgegeben; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
-| 27 | prefix | numbers | Sevastopol | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute auf Überführungs-, Wunsch- und Polizeikennzeichen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
+| 27 | prefix | numbers | Sevastopol | Ukraine | nein | Numerischer Regionscode: früher auf den Kennzeichen 1995-2004, heute amtlich für Überführungs-, Wunsch- und Polizeikennzeichen vorgesehen; Völkerrechtlich Teil der Ukraine; seit 2014 von Russland besetzt. Seit Anfang 2014 werden keine ukrainischen Kennzeichen mehr für dieses Gebiet ausgegeben |
 | MM | prefix | letters | Vinnytska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch IM ersetzt |
 | OK | prefix | letters | Vinnytska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch PI ersetzt |
 | ME | prefix | letters | Kyivska oblast | Ukraine | nein | Historisch 2021-2023; per MVS-Erlass 354 durch EE ersetzt |

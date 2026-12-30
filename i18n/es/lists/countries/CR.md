@@ -41,7 +41,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Transporte en autobús, de estudiantes y especial: prefijo antes de B, p. ej. SJB. Taxi: después de la T, p. ej. TSJ, intercalado en esa posición. SEETAXI: después de SE, p. ej. SEA. Las placas privadas ABC-123 no llevan código de provincia. |
+| SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Transporte en autobús, de estudiantes y especial: prefijo antes de B, p. ej. SJB. Taxi: después de la T, p. ej. TSJ, intercalado en esa posición. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |
 | A | prefix | letters | Alajuela | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B, ejemplo AB. Taxi: después de T. SEETAXI: después de SE, ejemplo SEA. Las placas privadas ABC-123 no llevan código de provincia. |
 | C | prefix | letters | Cartago | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B. Taxi: después de T. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |
 | H | prefix | letters | Heredia | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B. Taxi: después de T. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |

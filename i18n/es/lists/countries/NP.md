@@ -23,7 +23,7 @@ Las 14 zonas se disolvieron en 2015. Las placas antiguas empiezan por el código
 ## Lagunas
 - Falta una lista completa de los números de las oficinas de transporte que figuran en la placa provincial en devanagari. Solo está documentado el ejemplo ०१ de Bagmati.
 - No hay constancia de abreviaturas de las otras seis provincias según el modelo de बा.प्र.
-- Los nombres numerados de provincias como प्रदेश १, de la época anterior a que recibieran nombre, no están documentados como lista de placas y no se han incluido.
+- Para los nombres numerados de provincias como प्रदेश १, de la época anterior a que recibieran nombre, no está documentada ninguna lista de las formas usadas en las placas; no se han incluido.
 - La cuestión de si en 2026 se siguen asignando placas provinciales en devanagari depende de la decisión judicial de la que se ha informado.
 
 ## Fuentes

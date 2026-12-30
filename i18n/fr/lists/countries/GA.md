@@ -38,16 +38,16 @@ Pour la Nyanga, l'Ogooué-Ivindo et l'Ogooué-Lolo dans le système de 1962, ren
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| G1 | embedded | alphanumeric | Estuaire | Gabon | non | Historique jusqu'en 2013, format 1234 G1 A. Wikipédia écrit Gouna pour G4 ; il s'agit de la Ngounié. |
+| G1 | embedded | alphanumeric | Estuaire | Gabon | non | Historique jusqu'en 2013, format 1234 G1 A. |
 | G2 | embedded | alphanumeric | Haut-Ogooué | Gabon | non | Historique jusqu'en 2013. |
 | G3 | embedded | alphanumeric | Moyen-Ogooué | Gabon | non | Historique jusqu'en 2013. |
-| G4 | embedded | alphanumeric | Ngounié | Gabon | non | Historique jusqu'en 2013. |
+| G4 | embedded | alphanumeric | Ngounié | Gabon | non | Historique jusqu'en 2013. Wikipédia écrit Gouna pour G4 ; il s'agit de la Ngounié. |
 | G5 | embedded | alphanumeric | Nyanga | Gabon | non | Historique jusqu'en 2013. |
 | G6 | embedded | alphanumeric | Ogooué-Ivindo | Gabon | non | Historique jusqu'en 2013. |
 | G7 | embedded | alphanumeric | Ogooué-Lolo | Gabon | non | Historique jusqu'en 2013. |
 | G8 | embedded | alphanumeric | Ogooué-Maritime | Gabon | non | Historique jusqu'en 2013. |
 | G9 | embedded | alphanumeric | Woleu-Ntem | Gabon | non | Historique jusqu'en 2013. |
-| GL1 | embedded | alphanumeric | Libreville | Estuaire | non | Historique, code de ville. kingkong et matriculasdelmundo, ce dernier pour 1972–1989. |
+| GL1 | embedded | alphanumeric | Libreville | Estuaire | non | Historique, code de ville. kingkong et matriculasdelmundo (ce dernier pour 1972–1989). |
 | GD2 | embedded | alphanumeric | Moanda | Haut-Ogooué | non | Historique, code de ville. Uniquement kingkong. |
 | GR3 | embedded | alphanumeric | Lambaréné | Moyen-Ogooué | non | Historique, code de ville. Uniquement kingkong. La source écrit Lambraéné. |
 | GM4 | embedded | alphanumeric | Mouila | Ngounié | non | Historique, code de ville. Uniquement kingkong. |

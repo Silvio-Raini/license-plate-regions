@@ -18,7 +18,7 @@
 
 **Lacunes :**
 - Pour Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol et la plaque actuelle d'Airai, aucun code alphabétique ni aucun en-tête cité n'est attesté dans les sources lues.
-- Hatohobei : Wikipédia en anglais indique qu'il n'existe que des plaques gouvernementales ; le site en espagnol estime qu'il n'y a actuellement aucune plaque.
+- Hatohobei : Wikipédia en anglais indique qu'il n'existe que des plaques gouvernementales ; l'aperçu en espagnol matriculasdelmundo.com estime qu'il n'y a actuellement aucune plaque.
 - Koror : 2K et le schéma chiffre–K–quatre chiffres se contredisent.
 - NIS ne figure que dans une seule source.
 
@@ -49,4 +49,4 @@
 | State of Peleliu | prefix | letters | Peleliu | Palaos | oui | Wikipédia en allemand : en-tête State of Peleliu. |
 | Ngeremlengui State | prefix | letters | Ngeremlengui | Palaos | oui | Wikipédia en anglais : en-tête Ngeremlengui State. |
 | AIRAI | prefix | letters | Airai | Palaos | non | Aperçu en espagnol : jusqu'en 1986, AIRAI figurait en haut. L'en-tête de la plaque actuelle d'Airai n'y est pas cité. |
-| Republic of Palau | prefix | letters | Republic of Palau | Palaos | non | Wikipédia en anglais : plaques nationales des années 1990 portant Charm of Micronesia. Ensuite, la délivrance est de nouveau assurée par les États. |
+| Republic of Palau | prefix | letters | République des Palaos | Palaos | non | Wikipédia en anglais : plaques nationales des années 1990 portant Charm of Micronesia. Ensuite, la délivrance est de nouveau assurée par les États. |

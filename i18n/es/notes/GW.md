@@ -6,4 +6,4 @@
 
 **Época colonial:** La letra `G` identificaba a la Guinea Portuguesa en su conjunto, no a una región interna. No incluida.
 
-**Lagunas:** correspondencia actual de las letras; periodo en que estuvieron vigentes `CA`/`E`/`N`/`S`; nombres oficiales portugueses de las regiones en las placas antiguas.
+**Lagunas:** correspondencia actual de las letras; periodo en que estuvieron vigentes `CA`/`E`/`N`/`S`; nombres oficiales portugueses de las regiones que designaban estos códigos.

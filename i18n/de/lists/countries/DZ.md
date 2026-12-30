@@ -20,7 +20,7 @@ Seit 1975 rein numerisch: laufende Nummer, dreistellige Gruppe (Fahrzeugklasse u
 - `59`–`69`: im Journal officiel vom 15. Juli 2026 festgelegt, Vergabe ab 1. Januar 2027. Am 30. Dezember 2026 noch nicht in Gebrauch, daher `is_active: false`.
 - `91`–`94`: französische Départementscodes 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B`: Départementscodes 1957–1963.
-- `A`–`T` ohne `I`, `N`, `O`, `P`, `Q`, `U`: Buchstabenpräfixe ab 1963 bis zur Umstellung 1975.
+- `A`–`T` ohne `I`, `N`, `O`, `P`, `Q`: Buchstabenpräfixe ab 1963 bis zur Umstellung 1975.
 
 ## Nicht erfasst
 - `AL`: Landeskennung bis 1951, kein Regionalcode. Die Ziffer dahinter bezeichnete Serien, nicht die drei Départements.

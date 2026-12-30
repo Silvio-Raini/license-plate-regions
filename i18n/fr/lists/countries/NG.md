@@ -39,10 +39,10 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 - Les mentions BA et LA figurant dans un tableau de Wikipédia n'ont pas été retenues comme codes civils distincts ; dans le format actuel, l'État figure sur la plaque sous son nom.
 
 ## Lacunes
-- Il n'existe pas de liste complète des codes pour la période antérieure à 1992. Non retenus : OO, dont l'attribution à Abuja n'est que supposée ; Z, uniquement parce qu'un véhicule a été photographié à Zaria ; WAC, décrit comme une plaque d'Oyo mais non identifié comme code de localité ; OG…E pour Ake Abeokuta, car la lettre de région et la lettre de localité ne sont attestées qu'ensemble ; LAB, non identifié.
+- Il n'existe pas de liste complète des codes pour la période antérieure à 1992. Non retenus : OO, dont l'attribution à Abuja n'est que supposée ; Z, attesté uniquement par la photo d'un véhicule à Zaria ; WAC, décrit comme une plaque d'Oyo mais non identifié comme code de localité ; OG…E pour Ake Abeokuta, car la lettre de région et la lettre de localité ne sont attestées qu'ensemble ; LAB, non identifié.
 - Codes de la liste de 2010 non retenus, car l'indication du lieu est ambiguë : AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - La liste de 2010 attribue KAA à Oka ou Akoko South et KAK à Ikare ou Akoko North East. Des listes plus récentes d'Ondo attribuent KAA à Ikare et KAK à Oka. C'est l'attribution la plus récente qui a été retenue comme actuelle ; un éventuel changement de signification antérieur n'est pas répertorié séparément comme entrée historique.
-- Pour savoir si EKD et DWN ont encore été attribués après 2011, on ne dispose que d'attestations dans des listes de 2020, et non d'une liste officielle des remplacements. Ils sont répertoriés comme historiques, car les répertoires de 2025 et de 2026 indiquent AKA et SGD.
+- Le maintien de l'attribution d'EKD et de DWN après 2011 n'est attesté que par des listes de 2020, et non par une liste officielle des remplacements. Ils sont répertoriés comme historiques, car les répertoires de 2025 et de 2026 indiquent AKA et SGD.
 - Aucune liste officielle complète des codes LGA établie par le FRSC n'a pu être consultée.
 
 ## Sources
@@ -128,6 +128,7 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 - https://www.dna.nl/nigeria.htm
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
+- https://deltastate.gov.ng/about-delta/
 
 ## Codes d'immatriculation
 
@@ -352,9 +353,9 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 | WWR | prefix | letters | Warri South | Delta | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | GBJ | prefix | letters | Warri South West | Delta | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | DET | prefix | letters | Ethiope West | Delta | non | Historique. Attesté en 2010 et 2020 pour Ethiope West (Oghara). Les listes actuelles indiquent GRA. |
-| DNB | prefix | letters | Ika North East | Delta | non | Historique. Attesté en 2010 et 2020 pour Ika North East (Owa-Oyibo). Les listes actuelles indiquent AYB. |
+| DNB | prefix | letters | Ika North East | Delta | non | Historique. Attesté en 2010 et 2020 pour Ika North East (Owa-Oyibu). Les listes actuelles indiquent AYB. |
 | WAR | suffix | letters | Warri South | Delta | non | Historique. Attesté pour Warri South en 2010. Les listes actuelles indiquent WWR. |
-| ENC | prefix | letters | Enugu | East Central | non | Historique. Attesté pour des véhicules d'Enugu dans l'ancienne East Central Region, par exemple ENC 162. |
+| ENC | prefix | letters | Enugu | Centre-Est | non | Historique. Attesté pour des véhicules d'Enugu dans l'ancienne East Central Region, par exemple ENC 162. |
 | AKL | prefix | letters | Abakaliki | Ebonyi | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | AFK | prefix | letters | Afikpo North | Ebonyi | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | EDA | prefix | letters | Afikpo South | Ebonyi | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
@@ -422,15 +423,15 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 | BLF | prefix | letters | Udenu | Enugu | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | UDD | prefix | letters | Udi | Enugu | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | UMU | prefix | letters | Uzo-Uwani | Enugu | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| ABJ | prefix | letters | Abaji | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| ABC | prefix | letters | Abuja Municipal Area Council | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| BWR | prefix | letters | Bwari | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| GWA | prefix | letters | Gwagwalada | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| RSH | prefix | letters | Karshi | Federal Capital Territory | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
-| KUJ | prefix | letters | Kuje | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| KWL | prefix | letters | Kwali | Federal Capital Territory | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
-| RBC | prefix | letters | Rubochi | Federal Capital Territory | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
-| YAB | prefix | letters | Yaba | Federal Capital Territory | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
+| ABJ | prefix | letters | Abaji | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| ABC | prefix | letters | Abuja Municipal Area Council | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| BWR | prefix | letters | Bwari | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| GWA | prefix | letters | Gwagwalada | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| RSH | prefix | letters | Karshi | Territoire de la capitale fédérale | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
+| KUJ | prefix | letters | Kuje | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| KWL | prefix | letters | Kwali | Territoire de la capitale fédérale | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
+| RBC | prefix | letters | Rubochi | Territoire de la capitale fédérale | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
+| YAB | prefix | letters | Yaba | Territoire de la capitale fédérale | oui | Bureau d'immatriculation dans le Federal Capital Territory ; ne fait pas partie des six Area Councils. Préfixe depuis 2011 ; en fin de numéro sur la période 1992–2011. |
 | AKK | prefix | letters | Akko | Gombe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | BLG | prefix | letters | Balanga | Gombe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | BLR | prefix | letters | Billiri | Gombe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
@@ -938,7 +939,7 @@ Avant 1992, il existait des codes régionaux et municipaux. Sont attestés et in
 | YRR | prefix | letters | Yorro | Taraba | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | TZG | prefix | letters | Zing | Taraba | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | GBU | suffix | letters | Sardauna | Taraba | non | Historique. Attesté pour Sardauna (Gembu) en 2010. Les listes actuelles indiquent SDA. |
-| WD | prefix | letters | Ondo | Western Region | non | Historique. Attesté pour des véhicules d'Ondo dans l'ancienne Western Region, par exemple WD 124. |
+| WD | prefix | letters | Ondo | Région occidentale | non | Historique. Attesté pour des véhicules d'Ondo dans l'ancienne Western Region, par exemple WD 124. |
 | GSH | prefix | letters | Bade | Yobe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | DPH | prefix | letters | Bursari | Yobe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |
 | DTR | prefix | letters | Damaturu | Yobe | oui | Préfixe depuis 2011 ; de 1992 à 2011, le même code LGA figurait à la fin. |

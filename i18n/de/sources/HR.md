@@ -24,3 +24,5 @@
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518

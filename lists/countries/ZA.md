@@ -162,7 +162,7 @@
 | CCN | prefix | letters | Uitenhage | Cape Province | no | Historical, Cape Province. Eastern Cape. Also Despatch. Now part of Nelson Mandela Bay. |
 | CCR | prefix | letters | Victoria West | Cape Province | no | Historical, Cape Province. Northern Cape. Also Loxton and Vosburg. |
 | CCS | prefix | letters | Vryburg | Cape Province | no | Historical, Cape Province. North West. Also Reivilo. Formerly Stellaland and British Bechuanaland. |
-| CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Historical. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
+| CCT | prefix | letters | Willowmore | Cape Province | no | Historical, Cape Province. Eastern Cape. Later used in the Western Cape for City of Cape Town vehicles; this special use is not a local code for private vehicles. |
 | CCU | prefix | letters | Dordrecht | Cape Province | no | Historical, Cape Province. Eastern Cape |
 | CCV | prefix | letters | Butterworth | Cape Province | no | Historical, Cape Province. Eastern Cape. Later Transkei, code XB. |
 | CCY | prefix | letters | Umtata | Cape Province | no | Historical, Cape Province. Eastern Cape. Now Mthatha. Later Transkei, code XA. |
@@ -411,7 +411,7 @@
 | NOW | prefix | letters | Nquthu | Natal | no | Historical. Spelled Noledwe on the Afrikaans Wikipedia. Documented only there. |
 | NQ | prefix | letters | Nquthu | Natal | no | Historical. Only on the Afrikaans Wikipedia. Later NTU. |
 | NUC | prefix | letters | Utrecht | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
-| NUK | prefix | letters | Umzimkulu | Natal | no | Historical. Lower Umzimkulu. Only on the Afrikaans Wikipedia. |
+| NUK | prefix | letters | Lower Umzimkulu | Natal | no | Historical. Lower Umzimkulu district (Afrikaans: Onder-Umzimkulu). Only on the Afrikaans Wikipedia. |
 | NY | prefix | letters | Vryheid | Natal | no | Historical. District code. Only on the Afrikaans Wikipedia. |
 | OA | prefix | letters | Bethlehem | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | OAB | prefix | letters | Reitz | Orange Free State | no | Historical, Orange Free State, until 1994. |
@@ -439,7 +439,7 @@
 | OHB | prefix | letters | Villiers | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | OHS | prefix | letters | Harrismith | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | OIC | prefix | letters | Warden | Orange Free State | no | Historical, Orange Free State, until 1994. |
-| OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. Letter code, not an ordinary local abbreviation. |
+| OIL | prefix | letters | Sasolburg | Orange Free State | no | Historical, Orange Free State, until 1994. The prefix spells the English word “oil”, because oil is produced from coal in Sasolburg. |
 | OJ | prefix | letters | Heilbron | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | OK | prefix | letters | Hoopstad | Orange Free State | no | Historical, Orange Free State, until 1994. |
 | OKB | prefix | letters | Bultfontein | Orange Free State | no | Historical, Orange Free State, until 1994. |

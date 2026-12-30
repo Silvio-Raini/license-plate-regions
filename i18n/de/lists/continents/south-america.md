@@ -61,7 +61,7 @@ Quellen: [AR](../../sources/AR.md)
 - Mercosur-Format: angekündigt, für gewöhnliche Fahrzeuge nicht allgemein eingeführt. matriculasdelmundo nennt es nur für bestimmte internationale Lastwagen seit April 2017 und erwähnt dort keinen Departamentsbuchstaben.
 
 **Lücken:**
-- Vor 1987 widersprechen sich die Quellen. Wikipedia, matriculasdelmundo und registronacional sagen, schon damals habe der erste Buchstabe das Departamento bezeichnet. worldlicenseplates sagt, 1970er bis 1983 habe es keine Departamentscodierung gegeben und der erste Buchstabe habe die Fahrzeugart bezeichnet. Gaja sagt, bis 1987 seien zweistellige Gebietskürzel verwendet worden, 1984 habe die Abkürzung unten links gestanden, in den 1960ern kleinere Buchstaben hinter der Nummer. Eine vollständige Liste dieser älteren Kürzel wurde nicht abgerufen; die Seite codes.html von Gaja antwortete mit 404. Nur SC = Santa Cruz ist bei Gaja als Beispiel genannt und nicht als Einzelliste übernommen.
+- Vor 1987 widersprechen sich die Quellen. Wikipedia, matriculasdelmundo und registronacional sagen, schon damals habe der erste Buchstabe das Departamento bezeichnet. worldlicenseplates sagt, 1970er bis 1983 habe es keine Departamentscodierung gegeben und der erste Buchstabe habe die Fahrzeugart bezeichnet. Gaja sagt, bis 1987 seien zweistellige Gebietskürzel verwendet worden, 1984 habe die Abkürzung unten links gestanden, in den 1960ern kleinere Buchstaben hinter der Nummer. Eine vollständige Liste dieser älteren Kürzel wurde nicht abgerufen; die Seite codes.html von Gaja antwortete mit 404. Nur SC = Santa Cruz ist bei Gaja als Beispiel genannt und deshalb nicht in den Datensatz übernommen.
 - Gaja schreibt zur Serie 1987, O, Ñ und Q seien nicht verwendet worden. Die Departamentstabelle derselben Seite und alle anderen Listen führen O für Oruro.
 
 Quellen: [BO](../../sources/BO.md)
@@ -162,7 +162,7 @@ Die Ortslegende gilt weiterhin (Stand Dezember 2026). Der Gesetzentwurf „Una p
 
 **Historisch, nicht als vollständige Liste erfassbar:**
 - Vor 1972 gaben Departamentos und Municipios eigene Schilder aus. 1967–1972: ein Buchstabe bei Departamento-Hauptstädten, zwei bei munizipalen Verkehrsämtern. Keine vollständige Buchstabenliste.
-- 1972–1988, schwarze Schilder: zwei übereinanderstehende Buchstaben bezeichneten die Stadt. Mehrfach belegt sind nur AA Bogotá, KA Medellín und H für den Eje Cafetero bzw. das alte Caldas. Für den öffentlichen Dienst nennen Carros y Clásicos S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Das ist keine vollständige Zuordnung.
+- 1972–1988, schwarze Schilder: zwei übereinanderstehende Buchstaben bezeichneten die Stadt. Mehrfach belegt sind nur AA Bogotá, KA Medellín und H für den Eje Cafetero bzw. das alte Caldas. Für Fahrzeuge des gewerblichen Personen- und Güterverkehrs (servicio público) nennt Carros y Clásicos S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Das ist keine vollständige Zuordnung.
 - Ab 1988 zunächst stadtnahe Anfangsserien (unter anderem BAA Bogotá, MLA Medellín, CAA Cali). Später aufgegeben.
 - Bogotá-Legenden: BOGOTA D.E. bis 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. seit 2000.
 
@@ -234,7 +234,7 @@ Quellen: [GF](../../sources/GF.md)
 
 # Guyana (GY)
 
-**Aktuell:** Keine Regionalcodes. Weiß auf schwarz. Der erste Buchstabe bezeichnet die Fahrzeugklasse (P privat, H Mietwagen/Taxi, B Bus, G Güter, C Kraftrad, T Anhänger). Die folgenden Buchstaben sind die Zeitserie, nicht die Region. Französisch-Guayana gehört nicht hierher; es ist unter FR erfasst.
+**Aktuell:** Keine Regionalcodes. Weiß auf schwarz. Der erste Buchstabe bezeichnet die Fahrzeugklasse (P privat, H Mietwagen/Taxi, B Bus, G Güter, C Kraftrad, T Anhänger). Die folgenden Buchstaben sind die Zeitserie, nicht die Region. Französisch-Guayana gehört nicht hierher; es ist unter GF und FR erfasst.
 
 **Historisch:** Auch für Britisch-Guayana wurden keine regionalen Kennzeichencodes gefunden. Deshalb `[]`.
 
@@ -313,7 +313,7 @@ Quellen: [SR](../../sources/SR.md)
 **Nicht erfasst:**
 - Sonderzeichenfolgen für Fahrzeugart oder Behörde (TX, OF, CD und weitere).
 - Der ausgeschriebene Ortsname auf älteren Schildern, etwa PANDO auf dem Schild 70-660 oder MELO auf dem Schild E M-55411, und der Municipio-Name unter Maldonado- und laut matriculasdelmundo auch Rocha-Kennzeichen: kein Code.
-- Die DGI-Liste „Códigos de Departamento y Localidad“. Montevideo ist dort V, auf Kennzeichen S. Fray Bentos ist dort FU, das Kennzeichenbeispiel ist JFB. Cerrillos ist dort CA, licenseplatemania setzt für Canelones den zweiten Buchstaben C. Pando ist dort NA, ein als in Pando ausgegebenes Schild lautet AGD 791. Juan Lacaze ist dort MA, licenseplatemania setzt auf älteren Colonia-Bussen F.
+- Die DGI-Liste „Códigos de Departamento y Localidad“. Montevideo ist dort V, auf Kennzeichen S. Fray Bentos ist dort FU, das Kennzeichenbeispiel ist JFB. Cerrillos ist dort CA, licenseplatemania setzt für Canelones den zweiten Buchstaben C. Pando ist dort NA, ein als in Pando ausgegeben beschriebenes Schild lautet AGD 791. Juan Lacaze ist dort MA, licenseplatemania setzt auf älteren Colonia-Bussen F.
 - Die Wahlserien der Municipios von Canelones (CAA, CDA und weitere) sind Serien der Credencial Cívica, keine Kennzeichencodes.
 
 **Lücken:**
@@ -21220,32 +21220,32 @@ Quellen: [VE](../../sources/VE.md)
 | PE | Y | prefix | letters | Ica | Peru | ja | Zona Registral XI. Seit DS 004-2014 nur Ica; zuvor auch Ayacucho und Huancavelica. Seit 1.12.2026 auch erster Buchstabe der Motorradschilder. Zuvor bis 30.11.2026 bei Motorrädern letzter Buchstabe (sechstes Zeichen). |
 | PE | Z | prefix | letters | Moquegua / Puno / Tacna | Peru | ja | Zonenbuchstabe seit Januar 2010. Zona Registral XIII. Seit 1.12.2026 auch erster Buchstabe der Motorradschilder. Zuvor bis 30.11.2026 bei Motorrädern letzter Buchstabe (sechstes Zeichen). |
 | PE | Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | nein | Historisch. Erster Buchstabe ab Januar 2010; Ayacucho und Huancavelica später anderen Zonen zugeordnet (DS 004-2014, Zona XIV Ende 2015). Bei Motorrädern damals letzter Buchstabe. |
-| PE | A | embedded | letters | Tumbes | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | B | embedded | letters | Piura | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | C | embedded | letters | Lambayeque | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | D | embedded | letters | La Libertad | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | E | embedded | letters | Áncash | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | F | embedded | letters | Ica | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | G | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | H | embedded | letters | Arequipa | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | I | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | J | embedded | letters | Moquegua | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | K | embedded | letters | Tacna | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | L | embedded | letters | Cajamarca | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | M | embedded | letters | Huánuco | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
+| PE | A | embedded | letters | Tumbes | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | B | embedded | letters | Piura | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | C | embedded | letters | Lambayeque | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | D | embedded | letters | La Libertad | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | E | embedded | letters | Áncash | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | F | embedded | letters | Ica | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | G | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | H | embedded | letters | Arequipa | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | I | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | J | embedded | letters | Moquegua | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | K | embedded | letters | Tacna | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | L | embedded | letters | Cajamarca | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | M | embedded | letters | Huánuco | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
 | PE | N | embedded | letters | Pasco | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | O | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | P | embedded | letters | Junín | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | Q | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | R | embedded | letters | Huancavelica | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | S | embedded | letters | Ayacucho | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | T | embedded | letters | Apurímac | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | U | embedded | letters | Puno | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | V | embedded | letters | Madre de Dios | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | W | embedded | letters | Amazonas | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
-| PE | X | embedded | letters | San Martín | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
+| PE | O | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | P | embedded | letters | Junín | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | Q | embedded | letters | Callao / Lima | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | R | embedded | letters | Huancavelica | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | S | embedded | letters | Ayacucho | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | T | embedded | letters | Apurímac | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | U | embedded | letters | Puno | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | V | embedded | letters | Madre de Dios | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | W | embedded | letters | Amazonas | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
+| PE | X | embedded | letters | San Martín | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
 | PE | Y | embedded | letters | Loreto / Ucayali | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe für Loreto und Ucayali; der erste Buchstabe bezeichnete die Fahrzeugart. |
-| PE | Z | embedded | letters | Cusco | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. N in den Quellen als Cerro de Pasco. |
+| PE | Z | embedded | letters | Cusco | Peru | nein | Historisch 1974–2009. Zweiter Buchstabe; der erste Buchstabe bezeichnete die Fahrzeugart. |
 | PY | A | prefix | letters | Concepción | Paraguay | nein | Historisch 1982–2000. Erster Buchstabe der municipalen Kennzeichen im Inneren. |
 | PY | B | prefix | letters | San Pedro | Paraguay | nein | Historisch 1982–2000. Erster Buchstabe der municipalen Kennzeichen im Inneren. |
 | PY | C | prefix | letters | Cordillera | Paraguay | nein | Historisch 1982–2000. Erster Buchstabe der municipalen Kennzeichen im Inneren. |

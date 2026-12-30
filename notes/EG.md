@@ -6,7 +6,7 @@ Since August 2008, private plates have carried digits and Arabic letters. The le
 Cairo and Giza have no fixed identifying letter. Cairo can be recognized by the format of three digits and three letters, Giza by four digits and two letters. They therefore do not appear as codes in the dataset.
 
 ## Dataset
-25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; since the early changeover, only the Arabic letters have appeared on the plate itself.
+25 records, all active. The Latin equivalents given by the traffic authority are in `notes`; only the Arabic letters appear on the plate itself, as the Latin ones were dropped in the early period of the system introduced in 2008.
 
 ## Not recorded
 - Army, police, diplomats, customs plates.

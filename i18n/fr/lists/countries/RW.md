@@ -16,7 +16,7 @@
 
 **Non enregistré :** `CD`, `IT`, série gouvernementale avec `A`, préfixe `W` pour les motos.
 
-**Lacunes :** La date exacte de fin des lettres de préfecture se situe entre 1995 (série avec suffixe) et 2007 (série nationale). Une série intermédiaire `TA`, vers 2003, est décrite comme un possible essai, sans liste de codes propre. Pour savoir si `K` a réellement été attribué, on ne dispose que de l'attestation d'une seule source.
+**Lacunes :** La date exacte de fin des lettres de préfecture se situe entre 1995 (série avec suffixe) et 2007 (série nationale). Une série intermédiaire `TA`, vers 2003, est décrite comme un possible essai, sans liste de codes propre. L'attribution effective de `K` n'est attestée que par une seule source.
 
 ## Sources
 

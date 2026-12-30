@@ -6,7 +6,7 @@ Desde el 1 de octubre de 2024, serie nacional de siete dígitos sin nombres de g
 ## Conjunto de datos
 Los 43 registros son históricos en su totalidad (`is_active: false`).
 - 14 nombres de gobernaciones de la serie de 1997. Grafía según ROADPOL y globallicenseplates. La Wikipedia en inglés escribe algunos nombres con la yeh persa.
-- `IDL` y `ALP` del Gobierno de Salvación Sirio. El Gobierno de Salvación fue integrado el 10 de diciembre de 2024.
+- `IDL` y `ALP` del Gobierno de Salvación Sirio. El Gobierno de Salvación fue integrado en el gobierno de transición de Damasco el 10 de diciembre de 2024.
 - 15 códigos del Gobierno Interino Sirio. Quedó subordinado a Damasco el 30 de enero de 2025. El territorio estaba bajo ocupación turca; según el derecho internacional, pertenece a Siria. En agosto de 2026 todavía se avistaron placas.
 - Códigos de la Administración Autónoma del Norte y Este de Siria. La autoridad de transporte de al-Hasaka suspendió la expedición de placas el 31 de agosto de 2026.
 

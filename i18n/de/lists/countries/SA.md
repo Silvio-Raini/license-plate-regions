@@ -13,7 +13,7 @@
 ## Aktuelles System
 Seit 2006 nationales System ohne Regionalcode. Bis zu vier Ziffern und drei Buchstaben aus einem festen Satz von 17 arabischen Buchstaben, jeweils mit lateinischer Umschrift und westlichen Ziffern. Der Streifen mit Wappen und `KSA` kennzeichnet die Fahrzeugklasse, nicht den Ort. Die Schilder werden zentral hergestellt.
 
-Ab 1972 nennen die Quellen nur noch `السعودية` bzw. später `السعودية` mit der Nummer; die Serie ab etwa 1978 ist rein numerisch, ab 1996 mit arabischen Buchstaben ohne Ortsnamen.
+Ab 1972 nennen die Quellen nur noch `السعودية`, das auch später zusammen mit der Nummer erscheint; die Serie ab etwa 1978 ist rein numerisch, ab 1996 mit arabischen Buchstaben ohne Ortsnamen.
 
 ## Datensatz
 Zwei historisch belegte Stadtnamen, beide `is_active: false`:
@@ -54,4 +54,4 @@ Die arabische Wikipedia sagt, die Schilder ab 1955 trugen den Namen der ausstell
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | جدة | prefix | letters | Jeddah | Saudi-Arabien | nein | Historisch: Stadtname links auf einem Guss-Schild, rechts die Klassenangabe خاص und die Nummer ٩٠٥. Die arabische Wikipedia nennt ab 1955 den Namen der ausstellenden Stadt; ab 1972 steht nur noch السعودية. |
-| الظهران | prefix | letters | Dhahran | Saudi-Arabien | nein | Historisch: Stadtname الظهران oben links, darunter خصوصي. Belegt durch ein Schild der 1960er-Jahre und ein gelbes Schildpaar mit den Nummern ١١٨٥. Sammler datieren solche Guss-Schilder auf 1955–1962. |
+| الظهران | prefix | letters | Dhahran | Saudi-Arabien | nein | Historisch: Stadtname الظهران oben links, darunter خصوصي. Belegt durch ein Schild der 1960er-Jahre und ein gelbes Schildpaar mit der Nummer ١١٨٥. Sammler datieren solche Guss-Schilder auf 1955–1962. |

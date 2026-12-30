@@ -53,5 +53,5 @@ Placas bilingües desde 2009. A la izquierda figuran un dígito y el código del
 | KH | embedded | letters | Khartoum | Sudán | sí | Desde 2009. Código de estado en caracteres latinos en el campo izquierdo, debajo del خ árabe. Lo precede un dígito cuyo significado no explican las fuentes. |
 | خ | embedded | letters | Khartoum | Sudán | sí | Desde 2009. Código de estado en árabe en el campo izquierdo, encima del KH en caracteres latinos. En placas más antiguas escritas solo en árabe también figuraba خ para Jartum. |
 | G | embedded | letters | Al Jazirah | Sudán | sí | Desde 2009. Código de estado en caracteres latinos para Al Jazirah, documentado por worldlicenseplates y Plate Atlas. Estas fuentes no reproducen la letra árabe correspondiente como inscripción de la placa. |
-| RS | embedded | letters | Red Sea | Sudán | sí | Desde 2009. Código de estado en caracteres latinos para el estado del Mar Rojo. En una placa fotografiada, encima figura ب ح en árabe. |
-| ب ح | embedded | letters | Red Sea | Sudán | sí | Desde 2009. Código de estado en árabe encima del RS en caracteres latinos, con un espacio entre las letras en la placa. |
+| RS | embedded | letters | Mar Rojo | Sudán | sí | Desde 2009. Código de estado en caracteres latinos para el estado del Mar Rojo. En una placa fotografiada, encima figura ب ح en árabe. |
+| ب ح | embedded | letters | Mar Rojo | Sudán | sí | Desde 2009. Código de estado en árabe encima del RS en caracteres latinos, con un espacio entre las letras en la placa. |

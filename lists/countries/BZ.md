@@ -34,6 +34,7 @@
 - https://globallicenseplates.com/en/countries/belize/region-codes/
 - https://www.dna.nl/belize.htm
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://commons.wikimedia.org/wiki/File:BELIZE_c.2010_-TWIN_TOWNS_LICENSE_PLATE_-SAN_IGNACIO_and_SANTA_ELENA_-_Flickr_-_woody1778a.jpg
 
 ## License plate codes
 
@@ -50,7 +51,7 @@
 | BMP | prefix | letters | Belmopan | Cayo | yes | Locality code of the capital, stacked on the left. |
 | BVO | prefix | letters | Benque Viejo del Carmen | Cayo | yes | Locality code, stacked on the left. |
 | SI | prefix | letters | San Ignacio | Cayo | yes | On the Twin Towns plate, shared with Santa Elena, SI is on the left and SE on the right. |
-| SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is to the right of SI. Documented as a separate code only together with SI. |
+| SE | suffix | letters | Santa Elena | Cayo | yes | On the Twin Towns plate, SE is on the right edge, after the number. Documented as a separate code only together with SI. |
 | DGA | prefix | letters | Dangriga | Stann Creek | yes | Locality code, also on the optional graphic plate. |
 | PG | prefix | letters | Punta Gorda | Toledo | yes | Locality code, also on the optional graphic plate. |
 | CRZ | prefix | letters | Corozal | Belize | no | Historical. Only dna.nl gives CRZ as the old Corozal code alongside the present-day CZL. No second source. |

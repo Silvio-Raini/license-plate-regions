@@ -31,6 +31,8 @@
 - https://www.malawitradeportal.com/en-gb/site/display/62
 - https://portal.trade.gov.mw/upload/files/MVRA-ilovepdf-compressed.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malawi
+- https://www.malawilaws.com/regional-and-district-boundaries-and-place-names-subsidiary-legislation/
+- http://www.statoids.com/umw.html
 
 ## Kennzeichen
 
@@ -54,7 +56,7 @@
 | SA | prefix | letters | Salima | Malawi | ja | Distriktcode laut Second Schedule. |
 | DZ | prefix | letters | Dedza | Malawi | ja | Distriktcode laut Second Schedule. |
 | NU | prefix | letters | Ntcheu | Malawi | ja | Distriktcode laut Second Schedule. Bis 1971 Ncheu. |
-| MH | prefix | letters | Mangochi | Malawi | ja | Distriktcode laut Second Schedule. 1971 aus Fort Johnson umbenannt. |
+| MH | prefix | letters | Mangochi | Malawi | ja | Distriktcode laut Second Schedule. 1971 aus Fort Johnston umbenannt. |
 | MHG | prefix | letters | Machinga | Malawi | ja | Distriktcode laut Second Schedule. |
 | ZA | prefix | letters | Zomba | Malawi | ja | Distriktcode laut Second Schedule. |
 | MN | prefix | letters | Mwanza | Malawi | ja | Distrikt seit 1971, aus Blantyre herausgelöst. Second Schedule. |
@@ -68,7 +70,7 @@
 | BLK | prefix | letters | Balaka | Malawi | ja | Distrikt seit 1998, aus Machinga. Second Schedule. |
 | NN | prefix | letters | Neno | Malawi | ja | Auf dem Formular MVRA/01-2015 und bei rendszam.guru. Im abgerufenen Second Schedule fehlt Neno. Distrikt seit 2003, aus Mwanza. |
 | CR | prefix | letters | Chiradzulu district | Malawi | nein | Historisch. 1998 durch CZ ersetzt. 1969–1970 vorübergehend keine Ausgabe, weil der Distrikt in Blantyre aufging. Quelle: rendszam.guru. |
-| FJ | prefix | letters | Fort Johnson district | Malawi | nein | Historisch bis 1971, danach MH Mangochi. Nyasaland und Malawi. Quelle: rendszam.guru. |
+| FJ | prefix | letters | Fort Johnston district | Malawi | nein | Historisch bis 1971, danach MH Mangochi. Nyasaland und Malawi. Quelle: rendszam.guru. |
 | CE | prefix | letters | Chinteche district | Nyasaland | nein | Historisch. 1943 aus West Nyasa, 1958 umbenannt in Nkhata Bay mit neuem Code NB. Quelle: rendszam.guru. |
 | CO | prefix | letters | Cholo district | Nyasaland | nein | Historisch. Später Thyolo, Code TO. Quelle: rendszam.guru. |
 | CS | prefix | letters | Central Shire district | Nyasaland | nein | Historisch bis 1943, dann in Blantyre aufgegangen. Quelle: rendszam.guru. |
@@ -78,6 +80,6 @@
 | LS | prefix | letters | Lower Shire district / Lower River district | Nyasaland | nein | Historisch. Alternative Schreibweise zu LR; welche Form ausgegeben wurde, ist unbekannt. Quelle: rendszam.guru. |
 | NN | prefix | letters | North Nyasa district | Nyasaland | nein | Historisch bis 1943, dann Karonga mit Code KA. Nicht derselbe Code wie das heutige Neno NN. Quelle: rendszam.guru. |
 | PH | prefix | letters | Port Herald district | Nyasaland | nein | Historisch ab 1938. Später Nsanje. Die Codetabelle nennt bei der Aufteilung versehentlich CK; der eigene Eintrag lautet PH. Quelle: rendszam.guru. |
-| SN | prefix | letters | South Nyasa district | Nyasaland | nein | Historisch bis 1943, dann Fort Johnson FJ. Quelle: rendszam.guru. |
+| SN | prefix | letters | South Nyasa district | Nyasaland | nein | Historisch bis 1943, dann Fort Johnston FJ. Quelle: rendszam.guru. |
 | US | prefix | letters | Upper Shire district | Nyasaland | nein | Historisch bis 1943. Die Nachfolgedistrikte Liwonde und Kasupe erhielten Codes, die die Quelle nicht kennt. |
 | WN | prefix | letters | West Nyasa district | Nyasaland | nein | Historisch bis 1943, dann Chinteche CE. Quelle: rendszam.guru. |

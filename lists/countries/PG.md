@@ -24,7 +24,7 @@
 - W: Wikipedia “Wewak Province”, other lists “East Sepik”. Pointed out in the same way.
 - Enga: no separate letter documented.
 - The historical territorial marks TP (Territory of Papua), TNG (Territory of New Guinea) and TP&NG are mentioned on Wikipedia, but their exact position on the plate is not described there. Therefore not recorded as a code object.
-- The 2010 Bougainville special series ABA/ABB is a promotional series, not an additional provincial code alongside U.
+- The 2010 Bougainville special series ABA/ABB was part of a road safety campaign and is not an additional provincial code alongside U.
 
 ## Sources
 
@@ -59,5 +59,5 @@
 | S | prefix | letters | Southern Highlands Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since about 1993. |
 | T | prefix | letters | Hela Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Since the province was established; Wikipedia lists T among the provincial letters. |
 | U | prefix | letters | Autonomous Region of Bougainville | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Bouganville”. |
-| V | prefix | letters | West Sepik Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik, formerly Sandaun. |
+| V | prefix | letters | West Sepik Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia: West Sepik/Sandaun. ISO name West Sepik; ISO formerly listed the province as Sandaun. |
 | W | prefix | letters | Wewak Province | Papua New Guinea | yes | Current in private and commercial series, format ABC 123. Wikipedia writes “Wewak Province”. Wewak is the capital of East Sepik. Other secondary sources equate W with East Sepik. The official name of the province is East Sepik. |

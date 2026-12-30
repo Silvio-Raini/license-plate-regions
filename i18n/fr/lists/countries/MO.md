@@ -11,7 +11,7 @@
 # Macao (MO)
 
 ## Système actuel
-Un seul système pour tout le territoire, aujourd'hui délivré par l'autorité des transports (DSAT). Format : deux lettres et deux paires de chiffres, par exemple `AB-12-34`. Les lettres forment des séries consécutives et ne désignent aucun quartier. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine.
+Un seul système pour tout le territoire ; les plaques sont aujourd'hui délivrées par l'autorité des transports (DSAT). Format : deux lettres et deux paires de chiffres, par exemple `AB-12-34`. Les lettres forment des séries consécutives et ne désignent aucun quartier. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine.
 
 ## Jeu de données
 - `M` : lettre historique identifiant le territoire.
@@ -24,7 +24,7 @@ Un seul système pour tout le territoire, aujourd'hui délivré par l'autorité 
 
 ## Lacunes
 - Aucun préfixe historique propre n'est attesté pour Coloane.
-- L'année exacte de la fin des plaques de Taipa n'est attestée que sous la forme « années 1960 ».
+- L'année exacte de la fin des plaques de Taipa est inconnue ; cette fin n'est attestée que sous la forme « années 1960 ».
 
 ## Sources
 
@@ -37,5 +37,5 @@ Un seul système pour tout le territoire, aujourd'hui délivré par l'autorité 
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | prefix | letters | Macao | Macao | non | Historique : M désignait Macao (en portugais : Macau), d'abord seul, à partir des années 1960 au format M-00-00, puis avec une deuxième lettre de série (MA à MZ). Depuis 2021, les nouvelles séries commencent par AA. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
+| M | prefix | letters | Macao | Macao | non | Historique : M désignait Macao (en portugais : Macau), d'abord seul, à partir des années 1960 au format M-00-00, puis avec une deuxième lettre de série (MA à MZ). Depuis 2021, de nouvelles séries sont attribuées à partir de AA. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
 | T | prefix | letters | Taipa | Macao | non | Historique, jusque dans les années 1960 : préfixe propre aux véhicules de l'île de Taipa (alors Concelho das Ilhas). Intégré ensuite au système M, entre autres sous la forme M-1x-xx. À ne pas confondre avec le préfixe actuel T des véhicules importés temporairement. |

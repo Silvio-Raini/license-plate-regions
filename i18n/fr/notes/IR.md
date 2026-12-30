@@ -12,7 +12,7 @@
 **Lacunes / incertitudes :**
 - Code ۷۰ : Wikipédia en persan et en allemand l'attribuent à Téhéran ; Wikipédia en anglais indique 70 comme non attribué. Inclus avec les lettres de la ligne consacrée à la ville dans la version persane.
 - Code ۳۹ : l'index persan et Wikipédia en allemand indiquent Kermanchah, le tableau persan des préfectures ne mentionne pas 39 et Wikipédia en anglais indique 39 comme non attribué. Les lettres de préfecture pour 39 manquent.
-- Wikipédia en allemand répertorie 80 et 90 sous Téhéran, et 38 également sous Hamadan. Wikipédia en persan et en anglais indiquent 80 et 90 comme réservés et non attribués, respectivement ; 38 y figure sous Téhéran et Alborz. 80 et 90 ne sont donc pas inclus.
+- Wikipédia en allemand répertorie 80 et 90 sous Téhéran, et 38 également sous Hamadan. Wikipédia en persan indique 80 et 90 comme réservés, Wikipédia en anglais comme non attribués ; dans les deux, 38 figure sous Téhéran et Alborz. 80 et 90 ne sont donc pas inclus.
 - Les lettres de préfecture proviennent de Wikipédia en anglais. Les tableaux persans des préfectures divergent pour quelques lettres supplémentaires et limites de séries, et n'ont pas été entièrement recoupés avec la liste anglaise.
 - La liste des motos de Wikipédia en persan est plus longue que les plages de Wikipédia en anglais. Dans cette liste, 711, 712 et 872 figurent sous plus d'une province.
 - Il n'existe pas de liste complète des codes pour les plaques historiques portant des noms de villes, antérieures aux plaques nationales.

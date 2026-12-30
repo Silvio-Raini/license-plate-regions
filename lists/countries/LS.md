@@ -44,7 +44,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, thereafter M in addition. Other sources continue to list A. |
+| A | prefix | letters | Maseru | Lesotho | yes | District letter since 1979. Main town: Maseru. rendszam.guru: A for Maseru until 2013, M from 2013. Other sources continue to list A. |
 | LA | prefix | letters | Maseru | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Maseru. |
 | BA | prefix | letters | Maseru | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Maseru. |
 | B | prefix | letters | Butha-Buthe | Lesotho | yes | District letter since 1979. Main town: Butha-Buthe. |
@@ -72,4 +72,4 @@
 | LJ | prefix | letters | Mokhotlong | Lesotho | no | Historical 1966–1979. L stood for Lesotho and the second letter for the district. Main town: Mokhotlong. |
 | BJ | prefix | letters | Mokhotlong | Lesotho | no | Historical, Basutoland before 1966. B stood for Basutoland, the second letter for the district. Main town: Mokhotlong. |
 | K | prefix | letters | Thaba-Tseka | Lesotho | yes | District letter. The district of Thaba-Tseka was created in 1980 and is absent from the BA–BJ and LA–LJ series. |
-| M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013, after the A series ran out. Not included in the other lists retrieved. |
+| M | prefix | letters | Maseru | Lesotho | yes | According to rendszam.guru, used for the district of Maseru since 2013 (previously A). Not included in the other lists retrieved. |

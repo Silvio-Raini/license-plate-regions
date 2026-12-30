@@ -38,7 +38,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial 1915–1989. Primera letra identificativa de la ciudad de Helsinki. |
+| A | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial 1922–1989. Primera letra identificativa de la ciudad de Helsinki, utilizada allí en placas municipales ya desde 1915. |
 | B | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial aprox. 1952–1989. |
 | C | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial a principios de los años 1960. Poco frecuente (series CA, CB, CE); CC/CD estaban reservadas a los diplomáticos. |
 | E | prefix | letters | Turun ja Porin lääni | Finlandia | no | Histórico: letra provincial aprox. 1954–1989. |

@@ -39,16 +39,18 @@
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (official source, could not be retrieved)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ## License plate codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | AK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Since 2021; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| MA | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Officially designated since 2021 under MVS Order 166; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | TK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | MK | prefix | letters | Avtonomna Respublika Krym | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now on temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| 01 | prefix | numbers | Avtonomna Respublika Krym | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now officially designated for temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | AB | prefix | letters | Vinnytska oblast | Ukraine | yes |  |
 | KB | prefix | letters | Vinnytska oblast | Ukraine | yes |  |
 | IM | prefix | letters | Vinnytska oblast | Ukraine | yes | Since 2023 |
@@ -179,7 +181,7 @@
 | IH | prefix | letters | Sevastopol | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | OH | prefix | letters | Sevastopol | Ukraine | no | Part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | PH | prefix | letters | Sevastopol | Ukraine | no | Never issued, according to an analysis of the register (NAGLYAD); part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
-| 27 | prefix | numbers | Sevastopol | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now on temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
+| 27 | prefix | numbers | Sevastopol | Ukraine | no | Numeric regional code: formerly on the 1995-2004 plates, now officially designated for temporary transfer, personalized and police plates; part of Ukraine under international law; occupied by Russia since 2014. No Ukrainian plates have been issued for this territory since early 2014 |
 | MM | prefix | letters | Vinnytska oblast | Ukraine | no | Historical, 2021-2023; replaced by IM under MVS Order 354 |
 | OK | prefix | letters | Vinnytska oblast | Ukraine | no | Historical, 2021-2023; replaced by PI under MVS Order 354 |
 | ME | prefix | letters | Kyivska oblast | Ukraine | no | Historical, 2021-2023; replaced by EE under MVS Order 354 |

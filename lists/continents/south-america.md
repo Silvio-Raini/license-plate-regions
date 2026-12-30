@@ -61,7 +61,7 @@ Sources: [AR](../../sources/AR.md)
 - Mercosur format: announced, but not generally introduced for ordinary vehicles. matriculasdelmundo mentions it only for certain international trucks since April 2017 and does not mention a department letter there.
 
 **Gaps:**
-- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and it has not been adopted as a single-item list.
+- Before 1987 the sources contradict each other. Wikipedia, matriculasdelmundo and registronacional say that even then the first letter denoted the Departamento. worldlicenseplates says that from the 1970s to 1983 there was no departmental coding and that the first letter denoted the vehicle type. Gaja says that two-letter territorial codes were used until 1987, that in 1984 the abbreviation was at the bottom left, and that in the 1960s smaller letters followed the number. No complete list of these older codes was retrieved; Gaja's codes.html page returned 404. Gaja gives only SC = Santa Cruz as an example, and this single example has not been included in the dataset.
 - Regarding the 1987 series, Gaja writes that O, Ñ and Q were not used. The department table on the same page and all other lists give O for Oruro.
 
 Sources: [BO](../../sources/BO.md)
@@ -162,7 +162,7 @@ The place legend remains in effect (as of December 2026). The bill “Una placa,
 
 **Historical, cannot be recorded as a complete list:**
 - Before 1972, departamentos and municipios issued their own plates. 1967–1972: one letter for departamento capitals, two for municipal traffic offices. No complete list of letters.
-- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For public service vehicles, Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
+- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For commercial passenger and freight transport vehicles (servicio público), Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
 - From 1988: initially, opening series that evoked the city (among others BAA Bogotá, MLA Medellín, CAA Cali). Later abandoned.
 - Bogotá legends: BOGOTA D.E. until 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. since 2000.
 
@@ -234,7 +234,7 @@ Sources: [GF](../../sources/GF.md)
 
 # Guyana (GY)
 
-**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under FR.
+**Current:** No regional codes. White on black. The first letter denotes the vehicle class (P private, H rental car/taxi, B bus, G goods, C motorcycle, T trailer). The following letters indicate the chronological series, not the region. French Guiana does not belong here; it is recorded under GF and FR.
 
 **Historical:** No regional plate codes were found for British Guiana either. Hence `[]`.
 
@@ -21220,32 +21220,32 @@ Sources: [VE](../../sources/VE.md)
 | PE | Y | prefix | letters | Ica | Peru | yes | Zona Registral XI. Since DS 004-2014, Ica only; previously also Ayacucho and Huancavelica. Since 1 December 2026, also the first letter on motorcycle plates. Previously, until 30 November 2026, the last letter (sixth character) for motorcycles. |
 | PE | Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since 1 December 2026, also the first letter on motorcycle plates. Previously, until 30 November 2026, the last letter (sixth character) for motorcycles. |
 | PE | Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | no | Historical. First letter from January 2010; Ayacucho and Huancavelica later assigned to other zones (DS 004-2014, Zona XIV in late 2015). At the time, the last letter on motorcycles. |
-| PE | A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | C | embedded | letters | Lambayeque | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | D | embedded | letters | La Libertad | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | E | embedded | letters | Áncash | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | F | embedded | letters | Ica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | G | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | H | embedded | letters | Arequipa | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | I | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | J | embedded | letters | Moquegua | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | K | embedded | letters | Tacna | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | L | embedded | letters | Cajamarca | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | M | embedded | letters | Huánuco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PE | N | embedded | letters | Pasco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
-| PE | X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | O | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | P | embedded | letters | Junín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | Q | embedded | letters | Callao / Lima | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | R | embedded | letters | Huancavelica | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | S | embedded | letters | Ayacucho | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | T | embedded | letters | Apurímac | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | U | embedded | letters | Puno | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | V | embedded | letters | Madre de Dios | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | W | embedded | letters | Amazonas | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
+| PE | X | embedded | letters | San Martín | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PE | Y | embedded | letters | Loreto / Ucayali | Peru | no | Historical 1974–2009. Second letter for Loreto and Ucayali; the first letter denoted the vehicle type. |
-| PE | Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. N appears in the sources as Cerro de Pasco. |
+| PE | Z | embedded | letters | Cusco | Peru | no | Historical 1974–2009. Second letter; the first letter denoted the vehicle type. |
 | PY | A | prefix | letters | Concepción | Paraguay | no | Historical 1982–2000. First letter on municipal plates in the interior of the country. |
 | PY | B | prefix | letters | San Pedro | Paraguay | no | Historical 1982–2000. First letter on municipal plates in the interior of the country. |
 | PY | C | prefix | letters | Cordillera | Paraguay | no | Historical 1982–2000. First letter on municipal plates in the interior of the country. |

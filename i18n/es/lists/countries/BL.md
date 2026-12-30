@@ -29,6 +29,6 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | 971 | suffix | numbers | Saint-Barthélemy | Francia | no | Histórico: código departamental de Guadalupe hasta el 29 de febrero de 2008. De 1962 al 16 de junio de 1978, 971 iba al principio. |
-| SB | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En casos aislados, SB iba después de 971. |
+| SB | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En el formato posterior, SB iba después de 971 en casos aislados. |
 | ZY | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, del 15 de mayo de 1995 a 2007; serie de 11 ZY 971 a 9999 ZY 971. |
 | ZYA | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, del 30 de abril de 2007 al 29 de febrero de 2008; última serie con 971. |

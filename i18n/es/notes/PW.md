@@ -8,6 +8,6 @@
 
 **Lagunas:**
 - Para Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol y la placa actual de Airai no está documentado ningún código de letras ni ningún encabezado citado en las fuentes consultadas.
-- Hatohobei: Wikipedia en inglés dice que solo hay placas gubernamentales; el sitio web en español estima que actualmente no hay placas.
+- Hatohobei: Wikipedia en inglés dice que solo hay placas gubernamentales; el compendio en español matriculasdelmundo.com estima que actualmente no hay placas.
 - Koror: 2K y el esquema dígito–K–cuatro dígitos se contradicen.
 - NIS solo figura en una fuente.

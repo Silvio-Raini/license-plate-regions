@@ -17,7 +17,7 @@ Nigeria hat 36 Bundesstaaten und das Federal Capital Territory, zusammen 768 Loc
 
 `region_name` ist der englische LGA-Name. `parent_region` ist der Bundesstaat bzw. Federal Capital Territory. Wo Listen denselben Code verschiedenen LGA zuordnen, entscheidet der belegte Hauptort: Agbor = Ika South, Owa-Oyibu = Ika North East, Odo Ere = Yagba West, Isanlu = Yagba East, Eruwa = Ibarapa East, Igbo-Ora = Ibarapa Central, Ayete = Ibarapa North, Akure = Akure South, Ikare = Akoko North-East, Oka Akoko = Akoko South-West, Isua = Akoko South-East.
 
-## Abweichende Sammellisten
+## Abweichende zusammengestellte Listen
 Eine zweite Listenfamilie vertauscht bei mehreren LGA Buchstaben oder die Zuordnung. Übernommen ist der Code, den die Kennzeichenliste von 2010 und das Verzeichnis von 2026 gemeinsam führen, sofern der Hauptort dazu passt. Die abweichenden Codes sind nicht als eigene Einträge geführt:
 
 - Orsu AWT statt AWD; Bodinga DBN statt BDN; Binji BJN statt BNJ; Uhunmwonde HER statt EHR; Gabasawa DSW statt GSW; Akamkpa RAM statt KAM; Ikole RLE statt KLE; Malumfashi MNF statt MLF; Ibadan North-West MRK statt NRK; Odigbo REF statt REE; Shagamu SMG statt SGM; Remo North JRM statt SRA; Tofa TEA statt TFA; Ado-Odo/Ota OTA statt TTD; Ijebu North East JNE statt TTN; Wushishi WSU statt WSH.
@@ -39,10 +39,10 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 - Die Angabe BA und LA in einer Wikipedia-Tabelle ist nicht als eigener Zivilcode übernommen; der Staat steht im aktuellen Format als Name auf dem Schild.
 
 ## Lücken
-- Vor 1992 fehlt eine vollständige Codeliste. Nicht übernommen: OO, nur vermutet als Abuja; Z, nur weil ein Fahrzeug in Zaria fotografiert wurde; WAC, als Oyo-Kennzeichen beschrieben, aber nicht als Ortscode aufgelöst; OG…E für Ake Abeokuta, weil Regions- und Ortsbuchstabe nur zusammen belegt sind; LAB, ohne Auflösung.
+- Vor 1992 fehlt eine vollständige Codeliste. Nicht übernommen: OO, nur vermutet als Abuja; Z, nur durch das Foto eines Fahrzeugs in Zaria belegt; WAC, als Oyo-Kennzeichen beschrieben, aber nicht als Ortscode aufgelöst; OG…E für Ake Abeokuta, weil Regions- und Ortsbuchstabe nur zusammen belegt sind; LAB, ohne Auflösung.
 - Aus der Liste von 2010 nicht übernommen, weil die Ortsangabe nicht eindeutig ist: AED Ekpe-Atai, APB Adoni/Opobo, AUQ Uquo-Ibeno.
 - Die Liste von 2010 ordnet KAA Oka bzw. Akoko South und KAK Ikare bzw. Akoko North East zu. Spätere Ondo-Listen ordnen KAA Ikare und KAK Oka zu. Als aktuell ist die spätere Zuordnung übernommen; ein früherer Bedeutungswandel ist nicht gesondert als historischer Eintrag geführt.
-- Ob EKD und DWN nach 2011 noch ausgegeben wurden, ist nur durch Listen von 2020 belegt, nicht durch eine amtliche Ablöseliste. Sie sind als historisch geführt, weil die Verzeichnisse von 2025 und 2026 AKA und SGD nennen.
+- Eine weitere Ausgabe von EKD und DWN nach 2011 ist nur durch Listen von 2020 belegt, nicht durch eine amtliche Ablöseliste. Sie sind als historisch geführt, weil die Verzeichnisse von 2025 und 2026 AKA und SGD nennen.
 - Eine amtliche FRSC-Gesamtliste der LGA-Codes war nicht abrufbar.
 
 ## Quellen
@@ -128,6 +128,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 - https://www.dna.nl/nigeria.htm
 - https://blog.europlate.org.uk/2013/02/17/1044/
 - http://www.sdiarticle1.in/prh/JSRR_22/2013/1378465044-9-Revised-manuscript_version2.pdf
+- https://deltastate.gov.ng/about-delta/
 
 ## Kennzeichen
 
@@ -309,7 +310,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | SHN | prefix | letters | Shani | Borno | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | ASK | suffix | letters | Askira/Uba | Borno | nein | Historisch. 2010 für Askira/Uba belegt. Aktuelle Listen nennen ASU. |
 | TGD | prefix | letters | Abi | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| KAM | prefix | letters | Akamkpa | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Akamkpa den Code RAM. |
+| KAM | prefix | letters | Akamkpa | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Akamkpa den Code RAM. |
 | KTA | prefix | letters | Akpabuyo | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | BKS | prefix | letters | Bakassi | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | ABE | prefix | letters | Bekwarra | Cross River | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -352,7 +353,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | WWR | prefix | letters | Warri South | Delta | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GBJ | prefix | letters | Warri South West | Delta | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | DET | prefix | letters | Ethiope West | Delta | nein | Historisch. 2010 und 2020 für Ethiope West (Oghara) belegt. Aktuelle Listen nennen GRA. |
-| DNB | prefix | letters | Ika North East | Delta | nein | Historisch. 2010 und 2020 für Ika North East (Owa-Oyibo) belegt. Aktuelle Listen nennen AYB. |
+| DNB | prefix | letters | Ika North East | Delta | nein | Historisch. 2010 und 2020 für Ika North East (Owa-Oyibu) belegt. Aktuelle Listen nennen AYB. |
 | WAR | suffix | letters | Warri South | Delta | nein | Historisch. 2010 für Warri South belegt. Aktuelle Listen nennen WWR. |
 | ENC | prefix | letters | Enugu | East Central | nein | Historisch. Für Fahrzeuge aus Enugu in der früheren East Central Region belegt, Beispiel ENC 162. |
 | AKL | prefix | letters | Abakaliki | Ebonyi | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -385,7 +386,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | GBZ | prefix | letters | Ovia South-West | Edo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | AFZ | prefix | letters | Owan East | Edo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | SGD | prefix | letters | Owan West | Edo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| EHR | prefix | letters | Uhunmwonde | Edo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Uhunmwonde den Code HER. |
+| EHR | prefix | letters | Uhunmwonde | Edo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Uhunmwonde den Code HER. |
 | EKD | prefix | letters | Ovia North-East | Edo | nein | Historisch. 2010 und 2020 für Ovia North-East (Okada) belegt. Aktuelle Listen nennen AKA. |
 | DWN | prefix | letters | Owan West | Edo | nein | Historisch. 2010 und 2020 für Owan West (Sabongida Ora) belegt. Aktuelle Listen nennen SGD. |
 | ADK | prefix | letters | Ado Ekiti | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -398,7 +399,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | DEK | prefix | letters | Ido Osi | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | JER | prefix | letters | Ijero | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | KER | prefix | letters | Ikere | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| KLE | prefix | letters | Ikole | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Ikole den Code RLE. |
+| KLE | prefix | letters | Ikole | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Ikole den Code RLE. |
 | YEK | prefix | letters | Ilejemeje | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GED | prefix | letters | Irepodun/Ifelodun | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | SSE | prefix | letters | Ise/Orun | Ekiti | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -465,7 +466,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | KGE | prefix | letters | Okigwe | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | KWE | prefix | letters | Onuimo | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | RLU | prefix | letters | Orlu | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| AWD | prefix | letters | Orsu | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Orsu den Code AWT. |
+| AWD | prefix | letters | Orsu | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Orsu den Code AWT. |
 | MMA | prefix | letters | Oru East | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | NGB | prefix | letters | Oru West | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | WER | prefix | letters | Owerri Municipal | Imo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -540,7 +541,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | DTF | prefix | letters | Dawakin Tofa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | DGW | prefix | letters | Doguwa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | FGE | prefix | letters | Fagge | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| GSW | prefix | letters | Gabasawa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Gabasawa den Code DSW. |
+| GSW | prefix | letters | Gabasawa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Gabasawa den Code DSW. |
 | GAK | prefix | letters | Garko | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GNM | prefix | letters | Garun Mallam | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GYA | prefix | letters | Gaya | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -566,7 +567,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | SML | prefix | letters | Sumaila | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | TAK | prefix | letters | Takai | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | TRN | prefix | letters | Tarauni | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| TFA | prefix | letters | Tofa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Tofa den Code TEA. |
+| TFA | prefix | letters | Tofa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Tofa den Code TEA. |
 | TYW | prefix | letters | Tsanyawa | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | TWD | prefix | letters | Tudun Wada | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | UGG | prefix | letters | Ungogo | Kano | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -598,7 +599,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | KUF | prefix | letters | Kurfi | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | KSD | prefix | letters | Kusada | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | MDW | prefix | letters | Mai'Adua | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| MLF | prefix | letters | Malumfashi | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Malumfashi den Code MNF. |
+| MLF | prefix | letters | Malumfashi | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Malumfashi den Code MNF. |
 | MAN | prefix | letters | Mani | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | MSH | prefix | letters | Mashi | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | MTZ | prefix | letters | Matazu | Katsina | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -743,7 +744,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | KUT | prefix | letters | Shiroro | Niger | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | SUL | prefix | letters | Suleja | Niger | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | WSE | prefix | letters | Tafa | Niger | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| WSH | prefix | letters | Wushishi | Niger | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Wushishi den Code WSU. |
+| WSH | prefix | letters | Wushishi | Niger | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Wushishi den Code WSU. |
 | BKY | suffix | letters | Bosso | Niger | nein | Historisch. 2010 für Bosso (Maikunkele) belegt. Aktuelle Listen nennen MAK. |
 | LGM | suffix | letters | Gbako | Niger | nein | Historisch. 2010 für Gbako (Lemu) belegt. Aktuelle Listen nennen LMU. |
 | BD | prefix | letters | Bendel | Nigeria | nein | Historisch. Staatscode des früheren Bendel, Beispiel BD 6662 BB. |
@@ -752,12 +753,12 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | ON | prefix | letters | Onitsha | Nigeria | nein | Historisch. In den 1940er Jahren als Registrierung von Onitsha belegt. |
 | AKM | prefix | letters | Abeokuta North | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | AAB | prefix | letters | Abeokuta South | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| TTD | prefix | letters | Ado-Odo/Ota | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Ado-Odo/Ota den Code OTA. |
+| TTD | prefix | letters | Ado-Odo/Ota | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Ado-Odo/Ota den Code OTA. |
 | TRE | prefix | letters | Ewekoro | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | FFF | prefix | letters | Ifo | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GBE | prefix | letters | Ijebu East | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | JGB | prefix | letters | Ijebu North | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| TTN | prefix | letters | Ijebu North East | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Ijebu North East den Code JNE. |
+| TTN | prefix | letters | Ijebu North East | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Ijebu North East den Code JNE. |
 | JBD | prefix | letters | Ijebu Ode | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | KNN | prefix | letters | Ikenne | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | MEK | prefix | letters | Imeko Afon | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -766,8 +767,8 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | DED | prefix | letters | Odeda | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | DGB | prefix | letters | Odogbolu | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | ABG | prefix | letters | Ogun Waterside | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| SRA | prefix | letters | Remo North | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Remo North den Code JRM. |
-| SGM | prefix | letters | Shagamu | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Shagamu den Code SMG. |
+| SRA | prefix | letters | Remo North | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Remo North den Code JRM. |
+| SGM | prefix | letters | Shagamu | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Shagamu den Code SMG. |
 | AYE | prefix | letters | Yewa North | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | LAR | prefix | letters | Yewa South | Ogun | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | KAA | prefix | letters | Akoko North-East | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Aktuelle Ondo-Listen und der Hauptort Ikare: Akoko North-East. Eine Liste von 2010 ordnet KAA Akoko South bzw. Oka zu. |
@@ -779,10 +780,10 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | GKB | prefix | letters | Ese Odo | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | WEN | prefix | letters | Idanre | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | FGB | prefix | letters | Ifedore | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| GBA | prefix | letters | Ilaje | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Ilaje, in einer Liste auch als Igbokoda bzw. fälschlich Ijaye bezeichnet. Eine Sammelliste von 2026 lässt Ilaje aus. |
+| GBA | prefix | letters | Ilaje | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Ilaje, in einer Liste auch als Igbokoda bzw. fälschlich Ijaye bezeichnet. Eine zusammengestellte Liste von 2026 lässt Ilaje aus. |
 | LEL | prefix | letters | Ile-Oluji/Okeigbo | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | REL | prefix | letters | Irele | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| REE | prefix | letters | Odigbo | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Odigbo den Code REF. |
+| REE | prefix | letters | Odigbo | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Odigbo den Code REF. |
 | KTP | prefix | letters | Okitipupa | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | BDR | prefix | letters | Ondo East | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | NND | prefix | letters | Ondo West | Ondo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
@@ -826,7 +827,7 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | EGB | prefix | letters | Egbeda | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | BDJ | prefix | letters | Ibadan North | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | AGG | prefix | letters | Ibadan North-East | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
-| NRK | prefix | letters | Ibadan North-West | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Ibadan North-West den Code MRK. |
+| NRK | prefix | letters | Ibadan North-West | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Ibadan North-West den Code MRK. |
 | MAP | prefix | letters | Ibadan South-East | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | LUY | prefix | letters | Ibadan South-West | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | IRP | prefix | letters | Ibarapa Central | Oyo | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Hauptort Igbo-Ora gehört zu Ibarapa Central. Mehrere Listen verschieben die drei Ibarapa-Codes. |
@@ -897,8 +898,8 @@ Vor 1992 gab es regionale und städtische Codes. Belegt und aufgenommen sind LA 
 | PHC | prefix | letters | Port Harcourt | Rivers | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | SKN | prefix | letters | Tai | Rivers | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | DBU | suffix | letters | Diobu | Rivers | nein | Historisch. 2010 als Zulassungsbezirk Diobu in Rivers geführt. Diobu ist ein Stadtteil von Port Harcourt, keine eigene LGA. |
-| BNJ | prefix | letters | Binji | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Binji den Code BJN. |
-| BDN | prefix | letters | Bodinga | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende Sammellisten nennen für Bodinga den Code DBN. |
+| BNJ | prefix | letters | Binji | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Binji den Code BJN. |
+| BDN | prefix | letters | Bodinga | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. Abweichende zusammengestellte Listen nennen für Bodinga den Code DBN. |
 | DGS | prefix | letters | Dange Shuni | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GAD | prefix | letters | Gada | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |
 | GRY | prefix | letters | Goronyo | Sokoto | ja | Seit 2011 Präfix; von 1992 bis 2011 stand derselbe LGA-Code am Ende. |

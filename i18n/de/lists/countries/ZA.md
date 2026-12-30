@@ -162,7 +162,7 @@
 | CCN | prefix | letters | Uitenhage | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape. Auch Despatch. Heute Teil von Nelson Mandela Bay. |
 | CCR | prefix | letters | Victoria West | Cape Province | nein | Historisch, Kapprovinz. Northern Cape. Auch Loxton und Vosburg. |
 | CCS | prefix | letters | Vryburg | Cape Province | nein | Historisch, Kapprovinz. North West. Auch Reivilo. Früher Stellaland und British Bechuanaland. |
-| CCT | prefix | letters | Willowmore | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape. Historisch. Später im Western Cape für Fahrzeuge der City of Cape Town verwendet; dieser Sondergebrauch ist kein Ortscode für private Fahrzeuge. |
+| CCT | prefix | letters | Willowmore | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape. Später im Western Cape für Fahrzeuge der City of Cape Town verwendet; dieser Sondergebrauch ist kein Ortscode für private Fahrzeuge. |
 | CCU | prefix | letters | Dordrecht | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape |
 | CCV | prefix | letters | Butterworth | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape. Später Transkei, Code XB. |
 | CCY | prefix | letters | Umtata | Cape Province | nein | Historisch, Kapprovinz. Eastern Cape. Heute Mthatha. Später Transkei, Code XA. |
@@ -226,28 +226,28 @@
 | CM | prefix | letters | De Aar | Cape Province | nein | Historisch, Kapprovinz. Northern Cape. Zuvor CALo. |
 | CU | prefix | letters | Port Nolloth | Cape Province | nein | Historisch, Kapprovinz. Northern Cape |
 | CWB | prefix | letters | Walvis Bay | Cape Province | nein | Historisch, Kapprovinz. In den 1980er-Jahren, als Walvis Bay wieder der Kapprovinz unterstellt war. Heute Namibia. |
-| CAGo | prefix | letters | Klipdam | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Bei Windsorton, heute Geisterstadt. |
-| CAK | prefix | letters | Bredasdorp | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CS. Auch Napier. |
-| CALo | prefix | letters | De Aar | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CM. |
-| CAQ | prefix | letters | Ceres | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CT. |
-| CAUo | prefix | letters | Adelaide | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFJ. |
-| CAVo | prefix | letters | Williston | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CEZ. |
-| CAI | prefix | letters | Beaufort West | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CZ. |
-| CBI | prefix | letters | Knysna | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CX. Auch Sedgefield und Plettenberg Bay. |
-| CBQ | prefix | letters | Molteno | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFB. |
-| CDI | prefix | letters | Tsolo | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFE. |
-| CCI | prefix | letters | Stutterheim | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFC. |
-| CCQ | prefix | letters | Alice | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFD. |
-| CCSo | prefix | letters | Taung | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFN. |
-| CDo | prefix | letters | Keiskammahoek | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFK. |
-| CDQ | prefix | letters | Tsomo | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFF. |
-| CEI | prefix | letters | Vredenburg | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFG. Auch Saldanha und St Helena Bay. |
-| CFm | prefix | letters | Somerset West | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CFM. |
-| CGo | prefix | letters | Calitzdorp | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CO. |
-| CHo | prefix | letters | Sterkstroom | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CEP. |
-| CI | prefix | letters | Worcester | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CW. Der Buchstabe I wurde wegen der Verwechslung mit der Ziffer 1 aufgegeben. |
-| CJo | prefix | letters | Wellington | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CN. |
-| CKo | prefix | letters | Hopefield | Cape Province | nein | Historisch, Kapprovinz. Veraltet bis 1950. Später CR. |
+| CAGo | prefix | letters | Klipdam | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Bei Windsorton, heute Geisterstadt. |
+| CAK | prefix | letters | Bredasdorp | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CS. Auch Napier. |
+| CALo | prefix | letters | De Aar | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CM. |
+| CAQ | prefix | letters | Ceres | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CT. |
+| CAUo | prefix | letters | Adelaide | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFJ. |
+| CAVo | prefix | letters | Williston | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CEZ. |
+| CAI | prefix | letters | Beaufort West | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CZ. |
+| CBI | prefix | letters | Knysna | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CX. Auch Sedgefield und Plettenberg Bay. |
+| CBQ | prefix | letters | Molteno | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFB. |
+| CDI | prefix | letters | Tsolo | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFE. |
+| CCI | prefix | letters | Stutterheim | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFC. |
+| CCQ | prefix | letters | Alice | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFD. |
+| CCSo | prefix | letters | Taung | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFN. |
+| CDo | prefix | letters | Keiskammahoek | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFK. |
+| CDQ | prefix | letters | Tsomo | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFF. |
+| CEI | prefix | letters | Vredenburg | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFG. Auch Saldanha und St Helena Bay. |
+| CFm | prefix | letters | Somerset West | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CFM. |
+| CGo | prefix | letters | Calitzdorp | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CO. |
+| CHo | prefix | letters | Sterkstroom | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CEP. |
+| CI | prefix | letters | Worcester | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CW. Der Buchstabe I wurde wegen der Verwechslung mit der Ziffer 1 aufgegeben. |
+| CJo | prefix | letters | Wellington | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CN. |
+| CKo | prefix | letters | Hopefield | Cape Province | nein | Historisch, Kapprovinz. Spätestens 1950 außer Gebrauch. Später CR. |
 | TA | prefix | letters | Benoni | Transvaal | nein | Historisch, Transvaal, bis zum provinzweiten System mit Suffix T. Gauteng. Heute Teil von Ekurhuleni. |
 | TAA | prefix | letters | Barberton | Transvaal | nein | Historisch, Transvaal, bis zum provinzweiten System mit Suffix T. Mpumalanga |
 | TAB | prefix | letters | Bethal | Transvaal | nein | Historisch, Transvaal, bis zum provinzweiten System mit Suffix T. Mpumalanga |
@@ -411,7 +411,7 @@
 | NOW | prefix | letters | Nquthu | Natal | nein | Historisch. In der afrikaansen Wikipedia als Noledwe geschrieben. Nur dort belegt. |
 | NQ | prefix | letters | Nquthu | Natal | nein | Historisch. Nur in der afrikaansen Wikipedia. Später NTU. |
 | NUC | prefix | letters | Utrecht | Natal | nein | Historisch. Distriktcode. Nur in der afrikaansen Wikipedia. |
-| NUK | prefix | letters | Umzimkulu | Natal | nein | Historisch. Unter-Umzimkulu. Nur in der afrikaansen Wikipedia. |
+| NUK | prefix | letters | Lower Umzimkulu | Natal | nein | Historisch. Distrikt Lower Umzimkulu (afrikaans Onder-Umzimkulu). Nur in der afrikaansen Wikipedia. |
 | NY | prefix | letters | Vryheid | Natal | nein | Historisch. Distriktcode. Nur in der afrikaansen Wikipedia. |
 | OA | prefix | letters | Bethlehem | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
 | OAB | prefix | letters | Reitz | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
@@ -439,7 +439,7 @@
 | OHB | prefix | letters | Villiers | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
 | OHS | prefix | letters | Harrismith | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
 | OIC | prefix | letters | Warden | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
-| OIL | prefix | letters | Sasolburg | Orange Free State | nein | Historisch, Orange Free State, bis 1994. Buchstabencode, kein gewöhnliches Ortskürzel. |
+| OIL | prefix | letters | Sasolburg | Orange Free State | nein | Historisch, Orange Free State, bis 1994. Das Präfix ergibt das englische Wort „oil“ (Öl), weil in Sasolburg Öl aus Kohle gewonnen wird. |
 | OJ | prefix | letters | Heilbron | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
 | OK | prefix | letters | Hoopstad | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
 | OKB | prefix | letters | Bultfontein | Orange Free State | nein | Historisch, Orange Free State, bis 1994. |
@@ -499,7 +499,7 @@
 | OGC | prefix | letters | Fouriesburg | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OGD | prefix | letters | Rosendal | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. |
 | OHA | prefix | letters | Frankfort | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
-| OI | prefix | letters | Harrismith | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Distrikt. Später OHS.. |
+| OI | prefix | letters | Harrismith | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Distrikt. Später OHS. |
 | OIA | prefix | letters | Harrismith | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OIB | prefix | letters | Warden | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OJA | prefix | letters | Heilbron | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
@@ -511,13 +511,13 @@
 | OMC | prefix | letters | Bothaville | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OMD | prefix | letters | Edenville | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | ONA | prefix | letters | Ladybrand | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
-| ONC | prefix | letters | Hobhouse | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. In der späteren Liste ONB.. |
+| ONC | prefix | letters | Hobhouse | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. In der späteren Liste ONB. |
 | OOA | prefix | letters | Lindley | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OOB | prefix | letters | Steynsrus | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OOC | prefix | letters | Petrus Steyn | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OPA | prefix | letters | Philippolis | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OPB | prefix | letters | Waterkloof | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. |
-| OQ | prefix | letters | Rouxville | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Distrikt. In der Quelle Rouville geschrieben.. |
+| OQ | prefix | letters | Rouxville | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Distrikt. In der Quelle Rouville geschrieben. |
 | OQA | prefix | letters | Rouxville | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OQC | prefix | letters | Zastron | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | ORA | prefix | letters | Senekal | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
@@ -527,7 +527,7 @@
 | OTA | prefix | letters | Thaba Nchu | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OUA | prefix | letters | Vrede | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OUC | prefix | letters | Cornelia | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. |
-| OVA | prefix | letters | Parys | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. In der späteren Liste OV.. |
+| OVA | prefix | letters | Parys | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. In der späteren Liste OV. |
 | OVC | prefix | letters | Vredefort | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OVD | prefix | letters | Koppies | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |
 | OWA | prefix | letters | Wepener | Orange Free State | nein | Historisch, ältere Serie des Orange Free State vor der späteren Vereinfachung. Nur in der afrikaansen Wikipedia, Quelle Die Afrikanergids 1943. Stadt. |

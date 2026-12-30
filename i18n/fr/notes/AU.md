@@ -33,7 +33,9 @@
 
 ## Lacunes
 
-- Aucune liste historique officielle complète des codes WA après GU, hormis les préfixes observés de Carnamah jusque vers 1928.
+- Aucune liste historique officielle complète des codes WA après GU ; à défaut, les préfixes observés dans l'index de Carnamah jusque vers 1928 sont enregistrés.
 - Queensland : les lettres manquantes `I`, `L`, `O` et d'autres districts ne sont pas mentionnés dans la liste de la SLQ. `S` Sandgate n'y est pas attesté.
 - La liste officielle ne précise pas si `G` Greenough et `GN` Geraldton sont encore attribués après la fusion ; tous deux y figurent encore et sont répertoriés comme actifs.
 - Taxi de Victoria `R` : Wikipédia mentionne la zone, et le passage est signalé dans l'article comme non attesté.
+
+- **Non élucidé :** Jusqu'à quand les plaques distinctes de North Australia et de Central Australia (`NA`, `CA`) ont été utilisées. L'article de Wikipédia sur les plaques du NT indique 1933, mais la réunification a eu lieu en 1931 ; pour le début des plaques du NT, les sources indiquent 1930 (dna.nl), 1931 (article de Wikipédia sur l'Australie) ou 1940 (australianumberplates.com).

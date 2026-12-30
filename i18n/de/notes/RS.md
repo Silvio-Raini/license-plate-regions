@@ -6,7 +6,7 @@
 
 **Historisch:** TU (Titovo Užice), KK (Kikinda). SV stand bis 1992 für Svetozarevo und steht heute für Svilajnac; das ist nur in `notes` vermerkt. Die alten Kosovo-Kürzel DJ, TM, PJ stehen in XK.
 
-**Besonderheiten:** Auf Anhängerkennzeichen steht der Code am Ende. Die Datensätze enthalten nur die normale Position `prefix`.
+**Besonderheiten:** Auf Anhängerkennzeichen steht der Code am Ende. Die Einträge enthalten nur die normale Position `prefix`.
 
 **Lücken**
 - TVS (Titov Vrbas, angeblich 1991 wenige Tage) ist in Wikipedia ohne Beleg und nicht aufgenommen.

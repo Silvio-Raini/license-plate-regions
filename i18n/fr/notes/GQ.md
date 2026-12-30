@@ -13,3 +13,5 @@
 ## Lacunes
 
 Djibloho, créée en 2017 à partir de Wele-Nzas, n'a pas de code de plaque dans Wikipédia, OpenVan ni globallicenseplates. rendszam.guru indique DJ ; non inclus faute d'une seconde confirmation. Dans le système de 1980, aucune plaque n'était délivrée à Annobón selon rendszam.guru. matriculasdelmundo mentionne un code GE des premiers temps ; seul rendszam.guru en donne une datation plus précise.
+
+- **Non élucidé :** Début de TEG. Selon Wikipédia en espagnol, TEG a été introduit par un arrêté du 30 septembre 1929 ; selon rendszam.guru, il n'a remplacé GE qu'au milieu des années 1930. L'arrêté du 30 septembre 1929 publié dans la Gaceta de Madrid ne concerne que les permis de conduire et ne mentionne aucun code.

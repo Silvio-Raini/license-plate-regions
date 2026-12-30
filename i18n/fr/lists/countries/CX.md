@@ -43,6 +43,6 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Christmas Island | Île Christmas | oui | Depuis 2003, préfixe de la série générale CI•1234. En haut CHRISTMAS ISLAND, en bas INDIAN OCEAN AUSTRALIA. |
-| XI | prefix | letters | Christmas Island | Île Christmas | non | Historique. Série de 1958 au format XI-999 ; certaines plaques portaient en plus CHRISTMAS ISLAND. dna.nl mentionne XI sans date. |
-| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Île Christmas | oui | Nom du territoire en haut des plaques de la série de 1972 (chiffres uniquement) et de la série en cours depuis 2003. position prefix, car le schéma ne prévoit pas de bande supérieure. |
+| CI | prefix | letters | Île Christmas | Île Christmas | oui | Depuis 2003, préfixe de la série générale CI•1234. En haut CHRISTMAS ISLAND, en bas INDIAN OCEAN AUSTRALIA. |
+| XI | prefix | letters | Île Christmas | Île Christmas | non | Historique. Série de 1958 au format XI-999 ; certaines plaques portaient en plus CHRISTMAS ISLAND. dna.nl mentionne XI sans date. |
+| CHRISTMAS ISLAND | prefix | letters | Île Christmas | Île Christmas | oui | Nom du territoire en haut des plaques de la série de 1972 (chiffres uniquement) et de la série en cours depuis 2003. position prefix, car le schéma ne prévoit pas de bande supérieure. |

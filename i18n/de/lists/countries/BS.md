@@ -20,7 +20,7 @@
 - Vollständige aktuelle Präfixliste der Family Islands (Eleuthera, Exuma, Cat Island und weitere) ist amtlich nicht veröffentlicht.
 - Weitere New-Providence-Präfixe außer AD, AH und AJ nicht einzeln belegt.
 - Genaue Schildschreibweise der Inseln, die OpenVan nicht nennt.
-- Ob aktuelle Schilder noch NASSAU tragen.
+- NASSAU ist in der Serie ab 2016 nicht belegt, dort steht NEW PROVIDENCE; einzelne ältere Schilder mit NASSAU waren 2024 noch in Gebrauch.
 
 ## Quellen
 
@@ -35,6 +35,7 @@
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ## Kennzeichen
 

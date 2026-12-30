@@ -14,4 +14,4 @@
 - W: Wikipedia „Wewak Province“, andere Listen „East Sepik“. Ebenso vermerkt.
 - Enga: kein eigener Buchstabe belegt.
 - Historische Gebietszeichen TP (Territory of Papua), TNG (Territory of New Guinea) und TP&NG sind in Wikipedia genannt, aber die genaue Stellung auf dem Schild ist dort nicht beschrieben. Deshalb nicht als Code-Objekt erfasst.
-- Bougainville-Sonderserie ABA/ABB von 2010 ist eine Aktionsserie, kein zusätzlicher Provinzcode neben U.
+- Bougainville-Sonderserie ABA/ABB von 2010 gehörte zu einer Verkehrssicherheitskampagne und ist kein zusätzlicher Provinzcode neben U.

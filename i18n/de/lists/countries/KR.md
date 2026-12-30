@@ -47,23 +47,23 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| 서울 | prefix | letters | Seoul | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 부산 | prefix | letters | Busan | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 대구 | prefix | letters | Daegu | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 인천 | prefix | letters | Incheon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 광주 | prefix | letters | Gwangju | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. Seit 01.07.2026 Teil von Jeonnam-Gwangju; die Kennzeichenbekanntmachung führt 광주 weiter. |
-| 대전 | prefix | letters | Daejeon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 울산 | prefix | letters | Ulsan | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 세종 | prefix | letters | Sejong | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. Seit 01.07.2012. Auch auf Motorradschildern ohne Bezirksnamen. |
-| 경기 | prefix | letters | Gyeonggi-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 강원 | prefix | letters | Gangwon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. Amtlich seit 2023 Sonderautonome Provinz Gangwon. |
-| 충북 | prefix | letters | Chungcheongbuk-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 충남 | prefix | letters | Chungcheongnam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 전북 | prefix | letters | Jeonbuk | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. Amtlich seit 2024 Sonderautonome Provinz Jeonbuk. |
-| 전남 | prefix | letters | Jeollanam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. Seit 01.07.2026 Teil von Jeonnam-Gwangju; die Kennzeichenbekanntmachung führt 전남 weiter. |
-| 경북 | prefix | letters | Gyeongsangbuk-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 경남 | prefix | letters | Gyeongsangnam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
-| 제주 | prefix | letters | Jeju | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch an alten Privatfahrzeugen bis 2003. |
+| 서울 | prefix | letters | Seoul | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 부산 | prefix | letters | Busan | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 대구 | prefix | letters | Daegu | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 인천 | prefix | letters | Incheon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 광주 | prefix | letters | Gwangju | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. Seit 01.07.2026 Teil von Jeonnam-Gwangju; die Kennzeichenbekanntmachung führt 광주 weiter. |
+| 대전 | prefix | letters | Daejeon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 울산 | prefix | letters | Ulsan | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 세종 | prefix | letters | Sejong | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge. Seit 01.07.2012. Auch auf Motorradschildern ohne Bezirksnamen. |
+| 경기 | prefix | letters | Gyeonggi-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 강원 | prefix | letters | Gangwon | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. Amtlich seit 2023 Sonderautonome Provinz Gangwon. |
+| 충북 | prefix | letters | Chungcheongbuk-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 충남 | prefix | letters | Chungcheongnam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 전북 | prefix | letters | Jeonbuk | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. Amtlich seit 2024 Sonderautonome Provinz Jeonbuk. |
+| 전남 | prefix | letters | Jeollanam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. Seit 01.07.2026 Teil von Jeonnam-Gwangju; die Kennzeichenbekanntmachung führt 전남 weiter. |
+| 경북 | prefix | letters | Gyeongsangbuk-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 경남 | prefix | letters | Gyeongsangnam-do | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
+| 제주 | prefix | letters | Jeju | Südkorea | ja | Gelbe Schilder gewerblicher Fahrzeuge; auch auf bis 2003 ausgegebenen Schildern von Privatfahrzeugen. |
 | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | nein | Nur Motorräder. Auslaufend: seit 20.03.2026 nur noch ausnahmsweise, wenn das neue Format nicht passt. |
 | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | nein | Nur Motorräder. Auslaufend: seit 20.03.2026 nur noch ausnahmsweise, wenn das neue Format nicht passt. |
 | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | nein | Nur Motorräder. Auslaufend: seit 20.03.2026 nur noch ausnahmsweise, wenn das neue Format nicht passt. |

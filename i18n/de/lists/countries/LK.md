@@ -19,7 +19,7 @@
 
 ## Historisch
 - `NE` für die Nordostprovinz (1988 bis 2007) ist nur in zwei Nebenquellen belegt.
-- Vor 2000 gab es Distriktbuchstaben A bis Z. Belegt sind in den ausgewerteten Quellen keine vollständige Zuordnung. Die englische Wikipedia nennt nur das System, nicht die Buchstaben.
+- Vor 2000 gab es Distriktbuchstaben A bis Z. Eine vollständige Zuordnung ist in den ausgewerteten Quellen nicht belegt. Die englische Wikipedia nennt nur das System, nicht die Buchstaben.
 
 ## Nicht geografisch
 CEYLON-Serien (CL, EY, EL und weitere Paare), das Zeichen ශ්‍රී, Kraftstoffbuchstaben sowie DP und UN sind nicht erfasst.

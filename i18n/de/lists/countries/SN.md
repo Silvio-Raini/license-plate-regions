@@ -42,25 +42,25 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| DK | suffix | letters | Dakar | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| DB | suffix | letters | Diourbel | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| FK | suffix | letters | Fatick | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| KA | suffix | letters | Kaffrine | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
-| KL | suffix | letters | Kaolack | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| KE | suffix | letters | Kédougou | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
-| KD | suffix | letters | Kolda | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| LG | suffix | letters | Louga | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| MT | suffix | letters | Matam | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2002 gebildet. |
-| SL | suffix | letters | Saint-Louis | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| SE | suffix | letters | Sédhiou | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
-| TC | suffix | letters | Tambacounda | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| TH | suffix | letters | Thiès | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| ZG | suffix | letters | Ziguinchor | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsziffer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
-| 1 | embedded | numbers | Cap-Vert | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région de Cap-Vert, danach Région de Dakar. Auf dem Schild als Ziffer nach dem Landesbuchstaben S, auch als S1 gelesen. |
+| DK | suffix | letters | Dakar | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| DB | suffix | letters | Diourbel | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| FK | suffix | letters | Fatick | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| KA | suffix | letters | Kaffrine | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
+| KL | suffix | letters | Kaolack | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| KE | suffix | letters | Kédougou | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
+| KD | suffix | letters | Kolda | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| LG | suffix | letters | Louga | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| MT | suffix | letters | Matam | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2002 gebildet. |
+| SL | suffix | letters | Saint-Louis | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| SE | suffix | letters | Sédhiou | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. Region 2008 gebildet. |
+| TC | suffix | letters | Tambacounda | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| TH | suffix | letters | Thiès | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| ZG | suffix | letters | Ziguinchor | Sénégal | ja | Regionskürzel. Seit 2019 rechts über der Départementsnummer. 1989–2019 stand dasselbe Kürzel am Anfang der blauen Schilder. |
+| 1 | embedded | numbers | Cap-Vert | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région du Cap-Vert, danach Région de Dakar. Auf dem Schild als Ziffer nach dem Landesbuchstaben S, auch als S1 gelesen. |
 | 2 | embedded | numbers | Casamance | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région de Casamance. Nach der Teilung 1984 weiterverwendet, bis 1989 keine neuen Codes für Kolda und Ziguinchor. |
 | 3 | embedded | numbers | Diourbel | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région de Diourbel. |
-| 4 | embedded | numbers | Fleuve | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région de Fleuve, danach Région de Saint-Louis. |
-| 5 | embedded | numbers | Sénégal oriental | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région de Sénégal Oriental, danach Région de Tambacounda. |
-| 6 | embedded | numbers | Sine-Saloum | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région de Sine-Saloum. Nach der Teilung 1984 weiterverwendet für das alte Gebiet, bis 1989. |
+| 4 | embedded | numbers | Fleuve | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région du Fleuve, danach Région de Saint-Louis. |
+| 5 | embedded | numbers | Sénégal oriental | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Bis 1984 Région du Sénégal Oriental, danach Région de Tambacounda. |
+| 6 | embedded | numbers | Sine-Saloum | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région du Sine-Saloum. Nach der Teilung 1984 weiterverwendet für das alte Gebiet, bis 1989. |
 | 7 | embedded | numbers | Thiès | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région de Thiès. |
 | 8 | embedded | numbers | Louga | Sénégal | nein | Historisch 1960–1989. Format etwa 9999 S 1A: die Regionsziffer folgt dem Landesbuchstaben S. Région de Louga, gebildet am 26. Juni 1976 aus dem Norden von Diourbel. |

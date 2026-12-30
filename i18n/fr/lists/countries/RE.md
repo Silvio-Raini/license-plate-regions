@@ -18,7 +18,7 @@
 
 **Non enregistré :** `974D`, `974R` (observé), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` a été sauté dans la série et n'est pas un code régional.
 
-**Lacunes :** Jusqu'en novembre 2000, un projet de loi prévoyait `97A` et `97B` pour une scission. Ces codes n'ont pas été attribués. Aucun identifiant de commune trouvé. Aucun code de département attesté avant 1950.
+**Lacunes :** Jusqu'en novembre 2000, un projet de loi prévoyait la scission en deux départements. Francoplaque suppose que `97A` et `97B` auraient alors été utilisés. Ces codes n'ont pas été attribués. Aucun identifiant de commune trouvé. Aucun code de département attesté avant 1950.
 
 ## Sources
 
@@ -29,6 +29,8 @@
 - https://francoplaque.fr/site_html/f_rec1f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://www.senat.fr/seances/s200011/s20001107/sc20001107062.html
+- https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/cp20001116a.html
 
 ## Codes d'immatriculation
 

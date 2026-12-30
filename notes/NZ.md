@@ -9,12 +9,12 @@
 
 **Not recorded:**
 - Authority codes AGD, ED, FS, GP, IA, LAB, LS, MHD, MD, NZP, PD, PH, PT, PWD, SFI. These are ministries and state enterprises, not regions.
-- Diplomatic series CC, DC, FC, CCC, DCC, Crown CR and the Governor-General's vehicle without plates.
+- Diplomatic series CC, DC, FC, CCC, DCC, prefix CR (Crown) and the Governor-General's vehicle without plates.
 - MN was skipped in the national series in 1985 because the combination was reserved for the Cook Islands. This is not a New Zealand regional code. Malvern County Council had the code MN in 1924; that is a separate historical record.
 
 **Gaps:**
 - Wikipedia gives only examples of later territorial allocations of the letter series from 1964 onwards (AA Southland, AF Dunedin, AI South Canterbury, CE Manawatu-Wanganui, HB Hawke's Bay, OG Wellington, ZI Auckland). No complete mapping was found, so none was added.
-- For Tauranga, the 1924 Gazette lists only TA 401 to 1.000. The list does not say who held the numbers 1 to 400.
+- For Tauranga, the 1924 Gazette lists only TA 401 to 1,000. The list does not say who held the numbers 1 to 400.
 - Earlier Gazette lists from 1915, 1919 and 1921 were only spot-checked against 1923/1924. Differing older codes that no longer appear in 1923 and 1924 are not fully recorded. Exception: Auckland City F appears only in 1923 and is recorded.
 - Whether the dots used in the Gazette appeared on the plate is not documented for every authority. The 1905 specimen plate shows the provincial letter without a dot.
 - The original page of the 1924 Gazette spells it Kowai County Council; this form has been adopted.

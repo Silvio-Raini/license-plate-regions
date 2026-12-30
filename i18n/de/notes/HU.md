@@ -10,7 +10,7 @@
 **Widersprüche in den Quellen**
 - totalcar.hu deutet die zwei Ziffern von 1922 als Ausgabejahr; zwei andere Quellen als Bezirksblöcke. Die Bezirksblöcke wurden übernommen.
 - 80–94: eine Quelle ordnet den Block Budapest zu, eine dem Umland.
-- VK (Újvidék) statt eines doppelten VI; NF (Sepsiszentgyörgy, Bus) statt MP; CY für das Budapester Umland weggelassen (wohl CU). AQ und BQ, die nur aus Bereichsangaben folgen, fehlen.
+- VK (Újvidék) statt eines doppelten VI; NF (Sepsiszentgyörgy, Bus) statt MP; CY für das Budapester Umland weggelassen (vermutlich ein Fehler für CU). AQ und BQ, die nur aus Bereichsangaben folgen, fehlen.
 - Die spätere Verwendung von C- und J-Serien für Budapest steht in `notes`, ohne zweiten Eintrag.
 
 **Lücken**

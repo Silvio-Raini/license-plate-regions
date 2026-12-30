@@ -53,7 +53,7 @@ La leyenda de lugar sigue vigente (datos de diciembre de 2026). El proyecto de l
 
 **Histórico, imposible de registrar como lista completa:**
 - Antes de 1972, los departamentos y municipios expedían sus propias placas. 1967–1972: una letra en las capitales de departamento y dos en los organismos de tránsito municipales. Sin lista completa de letras.
-- 1972–1988, placas negras: dos letras colocadas una encima de la otra designaban la ciudad. Solo están documentados en más de una ocasión AA Bogotá, KA Medellín y H para el Eje Cafetero o antiguo Caldas. Para el servicio público, Carros y Clásicos menciona S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. No se trata de una tabla de correspondencias completa.
+- 1972–1988, placas negras: dos letras colocadas una encima de la otra designaban la ciudad. Solo están documentados en más de una ocasión AA Bogotá, KA Medellín y H para el Eje Cafetero o antiguo Caldas. Para los vehículos de transporte comercial de pasajeros y carga (servicio público), Carros y Clásicos menciona S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. No se trata de una tabla de correspondencias completa.
 - A partir de 1988, en un principio series iniciales que evocaban la ciudad (entre otras, BAA Bogotá, MLA Medellín, CAA Cali). Abandonadas posteriormente.
 - Leyendas de Bogotá: BOGOTA D.E. hasta 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. desde 2000.
 

@@ -11,7 +11,7 @@
 **Vélomoteurs:** Leading regional digit, Bamako with `D`. The digits 2 to 20 are assigned to the table numbers in the same regulation. Digit 1 appears only as an example without a region name and is therefore not listed as a current vélomoteur code.
 
 **Historical:**
-- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. Where the digit now denotes a different region on vélomoteurs, the historical meaning is given in the notes. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
+- 1976–1999: leading digit on cars. Complete list from 1 Kayes to 7 Tombouctou on Author and Book Info. Matriculas del Mundo gives only 2 Bamako and 7 Tombouctou. For digits 2 to 7, the historical meaning is given in the notes of the respective vélomoteur record. Only digit 1 is listed as a separate historical record, because it has no current vélomoteur object.
 - 1999–2024: suffix `MD` and `M1` to `M8`.
 
 **Not recorded:** State series `K`, diplomats. The AOF letter `F` and the territory code `3` denote French Sudan as a whole.

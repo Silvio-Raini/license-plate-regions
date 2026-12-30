@@ -45,8 +45,8 @@ Huit codes de district historiques de la série introduite en 1986, tous `is_act
 | A | embedded | letters | Muscat | Oman | non | Historique, série de 1986 à 2001, anciennes plaques valables jusqu'à fin février 2002 : code de district au milieu. Muscat. |
 | B | embedded | letters | Batinah | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Al Batinah, chef-lieu Suhar. |
 | D | embedded | letters | Dhakhiliya | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ad Dakhiliyah, chef-lieu Nizwa. La liste de Wikipédia en anglais ne mentionne pas D ; Moens 1998 et Wikipédia en allemand le mentionnent. |
-| DH | embedded | letters | Dhahira | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ad Dhahirah ou Buraimi. |
+| DH | embedded | letters | Dhahira | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ad Dhahirah ; Wikipédia en allemand mentionne aussi le gouvernorat de Buraimi. |
 | J | embedded | letters | Dhofar | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Junubiyah/Dhofar, chef-lieu Salalah. |
 | M | embedded | letters | Musandam | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Musandam, chef-lieu Khasab. |
-| MCT | embedded | letters | Muscat Capital Town | Muscat | non | Historique, jusqu'en 2001 : code propre à la zone de la capitale, en plus de A pour Muscat. |
+| MCT | embedded | letters | Zone de la capitale de Mascate | Muscat | non | Historique, jusqu'en 2001 : code propre à la zone de la capitale, en plus de A pour Muscat. |
 | SH | embedded | letters | Sharqiya | Oman | non | Historique, jusqu'en 2001 : code de district au milieu. Ash Sharqiyah, chef-lieu Sur. |

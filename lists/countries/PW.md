@@ -18,7 +18,7 @@
 
 **Gaps:**
 - For Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol and the current Airai plate, neither a letter code nor a quoted header is documented in the sources read.
-- Hatohobei: English Wikipedia says there are only government plates; the Spanish website estimates that there are currently no plates.
+- Hatohobei: English Wikipedia says there are only government plates; the Spanish overview matriculasdelmundo.com estimates that there are currently no plates.
 - Koror: 2K and the pattern digit–K–four digits contradict each other.
 - NIS appears in only one source.
 

@@ -16,7 +16,7 @@
 
 ## Lacunes
 
-- Wikipédia en anglais et Global License Plates décrivent les systèmes à partir de 1976 et de 1999 respectivement. Aucune liste officielle sans codes régionaux n'a été trouvée.
+- Global License Plates décrit les systèmes à partir de 1976, Wikipédia en anglais à partir de 1999. Aucune liste officielle sans codes régionaux n'a été trouvée.
 - Il manque des sources pour la période antérieure à 1976.
 
 ## Sources

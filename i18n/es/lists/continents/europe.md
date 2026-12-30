@@ -302,7 +302,7 @@ Fuentes: [CY](../../sources/CY.md)
 
 **Casos especiales**
 - En la parte histórica, Praga figura solo como `A` (series AB–AZ, sin desglose individual); ciclomotores, `P`.
-- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz, solo en la asignación inicial. US: según Wikipedia en inglés, nunca expedido. Todos figuran con una indicación en `notes`.
+- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz, solo en la asignación inicial. US: según Wikipedia en inglés, nunca expedido. Los cuatro están incluidos en el conjunto de datos, cada uno con una indicación en el campo `notes`.
 - Gottwaldov (GT, GV) vuelve a llamarse Zlín (ZL) desde 1990.
 
 **Lagunas**
@@ -326,7 +326,7 @@ Fuentes: [CZ](../../sources/CZ.md)
 
 769 códigos: 714 activos, 55 inactivos.
 
-- Inactivos: 52 códigos en proceso de retirada, además de OVP, UER y WBG (establecidos según el KBA, pero no asignados).
+- Inactivos: 52 códigos en proceso de retirada según el KBA, además de OVP, UER y WBG (establecidos según el KBA, pero no asignados; por ello, OVP y UER también están de hecho en proceso de retirada).
 - 28 códigos activos están además en proceso de retirada en un antiguo distrito (p. ej., AM, C, L, HZ). Esto se indica en `notes`.
 
 ## Modelado
@@ -350,7 +350,7 @@ Fuentes: [CZ](../../sources/CZ.md)
 
 ## Lagunas
 
-- No fue posible consultar la lista más reciente del KBA (datos del 5 de diciembre de 2026). Se utilizó el texto de la edición del 16 de abril de 2026; solo la sección A se comparó con la versión del 5 de diciembre de 2026 (idéntica).
+- No fue posible consultar íntegramente la lista más reciente del KBA (datos del 5 de diciembre de 2026). Se utilizó el texto de la edición del 16 de abril de 2026; solo la sección A se comparó con la versión del 5 de diciembre de 2026 (idéntica).
 - Los datos sobre reintroducción y supresión, así como «Derivado de», proceden únicamente de Wikipedia.
 
 Fuentes: [DE](../../sources/DE.md)
@@ -389,7 +389,7 @@ Fuentes: [DK](../../sources/DK.md)
 
 **Lagunas / incertidumbres:**
 - Las fuentes no coinciden sobre si los códigos de condado siguieron formalmente en vigor después de 1996.
-- No registrados: placas con nombres de localidades 1920–1928, códigos soviéticos de república (ER, ЭT, ЕА/ЭС, etc.), placas de la ocupación alemana (Est, RO), ejército (K).
+- No registrados: placas con nombres de localidades 1920–1928, códigos soviéticos de república (ER, ЭТ, ЕА/ЭС, etc.), placas de la ocupación alemana (Est, RO), ejército (K).
 
 Fuentes: [EE](../../sources/EE.md)
 
@@ -549,7 +549,7 @@ AO con el formato `AO 000 00`. Los dos últimos dígitos designan al titular (01
 - 1956–1972: letras de distrito en la franja superior, conservadas en alfabeto griego (`embedded`).
 
 ## No registrado (no geográfico)
-TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, diplomáticos, offshore (EY 1972–84), Estado (KY 1972–84), series especiales para camiones.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardia costera, diplomáticos, vehículos exentos de impuestos de sociedades offshore (EY 1972–84), Estado (KY 1972–84), series especiales para camiones.
 
 ## Contradicciones y lagunas
 - ZE, ZI, ZO: Wikipedia indica Atenas y el blog, Salónica; se ha adoptado Atenas.
@@ -594,7 +594,7 @@ Fuentes: [HR](../../sources/HR.md)
 **Contradicciones en las fuentes**
 - totalcar.hu interpreta los dos dígitos de 1922 como el año de asignación; otras dos fuentes, como bloques de distrito. Se han adoptado los bloques de distrito.
 - 80–94: una fuente asigna el bloque a Budapest y otra a los alrededores.
-- VK (Újvidék) en lugar de un VI duplicado; NF (Sepsiszentgyörgy, autobús) en lugar de MP; se ha omitido CY para los alrededores de Budapest (probablemente CU). Faltan AQ y BQ, que solo se deducen de indicaciones de rangos.
+- VK (Újvidék) en lugar de un VI duplicado; NF (Sepsiszentgyörgy, autobús) en lugar de MP; se ha omitido CY para los alrededores de Budapest (probablemente un error por CU). Faltan AQ y BQ, que solo se deducen de indicaciones de rangos.
 - El uso posterior de series C y J para Budapest consta en `notes`, sin un segundo registro.
 
 **Lagunas**
@@ -798,7 +798,7 @@ Desde 2015, formato nacional `ABC 123` sin significado regional (norma actual SM
 
 ## Contradicciones y lagunas
 - Ceadîr-Lunga: en.wikipedia y ru.ruwiki dan CG; ro.wikipedia, CE. Se ha adoptado CG.
-- Las asignaciones de 1999–2002 para DB (unidad administrativa especial) y TG (ciudad de Bender 2002–2015) se basan principalmente en ru.ruwiki.
+- Las asignaciones para DB (unidad administrativa especial 1999–2002) y TG (ciudad de Bender 2002–2015) se basan principalmente en ru.ruwiki.
 - Las series soviéticas (p. ej., МД, МВ) se aplicaban en toda la república y no están registradas.
 - Los códigos rumanos de entreguerras para el territorio hoy moldavo (Bț, Chș, Ch, Oh, Sor, Tgh) figuran en `RO.json`.
 
@@ -1539,6 +1539,8 @@ Fuentes: [XK](../../sources/XK.md)
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ### Hungría (HU)
 
@@ -1553,6 +1555,9 @@ Fuentes: [XK](../../sources/XK.md)
 - https://web.archive.org/web/2023id_/https://telex.hu/eszkombajn/2022/06/27/magyarorszag-rendszam-tortenelem-rudnay-bela-1901-1958
 - https://web.archive.org/web/2016id_/http://totalcar.hu/magazin/szerelem/rendsz02/
 - https://www.origo.hu/auto/20180517-a-magyar-rendszamok-tortenete.html
+- https://en.wikipedia.org/wiki/Northern_Transylvania
+- https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories
+- https://avalon.law.yale.edu/wwii/hungary.asp
 
 ### Irlanda (IE)
 
@@ -1725,6 +1730,7 @@ Fuentes: [XK](../../sources/XK.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova
 
 ### Montenegro (ME)
 
@@ -1969,6 +1975,8 @@ Fuentes: [XK](../../sources/XK.md)
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (fuente oficial, no se pudo consultar)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ### Ciudad del Vaticano (VA)
 
@@ -3753,7 +3761,7 @@ Fuentes: [XK](../../sources/XK.md)
 | ES | PA | prefix | letters | Navarra | Comunidad Foral de Navarra | no | Histórico hasta 1918 (Pamplona); sustituido por NA. |
 | ES | BA | prefix | letters | Illes Balears | Illes Balears | no | Histórico 1918–1926; el mismo código que Badajoz (Gaceta 1918). |
 | ES | TE | prefix | letters | Santa Cruz de Tenerife | Canarias | no | Histórico hasta 1926 (provincia de Canarias); hoy TE corresponde a Teruel. |
-| FI | A | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial 1915–1989. Primera letra identificativa de la ciudad de Helsinki. |
+| FI | A | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial 1922–1989. Primera letra identificativa de la ciudad de Helsinki, utilizada allí en placas municipales ya desde 1915. |
 | FI | B | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial aprox. 1952–1989. |
 | FI | C | prefix | letters | Helsingin kaupunki | Finlandia | no | Histórico: letra provincial a principios de los años 1960. Poco frecuente (series CA, CB, CE); CC/CD estaban reservadas a los diplomáticos. |
 | FI | E | prefix | letters | Turun ja Porin lääni | Finlandia | no | Histórico: letra provincial aprox. 1954–1989. |
@@ -4447,29 +4455,29 @@ Fuentes: [XK](../../sources/XK.md)
 | GB | CW | prefix | letters | Bangor | Cymru | sí | Sistema actual desde septiembre de 2001 (p. ej. CW26 ABC). |
 | GB | CX | prefix | letters | Bangor | Cymru | sí | Sistema actual desde septiembre de 2001 (p. ej. CX26 ABC). |
 | GB | CY | prefix | letters | Bangor | Cymru | sí | Sistema actual desde septiembre de 2001 (p. ej. CY26 ABC). |
-| GB | DA | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DA26 ABC). |
-| GB | DB | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DB26 ABC). |
-| GB | DC | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DC26 ABC). |
-| GB | DD | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DD26 ABC). |
-| GB | DE | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DE26 ABC). |
-| GB | DF | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DF26 ABC). |
-| GB | DG | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DG26 ABC). |
-| GB | DH | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DH26 ABC). |
-| GB | DJ | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DJ26 ABC). |
-| GB | DK | prefix | letters | Chester | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DK26 ABC). |
-| GB | DL | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DL26 ABC). |
-| GB | DM | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DM26 ABC). |
-| GB | DN | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DN26 ABC). |
-| GB | DO | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DO26 ABC). |
-| GB | DP | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DP26 ABC). |
-| GB | DR | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | DS | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DS26 ABC). |
-| GB | DT | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DT26 ABC). |
-| GB | DU | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DU26 ABC). |
-| GB | DV | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DV26 ABC). |
-| GB | DW | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DW26 ABC). |
-| GB | DX | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DX26 ABC). |
-| GB | DY | prefix | letters | Shrewsbury | Deeside to Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DY26 ABC). |
+| GB | DA | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DA26 ABC). |
+| GB | DB | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DB26 ABC). |
+| GB | DC | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DC26 ABC). |
+| GB | DD | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DD26 ABC). |
+| GB | DE | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DE26 ABC). |
+| GB | DF | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DF26 ABC). |
+| GB | DG | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DG26 ABC). |
+| GB | DH | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DH26 ABC). |
+| GB | DJ | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DJ26 ABC). |
+| GB | DK | prefix | letters | Chester | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DK26 ABC). |
+| GB | DL | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DL26 ABC). |
+| GB | DM | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DM26 ABC). |
+| GB | DN | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DN26 ABC). |
+| GB | DO | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DO26 ABC). |
+| GB | DP | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DP26 ABC). |
+| GB | DR | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | DS | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DS26 ABC). |
+| GB | DT | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DT26 ABC). |
+| GB | DU | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DU26 ABC). |
+| GB | DV | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DV26 ABC). |
+| GB | DW | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DW26 ABC). |
+| GB | DX | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DX26 ABC). |
+| GB | DY | prefix | letters | Shrewsbury | De Deeside a Shrewsbury | sí | Sistema actual desde septiembre de 2001 (p. ej. DY26 ABC). |
 | GB | EA | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EA26 ABC). |
 | GB | EB | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EB26 ABC). |
 | GB | EC | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EC26 ABC). |
@@ -4493,73 +4501,73 @@ Fuentes: [XK](../../sources/XK.md)
 | GB | EW | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EW26 ABC). |
 | GB | EX | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EX26 ABC). |
 | GB | EY | prefix | letters | Chelmsford | Essex | sí | Sistema actual desde septiembre de 2001 (p. ej. EY26 ABC). |
-| GB | FA | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FA26 ABC). |
-| GB | FB | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FB26 ABC). |
-| GB | FC | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FC26 ABC). |
-| GB | FD | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FD26 ABC). |
-| GB | FE | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FE26 ABC). |
-| GB | FF | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FF26 ABC). |
-| GB | FG | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FG26 ABC). |
-| GB | FH | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FH26 ABC). |
-| GB | FJ | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FJ26 ABC). |
-| GB | FK | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FK26 ABC). |
-| GB | FL | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FL26 ABC). |
-| GB | FM | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FM26 ABC). |
-| GB | FN | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FN26 ABC). |
-| GB | FP | prefix | letters | Nottingham | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FP26 ABC). |
-| GB | FR | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FR26 ABC). |
-| GB | FS | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FS26 ABC). |
-| GB | FT | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FT26 ABC). |
-| GB | FV | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FV26 ABC). |
-| GB | FW | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FW26 ABC). |
-| GB | FX | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FX26 ABC). |
-| GB | FY | prefix | letters | Lincoln | Forest & Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FY26 ABC). |
-| GB | GA | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GA26 ABC). |
-| GB | GB | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GB26 ABC). |
-| GB | GC | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GC26 ABC). |
-| GB | GD | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GD26 ABC). |
-| GB | GE | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GE26 ABC). |
-| GB | GF | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GF26 ABC). |
-| GB | GG | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GG26 ABC). |
-| GB | GH | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GH26 ABC). |
-| GB | GJ | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GJ26 ABC). |
-| GB | GK | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GK26 ABC). |
-| GB | GL | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GL26 ABC). |
-| GB | GM | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GM26 ABC). |
-| GB | GN | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GN26 ABC). |
-| GB | GO | prefix | letters | Maidstone | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | GP | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GP26 ABC). |
-| GB | GR | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GR26 ABC). |
-| GB | GS | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GS26 ABC). |
-| GB | GT | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GT26 ABC). |
-| GB | GU | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GU26 ABC). |
-| GB | GV | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GV26 ABC). |
-| GB | GW | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GW26 ABC). |
-| GB | GX | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GX26 ABC). |
-| GB | GY | prefix | letters | Brighton | Garden of England | sí | Sistema actual desde septiembre de 2001 (p. ej. GY26 ABC). |
-| GB | HA | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HA26 ABC). |
-| GB | HB | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HB26 ABC). |
-| GB | HC | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HC26 ABC). |
-| GB | HD | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HD26 ABC). |
-| GB | HE | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HE26 ABC). |
-| GB | HF | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HF26 ABC). |
-| GB | HG | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HG26 ABC). |
-| GB | HH | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HH26 ABC). |
-| GB | HJ | prefix | letters | Bournemouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HJ26 ABC). |
-| GB | HK | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HK26 ABC). |
-| GB | HL | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HL26 ABC). |
-| GB | HM | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HM26 ABC). |
-| GB | HN | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HN26 ABC). |
-| GB | HO | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | HP | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HP26 ABC). |
-| GB | HR | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HR26 ABC). |
-| GB | HS | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HS26 ABC). |
-| GB | HT | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HT26 ABC). |
-| GB | HU | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HU26 ABC). |
-| GB | HV | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HV26 ABC). |
-| GB | HX | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HX26 ABC). |
-| GB | HY | prefix | letters | Portsmouth | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HY26 ABC). |
-| GB | HW | prefix | letters | Isle of Wight | Hampshire & Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HW26 ABC). Exclusivamente para residentes de Isle of Wight (expedido a través de Portsmouth). |
+| GB | FA | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FA26 ABC). |
+| GB | FB | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FB26 ABC). |
+| GB | FC | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FC26 ABC). |
+| GB | FD | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FD26 ABC). |
+| GB | FE | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FE26 ABC). |
+| GB | FF | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FF26 ABC). |
+| GB | FG | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FG26 ABC). |
+| GB | FH | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FH26 ABC). |
+| GB | FJ | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FJ26 ABC). |
+| GB | FK | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FK26 ABC). |
+| GB | FL | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FL26 ABC). |
+| GB | FM | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FM26 ABC). |
+| GB | FN | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FN26 ABC). |
+| GB | FP | prefix | letters | Nottingham | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FP26 ABC). |
+| GB | FR | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FR26 ABC). |
+| GB | FS | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FS26 ABC). |
+| GB | FT | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FT26 ABC). |
+| GB | FV | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FV26 ABC). |
+| GB | FW | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FW26 ABC). |
+| GB | FX | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FX26 ABC). |
+| GB | FY | prefix | letters | Lincoln | Bosque y Fens | sí | Sistema actual desde septiembre de 2001 (p. ej. FY26 ABC). |
+| GB | GA | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GA26 ABC). |
+| GB | GB | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GB26 ABC). |
+| GB | GC | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GC26 ABC). |
+| GB | GD | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GD26 ABC). |
+| GB | GE | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GE26 ABC). |
+| GB | GF | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GF26 ABC). |
+| GB | GG | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GG26 ABC). |
+| GB | GH | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GH26 ABC). |
+| GB | GJ | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GJ26 ABC). |
+| GB | GK | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GK26 ABC). |
+| GB | GL | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GL26 ABC). |
+| GB | GM | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GM26 ABC). |
+| GB | GN | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GN26 ABC). |
+| GB | GO | prefix | letters | Maidstone | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | GP | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GP26 ABC). |
+| GB | GR | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GR26 ABC). |
+| GB | GS | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GS26 ABC). |
+| GB | GT | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GT26 ABC). |
+| GB | GU | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GU26 ABC). |
+| GB | GV | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GV26 ABC). |
+| GB | GW | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GW26 ABC). |
+| GB | GX | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GX26 ABC). |
+| GB | GY | prefix | letters | Brighton | Jardín de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. GY26 ABC). |
+| GB | HA | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HA26 ABC). |
+| GB | HB | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HB26 ABC). |
+| GB | HC | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HC26 ABC). |
+| GB | HD | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HD26 ABC). |
+| GB | HE | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HE26 ABC). |
+| GB | HF | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HF26 ABC). |
+| GB | HG | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HG26 ABC). |
+| GB | HH | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HH26 ABC). |
+| GB | HJ | prefix | letters | Bournemouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HJ26 ABC). |
+| GB | HK | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HK26 ABC). |
+| GB | HL | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HL26 ABC). |
+| GB | HM | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HM26 ABC). |
+| GB | HN | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HN26 ABC). |
+| GB | HO | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | HP | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HP26 ABC). |
+| GB | HR | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HR26 ABC). |
+| GB | HS | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HS26 ABC). |
+| GB | HT | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HT26 ABC). |
+| GB | HU | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HU26 ABC). |
+| GB | HV | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HV26 ABC). |
+| GB | HX | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HX26 ABC). |
+| GB | HY | prefix | letters | Portsmouth | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HY26 ABC). |
+| GB | HW | prefix | letters | Isla de Wight | Hampshire y Dorset | sí | Sistema actual desde septiembre de 2001 (p. ej. HW26 ABC). Exclusivamente para residentes de Isle of Wight (expedido a través de Portsmouth). |
 | GB | KA | prefix | letters | Borehamwood | Reino Unido | sí | Sistema actual desde septiembre de 2001 (p. ej. KA26 ABC). No existe un nombre de región oficial para la letra inicial K. |
 | GB | KB | prefix | letters | Borehamwood | Reino Unido | sí | Sistema actual desde septiembre de 2001 (p. ej. KB26 ABC). No existe un nombre de región oficial para la letra inicial K. |
 | GB | KC | prefix | letters | Borehamwood | Reino Unido | sí | Sistema actual desde septiembre de 2001 (p. ej. KC26 ABC). No existe un nombre de región oficial para la letra inicial K. |
@@ -4606,50 +4614,50 @@ Fuentes: [XK](../../sources/XK.md)
 | GB | LW | prefix | letters | Sidcup | London | sí | Sistema actual desde septiembre de 2001 (p. ej. LW26 ABC). |
 | GB | LX | prefix | letters | Sidcup | London | sí | Sistema actual desde septiembre de 2001 (p. ej. LX26 ABC). |
 | GB | LY | prefix | letters | Sidcup | London | sí | Sistema actual desde septiembre de 2001 (p. ej. LY26 ABC). |
-| GB | MA | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MA26 ABC). |
-| GB | MB | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MB26 ABC). |
-| GB | MC | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MC26 ABC). |
-| GB | MD | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MD26 ABC). |
-| GB | ME | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. ME26 ABC). |
-| GB | MF | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MF26 ABC). |
-| GB | MG | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MG26 ABC). |
-| GB | MH | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MH26 ABC). |
-| GB | MJ | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MJ26 ABC). |
-| GB | MK | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MK26 ABC). |
-| GB | ML | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. ML26 ABC). |
-| GB | MM | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MM26 ABC). |
-| GB | MO | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | MP | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MP26 ABC). |
-| GB | MR | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | MS | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MS26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | MT | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MT26 ABC). |
-| GB | MU | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MU26 ABC). |
-| GB | MV | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MV26 ABC). |
-| GB | MW | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MW26 ABC). |
-| GB | MX | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MX26 ABC). |
-| GB | MY | prefix | letters | Manchester | Manchester & Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MY26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | NA | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NA26 ABC). |
-| GB | NB | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NB26 ABC). |
-| GB | NC | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NC26 ABC). |
-| GB | ND | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. ND26 ABC). |
-| GB | NE | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NE26 ABC). |
-| GB | NG | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NG26 ABC). |
-| GB | NH | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NH26 ABC). |
-| GB | NJ | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NJ26 ABC). |
-| GB | NK | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NK26 ABC). |
-| GB | NL | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NL26 ABC). |
-| GB | NM | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NM26 ABC). |
-| GB | NN | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NN26 ABC). |
-| GB | NO | prefix | letters | Newcastle | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NO26 ABC). |
-| GB | NP | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NP26 ABC). |
-| GB | NR | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NR26 ABC). |
-| GB | NS | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NS26 ABC). |
-| GB | NT | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NT26 ABC). |
-| GB | NU | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NU26 ABC). |
-| GB | NV | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NV26 ABC). |
-| GB | NW | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NW26 ABC). |
-| GB | NX | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NX26 ABC). |
-| GB | NY | prefix | letters | Stockton | North | sí | Sistema actual desde septiembre de 2001 (p. ej. NY26 ABC). |
+| GB | MA | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MA26 ABC). |
+| GB | MB | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MB26 ABC). |
+| GB | MC | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MC26 ABC). |
+| GB | MD | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MD26 ABC). |
+| GB | ME | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. ME26 ABC). |
+| GB | MF | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MF26 ABC). |
+| GB | MG | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MG26 ABC). |
+| GB | MH | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MH26 ABC). |
+| GB | MJ | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MJ26 ABC). |
+| GB | MK | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MK26 ABC). |
+| GB | ML | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. ML26 ABC). |
+| GB | MM | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MM26 ABC). |
+| GB | MO | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MO26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | MP | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MP26 ABC). |
+| GB | MR | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MR26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | MS | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MS26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | MT | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MT26 ABC). |
+| GB | MU | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MU26 ABC). |
+| GB | MV | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MV26 ABC). |
+| GB | MW | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MW26 ABC). |
+| GB | MX | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MX26 ABC). |
+| GB | MY | prefix | letters | Manchester | Manchester y Merseyside | sí | Sistema actual desde septiembre de 2001 (p. ej. MY26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | NA | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NA26 ABC). |
+| GB | NB | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NB26 ABC). |
+| GB | NC | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NC26 ABC). |
+| GB | ND | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. ND26 ABC). |
+| GB | NE | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NE26 ABC). |
+| GB | NG | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NG26 ABC). |
+| GB | NH | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NH26 ABC). |
+| GB | NJ | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NJ26 ABC). |
+| GB | NK | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NK26 ABC). |
+| GB | NL | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NL26 ABC). |
+| GB | NM | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NM26 ABC). |
+| GB | NN | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NN26 ABC). |
+| GB | NO | prefix | letters | Newcastle | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NO26 ABC). |
+| GB | NP | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NP26 ABC). |
+| GB | NR | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NR26 ABC). |
+| GB | NS | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NS26 ABC). |
+| GB | NT | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NT26 ABC). |
+| GB | NU | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NU26 ABC). |
+| GB | NV | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NV26 ABC). |
+| GB | NW | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NW26 ABC). |
+| GB | NX | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NX26 ABC). |
+| GB | NY | prefix | letters | Stockton | Norte | sí | Sistema actual desde septiembre de 2001 (p. ej. NY26 ABC). |
 | GB | OA | prefix | letters | Oxford | Oxford | sí | Sistema actual desde septiembre de 2001 (p. ej. OA26 ABC). |
 | GB | OB | prefix | letters | Oxford | Oxford | sí | Sistema actual desde septiembre de 2001 (p. ej. OB26 ABC). |
 | GB | OC | prefix | letters | Oxford | Oxford | sí | Sistema actual desde septiembre de 2001 (p. ej. OC26 ABC). |
@@ -4719,75 +4727,75 @@ Fuentes: [XK](../../sources/XK.md)
 | GB | RW | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde septiembre de 2001 (p. ej. RW26 ABC). |
 | GB | RX | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde septiembre de 2001 (p. ej. RX26 ABC). |
 | GB | RY | prefix | letters | Reading (Theale) | Reading | sí | Sistema actual desde septiembre de 2001 (p. ej. RY26 ABC). |
-| GB | SA | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SA26 ABC). |
-| GB | SB | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SB26 ABC). |
-| GB | SC | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SC26 ABC). |
-| GB | SD | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SD26 ABC). |
-| GB | SE | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SE26 ABC). |
-| GB | SF | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SF26 ABC). |
-| GB | SG | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SG26 ABC). |
-| GB | SH | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SH26 ABC). |
-| GB | SJ | prefix | letters | Glasgow | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SJ26 ABC). |
-| GB | SK | prefix | letters | Edinburgh | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SK26 ABC). |
-| GB | SL | prefix | letters | Edinburgh | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SL26 ABC). |
-| GB | SM | prefix | letters | Edinburgh | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SM26 ABC). |
-| GB | SN | prefix | letters | Edinburgh | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SN26 ABC). |
-| GB | SO | prefix | letters | Edinburgh | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SO26 ABC). |
-| GB | SP | prefix | letters | Dundee | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SP26 ABC). |
-| GB | SR | prefix | letters | Dundee | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SR26 ABC). |
-| GB | SS | prefix | letters | Dundee | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SS26 ABC). |
-| GB | ST | prefix | letters | Dundee | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. ST26 ABC). |
-| GB | SU | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SU26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | SV | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SV26 ABC). |
-| GB | SW | prefix | letters | Aberdeen | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SW26 ABC). |
-| GB | SX | prefix | letters | Inverness | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SX26 ABC). |
-| GB | SY | prefix | letters | Inverness | Scotland | sí | Sistema actual desde septiembre de 2001 (p. ej. SY26 ABC). |
-| GB | VA | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VA26 ABC). |
-| GB | VB | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VB26 ABC). |
-| GB | VC | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VC26 ABC). |
-| GB | VD | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VD26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | VE | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VE26 ABC). |
-| GB | VF | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VF26 ABC). |
-| GB | VG | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VG26 ABC). |
-| GB | VH | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VH26 ABC). |
-| GB | VJ | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VJ26 ABC). |
-| GB | VK | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VK26 ABC). |
-| GB | VL | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VL26 ABC). |
-| GB | VM | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VM26 ABC). |
-| GB | VN | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VN26 ABC). |
-| GB | VO | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VO26 ABC). |
-| GB | VP | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VP26 ABC). |
-| GB | VR | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VR26 ABC). |
-| GB | VS | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VS26 ABC). |
-| GB | VT | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VT26 ABC). |
-| GB | VU | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VU26 ABC). |
-| GB | VV | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VV26 ABC). |
-| GB | VW | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VW26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | VX | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VX26 ABC). |
-| GB | VY | prefix | letters | Worcester | Severn Valley | sí | Sistema actual desde septiembre de 2001 (p. ej. VY26 ABC). |
-| GB | WA | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WA26 ABC). |
-| GB | WB | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WB26 ABC). |
-| GB | WC | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WC26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
-| GB | WD | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WD26 ABC). |
-| GB | WE | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WE26 ABC). |
-| GB | WF | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WF26 ABC). |
-| GB | WG | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WG26 ABC). |
-| GB | WH | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WH26 ABC). |
-| GB | WJ | prefix | letters | Exeter | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WJ26 ABC). |
-| GB | WK | prefix | letters | Truro | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WK26 ABC). |
-| GB | WL | prefix | letters | Truro | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WL26 ABC). |
-| GB | WM | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WM26 ABC). |
-| GB | WN | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WN26 ABC). |
-| GB | WO | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WO26 ABC). |
-| GB | WP | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WP26 ABC). |
-| GB | WR | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WR26 ABC). |
-| GB | WS | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WS26 ABC). |
-| GB | WT | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WT26 ABC). |
-| GB | WU | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WU26 ABC). |
-| GB | WV | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WV26 ABC). |
-| GB | WW | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WW26 ABC). |
-| GB | WX | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WX26 ABC). |
-| GB | WY | prefix | letters | Bristol | West of England | sí | Sistema actual desde septiembre de 2001 (p. ej. WY26 ABC). |
+| GB | SA | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SA26 ABC). |
+| GB | SB | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SB26 ABC). |
+| GB | SC | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SC26 ABC). |
+| GB | SD | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SD26 ABC). |
+| GB | SE | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SE26 ABC). |
+| GB | SF | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SF26 ABC). |
+| GB | SG | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SG26 ABC). |
+| GB | SH | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SH26 ABC). |
+| GB | SJ | prefix | letters | Glasgow | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SJ26 ABC). |
+| GB | SK | prefix | letters | Edinburgh | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SK26 ABC). |
+| GB | SL | prefix | letters | Edinburgh | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SL26 ABC). |
+| GB | SM | prefix | letters | Edinburgh | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SM26 ABC). |
+| GB | SN | prefix | letters | Edinburgh | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SN26 ABC). |
+| GB | SO | prefix | letters | Edinburgh | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SO26 ABC). |
+| GB | SP | prefix | letters | Dundee | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SP26 ABC). |
+| GB | SR | prefix | letters | Dundee | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SR26 ABC). |
+| GB | SS | prefix | letters | Dundee | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SS26 ABC). |
+| GB | ST | prefix | letters | Dundee | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. ST26 ABC). |
+| GB | SU | prefix | letters | Aberdeen | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SU26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | SV | prefix | letters | Aberdeen | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SV26 ABC). |
+| GB | SW | prefix | letters | Aberdeen | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SW26 ABC). |
+| GB | SX | prefix | letters | Inverness | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SX26 ABC). |
+| GB | SY | prefix | letters | Inverness | Escocia | sí | Sistema actual desde septiembre de 2001 (p. ej. SY26 ABC). |
+| GB | VA | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VA26 ABC). |
+| GB | VB | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VB26 ABC). |
+| GB | VC | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VC26 ABC). |
+| GB | VD | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VD26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | VE | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VE26 ABC). |
+| GB | VF | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VF26 ABC). |
+| GB | VG | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VG26 ABC). |
+| GB | VH | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VH26 ABC). |
+| GB | VJ | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VJ26 ABC). |
+| GB | VK | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VK26 ABC). |
+| GB | VL | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VL26 ABC). |
+| GB | VM | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VM26 ABC). |
+| GB | VN | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VN26 ABC). |
+| GB | VO | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VO26 ABC). |
+| GB | VP | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VP26 ABC). |
+| GB | VR | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VR26 ABC). |
+| GB | VS | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VS26 ABC). |
+| GB | VT | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VT26 ABC). |
+| GB | VU | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VU26 ABC). |
+| GB | VV | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VV26 ABC). |
+| GB | VW | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VW26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | VX | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VX26 ABC). |
+| GB | VY | prefix | letters | Worcester | Valle del Severn | sí | Sistema actual desde septiembre de 2001 (p. ej. VY26 ABC). |
+| GB | WA | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WA26 ABC). |
+| GB | WB | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WB26 ABC). |
+| GB | WC | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WC26 ABC). No se asigna a los concesionarios por la vía ordinaria, sino que está reservado para la venta especial de la DVLA (placas personalizadas). |
+| GB | WD | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WD26 ABC). |
+| GB | WE | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WE26 ABC). |
+| GB | WF | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WF26 ABC). |
+| GB | WG | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WG26 ABC). |
+| GB | WH | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WH26 ABC). |
+| GB | WJ | prefix | letters | Exeter | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WJ26 ABC). |
+| GB | WK | prefix | letters | Truro | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WK26 ABC). |
+| GB | WL | prefix | letters | Truro | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WL26 ABC). |
+| GB | WM | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WM26 ABC). |
+| GB | WN | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WN26 ABC). |
+| GB | WO | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WO26 ABC). |
+| GB | WP | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WP26 ABC). |
+| GB | WR | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WR26 ABC). |
+| GB | WS | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WS26 ABC). |
+| GB | WT | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WT26 ABC). |
+| GB | WU | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WU26 ABC). |
+| GB | WV | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WV26 ABC). |
+| GB | WW | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WW26 ABC). |
+| GB | WX | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WX26 ABC). |
+| GB | WY | prefix | letters | Bristol | Oeste de Inglaterra | sí | Sistema actual desde septiembre de 2001 (p. ej. WY26 ABC). |
 | GB | YA | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YA26 ABC). |
 | GB | YB | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YB26 ABC). |
 | GB | YC | prefix | letters | Leeds | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YC26 ABC). |
@@ -4811,58 +4819,58 @@ Fuentes: [XK](../../sources/XK.md)
 | GB | YW | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YW26 ABC). |
 | GB | YX | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YX26 ABC). |
 | GB | YY | prefix | letters | Beverley | Yorkshire | sí | Sistema actual desde septiembre de 2001 (p. ej. YY26 ABC). |
-| GB | TF | prefix | letters | Glasgow | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
-| GB | TJ | prefix | letters | Glasgow | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
-| GB | TK | prefix | letters | Edinburgh | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
-| GB | TN | prefix | letters | Edinburgh | Scotland | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. Sustituyó a SN07, que se consideraba ofensivo. |
-| GB | AZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AAZ 1234. En proceso de retirada: serie cerrada (asignación 1928–1999), solo placas existentes y transferencias. |
-| GB | BZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. ABZ 1234. En proceso de retirada: serie cerrada (asignación 1930–2000), solo placas existentes y transferencias. |
-| GB | CZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. ACZ 1234. En proceso de retirada: serie cerrada (asignación 1932–2004), solo placas existentes y transferencias. |
-| GB | DZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. ADZ 1234. En proceso de retirada: serie cerrada (asignación 1932–1998), solo placas existentes y transferencias. |
-| GB | EZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AEZ 1234. En proceso de retirada: serie cerrada (asignación 1935–2009), solo placas existentes y transferencias. |
-| GB | FZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AFZ 1234. En proceso de retirada: serie cerrada (asignación 1938–2015), solo placas existentes y transferencias. |
-| GB | GZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AGZ 1234. En proceso de retirada: serie cerrada (asignación 1942–2023), solo placas existentes y transferencias. |
-| GB | HZ | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AHZ 1234. En proceso de retirada: serie cerrada (asignación 1944–2021), solo placas existentes y transferencias. |
-| GB | IA | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIA 1234. En proceso de retirada: serie cerrada (asignación 1903–1985), solo placas existentes y transferencias. |
-| GB | IB | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIB 1234. En proceso de retirada: serie cerrada (asignación 1903–1996), solo placas existentes y transferencias. |
-| GB | IG | embedded | letters | County Fermanagh | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AIG 1234. Serie que se asigna actualmente. Sucede a IL desde diciembre de 2004. |
-| GB | IJ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIJ 1234. En proceso de retirada: serie cerrada (asignación 1903–1987), solo placas existentes y transferencias. |
-| GB | IL | embedded | letters | County Fermanagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIL 1234. En proceso de retirada: serie cerrada (asignación 1904–2004), solo placas existentes y transferencias. |
-| GB | IW | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AIW 1234. En proceso de retirada: serie cerrada (asignación 1903–2000), solo placas existentes y transferencias. |
-| GB | JI | embedded | letters | County Tyrone | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJI 1234. En proceso de retirada: serie cerrada (asignación 1903–1999), solo placas existentes y transferencias. |
-| GB | JZ | embedded | letters | County Down | Northern Ireland | no | Irlanda del Norte, formato p. ej. AJZ 1234. En proceso de retirada: serie cerrada (asignación 1946–2016), solo placas existentes y transferencias. |
-| GB | KZ | embedded | letters | County Antrim | Northern Ireland | no | Irlanda del Norte, formato p. ej. AKZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
-| GB | LZ | embedded | letters | County Armagh | Northern Ireland | no | Irlanda del Norte, formato p. ej. ALZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
-| GB | MZ | embedded | letters | Belfast | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AMZ 1234. Serie que se asigna actualmente. |
-| GB | NZ | embedded | letters | County Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. ANZ 1234. En proceso de retirada: serie cerrada (asignación 1949–2020), solo placas existentes y transferencias. |
-| GB | OI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AOI 1234. En proceso de retirada: serie cerrada (asignación 1904–1982), solo placas existentes y transferencias. |
-| GB | OZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AOZ 1234. En proceso de retirada: serie cerrada (asignación 1950–1966), solo placas existentes y transferencias. Según Wikipedia, se prevé que sea la próxima serie de Belfast. |
-| GB | PZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. APZ 1234. En proceso de retirada: serie cerrada (asignación 1953–1967), solo placas existentes y transferencias. |
-| GB | RZ | embedded | letters | County Antrim | Northern Ireland | sí | Irlanda del Norte, formato p. ej. ARZ 1234. Serie que se asigna actualmente. |
-| GB | SZ | embedded | letters | County Down | Northern Ireland | sí | Irlanda del Norte, formato p. ej. ASZ 1234. Serie que se asigna actualmente. |
-| GB | TZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. ATZ 1234. En proceso de retirada: serie cerrada (asignación 1954–1967), solo placas existentes y transferencias. La serie especial LTZ se utiliza desde 2013 para autobuses londinenses fabricados en Irlanda del Norte. Según Wikipedia, reasignado a County Down (Downpatrick) desde 2025; sin confirmación oficial. |
-| GB | UI | embedded | letters | Derry / Londonderry | Northern Ireland | no | Irlanda del Norte, formato p. ej. AUI 1234. En proceso de retirada: serie cerrada (asignación 1904–2023), solo placas existentes y transferencias. |
-| GB | UZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AUZ 1234. En proceso de retirada: serie cerrada (asignación 1955–1968), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Antrim (Ballymena) desde 2025; sin confirmación oficial. |
-| GB | VI | embedded | letters | Derry / Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AVI 1234. Serie que se asigna actualmente. Sucede a UI desde octubre de 2023. |
-| GB | VZ | embedded | letters | County Tyrone | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AVZ 1234. Serie que se asigna actualmente. |
-| GB | WZ | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AWZ 1234. En proceso de retirada: serie cerrada (asignación 1957–1969), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Armagh desde 2025; sin confirmación oficial. |
-| GB | XI | embedded | letters | Belfast | Northern Ireland | no | Irlanda del Norte, formato p. ej. AXI 1234. En proceso de retirada: serie cerrada (asignación 1921–1993), solo placas existentes y transferencias. |
-| GB | XZ | embedded | letters | County Armagh | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AXZ 1234. Serie que se asigna actualmente. |
-| GB | YZ | embedded | letters | County Londonderry | Northern Ireland | sí | Irlanda del Norte, formato p. ej. AYZ 1234. Serie que se asigna actualmente. |
-| GE | A | prefix | letters | Tbilisi | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar; parte de Georgia según el derecho internacional; bajo ocupación rusa; las autoridades secesionistas expiden sus propias placas. Wikipedia en georgiano discrepa e indica G en lugar de C |
-| GE | D | prefix | letters | Kutaisi | Imereti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | E | prefix | letters | Rustavi | Kvemo Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar; documentado por una sola fuente |
-| GE | M | prefix | letters | Guria | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar; documentado por una sola fuente |
-| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | O | prefix | letters | Gori | Shida Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | R | prefix | letters | Telavi | Kakheti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar |
-| GG | AY | prefix | letters | Alderney | Bailiwick of Guernsey | sí | Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos. |
+| GB | TF | prefix | letters | Glasgow | Escocia | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| GB | TJ | prefix | letters | Glasgow | Escocia | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| GB | TK | prefix | letters | Edinburgh | Escocia | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. |
+| GB | TN | prefix | letters | Edinburgh | Escocia | no | Histórico: solo en el periodo de asignación 07 (de marzo a agosto de 2007), como complemento de los códigos con S. Sustituyó a SN07, que se consideraba ofensivo. |
+| GB | AZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AAZ 1234. En proceso de retirada: serie cerrada (asignación 1928–1999), solo placas existentes y transferencias. |
+| GB | BZ | embedded | letters | County Down | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ABZ 1234. En proceso de retirada: serie cerrada (asignación 1930–2000), solo placas existentes y transferencias. |
+| GB | CZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ACZ 1234. En proceso de retirada: serie cerrada (asignación 1932–2004), solo placas existentes y transferencias. |
+| GB | DZ | embedded | letters | County Antrim | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ADZ 1234. En proceso de retirada: serie cerrada (asignación 1932–1998), solo placas existentes y transferencias. |
+| GB | EZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AEZ 1234. En proceso de retirada: serie cerrada (asignación 1935–2009), solo placas existentes y transferencias. |
+| GB | FZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AFZ 1234. En proceso de retirada: serie cerrada (asignación 1938–2015), solo placas existentes y transferencias. |
+| GB | GZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AGZ 1234. En proceso de retirada: serie cerrada (asignación 1942–2023), solo placas existentes y transferencias. |
+| GB | HZ | embedded | letters | County Tyrone | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AHZ 1234. En proceso de retirada: serie cerrada (asignación 1944–2021), solo placas existentes y transferencias. |
+| GB | IA | embedded | letters | County Antrim | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AIA 1234. En proceso de retirada: serie cerrada (asignación 1903–1985), solo placas existentes y transferencias. |
+| GB | IB | embedded | letters | County Armagh | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AIB 1234. En proceso de retirada: serie cerrada (asignación 1903–1996), solo placas existentes y transferencias. |
+| GB | IG | embedded | letters | County Fermanagh | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AIG 1234. Serie que se asigna actualmente. Sucede a IL desde diciembre de 2004. |
+| GB | IJ | embedded | letters | County Down | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AIJ 1234. En proceso de retirada: serie cerrada (asignación 1903–1987), solo placas existentes y transferencias. |
+| GB | IL | embedded | letters | County Fermanagh | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AIL 1234. En proceso de retirada: serie cerrada (asignación 1904–2004), solo placas existentes y transferencias. |
+| GB | IW | embedded | letters | County Londonderry | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AIW 1234. En proceso de retirada: serie cerrada (asignación 1903–2000), solo placas existentes y transferencias. |
+| GB | JI | embedded | letters | County Tyrone | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AJI 1234. En proceso de retirada: serie cerrada (asignación 1903–1999), solo placas existentes y transferencias. |
+| GB | JZ | embedded | letters | County Down | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AJZ 1234. En proceso de retirada: serie cerrada (asignación 1946–2016), solo placas existentes y transferencias. |
+| GB | KZ | embedded | letters | County Antrim | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AKZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
+| GB | LZ | embedded | letters | County Armagh | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ALZ 1234. En proceso de retirada: serie cerrada (asignación 1947–2010), solo placas existentes y transferencias. |
+| GB | MZ | embedded | letters | Belfast | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AMZ 1234. Serie que se asigna actualmente. |
+| GB | NZ | embedded | letters | County Londonderry | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ANZ 1234. En proceso de retirada: serie cerrada (asignación 1949–2020), solo placas existentes y transferencias. |
+| GB | OI | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AOI 1234. En proceso de retirada: serie cerrada (asignación 1904–1982), solo placas existentes y transferencias. |
+| GB | OZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AOZ 1234. En proceso de retirada: serie cerrada (asignación 1950–1966), solo placas existentes y transferencias. Según Wikipedia, se prevé que sea la próxima serie de Belfast. |
+| GB | PZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. APZ 1234. En proceso de retirada: serie cerrada (asignación 1953–1967), solo placas existentes y transferencias. |
+| GB | RZ | embedded | letters | County Antrim | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. ARZ 1234. Serie que se asigna actualmente. |
+| GB | SZ | embedded | letters | County Down | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. ASZ 1234. Serie que se asigna actualmente. |
+| GB | TZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. ATZ 1234. En proceso de retirada: serie cerrada (asignación 1954–1967), solo placas existentes y transferencias. La serie especial LTZ se utiliza desde 2013 para autobuses londinenses fabricados en Irlanda del Norte. Según Wikipedia, reasignado a County Down (Downpatrick) desde 2025; sin confirmación oficial. |
+| GB | UI | embedded | letters | Derry / Londonderry | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AUI 1234. En proceso de retirada: serie cerrada (asignación 1904–2023), solo placas existentes y transferencias. |
+| GB | UZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AUZ 1234. En proceso de retirada: serie cerrada (asignación 1955–1968), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Antrim (Ballymena) desde 2025; sin confirmación oficial. |
+| GB | VI | embedded | letters | Derry / Londonderry | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AVI 1234. Serie que se asigna actualmente. Sucede a UI desde octubre de 2023. |
+| GB | VZ | embedded | letters | County Tyrone | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AVZ 1234. Serie que se asigna actualmente. |
+| GB | WZ | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AWZ 1234. En proceso de retirada: serie cerrada (asignación 1957–1969), solo placas existentes y transferencias. Según Wikipedia, reasignado a County Armagh desde 2025; sin confirmación oficial. |
+| GB | XI | embedded | letters | Belfast | Irlanda del Norte | no | Irlanda del Norte, formato p. ej. AXI 1234. En proceso de retirada: serie cerrada (asignación 1921–1993), solo placas existentes y transferencias. |
+| GB | XZ | embedded | letters | County Armagh | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AXZ 1234. Serie que se asigna actualmente. |
+| GB | YZ | embedded | letters | County Londonderry | Irlanda del Norte | sí | Irlanda del Norte, formato p. ej. AYZ 1234. Serie que se asigna actualmente. |
+| GE | A | prefix | letters | Tbilisi | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | B | prefix | letters | Acharis Avtonomiuri Respublika | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. Parte de Georgia según el derecho internacional; bajo ocupación rusa; las autoridades secesionistas expiden sus propias placas. Wikipedia en georgiano discrepa e indica G en lugar de C. |
+| GE | D | prefix | letters | Kutaisi | Imereti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | E | prefix | letters | Rustavi | Kvemo Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. Documentado por una sola fuente. |
+| GE | M | prefix | letters | Guria | Georgia | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. Documentado por una sola fuente. |
+| GE | N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | O | prefix | letters | Gori | Shida Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | R | prefix | letters | Telavi | Kakheti | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GE | S | prefix | letters | Bolnisi | Kvemo Kartli | no | Histórico: primera letra del formato AAA-123 desde 1993; vinculación regional abandonada en 2004 a más tardar. |
+| GG | AY | prefix | letters | Alderney | Bailía de Guernsey | sí | Isla de Alderney; AY seguido de hasta cuatro dígitos. La propia isla de Guernsey solo utiliza dígitos. |
 | GI | G | prefix | letters | Gibraltar | Gibraltar | sí | Identifica a todo Gibraltar; formato G 1234 A desde octubre de 2001, también placas personalizadas con G. Además, hay placas personalizadas sin G. |
 | GR | YA | prefix | letters | Athina | Attiki | no | En proceso de retirada: serie agotada según greeklicenseplates (datos de alrededor de 2014/15); las placas antiguas siguen siendo válidas. También sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 1. |
 | GR | YB | prefix | letters | Athina | Attiki | no | En proceso de retirada: serie agotada según greeklicenseplates (datos de alrededor de 2014/15); las placas antiguas siguen siendo válidas. También sistema de dos letras 1972–1984 (formato XX-0000), oficina n.º 1. |
@@ -5273,7 +5281,7 @@ Fuentes: [XK](../../sources/XK.md)
 | GR | Τ | embedded | letters | Trikala | Thessalia | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | GR | Τρ | embedded | letters | Tripoli | Peloponnisos | no | Histórico 1956–1972: letra de distrito (alfabeto griego) en la franja superior, encima de un simple número. |
 | HR | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | sí | Ciudades del distrito de matriculación: Bjelovar, Čazma, Garešnica. |
-| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | sí | Ciudades del distrito de matriculación: Beli Manastir. El mismo código se utilizó también en la Republika Srpska Krajina en 1992–1998 (con un diseño de placa propio). |
+| HR | BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | sí | Ciudades del distrito de matriculación: Beli Manastir. El mismo código se utilizó también en la Republika Srpska Krajina en 1992–1995 (con un diseño de placa propio); estas placas siguieron en uso aquí hasta la introducción de las placas croatas en 1997. |
 | HR | ČK | prefix | letters | Čakovec | Međimurska županija | sí | Ciudades del distrito de matriculación: Čakovec, Mursko Središće, Prelog. |
 | HR | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | sí | Ciudades del distrito de matriculación: Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | HR | DE | prefix | letters | Delnice | Primorsko-goranska županija | sí | Ciudades del distrito de matriculación: Čabar, Delnice. |
@@ -5301,7 +5309,7 @@ Fuentes: [XK](../../sources/XK.md)
 | HR | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | sí | Ciudades del distrito de matriculación: Drniš, Knin, Skradin, Šibenik, Vodice. |
 | HR | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | sí | Ciudades del distrito de matriculación: Otok, Vinkovci. |
 | HR | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | sí | Ciudades del distrito de matriculación: Virovitica. |
-| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | sí | Ciudades del distrito de matriculación: Ilok, Vukovar. El mismo código se utilizó también en la Republika Srpska Krajina en 1992–1998 (con un diseño de placa propio). |
+| HR | VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | sí | Ciudades del distrito de matriculación: Ilok, Vukovar. El mismo código se utilizó también en la Republika Srpska Krajina en 1992–1995 (con un diseño de placa propio); estas placas siguieron en uso aquí hasta la introducción de las placas croatas en 1997. |
 | HR | VŽ | prefix | letters | Varaždin | Varaždinska županija | sí | Ciudades del distrito de matriculación: Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | HR | ZD | prefix | letters | Zadar | Zadarska županija | sí | Ciudades del distrito de matriculación: Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | HR | ZG | prefix | letters | Zagreb | Grad Zagreb | sí | Ciudades del distrito de matriculación: Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. La zona se extiende más allá de la ciudad de Zagreb y penetra en la Zagrebačka županija. |
@@ -5493,31 +5501,31 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | FA | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: motocicleta. |
 | HU | VA | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: motocicleta. |
 | HU | VV | prefix | letters | Budapest | Hungría | no | Histórico 1933–1945: turismo. |
-| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | CA | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CB | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CD | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CE | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CF | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CG | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CH | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CK | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CM | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CN | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CR | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CS | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CT | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CU | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CZ | prefix | letters | Budapest környéki gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | CI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | CL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | CO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | CP | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | DD | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | DG | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | DH | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | DI | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | DL | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | DO | prefix | letters | csíkszeredai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | DA | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | DB | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | DC | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5528,16 +5536,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | DN | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | DR | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | DS | prefix | letters | debreceni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | EF | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | EG | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | EI | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | EN | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | EP | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | EW | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | FR | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | FT | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | FV | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | FX | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | EF | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | EG | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | EI | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | EN | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | EP | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | EW | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | FR | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | FT | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | FV | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | FX | prefix | letters | dési gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | HA | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | HB | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | HC | prefix | letters | egri gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5568,16 +5576,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | RI | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | RL | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | RM | prefix | letters | győri gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | JA | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JB | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JC | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JD | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JE | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JK | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JM | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JN | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JR | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
-| HU | JS | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Según la tabla resumen de magyarjarmu.hu, utilizado también o más tarde para Budapest. |
+| HU | JA | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JB | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JC | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JD | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JE | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: motocicleta. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JK | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JM | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: taxi (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JN | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JR | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
+| HU | JS | prefix | letters | jászberényi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). Asignado a Budapest según la tabla resumen posterior de magyarjarmu.hu. |
 | HU | KA | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | KB | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | KC | prefix | letters | kaposvári gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5608,16 +5616,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | TM | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | TN | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | TO | prefix | letters | kecskeméti gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | GF | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | GG | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | GN | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | GO | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | GP | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | GR | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | GS | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | GT | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | GU | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | GV | prefix | letters | kolozsvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | CV | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): turismo. |
 | HU | CX | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión. |
 | HU | CY | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): vehículo especial. |
@@ -5628,16 +5636,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | EO | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión comercial (parada pública). |
 | HU | ET | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): camión comercial (desde la cochera). |
 | HU | OZ | prefix | letters | komáromi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, ciudad hoy dividida entre Hungría y Eslovaquia): motocicleta. |
-| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
-| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
+| HU | DP | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | FZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | GX | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | GY | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | GZ | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | HF | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | HG | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | HH | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | HI | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | HK | prefix | letters | marosvásárhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
 | HU | MA | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | MB | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | MC | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5648,16 +5656,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | MO | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | MR | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | MS | prefix | letters | miskolci gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | JF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | JG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | JH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | JI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | JL | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | KF | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | KG | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | KH | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | KI | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | KK | prefix | letters | máramarosszigeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | ZA | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | ZB | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | ZC | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5668,16 +5676,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | ZO | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | ZS | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | ZU | prefix | letters | nagykanizsai gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | KM | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | KW | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | LF | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | LG | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | LH | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | LL | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | LS | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | LT | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | LX | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | LY | prefix | letters | nagyváradi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | UA | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | UB | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | UC | prefix | letters | nyíregyházi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5698,16 +5706,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | PK | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | PS | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | PT | prefix | letters | pécsi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | MF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | MG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | MH | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | MK | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | MM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | MN | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | MP | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | NF | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | NG | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | NM | prefix | letters | sepsiszentgyörgyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | NA | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | NB | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | NC | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5718,26 +5726,26 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | NK | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | NL | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | NO | prefix | letters | soproni gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | VM | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): turismo. |
-| HU | VN | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión. |
-| HU | VO | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): vehículo especial. |
-| HU | VP | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| HU | VR | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| HU | VS | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (parada pública). |
-| HU | VT | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (desde la cochera). |
-| HU | VU | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): autobús. |
-| HU | VX | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (parada pública). |
-| HU | VY | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (desde la cochera). |
-| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | VM | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): turismo. |
+| HU | VN | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión. |
+| HU | VO | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): vehículo especial. |
+| HU | VP | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| HU | VR | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| HU | VS | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (parada pública). |
+| HU | VT | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (desde la cochera). |
+| HU | VU | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): autobús. |
+| HU | VX | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (parada pública). |
+| HU | VY | prefix | letters | szabadkai gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (desde la cochera). |
+| HU | NN | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | NP | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | NR | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | NS | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | NT | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | NU | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | NV | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | NX | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | NY | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | NZ | prefix | letters | szatmárnémeti gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | SA | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | SB | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | SC | prefix | letters | szegedi gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5778,16 +5786,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | OM | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | OP | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | OS | prefix | letters | szombathelyi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | OF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | OG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | OI | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | OL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | ON | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | OX | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | PF | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | PG | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | PL | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | PM | prefix | letters | székelyudvarhelyi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | EA | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: turismo. |
 | HU | EB | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: camión. |
 | HU | EC | prefix | letters | székesfehérvári gépjárműkerület | Hungría | no | Histórico 1933–1945: vehículo especial. |
@@ -5818,16 +5826,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | FO | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: autobús. |
 | HU | FP | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (parada pública). |
 | HU | FS | prefix | letters | veszprémi gépjárműkerület | Hungría | no | Histórico 1933–1945: camión comercial (desde la cochera). |
-| HU | PN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): turismo. |
-| HU | PO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión. |
-| HU | PP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): vehículo especial. |
-| HU | PU | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | RP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): motocicleta. |
-| HU | SF | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (parada pública). |
-| HU | SL | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): taxi (desde la cochera). |
-| HU | SN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): autobús. |
-| HU | SO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (parada pública). |
-| HU | SR | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Rumanía): camión comercial (desde la cochera). |
+| HU | PN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): turismo. |
+| HU | PO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión. |
+| HU | PP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): vehículo especial. |
+| HU | PU | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | RP | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): motocicleta. |
+| HU | SF | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (parada pública). |
+| HU | SL | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): taxi (desde la cochera). |
+| HU | SN | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): autobús. |
+| HU | SO | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (parada pública). |
+| HU | SR | prefix | letters | zilahi gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1940–1945, hoy en Rumanía): camión comercial (desde la cochera). |
 | HU | MV | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): taxi (parada pública). |
 | HU | MX | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): taxi (desde la cochera). |
 | HU | MY | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): autobús. |
@@ -5838,16 +5846,16 @@ Fuentes: [XK](../../sources/XK.md)
 | HU | TS | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): motocicleta. |
 | HU | TU | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): motocicleta. |
 | HU | ZF | prefix | letters | érsekújvári gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Eslovaquia): camión comercial (desde la cochera). |
-| HU | VB | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): turismo. |
-| HU | VC | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión. |
-| HU | VD | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): vehículo especial. |
-| HU | VE | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| HU | VF | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): motocicleta. |
-| HU | VG | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (parada pública). |
-| HU | VH | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): taxi (desde la cochera). |
-| HU | VI | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): autobús. |
-| HU | VK | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (parada pública). |
-| HU | VL | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1938–1945, hoy en Serbia): camión comercial (desde la cochera). |
+| HU | VB | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): turismo. |
+| HU | VC | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión. |
+| HU | VD | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): vehículo especial. |
+| HU | VE | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| HU | VF | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): motocicleta. |
+| HU | VG | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (parada pública). |
+| HU | VH | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): taxi (desde la cochera). |
+| HU | VI | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): autobús. |
+| HU | VK | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (parada pública). |
+| HU | VL | prefix | letters | újvidéki gépjárműkerület | Hungría | no | Histórico 1933–1945 (territorio que volvió a pertenecer a Hungría en 1941–1945, hoy en Serbia): camión comercial (desde la cochera). |
 | IE | C | embedded | letters | Cork | Munster | sí | Sistema actual (p. ej. 261-C-123); la placa lleva «Corcaigh». Ciudad y condado. |
 | IE | CE | embedded | letters | County Clare | Munster | sí | Sistema actual (p. ej. 261-CE-123); la placa lleva «An Clár». |
 | IE | CN | embedded | letters | County Cavan | Ulster | sí | Sistema actual (p. ej. 261-CN-123); la placa lleva «An Cabhán». |
@@ -5885,27 +5893,27 @@ Fuentes: [XK](../../sources/XK.md)
 | IE | ZB | embedded | letters | County Cork | Munster | no | Histórico (sistema anterior a 1987, desde 1935). |
 | IE | ZK | embedded | letters | County Cork | Munster | no | Histórico (sistema anterior a 1987, desde 1949). |
 | IE | ZT | embedded | letters | County Cork | Munster | no | Histórico (sistema anterior a 1987, desde 1953). |
-| IE | PI | embedded | letters | Cork City | Munster | no | Histórico (sistema anterior a 1987, desde 1903). |
-| IE | ZF | embedded | letters | Cork City | Munster | no | Histórico (sistema anterior a 1987, desde 1946). |
+| IE | PI | embedded | letters | Ciudad de Cork | Munster | no | Histórico (sistema anterior a 1987, desde 1903). |
+| IE | ZF | embedded | letters | Ciudad de Cork | Munster | no | Histórico (sistema anterior a 1987, desde 1946). |
 | IE | IH | embedded | letters | County Donegal | Ulster | no | Histórico (sistema anterior a 1987, desde 1903). |
 | IE | ZP | embedded | letters | County Donegal | Ulster | no | Histórico (sistema anterior a 1987, desde 1952). |
 | IE | IK | embedded | letters | County Dublin | Leinster | no | Histórico (sistema anterior a 1987, desde 1903). |
 | IE | Z | prefix | letters | County Dublin | Leinster | no | Histórico (sistema anterior a 1987, desde 1927). |
 | IE | ZE | embedded | letters | County Dublin | Leinster | no | Histórico (sistema anterior a 1987, desde 1938). |
-| IE | RI | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1903). |
-| IE | YI | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1921). |
-| IE | ZI | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1927). |
-| IE | ZA | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1933). |
-| IE | ZC | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1937). |
-| IE | ZD | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1940). |
-| IE | ZH | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1947). |
-| IE | ZJ | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1949). |
-| IE | ZL | embedded | letters | Dublin City | Leinster | no | Histórico (sistema anterior a 1987, desde 1950). |
-| IE | ZO | embedded | letters | Dublin City and County | Leinster | no | Histórico (sistema anterior a 1987, desde 1952). |
-| IE | ZU | embedded | letters | Dublin City and County | Leinster | no | Histórico (sistema anterior a 1987, desde 1953). |
-| IE | SI | embedded | letters | Dublin City and County | Leinster | no | Histórico (sistema anterior a 1987, desde 1982). |
-| IE | ZG | embedded | letters | Dublin City and County | Leinster | no | Histórico (sistema anterior a 1987, desde 1983). |
-| IE | ZS | embedded | letters | Dublin City and County | Leinster | no | Histórico (sistema anterior a 1987, desde 1984). |
+| IE | RI | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1903). |
+| IE | YI | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1921). |
+| IE | ZI | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1927). |
+| IE | ZA | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1933). |
+| IE | ZC | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1937). |
+| IE | ZD | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1940). |
+| IE | ZH | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1947). |
+| IE | ZJ | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1949). |
+| IE | ZL | embedded | letters | Ciudad de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1950). |
+| IE | ZO | embedded | letters | Ciudad y condado de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1952). |
+| IE | ZU | embedded | letters | Ciudad y condado de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1953). |
+| IE | SI | embedded | letters | Ciudad y condado de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1982). |
+| IE | ZG | embedded | letters | Ciudad y condado de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1983). |
+| IE | ZS | embedded | letters | Ciudad y condado de Dublín | Leinster | no | Histórico (sistema anterior a 1987, desde 1984). |
 | IE | IM | embedded | letters | County Galway | Connacht | no | Histórico (sistema anterior a 1987, desde 1904). |
 | IE | ZM | embedded | letters | County Galway | Connacht | no | Histórico (sistema anterior a 1987, desde 1950). |
 | IE | IN | embedded | letters | County Kerry | Munster | no | Histórico (sistema anterior a 1987, desde 1903). |
@@ -5917,7 +5925,7 @@ Fuentes: [XK](../../sources/XK.md)
 | IE | IT | embedded | letters | County Leitrim | Connacht | no | Histórico (sistema anterior a 1987, 1903–1986). |
 | IE | IU | embedded | letters | County Limerick | Munster | no | Histórico (sistema anterior a 1987, desde 1903). |
 | IE | IV | embedded | letters | County Limerick | Munster | no | Histórico (sistema anterior a 1987, desde 1982). |
-| IE | TI | embedded | letters | Limerick City | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |
+| IE | TI | embedded | letters | Ciudad de Limerick | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |
 | IE | IX | embedded | letters | County Longford | Leinster | no | Histórico (sistema anterior a 1987, 1903–1986). |
 | IE | IY | embedded | letters | County Louth | Leinster | no | Histórico (sistema anterior a 1987, desde 1903). |
 | IE | ZY | embedded | letters | County Louth | Leinster | no | Histórico (sistema anterior a 1987, desde 1954). |
@@ -5933,15 +5941,15 @@ Fuentes: [XK](../../sources/XK.md)
 | IE | HI | embedded | letters | County Tipperary South Riding | Munster | no | Histórico (sistema anterior a 1987, desde 1903). |
 | IE | GI | embedded | letters | County Tipperary South Riding | Munster | no | Histórico (sistema anterior a 1987, desde 1985). |
 | IE | KI | embedded | letters | County Waterford | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |
-| IE | WI | embedded | letters | Waterford City | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |
+| IE | WI | embedded | letters | Ciudad de Waterford | Munster | no | Histórico (sistema anterior a 1987, 1904–1986). |
 | IE | LI | embedded | letters | County Westmeath | Leinster | no | Histórico (sistema anterior a 1987, 1903–1986). |
 | IE | MI | embedded | letters | County Wexford | Leinster | no | Histórico (sistema anterior a 1987, desde 1904). |
 | IE | ZR | embedded | letters | County Wexford | Leinster | no | Histórico (sistema anterior a 1987, desde 1952). |
 | IE | NI | embedded | letters | County Wicklow | Leinster | no | Histórico (sistema anterior a 1987, 1904–1986). |
-| IE | ZV | prefix | letters | Dublin City and County | Leinster | sí | Dublín desde 1985; hoy se puede elegir en todo el país como alternativa para vehículos de más de 30 años en su primera matriculación en Irlanda (sin significado regional). |
-| IM | MN | embedded | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. Actualmente, p. ej., BMN 123 A (la letra anterior a MN es una letra de serie); formas más antiguas: MN 1234 y 1234 MN. |
-| IM | MAN | prefix | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. Formas, entre otras: MAN 1234, MAN 123 A, 1234 MAN; sigue disponible como placa personalizada. |
-| IM | MANX | prefix | letters | Isle of Man | Isle of Man | sí | Identifica toda la isla. MANX 1–999 o 1–999 MANX como placa personalizada. |
+| IE | ZV | prefix | letters | Ciudad y condado de Dublín | Leinster | sí | Dublín desde 1985; hoy se puede elegir en todo el país como alternativa para vehículos de más de 30 años en su primera matriculación en Irlanda (sin significado regional). |
+| IM | MN | embedded | letters | Isla de Man | Isla de Man | sí | Identifica toda la isla. Actualmente, p. ej., BMN 123 A (la letra anterior a MN es una letra de serie); formas más antiguas: MN 1234 y 1234 MN. |
+| IM | MAN | prefix | letters | Isla de Man | Isla de Man | sí | Identifica toda la isla. Formas, entre otras: MAN 1234, MAN 123 A, 1234 MAN; sigue disponible como placa personalizada. |
+| IM | MANX | prefix | letters | Isla de Man | Isla de Man | sí | Identifica toda la isla. MANX 1–999 o 1–999 MANX como placa personalizada. |
 | IS | A | prefix | letters | Akureyrarkaupstaður og Eyjafjarðarsýsla | Islandia | no | Histórico 1938–1988, ya solo se ve en vehículos antiguos y clásicos. |
 | IS | B | prefix | letters | Barðastrandarsýsla | Islandia | no | Histórico 1938–1988, ya solo se ve en vehículos antiguos y clásicos. |
 | IS | D | prefix | letters | Dalasýsla | Islandia | no | Histórico 1938–1988, ya solo se ve en vehículos antiguos y clásicos. |
@@ -6411,7 +6419,7 @@ Fuentes: [XK](../../sources/XK.md)
 | MD | ST | prefix | letters | Strășeni | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. |
 | MD | SV | prefix | letters | Ștefan Vodă | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. |
 | MD | TG | prefix | letters | Județul Tighina | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. 1999–2003. |
-| MD | TG | prefix | letters | Bender | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. En 2002–2015, para la ciudad de Bender (según ru.ruwiki). Territorio de la orilla izquierda del Dniéster (Transnistria); placas moldavas expedidas allí en raras ocasiones. |
+| MD | TG | prefix | letters | Bender | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. En 2002–2015, para la ciudad de Bender (según ru.ruwiki). Ciudad de la orilla derecha del Dniéster bajo control de Transnistria; placas moldavas expedidas allí en raras ocasiones. |
 | MD | TL | prefix | letters | Telenești | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. |
 | MD | TR | prefix | letters | Taraclia | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. En 1999–2003, también Județul Taraclia. |
 | MD | TS | prefix | letters | Tiraspol | República de Moldavia | no | Código regional del formato 1992–2015; ya no se asigna desde 2015, las placas antiguas siguen siendo válidas. Territorio de la orilla izquierda del Dniéster (Transnistria); placas moldavas expedidas allí en raras ocasiones. |
@@ -6453,37 +6461,37 @@ Fuentes: [XK](../../sources/XK.md)
 | ME | IG | prefix | letters | Ivangrad | Montenegro | no | Histórico, hasta 1992 (la ciudad vuelve a llamarse Berane, código BA). |
 | ME | TG | prefix | letters | Titograd | Montenegro | no | Histórico, hasta 1992 (la ciudad vuelve a llamarse Podgorica, código PG). |
 | MK | BE | prefix | letters | Berovo | Macedonia del Norte | sí | Introducido en 2013. |
-| MK | BT | prefix | letters | Bitola | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Mogila, Novaci. |
+| MK | BT | prefix | letters | Bitola | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Mogila, Novaci. |
 | MK | DB | prefix | letters | Debar | Macedonia del Norte | sí | Introducido en 2015. Abarca también: Centar Župa. |
 | MK | DE | prefix | letters | Delčevo | Macedonia del Norte | sí | Introducido en 2013. |
 | MK | DH | prefix | letters | Demir Hisar | Macedonia del Norte | sí | Introducido en 2019. |
 | MK | DK | prefix | letters | Demir Kapija | Macedonia del Norte | sí | Introducido en 2015. |
 | MK | GE | prefix | letters | Gevgelija | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Bogdanci, Dojran. |
-| MK | GV | prefix | letters | Gostivar | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Vrapčište, Mavrovo i Rostuše. |
+| MK | GV | prefix | letters | Gostivar | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Vrapčište, Mavrovo i Rostuše. |
 | MK | KA | prefix | letters | Kavadarci | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Rosoman. |
 | MK | KI | prefix | letters | Kičevo | Macedonia del Norte | sí | Introducido en 2012. |
 | MK | KO | prefix | letters | Kočani | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Zrnovci, Češinovo-Obleševo. |
 | MK | KP | prefix | letters | Kriva Palanka | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Rankovce. |
 | MK | KR | prefix | letters | Kratovo | Macedonia del Norte | sí | Introducido en 2015. |
 | MK | KS | prefix | letters | Kruševo | Macedonia del Norte | sí | Introducido en 2019. |
-| MK | KU | prefix | letters | Kumanovo | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Lipkovo, Staro Nagoričane. |
+| MK | KU | prefix | letters | Kumanovo | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Lipkovo, Staro Nagoričane. |
 | MK | MB | prefix | letters | Makedonski Brod | Macedonia del Norte | sí | Introducido en 2015. Abarca también: Plasnica. |
 | MK | MK | prefix | letters | Makedonska Kamenica | Macedonia del Norte | sí | Introducido en 2015. |
 | MK | NE | prefix | letters | Negotino | Macedonia del Norte | sí | Introducido en 2013. |
-| MK | OH | prefix | letters | Ohrid | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Debrca. |
+| MK | OH | prefix | letters | Ohrid | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Debrca. |
 | MK | PE | prefix | letters | Pehčevo | Macedonia del Norte | sí | Introducido en 2020. Hasta 2020, Pehčevo pertenecía a la zona BE. |
-| MK | PP | prefix | letters | Prilep | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Dolneni, Krivogaštani. |
+| MK | PP | prefix | letters | Prilep | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Dolneni, Krivogaštani. |
 | MK | PS | prefix | letters | Probištip | Macedonia del Norte | sí | Introducido en 2015. |
 | MK | RA | prefix | letters | Radoviš | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Konče. |
 | MK | RE | prefix | letters | Resen | Macedonia del Norte | sí | Introducido en 2013. |
-| MK | SK | prefix | letters | Skopje | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| MK | SK | prefix | letters | Skopje | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | MK | SN | prefix | letters | Sveti Nikole | Macedonia del Norte | sí | Introducido en 2013. Abarca también: Lozovo. |
-| MK | SR | prefix | letters | Strumica | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Bosilovo, Vasilevo, Novo Selo. |
+| MK | SR | prefix | letters | Strumica | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Bosilovo, Vasilevo, Novo Selo. |
 | MK | ST | prefix | letters | Štip | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Karbinci. Sustituyó al código ŠT en 2012. |
 | MK | SU | prefix | letters | Struga | Macedonia del Norte | sí | Introducido en 2012. |
-| MK | TE | prefix | letters | Tetovo | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| MK | TE | prefix | letters | Tetovo | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | MK | VA | prefix | letters | Valandovo | Macedonia del Norte | sí | Introducido en 2015. |
-| MK | VE | prefix | letters | Veles | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Gradsko, Čaška. |
+| MK | VE | prefix | letters | Veles | Macedonia del Norte | sí | Sustituyó al código TV alrededor de 1996/1999 (año incierto). Abarca también: Gradsko, Čaška. |
 | MK | VI | prefix | letters | Vinica | Macedonia del Norte | sí | Introducido en 2013. |
 | MK | VV | prefix | letters | Vevčani | Macedonia del Norte | sí | Introducido en 2013. |
 | MK | ŠT | prefix | letters | Štip | Macedonia del Norte | no | Histórico, hasta 2012 (sustituido por ST). |
@@ -8086,22 +8094,22 @@ Fuentes: [XK](../../sources/XK.md)
 | PT | HO | prefix | letters | Horta | Açores | no | Histórico, 1962–1992: serie AA-00-00 de la administración insular. |
 | PT | MA | prefix | letters | Funchal | Madeira | no | Histórico, 1962–1992: serie AA-00-00 de la administración insular. |
 | PT | MD | prefix | letters | Funchal | Madeira | no | Histórico, 1962–1992: serie AA-00-00 de la administración insular. |
-| PT | ZA | prefix | letters | Braga | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZB | prefix | letters | Braga | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZC | prefix | letters | Vila Real | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZD | prefix | letters | Vila Real | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZE | prefix | letters | Aveiro | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZF | prefix | letters | Aveiro | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZG | prefix | letters | Guarda | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZH | prefix | letters | Guarda | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZI | prefix | letters | Santarém | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZL | prefix | letters | Santarém | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZM | prefix | letters | Setúbal | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZN | prefix | letters | Setúbal | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZO | prefix | letters | Faro | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | ZP | prefix | letters | Faro | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | EV | prefix | letters | Évora | Portugal | no | Histórico (años 1970): reservado para automóviles de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
-| PT | EM | prefix | letters | Évora | Portugal | no | Histórico (años 1970): reservado para motocicletas de la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZA | prefix | letters | Braga | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZB | prefix | letters | Braga | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZC | prefix | letters | Vila Real | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZD | prefix | letters | Vila Real | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZE | prefix | letters | Aveiro | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZF | prefix | letters | Aveiro | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZG | prefix | letters | Guarda | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZH | prefix | letters | Guarda | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZI | prefix | letters | Santarém | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZL | prefix | letters | Santarém | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZM | prefix | letters | Setúbal | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZN | prefix | letters | Setúbal | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZO | prefix | letters | Faro | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | ZP | prefix | letters | Faro | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | EV | prefix | letters | Évora | Portugal | no | Histórico (años 1970): reservado para la matriculación de automóviles en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
+| PT | EM | prefix | letters | Évora | Portugal | no | Histórico (años 1970): reservado para la matriculación de motocicletas en la oficina de matriculación regional; según pt.wiki, por lo general no se usaba como identificador de zona. |
 | PT | AA | prefix | letters | Zona de Lisboa | Portugal | no | Histórico: serie reservada para la zona a partir de 1937 (AA-00-00); la separación por zonas se suprimió a principios de los años 1980 y no todas las series se habían asignado antes. |
 | PT | AB | prefix | letters | Zona de Lisboa | Portugal | no | Histórico: serie reservada para la zona a partir de 1937 (AA-00-00); la separación por zonas se suprimió a principios de los años 1980 y no todas las series se habían asignado antes. |
 | PT | AC | prefix | letters | Zona de Lisboa | Portugal | no | Histórico: serie reservada para la zona a partir de 1937 (AA-00-00); la separación por zonas se suprimió a principios de los años 1980 y no todas las series se habían asignado antes. |
@@ -9449,10 +9457,10 @@ Fuentes: [XK](../../sources/XK.md)
 | TR | 80 | prefix | numbers | Osmaniye | Turquía | sí |  |
 | TR | 81 | prefix | numbers | Düzce | Turquía | sí |  |
 | UA | AK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Desde 2021; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| UA | MA | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Previsto oficialmente desde 2021 por la Orden 166 del MVS; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | TK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | MK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy en placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| UA | 01 | prefix | numbers | Avtonomna Respublika Krym | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy previsto oficialmente para placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | AB | prefix | letters | Vinnytska oblast | Ucrania | sí |  |
 | UA | KB | prefix | letters | Vinnytska oblast | Ucrania | sí |  |
 | UA | IM | prefix | letters | Vinnytska oblast | Ucrania | sí | Desde 2023 |
@@ -9583,7 +9591,7 @@ Fuentes: [XK](../../sources/XK.md)
 | UA | IH | prefix | letters | Sevastopol | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | OH | prefix | letters | Sevastopol | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | PH | prefix | letters | Sevastopol | Ucrania | no | Nunca asignado, según un análisis del registro (NAGLYAD); forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| UA | 27 | prefix | numbers | Sevastopol | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy en placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| UA | 27 | prefix | numbers | Sevastopol | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy previsto oficialmente para placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | UA | MM | prefix | letters | Vinnytska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por IM en virtud de la Orden 354 del MVS |
 | UA | OK | prefix | letters | Vinnytska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por PI en virtud de la Orden 354 del MVS |
 | UA | ME | prefix | letters | Kyivska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por EE en virtud de la Orden 354 del MVS |

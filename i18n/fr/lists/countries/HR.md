@@ -52,13 +52,15 @@
 - https://it.wikipedia.org/wiki/Targhe_d'immatricolazione_della_Croazia
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
+- https://www.refworld.org/sites/default/files/legacy-pdf/en/1997-6/3ae6aefa4.pdf
+- https://hrcak.srce.hr/file/130518
 
 ## Codes d'immatriculation
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | BJ | prefix | letters | Bjelovar | Bjelovarsko-bilogorska županija | oui | Villes du district d'immatriculation : Bjelovar, Čazma, Garešnica. |
-| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | oui | Villes du district d'immatriculation : Beli Manastir. Le même code a également été utilisé en 1992–1998 dans la Republika Srpska Krajina (avec un modèle de plaque propre). |
+| BM | prefix | letters | Beli Manastir | Osječko-baranjska županija | oui | Villes du district d'immatriculation : Beli Manastir. Le même code a également été utilisé en 1992–1995 dans la Republika Srpska Krajina (avec un modèle de plaque propre) ; ces plaques sont restées en usage ici jusqu'à l'introduction des plaques croates en 1997. |
 | ČK | prefix | letters | Čakovec | Međimurska županija | oui | Villes du district d'immatriculation : Čakovec, Mursko Središće, Prelog. |
 | DA | prefix | letters | Daruvar | Bjelovarsko-bilogorska županija | oui | Villes du district d'immatriculation : Daruvar, Grubišno Polje, Lipik, Pakrac. |
 | DE | prefix | letters | Delnice | Primorsko-goranska županija | oui | Villes du district d'immatriculation : Čabar, Delnice. |
@@ -86,7 +88,7 @@
 | ŠI | prefix | letters | Šibenik | Šibensko-kninska županija | oui | Villes du district d'immatriculation : Drniš, Knin, Skradin, Šibenik, Vodice. |
 | VK | prefix | letters | Vinkovci | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Otok, Vinkovci. |
 | VT | prefix | letters | Virovitica | Virovitičko-podravska županija | oui | Villes du district d'immatriculation : Virovitica. |
-| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Ilok, Vukovar. Le même code a également été utilisé en 1992–1998 dans la Republika Srpska Krajina (avec un modèle de plaque propre). |
+| VU | prefix | letters | Vukovar | Vukovarsko-srijemska županija | oui | Villes du district d'immatriculation : Ilok, Vukovar. Le même code a également été utilisé en 1992–1995 dans la Republika Srpska Krajina (avec un modèle de plaque propre) ; ces plaques sont restées en usage ici jusqu'à l'introduction des plaques croates en 1997. |
 | VŽ | prefix | letters | Varaždin | Varaždinska županija | oui | Villes du district d'immatriculation : Ivanec, Lepoglava, Ludbreg, Novi Marof, Varaždin, Varaždinske Toplice. |
 | ZD | prefix | letters | Zadar | Zadarska županija | oui | Villes du district d'immatriculation : Benkovac, Biograd na Moru, Nin, Obrovac, Pag, Zadar. |
 | ZG | prefix | letters | Zagreb | Grad Zagreb | oui | Villes du district d'immatriculation : Dugo Selo, Ivanić-Grad, Jastrebarsko, Samobor, Sveta Nedelja, Sveti Ivan Zelina, Velika Gorica, Vrbovec, Zagreb, Zaprešić. La zone s'étend au-delà de la ville de Zagreb, dans la Zagrebačka županija. |

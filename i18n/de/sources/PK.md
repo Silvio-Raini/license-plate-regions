@@ -9,3 +9,4 @@
 - https://excise.balochistan.gov.pk/wp-content/uploads/2025/08/Numberplate-search1.html
 - https://mtmis.com.pk/mtmis-gilgit-baltistan/
 - https://toolsforpakistanies.com/autotax/code/ajk/
+- https://tribune.com.pk/story/2260176/universal-vehicle-registration-numbers-launched-in-punjab

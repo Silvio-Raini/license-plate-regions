@@ -10,7 +10,7 @@
 
 **Non enregistré :** `UA` (véhicules d'aéroport exonérés de taxes), `GS` (motoneiges), bases américaines. dna.nl : aucune plaque groenlandaise à Pituffik et à Qaanaaq.
 
-**Lacunes et contradictions, d'où des éléments non inclus :**
+**Lacunes et contradictions (éléments non inclus, sauf `12`) :**
 - `12` : les listes anciennes (authorandbookinfo, nrpl.dk) indiquent Qullissat ; dna.nl et le guide ROADPOL indiquent Ilulissat. L'entrée suit la liste ancienne des districts et signale l'attribution ultérieure.
 - `20` : dna.nl et le guide ROADPOL indiquent à la fois Qaqortoq et Nuuk ; une liste de collectionneur sur nrpl.dk indique Kangerlussuaq.
 - `21` : dna.nl et ROADPOL indiquent Nanortalik, la liste de collectionneur indique Nuuk.

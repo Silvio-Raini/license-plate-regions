@@ -24,7 +24,7 @@
 - W: Wikipedia «Wewak Province», otras listas «East Sepik». Señalado del mismo modo.
 - Enga: no hay ninguna letra propia documentada.
 - Los distintivos territoriales históricos TP (Territory of Papua), TNG (Territory of New Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe su posición exacta en la placa. Por ello, no se han registrado como objetos de tipo código.
-- La serie especial ABA/ABB de Bougainville de 2010 es una serie promocional, no un código provincial adicional aparte de U.
+- La serie especial ABA/ABB de Bougainville de 2010 formaba parte de una campaña de seguridad vial y no es un código provincial adicional aparte de U.
 
 ## Fuentes
 
@@ -40,24 +40,24 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | National Capital District | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Port Moresby. Primera letra de la serie desde aproximadamente 1993. |
-| C | prefix | letters | Central Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| D | prefix | letters | Western Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Western (Fly) Province. |
-| E | prefix | letters | Eastern Highlands Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| F | prefix | letters | Milne Bay Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| G | prefix | letters | Gulf Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| H | prefix | letters | Highlands Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Highlands Province» y no asigna la letra a ninguna provincia actual concreta. Otras fuentes secundarias equiparan H con Western Highlands. Enga no tiene letra propia en las listas consultadas. |
-| I | prefix | letters | Chimbu Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Chimbu/Simbu Province. |
-| J | prefix | letters | Manus Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Manus Island. |
-| JWK | prefix | letters | Jiwaka Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Prefijo de tres letras, no solo la primera letra. |
-| K | prefix | letters | West New Britain Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| L | prefix | letters | Morobe Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas Euro-Flag llevan a menudo la bandera provincial de Morobe. |
-| M | prefix | letters | Madang Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas Euro-Flag llevan a menudo la bandera provincial de Madang. |
-| N | prefix | letters | New Ireland Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| O | prefix | letters | Oro Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| R | prefix | letters | East New Britain Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| S | prefix | letters | Southern Highlands Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| T | prefix | letters | Hela Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde la creación de la provincia; Wikipedia incluye T entre las letras provinciales. |
-| U | prefix | letters | Autonomous Region of Bougainville | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Bouganville». |
-| V | prefix | letters | West Sepik Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: West Sepik/Sandaun. Nombre ISO West Sepik, anteriormente Sandaun. |
-| W | prefix | letters | Wewak Province | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Wewak Province». Wewak es la capital de East Sepik. Otras fuentes secundarias equiparan W con East Sepik. El nombre oficial de la provincia es East Sepik. |
+| B | prefix | letters | Distrito Capital Nacional | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Port Moresby. Primera letra de la serie desde aproximadamente 1993. |
+| C | prefix | letters | Provincia Central | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| D | prefix | letters | Provincia Occidental | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Western (Fly) Province. |
+| E | prefix | letters | Provincia de las Tierras Altas Orientales | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| F | prefix | letters | Provincia de la Bahía de Milne | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| G | prefix | letters | Provincia del Golfo | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| H | prefix | letters | Provincia de las Tierras Altas | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Highlands Province» y no asigna la letra a ninguna provincia actual concreta. Otras fuentes secundarias equiparan H con Western Highlands. Enga no tiene letra propia en las listas consultadas. |
+| I | prefix | letters | Provincia de Chimbu | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Chimbu/Simbu Province. |
+| J | prefix | letters | Provincia de Manus | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: Manus Island. |
+| JWK | prefix | letters | Provincia de Jiwaka | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Prefijo de tres letras, no solo la primera letra. |
+| K | prefix | letters | Provincia de Nueva Bretaña Occidental | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| L | prefix | letters | Provincia de Morobe | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas Euro-Flag llevan a menudo la bandera provincial de Morobe. |
+| M | prefix | letters | Provincia de Madang | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas Euro-Flag llevan a menudo la bandera provincial de Madang. |
+| N | prefix | letters | Provincia de Nueva Irlanda | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| O | prefix | letters | Provincia de Oro | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| R | prefix | letters | Provincia de Nueva Bretaña Oriental | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| S | prefix | letters | Provincia de las Tierras Altas del Sur | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
+| T | prefix | letters | Provincia de Hela | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Desde la creación de la provincia; Wikipedia incluye T entre las letras provinciales. |
+| U | prefix | letters | Región Autónoma de Bougainville | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Bouganville». |
+| V | prefix | letters | Provincia de Sepik Occidental | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia: West Sepik/Sandaun. Nombre ISO West Sepik; anteriormente la ISO registraba la provincia como Sandaun. |
+| W | prefix | letters | Provincia de Wewak | Papúa Nueva Guinea | sí | Actual en las series privadas y comerciales, formato ABC 123. Wikipedia escribe «Wewak Province». Wewak es la capital de East Sepik. Otras fuentes secundarias equiparan W con East Sepik. El nombre oficial de la provincia es East Sepik. |

@@ -32,13 +32,13 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | BJL | prefix | letters | Banjul | Gambia | sí | Capital y Greater Banjul. A menudo se asigna también a vehículos de Kanifing. |
 | KM | prefix | letters | Kanifing | Gambia | sí | Kanifing Municipal o Kombo. Menos frecuente que BJL. |
-| WCR | prefix | letters | West Coast Region | Gambia | sí | Desde el cambio de nombre de las divisiones, a más tardar en las placas a partir de 2019. Predecesor: WD. |
-| NBR | prefix | letters | North Bank Region | Gambia | sí | Código regional actual. Predecesor: NBD. |
-| LRR | prefix | letters | Lower River Region | Gambia | sí | Código regional actual. Predecesor: LRD. |
-| CRR | prefix | letters | Central River Region | Gambia | sí | Código regional actual. Predecesor: CRD. |
-| URR | prefix | letters | Upper River Region | Gambia | sí | Código regional actual. Predecesor: URD. La Wikipedia en alemán menciona la reforma administrativa de 2007. |
-| WD | prefix | letters | Western Division | Gambia | no | Histórico, división en lugar de región. Corresponde a la actual West Coast Region. |
-| NBD | prefix | letters | North Bank Division | Gambia | no | Histórico. Corresponde a la North Bank Region. |
-| LRD | prefix | letters | Lower River Division | Gambia | no | Histórico. Corresponde a la Lower River Region. |
-| CRD | prefix | letters | Central River Division | Gambia | no | Histórico. Corresponde a la Central River Region. |
-| URD | prefix | letters | Upper River Division | Gambia | no | Histórico. Corresponde a la Upper River Region. |
+| WCR | prefix | letters | Región de la Costa Oeste | Gambia | sí | Desde el cambio de nombre de las divisiones, a más tardar en las placas a partir de 2019. Predecesor: WD. |
+| NBR | prefix | letters | Región de la Ribera Norte | Gambia | sí | Código regional actual. Predecesor: NBD. |
+| LRR | prefix | letters | Región del Bajo Río | Gambia | sí | Código regional actual. Predecesor: LRD. |
+| CRR | prefix | letters | Región del Río Medio | Gambia | sí | Código regional actual. Predecesor: CRD. |
+| URR | prefix | letters | Región del Alto Río | Gambia | sí | Código regional actual. Predecesor: URD. La Wikipedia en alemán menciona la reforma administrativa de 2007. |
+| WD | prefix | letters | División Occidental | Gambia | no | Histórico, división en lugar de región. Corresponde a la actual West Coast Region. |
+| NBD | prefix | letters | División de la Ribera Norte | Gambia | no | Histórico. Corresponde a la North Bank Region. |
+| LRD | prefix | letters | División del Bajo Río | Gambia | no | Histórico. Corresponde a la Lower River Region. |
+| CRD | prefix | letters | División del Río Medio | Gambia | no | Histórico. Corresponde a la Central River Region. |
+| URD | prefix | letters | División del Alto Río | Gambia | no | Histórico. Corresponde a la Upper River Region. |

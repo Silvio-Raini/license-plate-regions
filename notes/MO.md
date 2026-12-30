@@ -1,7 +1,7 @@
 # Macau (MO)
 
 ## Current system
-A single system for the whole territory, now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
+A single system for the whole territory; license plates are now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
 
 ## Dataset
 - `M`: historical territory identification letter.
@@ -14,4 +14,4 @@ A single system for the whole territory, now issued by the transport authority (
 
 ## Gaps
 - No separate historical prefix is documented for Coloane.
-- The exact end year of the Taipa plates is documented only as the “1960s”.
+- The exact end year of the Taipa plates is unknown; their end is documented only as the “1960s”.

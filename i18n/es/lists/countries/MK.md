@@ -45,37 +45,37 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | BE | prefix | letters | Berovo | Macedonia del Norte | sí | Introducido en 2013. |
-| BT | prefix | letters | Bitola | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Mogila, Novaci. |
+| BT | prefix | letters | Bitola | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Mogila, Novaci. |
 | DB | prefix | letters | Debar | Macedonia del Norte | sí | Introducido en 2015. Abarca también: Centar Župa. |
 | DE | prefix | letters | Delčevo | Macedonia del Norte | sí | Introducido en 2013. |
 | DH | prefix | letters | Demir Hisar | Macedonia del Norte | sí | Introducido en 2019. |
 | DK | prefix | letters | Demir Kapija | Macedonia del Norte | sí | Introducido en 2015. |
 | GE | prefix | letters | Gevgelija | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Bogdanci, Dojran. |
-| GV | prefix | letters | Gostivar | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Vrapčište, Mavrovo i Rostuše. |
+| GV | prefix | letters | Gostivar | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Vrapčište, Mavrovo i Rostuše. |
 | KA | prefix | letters | Kavadarci | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Rosoman. |
 | KI | prefix | letters | Kičevo | Macedonia del Norte | sí | Introducido en 2012. |
 | KO | prefix | letters | Kočani | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Zrnovci, Češinovo-Obleševo. |
 | KP | prefix | letters | Kriva Palanka | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Rankovce. |
 | KR | prefix | letters | Kratovo | Macedonia del Norte | sí | Introducido en 2015. |
 | KS | prefix | letters | Kruševo | Macedonia del Norte | sí | Introducido en 2019. |
-| KU | prefix | letters | Kumanovo | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Lipkovo, Staro Nagoričane. |
+| KU | prefix | letters | Kumanovo | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Lipkovo, Staro Nagoričane. |
 | MB | prefix | letters | Makedonski Brod | Macedonia del Norte | sí | Introducido en 2015. Abarca también: Plasnica. |
 | MK | prefix | letters | Makedonska Kamenica | Macedonia del Norte | sí | Introducido en 2015. |
 | NE | prefix | letters | Negotino | Macedonia del Norte | sí | Introducido en 2013. |
-| OH | prefix | letters | Ohrid | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Debrca. |
+| OH | prefix | letters | Ohrid | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Debrca. |
 | PE | prefix | letters | Pehčevo | Macedonia del Norte | sí | Introducido en 2020. Hasta 2020, Pehčevo pertenecía a la zona BE. |
-| PP | prefix | letters | Prilep | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Dolneni, Krivogaštani. |
+| PP | prefix | letters | Prilep | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Dolneni, Krivogaštani. |
 | PS | prefix | letters | Probištip | Macedonia del Norte | sí | Introducido en 2015. |
 | RA | prefix | letters | Radoviš | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Konče. |
 | RE | prefix | letters | Resen | Macedonia del Norte | sí | Introducido en 2013. |
-| SK | prefix | letters | Skopje | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
+| SK | prefix | letters | Skopje | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Aračinovo, Zelenikovo, Ilinden, Petrovec, Sopište, Studeničani, Čučer-Sandevo. |
 | SN | prefix | letters | Sveti Nikole | Macedonia del Norte | sí | Introducido en 2013. Abarca también: Lozovo. |
-| SR | prefix | letters | Strumica | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Bosilovo, Vasilevo, Novo Selo. |
+| SR | prefix | letters | Strumica | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Bosilovo, Vasilevo, Novo Selo. |
 | ST | prefix | letters | Štip | Macedonia del Norte | sí | Introducido en 2012. Abarca también: Karbinci. Sustituyó al código ŠT en 2012. |
 | SU | prefix | letters | Struga | Macedonia del Norte | sí | Introducido en 2012. |
-| TE | prefix | letters | Tetovo | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
+| TE | prefix | letters | Tetovo | Macedonia del Norte | sí | Usado desde la introducción de las placas macedonias en 1993. Abarca también: Bogovinje, Brvenica, Želino, Jegunovce, Tearce. |
 | VA | prefix | letters | Valandovo | Macedonia del Norte | sí | Introducido en 2015. |
-| VE | prefix | letters | Veles | Macedonia del Norte | sí | Asignado desde la independencia (1993). Abarca también: Gradsko, Čaška. |
+| VE | prefix | letters | Veles | Macedonia del Norte | sí | Sustituyó al código TV alrededor de 1996/1999 (año incierto). Abarca también: Gradsko, Čaška. |
 | VI | prefix | letters | Vinica | Macedonia del Norte | sí | Introducido en 2013. |
 | VV | prefix | letters | Vevčani | Macedonia del Norte | sí | Introducido en 2013. |
 | ŠT | prefix | letters | Štip | Macedonia del Norte | no | Histórico, hasta 2012 (sustituido por ST). |

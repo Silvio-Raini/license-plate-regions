@@ -6,4 +6,4 @@
 
 **Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.
+**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese names of the regions these codes stood for.

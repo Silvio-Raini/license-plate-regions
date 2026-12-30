@@ -2,13 +2,13 @@
 
 129 records, all historical. No current geographic codes.
 
-**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential nationwide. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
+**Current:** Each province and territory assigns its own series. The name of the province or territory on the plate indicates the jurisdiction and is not a regional code, so it is not recorded. Passenger car series are sequential within each province or territory. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut have no current locality codes in the sources examined.
 
 **Historical codes recorded:**
 - Nova Scotia 1931–1952: first digit 2–9 = county group. 1952 plates remained valid until 1956; new plates from 1953 onward began with 10.
 - New Brunswick 1931–1936: letter prefix = issuing office. The prefixes were dropped in 1937; after that, offices were supplied with number blocks.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange on 31 March 2021. Passenger car plates never had county codes.
+- Québec: taxi plates with agglomeration number 01–57 from 1977 until the exchange deadline on 31 March 2021. Passenger car plates never had county codes.
 - Yukon 1976–1981: first letter = place of issue.
 - British Columbia: overflow prefixes 1941–1948, letters of the Totem series 1952–1954, first letter 1970–1972.
 - Alberta 1965: first letter J, K, L.

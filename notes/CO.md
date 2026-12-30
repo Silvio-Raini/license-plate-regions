@@ -43,7 +43,7 @@ The place legend remains in effect (as of December 2026). The bill “Una placa,
 
 **Historical, cannot be recorded as a complete list:**
 - Before 1972, departamentos and municipios issued their own plates. 1967–1972: one letter for departamento capitals, two for municipal traffic offices. No complete list of letters.
-- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For public service vehicles, Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
+- 1972–1988, black plates: two letters stacked one above the other designated the city. Only AA Bogotá, KA Medellín and H for the Eje Cafetero, or the old Caldas, are documented more than once. For commercial passenger and freight transport vehicles (servicio público), Carros y Clásicos lists S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. This is not a complete mapping.
 - From 1988: initially, opening series that evoked the city (among others BAA Bogotá, MLA Medellín, CAA Cali). Later abandoned.
 - Bogotá legends: BOGOTA D.E. until 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. since 2000.
 

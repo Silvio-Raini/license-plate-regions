@@ -65,7 +65,7 @@ States without a record of their own in the JSON file have neither current nor h
 
 ### Historical systems
 
-- Nebraska 1951: letter codes, then numbers again. Stacked 5/9 for Sarpy and 2/1 for Scotts Bluff.
+- Nebraska: letter codes in 1951, then numbers again. Later, stacked county numbers: 5/9 for Sarpy (from the 1972–75 base until 2001) and 2/1 for Scotts Bluff (1976–83 only).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: letter codes, ranges expanded in full.
 - New Jersey 1926–1938: single letters; 1939–1958: two-letter blocks.
 - New Mexico: numbers 1947–1974, then the county name on the upper sticker until after 1996. Cibola was not created until 1981.
@@ -79,7 +79,7 @@ States without a record of their own in the JSON file have neither current nor h
 - In Oklahoma, Tennessee and South Dakota, the same number can refer to different counties depending on the period. Each period is given in `notes`.
 - New Jersey 1939: allaboutlicenseplates and the Moini list differ on several block boundaries. Both assignments are included and marked in `notes`.
 - South Dakota: Wikipedia lists Shannon / Oglala Lakota. allaboutlicenseplates dates the renaming to 2023 and gives the additional codes HG, LC and UO for 1976–1980.
-- Oklahoma stickers: Wikipedia says county abbreviations have appeared on the sticker since 2010 and have not been issued since 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
+- Oklahoma stickers: According to Wikipedia, county abbreviations appeared on the sticker from 2010; they stopped being issued in 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
 - Tennessee: Wikipedia dates the later number blocks to 1976–1983 and 1983–1988, allaboutlicenseplates to 1977–1983 and 1984–1988. The numbers themselves match; the Wikipedia years are used.
 - New York: in the Wikipedia table, CTT appears under both Cattaraugus and St. Lawrence.
 

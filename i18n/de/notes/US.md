@@ -65,7 +65,7 @@ Staaten ohne eigenen Eintrag in der JSON-Datei haben weder aktuelle noch histori
 
 ### Historische Systeme
 
-- Nebraska 1951: Buchstabencodes, danach wieder Nummern. Gestapelt 5/9 für Sarpy und 2/1 für Scotts Bluff.
+- Nebraska: 1951 Buchstabencodes, danach wieder Nummern. Später gestapelte County-Nummern: 5/9 für Sarpy (ab der Basis 1972–75 bis 2001) und 2/1 für Scotts Bluff (nur 1976–83).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: Buchstabencodes, Bereiche ausgeschrieben.
 - New Jersey 1926–1938 Einzelbuchstaben, 1939–1958 Zweibuchstabenblöcke.
 - New Mexico: Nummern 1947–1974, danach County-Name auf dem oberen Aufkleber bis nach 1996. Cibola entstand erst 1981.
@@ -79,7 +79,7 @@ Staaten ohne eigenen Eintrag in der JSON-Datei haben weder aktuelle noch histori
 - Dieselbe Nummer kann in Oklahoma, Tennessee und South Dakota je nach Zeitraum verschiedene Counties meinen. Jeder Zeitraum steht in `notes`.
 - New Jersey 1939: allaboutlicenseplates und die Moini-Liste weichen bei mehreren Blockgrenzen ab. Beide Zuordnungen sind aufgenommen und in `notes` gekennzeichnet.
 - South Dakota: Wikipedia führt Shannon / Oglala Lakota. allaboutlicenseplates datiert die Umbenennung auf 2023 und nennt Zusatzcodes HG, LC und UO für 1976–1980.
-- Oklahoma-Aufkleber: Wikipedia sagt County-Kürzel seit 2010 auf dem Aufkleber und seit 2024 nicht mehr ausgegeben. allaboutlicenseplates datiert die Aufkleber ab 2011. `is_active` ist false, weil die Kürzel nicht mehr neu ausgegeben werden.
+- Oklahoma-Aufkleber: Laut Wikipedia standen County-Kürzel ab 2010 auf dem Aufkleber; seit 2024 werden sie nicht mehr ausgegeben. allaboutlicenseplates datiert die Aufkleber ab 2011. `is_active` ist false, weil die Kürzel nicht mehr neu ausgegeben werden.
 - Tennessee: Wikipedia datiert die späteren Nummernblöcke 1976–1983 und 1983–1988, allaboutlicenseplates 1977–1983 und 1984–1988. Die Nummern selbst stimmen überein; verwendet sind die Wikipedia-Jahre.
 - New York: CTT steht in der Wikipedia-Tabelle sowohl bei Cattaraugus als auch bei St. Lawrence.
 
@@ -91,5 +91,5 @@ Staaten ohne eigenen Eintrag in der JSON-Datei haben weder aktuelle noch histori
 - New Mexico und South Dakota: der genaue Aufdruck des County-Namens auf dem Aufkleber (mit oder ohne „County“) ist nicht aus einem Schildfoto belegt. Aufgenommen ist der County-Name.
 - Virginia: die abgerufene Typcodeliste nennt unter anderem CH für Chesterfield County und CK für Chesapeake City. Das ist eine Sonderschildliste, kein vollständiges County-System, und deshalb nicht als County-Codes übernommen.
 - Wisconsin: Stammeskennzeichen, darunter Menominee, sind keine County-Codes der Standardserie. Eine vollständige Stammesliste wurde nicht übernommen.
-- South Dakota: Armstrong County und Washington County hatten keine eigenen Nummern; sie wurden aus anderen Counties ausgegeben. allaboutlicenseplates nennt außerdem ungeklärte Codes BB, MB, MF, MG, MK und MM.
+- South Dakota: Armstrong County und Washington County hatten keine eigenen Nummern; ihre Kennzeichen wurden aus anderen Counties ausgegeben. allaboutlicenseplates nennt außerdem ungeklärte Codes BB, MB, MF, MG, MK und MM.
 - Ohio vor 1983: Serien wurden countyweise in Blöcken vergeben, ohne abgerufene Blockliste.

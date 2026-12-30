@@ -35,7 +35,7 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| GE | prefix | letters | Gilbert and Ellice Islands | Tuvalu | non | Historique : les plaques coloniales des Gilbert and Ellice Islands commençaient par GE. Les îles Ellice sont devenues Tuvalu en 1978. |
+| GE | prefix | letters | Îles Gilbert et Ellice | Tuvalu | non | Historique : les plaques coloniales des Gilbert and Ellice Islands commençaient par GE. Les îles Ellice sont devenues Tuvalu en 1978. |
 | FTC | prefix | letters | Funafuti | Tuvalu | non | Funafuti Town Council. plateshack et une étude de l'ANU : format du type FTC 228 98. À partir du second semestre 1999, nouvelle série de Funafuti avec A et cinq chiffres. Quelques plaques FTC sont restées en usage. |
 | NGA | prefix | letters | Nanumaga | Tuvalu | non | Historique, incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, mais la source ne cite pas les codes. Les séries actuelles se composent d'une lettre et de chiffres. Le site de collectionneur écrit Nanumanga. |
 | NKL | prefix | letters | Nukulaelae | Tuvalu | non | Historique, incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, mais la source ne cite pas les codes. Les séries actuelles se composent d'une lettre et de chiffres. |

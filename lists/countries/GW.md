@@ -16,7 +16,7 @@
 
 **Colonial:** The letter `G` identified Portuguese Guinea as a whole, not an internal region. Not included.
 
-**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese region names on the old plates.
+**Gaps:** current mapping of the letters; period during which `CA`/`E`/`N`/`S` were in use; official Portuguese names of the regions these codes stood for.
 
 ## Sources
 
@@ -33,6 +33,6 @@
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | CA | suffix | letters | Bissau | Guinea-Bissau | no | Historical: Author and Book Info, Centro Autónomo Bissau. German Wikipedia says that two letters have stood for the region since 1989, but gives no list. |
-| E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Portuguese administrative designation in the source: East. |
+| E | suffix | letters | Leste | Guinea-Bissau | no | Historical: a final letter E for the East, main town Bafatá according to the collector's list. Designation in the English-language source: East. |
 | N | suffix | letters | Norte | Guinea-Bissau | no | Historical: final letter N for the North, main town Teixeira Pinto according to the collector's list. |
 | S | suffix | letters | Sul | Guinea-Bissau | no | Historical: final letter S for the South, main town Bolama according to the collector's list. |

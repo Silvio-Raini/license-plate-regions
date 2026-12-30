@@ -16,7 +16,7 @@
 
 **Cas particuliers**
 - Pour la période historique, Prague ne figure que sous `A` (séries AB–AZ, non détaillées une à une) ; cyclomoteurs `P`.
-- FI, OM : attribués mais jamais utilisés. KR : selon feudal.cz, uniquement dans l'attribution initiale. US : selon Wikipédia en anglais, jamais délivré. Tous figurent avec une remarque dans `notes`.
+- FI, OM : attribués mais jamais utilisés. KR : selon feudal.cz, uniquement dans l'attribution initiale. US : selon Wikipédia en anglais, jamais délivré. Tous les quatre figurent dans le jeu de données, chacun avec une remarque dans le champ `notes`.
 - Gottwaldov (GT, GV) s'appelle de nouveau Zlín (ZL) depuis 1990.
 
 **Lacunes**

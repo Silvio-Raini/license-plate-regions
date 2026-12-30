@@ -65,7 +65,7 @@ Les États qui n'ont pas d'entrée propre dans le fichier JSON n'ont, sur les pl
 
 ### Systèmes historiques
 
-- Nebraska 1951 : codes alphabétiques, puis de nouveau des numéros. Disposition superposée : 5/9 pour Sarpy et 2/1 pour Scotts Bluff.
+- Nebraska : codes alphabétiques en 1951, puis de nouveau des numéros. Plus tard, numéros de comté superposés : 5/9 pour Sarpy (de la base 1972–75 jusqu'en 2001) et 2/1 pour Scotts Bluff (1976–83 uniquement).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981 : codes alphabétiques, plages développées en détail.
 - New Jersey 1926–1938 : lettres seules ; 1939–1958 : blocs à deux lettres.
 - New Mexico : numéros 1947–1974, puis nom du comté sur l'autocollant du haut jusqu'après 1996. Cibola n'a été créé qu'en 1981.
@@ -79,7 +79,7 @@ Les États qui n'ont pas d'entrée propre dans le fichier JSON n'ont, sur les pl
 - Dans les États d'Oklahoma, de Tennessee et de South Dakota, un même numéro peut désigner des comtés différents selon la période. Chaque période est indiquée dans `notes`.
 - New Jersey 1939 : allaboutlicenseplates et la liste de Moini divergent sur plusieurs limites de blocs. Les deux attributions sont incluses et signalées dans `notes`.
 - South Dakota : Wikipédia indique Shannon / Oglala Lakota. allaboutlicenseplates date le changement de nom de 2023 et cite les codes supplémentaires HG, LC et UO pour 1976–1980.
-- Autocollants d'Oklahoma : selon Wikipédia, les abréviations de comté figurent sur l'autocollant depuis 2010 et ne sont plus délivrées depuis 2024. allaboutlicenseplates fait remonter les autocollants à 2011. `is_active` vaut false, car les abréviations ne sont plus attribuées.
+- Autocollants d'Oklahoma : selon Wikipédia, les abréviations de comté ont figuré sur l'autocollant à partir de 2010 ; elles ne sont plus délivrées depuis 2024. allaboutlicenseplates fait remonter les autocollants à 2011. `is_active` vaut false, car les abréviations ne sont plus attribuées.
 - Tennessee : Wikipédia date les blocs de numéros plus récents de 1976–1983 et 1983–1988, allaboutlicenseplates de 1977–1983 et 1984–1988. Les numéros eux-mêmes concordent ; les années retenues sont celles de Wikipédia.
 - New York : dans le tableau de Wikipédia, CTT figure à la fois pour Cattaraugus et pour St. Lawrence.
 
@@ -91,5 +91,5 @@ Les États qui n'ont pas d'entrée propre dans le fichier JSON n'ont, sur les pl
 - New Mexico et South Dakota : l'inscription exacte du nom du comté sur l'autocollant (avec ou sans « County ») n'est attestée par aucune photo de plaque. C'est le nom du comté qui a été inclus.
 - Virginia : la liste de codes de type consultée cite notamment CH pour Chesterfield County et CK pour Chesapeake City. Il s'agit d'une liste de plaques spéciales, et non d'un système complet par comté ; ces codes n'ont donc pas été repris comme codes de comté.
 - Wisconsin : les plaques tribales, dont celle de Menominee, ne sont pas des codes de comté de la série standard. Aucune liste complète des tribus n'a été reprise.
-- South Dakota : Armstrong County et Washington County n'avaient pas de numéros propres ; l'attribution se faisait depuis d'autres comtés. allaboutlicenseplates cite en outre les codes inexpliqués BB, MB, MF, MG, MK et MM.
+- South Dakota : Armstrong County et Washington County n'avaient pas de numéros propres ; leurs plaques étaient délivrées depuis d'autres comtés. allaboutlicenseplates cite en outre les codes inexpliqués BB, MB, MF, MG, MK et MM.
 - Ohio avant 1983 : les séries étaient attribuées par blocs selon les comtés ; aucune liste de blocs n'a été consultée.

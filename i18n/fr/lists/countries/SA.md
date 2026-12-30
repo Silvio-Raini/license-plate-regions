@@ -13,7 +13,7 @@
 ## Système actuel
 Depuis 2006, système national sans code régional. Jusqu'à quatre chiffres et trois lettres tirées d'un ensemble fixe de 17 lettres arabes, accompagnés à chaque fois d'une translittération latine et de chiffres occidentaux. La bande portant les armoiries et `KSA` indique la classe du véhicule et non le lieu. Les plaques sont fabriquées de manière centralisée.
 
-À partir de 1972, les sources ne citent plus que `السعودية` ou, plus tard, `السعودية` avec le numéro ; la série introduite vers 1978 est purement numérique et, à partir de 1996, comporte des lettres arabes sans noms de lieux.
+À partir de 1972, les sources ne citent plus que `السعودية`, qui figure aussi plus tard avec le numéro ; la série introduite vers 1978 est purement numérique et, à partir de 1996, comporte des lettres arabes sans noms de lieux.
 
 ## Jeu de données
 Deux noms de villes historiquement attestés, tous deux `is_active: false` :
@@ -54,4 +54,4 @@ Wikipédia en arabe indique qu'à partir de 1955 les plaques portaient le nom de
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | جدة | prefix | letters | Jeddah | Arabie saoudite | non | Historique : nom de la ville à gauche sur une plaque moulée ; à droite, l'indication de classe خاص et le numéro ٩٠٥. Wikipédia en arabe cite, à partir de 1955, le nom de la ville qui délivrait la plaque ; à partir de 1972, on n'y trouve plus que السعودية. |
-| الظهران | prefix | letters | Dhahran | Arabie saoudite | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant les numéros ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |
+| الظهران | prefix | letters | Dhahran | Arabie saoudite | non | Historique : nom de la ville الظهران en haut à gauche, avec خصوصي en dessous. Attesté par une plaque des années 1960 et une paire de plaques jaunes portant le numéro ١١٨٥. Les collectionneurs datent ce type de plaques moulées de 1955–1962. |

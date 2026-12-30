@@ -12,3 +12,4 @@
 - https://www.thereporterethiopia.com/51124/
 - https://capitalethiopia.com/2026/12/13/ethiopia-lacks-reliable-national-count-of-vehicles-and-drivers-minister-says/
 - https://justice.gov.et/en/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/
+- https://rendszam.guru/data/eth/derg/index.html

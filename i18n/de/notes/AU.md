@@ -33,7 +33,9 @@
 
 ## Lücken
 
-- Keine amtliche historische Gesamtliste der WA-Codes nach GU außer den beobachteten Carnamah-Präfixen bis etwa 1928.
+- Keine amtliche historische Gesamtliste der WA-Codes nach GU; ersatzweise sind die im Carnamah-Index beobachteten Präfixe bis etwa 1928 erfasst.
 - Queensland: fehlende Buchstaben `I`, `L`, `O` und weitere Bezirke sind in der SLQ-Liste nicht genannt. `S` Sandgate ist dort nicht belegt.
 - Ob `G` Greenough und `GN` Geraldton nach der Zusammenlegung noch neu ausgegeben werden, sagt die amtliche Liste nicht; beide stehen dort noch und sind aktiv geführt.
 - Victoria-Taxi `R`: Wikipedia nennt die Zone, die Fundstelle ist im Artikel als unbelegt markiert.
+
+- **Ungeklärt:** Bis wann die eigenen Schilder von North Australia und Central Australia (`NA`, `CA`) verwendet wurden. Der Wikipedia-Artikel zu den NT-Kennzeichen nennt 1933, die Wiedervereinigung war aber 1931; für den Beginn der NT-Kennzeichen nennen die Quellen 1930 (dna.nl), 1931 (Wikipedia-Artikel zu Australien) oder 1940 (australianumberplates.com).

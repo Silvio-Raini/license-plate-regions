@@ -8,4 +8,4 @@
 
 **No registrado:** `974D`, `974R` (observado), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` se omitió en la serie y no es un código regional.
 
-**Lagunas:** Hasta noviembre de 2000, un proyecto de ley preveía `97A` y `97B` para una división. Estos códigos no se asignaron. No se ha encontrado ningún identificador de municipio. No hay ningún código de département documentado antes de 1950.
+**Lagunas:** Hasta noviembre de 2000, un proyecto de ley preveía la división en dos départements. Francoplaque supone que para ello se habrían utilizado `97A` y `97B`. Estos códigos no se asignaron. No se ha encontrado ningún identificador de municipio. No hay ningún código de département documentado antes de 1950.

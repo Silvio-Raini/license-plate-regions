@@ -12,7 +12,7 @@ Seit der Serie von 1992 (landesweit ab 1994, Standard GA 36): erstes Zeichen ist
 
 ## Sonderfälle
 - `青O`: seit August 2010 öffentlich vergeben, zuerst in Xining. dataonmap führt den Code noch als Polizeiserie.
-- `沪R`: Stadtseite Chongming und englische Wikipedia nennen den Inselcode; die chinesische Liste der Zivilkennzeichen und dataonmap führen ihn nicht.
+- `沪R`: Stadtseite Chongming und englische Wikipedia nennen den Inselcode; der Artikel der chinesischen Wikipedia über Zivilkennzeichen und dataonmap führen ihn nicht.
 - Chongqing: seit 18. Mai 2017 sind `渝A`, `渝B` und `渝D` stadtweit wählbar. `渝C`, `渝F`, `渝G` und `渝H` sind laut chinesischer Wikipedia um 2018 nicht mehr neu vergeben worden. Die englische Wikipedia nennt dagegen eine freie Wahl auch dieser Buchstaben.
 - `30`, `60` und `90` waren für Taiwan reserviert. Der Zuschlag plus 60 wurde 1983 für Provinzen und Städte angeordnet; nicht jede Provinz hat die Serie ausgeschöpft.
 

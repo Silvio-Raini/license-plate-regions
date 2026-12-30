@@ -1,6 +1,6 @@
 [
   {"country_code": "BL", "code": "971", "position": "suffix", "code_type": "numbers", "region_name": "Saint-Barthélemy", "parent_region": "France", "is_active": false, "notes": "Historique : code départemental de la Guadeloupe jusqu'au 29 février 2008. De 1962 au 16 juin 1978, 971 figurait au début."},
-  {"country_code": "BL", "code": "SB", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "France", "is_active": false, "notes": "Historique, de 1962 à mai 1995. Format 971 SB … en 1962–1978 ; ensuite … SB 971. Dans quelques cas isolés, SB suivait 971."},
+  {"country_code": "BL", "code": "SB", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "France", "is_active": false, "notes": "Historique, de 1962 à mai 1995. Format 971 SB … en 1962–1978 ; ensuite … SB 971. Dans le format ultérieur, SB suivait 971 dans quelques cas isolés."},
   {"country_code": "BL", "code": "ZY", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "France", "is_active": false, "notes": "Historique, du 15 mai 1995 à 2007 ; série de 11 ZY 971 à 9999 ZY 971."},
   {"country_code": "BL", "code": "ZYA", "position": "embedded", "code_type": "letters", "region_name": "Saint-Barthélemy", "parent_region": "France", "is_active": false, "notes": "Historique, du 30 avril 2007 au 29 février 2008 ; dernière série comportant 971."}
 ]

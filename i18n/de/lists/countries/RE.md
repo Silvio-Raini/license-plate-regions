@@ -18,7 +18,7 @@
 
 **Nicht erfasst:** `974D`, beobachtetes `974R`, `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` wurde in der Serie übersprungen und ist kein Regionalcode.
 
-**Lücken:** Ein Gesetzentwurf bis November 2000 sah `97A` und `97B` für eine Teilung vor. Diese Codes wurden nicht ausgegeben. Keine Gemeindekennung gefunden. Vor 1950 kein Départementcode belegt.
+**Lücken:** Bis November 2000 sah ein Gesetzentwurf die Teilung in zwei Départements vor. Francoplaque vermutet, dass dafür `97A` und `97B` verwendet worden wären. Diese Codes wurden nicht ausgegeben. Keine Gemeindekennung gefunden. Vor 1950 kein Départementcode belegt.
 
 ## Quellen
 
@@ -29,6 +29,8 @@
 - https://francoplaque.fr/site_html/f_rec1f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://www.senat.fr/seances/s200011/s20001107/sc20001107062.html
+- https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/cp20001116a.html
 
 ## Kennzeichen
 

@@ -1,6 +1,6 @@
 # Asia
 
-- Records: 7,332 (5,303 active, 2,029 inactive)
+- Records: 7,328 (5,303 active, 2,025 inactive)
 - Data: [`asia.json`](../../data/continents/asia.json)
 
 ## Country lists
@@ -15,7 +15,7 @@
 - [Hong Kong (HK)](../countries/HK.md) — 2 records
 - [Indonesia (ID)](../countries/ID.md) — 1,377 records
 - [Israel (IL)](../countries/IL.md) — 110 records
-- [India (IN)](../countries/IN.md) — 1,793 records
+- [India (IN)](../countries/IN.md) — 1,789 records
 - [Iraq (IQ)](../countries/IQ.md) — 39 records
 - [Iran (IR)](../countries/IR.md) — 1,316 records
 - [Jordan (JO)](../countries/JO.md) — 2 records
@@ -139,8 +139,8 @@ The codes follow the Gazette of 27 December 2022, not the ISO spelling. Differen
 Class letters, serial numbers, and diplomatic, army, police and municipal plates.
 
 ## Gaps
-- The PDF of the Gazette could not be extracted as Unicode Bengali. The 72 names come from the Wikimedia text extract of the same Gazette and were checked against that extract.
-- ROADPOL 2023 lists only four metro areas and is older than the 2022 Gazette.
+- The PDF of the Gazette could not be extracted as Unicode Bengali. The 72 names come from the Wikimedia text extract of the same Gazette.
+- ROADPOL 2023 lists only four metro areas instead of the 8 in the 2022 Gazette; the plate colours it describes reflect the situation before 2012.
 - Older plate names from before the 2022 Gazette are not recorded as a separate historical list.
 
 Sources: [BD](../../sources/BD.md)
@@ -226,7 +226,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36), the first characte
 
 ## Special cases
 - `青O`: assigned to the public since August 2010, first in Xining. dataonmap still lists the code as a police series.
-- `沪R`: the Chongming city page and the English Wikipedia give the island code; the Chinese list of civilian plates and dataonmap do not list it.
+- `沪R`: the Chongming city page and the English Wikipedia give the island code; the Chinese Wikipedia article on civilian plates and dataonmap do not list it.
 - Chongqing: since 18 May 2017, `渝A`, `渝B` and `渝D` have been available for selection throughout the city. According to the Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` stopped being assigned for new registrations around 2018. The English Wikipedia, by contrast, says these letters can also be freely chosen.
 - `30`, `60` and `90` were reserved for Taiwan. The increment of plus 60 was ordered in 1983 for provinces and cities; not every province used up the series.
 
@@ -340,7 +340,7 @@ Bharat series (`BH`), Vintage series (`VA`), military, diplomats, police, govern
 - Madhya Pradesh: Wikipedia does not list `MP 23`–`MP 27`, `MP 29` or `MP 55`–`MP 59`.
 - Himachal subcodes of the form `HP 08AA` are included because Wikipedia lists them as separate office codes.
 - Complete pre-1989 three-letter district codes are missing except for Rajasthan and Kerala.
-- Whether every Odisha office number newly created after 2012 was still assigned under `OR` is not individually documented; the `OR` codes are based on the information that only the letters were replaced in the change to `OD`.
+- When `OR` changed to `OD` on 1 September 2012, Odisha had 31 RTO regions. The offices numbered 32 to 35 were set up only later; `OR 32` to `OR 35` appear only in unofficial lists and were never assigned, so they are not recorded.
 - Jammu and Kashmir, Ladakh and Arunachal Pradesh are disputed; the note is in `notes`.
 
 Sources: [IN](../../sources/IN.md)
@@ -384,7 +384,7 @@ Sources: [IQ](../../sources/IQ.md)
 **Gaps / uncertainties:**
 - Code ۷۰: Persian and German Wikipedia assign it to Tehran; English Wikipedia lists 70 as unassigned. Included with the letters from the city row in the Persian version.
 - Code ۳۹: the Persian index and German Wikipedia give Kermanshah, the Persian county table does not mention 39, and English Wikipedia lists 39 as unassigned. County letters for 39 are missing.
-- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian and English Wikipedia list 80 and 90 as reserved and unassigned respectively; there, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
+- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian Wikipedia lists 80 and 90 as reserved, English Wikipedia as unassigned; in both, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
 - The county letters are taken from English Wikipedia. The Persian county tables differ in a few additional letters and series boundaries and have not been fully cross-checked against the English list.
 - The motorcycle list on Persian Wikipedia is longer than the ranges on English Wikipedia. In that list, 711, 712 and 872 appear under more than one province.
 - There is no complete list of codes for the historical plates with city names that preceded the national plates.
@@ -475,7 +475,7 @@ Since 1 April 2004, plates have carried the province name twice: in Khmer on the
 ## Not recorded
 - State plates រដ្ឋ-01 to រដ្ឋ-61 (authorities and provincial administrations).
 - Police (នគរបាល), royal household, CD, ONG and OI.
-- Series digit and letters of the vehicle class.
+- Vehicle class digit and series letters.
 
 ## Gaps
 - 1994–2004: only the abbreviation ភព for Phnom Penh is documented. No complete list of the province abbreviations of that time was found.
@@ -555,7 +555,7 @@ Sources: [KW](../../sources/KW.md)
 - Government, police, military and diplomats are omitted.
 
 **Gaps / uncertainties:**
-- The retrieved decrees do not say which code residents of the new oblasts received between 2022 and July 2026.
+- According to the Ministry of Internal Affairs (as reported by zakon.kz), codes 18–20 have been issued in the new oblasts since September 2022; among the retrieved decrees, they first appear in Order No. 484 of 9 July 2026.
 - The three-digit codes for foreigners used until 2012 appear only in the Russian Wikipedia. There, 605 and 617 are each assigned to two regions.
 - Soviet abbreviations follow the Russian and German Wikipedia. Divergent abbreviations in the English Wikipedia (including ГУ, ЗК, КЩ, ЮК) are not included.
 
@@ -653,7 +653,7 @@ Registration is handled by the Road Transport Administration Department. Since 1
 - SHN-4 appears in the list as ခင်ချို. City Population gives the township of Nawnghkio with နောင်ချို. The identification of the two is not documented; `region_name` repeats the code.
 
 ## Not recorded
-- Diplomats (CD), UN, IO, religious series RLG and hearses HSE.
+- Diplomats (CD), United Nations (UN), other international organizations (IO), religious series RLG and hearses HSE.
 - Wa State plates, which begin with W and have their own design.
 - Series letters and colors of the vehicle class.
 
@@ -675,7 +675,7 @@ Sources: [MM](../../sources/MM.md)
 **Special cases:**
 - Ulaanbaatar has five codes, and Baganuur (БР) and Nalaikh (НА) have their own; the city of Sükhbaatar (СБ) is distinct from the province (СҮ).
 - The draft standard MNS 4410:2026 (consultation until 25 July 2026) provides for plates with no regional reference; old numbers would remain valid. There is no evidence that it has entered into force. The registration regulations of September 2026 still refer to MNS 4410:2002.
-- A policy change concerning assignment in Ulaanbaatar is under way in December 2026; it does not affect the codes themselves.
+- The rules limiting assignment in Ulaanbaatar are being revised in December 2026; this does not affect the codes themselves.
 
 **Gaps / uncertainties:**
 - ГО, ЧО, ЭТ: documented only by German Wikipedia.
@@ -689,7 +689,7 @@ Sources: [MN](../../sources/MN.md)
 # Macau (MO)
 
 ## Current system
-A single system for the whole territory, now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
+A single system for the whole territory; license plates are now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
 
 ## Dataset
 - `M`: historical territory identification letter.
@@ -702,7 +702,7 @@ A single system for the whole territory, now issued by the transport authority (
 
 ## Gaps
 - No separate historical prefix is documented for Coloane.
-- The exact end year of the Taipa plates is documented only as the “1960s”.
+- The exact end year of the Taipa plates is unknown; their end is documented only as the “1960s”.
 
 Sources: [MO](../../sources/MO.md)
 
@@ -771,7 +771,7 @@ The 14 zones were dissolved in 2015. Old plates begin with the zone code in Deva
 ## Gaps
 - A complete list of the transport office numbers on the Devanagari provincial plate is lacking. Only the example ०१ for Bagmati is documented.
 - Abbreviations for the other six provinces on the pattern of बा.प्र. are not documented.
-- Numbered province names such as प्रदेश १ from the period before the provinces were named are not documented as a plate list and are not included.
+- For numbered province names such as प्रदेश १ from the period before the provinces were named, no list of the forms used on plates is documented; they are not included.
 - Whether Devanagari provincial plates are still issued for new registrations in 2026 depends on the reported court decision.
 
 Sources: [NP](../../sources/NP.md)
@@ -804,7 +804,7 @@ Sources: [OM](../../sources/OM.md)
 # Philippines (PH)
 
 ## Current system
-Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter of government plates has carried the same regional letter.
+Since the 2018 series, the first letter on passenger cars indicates the region of first registration. On motorcycles it is the first letter, regardless of its position. Metro Manila uses N, P, Q, T, U and X. S stands for government and is not a regional code. Since 2024, the second letter on government plates has indicated the region, using the same regional letters.
 
 ## Dataset
 - Current regional letters, checked against English Wikipedia and AutoIndustriya (2023). On motorcycles the regional letter is the first letter, even if it is not at the beginning.
@@ -909,7 +909,7 @@ Sources: [QA](../../sources/QA.md)
 ## Current system
 Since 2006, a national system with no regional code. Up to four digits and three letters from a fixed set of 17 Arabic letters, in each case accompanied by a Latin transliteration and Western digits. The stripe bearing the coat of arms and `KSA` indicates the vehicle class, not the place. The plates are manufactured centrally.
 
-From 1972 onwards, the sources no longer give anything but `السعودية` or, later, `السعودية` together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
+From 1972 onwards, the sources give only `السعودية`, which also appears later together with the number; the series from about 1978 is purely numeric, and from 1996 it has Arabic letters without place names.
 
 ## Dataset
 Two historically documented city names, both `is_active: false`:
@@ -957,7 +957,7 @@ Since 1 October 2024, a national seven-digit series without governorate names. T
 ## Dataset
 All 43 records are historical (`is_active: false`).
 - 14 governorate names of the 1997 series. Spelling follows ROADPOL and globallicenseplates. The English Wikipedia writes some names with a Persian yeh.
-- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated on 10 December 2024.
+- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024.
 - 15 codes of the Syrian Interim Government. Placed under the authority of Damascus on 30 January 2025. The territory was under Turkish occupation; Syria under international law. Plates were still sighted in August 2026.
 - Codes of the Autonomous Administration of North and East Syria. The transport authority in al-Hasakah suspended the issuing of plates on 31 August 2026.
 
@@ -1127,10 +1127,10 @@ Registration is handled by the Ministry of Public Security. The first two digits
 - Reserved codes that have never been assigned: 42, 44, 45, 46, 87, 91, 96.
 
 ## Gaps
-- French colonial period: three-letter locality codes (XXX1111); no complete list was found.
+- French colonial period: regional codes of one or two letters; no complete list was found.
 - 1978–1984: plates with digits and three letters from the city name; no complete list of the letter codes was found.
-- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older compilation source and has not been adopted.
-- The claim that 40 was a code for Hà Tây before 2014 contradicts the official assignment of 33 to Hà Tây and was not adopted.
+- The possibility that 48 already denoted Bình Thuận before Đắk Nông was established (2004), and that 27 belonged to Lai Châu before Điện Biên was established, is only hinted at in an older collector's list and has not been adopted.
+- The claim that code 40, allocated to Hà Nội since 2014, was previously a code for Hà Tây contradicts the official assignment of 33 to Hà Tây and was not adopted.
 
 Sources: [VN](../../sources/VN.md)
 
@@ -1309,6 +1309,10 @@ Sources: [YE](../../sources/YE.md)
 - https://www.policybazaar.com/rto/uttarakhand/dehradun/
 - https://parivahansewa-in.com/rto/rto-office-dehradun/
 - https://dailypioneer.com/dehradun/paperless-office-idea-alien-to-doon-rto
+- https://timesofindia.indiatimes.com/city/bhubaneswar/new-number-plates-in-odisha-from-today/articleshow/16099553.cms
+- https://www.newindianexpress.com/states/odisha/2012/Sep/01/vehicle-registration-number-od-to-replace-or-from-today-402096.html
+- https://sambadenglish.com/second-rto-office-inaugurated-city/
+- https://www.telegraphindia.com/odisha/transport-office-to-get-new-address-second-rto-to-be-inaugurated-on-jan-17/cid/225186
 
 ### Iraq (IQ)
 
@@ -1441,6 +1445,8 @@ Sources: [YE](../../sources/YE.md)
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Казахстана
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
+- https://www.zakon.kz/sobytiia/6025657-avtovladeltsy-trekh-oblastei-stali-poluchat-gosnomera-s-novym-kodom.html
+- https://www.kt.kz/rus/society/nomernie_znaki_s_17m_regionom_nachali_vidavatj_v_shimkente_1153660150.html
 
 ### Laos (LA)
 
@@ -1596,6 +1602,7 @@ Sources: [YE](../../sources/YE.md)
 - https://excise.balochistan.gov.pk/wp-content/uploads/2025/08/Numberplate-search1.html
 - https://mtmis.com.pk/mtmis-gilgit-baltistan/
 - https://toolsforpakistanies.com/autotax/code/ajk/
+- https://tribune.com.pk/story/2260176/universal-vehicle-registration-numbers-launched-in-punjab
 
 ### Palestine (PS)
 
@@ -1652,9 +1659,11 @@ Sources: [YE](../../sources/YE.md)
 - https://en.wikipedia.org/wiki/Syrian_Salvation_Government
 - https://hawarnews.com/en/hasakah-transport-directorate-suspends-services-ahead-of-integration-with-transport-ministry
 - https://hawarnews.com/en/delayed-transport-integration-leaves-hasakah-transactions-suspended
-- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
+- https://7al.net/article/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%85%D8%AC-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D8%B9%D9%84%D9%82/
 - https://www.reddit.com/r/LICENSEPLATES/comments/1xgtj43/various_plate_types_across_syria_22/
 - https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
+- https://www.bamf.de/SharedDocs/Anlagen/DE/Behoerde/Informationszentrum/BriefingNotes/2025/Zusammenfassungen/briefingnotes-zf-hj-1-2025-syrien.pdf?__blob=publicationFile&v=3
+- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1xigszm/4x_syrian_interim_government_1x_commercial_1x/
 
 ### Thailand (TH)
 
@@ -1738,6 +1747,10 @@ Sources: [YE](../../sources/YE.md)
 - https://dulieuphapluat.vn/cong-cu/bien-so-xe/so-48.html
 - https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/bien-so-xe-tp-hue-sau-sap-nhap-nam-2025-ra-sao-chinh-thuc-bien-so-xe-tp-hue-tu-ngay-0172025-ky-tu-g-228222.html
 - https://www.csgt.vn/tintuc/dang-ky-xe-nhu-the-nao-sau-ngay-172025.html
+- https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/o-to-va-viec-luu-thong-o-to-o-dong-duong-dau-the-ky-20.htm
+- http://www.worldlicenseplates.com/world/AS_FRIC.html
+- https://rendszam.guru/data/f/ecf/if/index.html
+- https://vnexpress.net/bien-so-oto-xe-may-ha-noi-them-dau-40-2996673.html
 
 ### Yemen (YE)
 
@@ -3965,7 +3978,7 @@ Sources: [YE](../../sources/YE.md)
 | IN | AD | prefix | letters | Andhra State | India | no | Historical two-letter code before 1 July 1989. |
 | IN | AI | prefix | letters | Andhra Pradesh | India | no | Historical two-letter code before 1 July 1989. |
 | IN | AJ | prefix | letters | Ajmer State | India | no | Historical two-letter code before 1 July 1989. |
-| IN | AN | prefix | letters | Andaman and Nicobar Islands | India | yes | State code since 1 July 1989. |
+| IN | AN | prefix | letters | Andaman and Nicobar Islands | India | yes | Code of the union territory since 1 July 1989. |
 | IN | AP | prefix | letters | Andhra Pradesh | India | yes | State code since 1 July 1989. |
 | IN | AR | prefix | letters | Arunachal Pradesh | India | yes | State code since 1 July 1989. Arunachal Pradesh is administered by India; China claims the territory. |
 | IN | AS | prefix | letters | Assam | India | yes | State code since 1 July 1989. |
@@ -4116,7 +4129,7 @@ Sources: [YE](../../sources/YE.md)
 | IN | MZ | prefix | letters | Mizoram | India | yes | State code since 1 July 1989. |
 | IN | NL | prefix | letters | Nagaland | India | yes | State code since 1 July 1989. |
 | IN | OD | prefix | letters | Odisha | India | yes | State code since 1 September 2012, replaces OR. |
-| IN | OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 30 August 2012; the state name and code became Odisha/OD. |
+| IN | OR | prefix | letters | Orissa | India | no | Historical, 1 July 1989 to 31 August 2012; the state name and code became Odisha/OD. |
 | IN | PB | prefix | letters | Punjab | India | yes | State code since 1 July 1989. |
 | IN | PC | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
 | IN | PJ | prefix | letters | Punjab | India | no | Historical two-letter code before 1 July 1989. |
@@ -4441,9 +4454,9 @@ Sources: [YE](../../sources/YE.md)
 | IN | DD 03 | prefix | alphanumeric | Daman | Dadra and Nagar Haveli and Daman and Diu | yes |  |
 | IN | DL 1 | prefix | alphanumeric | Mall Road, Vishwavidyalaya | Delhi | yes | Delhi writes the office number without a leading zero. |
 | IN | DL 10 | prefix | alphanumeric | Raja Garden | Delhi | yes | Delhi writes the office number without a leading zero. |
-| IN | DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY |
+| IN | DL 11 | prefix | alphanumeric | DTC Depot, Rohini | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-8CE to DL-8CX, DL-8SAA to DL-8SAY. |
 | IN | DL 12 | prefix | alphanumeric | DTC Depot, Vasant Vihar | Delhi | yes | Delhi writes the office number without a leading zero. |
-| IN | DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494) |
+| IN | DL 13 | prefix | alphanumeric | CBD Ground, Surajmal Vihar | Delhi | yes | Delhi writes the office number without a leading zero. Also DL-7C (up to 8705), DL-7CH (0632 onwards), DL-7CG, DL-7CF (3543 onwards), DL-7S to DL-7SQ, DL-7SY (up to 7773), DL-7SAF (up to 5122), DL-7SAG, DL-7SAY (up to 1494). |
 | IN | DL 14 | prefix | alphanumeric | Surajmal Vihar | Delhi | yes | East Delhi District-II, same zone as DL 13. Documented by the Delhi transport directory (vehiclesdb, transport department) and trafficchallan; the English Wikipedia list ends at DL 13. |
 | IN | DL 2 | prefix | alphanumeric | Indraprastha Depot | Delhi | yes | Delhi writes the office number without a leading zero. |
 | IN | DL 3 | prefix | alphanumeric | DDA Market, Sheikh Sarai | Delhi | yes | Delhi writes the office number without a leading zero. |
@@ -5131,10 +5144,6 @@ Sources: [YE](../../sources/YE.md)
 | IN | OR 29 | prefix | alphanumeric | Kendrapara | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | OR 30 | prefix | alphanumeric | Malkangiri | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | OR 31 | prefix | alphanumeric | Subarnapur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 32 | prefix | alphanumeric | Bhanjanagar | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 33 | prefix | alphanumeric | Bhubaneswar-II | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 34 | prefix | alphanumeric | Jajpur | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
-| IN | OR 35 | prefix | alphanumeric | Talcher | Odisha | no | Historical until 31 August 2012; the office number stayed the same in the change from OR to OD. |
 | IN | PB 02 | prefix | alphanumeric | Amritsar (1) | Punjab | yes |  |
 | IN | PB 03 | prefix | alphanumeric | Bathinda | Punjab | yes |  |
 | IN | PB 04 | prefix | alphanumeric | Faridkot | Punjab | yes |  |
@@ -5309,7 +5318,7 @@ Sources: [YE](../../sources/YE.md)
 | IN | TG 06 | prefix | alphanumeric | Mahbubnagar | Telangana | yes |  |
 | IN | TG 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | yes |  |
 | IN | TG 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | yes |  |
-| IN | TG 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | yes |  |
+| IN | TG 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | yes |  |
 | IN | TG 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | yes |  |
 | IN | TG 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | yes |  |
 | IN | TG 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | yes |  |
@@ -5500,7 +5509,7 @@ Sources: [YE](../../sources/YE.md)
 | IN | TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | no | Historical until 14 March 2024; same office number as TG 06. Existing TS plates remain valid. |
 | IN | TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 07. Existing TS plates remain valid. |
 | IN | TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 08. Existing TS plates remain valid. |
-| IN | TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
+| IN | TS 09 | prefix | alphanumeric | Khairatabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
 | IN | TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 10. Existing TS plates remain valid. |
 | IN | TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 11. Existing TS plates remain valid. |
 | IN | TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 12. Existing TS plates remain valid. |
@@ -6638,8 +6647,8 @@ Sources: [YE](../../sources/YE.md)
 | IR | ۷۸ ق | embedded | alphanumeric | Firuzkuh | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ق. Western digits: 78 ق. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ ل | embedded | alphanumeric | Pakdasht | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ل. Western digits: 78 ل. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ م | embedded | alphanumeric | Robat Karim Baharestan | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter م. Western digits: 78 م. Source for the letter assignment: English Wikipedia. |
-| IR | ۷۸ ن | embedded | alphanumeric | Ray | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ن. Western digits: 78 ن. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 20 |
-| IR | ۷۸ و | embedded | alphanumeric | Shemiranat | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter و. Western digits: 78 و. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 1 |
+| IR | ۷۸ ن | embedded | alphanumeric | Ray | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ن. Western digits: 78 ن. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 20. |
+| IR | ۷۸ و | embedded | alphanumeric | Shemiranat | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter و. Western digits: 78 و. Source for the letter assignment: English Wikipedia. Except for areas under Tehran City, District 1. |
 | IR | ۷۸ هـ | embedded | alphanumeric | Shahriar Malard Qods | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter هـ. Western digits: 78 هـ. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۸ ی | embedded | alphanumeric | Eslamshahr | Tehran Province and Alborz | yes | Private plate. Province code ۷۸ (78), county letter ی. Western digits: 78 ی. Source for the letter assignment: English Wikipedia. |
 | IR | ۷۹ ب | embedded | alphanumeric | Qazvin Alborz | Qazvin | yes | Private plate. Province code ۷۹ (79), county letter ب. Western digits: 79 ب. Source for the letter assignment: English Wikipedia. |
@@ -7404,23 +7413,23 @@ Sources: [YE](../../sources/YE.md)
 | KP | 전남 | prefix | letters | Jolla-namdo | North Korea (territorial claim) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
 | KP | 전북 | prefix | letters | Jolla-bukto | North Korea (territorial claim) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code merely prescribed; issue not documented. |
 | KP | 금강산 | prefix | letters | Kumgangsan (tourist region) | Kangwon-do | no | Special plate of the tourist zone, white lettering on green; tourism suspended. |
-| KR | 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
-| KR | 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Since 1 July 2012. Also on motorcycle plates, without a district name. |
-| KR | 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
-| KR | 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
-| KR | 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
-| KR | 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
-| KR | 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on older private vehicles up to 2003. |
+| KR | 서울 | prefix | letters | Seoul | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 부산 | prefix | letters | Busan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 대구 | prefix | letters | Daegu | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 인천 | prefix | letters | Incheon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 광주 | prefix | letters | Gwangju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 광주. |
+| KR | 대전 | prefix | letters | Daejeon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 울산 | prefix | letters | Ulsan | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 세종 | prefix | letters | Sejong | South Korea | yes | Yellow plates of commercial vehicles. Since 1 July 2012. Also on motorcycle plates, without a district name. |
+| KR | 경기 | prefix | letters | Gyeonggi-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 강원 | prefix | letters | Gangwon | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Gangwon Special Self-Governing Province since 2023. |
+| KR | 충북 | prefix | letters | Chungcheongbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 충남 | prefix | letters | Chungcheongnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 전북 | prefix | letters | Jeonbuk | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Officially Jeonbuk Special Self-Governing Province since 2024. |
+| KR | 전남 | prefix | letters | Jeollanam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. Part of Jeonnam-Gwangju since 1 July 2026; the official notice on license plates retains 전남. |
+| KR | 경북 | prefix | letters | Gyeongsangbuk-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 경남 | prefix | letters | Gyeongsangnam-do | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
+| KR | 제주 | prefix | letters | Jeju | South Korea | yes | Yellow plates of commercial vehicles; also on private vehicle plates issued up to 2003. |
 | KR | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | KR | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
 | KR | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | no | Motorcycles only. Being phased out: since 20 March 2026, only in exceptional cases when the new format is not suitable. |
@@ -7715,10 +7724,10 @@ Sources: [YE](../../sources/YE.md)
 | KZ | 14 | suffix | numbers | Pavlodar Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | KZ | 15 | suffix | numbers | North Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
 | KZ | 16 | suffix | numbers | East Kazakhstan Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast. |
-| KZ | 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
-| KZ | 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
-| KZ | 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
-| KZ | 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since late 2012. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| KZ | 17 | suffix | numbers | Shymkent | Kazakhstan | yes | Since July 2018. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. City of republican significance since 2018. |
+| KZ | 18 | suffix | numbers | Abai Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. Code 18 was used for a time in 2020–2022 for the temporary registration of vehicles from the EAEU; this use has ended and is not geographic. |
+| KZ | 19 | suffix | numbers | Zhetysu Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
+| KZ | 20 | suffix | numbers | Ulytau Region | Kazakhstan | yes | Since September 2022. On single-line plates, on the right in the separate field; on two-line plates, at the bottom left below the flag and KZ. Oblast, formed in 2022. Officially included in the list of codes in Order No. 484 of 9 July 2026. |
 | KZ | Z | prefix | letters | Astana | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | KZ | A | prefix | letters | Almaty | Kazakhstan | no | Historical: first letter in 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
 | KZ | C | prefix | letters | Akmola Region | Kazakhstan | no | Historical: 1993–2012. Issue of the letter series ended with the changeover in 2012; old plates remained valid. |
@@ -8270,7 +8279,7 @@ Sources: [YE](../../sources/YE.md)
 | MN | ГО | suffix | letters | Govi-Altai | Mongolia | no | Historical: missing from current lists; documented only by de.wikipedia. Now ГА. |
 | MN | ЧО | suffix | letters | Choibalsan (city) | Dornod | no | Historical: missing from current lists; documented only by de.wikipedia. |
 | MN | ЭТ | suffix | letters | Erdenet (city) | Orkhon | no | Historical: missing from current lists; documented only by de.wikipedia. |
-| MO | M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have started with AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
+| MO | M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have been issued starting from AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
 | MO | T | prefix | letters | Taipa | Macau | no | Historical, into the 1960s: separate prefix for vehicles on the island of Taipa (then Concelho das Ilhas). Later transferred to the M system, in forms including M-1x-xx. Not to be confused with today's prefix T for temporarily imported vehicles. |
 | MV | A | prefix | letters | Malé | Maldives | yes | First letter, top left. Olav's Plates (photos from December 2004) and ROADPOL 2023 read A as Malé. English and German Wikipedia as well as Matriculas describe the same letter as a series character and mention no regional code. Two Commons photos from the Malé area show AB1A. The last letter of the top line and the letter of the bottom line are the series and the vehicle class respectively, not the island. |
 | MY | A | prefix | letters | Perak | Malaysia | yes |  |
@@ -8405,7 +8414,7 @@ Sources: [YE](../../sources/YE.md)
 | OM | A | embedded | letters | Muscat | Oman | no | Historical, series from 1986 to 2001, old plates valid until the end of February 2002: district code in the middle. Muscat. |
 | OM | B | embedded | letters | Batinah | Oman | no | Historical, until 2001: district code in the middle. Al Batinah, main town Suhar. |
 | OM | D | embedded | letters | Dhakhiliya | Oman | no | Historical, until 2001: district code in the middle. Ad Dakhiliyah, main town Nizwa. The English Wikipedia list does not mention D; Moens 1998 and German Wikipedia do. |
-| OM | DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah or Buraimi. |
+| OM | DH | embedded | letters | Dhahira | Oman | no | Historical, until 2001: district code in the middle. Ad Dhahirah; German Wikipedia also names Buraimi Governorate. |
 | OM | J | embedded | letters | Dhofar | Oman | no | Historical, until 2001: district code in the middle. Junubiyah/Dhofar, main town Salalah. |
 | OM | M | embedded | letters | Musandam | Oman | no | Historical, until 2001: district code in the middle. Musandam, main town Khasab. |
 | OM | MCT | embedded | letters | Muscat Capital Town | Muscat | no | Historical, until 2001: separate code for the capital area alongside A for Muscat. |
@@ -8487,7 +8496,7 @@ Sources: [YE](../../sources/YE.md)
 | PH | 17 | prefix | numbers | Bangsamoro | Philippines | yes | First two digits of the MV file number; for a time used as a temporary number for public utility vehicles. |
 | PH | 18 | prefix | numbers | Metro Manila | Philippines | yes | First two digits of the MV file number, alongside 13; for a time used as a temporary number for public utility vehicles. |
 | PH | 1 | prefix | numbers | Manila | Philippines | no | Historical, 1933–1960: territorial code. Manila dropped the 1 from 1942 onward. |
-| PK | PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A nationwide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
+| PK | PUNJAB | prefix | letters | Punjab | Pakistan | yes | Province name at the top of the plate. A province-wide series has been in use since August 2020; the first letter no longer denotes the city. Wikipedia and Global License Plates. |
 | PK | Sindh | prefix | letters | Sindh | Pakistan | yes | Wikipedia: “Sindh” appears at the top. ROADPOL 2023, by contrast, places the name at the bottom edge. The series letters are not district codes. |
 | PK | Balochistan | prefix | letters | Balochistan | Pakistan | yes | Province name at the top. Below it is the name of the issuing city. Wikipedia and ROADPOL 2023. |
 | PK | Khyber Pakhtunkhwa | prefix | letters | Khyber Pakhtunkhwa | Pakistan | yes | Wikipedia and ROADPOL: the province name appears at the top of car plates. A ROADPOL caption shows it in capital letters. |
@@ -8545,7 +8554,7 @@ Sources: [YE](../../sources/YE.md)
 | PS | SM | prefix | letters | Shechem-Samaria | Palestine | no | Historical, British Mandate, from 1922 until replaced by the nationwide identifier M. Mandate district of Shechem-Samaria. The same Mandate codes also appear in the file for Israel. |
 | PS | GZ | prefix | letters | Gaza | Palestine | no | Historical, British Mandate, from 1922 until replaced by the nationwide identifier M. Mandate district of Gaza. The same Mandate codes also appear in the file for Israel. |
 | SA | جدة | prefix | letters | Jeddah | Saudi Arabia | no | Historical: city name on the left of a cast plate; on the right, the class designation خاص and the number ٩٠٥. The Arabic Wikipedia gives, from 1955 onwards, the name of the issuing city; from 1972 onwards only السعودية appears. |
-| SA | الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the numbers ١١٨٥. Collectors date such cast plates to 1955–1962. |
+| SA | الظهران | prefix | letters | Dhahran | Saudi Arabia | no | Historical: city name الظهران at the top left, with خصوصي below it. Documented by a plate from the 1960s and a pair of yellow plates bearing the number ١١٨٥. Collectors date such cast plates to 1955–1962. |
 | SG | PU | prefix | letters | Pulau Ubin | Singapore | yes | Compulsory since 1 February 2001 for all vehicles on the island of Pulau Ubin (green plate, white lettering). |
 | SG | S | prefix | letters | Singapore | Straits Settlements | no | Historical: S originally stood for Singapore. Today S denotes only the vehicle class (private vehicle). |
 | SY | حلب | prefix | letters | Aleppo | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
@@ -8562,8 +8571,8 @@ Sources: [YE](../../sources/YE.md)
 | SY | ريف دمشق | prefix | letters | Rif Dimashq | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | SY | السويداء | prefix | letters | As-Suwayda | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
 | SY | طرطوس | prefix | letters | Tartus | Syria | no | Historical, 1997 series: governorate name on the left of the plate. Since 1 October 2024, new national plates no longer bear a governorate name. Older plates are still widespread. |
-| SY | IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
-| SY | ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government on 10 December 2024. No further new issue of these codes is documented. |
+| SY | IDL | prefix | letters | Idlib | Syria | no | Historical: code of the Syrian Salvation Government in Idlib, alongside the Arabic governorate name. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
+| SY | ALP | prefix | letters | Aleppo | Syria | no | Historical: code of the Syrian Salvation Government for parts of Aleppo Governorate. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024. No further new issue of these codes is documented. |
 | SY | AFR | prefix | letters | Afrin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to عفرين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | SY | AHT | prefix | letters | Akhtarin | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to اخترين. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
 | SY | BAB | prefix | letters | Al-Bab | Aleppo | no | Historical: code of the Syrian Interim Government in Turkish-controlled areas, next to الباب. On 30 January 2025, the Syrian Interim Government placed itself under the authority of the transitional government in Damascus. The area was under Turkish occupation; part of Syria under international law. Plates of this system were still sighted in August 2026; no further new issue is documented. |
@@ -8776,7 +8785,7 @@ Sources: [YE](../../sources/YE.md)
 | TL | TP | prefix | letters | Timor Português | Portugal | no | Historical, until 1975: alternative colonial identifier used alongside T. |
 | TM | AG | suffix | letters | Ashgabat | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. City. |
 | TM | AH | suffix | letters | Ahal Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
-| TM | AK | suffix | letters | Arkadag | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. City with special status since 2023. The English Wikipedia article on Arkadag gives the registration AK; so does the Russian Wikipedia article on license plates. The German Wikipedia article on license plates does not list AK. |
+| TM | AK | suffix | letters | Arkadag | Turkmenistan | yes | In the system in use since 1994, at the end of the passenger car combination. Motorcycles carry the regional letters at the beginning. City with special status since 2023. The English Wikipedia article on Arkadag gives the registration AK; so does the Russian Wikipedia article on license plates. The German Wikipedia article on license plates does not list AK. |
 | TM | BN | suffix | letters | Balkan Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. Not BL; BL was the Soviet code from 1991. |
 | TM | DZ | suffix | letters | Dashoguz Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
 | TM | LB | suffix | letters | Lebap Region | Turkmenistan | yes | At the end of the passenger car combination since 1994. Motorcycles carry the regional letters at the beginning. Welayat. |
@@ -9074,12 +9083,12 @@ Sources: [YE](../../sources/YE.md)
 | YE | ١٧ | prefix | numbers | Al Mahrah | Yemen | no | Eastern Arabic digits on the plate; Western equivalent: 17. Numeric code. Separate plates bearing المهرة and the letter M. |
 | YE | ١٨ | prefix | numbers | Al Jawf | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 18. National format. |
 | YE | ١٩ | prefix | numbers | Amran | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 19. National format. |
-| YE | ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format. |
+| YE | ٢٠ | prefix | numbers | Dhale | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 20. National format, insofar as it is still issued there. |
 | YE | ٢١ | prefix | numbers | Raymah | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 21. National format. |
 | YE | ٢٢ | prefix | numbers | Socotra | Yemen | yes | Eastern Arabic digits on the plate; Western equivalent: 22. Socotra. National format, insofar as it is still issued there. |
 | YE | عدن | prefix | letters | Aden | Yemen | yes | On Aden plates since 2021, together with the English word Aden. Replaces the numeric code 3. Issued by the administration in Aden under the Southern Transitional Council; Republic of Yemen under international law. |
 | YE | Aden | prefix | letters | Aden | Yemen | yes | English name on Aden plates since 2021. |
-| YE | تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto, not a new national plate. |
+| YE | تعز | embedded | letters | Taiz | Yemen | yes | On transitional plates of the Taiz traffic police, next to مؤقت. A format issued de facto by the governorate, not a newly introduced national format. |
 | YE | حضرموت | embedded | letters | Hadhramaut | Yemen | yes | Governorate name on Hadhramaut's own plates. |
 | YE | H | prefix | letters | Hadhramaut | Yemen | yes | Letter on the left-hand strip of Hadhramaut plates. The color of the strip indicates the vehicle class. |
 | YE | شبوة | embedded | letters | Shabwah | Yemen | yes | On Shabwa's own plates since February 2020. |

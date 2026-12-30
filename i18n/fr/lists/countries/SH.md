@@ -31,5 +31,5 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | Sainte-Hélène, Ascension et Tristan da Cunha | oui | Préfixe des plaques ordinaires d'Ascension, suivi de chiffres. Saint Helena elle-même n'utilise que des chiffres, sans lettre d'île. |
+| A | prefix | letters | Île de l'Ascension | Sainte-Hélène, Ascension et Tristan da Cunha | oui | Préfixe des plaques ordinaires d'Ascension, suivi de chiffres. Saint Helena elle-même n'utilise que des chiffres, sans lettre d'île. |
 | TDC | prefix | letters | Tristan da Cunha | Sainte-Hélène, Ascension et Tristan da Cunha | oui | Préfixe depuis 1969, également écrit T.D.C. Jusqu'à trois chiffres. Une seule série pour toute l'île. |

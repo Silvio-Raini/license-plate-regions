@@ -48,19 +48,19 @@ Seul Wikipédia en italien cite les codes à deux lettres `JO`, `LA`, `NB`, `UN`
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CE | prefix | letters | Central Equatoria | Soudan du Sud | non | Historique, série d'État à partir de 2005, non valable depuis le passage à SSD. Depuis le 13 décembre 2017, seule la série nationale est encore reconnue. Central Equatoria omettait souvent le préfixe SS. |
-| EE | prefix | letters | Eastern Equatoria | Soudan du Sud | non | Historique, série d'État à partir de 2005, non valable depuis le passage à SSD à compter du 13 décembre 2017. Eastern Equatoria omettait souvent le préfixe SS. |
+| CE | prefix | letters | Équatoria-Central | Soudan du Sud | non | Historique, série d'État à partir de 2005, non valable depuis le passage à SSD. Depuis le 13 décembre 2017, seule la série nationale est encore reconnue. Central Equatoria omettait souvent le préfixe SS. |
+| EE | prefix | letters | Équatoria-Oriental | Soudan du Sud | non | Historique, série d'État à partir de 2005, non valable depuis le passage à SSD à compter du 13 décembre 2017. Eastern Equatoria omettait souvent le préfixe SS. |
 | SSJS | prefix | letters | Jonglei | Soudan du Sud | non | Historique. Série du Jonglei avec SS et JS, citée dans l'annulation de novembre 2017. Un article de 2011 cite le format SSJSxxxA. |
-| UNS | prefix | letters | Upper Nile | Soudan du Sud | non | Historique. Série UNS, citée dans l'annulation de novembre 2017. Wikipédia en italien cite en revanche UN pour 2010–2015. |
-| NBGS | prefix | letters | Northern Bahr el Ghazal | Soudan du Sud | non | Historique. Série NBGS, citée dans l'annulation de novembre 2017. Wikipédia en italien cite en revanche NB pour 2010–2015. |
+| UNS | prefix | letters | Nil Supérieur | Soudan du Sud | non | Historique. Série UNS, citée dans l'annulation de novembre 2017. Wikipédia en italien cite en revanche UN pour 2010–2015. |
+| NBGS | prefix | letters | Bahr el Ghazal du Nord | Soudan du Sud | non | Historique. Série NBGS, citée dans l'annulation de novembre 2017. Wikipédia en italien cite en revanche NB pour 2010–2015. |
 | WS | prefix | letters | Soudan du Sud | Soudan du Sud | non | Historique. Série WS, citée dans l'annulation de novembre 2017. Les annonces de l'annulation consultées ne nomment pas l'État. Non rattaché, car Warrap et Western Equatoria portent d'autres codes dans d'autres listes. |
-| SSLS | prefix | letters | Lakes | Soudan du Sud | non | Historique. Cité en 2008 par le directeur de la police routière comme format pour Lakes, conjointement avec SS et le code d'État LS. Les annonces de l'annulation n'indiquent pas expressément si la série a été délivrée sous cette forme jusqu'en 2017. |
-| SSCES | prefix | letters | Central Equatoria | Soudan du Sud | non | Historique. Cité en 2008 par le directeur de la police routière en tant que format annoncé SSCES. Les sources ultérieures montrent principalement CE pour Central Equatoria. |
+| SSLS | prefix | letters | Lacs | Soudan du Sud | non | Historique. Cité en 2008 par le directeur de la police routière comme format pour Lakes, conjointement avec SS et le code d'État LS. Les annonces de l'annulation n'indiquent pas expressément si la série a été délivrée sous cette forme jusqu'en 2017. |
+| SSCES | prefix | letters | Équatoria-Central | Soudan du Sud | non | Historique. Cité en 2008 par le directeur de la police routière en tant que format annoncé SSCES. Les sources ultérieures montrent principalement CE pour Central Equatoria. |
 | JO | prefix | letters | Jonglei | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. D'autres sources citent SSJS pour le Jonglei. |
-| LA | prefix | letters | Lakes | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. En 2008, c'est en revanche SSLS qui a été annoncé. |
-| NB | prefix | letters | Northern Bahr el Ghazal | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. L'annulation de 2017 cite NBGS. |
-| UN | prefix | letters | Upper Nile | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. L'annulation de 2017 cite UNS. |
-| US | prefix | letters | Unity | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
+| LA | prefix | letters | Lacs | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. En 2008, c'est en revanche SSLS qui a été annoncé. |
+| NB | prefix | letters | Bahr el Ghazal du Nord | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. L'annulation de 2017 cite NBGS. |
+| UN | prefix | letters | Nil Supérieur | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. L'annulation de 2017 cite UNS. |
+| US | prefix | letters | Unité | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
 | WA | prefix | letters | Warrap | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
-| WB | prefix | letters | Western Bahr el Ghazal | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
-| WE | prefix | letters | Western Equatoria | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
+| WB | prefix | letters | Bahr el Ghazal occidental | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |
+| WE | prefix | letters | Équatoria-Occidental | Soudan du Sud | non | Historique selon Wikipédia en italien, série d'État 2010–2015. Non cité dans les annonces de l'annulation de 2017. |

@@ -20,7 +20,7 @@ Seit 2015 nationales Format `ABC 123` ohne Regionalbezug (Norm heute SM 122:2024
 
 ## Widersprüche und Lücken
 - Ceadîr-Lunga: en.wikipedia und ru.ruwiki CG, ro.wikipedia CE. Übernommen ist CG.
-- Zuordnungen 1999–2002 für DB (Sonderverwaltungseinheit) und TG (Stadt Bender 2002–2015) stützen sich vor allem auf ru.ruwiki.
+- Zuordnungen für DB (Sonderverwaltungseinheit 1999–2002) und TG (Stadt Bender 2002–2015) stützen sich vor allem auf ru.ruwiki.
 - Die Sowjetserien (z. B. МД, МВ) galten republikweit und sind nicht erfasst.
 - Rumänische Zwischenkriegskürzel für heute moldauisches Gebiet (Bț, Chș, Ch, Oh, Sor, Tgh) stehen in `RO.json`.
 
@@ -37,6 +37,7 @@ Seit 2015 nationales Format `ABC 123` ohne Regionalbezug (Norm heute SM 122:2024
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Transnistria
 - https://ro.wikipedia.org/wiki/Numerele_de_înmatriculare_auto_în_Transnistria
 - https://ru.wikipedia.org/wiki/Регистрационные_знаки_транспортных_средств_в_Приднестровской_Молдавской_Республике
+- https://en.wikipedia.org/wiki/Bender,_Moldova
 
 ## Kennzeichen
 
@@ -87,7 +88,7 @@ Seit 2015 nationales Format `ABC 123` ohne Regionalbezug (Norm heute SM 122:2024
 | ST | prefix | letters | Strășeni | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | SV | prefix | letters | Ștefan Vodă | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | TG | prefix | letters | Județul Tighina | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 1999–2003. |
-| TG | prefix | letters | Bender | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 2002–2015 für die Stadt Bender (laut ru.ruwiki). Gebiet links des Dnister (Transnistrien); moldauische Kennzeichen dort selten ausgegeben. |
+| TG | prefix | letters | Bender | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 2002–2015 für die Stadt Bender (laut ru.ruwiki). Stadt am rechten Ufer des Dnister unter Kontrolle Transnistriens; moldauische Kennzeichen dort selten ausgegeben. |
 | TL | prefix | letters | Telenești | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. |
 | TR | prefix | letters | Taraclia | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. 1999–2003 auch Județul Taraclia. |
 | TS | prefix | letters | Tiraspol | Republik Moldau | nein | Regionalkürzel im Format 1992–2015; seit 2015 nicht mehr vergeben, alte Schilder gültig. Gebiet links des Dnister (Transnistrien); moldauische Kennzeichen dort selten ausgegeben. |

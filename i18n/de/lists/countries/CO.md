@@ -53,7 +53,7 @@ Die Ortslegende gilt weiterhin (Stand Dezember 2026). Der Gesetzentwurf „Una p
 
 **Historisch, nicht als vollständige Liste erfassbar:**
 - Vor 1972 gaben Departamentos und Municipios eigene Schilder aus. 1967–1972: ein Buchstabe bei Departamento-Hauptstädten, zwei bei munizipalen Verkehrsämtern. Keine vollständige Buchstabenliste.
-- 1972–1988, schwarze Schilder: zwei übereinanderstehende Buchstaben bezeichneten die Stadt. Mehrfach belegt sind nur AA Bogotá, KA Medellín und H für den Eje Cafetero bzw. das alte Caldas. Für den öffentlichen Dienst nennen Carros y Clásicos S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Das ist keine vollständige Zuordnung.
+- 1972–1988, schwarze Schilder: zwei übereinanderstehende Buchstaben bezeichneten die Stadt. Mehrfach belegt sind nur AA Bogotá, KA Medellín und H für den Eje Cafetero bzw. das alte Caldas. Für Fahrzeuge des gewerblichen Personen- und Güterverkehrs (servicio público) nennt Carros y Clásicos S Bogotá, T Antioquia, V Valle, W Viejo Caldas, X Santander. Das ist keine vollständige Zuordnung.
 - Ab 1988 zunächst stadtnahe Anfangsserien (unter anderem BAA Bogotá, MLA Medellín, CAA Cali). Später aufgegeben.
 - Bogotá-Legenden: BOGOTA D.E. bis 1991, STFE DE BOGOTA 1991–2000, BOGOTA D.C. seit 2000.
 

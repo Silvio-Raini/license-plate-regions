@@ -9,7 +9,7 @@
 
 769 códigos: 714 activos, 55 inactivos.
 
-- Inactivos: 52 códigos en proceso de retirada, además de OVP, UER y WBG (establecidos según el KBA, pero no asignados).
+- Inactivos: 52 códigos en proceso de retirada según el KBA, además de OVP, UER y WBG (establecidos según el KBA, pero no asignados; por ello, OVP y UER también están de hecho en proceso de retirada).
 - 28 códigos activos están además en proceso de retirada en un antiguo distrito (p. ej., AM, C, L, HZ). Esto se indica en `notes`.
 
 ## Modelado
@@ -33,5 +33,5 @@
 
 ## Lagunas
 
-- No fue posible consultar la lista más reciente del KBA (datos del 5 de diciembre de 2026). Se utilizó el texto de la edición del 16 de abril de 2026; solo la sección A se comparó con la versión del 5 de diciembre de 2026 (idéntica).
+- No fue posible consultar íntegramente la lista más reciente del KBA (datos del 5 de diciembre de 2026). Se utilizó el texto de la edición del 16 de abril de 2026; solo la sección A se comparó con la versión del 5 de diciembre de 2026 (idéntica).
 - Los datos sobre reintroducción y supresión, así como «Derivado de», proceden únicamente de Wikipedia.

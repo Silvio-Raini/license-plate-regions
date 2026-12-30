@@ -16,7 +16,7 @@
 
 **Kolonial:** Der Buchstabe `G` kennzeichnete Portugiesisch-Guinea als Ganzes, keine innere Region. Nicht aufgenommen.
 
-**Lücken:** aktuelle Zuordnung der Buchstaben; Zeitraum, in dem `CA`/`E`/`N`/`S` galten; amtliche portugiesische Regionsnamen auf den alten Schildern.
+**Lücken:** aktuelle Zuordnung der Buchstaben; Zeitraum, in dem `CA`/`E`/`N`/`S` galten; amtliche portugiesische Namen der Regionen, für die diese Codes standen.
 
 ## Quellen
 
@@ -33,6 +33,6 @@
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
 | CA | suffix | letters | Bissau | Guinea-Bissau | nein | Historisch: Author and Book Info, Centro Autónomo Bissau. Die deutsche Wikipedia sagt, seit 1989 stünden zwei Buchstaben für die Region, ohne Liste. |
-| E | suffix | letters | Leste | Guinea-Bissau | nein | Historisch: ein Endbuchstabe E für den Osten, Hauptort laut Sammlerliste Bafatá. Portugiesische Verwaltungsbezeichnung der Quelle: East. |
+| E | suffix | letters | Leste | Guinea-Bissau | nein | Historisch: ein Endbuchstabe E für den Osten, Hauptort laut Sammlerliste Bafatá. Bezeichnung in der englischsprachigen Quelle: East. |
 | N | suffix | letters | Norte | Guinea-Bissau | nein | Historisch: Endbuchstabe N für den Norden, Hauptort laut Sammlerliste Teixeira Pinto. |
 | S | suffix | letters | Sul | Guinea-Bissau | nein | Historisch: Endbuchstabe S für den Süden, Hauptort laut Sammlerliste Bolama. |

@@ -16,7 +16,7 @@
 
 **Not recorded:** `GD`, `POL`, military, diplomats, government plates of the member states, `HSS`, `PR`, `GT`.
 
-**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. As to whether Puntland still uses `PL` or `P`/`L` as a code after 2015, the page retrieved does not describe it as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
+**Gaps:** Other places of issue in Hirshabelle besides `JH` are unknown. The coding of Khaatumo plates since late 2023 is unknown on rendszam.guru. For Puntland after 2015, the page retrieved describes neither `PL` nor `P`/`L` as a regional code within the number; the 2015 series is `AA999`. The Somaliland Standard article of 10 September 2018 cited by Wikipedia contained no list of codes when retrieved; the six codes appear on Wikipedia and rendszam.guru.
 
 ## Sources
 
@@ -45,12 +45,12 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| AW | prefix | letters | Awdal | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| MJ | prefix | letters | Maroodi Jeex | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SL | prefix | letters | Sool | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| SN | prefix | letters | Sanaag | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | SX | prefix | letters | Saaxil | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
-| TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. Wikipedia writes Sahil, rendszam.guru Saaxil. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
+| TG | prefix | letters | Togdheer | Somaliland | yes | Since 2018 on Somaliland plates, on the left below the category PR. The code is at the left edge, before the serial number. Source: English Wikipedia Somaliland; rendszam.guru. |
 | JH | prefix | letters | Jowhar | Hirshabelle | yes | On Hirshabelle plates since November 2023. Two small letters before the year denote the place of issue. So far only JH for Jowhar is documented. Source: rendszam.guru, Hirshabelle. |
 | P.L. | prefix | letters | Puntland | Somalia | no | Historical, 1998 series. On the plates, P.L. appeared before SOMALIYA or SOMALIA. Later Puntland series show the name written out in full, with no regional code in the number. Source: rendszam.guru, Puntland. |
 | SOMALIA | prefix | letters | Somalia italiana | Somalia | no | Historical. Italian colony, name written out in full at the beginning. Wikipedia gives SOMALIA, later SOM. No subdivision by commissariati. Source: rendszam.guru, Colonia della Somalia Italiana; Wikipedia. |

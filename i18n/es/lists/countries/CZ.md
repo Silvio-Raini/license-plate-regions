@@ -16,7 +16,7 @@
 
 **Casos especiales**
 - En la parte histórica, Praga figura solo como `A` (series AB–AZ, sin desglose individual); ciclomotores, `P`.
-- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz, solo en la asignación inicial. US: según Wikipedia en inglés, nunca expedido. Todos figuran con una indicación en `notes`.
+- FI, OM: asignados pero nunca utilizados. KR: según feudal.cz, solo en la asignación inicial. US: según Wikipedia en inglés, nunca expedido. Los cuatro están incluidos en el conjunto de datos, cada uno con una indicación en el campo `notes`.
 - Gottwaldov (GT, GV) vuelve a llamarse Zlín (ZL) desde 1990.
 
 **Lagunas**

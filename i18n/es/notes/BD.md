@@ -14,6 +14,6 @@ Los códigos siguen la Gazette del 27 de diciembre de 2022 y no la grafía ISO. 
 Letras de clase, números de serie y placas diplomáticas, del ejército, de la policía y municipales.
 
 ## Lagunas
-- El PDF de la Gazette no se pudo extraer como bengalí en Unicode. Los 72 nombres proceden del extracto de texto de Wikimedia de esa misma Gazette y se cotejaron con dicho extracto.
-- ROADPOL 2023 solo menciona cuatro áreas metropolitanas y es anterior a la Gazette de 2022.
+- El PDF de la Gazette no se pudo extraer como bengalí en Unicode. Los 72 nombres proceden del extracto de texto de Wikimedia de esa misma Gazette.
+- ROADPOL 2023 solo menciona cuatro áreas metropolitanas en lugar de las 8 de la Gazette de 2022; los colores de placa que describe corresponden a la situación anterior a 2012.
 - Los nombres antiguos que figuraban en las placas antes de la Gazette de 2022 no están registrados en una lista histórica aparte.

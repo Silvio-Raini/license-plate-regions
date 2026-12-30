@@ -43,16 +43,16 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Tbilisi | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| B | prefix | letters | Acharis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Völkerrechtlich Teil Georgiens; russisch besetzt, abtrünnige Behörden geben eigene Kennzeichen aus. Die georgischsprachige Wikipedia nennt abweichend G statt C |
-| D | prefix | letters | Kutaisi | Imereti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| E | prefix | letters | Rustavi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Nur durch eine Quelle belegt |
-| M | prefix | letters | Guria | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben; Nur durch eine Quelle belegt |
-| N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| O | prefix | letters | Gori | Shida Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| R | prefix | letters | Telavi | Kakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
-| S | prefix | letters | Bolnisi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben |
+| A | prefix | letters | Tbilisi | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| B | prefix | letters | Acharis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| C | prefix | letters | Apkhazetis Avtonomiuri Respublika | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Völkerrechtlich Teil Georgiens; russisch besetzt, abtrünnige Behörden geben eigene Kennzeichen aus. Die georgischsprachige Wikipedia nennt abweichend G statt C. |
+| D | prefix | letters | Kutaisi | Imereti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| E | prefix | letters | Rustavi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| F | prefix | letters | Zugdidi | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| L | prefix | letters | Poti | Samegrelo-Zemo Svaneti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Nur durch eine Quelle belegt. |
+| M | prefix | letters | Guria | Georgien | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. Nur durch eine Quelle belegt. |
+| N | prefix | letters | Akhaltsikhe | Samtskhe-Javakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| O | prefix | letters | Gori | Shida Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| P | prefix | letters | Mtskheta | Mtskheta-Mtianeti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| R | prefix | letters | Telavi | Kakheti | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |
+| S | prefix | letters | Bolnisi | Kvemo Kartli | nein | Historisch: erster Buchstabe des Formats AAA-123 ab 1993; Regionalbindung spätestens 2004 aufgegeben. |

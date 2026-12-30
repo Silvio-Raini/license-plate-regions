@@ -19,7 +19,7 @@
 
 769 Zeichen: 714 aktiv, 55 nicht aktiv.
 
-- Nicht aktiv: 52 auslaufende Zeichen sowie OVP, UER und WBG (laut KBA festgelegt, aber nicht ausgegeben).
+- Nicht aktiv: 52 laut KBA auslaufende Zeichen sowie OVP, UER und WBG (laut KBA festgelegt, aber nicht ausgegeben; OVP und UER laufen dadurch faktisch ebenfalls aus).
 - 28 aktive Zeichen laufen zusätzlich in einem früheren Kreis aus (z. B. AM, C, L, HZ). Das steht in `notes`.
 
 ## Modellierung
@@ -43,7 +43,7 @@
 
 ## Lücken
 
-- Die neueste KBA-Liste (Stand 05.12.2026) war nicht abrufbar. Verwendet wurde der Text der Ausgabe vom 16.04.2026; nur der Abschnitt A wurde mit der Fassung vom 05.12.2026 verglichen (identisch).
+- Die neueste KBA-Liste (Stand 05.12.2026) war nicht vollständig abrufbar. Verwendet wurde der Text der Ausgabe vom 16.04.2026; nur der Abschnitt A wurde mit der Fassung vom 05.12.2026 verglichen (identisch).
 - Daten zu Wiedereinführung und Aufhebung sowie "Abgeleitet von" stammen nur aus Wikipedia.
 
 ## Quellen

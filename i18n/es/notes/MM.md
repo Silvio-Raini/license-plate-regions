@@ -16,7 +16,7 @@ La matriculación corre a cargo del Road Transport Administration Department. De
 - SHN-4 figura en la lista como ခင်ချို. City Population menciona el township de Nawnghkio con နောင်ချို. La equiparación de ambos no está documentada; `region_name` repite el código.
 
 ## No registrado
-- Diplomáticos (CD), UN, IO, series religiosas RLG y coches fúnebres HSE.
+- Diplomáticos (CD), Naciones Unidas (UN), otras organizaciones internacionales (IO), series religiosas RLG y coches fúnebres HSE.
 - Placas de Wa State, que empiezan por W y tienen un diseño propio.
 - Letras de serie y colores de la clase de vehículo.
 

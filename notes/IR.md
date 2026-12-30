@@ -12,7 +12,7 @@
 **Gaps / uncertainties:**
 - Code ۷۰: Persian and German Wikipedia assign it to Tehran; English Wikipedia lists 70 as unassigned. Included with the letters from the city row in the Persian version.
 - Code ۳۹: the Persian index and German Wikipedia give Kermanshah, the Persian county table does not mention 39, and English Wikipedia lists 39 as unassigned. County letters for 39 are missing.
-- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian and English Wikipedia list 80 and 90 as reserved and unassigned respectively; there, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
+- German Wikipedia lists 80 and 90 under Tehran and 38 additionally under Hamadan. Persian Wikipedia lists 80 and 90 as reserved, English Wikipedia as unassigned; in both, 38 appears under Tehran and Alborz. 80 and 90 are therefore not included.
 - The county letters are taken from English Wikipedia. The Persian county tables differ in a few additional letters and series boundaries and have not been fully cross-checked against the English list.
 - The motorcycle list on Persian Wikipedia is longer than the ranges on English Wikipedia. In that list, 711, 712 and 872 appear under more than one province.
 - There is no complete list of codes for the historical plates with city names that preceded the national plates.

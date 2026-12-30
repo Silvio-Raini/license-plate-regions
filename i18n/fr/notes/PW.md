@@ -8,6 +8,6 @@
 
 **Lacunes :**
 - Pour Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol et la plaque actuelle d'Airai, aucun code alphabétique ni aucun en-tête cité n'est attesté dans les sources lues.
-- Hatohobei : Wikipédia en anglais indique qu'il n'existe que des plaques gouvernementales ; le site en espagnol estime qu'il n'y a actuellement aucune plaque.
+- Hatohobei : Wikipédia en anglais indique qu'il n'existe que des plaques gouvernementales ; l'aperçu en espagnol matriculasdelmundo.com estime qu'il n'y a actuellement aucune plaque.
 - Koror : 2K et le schéma chiffre–K–quatre chiffres se contredisent.
 - NIS ne figure que dans une seule source.

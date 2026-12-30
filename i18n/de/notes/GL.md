@@ -10,7 +10,7 @@
 
 **Nicht erfasst:** `UA` (steuerfreie Flughafenfahrzeuge), `GS` (Schneemobile), US-Stützpunkte. dna.nl: in Pituffik und Qaanaaq keine grönländischen Schilder.
 
-**Lücken und Widersprüche, deshalb nicht aufgenommen:**
+**Lücken und Widersprüche (außer `12` nicht aufgenommen):**
 - `12`: frühe Listen (authorandbookinfo, nrpl.dk) nennen Qullissat; dna.nl und der ROADPOL-Leitfaden nennen Ilulissat. Der Eintrag folgt der frühen Distriktliste und vermerkt die spätere Zuordnung.
 - `20`: dna.nl und der ROADPOL-Leitfaden nennen sowohl Qaqortoq als auch Nuuk; eine Sammlerliste auf nrpl.dk nennt Kangerlussuaq.
 - `21`: dna.nl und ROADPOL nennen Nanortalik, die Sammlerliste Nuuk.

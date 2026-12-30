@@ -6,4 +6,4 @@
 
 **No registrado:** Dígitos de categoría, gobierno, policía, fuerzas armadas, diplomáticos, `B.A.E`.
 
-**Lagunas:** rendszam.guru indica el código AOI `MA` para Masawa, pero señala que algunas fuentes sostienen que nunca llegó a asignarse. Por eso no está incluido. Solo Wikipedia, y no la página de rendszam.guru dedicada a la colonia, dice si la forma abreviada `ER` ya figuraba en placas civiles antes de 1936. Ninguna de las fuentes consultadas documenta un código regional dentro de Eritrea.
+**Lagunas:** rendszam.guru indica el código AOI `MA` para Masawa, pero señala que algunas fuentes sostienen que nunca llegó a asignarse. Por eso no está incluido. Solo Wikipedia, y no la página de rendszam.guru dedicada a la colonia, dice que la forma abreviada `ER` ya figuraba en placas civiles ordinarias antes de 1936. Ninguna de las fuentes consultadas documenta un código regional dentro de Eritrea.

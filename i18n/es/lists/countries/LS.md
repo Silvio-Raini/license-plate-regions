@@ -44,7 +44,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Maseru | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Maseru. rendszam.guru: A para Maseru hasta 2013, después además M. Otras fuentes siguen recogiendo A. |
+| A | prefix | letters | Maseru | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Maseru. rendszam.guru: A para Maseru hasta 2013, M desde 2013. Otras fuentes siguen recogiendo A. |
 | LA | prefix | letters | Maseru | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Maseru. |
 | BA | prefix | letters | Maseru | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Maseru. |
 | B | prefix | letters | Butha-Buthe | Lesoto | sí | Letra de distrito desde 1979. Cabecera: Butha-Buthe. |
@@ -72,4 +72,4 @@
 | LJ | prefix | letters | Mokhotlong | Lesoto | no | Histórico 1966–1979. La L correspondía a Lesoto y la segunda letra, al distrito. Cabecera: Mokhotlong. |
 | BJ | prefix | letters | Mokhotlong | Lesoto | no | Histórico, Basutoland antes de 1966. La B correspondía a Basutoland y la segunda letra al distrito. Cabecera: Mokhotlong. |
 | K | prefix | letters | Thaba-Tseka | Lesoto | sí | Letra de distrito. El distrito de Thaba-Tseka se creó en 1980 y no figura en las series BA–BJ y LA–LJ. |
-| M | prefix | letters | Maseru | Lesoto | sí | Según rendszam.guru, usado desde 2013 para el distrito de Maseru, después de que se agotara la serie A. No figura en las demás listas consultadas. |
+| M | prefix | letters | Maseru | Lesoto | sí | Según rendszam.guru, usado desde 2013 para el distrito de Maseru (anteriormente A). No figura en las demás listas consultadas. |

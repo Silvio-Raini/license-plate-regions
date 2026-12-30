@@ -19,7 +19,7 @@
 
 769 codes: 714 active, 55 inactive.
 
-- Inactive: 52 codes being phased out, plus OVP, UER and WBG (according to the KBA, designated but not issued).
+- Inactive: 52 codes listed by the KBA as being phased out, plus OVP, UER and WBG (according to the KBA, designated but not issued; as a result, OVP and UER are in practice also being phased out).
 - 28 active codes are additionally being phased out in a former district (e.g. AM, C, L, HZ). This is noted in `notes`.
 
 ## Modelling
@@ -43,7 +43,7 @@
 
 ## Gaps
 
-- The latest KBA list (as of 5 December 2026) could not be retrieved. The text of the edition of 16 April 2026 was used; only section A was compared with the version of 5 December 2026 (identical).
+- The latest KBA list (as of 5 December 2026) could not be retrieved in full. The text of the edition of 16 April 2026 was used; only section A was compared with the version of 5 December 2026 (identical).
 - Data on reintroduction and abolition, as well as “Derived from”, come solely from Wikipedia.
 
 ## Sources

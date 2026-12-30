@@ -44,7 +44,7 @@
 
 | Code | Position | Type | Région | Région de rattachement | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Maseru | Lesotho | oui | Lettre de district depuis 1979. Chef-lieu : Maseru. rendszam.guru : A pour Maseru jusqu'en 2013, puis M en complément. D'autres sources continuent de répertorier A. |
+| A | prefix | letters | Maseru | Lesotho | oui | Lettre de district depuis 1979. Chef-lieu : Maseru. rendszam.guru : A pour Maseru jusqu'en 2013, M à partir de 2013. D'autres sources continuent de répertorier A. |
 | LA | prefix | letters | Maseru | Lesotho | non | Historique 1966–1979. La lettre L désignait le Lesotho et la deuxième lettre, le district. Chef-lieu : Maseru. |
 | BA | prefix | letters | Maseru | Lesotho | non | Historique, Basutoland avant 1966. B désignait le Basutoland et la deuxième lettre le district. Chef-lieu : Maseru. |
 | B | prefix | letters | Butha-Buthe | Lesotho | oui | Lettre de district depuis 1979. Chef-lieu : Butha-Buthe. |
@@ -72,4 +72,4 @@
 | LJ | prefix | letters | Mokhotlong | Lesotho | non | Historique 1966–1979. La lettre L désignait le Lesotho et la deuxième lettre, le district. Chef-lieu : Mokhotlong. |
 | BJ | prefix | letters | Mokhotlong | Lesotho | non | Historique, Basutoland avant 1966. B désignait le Basutoland et la deuxième lettre le district. Chef-lieu : Mokhotlong. |
 | K | prefix | letters | Thaba-Tseka | Lesotho | oui | Lettre de district. Le district de Thaba-Tseka a été créé en 1980 et ne figure pas dans les séries BA–BJ et LA–LJ. |
-| M | prefix | letters | Maseru | Lesotho | oui | Selon rendszam.guru, utilisé depuis 2013 pour le district de Maseru, après l'épuisement de la série A. Absent des autres listes consultées. |
+| M | prefix | letters | Maseru | Lesotho | oui | Selon rendszam.guru, utilisé depuis 2013 pour le district de Maseru (auparavant A). Absent des autres listes consultées. |

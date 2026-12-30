@@ -30,4 +30,4 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BSI | prefix | letters | British Solomon Islands | Islas Salomón | no | Histórico: las placas del protectorado británico llevaban BSI. worldlicenseplates: BSI = British Solomon Islands. Allí no se fecha el periodo exacto de vigencia. |
+| BSI | prefix | letters | Islas Salomón Británicas | Islas Salomón | no | Histórico: las placas del protectorado británico llevaban BSI. worldlicenseplates: BSI = British Solomon Islands. Allí no se fecha el periodo exacto de vigencia. |

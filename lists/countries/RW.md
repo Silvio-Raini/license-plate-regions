@@ -16,7 +16,7 @@
 
 **Not recorded:** `CD`, `IT`, government series with `A`, motorcycle prefix `W`.
 
-**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. The only evidence as to whether `K` was actually issued comes from a single source.
+**Gaps:** The exact end date of the prefecture letters lies between 1995 (series with suffix) and 2007 (national series). An interim series `TA` around 2003 is described as a possible trial, with no code list of its own. Actual issue of `K` is documented by only a single source.
 
 ## Sources
 

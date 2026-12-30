@@ -11,7 +11,7 @@
 # Macau (MO)
 
 ## Current system
-A single system for the whole territory, now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
+A single system for the whole territory; license plates are now issued by the transport authority (DSAT). Format: two letters and two pairs of digits, e.g. `AB-12-34`. The letters are sequential series and do not designate a district of the city. Macau has been a Special Administrative Region of the People's Republic of China since 1999.
 
 ## Dataset
 - `M`: historical territory identification letter.
@@ -24,7 +24,7 @@ A single system for the whole territory, now issued by the transport authority (
 
 ## Gaps
 - No separate historical prefix is documented for Coloane.
-- The exact end year of the Taipa plates is documented only as the “1960s”.
+- The exact end year of the Taipa plates is unknown; their end is documented only as the “1960s”.
 
 ## Sources
 
@@ -37,5 +37,5 @@ A single system for the whole territory, now issued by the transport authority (
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have started with AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
+| M | prefix | letters | Macau | Macau | no | Historical: M stood for Macau (Portuguese: Macau), at first on its own, from the 1960s in the format M-00-00, and afterward with a second series letter (MA to MZ). Since 2021, new series have been issued starting from AA. Macau has been a Special Administrative Region of the People's Republic of China since 1999 and maintains its own registration system. |
 | T | prefix | letters | Taipa | Macau | no | Historical, into the 1960s: separate prefix for vehicles on the island of Taipa (then Concelho das Ilhas). Later transferred to the M system, in forms including M-1x-xx. Not to be confused with today's prefix T for temporarily imported vehicles. |

@@ -11,7 +11,7 @@
 # Philippinen (PH)
 
 ## Aktuelles System
-Seit der Serie 2018 kennzeichnet bei Pkw der erste Buchstabe die Region der Erstzulassung. Bei Motorrädern ist es der erste Buchstabe, unabhängig von seiner Stelle. Metro Manila nutzt N, P, Q, T, U und X. S ist Regierung und kein Regionscode. Seit 2024 trägt der zweite Buchstabe von Regierungsschildern denselben Regionsbuchstaben.
+Seit der Serie 2018 kennzeichnet bei Pkw der erste Buchstabe die Region der Erstzulassung. Bei Motorrädern ist es der erste Buchstabe, unabhängig von seiner Stelle. Metro Manila nutzt N, P, Q, T, U und X. S ist Regierung und kein Regionscode. Seit 2024 kennzeichnet bei Regierungsschildern der zweite Buchstabe die Region, mit denselben Regionsbuchstaben.
 
 ## Datensatz
 - Aktuelle Regionsbuchstaben, geprüft gegen die englische Wikipedia und AutoIndustriya (2023). Bei Motorrädern ist der Regionsbuchstabe der erste Buchstabe, auch wenn er nicht vorn steht.
@@ -107,7 +107,7 @@ Seit der Serie 2018 kennzeichnet bei Pkw der erste Buchstabe die Region der Erst
 | X | embedded | letters | Metro Manila | Philippinen | ja | Seit 2024 zweiter Buchstabe auf Regierungsschildern; erster Buchstabe S. |
 | Y | embedded | letters | Cordillera Administrative Region | Philippinen | ja | Seit 2024 zweiter Buchstabe auf Regierungsschildern; erster Buchstabe S. |
 | Z | embedded | letters | Caraga | Philippinen | ja | Seit 2024 zweiter Buchstabe auf Regierungsschildern; erster Buchstabe S. |
-| NCR | suffix | letters | Metro Manila | Philippinen | nein | Historisch Serie 2014: Regionskürzel unter der Nummer. Foto ZKY 932 und TGM 803. |
+| NCR | suffix | letters | Metro Manila | Philippinen | nein | Historisch Serie 2014: Regionskürzel unter der Nummer. Fotos ZKY 932 und TGM 803. |
 | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | nein | Historisch Serie 2014: Aufdruck unter der Nummer. Foto ABV 1463. |
 | 01 | prefix | numbers | Ilocos Region | Philippinen | ja | Erste zwei Ziffern der MV-Aktennummer; zeitweise als vorläufige Nummer öffentlicher Nutzfahrzeuge. |
 | 02 | prefix | numbers | Cagayan Valley | Philippinen | ja | Erste zwei Ziffern der MV-Aktennummer; zeitweise als vorläufige Nummer öffentlicher Nutzfahrzeuge. |

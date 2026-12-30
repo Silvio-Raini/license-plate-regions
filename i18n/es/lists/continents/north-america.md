@@ -151,7 +151,7 @@ Fuentes: [BQ](../../sources/BQ.md)
 - No se ha publicado oficialmente una lista completa y actual de los prefijos de las Family Islands (Eleuthera, Exuma, Cat Island y otras).
 - Aparte de AD, AH y AJ, los demás prefijos de New Providence no están documentados individualmente.
 - Grafía exacta en las placas del nombre de las islas que OpenVan no menciona.
-- Saber si las placas actuales todavía llevan NASSAU.
+- NASSAU no está documentado en la serie asignada desde 2016, que lleva NEW PROVIDENCE; algunas placas más antiguas con NASSAU seguían en uso en 2024.
 
 Fuentes: [BS](../../sources/BS.md)
 
@@ -183,13 +183,13 @@ Fuentes: [BZ](../../sources/BZ.md)
 
 129 registros, todos históricos. Ningún código geográfico actual.
 
-**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas a escala nacional. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
+**Actual:** Cada provincia y cada territorio asigna sus propias series. El nombre de la provincia o del territorio en la placa indica la jurisdicción competente y no es un código regional, por lo que no se registra. Las series de turismos son correlativas dentro de cada provincia o territorio. Ontario, Québec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories y Nunavut no tienen códigos de localidad actuales en las fuentes examinadas.
 
 **Códigos históricos registrados:**
 - Nova Scotia 1931–1952: primer dígito 2–9 = grupo de condados. Las placas de 1952 siguieron siendo válidas hasta 1956; las placas nuevas a partir de 1953 empezaban por 10.
 - New Brunswick 1931–1936: prefijo alfabético = oficina de expedición. En 1937 se suprimieron los prefijos; después, las oficinas se abastecían mediante bloques de números.
 - Prince Edward Island 1993–1997: K, P, Q = Kings, Prince, Queens County.
-- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el canje del 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
+- Québec: placas de taxi con número de aglomeración 01–57 desde 1977 hasta el fin del plazo de canje el 31 de marzo de 2021. Las placas de turismo nunca tuvieron códigos de condado.
 - Yukon 1976–1981: primera letra = lugar de expedición.
 - British Columbia: prefijos de desbordamiento 1941–1948, letras de la serie Totem 1952–1954, primera letra 1970–1972.
 - Alberta 1965: primera letra J, K, L.
@@ -282,11 +282,11 @@ Fuentes: [DM](../../sources/DM.md)
 
 **Actual:** Desde 2003 (Decreto 726-03), la primera letra indica el tipo de vehículo y no la provincia. Una ley de 2008 que exigía los nombres y colores de las provincias no se ha aplicado en las placas en circulación.
 
-**Histórico:** 1996–2003, formato LA-B123. La segunda letra indicaba la Collecturía. Solo está documentada B = Santo Domingo. La DGII citó como ejemplos Los Mina, La Romana y Santiago, sin letras.
+**Histórico:** 1996–2003, formato LA-B123. La segunda letra indicaba la Colecturía. Solo está documentada B = Santo Domingo. La DGII citó como ejemplos Los Mina, La Romana y Santiago, sin letras.
 
-**Casos especiales:** ED y EM son placas estatales municipales y no están registradas.
+**Casos especiales:** ED y EM son placas exoneradas estatales para vehículos de los ayuntamientos y no están registradas.
 
-**Lagunas:** Lista completa de letras de las Collecturías 1996–2003. Series más antiguas, anteriores a 1996, sin letras regionales documentadas.
+**Lagunas:** Lista completa de letras de las Colecturías 1996–2003. Series más antiguas, anteriores a 1996, sin letras regionales documentadas.
 
 Fuentes: [DO](../../sources/DO.md)
 
@@ -316,7 +316,7 @@ Fuentes: [GD](../../sources/GD.md)
 
 **No registrado:** `UA` (vehículos de aeropuerto exentos de impuestos), `GS` (motos de nieve), bases estadounidenses. dna.nl: en Pituffik y Qaanaaq no hay placas groenlandesas.
 
-**Lagunas y contradicciones, por lo que no se incluyen:**
+**Lagunas y contradicciones (no incluidos, salvo `12`):**
 - `12`: las listas antiguas (authorandbookinfo, nrpl.dk) indican Qullissat; dna.nl y la guía ROADPOL indican Ilulissat. El registro sigue la lista antigua de distritos y señala la asignación posterior.
 - `20`: dna.nl y la guía ROADPOL indican tanto Qaqortoq como Nuuk; una lista de coleccionista en nrpl.dk indica Kangerlussuaq.
 - `21`: dna.nl y ROADPOL indican Nanortalik; la lista de coleccionista, Nuuk.
@@ -378,7 +378,7 @@ Fuentes: [GT](../../sources/GT.md)
 
 ## Lagunas
 
-- La Wikipedia en inglés y Global License Plates describen los sistemas a partir de 1976 y de 1999, respectivamente. No se ha encontrado ninguna lista oficial sin códigos regionales.
+- Global License Plates describe los sistemas a partir de 1976 y la Wikipedia en inglés, a partir de 1999. No se ha encontrado ninguna lista oficial sin códigos regionales.
 - Faltan fuentes para el periodo anterior a 1976.
 
 Fuentes: [HN](../../sources/HN.md)
@@ -747,7 +747,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 
 ### Sistemas históricos
 
-- Nebraska 1951: códigos de letras y después de nuevo números. Dígitos apilados: 5/9 para Sarpy y 2/1 para Scotts Bluff.
+- Nebraska: códigos de letras en 1951 y después de nuevo números. Más tarde, números de condado apilados: 5/9 para Sarpy (desde la base 1972–75 hasta 2001) y 2/1 para Scotts Bluff (solo 1976–83).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: códigos de letras, rangos desglosados por completo.
 - New Jersey 1926–1938: letras sueltas; 1939–1958: bloques de dos letras.
 - New Mexico: números 1947–1974 y después nombre del condado en la pegatina superior hasta después de 1996. Cibola no se creó hasta 1981.
@@ -761,7 +761,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 - En Oklahoma, Tennessee y South Dakota, un mismo número puede designar condados distintos según el periodo. Cada periodo figura en `notes`.
 - New Jersey 1939: allaboutlicenseplates y la lista de Moini difieren en varios límites de bloque. Ambas asignaciones están incluidas y señaladas en `notes`.
 - South Dakota: Wikipedia recoge Shannon / Oglala Lakota. allaboutlicenseplates sitúa el cambio de nombre en 2023 y menciona los códigos adicionales HG, LC y UO para 1976–1980.
-- Pegatinas de Oklahoma: según Wikipedia, las abreviaturas de condado figuran en la pegatina desde 2010 y dejaron de expedirse en 2024. allaboutlicenseplates sitúa el inicio de las pegatinas en 2011. `is_active` es false porque las abreviaturas ya no se asignan.
+- Pegatinas de Oklahoma: según Wikipedia, las abreviaturas de condado figuraron en la pegatina a partir de 2010; desde 2024 ya no se expiden. allaboutlicenseplates sitúa el inicio de las pegatinas en 2011. `is_active` es false porque las abreviaturas ya no se asignan.
 - Tennessee: Wikipedia fecha los bloques de números posteriores en 1976–1983 y 1983–1988, y allaboutlicenseplates en 1977–1983 y 1984–1988. Los números en sí coinciden; se utilizan los años de Wikipedia.
 - New York: en la tabla de Wikipedia, CTT figura tanto para Cattaraugus como para St. Lawrence.
 
@@ -773,7 +773,7 @@ Los estados sin registro propio en el archivo JSON no tienen en las placas está
 - New Mexico y South Dakota: la inscripción exacta del nombre del condado en la pegatina (con o sin «County») no está documentada mediante una foto de la placa. Se ha incluido el nombre del condado.
 - Virginia: la lista de códigos de tipo consultada menciona, entre otros, CH para Chesterfield County y CK para Chesapeake City. Se trata de una lista de placas especiales, no de un sistema completo por condados, por lo que esos códigos no se han incorporado como códigos de condado.
 - Wisconsin: las placas tribales, entre ellas la de Menominee, no son códigos de condado de la serie estándar. No se ha incorporado una lista completa de tribus.
-- South Dakota: Armstrong County y Washington County no tenían números propios; la asignación se hacía desde otros condados. allaboutlicenseplates menciona además los códigos sin aclarar BB, MB, MF, MG, MK y MM.
+- South Dakota: Armstrong County y Washington County no tenían números propios; sus placas se expedían desde otros condados. allaboutlicenseplates menciona además los códigos sin aclarar BB, MB, MF, MG, MK y MM.
 - Ohio antes de 1983: las series se asignaban en bloques por condado; no se ha consultado ninguna lista de bloques.
 
 Fuentes: [US](../../sources/US.md)
@@ -896,6 +896,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://openvan.camp/en/license-plates/bahamas
 - http://www.authorandbookinfo.com/kingkong/where/bs.htm
 - http://www.worldlicenseplates.com/world/AT_BAH2.html
+- https://www.plateshack.com/y2k/Bahamas/bahamasy2k.htm
 
 ### Belice (BZ)
 
@@ -905,6 +906,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://globallicenseplates.com/en/countries/belize/region-codes/
 - https://www.dna.nl/belize.htm
 - https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://commons.wikimedia.org/wiki/File:BELIZE_c.2010_-TWIN_TOWNS_LICENSE_PLATE_-SAN_IGNACIO_and_SANTA_ELENA_-_Flickr_-_woody1778a.jpg
 
 ### Canadá (CA)
 
@@ -999,6 +1001,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://www.diariolibre.com/actualidad/ciudad/el-significado-oculto-de-la-placa-de-su-vehiculo-YF4034076
 - http://plate-planet.com/bodypages/ca-domr.html
 - https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca3364-cmo-se-identifican-las-diferentes-placas-de-los-vehculos-que-circulan-en-el-pas/5f3c17608cd858ce879a590a
+- https://ayuda.dgii.gov.do/conversations/vehculos-de-motor-informacin-general/ca2031-qu-son-las-placas-exoneradas-estatales/5f3c17668cd858ce879ba760
 
 ### Granada (GD)
 
@@ -1271,6 +1274,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montana
 - https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Vereinigte_Staaten)
+- https://www.staradvertiser.com/2023/10/01/hawaii-news/kokua-line/kokua-line-will-rainbow-license-plate-be-extended/
 
 ## Parte 2
 
@@ -1318,6 +1322,9 @@ Fuentes: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming
 - https://dot.state.wy.us/home/titles_plates_registration/prefixes.html
 - https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1677/1681/1683
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Passenger
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Branch+Offices
+- https://dlr.sd.gov/lmic/lb/2025/lbart_dec2025_population.aspx
 
 ### San Vicente y las Granadinas (VC)
 
@@ -1358,7 +1365,7 @@ Fuentes: [VI](../../sources/VI.md)
 | BB | T | prefix | letters | Saint Thomas | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
 | BB | X | prefix | letters | Christ Church | Barbados | sí | Letra de la parroquia al principio; después de 9999 se añade una letra de serie (p. ej., MA, XF). |
 | BL | 971 | suffix | numbers | Saint-Barthélemy | Francia | no | Histórico: código departamental de Guadalupe hasta el 29 de febrero de 2008. De 1962 al 16 de junio de 1978, 971 iba al principio. |
-| BL | SB | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En casos aislados, SB iba después de 971. |
+| BL | SB | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, de 1962 a mayo de 1995. Formato 971 SB … en 1962–1978; después, … SB 971. En el formato posterior, SB iba después de 971 en casos aislados. |
 | BL | ZY | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, del 15 de mayo de 1995 a 2007; serie de 11 ZY 971 a 9999 ZY 971. |
 | BL | ZYA | embedded | letters | Saint-Barthélemy | Francia | no | Histórico, del 30 de abril de 2007 al 29 de febrero de 2008; última serie con 971. |
 | BQ | B | prefix | letters | Bonaire | Países Bajos | sí | Las placas de los turismos empiezan por B; los demás prefijos (AB, BF, D, H, MF, TX, V, Z) indican el tipo de vehículo. |
@@ -1410,16 +1417,16 @@ Fuentes: [VI](../../sources/VI.md)
 | BZ | BMP | prefix | letters | Belmopan | Cayo | sí | Código de localidad de la capital, con las letras apiladas a la izquierda. |
 | BZ | BVO | prefix | letters | Benque Viejo del Carmen | Cayo | sí | Código de localidad, con las letras apiladas a la izquierda. |
 | BZ | SI | prefix | letters | San Ignacio | Cayo | sí | En la placa Twin Towns, compartida con Santa Elena, SI figura a la izquierda y SE a la derecha. |
-| BZ | SE | suffix | letters | Santa Elena | Cayo | sí | En la placa Twin Towns, SE figura a la derecha de SI. Documentado como código propio solo junto con SI. |
+| BZ | SE | suffix | letters | Santa Elena | Cayo | sí | En la placa Twin Towns, SE figura en el borde derecho, después del número. Documentado como código propio solo junto con SI. |
 | BZ | DGA | prefix | letters | Dangriga | Stann Creek | sí | Código de localidad, también en la placa ilustrada opcional. |
 | BZ | PG | prefix | letters | Punta Gorda | Toledo | sí | Código de localidad, también en la placa ilustrada opcional. |
 | BZ | CRZ | prefix | letters | Corozal | Belice | no | Histórico. Solo dna.nl da CRZ como antiguo código de Corozal, junto al actual CZL. No hay una segunda fuente. |
-| CA | 2 | prefix | numbers | Kings County and Hants County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| CA | 3 | prefix | numbers | Yarmouth County, Digby County and Annapolis County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| CA | 4 | prefix | numbers | Shelburne County, Queens County and Lunenburg County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| CA | 5 | prefix | numbers | Colchester County and Cumberland County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| CA | 6 | prefix | numbers | Pictou County, Antigonish County and Guysborough County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
-| CA | 7 | prefix | numbers | Cape Breton County, Victoria County, Inverness County and Richmond County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 2 | prefix | numbers | Kings County y Hants County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 3 | prefix | numbers | Yarmouth County, Digby County y Annapolis County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 4 | prefix | numbers | Shelburne County, Queens County y Lunenburg County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 5 | prefix | numbers | Colchester County y Cumberland County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 6 | prefix | numbers | Pictou County, Antigonish County y Guysborough County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
+| CA | 7 | prefix | numbers | Cape Breton County, Victoria County, Inverness County y Richmond County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | CA | 8 | prefix | numbers | Halifax County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | CA | 9 | prefix | numbers | Halifax County | Nova Scotia | no | Histórico 1931–1952: el primer dígito del número de los turismos indicaba el grupo de condados. Suprimido a partir de 1953. |
 | CA | D | prefix | letters | Fredericton | New Brunswick | no | Histórico, solo 1931: prefijo de la oficina de expedición de Fredericton, expedido por concesionarios. |
@@ -1432,9 +1439,9 @@ Fuentes: [VI](../../sources/VI.md)
 | CA | R | prefix | letters | Campbellton | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de Campbellton (Restigouche County). Asignado de forma centralizada desde Fredericton en 1936. |
 | CA | S | prefix | letters | St. Stephen | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de St. Stephen. Asignado de forma centralizada desde Fredericton en 1936. |
 | CA | W | prefix | letters | Woodstock | New Brunswick | no | Histórico 1931–1936: prefijo de la oficina de expedición de Woodstock. Asignado de forma centralizada desde Fredericton en 1936. |
-| CA | K | prefix | letters | Kings County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
-| CA | P | prefix | letters | Prince County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
-| CA | Q | prefix | letters | Queens County | Prince Edward Island | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| CA | K | prefix | letters | Kings County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| CA | P | prefix | letters | Prince County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
+| CA | Q | prefix | letters | Queens County | Isla del Príncipe Eduardo | no | Histórico 1993–1997: primera letra de la serie Anne of Green Gables. La identificación por condado se suprimió en 1997. Tras agotar su serie, Queens también utilizó formatos que empezaban por Q seguida de un dígito u otra letra. |
 | CA | 01 | embedded | numbers | Boucherville | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
 | CA | 02 | embedded | numbers | Longueuil | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
 | CA | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Histórico: aglomeración de taxi. Desde 1977 los dos dígitos figuraban en la placa después del prefijo de taxi; desde 1979, formato T y seis dígitos. La expedición de placas T terminó el 10 de octubre de 2020, con canje hasta el 31 de marzo de 2021. La zona a menudo abarcaba municipios vecinos. |
@@ -1508,42 +1515,42 @@ Fuentes: [VI](../../sources/VI.md)
 | CA | H | prefix | letters | Haines Junction | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
 | CA | M | prefix | letters | Mayo | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
 | CA | W | prefix | letters | Watson Lake | Yukon | no | Histórico 1976–1981: la primera letra indicaba el lugar de expedición. 1976–1977 formato A 123, 1978–1981 formato AB-12. Sin letras de localidad a partir de 1982. |
-| CA | A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento tras agotarse la serie puramente numérica. Victoria y Vancouver Island. Para 1940, el significado geográfico de A no está confirmado. |
-| CA | B | prefix | letters | Vancouver | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para Vancouver tras agotarse la serie numérica. Para 1940, el significado geográfico de B no está confirmado. |
-| CA | F | prefix | letters | New Westminster | British Columbia | no | Histórico 1941–1947: prefijo de desbordamiento para New Westminster. En 1948 F se utilizó para tractores agrícolas y dejó de usarse como prefijo regional de turismos. |
-| CA | H | prefix | letters | Lower Mainland excepto Vancouver y New Westminster | British Columbia | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
-| CA | A | prefix | letters | Victoria | British Columbia | no | Histórico 1948: prefijo de Victoria (A1–A3000) según la lista de asignación de la Motor Vehicle Branch. Para 1948, allaboutlicenseplates asocia A a Vancouver Island en general. |
-| CA | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1948: prefijo de Vancouver (J1–J9999) según la lista de asignación. |
-| CA | W | prefix | letters | New Westminster | British Columbia | no | Histórico 1948: prefijo de New Westminster (W1–W2500) según la lista de asignación. |
-| CA | A | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | E | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | H | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | K | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | P | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | R | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | S | prefix | letters | Vancouver | British Columbia | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
-| CA | A | embedded | letters | New Westminster | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
-| CA | E | embedded | letters | New Westminster | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de New Westminster. |
-| CA | J | embedded | letters | Chilliwack | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Chilliwack (1J–6J). |
-| CA | K | embedded | letters | Kamloops | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Kamloops (1K–4K-500). |
-| CA | P | embedded | letters | Abbotsford | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Abbotsford. |
-| CA | R | embedded | letters | Mission | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Mission. |
-| CA | T | embedded | letters | Trail | British Columbia | no | Histórico 1952–1954: letra como segundo carácter, oficina de Trail. |
-| CA | A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; algunos bloques fueron a Alert Bay y Bella Coola. |
-| CA | B | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; el bloque BKA fue a Cranbrook. |
-| CA | C | prefix | letters | Central and Northern British Columbia | British Columbia | no | Histórico 1970–1972: primera letra para el centro y el norte de British Columbia, incluido Kamloops. |
-| CA | D | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| CA | E | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| CA | F | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| CA | G | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| CA | H | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
-| CA | J | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970–1972: primera letra principalmente para el Lower Mainland. Los bloques J posteriores se distribuyeron desde New Westminster o a escala nacional. |
-| CA | K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Histórico 1970–1972: primera letra para Okanagan y los Kootenays. Como excepción, Cranbrook recibió el bloque BKA. |
-| CA | J | prefix | letters | Southern Alberta | Alberta | no | Histórico 1965: primera letra de la serie JA–JZ para el sur de Alberta. Una noticia de Canadian Press de 1965 confirma J para el sur de Alberta. No está documentado si el significado fue el mismo en 1968 y 1971. |
-| CA | K | prefix | letters | Calgary | Alberta | no | Histórico 1965: primera letra de la serie KA–KZ para Calgary. Una noticia de Canadian Press de 1965 confirma K para Calgary. No está documentado si el significado fue el mismo en 1968 y 1971. |
-| CA | L | prefix | letters | Edmonton | Alberta | no | Histórico 1965: primera letra de la serie LA–LZ para Edmonton. Una noticia de Canadian Press de 1965 confirma L para Edmonton. No está documentado si el significado fue el mismo en 1968 y 1971. |
-| CR | SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Transporte en autobús, de estudiantes y especial: prefijo antes de B, p. ej. SJB. Taxi: después de la T, p. ej. TSJ, intercalado en esa posición. SEETAXI: después de SE, p. ej. SEA. Las placas privadas ABC-123 no llevan código de provincia. |
+| CA | A | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento tras agotarse la serie puramente numérica. Victoria y Vancouver Island. Para 1940, el significado geográfico de A no está confirmado. |
+| CA | B | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento para Vancouver tras agotarse la serie numérica. Para 1940, el significado geográfico de B no está confirmado. |
+| CA | F | prefix | letters | New Westminster | Columbia Británica | no | Histórico 1941–1947: prefijo de desbordamiento para New Westminster. En 1948 F se utilizó para tractores agrícolas y dejó de usarse como prefijo regional de turismos. |
+| CA | H | prefix | letters | Lower Mainland excepto Vancouver y New Westminster | Columbia Británica | no | Histórico 1946–1947: prefijo de desbordamiento para las oficinas del Mainland, excepto Vancouver (B) y New Westminster (F). |
+| CA | A | prefix | letters | Victoria | Columbia Británica | no | Histórico 1948: prefijo de Victoria (A1–A3000) según la lista de asignación de la Motor Vehicle Branch. Para 1948, allaboutlicenseplates asocia A a Vancouver Island en general. |
+| CA | J | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1948: prefijo de Vancouver (J1–J9999) según la lista de asignación. |
+| CA | W | prefix | letters | New Westminster | Columbia Británica | no | Histórico 1948: prefijo de New Westminster (W1–W2500) según la lista de asignación. |
+| CA | A | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | E | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | H | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | J | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | K | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | P | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | R | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | S | prefix | letters | Vancouver | Columbia Británica | no | Histórico 1952–1954: prefijo alfabético de la serie Totem, asignado exclusivamente a Vancouver. Las placas siguieron utilizándose en 1953 y 1954 con lengüetas de validación. |
+| CA | A | embedded | letters | New Westminster | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
+| CA | E | embedded | letters | New Westminster | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de New Westminster. |
+| CA | J | embedded | letters | Chilliwack | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Chilliwack (1J–6J). |
+| CA | K | embedded | letters | Kamloops | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Kamloops (1K–4K-500). |
+| CA | P | embedded | letters | Abbotsford | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Abbotsford. |
+| CA | R | embedded | letters | Mission | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Mission. |
+| CA | T | embedded | letters | Trail | Columbia Británica | no | Histórico 1952–1954: letra como segundo carácter, oficina de Trail. |
+| CA | A | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; algunos bloques fueron a Alert Bay y Bella Coola. |
+| CA | B | prefix | letters | Isla de Vancouver | Columbia Británica | no | Histórico 1970–1972: primera letra. Principalmente Vancouver Island; el bloque BKA fue a Cranbrook. |
+| CA | C | prefix | letters | Centro y norte de Columbia Británica | Columbia Británica | no | Histórico 1970–1972: primera letra para el centro y el norte de British Columbia, incluido Kamloops. |
+| CA | D | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| CA | E | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| CA | F | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| CA | G | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| CA | H | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra para el Lower Mainland. |
+| CA | J | prefix | letters | Lower Mainland | Columbia Británica | no | Histórico 1970–1972: primera letra principalmente para el Lower Mainland. Los bloques J posteriores se distribuyeron desde New Westminster o a escala provincial. |
+| CA | K | prefix | letters | Okanagan y Kootenays | Columbia Británica | no | Histórico 1970–1972: primera letra para Okanagan y los Kootenays. Como excepción, Cranbrook recibió el bloque BKA. |
+| CA | J | prefix | letters | Sur de Alberta | Alberta | no | Histórico 1965: primera letra de la serie JA–JZ para el sur de Alberta. Una noticia de Canadian Press de 1965 confirma J para el sur de Alberta. No está documentado si J tuvo el mismo significado en 1968 y 1971. |
+| CA | K | prefix | letters | Calgary | Alberta | no | Histórico 1965: primera letra de la serie KA–KZ para Calgary. Una noticia de Canadian Press de 1965 confirma K para Calgary. No está documentado si K tuvo el mismo significado en 1968 y 1971. |
+| CA | L | prefix | letters | Edmonton | Alberta | no | Histórico 1965: primera letra de la serie LA–LZ para Edmonton. Una noticia de Canadian Press de 1965 confirma L para Edmonton. No está documentado si L tuvo el mismo significado en 1968 y 1971. |
+| CR | SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Transporte en autobús, de estudiantes y especial: prefijo antes de B, p. ej. SJB. Taxi: después de la T, p. ej. TSJ, intercalado en esa posición. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |
 | CR | A | prefix | letters | Alajuela | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B, ejemplo AB. Taxi: después de T. SEETAXI: después de SE, ejemplo SEA. Las placas privadas ABC-123 no llevan código de provincia. |
 | CR | C | prefix | letters | Cartago | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B. Taxi: después de T. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |
 | CR | H | prefix | letters | Heredia | Costa Rica | sí | Actualmente en placas de transporte público, comunicado del CTP del 27 de agosto de 2025. Autobús: prefijo delante de B. Taxi: después de T. SEETAXI: después de SE. Las placas privadas ABC-123 no llevan código de provincia. |
@@ -1570,7 +1577,7 @@ Fuentes: [VI](../../sources/VI.md)
 | CU | Z | embedded | letters | Matanzas | Cuba | no | Histórico 1974–1978: vehículos particulares ZA–ZZ. |
 | CU | L | embedded | letters | Las Villas | Cuba | no | Histórico 1974–1978: vehículos estatales LA–LZ. |
 | CU | Y | embedded | letters | Camagüey | Cuba | no | Histórico 1974–1978: vehículos particulares YA–YZ. |
-| DO | B | embedded | letters | Santo Domingo | República Dominicana | no | Histórico 1996–2003, formato LA-B123: la segunda letra indica Santo Domingo según Plate Planet. Falta una lista completa de las Collecturías. |
+| DO | B | embedded | letters | Santo Domingo | República Dominicana | no | Histórico 1996–2003, formato LA-B123: la segunda letra indica Santo Domingo según Plate Planet. Falta una lista completa de las Colecturías. |
 | GL | 01 | embedded | numbers | Nanortalik | Kommune Kujalleq | no | Histórico: distrito policial, número de dos dígitos después de G (1968–1976) o GR (a partir de 1976). La indicación del distrito terminó en 2016. |
 | GL | 02 | embedded | numbers | Qaqortoq | Kommune Kujalleq | no | Histórico: distrito policial. Antiguo nombre danés: Julianehåb. La indicación del distrito terminó en 2016. |
 | GL | 03 | embedded | numbers | Narsaq | Kommune Kujalleq | no | Histórico: distrito policial. Grafía antigua: Narssaq. La indicación del distrito terminó en 2016. |
@@ -1663,7 +1670,7 @@ Fuentes: [VI](../../sources/VI.md)
 | JM | W | prefix | letters | Manchester | Jamaica | no | Histórico, hasta 1973: la primera letra indica la parish. Kingston, Saint Andrew y Manchester tenían varias letras. |
 | JM | U | prefix | letters | Clarendon | Jamaica | no | Histórico, hasta 1973: la primera letra indica la parish. Kingston, Saint Andrew y Manchester tenían varias letras. |
 | JM | X | prefix | letters | Saint Catherine | Jamaica | no | Histórico, hasta 1973: la primera letra indica la parish. Kingston, Saint Andrew y Manchester tenían varias letras. |
-| KY | CI | prefix | letters | Cayman Islands | Reino Unido | no | Serie anterior CI 1234. Las placas particulares actuales son numéricas; CI no es un código de distrito. |
+| KY | CI | prefix | letters | Islas Caimán | Reino Unido | no | Serie anterior CI 1234. Las placas particulares actuales son numéricas; CI no es un código de distrito. |
 | MF | 971 | suffix | numbers | Saint-Martin | Francia | no | Histórico, hasta el 31 de mayo de 2010: código de département de Guadeloupe. Al principio, 971 iba delante; a partir de 1979, al final. |
 | MF | SM | embedded | letters | Saint-Martin | Francia | no | Histórico, desde alrededor de 1950 hasta 9999 SM 971. Cambio entre 971 SM 2971 y 3999 SM 971. |
 | MF | ZA | embedded | letters | Saint-Martin | Francia | no | Histórico, desde 1987, serie de 11 ZA 971 a 9999 ZA 971. |
@@ -1884,23 +1891,23 @@ Fuentes: [VI](../../sources/VI.md)
 | MX | Z | suffix | letters | Zacatecas | México | no | Histórico, como sufijo en 1962–63. Las mismas abreviaturas, de nuevo como prefijo en 1964–65. Serie observada según Turnbull. Una única fuente de coleccionista. El Distrito Federal siguió siendo puramente numérico. |
 | MX | A | prefix | letters | Aguascalientes | México | no | Histórico, 1940–1953, turismos. Observado en 1940 y 1942–1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | B | prefix | letters | Baja California | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | C | prefix | letters | Coahuila | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1942, 1943, 1945 y 1947–1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | C | prefix | letters | Coahuila | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1942, 1943, 1945 y 1947–1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | D | prefix | letters | Ciudad de México | México | no | Histórico, 1940–1953, turismos. Observado para el Distrito Federal en 1940–1949, entre otros años. A partir de 1951, el DF volvió a utilizar series puramente numéricas para turismos. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | E | prefix | letters | Ciudad de México | México | no | Histórico, 1940–1953, turismos. Observado para el Distrito Federal en 1940, 1943, 1945 y 1947, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | F | prefix | letters | Ciudad de México | México | no | Histórico, 1940–1953, turismos. Observado para el Distrito Federal en 1940, 1941, 1943, 1944, 1947 y 1950, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Histórico, 1940–1953, turismos. Prefijo compartido. Observado para ambos estados en 1947–1950, entre otros años. A menudo no es posible distinguir la procedencia de una placa concreta. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | H | prefix | letters | Hidalgo | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1941 y 1949–1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | H | prefix | letters | Hidalgo | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1941 y 1949–1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | J | prefix | letters | Jalisco | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1942, 1944–1947 y 1950–1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | K | prefix | letters | Chihuahua | México | no | Histórico, 1940–1953, turismos. Observado en 1941–1953, entre otros años. Para 1940 solo se supone; esta suposición no se ha adoptado. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | L | prefix | letters | Nuevo León | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1941, 1946–1950, 1952 y 1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | M | prefix | letters | Estado de México | México | no | Histórico, 1940–1953, turismos. Observado en 1941, 1943–1945, 1947–1951 y 1953, entre otros años. Para 1940 solo se supone. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | N | prefix | letters | Nayarit | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1942, 1944–1946 y 1949–1950, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | K | prefix | letters | Chihuahua | México | no | Histórico, 1940–1953, turismos. Observado en 1941–1953. Para 1940 solo se supone; esta suposición no se ha adoptado. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | L | prefix | letters | Nuevo León | México | no | Histórico, 1940–1953, turismos. Observado en 1940, 1941, 1946–1950, 1952 y 1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | M | prefix | letters | Estado de México | México | no | Histórico, 1940–1953, turismos. Observado en 1941, 1943–1945, 1947–1951 y 1953. Para 1940 solo se supone. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | N | prefix | letters | Nayarit | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1942, 1944–1946 y 1949–1950. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | O | prefix | letters | Oaxaca | México | no | Histórico, 1940–1953, turismos. Observado en 1947 y 1950–1951, así como en 1953. No avistado para 1940–1946. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Histórico, 1940–1953, turismos. Prefijo compartido. Ambos estados se han observado con P: Puebla en el rango de números bajos y San Luis Potosí en el de números altos. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Histórico, 1940–1953, turismos. Prefijo compartido. Querétaro observado en 1951–1952; Quintana Roo, en 1952 con Q10-033. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | S | prefix | letters | Sonora | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1943 y 1947–1953, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | S | prefix | letters | Sonora | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1943 y 1947–1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | T | prefix | letters | Tamaulipas | México | no | Histórico, 1940–1953, turismos. Observado en 1940–1953. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
-| MX | U | prefix | letters | Durango | México | no | Histórico, 1940–1953, turismos. Observado en 1942–1953, entre otros años. Para 1940–1941 solo se supone. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
+| MX | U | prefix | letters | Durango | México | no | Histórico, 1940–1953, turismos. Observado en 1942–1953. Para 1940–1941 solo se supone. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | V | prefix | letters | Chiapas / Veracruz | México | no | Histórico, 1940–1953, turismos. Prefijo compartido. Chiapas observado en 1949; Veracruz, en 1948 y 1951. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | X | prefix | letters | Sinaloa | México | no | Histórico, 1940–1953, turismos. Observado en 1942–1946 y 1949–1951, entre otros años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
 | MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Histórico, 1940–1953, turismos. Prefijo compartido. Morelos, Colima, Yucatán y Campeche se han observado con Y en algunos años. Fuente: Turnbull. En 1940–1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W han sido avistadas, pero no están asignadas a ningún estado. |
@@ -42236,13 +42243,13 @@ Fuentes: [VI](../../sources/VI.md)
 | PM | SPM | prefix | letters | Saint-Pierre-et-Miquelon | San Pedro y Miquelón | sí | Desde el 7 de diciembre de 2000: SPM, seguido de uno a tres dígitos y una letra de serie (p. ej., SPM 1 A). Identifica a la colectividad territorial en su conjunto, no a Saint-Pierre o Miquelon-Langlade por separado. Se aparta del formato francés 000 A 975 porque los habitantes querían conservar SPM. |
 | PM | SPM | suffix | letters | Saint-Pierre-et-Miquelon | San Pedro y Miquelón | no | Histórico del 2 de enero de 1952 a 2000: de uno a cuatro dígitos seguidos de SPM (p. ej., 9287 SPM). |
 | PM | 975 | embedded | numbers | Saint-Pierre-et-Miquelon | San Pedro y Miquelón | no | Histórico: código territorial en series especiales, no en la serie SPM normal. Serie administrativa del 2 de enero de 1992 al 31 de diciembre de 2008 con el formato 975D-1001A. Serie de garaje con el sufijo 975 documentada (0409 W 975, observada en 2011). 975N-1265A fotografiado en Saint-Pierre. |
-| TC | TC | prefix | letters | Turks and Caicos Islands | Reino Unido | no | Prefijo territorial histórico, usado, entre otros casos, en 1978 y en placas más antiguas de vehículos de alquiler y de vehículos comerciales. |
-| TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cactus. |
-| TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: playa; la placa de ejemplo 19532 muestra el nombre de la isla. |
-| TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: campos verdes. |
-| TC | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cestería. |
-| TC | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: salinas. |
-| TC | South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: langosta. |
+| TC | TC | prefix | letters | Islas Turcas y Caicos | Reino Unido | no | Prefijo territorial histórico, usado, entre otros casos, en 1978 y en placas más antiguas de vehículos de alquiler y de vehículos comerciales. |
+| TC | Grand Turk | prefix | letters | Grand Turk | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cactus. |
+| TC | Providenciales | prefix | letters | Providenciales | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: playa; la placa de ejemplo 19532 muestra el nombre de la isla. |
+| TC | North Caicos | prefix | letters | North Caicos | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: campos verdes. |
+| TC | Middle Caicos | prefix | letters | Middle Caicos | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: cestería. |
+| TC | Salt Cay | prefix | letters | Salt Cay | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: salinas. |
+| TC | South Caicos | prefix | letters | South Caicos | Islas Turcas y Caicos | sí | Placa específica de la isla desde diciembre de 2022; motivo a la izquierda: langosta. |
 | US | 1 | prefix | numbers | Jefferson County | Alabama | sí | Número de condado al principio del número de serie. En uso desde 1941; en 1976–1981, series comunes a todo el estado sin número de condado y después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 2 | prefix | numbers | Mobile County | Alabama | sí | Número de condado al principio del número de serie. En uso desde 1941; en 1976–1981, series comunes a todo el estado sin número de condado y después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 3 | prefix | numbers | Montgomery County | Alabama | sí | Número de condado al principio del número de serie. En uso desde 1941; en 1976–1981, series comunes a todo el estado sin número de condado y después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
@@ -42549,29 +42556,29 @@ Fuentes: [VI](../../sources/VI.md)
 | US | 70 | prefix | numbers | Stone County | Arkansas | no | Número de condado histórico de la segunda serie, hasta 1967. allaboutlicenseplates la fecha en 1961–1967 y ShopLicensePlates en 1963–1967. |
 | US | 72 | prefix | numbers | Calhoun County | Arkansas | no | Número de condado histórico de la segunda serie, hasta 1967. allaboutlicenseplates la fecha en 1961–1967 y ShopLicensePlates en 1963–1967. |
 | US | 73 | prefix | numbers | Newton County | Arkansas | no | Número de condado histórico de la segunda serie, hasta 1967. allaboutlicenseplates la fecha en 1961–1967 y ShopLicensePlates en 1963–1967. |
-| US | A | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | B | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | C | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | D | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | E | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | F | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | G | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | H | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | J | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | K | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | L | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | M | embedded | letters | Northern California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
-| US | N | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | P | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | R | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | S | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | T | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | U | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | V | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | W | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | X | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | Y | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
-| US | Z | embedded | letters | Southern California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | A | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | B | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | C | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | D | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | E | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | F | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | G | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | H | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | J | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | K | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | L | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | M | embedded | letters | Norte de California | California | no | 1929: letras de la A a la M para Northern California y de la N a la Z para Southern California. La letra ocupa la segunda posición del número de serie. La fuente no indica si se omitió la I; aquí no se incluye la I. |
+| US | N | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | P | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | R | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | S | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | T | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | U | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | V | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | W | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | X | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | Y | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
+| US | Z | embedded | letters | Sur de California | California | no | 1929: letras de la N a la Z para Southern California. La O y la Q no están documentadas como asignaciones propias en este rango y se han omitido. |
 | US | A | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930 según California Highways and Public Works: de 1A a 5F Sacramento. Letra en segunda posición. 1932–1933 según allaboutlicenseplates: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
 | US | B | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
 | US | C | embedded | letters | Oficina del DMV de Sacramento | California | no | 1930: Sacramento. Letra en segunda posición. 1932–1933: Sacramento 1A–1F. Fuente única: allaboutlicenseplates; letra en segunda posición. |
@@ -48862,7 +48869,7 @@ Fuentes: [VI](../../sources/VI.md)
 | US | LFD | suffix | letters | Litchfield | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
 | US | LI | suffix | letters | Lisbon | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
 | US | MA | suffix | letters | Manchester | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
-| US | MDC | suffix | letters | Metropolitan District Commission, a non-profit municipal corporation that provides water to most of Hartford County | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
+| US | MDC | suffix | letters | Metropolitan District Commission, corporación municipal sin ánimo de lucro que suministra agua a la mayor parte de Hartford County | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
 | US | MDF | suffix | letters | Middlefield | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
 | US | MDN | suffix | letters | Madison | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
 | US | ME | suffix | letters | Meriden | Connecticut | sí | Placas municipales: las letras que siguen al número designan el municipio. No se usan en turismos estándar. La fuente recoge el código; en uso actualmente en placas municipales según Wikipedia. |
@@ -49538,26 +49545,26 @@ Fuentes: [VI](../../sources/VI.md)
 | US | K | prefix | letters | Kauaʻi County | Hawaii | sí | Actual: letra inicial K. |
 | US | M | prefix | letters | Maui County | Hawaii | sí | Actual: letra inicial M o L. |
 | US | L | prefix | letters | Maui County | Hawaii | sí | Actual: letra inicial M o L. L desde 1951. |
-| US | A | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
-| US | B | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
-| US | C | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
-| US | D | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
-| US | E | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | F | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | G | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | J | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | N | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | O | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | P | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | R | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | S | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | T | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | U | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | V | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | W | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | X | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
-| US | Y | prefix | letters | City and County of Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. Las letras Y, A, B, C y D se volvieron a asignar a Honolulu a partir de finales de 2023 o antes, según la letra. |
-| US | O | embedded | letters | City and County of Honolulu | Hawaii | no | 1940: Honolulu utilizaba la O como segunda letra y los números 5000–9999. |
+| US | A | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
+| US | B | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
+| US | C | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
+| US | D | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1981–1990: Honolulu utilizaba A, B, C y D. Asignadas de nuevo más tarde; el registro actual va por separado. |
+| US | E | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | F | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | G | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | J | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | N | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | O | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | P | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | R | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | S | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | T | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | U | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | V | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | W | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | X | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. Histórico 1951–1980: letras iniciales de Honolulu A, B, C, E, F, N, T, W, X. |
+| US | Y | prefix | letters | Ciudad y condado de Honolulu | Hawaii | sí | Actual: Honolulu utiliza todas las letras iniciales excepto H, K, L, M, Z. Las letras I, O y Q no se utilizan. En otoño de 2023, Honolulu anunció que utilizaría la letra Y y después volvería a utilizar las letras A, B, C y D. |
+| US | O | embedded | letters | Ciudad y condado de Honolulu | Hawaii | no | 1940: Honolulu utilizaba la O como segunda letra y los números 5000–9999. |
 | US | H | embedded | letters | Hawaiʻi County | Hawaii | no | 1940: Hawaiʻi County utilizaba la H y los números 2000–2999. El registro actual del prefijo va por separado. |
 | US | M | embedded | letters | Maui County | Hawaii | no | 1940: Maui County utilizaba la M y los números 3000–3999. |
 | US | K | embedded | letters | Kauaʻi County | Hawaii | no | 1940: Kauaʻi County utilizaba la K y los números 4000–4999. |
@@ -61125,26 +61132,26 @@ Fuentes: [VI](../../sources/VI.md)
 | US | LT | prefix | letters | Ocean County | New Jersey | no | LT para Ocean County 1952–1958 según allaboutlicenseplates. |
 | US | ZV | prefix | letters | Cape May County | New Jersey | no | ZV para Cape May County 1939–1945 según allaboutlicenseplates. Moini recoge ZV–ZZ para Cape May en 1939. |
 | US | ZV | prefix | letters | Cumberland County | New Jersey | no | ZV para Cumberland County 1949–1958 según allaboutlicenseplates. |
-| US | AM | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AN | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AO | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AP | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AR | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AS | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
-| US | AT | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AM–AL a Atlantic y AM–AZ a Burlington. |
+| US | AM | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AN | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AO | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AP | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AQ | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AR | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AS | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
+| US | AT | prefix | letters | Atlantic County | New Jersey | no | Solo en la lista de Moini para 1939: AA–AT para Atlantic. allaboutlicenseplates asigna AA–AL a Atlantic y AM–AZ a Burlington. |
 | US | LU | prefix | letters | Mercer County | New Jersey | no | Moini 1939: LA–LU para Mercer. allaboutlicenseplates: LU–LZ para Ocean. |
 | US | SI | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ para Salem. allaboutlicenseplates: SI–SU para Somerset. |
 | US | SJ | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ para Salem. allaboutlicenseplates: SI–SU para Somerset. |
-| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
-| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
+| US | WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
+| US | WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WA–WI para Warren; WJ–WR no se asignan a ningún condado en su tabla de códigos. |
 | US | WS | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS para Warren. allaboutlicenseplates: WS–WZ para Hunterdon. |
 | US | YA | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ para Essex, al parecer a partir de 1941. allaboutlicenseplates: YA–YZ para Passaic. |
 | US | YB | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ para Essex, al parecer a partir de 1941. allaboutlicenseplates: YA–YZ para Passaic. |
@@ -84336,7 +84343,7 @@ Fuentes: [VI](../../sources/VI.md)
 | US | 65 | prefix | numbers | Oglala Lakota County | South Dakota | sí | Número de condado 1956–1975 y de nuevo desde 1987; actual. Wikipedia recoge Shannon / Oglala Lakota; allaboutlicenseplates indica 2023 para el cambio de nombre. |
 | US | SN | prefix | letters | Oglala Lakota County | South Dakota | no | Prefijo de dos letras 1976–1980. Wikipedia y allaboutlicenseplates. |
 | US | Shannon | prefix | letters | Oglala Lakota County | South Dakota | no | Nombre del condado en una pegatina en la parte superior, 1981–1986. El periodo de las pegatinas es anterior al cambio de nombre; Wikipedia indica Shannon. |
-| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | Número de condado 1956–1975 y de nuevo desde 1987; histórico. Condado hasta 1983, después absorbido por Jackson County. |
+| US | 66 | prefix | numbers | Washabaugh County | South Dakota | no | Número de condado 1956–1975; histórico. Condado hasta 1983, después absorbido por Jackson County. El número se suprimió al reintroducirse los números de condado en 1987. |
 | US | WB | prefix | letters | Washabaugh County | South Dakota | no | Prefijo de dos letras 1976–1980. Wikipedia y allaboutlicenseplates. |
 | US | 67 | prefix | numbers | Todd County | South Dakota | sí | Número de condado 1956–1975 y de nuevo desde 1987; actual. |
 | US | TD | prefix | letters | Todd County | South Dakota | no | Prefijo de dos letras 1976–1980. Wikipedia y allaboutlicenseplates. |
@@ -84364,7 +84371,7 @@ Fuentes: [VI](../../sources/VI.md)
 | US | 21 | prefix | numbers | Weston County | Wyoming | sí | Prefijo de condado en el borde izquierdo de la placa; actual. WYDOT y los Wyoming Statutes 31-2-204 recogen los mismos números 1–23. |
 | US | 22 | prefix | numbers | Teton County | Wyoming | sí | Prefijo de condado en el borde izquierdo de la placa; actual. WYDOT y los Wyoming Statutes 31-2-204 recogen los mismos números 1–23. |
 | US | 23 | prefix | numbers | Sublette County | Wyoming | sí | Prefijo de condado en el borde izquierdo de la placa; actual. WYDOT y los Wyoming Statutes 31-2-204 recogen los mismos números 1–23. |
-| VG | VI | prefix | letters | British Virgin Islands | Reino Unido | no | Histórico, usado como prefijo solo en 1995–1996. Identifica el territorio, no una subregión. |
+| VG | VI | prefix | letters | Islas Vírgenes Británicas | Reino Unido | no | Histórico, usado como prefijo solo en 1995–1996. Identifica el territorio, no una subregión. |
 | VI | C | prefix | letters | Saint Croix | Islas Vírgenes de los Estados Unidos | sí | Código de isla desde 1939, actual. Formato actual: C AB 123. |
 | VI | T | prefix | letters | Saint Thomas | Islas Vírgenes de los Estados Unidos | sí | Código de isla desde 1939. Hasta 1974, también Saint John; desde 1975, solo Saint Thomas. Formato actual: T AB 123. |
 | VI | T | prefix | letters | Saint John | Islas Vírgenes de los Estados Unidos | no | En el período 1939–1974, Saint John compartió el código T con Saint Thomas. |

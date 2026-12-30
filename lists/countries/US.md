@@ -75,7 +75,7 @@ States without a record of their own in the JSON file have neither current nor h
 
 ### Historical systems
 
-- Nebraska 1951: letter codes, then numbers again. Stacked 5/9 for Sarpy and 2/1 for Scotts Bluff.
+- Nebraska: letter codes in 1951, then numbers again. Later, stacked county numbers: 5/9 for Sarpy (from the 1972–75 base until 2001) and 2/1 for Scotts Bluff (1976–83 only).
 - Nevada 1954–1981, New Hampshire 1949–1979, Washington 1935–1981: letter codes, ranges expanded in full.
 - New Jersey 1926–1938: single letters; 1939–1958: two-letter blocks.
 - New Mexico: numbers 1947–1974, then the county name on the upper sticker until after 1996. Cibola was not created until 1981.
@@ -89,7 +89,7 @@ States without a record of their own in the JSON file have neither current nor h
 - In Oklahoma, Tennessee and South Dakota, the same number can refer to different counties depending on the period. Each period is given in `notes`.
 - New Jersey 1939: allaboutlicenseplates and the Moini list differ on several block boundaries. Both assignments are included and marked in `notes`.
 - South Dakota: Wikipedia lists Shannon / Oglala Lakota. allaboutlicenseplates dates the renaming to 2023 and gives the additional codes HG, LC and UO for 1976–1980.
-- Oklahoma stickers: Wikipedia says county abbreviations have appeared on the sticker since 2010 and have not been issued since 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
+- Oklahoma stickers: According to Wikipedia, county abbreviations appeared on the sticker from 2010; they stopped being issued in 2024. allaboutlicenseplates dates the stickers from 2011. `is_active` is false because the abbreviations are no longer issued for new registrations.
 - Tennessee: Wikipedia dates the later number blocks to 1976–1983 and 1983–1988, allaboutlicenseplates to 1977–1983 and 1984–1988. The numbers themselves match; the Wikipedia years are used.
 - New York: in the Wikipedia table, CTT appears under both Cattaraugus and St. Lawrence.
 
@@ -156,6 +156,7 @@ States without a record of their own in the JSON file have neither current nor h
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montana
 - https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats
 - https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Vereinigte_Staaten)
+- https://www.staradvertiser.com/2023/10/01/hawaii-news/kokua-line/kokua-line-will-rainbow-license-plate-be-extended/
 
 ## Part 2
 
@@ -203,6 +204,9 @@ States without a record of their own in the JSON file have neither current nor h
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming
 - https://dot.state.wy.us/home/titles_plates_registration/prefixes.html
 - https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1677/1681/1683
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Passenger
+- https://allaboutlicenseplates.com/displayPage.asp?code=sd&country=US&jurisdiction=South+Dakota&p=Branch+Offices
+- https://dlr.sd.gov/lmic/lb/2025/lbart_dec2025_population.aspx
 
 ## License plate codes
 
@@ -7503,25 +7507,25 @@ States without a record of their own in the JSON file have neither current nor h
 | K | prefix | letters | Kauaʻi County | Hawaii | yes | Current: initial letter K. |
 | M | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. |
 | L | prefix | letters | Maui County | Hawaii | yes | Current: initial letter M or L. L since 1951. |
-| A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
-| E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
-| W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
-| Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. Y, A, B, C and D were reallocated to Honolulu from late 2023 or earlier, depending on the letter. |
+| A | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| B | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| C | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| D | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1981–1990: Honolulu used A, B, C and D. Reallocated later; the current record is separate. |
+| E | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| F | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| G | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| J | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| N | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| O | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| P | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| R | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| S | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| T | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| U | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| V | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
+| W | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| X | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. Historical 1951–1980: Honolulu initial letters A, B, C, E, F, N, T, W, X. |
+| Y | prefix | letters | City and County of Honolulu | Hawaii | yes | Current: Honolulu uses all initial letters except H, K, L, M, Z. I, O and Q are not used. In autumn 2023, Honolulu announced that it would use Y and then reuse A, B, C and D. |
 | O | embedded | letters | City and County of Honolulu | Hawaii | no | 1940: Honolulu used O as the second letter and the numbers 5000–9999. |
 | H | embedded | letters | Hawaiʻi County | Hawaii | no | 1940: Hawaiʻi County used H and the numbers 2000–2999. The current prefix record is separate. |
 | M | embedded | letters | Maui County | Hawaii | no | 1940: Maui County used M and the numbers 3000–3999. |
@@ -19090,26 +19094,26 @@ States without a record of their own in the JSON file have neither current nor h
 | LT | prefix | letters | Ocean County | New Jersey | no | LT for Ocean County 1952–1958 according to allaboutlicenseplates. |
 | ZV | prefix | letters | Cape May County | New Jersey | no | ZV for Cape May County 1939–1945 according to allaboutlicenseplates. Moini lists ZV–ZZ for Cape May in 1939. |
 | ZV | prefix | letters | Cumberland County | New Jersey | no | ZV for Cumberland County 1949–1958 according to allaboutlicenseplates. |
-| AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
-| AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AM–AL to Atlantic and AM–AZ to Burlington. |
+| AM | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AN | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AO | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AP | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AQ | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AR | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AS | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
+| AT | prefix | letters | Atlantic County | New Jersey | no | Only in Moini's list for 1939: AA–AT for Atlantic. allaboutlicenseplates assigns AA–AL to Atlantic and AM–AZ to Burlington. |
 | LU | prefix | letters | Mercer County | New Jersey | no | Moini 1939: LA–LU for Mercer. allaboutlicenseplates: LU–LZ for Ocean. |
 | SI | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
 | SJ | prefix | letters | Salem County | New Jersey | no | Moini 1939: SA–SJ for Salem. allaboutlicenseplates: SI–SU for Somerset. |
-| WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
-| WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
+| WJ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WK | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WL | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WM | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WN | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WO | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WP | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WQ | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
+| WR | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WA–WI for Warren; WJ–WR are not assigned to any county in its code table. |
 | WS | prefix | letters | Warren County | New Jersey | no | Moini 1939: WA–WS for Warren. allaboutlicenseplates: WS–WZ for Hunterdon. |
 | YA | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
 | YB | prefix | letters | Essex County | New Jersey | no | Moini: YA–YZ for Essex, apparently from 1941. allaboutlicenseplates: YA–YZ for Passaic. |
@@ -42301,7 +42305,7 @@ States without a record of their own in the JSON file have neither current nor h
 | 65 | prefix | numbers | Oglala Lakota County | South Dakota | yes | County number 1956–1975 and again since 1987; current. Wikipedia lists Shannon / Oglala Lakota; allaboutlicenseplates gives 2023 for the renaming. |
 | SN | prefix | letters | Oglala Lakota County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | Shannon | prefix | letters | Oglala Lakota County | South Dakota | no | County name on a sticker at the top, 1981–1986. The sticker period predates the renaming; Wikipedia gives Shannon. |
-| 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975 and again since 1987; historical. County until 1983, then absorbed into Jackson County. |
+| 66 | prefix | numbers | Washabaugh County | South Dakota | no | County number 1956–1975; historical. County until 1983, then absorbed into Jackson County. The number was dropped when county numbers were reintroduced in 1987. |
 | WB | prefix | letters | Washabaugh County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |
 | 67 | prefix | numbers | Todd County | South Dakota | yes | County number 1956–1975 and again since 1987; current. |
 | TD | prefix | letters | Todd County | South Dakota | no | Two-letter prefix 1976–1980. Wikipedia and allaboutlicenseplates. |

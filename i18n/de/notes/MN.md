@@ -5,7 +5,7 @@
 **Sonderfälle:**
 - Ulaanbaatar hat fünf Kürzel, Baganuur (БР) und Nalaikh (НА) eigene; die Stadt Sükhbaatar (СБ) unterscheidet sich von der Provinz (СҮ).
 - Der Normentwurf MNS 4410:2026 (Konsultation bis 25.07.2026) sieht Kennzeichen ohne Regionalbezug vor; alte Nummern blieben gültig. Ein Inkrafttreten ist nicht belegt. Die Zulassungsordnung vom September 2026 verweist noch auf MNS 4410:2002.
-- Um die Vergabe in Ulaanbaatar läuft im Dezember 2026 eine politische Änderung; die Kürzel selbst betrifft sie nicht.
+- Im Dezember 2026 wird die Regelung zur begrenzten Vergabe in Ulaanbaatar überarbeitet; die Kürzel selbst betrifft das nicht.
 
 **Lücken / Unsicherheiten:**
 - ГО, ЧО, ЭТ: nur durch die deutsche Wikipedia belegt.

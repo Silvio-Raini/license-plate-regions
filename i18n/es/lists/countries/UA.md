@@ -39,16 +39,18 @@
 - https://zakon.rada.gov.ua/laws/show/z0353-21 (fuente oficial, no se pudo consultar)
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262
 - https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/4
+- https://avtoinstruktor.org.ua/nakaz-pro-deiaki-pytannia-derzhavnykh-nomernykh-znakiv-transportnykh-zasobiv/
+- https://zakononline.ua/documents/show/494711___795817
 
 ## Códigos de matrícula
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | AK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| MA | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Desde 2021; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| MA | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Previsto oficialmente desde 2021 por la Orden 166 del MVS; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | TK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | MK | prefix | letters | Avtonomna Respublika Krym | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| 01 | prefix | numbers | Avtonomna Respublika Krym | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy en placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| 01 | prefix | numbers | Avtonomna Respublika Krym | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy previsto oficialmente para placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | AB | prefix | letters | Vinnytska oblast | Ucrania | sí |  |
 | KB | prefix | letters | Vinnytska oblast | Ucrania | sí |  |
 | IM | prefix | letters | Vinnytska oblast | Ucrania | sí | Desde 2023 |
@@ -179,7 +181,7 @@
 | IH | prefix | letters | Sevastopol | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | OH | prefix | letters | Sevastopol | Ucrania | no | Forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | PH | prefix | letters | Sevastopol | Ucrania | no | Nunca asignado, según un análisis del registro (NAGLYAD); forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
-| 27 | prefix | numbers | Sevastopol | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy en placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
+| 27 | prefix | numbers | Sevastopol | Ucrania | no | Código regional numérico: antes en las placas de 1995-2004, hoy previsto oficialmente para placas temporales de traslado, placas personalizadas y placas de policía; forma parte de Ucrania según el derecho internacional; territorio ocupado por Rusia desde 2014. Desde principios de 2014 ya no se expiden placas ucranianas para este territorio |
 | MM | prefix | letters | Vinnytska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por IM en virtud de la Orden 354 del MVS |
 | OK | prefix | letters | Vinnytska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por PI en virtud de la Orden 354 del MVS |
 | ME | prefix | letters | Kyivska oblast | Ucrania | no | Histórico, 2021-2023; sustituido por EE en virtud de la Orden 354 del MVS |

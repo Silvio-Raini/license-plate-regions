@@ -6,5 +6,5 @@
 
 ## Lücken
 
-- Die englische Wikipedia und Global License Plates beschreiben die Systeme ab 1976 bzw. 1999. Eine amtliche Liste ohne Regionalcodes wurde nicht gefunden.
+- Global License Plates beschreibt die Systeme ab 1976, die englische Wikipedia ab 1999. Eine amtliche Liste ohne Regionalcodes wurde nicht gefunden.
 - Quellen vor 1976 fehlen.

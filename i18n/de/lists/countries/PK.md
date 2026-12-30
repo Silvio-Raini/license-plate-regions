@@ -47,12 +47,13 @@ Azad Jammu und Kashmir sowie Gilgit-Baltistan werden von Pakistan verwaltet. Der
 - https://excise.balochistan.gov.pk/wp-content/uploads/2025/08/Numberplate-search1.html
 - https://mtmis.com.pk/mtmis-gilgit-baltistan/
 - https://toolsforpakistanies.com/autotax/code/ajk/
+- https://tribune.com.pk/story/2260176/universal-vehicle-registration-numbers-launched-in-punjab
 
 ## Kennzeichen
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| PUNJAB | prefix | letters | Punjab | Pakistan | ja | Provinzname oben auf dem Schild. Seit August 2020 gilt eine landesweite Serie; der erste Buchstabe bezeichnet die Stadt nicht mehr. Wikipedia und Global License Plates. |
+| PUNJAB | prefix | letters | Punjab | Pakistan | ja | Provinzname oben auf dem Schild. Seit August 2020 gilt eine provinzweite Serie; der erste Buchstabe bezeichnet die Stadt nicht mehr. Wikipedia und Global License Plates. |
 | Sindh | prefix | letters | Sindh | Pakistan | ja | Wikipedia: „Sindh“ steht oben. ROADPOL 2023 setzt den Namen dagegen an den unteren Rand. Die Serienbuchstaben sind keine Distriktcodes. |
 | Balochistan | prefix | letters | Balochistan | Pakistan | ja | Provinzname oben. Darunter steht der Name der ausstellenden Stadt. Wikipedia und ROADPOL 2023. |
 | Khyber Pakhtunkhwa | prefix | letters | Khyber Pakhtunkhwa | Pakistan | ja | Wikipedia und ROADPOL: der Provinzname steht oben auf Autoschildern. Eine ROADPOL-Bildunterschrift zeigt ihn in Großbuchstaben. |

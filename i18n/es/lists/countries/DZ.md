@@ -20,7 +20,7 @@ Puramente numérico desde 1975: número de serie, grupo de tres dígitos (clase 
 - `59`–`69`: establecidos en el Journal officiel del 15 de julio de 2026; asignación a partir del 1 de enero de 2027. A 30 de diciembre de 2026 aún no estaban en uso, de ahí `is_active: false`.
 - `91`–`94`: códigos franceses de département, 1951–1957.
 - `9A`–`9M`, `9R`, `9T`, `8A`, `8B`: códigos de département, 1957–1963.
-- `A`–`T`, excepto `I`, `N`, `O`, `P`, `Q`, `U`: prefijos alfabéticos desde 1963 hasta el cambio de sistema en 1975.
+- `A`–`T`, excepto `I`, `N`, `O`, `P`, `Q`: prefijos alfabéticos desde 1963 hasta el cambio de sistema en 1975.
 
 ## No registrado
 - `AL`: identificador nacional hasta 1951, no un código regional. El dígito que lo seguía designaba series, no los tres départements.

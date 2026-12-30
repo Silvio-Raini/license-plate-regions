@@ -18,7 +18,7 @@
 
 **Lücken:**
 - Für Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Sonsorol und das aktuelle Airai-Schild ist kein Buchstabencode und keine zitierte Kopfzeile in den gelesenen Quellen belegt.
-- Hatohobei: englische Wikipedia sagt, es gebe nur Regierungsschilder; die spanische Seite schätzt, es gebe derzeit keine Schilder.
+- Hatohobei: englische Wikipedia sagt, es gebe nur Regierungsschilder; die spanische Übersicht matriculasdelmundo.com schätzt, es gebe derzeit keine Schilder.
 - Koror: 2K und das Schema Ziffer-K-vier Ziffern widersprechen sich.
 - NIS steht nur in einer Quelle.
 

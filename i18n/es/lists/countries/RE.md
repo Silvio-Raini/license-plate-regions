@@ -18,7 +18,7 @@
 
 **No registrado:** `974D`, `974R` (observado), `W`, `WW`, `WAE`, `WBE`, `WAL`, `TT`, `TAA`. `MA` se omitió en la serie y no es un código regional.
 
-**Lagunas:** Hasta noviembre de 2000, un proyecto de ley preveía `97A` y `97B` para una división. Estos códigos no se asignaron. No se ha encontrado ningún identificador de municipio. No hay ningún código de département documentado antes de 1950.
+**Lagunas:** Hasta noviembre de 2000, un proyecto de ley preveía la división en dos départements. Francoplaque supone que para ello se habrían utilizado `97A` y `97B`. Estos códigos no se asignaron. No se ha encontrado ningún identificador de municipio. No hay ningún código de département documentado antes de 1950.
 
 ## Fuentes
 
@@ -29,6 +29,8 @@
 - https://francoplaque.fr/site_html/f_rec1f.html
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F20319
+- https://www.senat.fr/seances/s200011/s20001107/sc20001107062.html
+- https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/cp20001116a.html
 
 ## Códigos de matrícula
 

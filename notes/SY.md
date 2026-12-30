@@ -6,7 +6,7 @@ Since 1 October 2024, a national seven-digit series without governorate names. T
 ## Dataset
 All 43 records are historical (`is_active: false`).
 - 14 governorate names of the 1997 series. Spelling follows ROADPOL and globallicenseplates. The English Wikipedia writes some names with a Persian yeh.
-- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated on 10 December 2024.
+- `IDL` and `ALP` of the Syrian Salvation Government. The Salvation Government was integrated into the transitional government in Damascus on 10 December 2024.
 - 15 codes of the Syrian Interim Government. Placed under the authority of Damascus on 30 January 2025. The territory was under Turkish occupation; Syria under international law. Plates were still sighted in August 2026.
 - Codes of the Autonomous Administration of North and East Syria. The transport authority in al-Hasakah suspended the issuing of plates on 31 August 2026.
 

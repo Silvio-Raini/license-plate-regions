@@ -16,7 +16,7 @@
 
 **Nicht erfasst:** `GD`, `POL`, Militär, Diplomaten, Regierungskennzeichen der Teilstaaten, `HSS`, `PR`, `GT`.
 
-**Lücken:** Weitere Ausgabeorte von Hirshabelle außer `JH` sind unbekannt. Die Codierung der Khaatumo-Tafeln seit Ende 2023 ist bei rendszam.guru unbekannt. Ob Puntland nach 2015 noch `PL` oder `P`/`L` als Code führt, ist auf der abgerufenen Seite nicht als Regionscode der Nummer beschrieben; die Serie 2015 ist `AA999`. Der von Wikipedia zitierte Somaliland-Standard-Artikel vom 10. September 2018 enthält im Abruf keine Codeliste; die sechs Codes stehen bei Wikipedia und rendszam.guru.
+**Lücken:** Weitere Ausgabeorte von Hirshabelle außer `JH` sind unbekannt. Die Codierung der Khaatumo-Tafeln seit Ende 2023 ist bei rendszam.guru unbekannt. Für Puntland beschreibt die abgerufene Seite nach 2015 weder `PL` noch `P`/`L` als Regionscode in der Nummer; die Serie 2015 ist `AA999`. Der von Wikipedia zitierte Somaliland-Standard-Artikel vom 10. September 2018 enthält im Abruf keine Codeliste; die sechs Codes stehen bei Wikipedia und rendszam.guru.
 
 ## Quellen
 
@@ -45,12 +45,12 @@
 
 | Code | Position | Art | Region | Übergeordnete Region | Aktiv | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- |
-| AW | prefix | letters | Awdal | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
-| MJ | prefix | letters | Maroodi Jeex | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
-| SL | prefix | letters | Sool | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
-| SN | prefix | letters | Sanaag | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
+| AW | prefix | letters | Awdal | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
+| MJ | prefix | letters | Maroodi Jeex | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
+| SL | prefix | letters | Sool | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
+| SN | prefix | letters | Sanaag | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
 | SX | prefix | letters | Saaxil | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
-| TG | prefix | letters | Togdheer | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Wikipedia schreibt Sahil, rendszam.guru Saaxil. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
+| TG | prefix | letters | Togdheer | Somaliland | ja | Seit 2018 auf den Kennzeichen Somalilands links unter der Kategorie PR. Der Code steht am linken Rand, vor der Seriennummer. Quelle: englische Wikipedia Somaliland; rendszam.guru. |
 | JH | prefix | letters | Jowhar | Hirshabelle | ja | Seit November 2023 auf den Kennzeichen von Hirshabelle. Zwei kleine Buchstaben vor der Jahreszahl bezeichnen den Ausgabeort. Bisher ist nur JH für Jowhar belegt. Quelle: rendszam.guru, Hirshabelle. |
 | P.L. | prefix | letters | Puntland | Somalia | nein | Historisch, Serie 1998. Auf den Tafeln stand P.L. vor SOMALIYA oder SOMALIA. Spätere Puntland-Serien zeigen den ausgeschriebenen Namen, keinen Regionscode in der Nummer. Quelle: rendszam.guru, Puntland. |
 | SOMALIA | prefix | letters | Somalia italiana | Somalia | nein | Historisch. Italienische Kolonie, ausgeschriebener Name am Anfang. Wikipedia nennt SOMALIA, später SOM. Keine Unterteilung nach commissariati. Quelle: rendszam.guru, Colonia della Somalia Italiana; Wikipedia. |
