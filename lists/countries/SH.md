@@ -11,7 +11,7 @@
 # St. Helena (SH)
 
 **Current:** Three separate registers within one overseas territory.
-- Saint Helena: ordinary signs with numbers only, no island code.
+- Saint Helena: ordinary plates with numbers only, no island code.
 - Ascension: prefix `A`.
 - Tristan da Cunha: Prefix `TDC` or `T.D.C.` since 1969. The unpunctuated form is in the data set; the dotted notation is the same identifier.
 
@@ -31,5 +31,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | yes | Prefix of the ordinary signs of Ascension, followed by numerals. Saint Helena itself only uses numbers, without island letters. |
+| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | yes | Prefix of the ordinary plates of Ascension, followed by numerals. Saint Helena itself only uses numbers, without island letters. |
 | TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | yes | Prefix since 1969, also spelled T.D.C. Up to three digits. A series for the entire island. |

@@ -101,11 +101,11 @@ Sources: [BB](../../sources/BB.md)
 
 # St. Barthélemy (BL)
 
-**Current:** Since March 3, 2008, own series of numbers and letters, without department number. Since July 1, 2009, coat of arms instead of Euroband. INSEE 977 is not on the sign.
+**Current:** Since March 3, 2008, own series of numbers and letters, without department number. Since July 1, 2009, coat of arms instead of Euroband. INSEE 977 is not on the plate.
 
 **Historical:** As part of Guadeloupe 971 as well as the island series SB, ZY and ZYA.
 
-**Gaps:** * Gap: No current alphanumeric regional identifier.
+**Gaps:** No current alphanumeric regional identifier.
 
 Sources: [BL](../../sources/BL.md)
 
@@ -115,7 +115,7 @@ Sources: [BL](../../sources/BL.md)
 
 **Result:** `[]`. No current and no historical geographical codes.
 
-**Current:** Since July 1975, private cars have had five black numbers on a white background, front and back. The number is a running series without a parish or year code. Non-private vehicles use letter prefixes for vehicle class (e.g. L, T, CL, HA), not a region. Personalized signs show a map of the island and the word “Bermuda,” but no parish code.
+**Current:** Since July 1975, private cars have had five black numbers on a white background, front and back. The number is a running series without a parish or year code. Non-private vehicles use letter prefixes for vehicle class (e.g. L, T, CL, HA), not a region. Personalized plates show a map of the island and the word “Bermuda,” but no parish code.
 
 **Historical:** Prior to 1975, signs were white on black. A preceding `P` indicated private vehicles. The Motor Car Regulations 1952 define the index letter as identifying the class of vehicle, not the parish. The nine parishes do not appear on the license plate.
 
@@ -129,7 +129,7 @@ Sources: [BM](../../sources/BM.md)
 
 # Caribbean Netherlands (BQ)
 
-**Current:** Passenger cars begin with the island letter: B Bonaire, E Sint Eustatius, S Saba. The island name is also on the sign.
+**Current:** Passenger cars begin with the island letter: B Bonaire, E Sint Eustatius, S Saba. The island name is also on the plate.
 
 **Special cases:** AB, BF, D, H, MF, TX, V, Z and on Saba R or D indicate the vehicle type and are not recorded.
 
@@ -150,8 +150,8 @@ Sources: [BQ](../../sources/BQ.md)
 **Gaps:**
 - The complete current prefix list of the Family Islands (Eleuthera, Exuma, Cat Island and others) is not officially published.
 - Other New Providence prefixes except AD, AH and AJ not individually documented.
-- Exact sign spelling of the islands that OpenVan does not name.
-- Whether current signs still say NASSAU.
+- Exact plate spelling of the islands that OpenVan does not name.
+- Whether current plates still say NASSAU.
 
 Sources: [BS](../../sources/BS.md)
 
@@ -183,11 +183,11 @@ Sources: [BZ](../../sources/BZ.md)
 
 129 entries, all historical. No current geographic codes.
 
-**Current:** Each province and territory awards its own series. The province or territory name on the sign is the jurisdictional designation, not a region code, and is therefore not recorded. Passenger car series run nationwide. Ontario, Quebec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut do not have current location codes in the sources reviewed.
+**Current:** Each province and territory assigns its own series. The province or territory name on the plate is the jurisdictional designation, not a region code, and is therefore not recorded. Passenger car series run nationwide. Ontario, Quebec, Saskatchewan, Manitoba, Alberta, Newfoundland and Labrador, Northwest Territories and Nunavut do not have current location codes in the sources reviewed.
 
 **Historically recorded:**
-- Nova Scotia 1931-1952: first digits 2-9 = county group. 1952 plates remained valid until 1956; new signs from 1953 began with 10.
-- New Brunswick 1931–1936: letter prefix = issuing office. In 1937 the prefixes were dropped; Afterwards, offices were supplied via number pads.
+- Nova Scotia 1931-1952: first digits 2-9 = county group. 1952 plates remained valid until 1956; new plates from 1953 began with 10.
+- New Brunswick 1931–1936: letter prefix = issuing office. In 1937 the prefixes were dropped; Afterwards, offices were supplied via number blocks.
 - Prince Edward Island 1993-1997: K, P, Q = Kings, Prince, Queens County.
 - Quebec: Taxi plates with agglomeration numbers 01-57 from 1977 until exchanged on March 31, 2021. Car plates never had county codes.
 - Yukon 1976–1981: first letter = place of issue.
@@ -196,18 +196,18 @@ Sources: [BZ](../../sources/BZ.md)
 
 **Same code, different meaning:** Within Canada, the same letter occurs in multiple provinces and years. `code` alone is therefore not unique; `parent_region` and `notes` name the province and period.
 
-**Not recorded:** Class letters, government, merchant and diplomatic series, the Nunavut suffix `N` (1999-2012, territory identifier), `TR`/`TB`/`TS` (taxi classes without agglomeration number), province names.
+**Not recorded:** Class letters, government, dealer and diplomatic series, the Nunavut suffix `N` (1999-2012, territory identifier), `TR`/`TB`/`TS` (taxi classes without agglomeration number), province names.
 
 **Gaps:**
-- Nova Scotia: allaboutlicenseplates names 1931–1971; Wikipedia and marscan show the end with the 1952 signs and the 1953 series respectively. The county page of allabout contradicts itself (“never used county codes,” then 1931–71). It is unclear whether commercial vehicles had the same number. marscan sets the start to 1930; the annual tables start in 1931.
+- Nova Scotia: allaboutlicenseplates names 1931–1971; Wikipedia and marscan show the end with the 1952 plates and the 1953 series respectively. The county page of allabout contradicts itself (“never used county codes,” then 1931–71). It is unclear whether commercial vehicles had the same number. marscan sets the start to 1930; the annual tables start in 1931.
 - New Brunswick 1931: A (perhaps Moncton), K, V and Z are not securely assigned to the offices. Commercial vehicle prefixes `CA`–`CZ` 1932–1936: the second letter could be the office, a complete assignment was not found. From 1937 only number blocks.
-- British Columbia 1940: A, B and F are documented, the geographical significance is not. In 1947 a J prefix was observed, the location unknown. 1948: H contradicts himself (Camp vs. Vancouver Island); K, P, R, S, T and U are under observation, the offices are not occupied. 1952–1954: Prefix T was only up to T4-000 Vancouver, the rest in stock; second character H and S shared several offices. From 1970 to 1972, the assignment assigned location and office using number blocks, often within a three-number prefix; these blocks are not individual codes. Exceptions to the first letter are in the entries.
+- British Columbia 1940: A, B and F are documented, the geographical significance is not. In 1947 a J prefix was observed, the location unknown. 1948: H contradicts himself (Camp vs. Vancouver Island); K, P, R, S, T and U are under observation, the offices are not documented. 1952–1954: Prefix T was only up to T4-000 Vancouver, the rest in stock; second character H and S shared several offices. From 1970 to 1972, the assignment assigned location and office using number blocks, often within a three-number prefix; these blocks are not individual codes. Exceptions to the first letter are in the entries.
 - Alberta: 1925-1951 and some later years distributed blocks of numbers or letters to offices. The lists are incomplete (“?”). For Northern Alberta 1965, the Canadian Press release mentions M, allaboutlicenseplates and the issued series N. Therefore no entry for Northern Alberta. The KHH–KJH (1975, Red Deer) series are a block, not a single code. It is not documented whether J/K/L were regional again in 1968 and 1971.
-- Ontario: Offices received number or serial blocks every year. This is not a fixed code on the sign. A Canadian Press report from 1965 says that Ontario sends certain series to offices at the beginning of the season, but that is not a reliable indication of location.
+- Ontario: Offices received number or serial blocks every year. This is not a fixed code on the plate. A Canadian Press report from 1965 says that Ontario sends certain series to offices at the beginning of the season, but that is not a reliable indication of location.
 - Yukon 1976: platesyukon has G and U as Whitehorse car letters; allaboutlicenseplates lists G, R and U as non-cars. G and U are therefore not recorded. R remains unused or non-car.
-- Yukon before 1976: known number blocks by location, without city letters on the sign.
-- Happy Valley (Labrador) issued its own small signs around 1954/55-1960. The exact inscription and whether there was a short code on it could not be checked from a sign description.
-- Quebec 1974–1976: Taxi signs with prefix `TA` without agglomeration number. In 1977, Montreal replaced the A with M; The exact format and whether the agglomeration numbers were already on it is not documented on a sign. `TM` is therefore not recorded.
+- Yukon before 1976: known number blocks by location, without city letters on the plate.
+- Happy Valley (Labrador) issued its own small plates around 1954/55-1960. The exact inscription and whether there was a short code on it could not be checked from a plate description.
+- Quebec 1974–1976: Taxi plates with prefix `TA` without agglomeration number. In 1977, Montreal replaced the A with M; The exact format and whether the agglomeration numbers were already on it is not documented on a plate. `TM` is therefore not recorded.
 - Saskatchewan, Manitoba, Northwest Territories, Nunavut: no county or location codes in the verified sources.
 
 Sources: [CA](../../sources/CA.md)
@@ -237,18 +237,18 @@ Sources: [CR](../../sources/CR.md)
 
 # Cuba (CU)
 
-**Current:** Since May 2013, one letter plus six digits. The letter indicates the sector (A Administration, C/D/E Diplomacy, F Army, K Foreigners, M Interior Ministry, T Tourism). The province is no longer on the sign.
+**Current:** Since May 2013, one letter plus six digits. The letter indicates the sector (A Administration, C/D/E Diplomacy, F Army, K Foreigners, M Interior Ministry, T Tourism). The province is no longer on the plate.
 
 **Historical:**
 - 1978–2013: first letter = province. Formats AB 1234, from 1989 AB 12345, 2002–2013 ABC 123.
-- 1974-1978: Format 12 AB 34, first of the two letters by province and private/government. Occupied are BA–BZ and HA–HZ (La Habana), RA–RZ and PA–PZ (Pinar del Río), ZA–ZZ and MA–MZ (Matanzas), VA–VZ and LA–LZ (Las Villas), YA–YZ (Camagüey private), TA–TZ (Oriente private).
+- 1974-1978: Format 12 AB 34, first of the two letters by province and private/government. Documented are BA–BZ and HA–HZ (La Habana), RA–RZ and PA–PZ (Pinar del Río), ZA–ZZ and MA–MZ (Matanzas), VA–VZ and LA–LZ (Las Villas), YA–YZ (Camagüey private), TA–TZ (Oriente private).
 
 **Special cases:** Temporary plates bore the provincial letter, four digits and P. Not recorded because the series was only temporary and uses the same provincial list.
 
 **Gaps:**
 - Letter for Artemisa after 2011: pt.wikipedia calls B, en.wikipedia and de.wikipedia a question mark.
 - 1974-1978 state blocks for Camagüey and Oriente: the table on dna.nl contradicts itself (Camagüey state once YA-YZ, once OA-OZ).
-- Before 1974 mostly numerical; a spelled out province name on early signs is not documented as a complete list.
+- Before 1974 mostly numerical; a spelled out province name on early plates is not documented as a complete list.
 
 Sources: [CU](../../sources/CU.md)
 
@@ -280,9 +280,9 @@ Sources: [DM](../../sources/DM.md)
 
 # Dominican Republic (DO)
 
-**Current:** Since 2003 (Decreto 726-03), the first letter indicates the type of vehicle, not the province. A 2008 law that required provincial names and provincial colors is not implemented on the running signs.
+**Current:** Since 2003 (Decreto 726-03), the first letter indicates the type of vehicle, not the province. A 2008 law that required provincial names and provincial colors is not implemented on the running plates.
 
-**Historical:** 1996-2003, format LA-B123. The second letter denoted the Collecturía. Only B = Santo Domingo is occupied. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
+**Historical:** 1996-2003, format LA-B123. The second letter denoted the Collecturía. Only B = Santo Domingo is documented. The DGII cited Los Mina, La Romana and Santiago as examples, without letters.
 
 **Special cases:** ED and EM are municipal state license plates and are not recorded.
 
@@ -296,7 +296,7 @@ Sources: [DO](../../sources/DO.md)
 
 **Current:** First letter indicates the type of vehicle, P for private. Carriacou uses the same series.
 
-**Historical:** Cap. 201 and Cap. 289A allow the letter to designate the vehicle class or parish of the applicant. There is no assignment of letters to parishes in the legal texts found. Current signs use class letters.
+**Historical:** Cap. 201 and Cap. 289A allow the letter to designate the vehicle class or parish of the applicant. There is no assignment of letters to parishes in the legal texts found. Current plates use class letters.
 
 **Gaps:** Parish letters, if ever issued with a fixed list. Therefore `[]`.
 
@@ -314,7 +314,7 @@ Sources: [GD](../../sources/GD.md)
 
 **parent_region:** current municipality, not the historical police district.
 
-**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic signs in Pituffik and Qaanaaq.
+**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
 **Gaps and contradictions, therefore not included:**
 - `12`: early lists (authorandbookinfo, nrpl.dk) mention Qullissat; dna.nl and the ROADPOL guide mention Ilulissat. The entry follows the early district list and notes the later assignment.
@@ -387,14 +387,14 @@ Sources: [HN](../../sources/HN.md)
 
 # Haiti (HT)
 
-**Current:** Since October 1, 2014, the signs no longer show the department name (Le Nouvelliste, October 22, 2014). The color indicates the type of vehicle.
+**Current:** Since October 1, 2014, the plates no longer show the department name (Le Nouvelliste, October 22, 2014). The color indicates the type of vehicle.
 
 **Historical:** Series 2006-2013, issued from 2007. The department name was at the bottom. The nine names from the English Wikipedia plus bric-a-brac are included.
 
 **Gaps:**
-- Exact sign spelling Grand Anse / Grand'Anse.
-- Nippes is missing from the Wikipedia list; included because of OpenVan and the DGI edition in Miragoâne 2008.
-- A claim that the first two digits coded the department in 2014 is not documented as a shield code and is not recorded.
+- Exact plate spelling Grand Anse / Grand'Anse.
+- Nippes is missing from the Wikipedia list; included because of OpenVan and the DGI issuance in Miragoâne 2008.
+- A claim that the first two digits coded the department in 2014 is not documented as a plate code and is not recorded.
 
 Sources: [HT](../../sources/HT.md)
 
@@ -408,7 +408,7 @@ Sources: [HT](../../sources/HT.md)
 
 **Gaps:**
 - 1973–1987: matriculasdelmundo names zone letters E east, J/K middle, N north, S south, W west, without parish assignment. rendszam.guru further describes parish letters and additional letters for Kingston, Saint Andrew and Manchester without mentioning the additional letters. Not recorded because of the contradiction.
-- Written out parish names 1923–1928 except Kingston not documented as sign text.
+- Written out parish names 1923–1928 except Kingston not documented as plate text.
 
 Sources: [JM](../../sources/JM.md)
 
@@ -428,11 +428,11 @@ Sources: [KN](../../sources/KN.md)
 
 # Cayman Islands (KY)
 
-**Current:** Private signs are numerical. Colors and series identify the vehicle type, not the district.
+**Current:** Private plates are numerical. Colors and series identify the vehicle type, not the district.
 
 **Historical:** CI 1234 as older series, territory code, no district.
 
-**Gaps:** No district identification on the sign.
+**Gaps:** No district identification on the plate.
 
 Sources: [KY](../../sources/KY.md)
 
@@ -452,11 +452,11 @@ Sources: [LC](../../sources/LC.md)
 
 # St. Martin (MF)
 
-**Current:** Since 8 June 2010 Format 0001-AAA with area logo, without number. INSEE 978 is not on the sign.
+**Current:** Since 8 June 2010 Format 0001-AAA with area logo, without number. INSEE 978 is not on the plate.
 
 **Historical:** As part of Guadeloupe 971 as well as SM and the following series ZA, ZZ, ZAA and ZBA.
 
-**Gaps:** * Gap: No current alphanumeric regional identifier.
+**Gaps:** No current alphanumeric regional identifier.
 
 Sources: [MF](../../sources/MF.md)
 
@@ -492,11 +492,11 @@ Sources: [MS](../../sources/MS.md)
 
 # Mexico (MX)
 
-**System:** Each state has its own plates, but the series is unique across the country. The name of the state or an abbreviation and the two-digit Código fiscal 01-32 appear on the sign. In addition, the series of letters is assigned to a state for each vehicle class. Ciudad de México uses other passenger car formats and none of the car letter groups AA-ZH. The letters I, Ñ, O and Q are missing from the series.
+**System:** Each state has its own plates, but the series is unique across the country. The name of the state or an abbreviation and the two-digit Código fiscal 01-32 appear on the plate. In addition, the series of letters is assigned to a state for each vehicle class. Ciudad de México uses other passenger car formats and none of the car letter groups AA-ZH. The letters I, Ñ, O and Q are missing from the series.
 
-**Dataset:** 40445 entries, of which 40306 are active and 139 are historical. The fiscal codes, the abbreviations of NOM-001-SCT-2-2016 and the advertised series of this standard are active. Older abbreviations and the prefix systems 1940–1965 are historical.
+**Dataset:** 40445 entries, of which 40306 are active and 139 are historical. The fiscal codes, the abbreviations of NOM-001-SCT-2-2016 and the listed series of this standard are active. Older abbreviations and the prefix systems 1940–1965 are historical.
 
-## What is advertised
+## What is listed
 
 - Fiscal codes 01-32 evidenced by NOM-EM-001-SCT-2-2000.
 - Abbreviations Option 1 and Option 2 of the NOM 2016. CM is there for both Colima and Ciudad de México.
@@ -516,20 +516,20 @@ Sources: [MS](../../sources/MS.md)
 
 - 1933-1939: State name or number blocks, no letter codes. Not recorded as codes.
 - 1940–1953: one letter as a prefix. Only observed assignments at Turnbull are included. Split letters stand as one entry with multiple state names. I, R and W are spotted but not assigned to any state. Baja California Sur and Tabasco are unknown.
-- 1954-55: two letters, stacked on the left. No prefix is ​​documented for Baja California Sur.
+- 1954-55: two letters, stacked on the left. No prefix is documented for Baja California Sur.
 - 1956–1959: Number blocks instead of letters. Not recorded as codes.
 - 1960-61 and 1962-65: mnemonic abbreviations, single collector source Turnbull.
 - 1966/69–1998: State abbreviation on uniform plates. ME and TAM are documented as older forms in Turnbull.
 
 ## Gaps
 
-- States' private and public motorcycle series are assigned in the NOM, but as mixed strings, not as a fixed letter abbreviation. Not advertised.
-- Dealer plates and public bus and trailer plates share number and letter blocks. Not advertised.
+- States' private and public motorcycle series are assigned in the NOM, but as mixed strings, not as a fixed letter abbreviation. Not listed.
+- Dealer plates and public bus and trailer plates share number and letter blocks. Not listed.
 - Dolly number blocks identify the state via ranges of numbers, not a short code.
-- The passenger car blocks of the individual two-year editions 1966–1991 changed and are not advertised year by year.
-- Morelos truck UN–NZ not advertised.
-- Whether every abbreviation in the NOM 2016 still appears on new signs today has not been checked for every state. The standard allows name or abbreviation.
-- 1940–1946 the state name is missing from the sign; the assignment is collector observation.
+- The passenger car blocks of the individual two-year issuances 1966–1991 changed and are not listed year by year.
+- Morelos trucks UN–NZ not listed.
+- Whether every abbreviation in the NOM 2016 still appears on new plates today has not been checked for every state. The standard allows name or abbreviation.
+- 1940–1946 the state name is missing from the plate; the assignment is collector observation.
 
 Sources: [MX](../../sources/MX.md)
 
@@ -560,7 +560,7 @@ Sources: [NI](../../sources/NI.md)
 
 # Panama (PA)
 
-**System:** Since 2013, AB1234 has applied to new approvals. Recent overviews from Global License Plates and Plate Atlas say today's series does not show a region. Six-digit plates on older vehicles remain valid; matriculasdelmundo writes, the first two digits named the region. Until 2007, the name of the province or place was on the plate.
+**System:** Since 2013, AB1234 has applied to new registrations. Recent overviews from Global License Plates and Plate Atlas say today's series does not show a region. Six-digit plates on older vehicles remain valid; matriculasdelmundo writes, the first two digits named the region. Until 2007, the name of the province or place was on the plate.
 
 **Dataset:** 97 entries, all historical. No code is documented as being passed on for new registrations.
 
@@ -579,7 +579,7 @@ Sources: [NI](../../sources/NI.md)
 - Unlisted two-digit prefixes of the six-digit plates are unused.
 - Province digits 1-7 and 9 only have one list source.
 - A complete list of place and province names printed up to 2007 is missing.
-- It is not proven whether AA–AI are still being awarded today.
+- It is not proven whether AA–AI are still being assigned today.
 
 Sources: [PA](../../sources/PA.md)
 
@@ -593,11 +593,11 @@ Sources: [PA](../../sources/PA.md)
 
 **Historical:** Until 1952 only serial numbers without area codes. From January 2, 1952 to 2000, the number was `SPM`.
 
-**975:** The INSEE code does not appear in the normal series. It is documented in the administrative series 1992–2008 and in a garage series. The German Wikipedia writes that a right field with `975` can be inserted. The English Wikipedia shows a North American sign with `975`. A consistent assignment of `975` for new registrations is therefore not proven; the entry is therefore set to `is_active: false`.
+**975:** The INSEE code does not appear in the normal series. It is documented in the administrative series 1992–2008 and in a garage series. The German Wikipedia writes that a right field with `975` can be inserted. The English Wikipedia shows a North American plate with `975`. A consistent assignment of `975` for new registrations is therefore not proven; the entry is therefore set to `is_active: false`.
 
 **Not recorded:** `D` in the old administrative series `D 1 SPM` (functional letter), `W` for garages, diplomatic and authority series.
 
-**Gaps:** It could not be officially clarified whether new signs today regularly have a right field with `975`. The `SPM … W` series for garages is only formulated as “would be reserved” in the French Wikipedia.
+**Gaps:** It could not be officially clarified whether new plates today regularly have a right field with `975`. The `SPM … W` series for garages is only formulated as “would be reserved” in the French Wikipedia.
 
 Sources: [PM](../../sources/PM.md)
 
@@ -618,7 +618,7 @@ The US Territories Wikipedia page claims the format is coded by municipality, bu
 ## Not included
 
 - MUNICIPAL, ESTATAL, MOTORA, ARRASTRE and similar inscriptions indicate the type of vehicle or the authority, not a municipality.
-- licenseplates.cc shows an example MU31005 under “Municipal”. This is an authority sign, not a community list.
+- licenseplates.cc shows an example MU31005 under “Municipal”. This is an authority plate, not a community list.
 
 ## Gaps
 
@@ -656,13 +656,13 @@ Sources: [SX](../../sources/SX.md)
 
 # Turks & Caicos Islands (TC)
 
-**Current:** Since December 2022, each inhabited island has its own sign. On the left is an island motif. For providenciales, the advertised island name is also occupied. The serial number is numeric.
+**Current:** Since December 2022, each inhabited island has its own plate. On the left is an island motif. For Providenciales, the spelled-out island name is also documented. The serial number is numeric.
 
-**Historical:** Prefix TC on older signs, territory, no single island. Around 2000 small corner symbols; an assignment to islands is not occupied.
+**Historical:** Prefix TC on older signs, territory, no single island. Around 2000 small corner symbols; an assignment to islands is not documented.
 
 **Gaps:**
 - Whether Grand Turk, North Caicos, Middle Caicos, Salt Cay and South Caicos print the island name in addition to the motif.
-- Awareness - meaning of the corner symbols of the series around 2000.
+- Meaning of the corner symbols of the series around 2000.
 
 Sources: [TC](../../sources/TC.md)
 
@@ -794,7 +794,7 @@ Sources: [VC](../../sources/VC.md)
 
 # British Virgin Islands (VG)
 
-**Current:** PV, CM, RT, TX and GV indicate the vehicle type. Many signs say “Virgin Islands”, not the name of the individual islands.
+**Current:** PV, CM, RT, TX and GV indicate the vehicle type. Many plates say “Virgin Islands”, not the name of the individual islands.
 
 **Historical:** VI 1995–1996 as a territory prefix. Before that, just numbers.
 
@@ -818,7 +818,7 @@ The first letter in the series denotes the island. Current format: C AB 123, T A
 
 ## Gaps
 
-- None. The island codes are listed in full on the Wikipedia page on shield history.
+- None. The island codes are listed in full on the Wikipedia page on plate history.
 
 Sources: [VI](../../sources/VI.md)
 
@@ -972,7 +972,7 @@ Sources: [VI](../../sources/VI.md)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cuba
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Cuba
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kuba)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kuba)
 - https://pt.wikipedia.org/wiki/Placas_de_identifica%C3%A7%C3%A3o_de_ve%C3%ADculos_em_Cuba
 - https://matriculasdelmundo.com/cuba.html
 - http://dna.nl/cuba.htm
@@ -1014,7 +1014,7 @@ Sources: [VI](../../sources/VI.md)
 
 # Sources GL
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - http://nrpl.dk/grl-1968.php
 - http://www.nrpl.dk/forum/viewtopic.php?f=34&t=2114
@@ -1128,7 +1128,7 @@ Sources: [VI](../../sources/VI.md)
 - https://dof.gob.mx/nota_detalle_popup.php?codigo=2049964
 - http://diariooficial.gob.mx/nota_detalle.php?codigo=2049964&fecha=07%2F02%2F2000
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mexico
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mexiko)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mexiko)
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_M%C3%A9xico
 - https://matriculasdelmundo.com/en/mexico.html
 - https://matriculasdelmundo.com/mexico.html
@@ -1170,8 +1170,8 @@ Sources: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
-- -https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
 - https://francoplaque.fr/site_html/spm.html
 - https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html
@@ -1365,7 +1365,7 @@ Sources: [VI](../../sources/VI.md)
 | BQ | E | prefix | letters | Sint Eustatius | Niederlande | yes | Passenger cars start with E. |
 | BQ | S | prefix | letters | Saba | Niederlande | yes | Passenger cars begin with S; R or D indicate the type of vehicle. |
 | BS | AD | prefix | letters | New Providence | Bahamas | yes | First prefix for New Providence since October 2016; additional letters if necessary. |
-| BS | AH | prefix | letters | New Providence | Bahamas | yes | 2017 Collection of AH signs at the Stadium and Carmichael Road offices on New Providence. |
+| BS | AH | prefix | letters | New Providence | Bahamas | yes | 2017 Collection of AH plates at the Stadium and Carmichael Road offices on New Providence. |
 | BS | AJ | prefix | letters | New Providence | Bahamas | yes | Documented example AJ 6766 with the inscription NEW PROVIDENCE. |
 | BS | AB | prefix | letters | Abaco | Bahamas | yes | Officially Abaco since 2016. |
 | BS | AN | prefix | letters | Andros | Bahamas | yes | Officially Andros since 2016. |
@@ -1385,14 +1385,14 @@ Sources: [VI](../../sources/VI.md)
 | BS | INAGUA | prefix | letters | Inagua | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
 | BS | LONG ISLAND | prefix | letters | Long Island | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
 | BS | SPANISH WELLS | prefix | letters | Spanish Wells | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
-| BS | Acklins | prefix | letters | Acklins | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | Berry Islands | prefix | letters | Berry Islands | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | Crooked Island | prefix | letters | Crooked Island | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | Mayaguana | prefix | letters | Mayaguana | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | Ragged Island | prefix | letters | Ragged Island | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | Rum Cay | prefix | letters | Rum Cay | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | San Salvador | prefix | letters | San Salvador | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| BS | NASSAU | prefix | letters | New Providence | Bahamas | no | Older signs said Nassau; current inscription NEW PROVIDENCE. |
+| BS | Acklins | prefix | letters | Acklins | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | Berry Islands | prefix | letters | Berry Islands | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | Crooked Island | prefix | letters | Crooked Island | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | Mayaguana | prefix | letters | Mayaguana | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | Ragged Island | prefix | letters | Ragged Island | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | Rum Cay | prefix | letters | Rum Cay | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | San Salvador | prefix | letters | San Salvador | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| BS | NASSAU | prefix | letters | New Providence | Bahamas | no | Older plates said Nassau; current inscription NEW PROVIDENCE. |
 | BS | F | prefix | letters | Grand Bahama | Bahamas | no | Historically before around 1990: Freeport. |
 | BS | WE | prefix | letters | Grand Bahama | Bahamas | no | Historically before around 1990: West End. |
 | BS | HI | prefix | letters | Harbour Island | Bahamas | no | Historically before around 1990. |
@@ -1435,63 +1435,63 @@ Sources: [VI](../../sources/VI.md)
 | CA | K | prefix | letters | Kings County | Prince Edward Island | no | Historical 1993–1997: first letter in the Anne of Green Gables series. County designation discontinued in 1997. After exhaustion, Queens also used formats with a leading Q and a number or additional letter. |
 | CA | P | prefix | letters | Prince County | Prince Edward Island | no | Historical 1993–1997: first letter in the Anne of Green Gables series. County designation discontinued in 1997. After exhaustion, Queens also used formats with a leading Q and a number or additional letter. |
 | CA | Q | prefix | letters | Queens County | Prince Edward Island | no | Historical 1993–1997: first letter in the Anne of Green Gables series. County designation discontinued in 1997. After exhaustion, Queens also used formats with a leading Q and a number or additional letter. |
-| CA | 01 | embedded | numbers | Boucherville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 02 | embedded | numbers | Longueuil | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 04 | embedded | numbers | Cowansville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 05 | embedded | numbers | Montréal (Est) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 06 | embedded | numbers | Joliette | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 07 | embedded | numbers | Lachute | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 08 | embedded | numbers | Laval | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 09 | embedded | numbers | Matane | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 10 | embedded | numbers | Mont-Joli | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 11 | embedded | numbers | Montréal (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 12 | embedded | numbers | Montréal (Ouest) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 13 | embedded | numbers | Rivière-du-Loup | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 14 | embedded | numbers | Saint-Eustache | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 15 | embedded | numbers | Saint-Jérôme | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 16 | embedded | numbers | Sorel-Tracy | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 17 | embedded | numbers | Terrebonne | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 18 | embedded | numbers | Thetford Mines | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 19 | embedded | numbers | Victoriaville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 20 | embedded | numbers | Alma | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 21 | embedded | numbers | Baie-Comeau | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 22 | embedded | numbers | Beauharnois | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 23 | embedded | numbers | Beloeil | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 24 | embedded | numbers | Saint-Bruno-de-Montarville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 25 | embedded | numbers | Québec (Charlesbourg) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 26 | embedded | numbers | Châteauguay | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 27 | embedded | numbers | Saguenay (La Baie) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 28 | embedded | numbers | Dolbeau-Mistassini | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 29 | embedded | numbers | Drummondville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 30 | embedded | numbers | Québec (Beauport) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 31 | embedded | numbers | Gaspé | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 32 | embedded | numbers | Repentigny (Repentigny) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 33 | embedded | numbers | Granby | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 34 | embedded | numbers | Gatineau (Hull) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 35 | embedded | numbers | Lévis (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 36 | embedded | numbers | Québec (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 37 | embedded | numbers | Rimouski | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 38 | embedded | numbers | Québec (Sainte-Foy–Sillery) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 39 | embedded | numbers | Saint-Hyacinthe | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 40 | embedded | numbers | Trois-Rivières | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 41 | embedded | numbers | Saint-Jean-sur-Richelieu | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 42 | embedded | numbers | Shawinigan | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 43 | embedded | numbers | Sherbrooke | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 44 | embedded | numbers | Salaberry-de-Valleyfield | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 45 | embedded | numbers | Amos | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 46 | embedded | numbers | Chibougamau | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 47 | embedded | numbers | Matagami | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 48 | embedded | numbers | Rouyn-Noranda (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 49 | embedded | numbers | Val-d'Or | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 50 | embedded | numbers | La Tuque | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 51 | embedded | numbers | Saguenay (Jonquière) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 52 | embedded | numbers | Saguenay (Chicoutimi) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 53 | embedded | numbers | Sept-Îles | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 54 | embedded | numbers | Sainte-Thérèse | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 55 | embedded | numbers | Gatineau (Gatineau) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 56 | embedded | numbers | Repentigny (Le Gardeur) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
-| CA | 57 | embedded | numbers | Vaudreuil-Dorion | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the sign; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 01 | embedded | numbers | Boucherville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 02 | embedded | numbers | Longueuil | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 04 | embedded | numbers | Cowansville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 05 | embedded | numbers | Montréal (Est) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 06 | embedded | numbers | Joliette | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 07 | embedded | numbers | Lachute | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 08 | embedded | numbers | Laval | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 09 | embedded | numbers | Matane | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 10 | embedded | numbers | Mont-Joli | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 11 | embedded | numbers | Montréal (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 12 | embedded | numbers | Montréal (Ouest) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 13 | embedded | numbers | Rivière-du-Loup | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 14 | embedded | numbers | Saint-Eustache | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 15 | embedded | numbers | Saint-Jérôme | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 16 | embedded | numbers | Sorel-Tracy | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 17 | embedded | numbers | Terrebonne | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 18 | embedded | numbers | Thetford Mines | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 19 | embedded | numbers | Victoriaville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 20 | embedded | numbers | Alma | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 21 | embedded | numbers | Baie-Comeau | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 22 | embedded | numbers | Beauharnois | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 23 | embedded | numbers | Beloeil | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 24 | embedded | numbers | Saint-Bruno-de-Montarville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 25 | embedded | numbers | Québec (Charlesbourg) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 26 | embedded | numbers | Châteauguay | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 27 | embedded | numbers | Saguenay (La Baie) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 28 | embedded | numbers | Dolbeau-Mistassini | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 29 | embedded | numbers | Drummondville | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 30 | embedded | numbers | Québec (Beauport) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 31 | embedded | numbers | Gaspé | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 32 | embedded | numbers | Repentigny (Repentigny) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 33 | embedded | numbers | Granby | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 34 | embedded | numbers | Gatineau (Hull) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 35 | embedded | numbers | Lévis (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 36 | embedded | numbers | Québec (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 37 | embedded | numbers | Rimouski | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 38 | embedded | numbers | Québec (Sainte-Foy–Sillery) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 39 | embedded | numbers | Saint-Hyacinthe | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 40 | embedded | numbers | Trois-Rivières | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 41 | embedded | numbers | Saint-Jean-sur-Richelieu | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 42 | embedded | numbers | Shawinigan | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 43 | embedded | numbers | Sherbrooke | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 44 | embedded | numbers | Salaberry-de-Valleyfield | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 45 | embedded | numbers | Amos | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 46 | embedded | numbers | Chibougamau | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 47 | embedded | numbers | Matagami | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 48 | embedded | numbers | Rouyn-Noranda (Centre-ville) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 49 | embedded | numbers | Val-d'Or | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 50 | embedded | numbers | La Tuque | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 51 | embedded | numbers | Saguenay (Jonquière) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 52 | embedded | numbers | Saguenay (Chicoutimi) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 53 | embedded | numbers | Sept-Îles | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 54 | embedded | numbers | Sainte-Thérèse | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 55 | embedded | numbers | Gatineau (Gatineau) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 56 | embedded | numbers | Repentigny (Le Gardeur) | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
+| CA | 57 | embedded | numbers | Vaudreuil-Dorion | Québec | no | Historically: Taxi agglomeration. From 1977 the two numbers after the taxi prefix appeared on the plate; from 1979 format T and six digits. Issuance of the T-plates ended on October 10, 2020, exchange until March 31, 2021. The zone often included neighboring communities. |
 | CA | A | prefix | letters | Whitehorse | Yukon | no | Historical 1976–1981: first letter indicated the place of issue in Whitehorse. 1976–1977 format A 123, 1978–1981 format AB-12. From 1982 no place letters. |
 | CA | B | prefix | letters | Whitehorse | Yukon | no | Historical 1976–1981: first letter indicated the place of issue in Whitehorse. 1976–1977 format A 123, 1978–1981 format AB-12. From 1982 no place letters. |
 | CA | C | prefix | letters | Whitehorse | Yukon | no | Historical 1976–1981: first letter indicated the place of issue in Whitehorse. 1976–1977 format A 123, 1978–1981 format AB-12. From 1982 no place letters. |
@@ -1515,14 +1515,14 @@ Sources: [VI](../../sources/VI.md)
 | CA | A | prefix | letters | Victoria | British Columbia | no | Historical 1948: Prefix according to the Motor Vehicle Branch allocation list for Victoria (A1–A3000). allaboutlicenseplates generally assigns A 1948 to Vancouver Island. |
 | CA | J | prefix | letters | Vancouver | British Columbia | no | Historical 1948: Prefix according to the allocation list for Vancouver (J1-J9999). |
 | CA | W | prefix | letters | New Westminster | British Columbia | no | Historical 1948: Prefix according to the allocation list for New Westminster (W1-W2500). |
-| CA | A | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | E | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | H | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | J | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | K | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | P | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | R | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
-| CA | S | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The signs continued to be used with tabs in 1953 and 1954. |
+| CA | A | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | E | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | H | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | J | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | K | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | P | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | R | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
+| CA | S | prefix | letters | Vancouver | British Columbia | no | Historical 1952–1954: Totem series letter prefix issued exclusively to Vancouver. The plates continued to be used with tabs in 1953 and 1954. |
 | CA | A | embedded | letters | New Westminster | British Columbia | no | Historical 1952-1954: Letter as second character, format 1A-1 to 9A-999, New Westminster office. |
 | CA | E | embedded | letters | New Westminster | British Columbia | no | Historical 1952-1954: Letter as second character, New Westminster office. |
 | CA | J | embedded | letters | Chilliwack | British Columbia | no | Historical 1952-1954: Letter as second character, Chilliwack Office (1J-6J). |
@@ -1543,7 +1543,7 @@ Sources: [VI](../../sources/VI.md)
 | CA | J | prefix | letters | Southern Alberta | Alberta | no | Historical 1965: first letter of the JA–JZ series for southern Alberta. A Canadian Press story from 1965 confirms J for southern Alberta. It is not proven whether 1968 and 1971 had the same meaning. |
 | CA | K | prefix | letters | Calgary | Alberta | no | Historical 1965: first letter of the KA–KZ series for Calgary. A Canadian Press report from 1965 confirms K for Calgary. It is not proven whether 1968 and 1971 had the same meaning. |
 | CA | L | prefix | letters | Edmonton | Alberta | no | Historical 1965: first letter of the LA–LZ series for Edmonton. A Canadian Press story from 1965 confirms L for Edmonton. It is not proven whether 1968 and 1971 had the same meaning. |
-| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus, school and special transport: prefix before B, example SJB. Taxi: after the T, example TSJ, embedded there. SEA TAXI: to SE, example SEA. Private plates ABC-123 do not carry a provincial code. |
+| CR | SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, school and special transport: prefix before B, example SJB. Taxi: after the T, example TSJ, embedded there. SEETAXI: after SE, example SEA. Private plates ABC-123 carry no province code. |
 | CR | A | prefix | letters | Alajuela | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B, example AB. Taxi: to T. SEETAXI: to SE, example SEA. Private plates ABC-123 do not carry a provincial code. |
 | CR | C | prefix | letters | Cartago | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B. Taxi: to T. SEETAXI: to SE. Private plates ABC-123 do not carry a provincial code. |
 | CR | H | prefix | letters | Heredia | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B. Taxi: to T. SEETAXI: to SE. Private plates ABC-123 do not carry a provincial code. |
@@ -1630,14 +1630,14 @@ Sources: [VI](../../sources/VI.md)
 | GL | 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historical: Subsequent series, mentioned at dna.nl and in the ROADPOL guide 2023. |
 | GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. Saint-Barthélemy and Saint-Martin also carried 971 as part of Guadeloupe. Their own series are listed under BL and MF. |
 | GP | 971 | suffix | numbers | Guadeloupe | Frankreich | no | From 1950 until 13 October 2009 at the end of the number, for example 1 A 971. Last normal series according to Francoplaque: 891 BAP 971. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
-| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Wikipedia spelling. |
-| HT | Nord | suffix | letters | Nord | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Artibonite | suffix | letters | Artibonite | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black stripe. Example: Edition in Saint-Marc carried Artibonite. |
-| HT | Centre | suffix | letters | Centre | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. Wikipedia spelling. |
+| HT | Nord | suffix | letters | Nord | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. |
+| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. |
+| HT | Artibonite | suffix | letters | Artibonite | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black stripe. Example: Issuance in Saint-Marc carried Artibonite. |
+| HT | Centre | suffix | letters | Centre | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. |
 | HT | Ouest | suffix | letters | Ouest | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black stripe. Photo 2007: Plateshack writes “Quest”. |
-| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Sud | suffix | letters | Sud | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. |
+| HT | Sud | suffix | letters | Sud | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black strip. |
 | HT | Grand Anse | suffix | letters | Grand Anse | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black stripe. Wikipedia writes Grand Anse; OpenVan Grand'Anse. |
 | HT | Nippes | suffix | letters | Nippes | Haiti | no | Historical series 2006–2013, issued from 2007: department name at the bottom on a black stripe. OpenVan lists bric-a-brac; the DGI began issuing in Miragoâne in 2008. Wikipedia does not mention Nippes in the list of names. |
 | JM | A | prefix | letters | Kingston | Jamaika | no | Historically until 1973, first letter of the parish. Kingston, Saint Andrew and Manchester had multiple letters. |
@@ -1672,98 +1672,98 @@ Sources: [VI](../../sources/VI.md)
 | MF | ZBA | embedded | letters | Saint-Martin | Frankreich | no | Historical August 25, 2006 to May 31, 2010, series 11 ZBA 971 to 500 ZBJ 971. |
 | MQ | 972 | blue_band_right | numbers | Martinique | Frankreich | yes | SIV since 15 April 2009, format AB-123-CD. The territorial identifier is compulsory and freely selectable, on the right in the blue band. The plate follows the French system. No municipality identifier in the normal series. |
 | MQ | 972 | suffix | numbers | Martinique | Frankreich | no | From 1950 until 13 October 2009 at the end of the number, for example 1 A 972. Last normal series according to Francoplaque: 489 BCQ 972. Since October 1996, 9 and 7 could be stacked. Being phased out on vehicles that were not rewritten to the SIV. |
-| MX | 01 | suffix | numbers | Aguascalientes | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 01 | suffix | numbers | Aguascalientes | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | AGS | suffix | letters | Aguascalientes | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | AS | suffix | letters | Aguascalientes | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 02 | suffix | numbers | Baja California | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 02 | suffix | numbers | Baja California | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | BC | suffix | letters | Baja California | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
-| MX | 03 | suffix | numbers | Baja California Sur | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 03 | suffix | numbers | Baja California Sur | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | BCS | suffix | letters | Baja California Sur | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | BS | suffix | letters | Baja California Sur | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 04 | suffix | numbers | Campeche | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 04 | suffix | numbers | Campeche | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | CAMP | suffix | letters | Campeche | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CC | suffix | letters | Campeche | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 05 | suffix | numbers | Coahuila | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 05 | suffix | numbers | Coahuila | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | COAH | suffix | letters | Coahuila | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CL | suffix | letters | Coahuila | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 06 | suffix | numbers | Colima | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 06 | suffix | numbers | Colima | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | COL | suffix | letters | Colima | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CM | suffix | letters | Colima | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. The same Opción 2 abbreviation is in the standard for both Colima and Ciudad de México. |
-| MX | 07 | suffix | numbers | Chiapas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 07 | suffix | numbers | Chiapas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | CHIS | suffix | letters | Chiapas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CS | suffix | letters | Chiapas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 08 | suffix | numbers | Chihuahua | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 08 | suffix | numbers | Chihuahua | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | CHIH | suffix | letters | Chihuahua | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CH | suffix | letters | Chihuahua | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 09 | suffix | numbers | Ciudad de México | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 09 | suffix | numbers | Ciudad de México | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | CDMX | suffix | letters | Ciudad de México | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | CM | suffix | letters | Ciudad de México | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. The same Opción 2 abbreviation is in the standard for both Colima and Ciudad de México. |
-| MX | 10 | suffix | numbers | Durango | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 10 | suffix | numbers | Durango | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | DGO | suffix | letters | Durango | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | DG | suffix | letters | Durango | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 11 | suffix | numbers | Guanajuato | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 11 | suffix | numbers | Guanajuato | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | GTO | suffix | letters | Guanajuato | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | GT | suffix | letters | Guanajuato | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 12 | suffix | numbers | Guerrero | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 12 | suffix | numbers | Guerrero | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | GRO | suffix | letters | Guerrero | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | GR | suffix | letters | Guerrero | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 13 | suffix | numbers | Hidalgo | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 13 | suffix | numbers | Hidalgo | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | HGO | suffix | letters | Hidalgo | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | HG | suffix | letters | Hidalgo | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 14 | suffix | numbers | Jalisco | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 14 | suffix | numbers | Jalisco | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | JAL | suffix | letters | Jalisco | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | JC | suffix | letters | Jalisco | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 15 | suffix | numbers | Estado de México | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 15 | suffix | numbers | Estado de México | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | MEX | suffix | letters | Estado de México | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | MC | suffix | letters | Estado de México | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 16 | suffix | numbers | Michoacán | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 16 | suffix | numbers | Michoacán | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | MICH | suffix | letters | Michoacán | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | MN | suffix | letters | Michoacán | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 17 | suffix | numbers | Morelos | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 17 | suffix | numbers | Morelos | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | MOR | suffix | letters | Morelos | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | MS | suffix | letters | Morelos | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 18 | suffix | numbers | Nayarit | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 18 | suffix | numbers | Nayarit | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | NAY | suffix | letters | Nayarit | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | NT | suffix | letters | Nayarit | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 19 | suffix | numbers | Nuevo León | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 19 | suffix | numbers | Nuevo León | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | NL | suffix | letters | Nuevo León | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
-| MX | 20 | suffix | numbers | Oaxaca | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 20 | suffix | numbers | Oaxaca | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | OAX | suffix | letters | Oaxaca | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | OC | suffix | letters | Oaxaca | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 21 | suffix | numbers | Puebla | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 21 | suffix | numbers | Puebla | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | PUE | suffix | letters | Puebla | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | PL | suffix | letters | Puebla | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 22 | suffix | numbers | Querétaro | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 22 | suffix | numbers | Querétaro | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | QRO | suffix | letters | Querétaro | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | QT | suffix | letters | Querétaro | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 23 | suffix | numbers | Quintana Roo | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 23 | suffix | numbers | Quintana Roo | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | Q R | suffix | letters | Quintana Roo | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. Normally printed with spaces. |
 | MX | QR | suffix | letters | Quintana Roo | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 24 | suffix | numbers | San Luis Potosí | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 24 | suffix | numbers | San Luis Potosí | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | SLP | suffix | letters | San Luis Potosí | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | SP | suffix | letters | San Luis Potosí | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 25 | suffix | numbers | Sinaloa | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 25 | suffix | numbers | Sinaloa | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | SIN | suffix | letters | Sinaloa | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | SL | suffix | letters | Sinaloa | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 26 | suffix | numbers | Sonora | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 26 | suffix | numbers | Sonora | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | SON | suffix | letters | Sonora | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | SR | suffix | letters | Sonora | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 27 | suffix | numbers | Tabasco | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 27 | suffix | numbers | Tabasco | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | TAB | suffix | letters | Tabasco | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | TC | suffix | letters | Tabasco | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 28 | suffix | numbers | Tamaulipas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 28 | suffix | numbers | Tamaulipas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | TAMP | suffix | letters | Tamaulipas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | TS | suffix | letters | Tamaulipas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 29 | suffix | numbers | Tlaxcala | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 29 | suffix | numbers | Tlaxcala | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | TLAX | suffix | letters | Tlaxcala | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | TL | suffix | letters | Tlaxcala | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 30 | suffix | numbers | Veracruz | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 30 | suffix | numbers | Veracruz | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | VER | suffix | letters | Veracruz | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | VZ | suffix | letters | Veracruz | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 31 | suffix | numbers | Yucatán | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 31 | suffix | numbers | Yucatán | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | YUC | suffix | letters | Yucatán | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | YN | suffix | letters | Yucatán | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
-| MX | 32 | suffix | numbers | Zacatecas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the sign, usually at the bottom next to the state name. Not part of the serial number. |
+| MX | 32 | suffix | numbers | Zacatecas | México | yes | Federal Fiscal Code. Listed as column D in the NOM-EM-001-SCT-2-2000, since the system around 1998/2000 on the plate, usually at the bottom next to the state name. Not part of the serial number. |
 | MX | ZAC | suffix | letters | Zacatecas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 1. The standard allows name or abbreviation. |
 | MX | ZS | suffix | letters | Zacatecas | México | yes | NOM-001-SCT-2-2016, Table 5.1.4.2, Opción 2, RENAPO catalog. The standard allows name or abbreviation. |
 | MX | DF | suffix | letters | Ciudad de México | México | no | Historical. Abbreviation of the Federal District until it was renamed in 2016. In the NOM from 2000 it was still DF, code 09. |
@@ -1789,37 +1789,37 @@ Sources: [VI](../../sources/VI.md)
 | MX | OX | suffix | letters | Oaxaca | México | no | Historical. Abbreviation column C of NOM-EM-001-SCT-2-2000 for new plate changes. Replaced in the NOM 2016 by another RENAPO abbreviation, unless it remains the same. |
 | MX | TX | suffix | letters | Tlaxcala | México | no | Historical. Abbreviation column C of NOM-EM-001-SCT-2-2000 for new plate changes. Replaced in the NOM 2016 by another RENAPO abbreviation, unless it remains the same. |
 | MX | TB | suffix | letters | Tabasco | México | no | Historical. Abbreviation column C of NOM-EM-001-SCT-2-2000 for new plate changes. Replaced in the NOM 2016 by another RENAPO abbreviation, unless it remains the same. |
-| MX | AG | prefix | letters | Aguascalientes | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | BC | prefix | letters | Baja California | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | CA | prefix | letters | Campeche | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | CH | prefix | letters | Chihuahua | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | CI | prefix | letters | Coahuila | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | CO | prefix | letters | Colima | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | CS | prefix | letters | Chiapas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | DF | prefix | letters | Ciudad de México | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | DO | prefix | letters | Durango | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | GN | prefix | letters | Guanajuato | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | GR | prefix | letters | Guerrero | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | HD | prefix | letters | Hidalgo | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | JA | prefix | letters | Jalisco | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | MI | prefix | letters | Michoacán | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | MO | prefix | letters | Morelos | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | MX | prefix | letters | Estado de México | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | NA | prefix | letters | Nayarit | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | NL | prefix | letters | Nuevo León | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | OX | prefix | letters | Oaxaca | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | PA | prefix | letters | Puebla | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | QE | prefix | letters | Querétaro | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | QR | prefix | letters | Quintana Roo | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | SI | prefix | letters | Sinaloa | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | SL | prefix | letters | San Luis Potosí | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | SO | prefix | letters | Sonora | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | TB | prefix | letters | Tabasco | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | TS | prefix | letters | Tamaulipas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | TX | prefix | letters | Tlaxcala | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | VZ | prefix | letters | Veracruz | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | YU | prefix | letters | Yucatán | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
-| MX | ZA | prefix | letters | Zacatecas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is ​​documented for Baja California Sur in this edition. |
+| MX | AG | prefix | letters | Aguascalientes | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | BC | prefix | letters | Baja California | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | CA | prefix | letters | Campeche | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | CH | prefix | letters | Chihuahua | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | CI | prefix | letters | Coahuila | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | CO | prefix | letters | Colima | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | CS | prefix | letters | Chiapas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | DF | prefix | letters | Ciudad de México | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | DO | prefix | letters | Durango | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | GN | prefix | letters | Guanajuato | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | GR | prefix | letters | Guerrero | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | HD | prefix | letters | Hidalgo | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | JA | prefix | letters | Jalisco | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | MI | prefix | letters | Michoacán | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | MO | prefix | letters | Morelos | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | MX | prefix | letters | Estado de México | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | NA | prefix | letters | Nayarit | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | NL | prefix | letters | Nuevo León | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | OX | prefix | letters | Oaxaca | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | PA | prefix | letters | Puebla | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | QE | prefix | letters | Querétaro | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | QR | prefix | letters | Quintana Roo | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | SI | prefix | letters | Sinaloa | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | SL | prefix | letters | San Luis Potosí | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | SO | prefix | letters | Sonora | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | TB | prefix | letters | Tabasco | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | TS | prefix | letters | Tamaulipas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | TX | prefix | letters | Tlaxcala | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | VZ | prefix | letters | Veracruz | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | YU | prefix | letters | Yucatán | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
+| MX | ZA | prefix | letters | Zacatecas | México | no | Historical 1954–55. Two letters, stacked on the left. Observed series at Turnbull, compared with the prefix list from the Diario Oficial. No prefix is documented for Baja California Sur in this edition. |
 | MX | A | prefix | letters | Aguascalientes | México | no | Historical 1960–61. Mnemonic prefix, apart from the Federal District. Observed series at Turnbull. Single collector source. |
 | MX | A4 | prefix | alphanumeric | Baja California Sur | México | no | Historical 1960–61. Mnemonic prefix, apart from the Federal District. Observed series at Turnbull. Single collector source. |
 | MX | B | prefix | letters | Baja California | México | no | Historical 1960–61. Mnemonic prefix, apart from the Federal District. Observed series at Turnbull. Single collector source. |
@@ -1882,29 +1882,29 @@ Sources: [VI](../../sources/VI.md)
 | MX | V | suffix | letters | Veracruz | México | no | Historically 1962–63 as a suffix. The same abbreviations 1964–65 again as a prefix. Observed series at Turnbull. Single collector source. The Federal District remained purely numerical. |
 | MX | Y | suffix | letters | Yucatán | México | no | Historically 1962–63 as a suffix. The same abbreviations 1964–65 again as a prefix. Observed series at Turnbull. Single collector source. The Federal District remained purely numerical. |
 | MX | Z | suffix | letters | Zacatecas | México | no | Historically 1962–63 as a suffix. The same abbreviations 1964–65 again as a prefix. Observed series at Turnbull. Single collector source. The Federal District remained purely numerical. |
-| MX | A | prefix | letters | Aguascalientes | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940 and 1942–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | B | prefix | letters | Baja California | México | no | Historical 1940–1953, passenger car. Observed 1940–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | C | prefix | letters | Coahuila | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1942, 1943, 1945 and 1947–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | D | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940–1949. From 1951, the DF again used purely numerical passenger car series. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | E | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940, 1943, 1945 and 1947. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | F | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940, 1941, 1943, 1944, 1947 and 1950. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Historical 1940–1953, passenger car. Shared prefix. Observed for both states, including: 1947–1950. The origin of an individual sign is often indistinguishable. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | H | prefix | letters | Hidalgo | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1941 and 1949–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | J | prefix | letters | Jalisco | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940-1942, 1944-1947 and 1950-1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | K | prefix | letters | Chihuahua | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1941–1953. Only assumed for 1940, this assumption has not been adopted. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | L | prefix | letters | Nuevo León | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1941, 1946-1950, 1952 and 1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | M | prefix | letters | Estado de México | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1941, 1943-1945, 1947-1951 and 1953. Only assumed for 1940. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | N | prefix | letters | Nayarit | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940-1942, 1944-1946 and 1949-1950. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | O | prefix | letters | Oaxaca | México | no | Historical 1940–1953, passenger car. Observed in 1947 and 1950-1951 and 1953. Not seen for 1940-1946. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Historical 1940–1953, passenger car. Shared prefix. Both states are observed with P, Puebla in the low number range, San Luis Potosí in the high number range. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Historical 1940–1953, passenger car. Shared prefix. Querétaro observed in 1951–1952, Quintana Roo in 1952 with Q10-033. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | S | prefix | letters | Sonora | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940–1943 and 1947–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | T | prefix | letters | Tamaulipas | México | no | Historical 1940–1953, passenger car. Observed 1940–1953. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | U | prefix | letters | Durango | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1942–1953. Only assumed for 1940–1941. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | V | prefix | letters | Chiapas / Veracruz | México | no | Historical 1940–1953, passenger car. Shared prefix. Chiapas observed in 1949, Veracruz in 1948 and 1951. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | X | prefix | letters | Sinaloa | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1942–1946 and 1949–1951. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Historical 1940–1953, passenger car. Shared prefix. Morelos, Colima, Yucatán and Campeche are observed with Y in individual years. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
-| MX | Z | prefix | letters | Michoacán / Zacatecas / Tlaxcala | México | no | Historical 1940–1953, passenger car. Shared prefix. Michoacán, Zacatecas and Tlaxcala are observed with Z in individual years. Source: Turnbull. For 1940-1946 the state name was missing from the sign. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | A | prefix | letters | Aguascalientes | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940 and 1942–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | B | prefix | letters | Baja California | México | no | Historical 1940–1953, passenger car. Observed 1940–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | C | prefix | letters | Coahuila | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1942, 1943, 1945 and 1947–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | D | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940–1949. From 1951, the DF again used purely numerical passenger car series. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | E | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940, 1943, 1945 and 1947. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | F | prefix | letters | Ciudad de México | México | no | Historical 1940–1953, passenger car. Observed for the Federal District, among others. 1940, 1941, 1943, 1944, 1947 and 1950. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Historical 1940–1953, passenger car. Shared prefix. Observed for both states, including: 1947–1950. The origin of an individual plate is often indistinguishable. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | H | prefix | letters | Hidalgo | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1941 and 1949–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | J | prefix | letters | Jalisco | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940-1942, 1944-1947 and 1950-1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | K | prefix | letters | Chihuahua | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1941–1953. Only assumed for 1940, this assumption has not been adopted. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | L | prefix | letters | Nuevo León | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940, 1941, 1946-1950, 1952 and 1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | M | prefix | letters | Estado de México | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1941, 1943-1945, 1947-1951 and 1953. Only assumed for 1940. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | N | prefix | letters | Nayarit | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940-1942, 1944-1946 and 1949-1950. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | O | prefix | letters | Oaxaca | México | no | Historical 1940–1953, passenger car. Observed in 1947 and 1950-1951 and 1953. Not seen for 1940-1946. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Historical 1940–1953, passenger car. Shared prefix. Both states are observed with P, Puebla in the low number range, San Luis Potosí in the high number range. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Historical 1940–1953, passenger car. Shared prefix. Querétaro observed in 1951–1952, Quintana Roo in 1952 with Q10-033. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | S | prefix | letters | Sonora | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1940–1943 and 1947–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | T | prefix | letters | Tamaulipas | México | no | Historical 1940–1953, passenger car. Observed 1940–1953. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | U | prefix | letters | Durango | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1942–1953. Only assumed for 1940–1941. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | V | prefix | letters | Chiapas / Veracruz | México | no | Historical 1940–1953, passenger car. Shared prefix. Chiapas observed in 1949, Veracruz in 1948 and 1951. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | X | prefix | letters | Sinaloa | México | no | Historical 1940–1953, passenger car. Observed, among other things, 1942–1946 and 1949–1951. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Historical 1940–1953, passenger car. Shared prefix. Morelos, Colima, Yucatán and Campeche are observed with Y in individual years. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
+| MX | Z | prefix | letters | Michoacán / Zacatecas / Tlaxcala | México | no | Historical 1940–1953, passenger car. Shared prefix. Michoacán, Zacatecas and Tlaxcala are observed with Z in individual years. Source: Turnbull. For 1940-1946 the state name was missing from the plate. Baja California Sur and Tabasco are unknown. I, R and W are spotted but not assigned to any state. |
 | MX | AA | prefix | letters | Aguascalientes | México | yes | Current series of state private passenger cars, format AAA-999-A. The first two letters follow the series assigned in NOM-001-SCT-2-2016. Ciudad de México does not use these letter groups. I, Ñ, O and Q are excluded. |
 | MX | AB | prefix | letters | Aguascalientes | México | yes | Current series of state private passenger cars, format AAA-999-A. The first two letters follow the series assigned in NOM-001-SCT-2-2016. Ciudad de México does not use these letter groups. I, Ñ, O and Q are excluded. |
 | MX | AC | prefix | letters | Aguascalientes | México | yes | Current series of state private passenger cars, format AAA-999-A. The first two letters follow the series assigned in NOM-001-SCT-2-2016. Ciudad de México does not use these letter groups. I, Ñ, O and Q are excluded. |
@@ -42145,104 +42145,104 @@ Sources: [VI](../../sources/VI.md)
 | PA | 7 | prefix | numbers | Los Santos | Panamá | no | Historically from 1977 as a leading provincial digit, formats such as 1-23456 and 1AB2345. The complete list 1-9 is only available at authorandbookinfo.com; there Veraguas is prescribed as Vereguas. |
 | PA | 8 | prefix | numbers | Panamá | Panamá | no | Historically from 1977 as a leading provincial digit, formats such as 1-23456 and 1AB2345. Global License Plates confirms 8 for the province of Panama as of 1977. |
 | PA | 9 | prefix | numbers | Veraguas | Panamá | no | Historically from 1977 as a leading provincial digit, formats such as 1-23456 and 1AB2345. The complete list 1-9 is only available at authorandbookinfo.com; there Veraguas is prescribed as Vereguas. |
-| PA | 00 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 01 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 02 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 03 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 04 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 05 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 06 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 07 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 08 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 09 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 10 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 11 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 12 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 13 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 14 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 15 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 16 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 17 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 18 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 19 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 20 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 21 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 22 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 23 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 24 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 25 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 26 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 27 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 28 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 29 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 30 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 31 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 32 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 33 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 34 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 35 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 36 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 37 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 38 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 39 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 40 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 41 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 42 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 43 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 44 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 45 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 46 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 47 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 48 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 49 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 50 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 51 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 52 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 53 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 54 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 55 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 56 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 57 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 58 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 59 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 60 | prefix | numbers | Bocas del Toro | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 62 | prefix | numbers | Coclé | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 63 | prefix | numbers | Coclé | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 66 | prefix | numbers | Colón | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 70 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 79 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 80 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 84 | prefix | numbers | Herrera | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 90 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 91 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 92 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 93 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 94 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 95 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 96 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 97 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 98 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | 99 | prefix | numbers | Darién | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of approval. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
-| PA | AA | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AB | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AC | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AD | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AE | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AF | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AG | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AH | prefix | letters | San Miguelito | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
-| PA | AI | prefix | letters | San Miguelito | Panamá | no | March 2013: The RUVM announced that the letters denote the admission district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | 00 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 01 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 02 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 03 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 04 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 05 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 06 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 07 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 08 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 09 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 10 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 11 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 12 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 13 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 14 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 15 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 16 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 17 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 18 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 19 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 20 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 21 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 22 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 23 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 24 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 25 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 26 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 27 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 28 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 29 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 30 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 31 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 32 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 33 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 34 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 35 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 36 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 37 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 38 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 39 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 40 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 41 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 42 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 43 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 44 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 45 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 46 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 47 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 48 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 49 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 50 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 51 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 52 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 53 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 54 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 55 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 56 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 57 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 58 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 59 | prefix | numbers | Panamá | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 60 | prefix | numbers | Bocas del Toro | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 62 | prefix | numbers | Coclé | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 63 | prefix | numbers | Coclé | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 66 | prefix | numbers | Colón | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 70 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 79 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 80 | prefix | numbers | Chiriquí | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 84 | prefix | numbers | Herrera | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 90 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 91 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 92 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 93 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 94 | prefix | numbers | Los Santos | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 95 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 96 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 97 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 98 | prefix | numbers | Veraguas | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | 99 | prefix | numbers | Darién | Panamá | no | Historical. On six-digit plates, the first two digits indicate the province of registration. List of LPGA/ROADPOL 2023. No longer for new registrations since 2013; older vehicles retain the format. |
+| PA | AA | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AB | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AC | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AD | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AE | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AF | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AG | prefix | letters | Panamá | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AH | prefix | letters | San Miguelito | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
+| PA | AI | prefix | letters | San Miguelito | Panamá | no | March 2013: The RUVM announced that the letters denote the registration district. Distrito de Panama AA0001 to AG9999, San Miguelito AH and AI. Later series like ET are not documented as being assigned to any district. It is not confirmed whether the pairs will be reassigned today. |
 | PA | DAVID | suffix | letters | David | Chiriquí | no | Historical. On a plate from 1968, the registration location DAVID is written at the bottom of the plate. A complete list of spelled out place or province names up to 2007 is not available. |
 | PM | SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | yes | Since December 7, 2000: SPM, then one to three digits and a serial letter (e.g. SPM 1 A). Denotes the entire local authority, not Saint-Pierre or Miquelon-Langlade separately. Deviation from the French format 000 A 975 because the residents wanted to keep SPM. |
 | PM | SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Historically from January 2, 1952 to 2000: one to four digits, then SPM (e.g. 9287 SPM). |
 | PM | 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Historical: Area code in special series, not in the normal SPM series. Administrative Series January 2, 1992 to December 31, 2008 in format 975D-1001A. Garage series assigned suffix 975 (0409 W 975, observed 2011). 975N-1265A photographed in Saint-Pierre. |
-| TC | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Historical territory prefix, including 1978 and on older rental and commercial vehicle signs. |
-| TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif on the left: cactus. |
-| TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif left: beach; Example sign 19532 states the island name. |
-| TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif on the left: green fields. |
-| TC | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif left: basket weaving. |
-| TC | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif left: salt pans. |
-| TC | South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | yes | Island-specific sign since December 2022; Motif on the left: lobster. |
+| TC | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Historical territory prefix, including 1978 and on older rental and commercial vehicle plates. |
+| TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: cactus. |
+| TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: beach; Example plate 19532 states the island name. |
+| TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: green fields. |
+| TC | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: basket weaving. |
+| TC | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif left: salt pans. |
+| TC | South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | yes | Island-specific plate since December 2022; Motif on the left: lobster. |
 | US | 1 | prefix | numbers | Jefferson County | Alabama | yes | County number at the beginning of the serial number. Since 1941 in use; 1976–1981 statewide series without a county number, then county codes again. Current standard plates still county-coded. |
 | US | 2 | prefix | numbers | Mobile County | Alabama | yes | County number at the beginning of the serial number. Since 1941 in use; 1976–1981 statewide series without a county number, then county codes again. Current standard plates still county-coded. |
 | US | 3 | prefix | numbers | Montgomery County | Alabama | yes | County number at the beginning of the serial number. Since 1941 in use; 1976–1981 statewide series without a county number, then county codes again. Current standard plates still county-coded. |

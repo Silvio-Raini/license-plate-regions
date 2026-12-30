@@ -18,7 +18,7 @@ Historique des achats :
 - codes de sous-districts de la série 1998-2012. Seuls trois exemples de Tripoli sont présentés : `7-5` Ben Ashour, `28-5` Hay Al Andalus, `45-5` City Centre. Il manque une liste complète.
 
 ## Lacunes
-- La décision de 1963 du Conseil des Ministres attribue le paragraphe `1` aux districts de Tripoli, Zawiya, Jabal al Gharbi, Khums et Misrata, le paragraphe `2` Benghazi, Jabal al Akhdar et Derna, le paragraphe `3` Sabha et Ubari, les mêmes paragraphes signifient aujourd'hui Sabha, Bayda et Misrata, le passage du paragraphe sur le panneau de 1963 n'est pas décrit dans le texte de la résolution, donc non inclus dans un ensemble de données distinct.
+- La décision de 1963 du Conseil des Ministres attribue le paragraphe `1` aux districts de Tripoli, Zawiya, Jabal al Gharbi, Khums et Misrata, le paragraphe `2` Benghazi, Jabal al Akhdar et Derna, le paragraphe `3` Sabha et Ubari, les mêmes paragraphes signifient aujourd'hui Sabha, Bayda et Misrata, le passage du paragraphe sur la plaque de 1963 n'est pas décrit dans le texte de la résolution, donc non inclus dans un ensemble de données distinct.
 - `LF` ou `ل ف` pour le Fessan se trouve uniquement dans un forum. `LB` est supporté par des photos de collection, `LT` par des plaques d'immatriculation et des photos de collection.
-- Constatation - `BN` pour Benghazi vers 1951 est une photographie unique, que les collectionneurs eux-mêmes ont décrite comme inhabituelle.
+- `BN` pour Benghazi vers 1951 repose sur une seule photo, qualifiée d'inhabituelle par les collectionneurs eux-mêmes. Non retenu.
 - Pour `46`, les sources de la marque appellent uniquement le nom Castelverde.

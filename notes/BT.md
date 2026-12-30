@@ -20,5 +20,5 @@ Before around 1995: second letter W, C or E for West, Central, East. No letter f
 
 ## Gaps
 - No official table of numbers found. The district assignment is based on the English Wikipedia and Plate Atlas.
-- A photo `BP-2-A7662` taken at Thimphu does not resolve the appeal because the place taken is not the place of approval.
+- A photo `BP-2-A7662` taken at Thimphu does not resolve the appeal because the place taken is not the place of registration.
 - Police (RBP), Royal Bodyguard (RBG) and Diplomats (CD) do not have a region number and are not recorded.

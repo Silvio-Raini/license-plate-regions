@@ -19,13 +19,13 @@
 **Special cases:**
 - 1970–1971 the state letter came after a leading number. `prefix` remains in the data record; the discrepancy is in the notes of the entries from 1962-1981.
 - 1972-1974 only numbers, no state code.
-- Puerto Libre on Margarita: Signs ending in `O` (Nueva Esparta).
+- Puerto Libre on Margarita: Plates ending in `O` (Nueva Esparta).
 - Dependencias Federales do not have their own letter.
 
 **Gaps:**
 - The complete table 1962–1981 is only available from worldlicenseplates. Danplate confirms `F` = Bolívar, dna.nl `A` = Caracas. Therefore, these entries are marked as only listed in their entirety there.
 - worldlicenseplates: 1984–1994 first letter `X` for new registrations nationwide, Amazon only from 1995. The Spanish Wikipedia puts `W`, `X` and `Y` in the 1990s. The exact start of `X` for Amazon remains unclear.
-- 1935–1954 states issued their own signs; a national code list is missing.
+- 1935–1954 states issued their own plates; a national code list is missing.
 - 1955–1961 national plates without state license plates.
 
 ## Sources
@@ -46,30 +46,30 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | suffix | letters | Distrito Capital | Venezuela | yes | Last letter since 2008. Previously Distrito Federal. The name of the local authority is also at the bottom of the sign. |
-| B | suffix | letters | Anzoátegui | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| C | suffix | letters | Apure | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| D | suffix | letters | Aragua | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| E | suffix | letters | Barinas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| F | suffix | letters | Bolívar | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| G | suffix | letters | Carabobo | Venezuela | yes | Last letter since 2008. Before 1982, G was not a state code. The state name is also at the bottom of the sign. |
-| H | suffix | letters | Cojedes | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| I | suffix | letters | Falcón | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| J | suffix | letters | Guárico | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| K | suffix | letters | Lara | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| L | suffix | letters | Mérida | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| M | suffix | letters | Miranda | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| N | suffix | letters | Monagas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| O | suffix | letters | Nueva Esparta | Venezuela | yes | Last letter since 2008. Also fixed ending of the Puerto Libre signs of Margarita. The state name is also at the bottom of the sign. |
-| P | suffix | letters | Portuguesa | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| R | suffix | letters | Sucre | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| S | suffix | letters | Táchira | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| T | suffix | letters | Trujillo | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| U | suffix | letters | Yaracuy | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| V | suffix | letters | Zulia | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
-| W | suffix | letters | La Guaira | Venezuela | yes | Last letter since 2008. Until 2019 Vargas; the letter remained. The state name is also at the bottom of the sign. |
-| X | suffix | letters | Amazonas | Venezuela | yes | Last letter since 2008. introduced in the 1990s; worldlicenseplates only calls Amazonas a general series X from 1995 and before that. The state name is also at the bottom of the sign. |
-| Y | suffix | letters | Delta Amacuro | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the sign. |
+| A | suffix | letters | Distrito Capital | Venezuela | yes | Last letter since 2008. Previously Distrito Federal. The name of the local authority is also at the bottom of the plate. |
+| B | suffix | letters | Anzoátegui | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| C | suffix | letters | Apure | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| D | suffix | letters | Aragua | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| E | suffix | letters | Barinas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| F | suffix | letters | Bolívar | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| G | suffix | letters | Carabobo | Venezuela | yes | Last letter since 2008. Before 1982, G was not a state code. The state name is also at the bottom of the plate. |
+| H | suffix | letters | Cojedes | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| I | suffix | letters | Falcón | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| J | suffix | letters | Guárico | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| K | suffix | letters | Lara | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| L | suffix | letters | Mérida | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| M | suffix | letters | Miranda | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| N | suffix | letters | Monagas | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| O | suffix | letters | Nueva Esparta | Venezuela | yes | Last letter since 2008. Also fixed ending of the Puerto Libre plates of Margarita. The state name is also at the bottom of the plate. |
+| P | suffix | letters | Portuguesa | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| R | suffix | letters | Sucre | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| S | suffix | letters | Táchira | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| T | suffix | letters | Trujillo | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| U | suffix | letters | Yaracuy | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| V | suffix | letters | Zulia | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
+| W | suffix | letters | La Guaira | Venezuela | yes | Last letter since 2008. Until 2019 Vargas; the letter remained. The state name is also at the bottom of the plate. |
+| X | suffix | letters | Amazonas | Venezuela | yes | Last letter since 2008. introduced in the 1990s; worldlicenseplates only calls Amazonas a general series X from 1995 and before that. The state name is also at the bottom of the plate. |
+| Y | suffix | letters | Delta Amacuro | Venezuela | yes | Last letter since 2008. The state name is also at the bottom of the plate. |
 | A | prefix | letters | Distrito Federal | Venezuela | no | Historical. First letter 1982–2007. From 2008 Distrito Capital, letter unchanged. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
 | B | prefix | letters | Anzoátegui | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |
 | C | prefix | letters | Apure | Venezuela | no | Historical. First letter 1982–2007; the same letters as today. The same state already 1962–1981; In 1970–1971 the letter came after a number; in 1972–1974 there was no state code. |

@@ -1,7 +1,7 @@
 # Fuentes NA (consultado el 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
 - https://www.namwheels.com/namibian-license-plates/
 - https://www.namwheels.com/south-west-african-license-plates/
 - https://globallicenseplates.com/en/countries/namibia/region-codes/

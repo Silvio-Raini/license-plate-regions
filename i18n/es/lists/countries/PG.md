@@ -23,7 +23,7 @@
 - H: Wikipedia “Provincia de las Tierras Altas”, otras listas “Tierras Altas Occidentales”. El nombre de Wikipedia está en el conjunto de datos, la contradicción se anota en las notas.
 - W: Wikipedia “Provincia de Wewak”, otras listas “East Sepik”. También se anotó.
 - Enga: no se utiliza ninguna letra separada.
-- Los signos territoriales históricos TP (Territorio de Papúa), TNG (Territorio de Nueva Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe la posición exacta del cartel. Por lo tanto, no se registra como un objeto de código.
+- Los signos territoriales históricos TP (Territorio de Papúa), TNG (Territorio de Nueva Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe la posición exacta de la placa. Por lo tanto, no se registra como un objeto de código.
 - La Serie Especial Bougainville ABA/ABB de 2010 es una serie promocional, no un código provincial adicional además de U.
 
 ## Fuentes
@@ -40,7 +40,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | National Capital District | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Port Moresby. Primera carta de la serie desde aproximadamente 1993. |
+| B | prefix | letters | National Capital District | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Port Moresby. Primera letra de la serie desde aproximadamente 1993. |
 | C | prefix | letters | Central Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
 | D | prefix | letters | Western Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Wikipedia: Provincia Occidental (Fly). |
 | E | prefix | letters | Eastern Highlands Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
@@ -51,8 +51,8 @@
 | J | prefix | letters | Manus Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Wikipedia: Isla Manus. |
 | JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | sí | Actualmente para series privadas y comerciales, formato ABC 123. Prefijo de tres letras, no solo la primera letra. |
 | K | prefix | letters | West New Britain Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
-| L | prefix | letters | Morobe Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Los carteles de la bandera del euro suelen tener la bandera provincial morobe. |
-| M | prefix | letters | Madang Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Los carteles de la bandera del euro suelen tener la bandera provincial de Madang. |
+| L | prefix | letters | Morobe Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas de la bandera del euro suelen tener la bandera provincial morobe. |
+| M | prefix | letters | Madang Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. Las placas de la bandera del euro suelen tener la bandera provincial de Madang. |
 | N | prefix | letters | New Ireland Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
 | O | prefix | letters | Oro Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |
 | R | prefix | letters | East New Britain Province | Papua-Neuguinea | sí | Actualmente en series privadas y comerciales, formato ABC 123. Desde aproximadamente 1993. |

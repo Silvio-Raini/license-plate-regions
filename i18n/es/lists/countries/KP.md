@@ -10,23 +10,23 @@
 
 # Corea del Norte (KP)
 
-**Actual:** El signo comienza con la abreviatura de la provincia o ciudad (13 códigos), seguida de números. Amarillo privado, azul estatal (desde 2016/17, antes blanco). Los vehículos oficiales no pueden tener región.
+**Actual:** La placa comienza con la abreviatura de la provincia o ciudad (13 códigos), seguida de números. Amarillo privado, azul estatal (desde 2016/17, antes blanco). Los vehículos oficiales no pueden tener región.
 
-**Controvertido:** Se proporcionan códigos para siete provincias del sur. Estas áreas pertenecen a la República de Corea según el derecho internacional; una salida no está ocupada (`is_active: false`).
+**Controvertido:** Se proporcionan códigos para siete provincias del sur. Estas áreas pertenecen a la República de Corea según el derecho internacional; una salida no está documentada (`is_active: false`).
 
 **Caso especial:** 금강산 en la zona turística de Kumgang-san.
 
-** Gaps / incertidumbres:**
+**Lagunas / incertidumbres:**
 - No existe una fuente oficial de acceso público. La información proviene de libros de referencia y colecciones de fotografías.
 - Los códigos del sur se basan principalmente en la Wikipedia en inglés.
-- Los carteles antiguos con ㄱ, militares y extranjeros (외) no son geográficos y se omiten.
+- Las placas antiguas con ㄱ, militares y extranjeros (외) no son geográficos y se omiten.
 
 ## Fuentes
 
 # Fuentes KP
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_North_Korea
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
 - https://namu.wiki/w/차량%20번호판/북한
 - https://plateatlas.org/countries/kp/
 - https://globallicenseplates.com/en/countries/north-korea/
@@ -59,4 +59,4 @@
 | 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código sólo prescrito, resultados no documentados. |
 | 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código sólo prescrito, resultados no documentados. |
 | 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | no | Provincia reclamada por Corea del Norte, parte de la República de Corea según el derecho internacional. Código sólo prescrito, resultados no documentados. |
-| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Señal de zona de turismo especial, letras blancas sobre verde; Turismo suspendido. |
+| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Placa de zona de turismo especial, letras blancas sobre verde; Turismo suspendido. |

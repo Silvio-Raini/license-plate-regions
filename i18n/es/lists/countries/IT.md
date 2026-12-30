@@ -12,9 +12,9 @@
 
 **Actual:** Serie Nacional AA 000 AA; a la derecha en la banda azul pegatina provincial voluntaria (110 códigos). Las placas de transferencia llevan códigos de las autoridades de registro (A1-X4).
 
-**Registrado históricamente:** Números de provincia 1-76 (1905-1927), abreviaturas provinciales reemplazadas, abreviaturas de las placas provisionales 1927-1959, `Z` Trieste.
+**Histórico registrado:** Números de provincia 1-76 (1905-1927), abreviaturas provinciales reemplazadas, abreviaturas de las placas provisionales 1927-1959, `Z` Trieste.
 
-**Casos especiales y lagunas jurídicas:**
+**Casos especiales y lagunas:**
 - Cerdeña: nuevas abreviaturas OT, VS, OG, SU según DPR 183/2026.
 - H3 = La Spezia, H4 = Savona según el texto reglamentario; it.wiki lo tiene al revés.
 - B12, O5, T6 de una sola fuente (Circolazione-Stradale).
@@ -150,200 +150,200 @@
 | VT | blue_band_right | letters | Viterbo | Lazio | sí | Calcomanía provincial voluntaria en la banda azul derecha desde 1999; 1927-1994 parte de la matrícula. |
 | VV | blue_band_right | letters | Vibo Valentia | Calabria | sí | Calcomanía provincial voluntaria en la banda azul derecha desde 1999; 1927-1994 parte de la matrícula. |
 | GI | suffix | letters | Girgenti | Sicilia | no | Históricamente 1927: hoy Agrigento (AG). |
-| CG | suffix | letters | Castrogiovanni | Sicilia | no | Históricamente 1927: hoy Enna (ES). |
+| CG | suffix | letters | Castrogiovanni | Sicilia | no | Histórico 1927: hoy Enna (EN). |
 | CU | suffix | letters | Cuneo | Piemonte | no | Histórico 1927-1928; sustituido por CN. |
 | PU | suffix | letters | Perugia | Umbria | no | Histórico 1927-1932; reemplazado por PG (PU hoy significa Pesaro e Urbino). |
-| FU | suffix | letters | Fiume | Italien | no | Histórico 1927-1930. |
+| FU | suffix | letters | Fiume | Italien | no | Histórico 1927–1930. |
 | FM | prefix | letters | Fiume | Italien | no | Históricamente 1930-1944 (FM hoy significa Fermo). |
 | PL | prefix | letters | Pola | Italien | no | Históricamente hasta 1947. |
 | ZA | prefix | letters | Zara | Italien | no | Históricamente hasta 1943. |
 | AU | prefix | letters | Apuania | Toscana | no | Histórico 1939-1949; hoy Massa-Carrara (MS). |
 | PS | prefix | letters | Pesaro e Urbino | Marche | no | Discontinuado: emitido hasta 1999, reemplazado por PU. |
 | FO | prefix | letters | Forlì | Emilia-Romagna | no | Discontinuado: emitido hasta 1999, reemplazado por FC. |
-| CI | blue_band_right | letters | Carbonia-Iglesias | Sardegna | no | Histórico 2008-2016. |
-| A1 | prefix | alphanumeric | Alessandria | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A2 | prefix | alphanumeric | Aosta/Aoste | Valle d'Aosta/Vallée d'Aoste | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A3 | prefix | alphanumeric | Asti | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A4 | prefix | alphanumeric | Cuneo | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A5 | prefix | alphanumeric | Novara | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A6 | prefix | alphanumeric | Torino | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A7 | prefix | alphanumeric | Vercelli | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A8 | prefix | alphanumeric | Biella | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| A9 | prefix | alphanumeric | Verbano-Cusio-Ossola | Piemonte | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B1 | prefix | alphanumeric | Bergamo | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B2 | prefix | alphanumeric | Brescia | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B3 | prefix | alphanumeric | Como | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B4 | prefix | alphanumeric | Cremona | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B5 | prefix | alphanumeric | Mantova | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B6 | prefix | alphanumeric | Milano | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B7 | prefix | alphanumeric | Pavia | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B8 | prefix | alphanumeric | Sondrio | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B9 | prefix | alphanumeric | Varese | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B10 | prefix | alphanumeric | Lecco | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| B11 | prefix | alphanumeric | Lodi | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| CI | blue_band_right | letters | Carbonia-Iglesias | Sardegna | no | Histórico 2008–2016. |
+| A1 | prefix | alphanumeric | Alessandria | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A2 | prefix | alphanumeric | Aosta/Aoste | Valle d'Aosta/Vallée d'Aoste | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A3 | prefix | alphanumeric | Asti | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A4 | prefix | alphanumeric | Cuneo | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A5 | prefix | alphanumeric | Novara | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A6 | prefix | alphanumeric | Torino | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A7 | prefix | alphanumeric | Vercelli | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A8 | prefix | alphanumeric | Biella | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| A9 | prefix | alphanumeric | Verbano-Cusio-Ossola | Piemonte | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B1 | prefix | alphanumeric | Bergamo | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B2 | prefix | alphanumeric | Brescia | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B3 | prefix | alphanumeric | Como | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B4 | prefix | alphanumeric | Cremona | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B5 | prefix | alphanumeric | Mantova | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B6 | prefix | alphanumeric | Milano | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B7 | prefix | alphanumeric | Pavia | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B8 | prefix | alphanumeric | Sondrio | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B9 | prefix | alphanumeric | Varese | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B10 | prefix | alphanumeric | Lecco | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| B11 | prefix | alphanumeric | Lodi | Lombardia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | B12 | prefix | alphanumeric | Monza e della Brianza | Lombardia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Sólo documentado en el texto en Circolazione-Stradale; it.wiki menciona B6. |
-| C1 | prefix | alphanumeric | Bolzano/Bozen | Trentino-Alto Adige/Südtirol | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| C2 | prefix | alphanumeric | Trento | Trentino-Alto Adige/Südtirol | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D1 | prefix | alphanumeric | Belluno | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D2 | prefix | alphanumeric | Padova | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D3 | prefix | alphanumeric | Rovigo | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D4 | prefix | alphanumeric | Treviso | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D5 | prefix | alphanumeric | Venezia | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D6 | prefix | alphanumeric | Verona | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| D7 | prefix | alphanumeric | Vicenza | Veneto | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| E1 | prefix | alphanumeric | Gorizia | Friuli-Venezia Giulia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| E2 | prefix | alphanumeric | Udine | Friuli-Venezia Giulia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| E3 | prefix | alphanumeric | Pordenone | Friuli-Venezia Giulia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| C1 | prefix | alphanumeric | Bolzano/Bozen | Trentino-Alto Adige/Südtirol | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| C2 | prefix | alphanumeric | Trento | Trentino-Alto Adige/Südtirol | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D1 | prefix | alphanumeric | Belluno | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D2 | prefix | alphanumeric | Padova | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D3 | prefix | alphanumeric | Rovigo | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D4 | prefix | alphanumeric | Treviso | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D5 | prefix | alphanumeric | Venezia | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D6 | prefix | alphanumeric | Verona | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| D7 | prefix | alphanumeric | Vicenza | Veneto | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| E1 | prefix | alphanumeric | Gorizia | Friuli-Venezia Giulia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| E2 | prefix | alphanumeric | Udine | Friuli-Venezia Giulia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| E3 | prefix | alphanumeric | Pordenone | Friuli-Venezia Giulia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | E4 | prefix | alphanumeric | Trieste | Friuli-Venezia Giulia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Desde 1994 (anteriormente Z). |
-| H1 | prefix | alphanumeric | Genova | Liguria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| H2 | prefix | alphanumeric | Imperia | Liguria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| H1 | prefix | alphanumeric | Genova | Liguria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| H2 | prefix | alphanumeric | Imperia | Liguria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | H3 | prefix | alphanumeric | La Spezia | Liguria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. it.wiki intercambia H3/H4; Aquí se aplica el texto del reglamento. |
 | H4 | prefix | alphanumeric | Savona | Liguria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. it.wiki intercambia H3/H4; Aquí se aplica el texto del reglamento. |
-| L1 | prefix | alphanumeric | Bologna | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L2 | prefix | alphanumeric | Ferrara | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L3 | prefix | alphanumeric | Forlì-Cesena | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L4 | prefix | alphanumeric | Modena | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L5 | prefix | alphanumeric | Parma | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L6 | prefix | alphanumeric | Piacenza | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L7 | prefix | alphanumeric | Ravenna | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L8 | prefix | alphanumeric | Reggio Emilia | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| L9 | prefix | alphanumeric | Rimini | Emilia-Romagna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M1 | prefix | alphanumeric | Arezzo | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M2 | prefix | alphanumeric | Firenze | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M3 | prefix | alphanumeric | Grosseto | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M4 | prefix | alphanumeric | Livorno | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M5 | prefix | alphanumeric | Lucca | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M6 | prefix | alphanumeric | Massa-Carrara | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M7 | prefix | alphanumeric | Pisa | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M8 | prefix | alphanumeric | Pistoia | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M9 | prefix | alphanumeric | Siena | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| M10 | prefix | alphanumeric | Prato | Toscana | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| N1 | prefix | alphanumeric | Perugia | Umbria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| N2 | prefix | alphanumeric | Terni | Umbria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| O1 | prefix | alphanumeric | Ancona | Marche | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| O2 | prefix | alphanumeric | Ascoli Piceno | Marche | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| O3 | prefix | alphanumeric | Macerata | Marche | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| O4 | prefix | alphanumeric | Pesaro e Urbino | Marche | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| L1 | prefix | alphanumeric | Bologna | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L2 | prefix | alphanumeric | Ferrara | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L3 | prefix | alphanumeric | Forlì-Cesena | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L4 | prefix | alphanumeric | Modena | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L5 | prefix | alphanumeric | Parma | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L6 | prefix | alphanumeric | Piacenza | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L7 | prefix | alphanumeric | Ravenna | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L8 | prefix | alphanumeric | Reggio Emilia | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| L9 | prefix | alphanumeric | Rimini | Emilia-Romagna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M1 | prefix | alphanumeric | Arezzo | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M2 | prefix | alphanumeric | Firenze | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M3 | prefix | alphanumeric | Grosseto | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M4 | prefix | alphanumeric | Livorno | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M5 | prefix | alphanumeric | Lucca | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M6 | prefix | alphanumeric | Massa-Carrara | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M7 | prefix | alphanumeric | Pisa | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M8 | prefix | alphanumeric | Pistoia | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M9 | prefix | alphanumeric | Siena | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| M10 | prefix | alphanumeric | Prato | Toscana | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| N1 | prefix | alphanumeric | Perugia | Umbria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| N2 | prefix | alphanumeric | Terni | Umbria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| O1 | prefix | alphanumeric | Ancona | Marche | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| O2 | prefix | alphanumeric | Ascoli Piceno | Marche | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| O3 | prefix | alphanumeric | Macerata | Marche | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| O4 | prefix | alphanumeric | Pesaro e Urbino | Marche | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | O5 | prefix | alphanumeric | Fermo | Marche | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Sólo documentado en el texto en Circolazione-Stradale; it.wiki menciona O2. |
-| P1 | prefix | alphanumeric | Frosinone | Lazio | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| P2 | prefix | alphanumeric | Latina | Lazio | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| P3 | prefix | alphanumeric | Rieti | Lazio | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| P4 | prefix | alphanumeric | Roma | Lazio | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| P5 | prefix | alphanumeric | Viterbo | Lazio | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R1 | prefix | alphanumeric | Campobasso | Molise | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R2 | prefix | alphanumeric | Chieti | Abruzzo | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R3 | prefix | alphanumeric | L'Aquila | Abruzzo | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R4 | prefix | alphanumeric | Pescara | Abruzzo | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R5 | prefix | alphanumeric | Teramo | Abruzzo | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| R6 | prefix | alphanumeric | Isernia | Molise | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S1 | prefix | alphanumeric | Avellino | Campania | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S2 | prefix | alphanumeric | Benevento | Campania | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S3 | prefix | alphanumeric | Caserta | Campania | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S4 | prefix | alphanumeric | Matera | Basilicata | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S5 | prefix | alphanumeric | Napoli | Campania | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S6 | prefix | alphanumeric | Potenza | Basilicata | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| S7 | prefix | alphanumeric | Salerno | Campania | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| T1 | prefix | alphanumeric | Bari | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| T2 | prefix | alphanumeric | Brindisi | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| T3 | prefix | alphanumeric | Foggia | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| T4 | prefix | alphanumeric | Lecce | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| T5 | prefix | alphanumeric | Taranto | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| P1 | prefix | alphanumeric | Frosinone | Lazio | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| P2 | prefix | alphanumeric | Latina | Lazio | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| P3 | prefix | alphanumeric | Rieti | Lazio | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| P4 | prefix | alphanumeric | Roma | Lazio | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| P5 | prefix | alphanumeric | Viterbo | Lazio | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R1 | prefix | alphanumeric | Campobasso | Molise | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R2 | prefix | alphanumeric | Chieti | Abruzzo | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R3 | prefix | alphanumeric | L'Aquila | Abruzzo | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R4 | prefix | alphanumeric | Pescara | Abruzzo | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R5 | prefix | alphanumeric | Teramo | Abruzzo | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| R6 | prefix | alphanumeric | Isernia | Molise | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S1 | prefix | alphanumeric | Avellino | Campania | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S2 | prefix | alphanumeric | Benevento | Campania | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S3 | prefix | alphanumeric | Caserta | Campania | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S4 | prefix | alphanumeric | Matera | Basilicata | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S5 | prefix | alphanumeric | Napoli | Campania | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S6 | prefix | alphanumeric | Potenza | Basilicata | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| S7 | prefix | alphanumeric | Salerno | Campania | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| T1 | prefix | alphanumeric | Bari | Puglia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| T2 | prefix | alphanumeric | Brindisi | Puglia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| T3 | prefix | alphanumeric | Foggia | Puglia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| T4 | prefix | alphanumeric | Lecce | Puglia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| T5 | prefix | alphanumeric | Taranto | Puglia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | T6 | prefix | alphanumeric | Barletta-Andria-Trani | Puglia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Sólo documentado en el texto en Circolazione-Stradale; it.wiki llama a T1. |
-| V1 | prefix | alphanumeric | Catanzaro | Calabria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| V2 | prefix | alphanumeric | Cosenza | Calabria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| V3 | prefix | alphanumeric | Reggio Calabria | Calabria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| V4 | prefix | alphanumeric | Crotone | Calabria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| V5 | prefix | alphanumeric | Vibo Valentia | Calabria | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W1 | prefix | alphanumeric | Agrigento | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W2 | prefix | alphanumeric | Caltanissetta | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W3 | prefix | alphanumeric | Catania | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W4 | prefix | alphanumeric | Enna | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W5 | prefix | alphanumeric | Messina | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W6 | prefix | alphanumeric | Palermo | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W7 | prefix | alphanumeric | Ragusa | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W8 | prefix | alphanumeric | Siracusa | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
-| W9 | prefix | alphanumeric | Trapani | Sicilia | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| V1 | prefix | alphanumeric | Catanzaro | Calabria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| V2 | prefix | alphanumeric | Cosenza | Calabria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| V3 | prefix | alphanumeric | Reggio Calabria | Calabria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| V4 | prefix | alphanumeric | Crotone | Calabria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| V5 | prefix | alphanumeric | Vibo Valentia | Calabria | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W1 | prefix | alphanumeric | Agrigento | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W2 | prefix | alphanumeric | Caltanissetta | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W3 | prefix | alphanumeric | Catania | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W4 | prefix | alphanumeric | Enna | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W5 | prefix | alphanumeric | Messina | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W6 | prefix | alphanumeric | Palermo | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W7 | prefix | alphanumeric | Ragusa | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W8 | prefix | alphanumeric | Siracusa | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
+| W9 | prefix | alphanumeric | Trapani | Sicilia | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | X1 | prefix | alphanumeric | Cagliari | Sardegna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Según it.wiki también para Sulcis Iglesiente y Medio Campidano. |
 | X2 | prefix | alphanumeric | Nuoro | Sardegna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Según it.wiki también para Ogliastra. |
 | X3 | prefix | alphanumeric | Sassari | Sardegna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. Según it.wiki también para Gallura. |
-| X4 | prefix | alphanumeric | Oristano | Sardegna | sí | Sólo en placas de transferencia temporal (targa provvisoria): Código de la oficina de registro. |
+| X4 | prefix | alphanumeric | Oristano | Sardegna | sí | Solo en placas provisionales de traslado (targa provvisoria): código de la oficina de matriculación. |
 | Z | prefix | letters | Trieste | Friuli-Venezia Giulia | no | Histórico hasta 1994: matrícula transferida de Trieste (Z sin número), sustituida por E4. |
-| 1 | prefix | numbers | Alessandria | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 2 | prefix | numbers | Ancona | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 3 | prefix | numbers | Aquila | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 4 | prefix | numbers | Arezzo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 5 | prefix | numbers | Ascoli Piceno | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 6 | prefix | numbers | Avellino | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 7 | prefix | numbers | Bari | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 8 | prefix | numbers | Belluno | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 9 | prefix | numbers | Benevento | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 10 | prefix | numbers | Bergamo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 11 | prefix | numbers | Bologna | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 12 | prefix | numbers | Brescia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 13 | prefix | numbers | Cagliari | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 14 | prefix | numbers | Caltanissetta | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 15 | prefix | numbers | Campobasso | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 16 | prefix | numbers | Caserta | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 17 | prefix | numbers | Catania | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 18 | prefix | numbers | Catanzaro | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 19 | prefix | numbers | Chieti | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 20 | prefix | numbers | Como | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 21 | prefix | numbers | Cosenza | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 22 | prefix | numbers | Cremona | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 23 | prefix | numbers | Cuneo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 24 | prefix | numbers | Ferrara | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 25 | prefix | numbers | Firenze | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 26 | prefix | numbers | Foggia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 27 | prefix | numbers | Forlì | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 28 | prefix | numbers | Genova | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 29 | prefix | numbers | Girgenti | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 30 | prefix | numbers | Grosseto | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 31 | prefix | numbers | Lecce | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 32 | prefix | numbers | Livorno | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 33 | prefix | numbers | Lucca | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 34 | prefix | numbers | Macerata | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 35 | prefix | numbers | Mantova | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 36 | prefix | numbers | Massa | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 37 | prefix | numbers | Messina | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 38 | prefix | numbers | Milano | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 39 | prefix | numbers | Modena | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 40 | prefix | numbers | Napoli | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 41 | prefix | numbers | Novara | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 42 | prefix | numbers | Padova | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 43 | prefix | numbers | Palermo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 44 | prefix | numbers | Parma | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 45 | prefix | numbers | Pavia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 46 | prefix | numbers | Perugia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 47 | prefix | numbers | Pesaro | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 48 | prefix | numbers | Piacenza | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 49 | prefix | numbers | Pisa | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 50 | prefix | numbers | Porto Maurizio | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 51 | prefix | numbers | Potenza | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 52 | prefix | numbers | Ravenna | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 53 | prefix | numbers | Reggio Calabria | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 54 | prefix | numbers | Reggio Emilia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 55 | prefix | numbers | Roma | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 56 | prefix | numbers | Rovigo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 57 | prefix | numbers | Salerno | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 58 | prefix | numbers | Sassari | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 59 | prefix | numbers | Siena | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 60 | prefix | numbers | Siracusa | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 61 | prefix | numbers | Sondrio | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 62 | prefix | numbers | Teramo | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 63 | prefix | numbers | Torino | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 64 | prefix | numbers | Trapani | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 65 | prefix | numbers | Treviso | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 66 | prefix | numbers | Udine | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 67 | prefix | numbers | Venezia | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 68 | prefix | numbers | Verona | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 69 | prefix | numbers | Vicenza | Italien | no | Histórico 1905-1927: número provincial rojo delante del número de serie. |
-| 70 | prefix | numbers | Pola | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 71 | prefix | numbers | La Spezia | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 72 | prefix | numbers | Ionio | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 73 | prefix | numbers | Trento | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 74 | prefix | numbers | Trieste | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 75 | prefix | numbers | Zara | Italien | no | Histórico 1923-1927: número provincial rojo delante del número corriente. |
-| 76 | prefix | numbers | Carnaro | Italien | no | Histórico 1924-1927: número provincial rojo delante del número corriente. |
+| 1 | prefix | numbers | Alessandria | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 2 | prefix | numbers | Ancona | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 3 | prefix | numbers | Aquila | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 4 | prefix | numbers | Arezzo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 5 | prefix | numbers | Ascoli Piceno | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 6 | prefix | numbers | Avellino | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 7 | prefix | numbers | Bari | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 8 | prefix | numbers | Belluno | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 9 | prefix | numbers | Benevento | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 10 | prefix | numbers | Bergamo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 11 | prefix | numbers | Bologna | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 12 | prefix | numbers | Brescia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 13 | prefix | numbers | Cagliari | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 14 | prefix | numbers | Caltanissetta | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 15 | prefix | numbers | Campobasso | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 16 | prefix | numbers | Caserta | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 17 | prefix | numbers | Catania | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 18 | prefix | numbers | Catanzaro | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 19 | prefix | numbers | Chieti | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 20 | prefix | numbers | Como | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 21 | prefix | numbers | Cosenza | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 22 | prefix | numbers | Cremona | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 23 | prefix | numbers | Cuneo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 24 | prefix | numbers | Ferrara | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 25 | prefix | numbers | Firenze | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 26 | prefix | numbers | Foggia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 27 | prefix | numbers | Forlì | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 28 | prefix | numbers | Genova | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 29 | prefix | numbers | Girgenti | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 30 | prefix | numbers | Grosseto | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 31 | prefix | numbers | Lecce | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 32 | prefix | numbers | Livorno | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 33 | prefix | numbers | Lucca | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 34 | prefix | numbers | Macerata | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 35 | prefix | numbers | Mantova | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 36 | prefix | numbers | Massa | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 37 | prefix | numbers | Messina | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 38 | prefix | numbers | Milano | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 39 | prefix | numbers | Modena | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 40 | prefix | numbers | Napoli | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 41 | prefix | numbers | Novara | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 42 | prefix | numbers | Padova | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 43 | prefix | numbers | Palermo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 44 | prefix | numbers | Parma | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 45 | prefix | numbers | Pavia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 46 | prefix | numbers | Perugia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 47 | prefix | numbers | Pesaro | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 48 | prefix | numbers | Piacenza | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 49 | prefix | numbers | Pisa | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 50 | prefix | numbers | Porto Maurizio | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 51 | prefix | numbers | Potenza | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 52 | prefix | numbers | Ravenna | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 53 | prefix | numbers | Reggio Calabria | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 54 | prefix | numbers | Reggio Emilia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 55 | prefix | numbers | Roma | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 56 | prefix | numbers | Rovigo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 57 | prefix | numbers | Salerno | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 58 | prefix | numbers | Sassari | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 59 | prefix | numbers | Siena | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 60 | prefix | numbers | Siracusa | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 61 | prefix | numbers | Sondrio | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 62 | prefix | numbers | Teramo | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 63 | prefix | numbers | Torino | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 64 | prefix | numbers | Trapani | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 65 | prefix | numbers | Treviso | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 66 | prefix | numbers | Udine | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 67 | prefix | numbers | Venezia | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 68 | prefix | numbers | Verona | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 69 | prefix | numbers | Vicenza | Italien | no | Histórico 1905–1927: número de provincia rojo antes del número correlativo. |
+| 70 | prefix | numbers | Pola | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 71 | prefix | numbers | La Spezia | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 72 | prefix | numbers | Ionio | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 73 | prefix | numbers | Trento | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 74 | prefix | numbers | Trieste | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 75 | prefix | numbers | Zara | Italien | no | Histórico 1923–1927: número de provincia rojo antes del número correlativo. |
+| 76 | prefix | numbers | Carnaro | Italien | no | Histórico 1924–1927: número de provincia rojo antes del número correlativo. |
 | IA | suffix | letters | Circolo Ferroviario di Ispezione di Ancona | Italien | no | Histórico 1927-1933: placas de prueba/transferencia provisionales, abreviatura detrás del número. |
 | IB | suffix | letters | Circolo Ferroviario di Ispezione di Bari | Italien | no | Histórico 1927-1933: placas de prueba/transferencia provisionales, abreviatura detrás del número. |
 | IC | suffix | letters | Circolo Ferroviario di Ispezione di Bologna | Italien | no | Histórico 1927-1933: placas de prueba/transferencia provisionales, abreviatura detrás del número. |

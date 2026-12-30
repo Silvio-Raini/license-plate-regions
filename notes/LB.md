@@ -1,7 +1,7 @@
 # Lebanon (LB)
 
 ## Current system
-Since 1998, the private sign begins with a Latin letter of the admission office. The ROADPOL guide also shows the Arabic letter. The Latin letter is in the data set, the Arabic one is `notes`, as far as the source mentions it.
+Since 1998, the private plate begins with a Latin letter of the registration office. The ROADPOL guide also shows the Arabic letter. The Latin letter is in the data set, the Arabic one is `notes`, as far as the source mentions it.
 
 ## Dataset
 - Active: `B` Beirut, `Y` Aley, `G` Jounieh, `N` Nabatäa, `O` Ouzai, `S` Sidon, `T` Tripoli, `Z` Zahle.

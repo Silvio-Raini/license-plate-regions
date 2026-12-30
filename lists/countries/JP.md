@@ -10,18 +10,18 @@
 
 # Japan (JP)
 
-**Current:** 138 location information (地域名) at the top left of the sign, from the registration office or as a local place name (Gotochi number). Ministry of Transport (MLIT) list and Japanese Wikipedia match.
+**Current:** 138 location information (地域名) at the top left of the plate, from the registration office or as a local place name (Gotochi number). Ministry of Transport (MLIT) list and Japanese Wikipedia match.
 
 **Historical (`is_active: false`):** One-character short forms (reissued until 1987), 東 (1961–1962), 茨城 and 埼玉 (1975, kei vehicles), 沖繩 (old character form).
 
 **Special cases:**
 - 富士山 applies in Shizuoka and Yamanashi (one object).
-- 草加 (Soka, Saitama) was decided on December 18, 2026, edition from around November 2027. Not yet in JSON.
+- 草加 (Soka, Saitama) was decided on December 18, 2026, issuance from around November 2027. Not yet in JSON.
 - Further Gotochi numbers for around May 2029 are under review.
 
 **Gaps:**
-- Signs from 1913–1919 (Latin initials, not clear) are not recorded.
-- Signs for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the municipal name. The approximately 1,700 communities are not recorded.
+- Plates from 1913–1919 (Latin initials, not clear) are not recorded.
+- Plates for small motorcycles and mopeds up to 125 cm³ are issued by the municipalities and bear the municipal name. The approximately 1,700 communities are not recorded.
 - Military, diplomats and US armed forces are omitted by default.
 
 ## Sources
@@ -179,55 +179,55 @@
 | 鹿児島 | prefix | letters | Kagoshima | Kagoshima | yes |  |
 | 奄美 | prefix | letters | Amami | Kagoshima | yes | Local place name (Gotochi number). |
 | 沖縄 | prefix | letters | Okinawa | Okinawa | yes | Applies to the entire prefecture including Miyako and Yaeyama. |
-| 札 | prefix | letters | Sapporo | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 札幌. |
-| 函 | prefix | letters | Hakodate | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 函館. |
-| 室 | prefix | letters | Muroran | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 室蘭. |
-| 帯 | prefix | letters | Obihiro | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 帯広. |
-| 釧 | prefix | letters | Kushiro | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 釧路. |
-| 北 | prefix | letters | Kitami | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 北見. |
-| 旭 | prefix | letters | Asahikawa | Hokkaido | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 旭川. |
-| 青 | prefix | letters | Aomori | Aomori | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 青森. |
-| 岩 | prefix | letters | Iwate | Iwate | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 岩手. |
-| 宮 | prefix | letters | Miyagi | Miyagi | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 宮城. |
-| 秋 | prefix | letters | Akita | Akita | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 秋田. |
-| 茨 | prefix | letters | Ibaraki | Ibaraki | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 水戸/土浦. |
-| 栃 | prefix | letters | Tochigi | Tochigi | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 宇都宮 or とちぎ. |
-| 群 | prefix | letters | Gunma | Gunma | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 群馬. |
-| 埼 | prefix | letters | Saitama | Saitama | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 大宮/熊谷. |
-| 千 | prefix | letters | Chiba | Chiba | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 千葉. |
-| 品 | prefix | letters | Shinagawa | Tokyo | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 品川. |
-| 足 | prefix | letters | Adachi | Tokyo | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 足立. |
-| 練 | prefix | letters | Nerima | Tokyo | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 練馬. |
-| 多 | prefix | letters | Tama | Tokyo | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 多摩. |
-| 神 | prefix | letters | Kanagawa | Kanagawa | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 横浜/相模. |
-| 新 | prefix | letters | Niigata | Niigata | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 新潟. |
-| 長 | prefix | letters | Nagano | Nagano | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 長野. |
-| 富 | prefix | letters | Toyama | Toyama | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 富山. |
-| 石 | prefix | letters | Ishikawa | Ishikawa | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 石川. |
-| 静 | prefix | letters | Shizuoka | Shizuoka | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 静岡. |
-| 岐 | prefix | letters | Gifu | Gifu | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 岐阜. |
-| 愛 | prefix | letters | Aichi | Aichi | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 名古屋/三河. |
-| 三 | prefix | letters | Mie | Mie | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 三重. |
-| 滋 | prefix | letters | Shiga | Shiga | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 滋賀. |
-| 京 | prefix | letters | Kyoto | Kyoto | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 京都. |
-| 大 | prefix | letters | Osaka | Osaka | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 大阪. |
-| 泉 | prefix | letters | Izumi | Osaka | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 和泉. |
-| 兵 | prefix | letters | Hyogo | Hyogo | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 神戸/姫路. |
-| 奈 | prefix | letters | Nara | Nara | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 奈良. |
-| 和 | prefix | letters | Wakayama | Wakayama | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 和歌山. |
-| 鳥 | prefix | letters | Tottori | Tottori | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 鳥取. |
+| 札 | prefix | letters | Sapporo | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 札幌. |
+| 函 | prefix | letters | Hakodate | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 函館. |
+| 室 | prefix | letters | Muroran | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 室蘭. |
+| 帯 | prefix | letters | Obihiro | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 帯広. |
+| 釧 | prefix | letters | Kushiro | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 釧路. |
+| 北 | prefix | letters | Kitami | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 北見. |
+| 旭 | prefix | letters | Asahikawa | Hokkaido | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 旭川. |
+| 青 | prefix | letters | Aomori | Aomori | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 青森. |
+| 岩 | prefix | letters | Iwate | Iwate | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 岩手. |
+| 宮 | prefix | letters | Miyagi | Miyagi | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 宮城. |
+| 秋 | prefix | letters | Akita | Akita | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 秋田. |
+| 茨 | prefix | letters | Ibaraki | Ibaraki | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 水戸/土浦. |
+| 栃 | prefix | letters | Tochigi | Tochigi | no | Historical: one-character short form, new issuance until 1987; still on old vehicles. Today 宇都宮 or とちぎ. |
+| 群 | prefix | letters | Gunma | Gunma | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 群馬. |
+| 埼 | prefix | letters | Saitama | Saitama | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 大宮/熊谷. |
+| 千 | prefix | letters | Chiba | Chiba | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 千葉. |
+| 品 | prefix | letters | Shinagawa | Tokyo | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 品川. |
+| 足 | prefix | letters | Adachi | Tokyo | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 足立. |
+| 練 | prefix | letters | Nerima | Tokyo | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 練馬. |
+| 多 | prefix | letters | Tama | Tokyo | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 多摩. |
+| 神 | prefix | letters | Kanagawa | Kanagawa | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 横浜/相模. |
+| 新 | prefix | letters | Niigata | Niigata | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 新潟. |
+| 長 | prefix | letters | Nagano | Nagano | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 長野. |
+| 富 | prefix | letters | Toyama | Toyama | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 富山. |
+| 石 | prefix | letters | Ishikawa | Ishikawa | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 石川. |
+| 静 | prefix | letters | Shizuoka | Shizuoka | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 静岡. |
+| 岐 | prefix | letters | Gifu | Gifu | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 岐阜. |
+| 愛 | prefix | letters | Aichi | Aichi | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 名古屋/三河. |
+| 三 | prefix | letters | Mie | Mie | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 三重. |
+| 滋 | prefix | letters | Shiga | Shiga | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 滋賀. |
+| 京 | prefix | letters | Kyoto | Kyoto | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 京都. |
+| 大 | prefix | letters | Osaka | Osaka | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 大阪. |
+| 泉 | prefix | letters | Izumi | Osaka | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 和泉. |
+| 兵 | prefix | letters | Hyogo | Hyogo | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 神戸/姫路. |
+| 奈 | prefix | letters | Nara | Nara | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 奈良. |
+| 和 | prefix | letters | Wakayama | Wakayama | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 和歌山. |
+| 鳥 | prefix | letters | Tottori | Tottori | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 鳥取. |
 | 嶋 | prefix | letters | Shimane | Shimane | no | Historically until October 14, 1963: Variant of 島, then 島根. |
-| 岡 | prefix | letters | Okayama | Okayama | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 岡山. |
-| 広 | prefix | letters | Hiroshima | Hiroshima | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 広島. |
-| 山 | prefix | letters | Yamaguchi | Yamaguchi | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 山口. |
-| 徳 | prefix | letters | Tokushima | Tokushima | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 徳島. |
-| 香 | prefix | letters | Kagawa | Kagawa | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 香川. |
-| 高 | prefix | letters | Kochi | Kochi | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 高知. |
-| 福 | prefix | letters | Fukuoka | Fukuoka | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 福岡. |
-| 佐 | prefix | letters | Saga | Saga | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 佐賀. |
-| 熊 | prefix | letters | Kumamoto | Kumamoto | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 熊本. |
-| 鹿 | prefix | letters | Kagoshima | Kagoshima | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 鹿児島. |
-| 沖 | prefix | letters | Okinawa | Okinawa | no | Historical: one-character short form, new edition until 1987; still on old vehicles. Today 沖縄. |
+| 岡 | prefix | letters | Okayama | Okayama | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 岡山. |
+| 広 | prefix | letters | Hiroshima | Hiroshima | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 広島. |
+| 山 | prefix | letters | Yamaguchi | Yamaguchi | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 山口. |
+| 徳 | prefix | letters | Tokushima | Tokushima | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 徳島. |
+| 香 | prefix | letters | Kagawa | Kagawa | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 香川. |
+| 高 | prefix | letters | Kochi | Kochi | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 高知. |
+| 福 | prefix | letters | Fukuoka | Fukuoka | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 福岡. |
+| 佐 | prefix | letters | Saga | Saga | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 佐賀. |
+| 熊 | prefix | letters | Kumamoto | Kumamoto | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 熊本. |
+| 鹿 | prefix | letters | Kagoshima | Kagoshima | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 鹿児島. |
+| 沖 | prefix | letters | Okinawa | Okinawa | no | Historical: one-character short form, new issues until 1987; still on older vehicles. Today 沖縄. |
 | 東 | prefix | letters | Tokyo | Tokyo | no | Historically 1961–1962: only small cars (Kei) and motorcycles. |
 | 茨城 | prefix | letters | Ibaraki | Ibaraki | no | Historical 01/1975–05/1978: only Kei vehicles over 360 to 550 cm³. |
 | 埼玉 | prefix | letters | Saitama | Saitama | no | Historical 01/1975–03/1975: only Kei vehicles over 360 to 550 cm³. |

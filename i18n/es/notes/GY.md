@@ -6,4 +6,4 @@
 
 **Casos especiales:** Los diplomáticos `DPL`/`DC`, Defensa `DFB` y State Pool `CRG` no son geográficos.
 
-**Lagunas:** No está documentado si series anteriores alguna vez mostraron una ubicación en el letrero. Las letras seriales indican la hora y no la región.
+**Lagunas:** No está documentado si series anteriores alguna vez mostraron una ubicación en la placa. Las letras seriales indican la hora y no la región.

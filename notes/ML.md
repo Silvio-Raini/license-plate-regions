@@ -1,12 +1,12 @@
 # Mali (ML)
 
-**Current:** Arrêté n° 2023-5150 of 29 December 2023, published in the Journal officiel no. 08 of 12 April 2024. New signs since 22 September 2024. Format `AA 001 AA`, upper right the regional cinch, including arrondissement or cercle.
+**Current:** Arrêté n° 2023-5150 of 29 December 2023, published in the Journal officiel no. 08 of 12 April 2024. New plates since 22 September 2024. Format `AA 001 AA`, upper right the regional cinch, including arrondissement or cercle.
 
-**Regionssigles:** 20 codes from `BKO` to `BGA`, in the Arrêté and in the French Wikipedia the same.
+**Region codes:** 20 codes from `BKO` to `BGA`, in the Arrêté and in the French Wikipedia the same.
 
 **Bamako:** Arrondissements `A1` to `A7`. A ministry example writes `A03`. The padded spelling is not included as a separate code.
 
-**Cercles:** The arrêté calls the range `C01` to `C20`, but no names. One example is `KAY CO2`.
+**Cercles:** The Arrêté gives the range `C01` to `C20`, but no names. One example gives `KAY CO2`. Without a list of names, no cercle entries.
 
 **Vélomoteurs:** Leading region numeral, Bamako with `D`. Numbers 2 to 20 are assigned to the table number of the same rule. Number 1 appears only as an example without region name and is therefore not listed as a current Vélomoteur code.
 

@@ -2,7 +2,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mongolia
 - https://mn.wikipedia.org/wiki/Монгол_Улсын_тээврийн_хэрэгслийн_улсын_дугаар
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mongolei)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mongolei)
 - https://globallicenseplates.com/en/countries/mongolia/region-codes/
 - https://plateatlas.org/countries/mn/
 - https://openvan.camp/en/license-plates/mongolia

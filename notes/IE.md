@@ -4,7 +4,7 @@
 
 ## Current system
 - Since 2013 `261-D-12345` (year, half-year, abbreviation, serial number), before that from 1987 `87-D-12345`. The abbreviation is in the middle (`embedded`).
-- 26 current abbreviations. The Irish name is also written on the sign (in `notes`).
+- 26 current abbreviations. The Irish name is also written on the plate (in `notes`).
 - LK, TN, TS, WD: abolished in 2014, but will continue to be used for imports with initial registration until 2013, therefore `is_active: true`.
 - `parent_region` = historical province (Leinster, Munster, Connacht, Ulster).
 

@@ -11,7 +11,7 @@
 # Sudan (SD)
 
 ## Current system
-Bilingual signs since 2009. On the left there is a number and the state code, Arabic above and Latin below, and the sequence number on the right. The state code is not at the very beginning, hence `embedded`. The number before it is not explained in the sources.
+Bilingual plates since 2009. On the left there is a number and the state code, Arabic above and Latin below, and the sequence number on the right. The state code is not at the very beginning, hence `embedded`. The number before it is not explained in the sources.
 
 ## Dataset
 5 entries, all active:
@@ -21,7 +21,7 @@ Bilingual signs since 2009. On the left there is a number and the state code, Ar
 
 ## Not recorded
 - Government, Police, Army, Diplomats, UN, `GOV`, `C.D.`
-- State ISO abbreviations, such as `SD-KH`. These are not shield codes.
+- State ISO abbreviations, such as `SD-KH`. These are not plate codes.
 
 ## Gaps
 - A complete official list of state codes for all 18 states was not found. Not included because only uncertain or contradictory evidence:
@@ -51,7 +51,7 @@ Bilingual signs since 2009. On the left there is a number and the state code, Ar
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | KH | embedded | letters | Khartoum | Sudan | yes | Since 2009. Latin state code in the left field, under the Arabic خ. There is a number in front of it, the meaning of which the sources do not explain. |
-| خ | embedded | letters | Khartoum | Sudan | yes | Since 2009. Arabic state code in the left field, above the Latin KH. Older purely Arabic signs also bore خ for Khartoum. |
-| G | embedded | letters | Al Jazirah | Sudan | yes | Since 2009. Latin state code for Al Jazirah, documented by worldlicenseplates and Plate Atlas. The corresponding Arabic letter is not reproduced as a sign inscription in these sources. |
-| RS | embedded | letters | Red Sea | Sudan | yes | Since 2009. Latin state code for the Red Sea state. A photographed sign says ب ح in Arabic above it. |
-| ب ح | embedded | letters | Red Sea | Sudan | yes | Since 2009. Arabic state code above the Latin RS, on the sign with space between the letters. |
+| خ | embedded | letters | Khartoum | Sudan | yes | Since 2009. Arabic state code in the left field, above the Latin KH. Older purely Arabic plates also bore خ for Khartoum. |
+| G | embedded | letters | Al Jazirah | Sudan | yes | Since 2009. Latin state code for Al Jazirah, documented by worldlicenseplates and Plate Atlas. The corresponding Arabic letter is not reproduced as a plate inscription in these sources. |
+| RS | embedded | letters | Red Sea | Sudan | yes | Since 2009. Latin state code for the Red Sea state. A photographed plate says ب ح in Arabic above it. |
+| ب ح | embedded | letters | Red Sea | Sudan | yes | Since 2009. Arabic state code above the Latin RS, on the plate with space between the letters. |

@@ -16,11 +16,11 @@
 
 **Historical:** Until 1952 only serial numbers without area codes. From January 2, 1952 to 2000, the number was `SPM`.
 
-**975:** The INSEE code does not appear in the normal series. It is documented in the administrative series 1992–2008 and in a garage series. The German Wikipedia writes that a right field with `975` can be inserted. The English Wikipedia shows a North American sign with `975`. A consistent assignment of `975` for new registrations is therefore not proven; the entry is therefore set to `is_active: false`.
+**975:** The INSEE code does not appear in the normal series. It is documented in the administrative series 1992–2008 and in a garage series. The German Wikipedia writes that a right field with `975` can be inserted. The English Wikipedia shows a North American plate with `975`. A consistent assignment of `975` for new registrations is therefore not proven; the entry is therefore set to `is_active: false`.
 
 **Not recorded:** `D` in the old administrative series `D 1 SPM` (functional letter), `W` for garages, diplomatic and authority series.
 
-**Gaps:** It could not be officially clarified whether new signs today regularly have a right field with `975`. The `SPM … W` series for garages is only formulated as “would be reserved” in the French Wikipedia.
+**Gaps:** It could not be officially clarified whether new plates today regularly have a right field with `975`. The `SPM … W` series for garages is only formulated as “would be reserved” in the French Wikipedia.
 
 ## Sources
 
@@ -29,8 +29,8 @@
 - https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
-- -https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
 - https://francoplaque.fr/site_html/spm.html
 - https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html

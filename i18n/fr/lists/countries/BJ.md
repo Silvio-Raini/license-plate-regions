@@ -14,7 +14,7 @@
 
 **Actuellement:** Format européen depuis le début des années 1990, initialement une, puis deux lettres de série et quatre chiffres. Sur la droite se trouvent le contour du pays et l'abréviation non officielle `RB`. Le Wikipédia anglais indique explicitement qu'il manque un codage régional.
 
-**Historique:** Le Dahomey, la République populaire et la République apparaissent sur les panneaux en tant que codes de pays (`DY`, `RPB`, `RB`), et non en tant que codes de région. Un identifiant de zone coloniale AOF pour le Dahomey n’était pas accompagné d’une liste de zones sur les pages consultées et n’a donc pas été inclus.
+**Historique:** Le Dahomey, la République populaire et la République apparaissent sur les plaques en tant que codes de pays (`DY`, `RPB`, `RB`), et non en tant que codes de région. Un identifiant de zone coloniale AOF pour le Dahomey n’était pas accompagné d’une liste de zones sur les pages consultées et n’a donc pas été inclus.
 
 **Non enregistré:** Variantes de couleurs gouvernementales, diplomatiques et commerciales.
 
@@ -24,8 +24,8 @@
 
 # Sources BJ
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Benin
-- -https://matriculasdelmundo.com/benin.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Benin
+- https://matriculasdelmundo.com/benin.html
 
 ## Codes
 

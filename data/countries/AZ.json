@@ -73,8 +73,8 @@
   {"country_code": "AZ", "code": "73", "position": "prefix", "code_type": "numbers", "region_name": "Sədərək rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "Not in the traffic police list; from secondary sources"},
   {"country_code": "AZ", "code": "74", "position": "prefix", "code_type": "numbers", "region_name": "Kəngərli rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "Not in the traffic police list; from secondary sources"},
   {"country_code": "AZ", "code": "75", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Additional code of the Autonomous Republic; Some sources only mention the city of Naxçıvan"},
-  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Edition since July 2021"},
+  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Issuance since July 2021"},
   {"country_code": "AZ", "code": "85", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""},
-  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Edition since March 2026"},
+  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Issuance since March 2026"},
   {"country_code": "AZ", "code": "90", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""}
 ]

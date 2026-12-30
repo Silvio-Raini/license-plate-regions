@@ -20,11 +20,11 @@ A system for the whole area, issued today by the Transport Authority (DSAT). For
 ## Not recorded
 - Ongoing series `MA`–`MZ` and `AA` ff.
 - `CM` (moped), `EX`/`ES` (sample and dealer), `ZA` (People's Liberation Army), `HK` (Hong Kong vehicles), current `T` (temporary import).
-- Cross-border mainland signs `粤Z·…澳` are in the CN file.
+- Cross-border mainland plates `粤Z·…澳` are in the CN file.
 
 ## Gaps
 - There is no historical prefix of its own for Coloane.
-- The exact end year of the Taipa signs is only documented as “1960s”.
+- The exact end year of the Taipa plates is only documented as “1960s”.
 
 ## Sources
 

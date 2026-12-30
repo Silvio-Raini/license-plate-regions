@@ -8,5 +8,5 @@
 - https://www.sunarp.gob.pe/PDFs/ZonaRegistral-14-Ayacucho.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Peru
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Per%C3%BA
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Peru)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Peru)
 - https://matriculasdelmundo.com/peru.html

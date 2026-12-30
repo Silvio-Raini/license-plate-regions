@@ -18,7 +18,7 @@
 - Nevesinje: NNJ/НЊ (en, sr, bs); the hr-Wikipedia writes НЕ.
 - Trebinje: The sr-Wikipedia incorrectly shows “ДВ” as the Latin form; used is TB.
 
-**gaps**
+**Gaps:**
 - No official source found for codes before 1998; all information comes from secondary sources.
 - ČT (Čitluk) is only documented by en and bs Wikipedia.
 - The validity periods for each code cannot be verified individually.

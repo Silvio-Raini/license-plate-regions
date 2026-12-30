@@ -13,5 +13,5 @@
 ## Lagunas
 - Las tablas históricas provienen de en.wikipedia. Sólo el período de entreguerras ha sido cotejado con ru.wikipedia. Desviaciones allí: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - Se ha combinado la ortografía de las abreviaturas de 1913 (con espacios en la fuente, por ejemplo “P t”).
-- Faltan las abreviaturas de las ciudades 1908-1913 más allá de Bc, así como los signos de corta duración de Transnistria 1941-1944 (`Tr-Nummer-Ortskürzel`, solo Ods está ocupado).
-- No se registran las señales municipales amarillas (sin formato uniforme).
+- Faltan las abreviaturas de las ciudades 1908-1913 más allá de Bc, así como las placas de corta duración de Transnistria 1941-1944 (`Tr-Nummer-Ortskürzel`, solo Ods está documentado).
+- No se registran las placas municipales amarillas (sin formato uniforme).

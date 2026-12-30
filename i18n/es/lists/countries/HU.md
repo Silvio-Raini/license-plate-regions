@@ -10,12 +10,12 @@
 
 # Hungría (HU)
 
-**Actual:** Desde el 1 de julio de 2022 formato AA-123, antes de eso desde 1990 ABC-123. Ambos sin referencia regional. De 1945 a 1990, las cartas también indicaron el tipo de vehículo o propietario, no la región. Todas las entradas son por lo tanto históricas.
+**Actual:** Desde el 1 de julio de 2022 formato AA-123, antes de eso desde 1990 ABC-123. Ambos sin referencia regional. De 1945 a 1990, las letras también indicaron el tipo de vehículo o propietario, no la región. Todas las entradas son por lo tanto históricas.
 
 ** Códigos de la Región Histórica**
-- ¿Cuál es el problema?
-- 1922–1933: carta de distrito (Bp, B, D, E, M, O, P, S); los dos primeros dígitos detrás de él formaron bloques de números relacionados con la ubicación (16–67, 80–94, `embedded`).
-- 1933-1945: dos letras, la primera generalmente para el distrito, la segunda para el tipo de vehículo (cartas primero en la parte delantera, números primero en la parte posterior). Incluyendo los códigos para las áreas reorganizadas entre 1938 y 1945.
+- 1910–1921: letras de distrito para la Gran Hungría; en Budapest, número romano del distrito urbano (I–X).
+- 1922–1933: letra de distrito (Bp, B, D, E, M, O, P, S); los dos primeros dígitos detrás de él formaron bloques de números relacionados con la ubicación (16–67, 80–94, `embedded`).
+- 1933-1945: dos letras, la primera generalmente para el distrito, la segunda para el tipo de vehículo (letras primero en la parte delantera, números primero en la parte posterior). Incluyendo los códigos para las áreas reorganizadas entre 1938 y 1945.
 
 **Contradicciones en las fuentes**
 - totalcar.hu interpreta los dos dígitos de 1922 como el año de emisión; dos fuentes distintas de los bloques de distrito. Los bloques de distrito fueron tomados a su cargo.
@@ -23,7 +23,7 @@
 - VK (Újvidék) en lugar de un doble VI; NF (Sepsiszentgyörgy, Bus) en lugar de MP; CY omitido para la zona de Budapest (probablemente CU). AQ y BQ, que sólo siguen la información de la zona, están desaparecidos.
 - El uso posterior de la serie C y J para Budapest es en `notes`, sin una segunda entrada.
 
-**lagunas**
+**Lagunas:**
 - Códigos de letras individuales para vehículos estatales 1933-1945 (relacionados con distrito), los códigos militares, policiales y postales son excluidos como placas de licencia del gobierno.
 - C para Croacia-Eslavonia (1910) y un M incierto (Miskolc) sólo están insuficientemente documentados y están desaparecidos.
 - Múltiples códigos de 1933 dependen de una sola fuente (por ejemplo, AX, VK).
@@ -59,48 +59,48 @@
 | B | prefix | letters | budapesti gépjárműkerület | Ungarn | no | Histórico 1910-1933: Alrededores de Budapest (condados de la región; 1910: Esztergom, Fejér, Heves, Jász-Nagykun-Szolnok, Nógrád, Pest-Pilis-Solt-Kiskun). No la ciudad de Budapest. |
 | D | prefix | letters | debreceni gépjárműkerület | Ungarn | no | Histórico 1910-1933: zona de Debrecen. |
 | S | prefix | letters | szegedi gépjárműkerület | Ungarn | no | Histórico 1910-1933: zona de Szeged. |
-| R | prefix | letters | brassói gépjárműkerület | Ungarn | no | Historisch 1910 bis zur Abtrennung: Raum Brassó (heute Brașov, Rumänien). |
-| G | prefix | letters | győri gépjárműkerület | Ungarn | no | Historisch 1910-1921: Komitate Győr, Komárom, Moson, Sopron, Vas, Veszprém. |
+| R | prefix | letters | brassói gépjárműkerület | Ungarn | no | Histórico de 1910 hasta la separación: zona de Brassó (hoy Brașov, Rumanía). |
+| G | prefix | letters | győri gépjárműkerület | Ungarn | no | Histórico 1910–1921: condados Győr, Komárom, Moson, Sopron, Vas, Veszprém. |
 | K | prefix | letters | kassai gépjárműkerület | Ungarn | no | Históricamente desde 1910 hasta la separación: zona de Kassa (hoy Košice, Eslovaquia) y Miskolc. |
-| O | prefix | letters | kolozsvári gépjárműkerület | Ungarn | no | Historisch 1910 bis zur Abtrennung: Raum Kolozsvár (heute Cluj-Napoca, Rumänien). |
+| O | prefix | letters | kolozsvári gépjárműkerület | Ungarn | no | Histórico de 1910 hasta la separación: zona de Kolozsvár (hoy Cluj-Napoca, Rumanía). |
 | E | prefix | letters | pécsi gépjárműkerület | Ungarn | no | Histórico 1910-1921: condados de Baranya, Tolna, Somogy, Zala. Desde 1922 E representó Székesfehérvár. |
 | P | prefix | letters | pozsonyi gépjárműkerület | Ungarn | no | Históricamente 1910 hasta la separación: zona de Pozsony (hoy Bratislava, Eslovaquia). Desde 1922 P representaba Pécs. |
-| T | prefix | letters | temesvári gépjárműkerület | Ungarn | no | Históricamente 1910 hasta la separación: área de Temesvár (hoy Timișoara, Rumania). |
+| T | prefix | letters | temesvári gépjárműkerület | Ungarn | no | Histórico de 1910 hasta la separación: zona de Temesvár (hoy Timișoara, Rumanía). |
 | F | prefix | letters | fiumei gépjárműkerület | Ungarn | no | Históricamente 1910 hasta la separación: Fiume (hoy Rijeka, Croacia). |
 | Bp | prefix | letters | Budapest | Ungarn | no | Histórico 1922-1933: letra del distrito, luego cinco dígitos (formato 12-345). Ciudad de Budapest. |
 | M | prefix | letters | miskolci gépjárműkerület | Ungarn | no | Histórico 1922-1933: letra del distrito, luego cinco dígitos (formato 12-345). Heves, Borsod y el resto de zonas de Gömör, Abaúj-Torna, Ung, Zemplén. |
 | E | prefix | letters | székesfehérvári gépjárműkerület | Ungarn | no | Histórico 1922-1933: letra del distrito, luego cinco dígitos (formato 12-345). Fejér, Veszprém, resto de zonas de Győr y Komárom. |
 | O | prefix | letters | szombathelyi gépjárműkerület | Ungarn | no | Histórico 1922-1933: letra del distrito, luego cinco dígitos (formato 12-345). Vas y resto de zonas de Moson, Sopron, Zala. |
 | P | prefix | letters | pécsi gépjárműkerület | Ungarn | no | Histórico 1922-1933: letra del distrito, luego cinco dígitos (formato 12-345). Somogy, Tolna, Baranya. |
-| 16 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 17 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 18 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 19 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 20 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 21 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 22 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 23 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 24 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 25 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 26 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 27 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 28 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 29 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 30 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 31 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 32 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 33 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 34 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 35 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 36 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 37 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 38 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 39 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 40 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 41 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 42 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 43 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
-| 44 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el teclado numérico también determinaba el tipo de vehículo. |
+| 16 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 17 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 18 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 19 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 20 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 21 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 22 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 23 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 24 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 25 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 26 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 27 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 28 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 29 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 30 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 31 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 32 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 33 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 34 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 35 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 36 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 37 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 38 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 39 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 40 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 41 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 42 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 43 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
+| 44 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Después de Bp; el bloque de números también determinaba el tipo de vehículo. |
 | 80 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Según Bp, bloque de continuación para motocicletas (una fuente lo asigna a la zona de Budapest). |
 | 81 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Según Bp, bloque de continuación para motocicletas (una fuente lo asigna a la zona de Budapest). |
 | 82 | embedded | numbers | Budapest | Ungarn | no | Histórico 1922-1933: los dos primeros dígitos después de la letra del distrito. Según Bp, bloque de continuación para motocicletas (una fuente lo asigna a la zona de Budapest). |

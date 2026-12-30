@@ -15,7 +15,7 @@ Sistema nacional sin referencia regional: La primera letra indica la clase de ve
 
 ## Conjunto de datos
 - `PU`: código geográfico único (Pulau Ubin), documentado oficialmente (LTA).
-- `S`: históricamente como la carta de identificación de Singapur dentro de los Asentamientos del Estrecho (allí junto a `P` Penang, `M` Melaka, `W` Provincia de Wellesley, `L` Labuan; ver MY).
+- `S`: históricamente como la letra de identificación de Singapur dentro de los Asentamientos del Estrecho (allí junto a `P` Penang, `M` Melaka, `W` Provincia de Wellesley, `L` Labuan; ver MY).
 
 ## No registrado
 - Prefijos de clases de vehículos, series gubernamentales, militares y diplomáticas.
@@ -33,5 +33,5 @@ Sistema nacional sin referencia regional: La primera letra indica la clase de ve
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| PU | prefix | letters | Pulau Ubin | Singapur | sí | Obligatorio para todos los vehículos en la isla de Pulau Ubin desde el 1 de febrero de 2001 (señal verde, escritura blanca). |
+| PU | prefix | letters | Pulau Ubin | Singapur | sí | Obligatorio para todos los vehículos en la isla de Pulau Ubin desde el 1 de febrero de 2001 (placa verde, escritura blanca). |
 | S | prefix | letters | Singapore | Straits Settlements | no | Históricamente: S originalmente significaba Singapur. Hoy en día S sólo se refiere a la clase de vehículo (vehículo privado). |

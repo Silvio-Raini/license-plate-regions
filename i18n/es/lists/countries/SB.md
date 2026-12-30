@@ -14,7 +14,7 @@
 
 **Histórico:** BSI para el Protectorado Británico de las Islas Salomón.
 
-**No registrado:** Prefijos SIG, diplomáticos y auxiliares. En Russell Island, la empresa privada Levers Property Ltd. firma sus propios carteles con CP, T, L, MAN o ST. Esta no es una división administrativa estatal.
+**No registrado:** Prefijos SIG, diplomáticos y auxiliares. En Russell Island, la empresa privada Levers Property Ltd. firma sus propias placas con CP, T, L, MAN o ST. Esta no es una división administrativa estatal.
 
 **Lagunas:** La fecha de finalización de las placas BSI no se menciona en la fuente consultada. Entre la independencia de 1978 y 2014, las fuentes secundarias describen series numéricas y de una sola letra sin región.
 

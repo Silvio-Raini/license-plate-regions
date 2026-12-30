@@ -4,4 +4,4 @@
 
 **Histórico:** No se encontraron códigos de matrículas regionales. Por lo tanto `[]`.
 
-**Lagunas:** Los números de vehículos más antiguos y las placas puramente numéricas no se utilizan como códigos de región. La lista de clases históricas no se ha cotejado completamente con una fuente oficial y no es geográfica en ningún caso. Los distritos ISO 3166-2 no son códigos de escudo.
+**Lagunas:** Los números de vehículos más antiguos y las placas puramente numéricas no se utilizan como códigos de región. La lista de clases históricas no se ha cotejado completamente con una fuente oficial y no es geográfica en ningún caso. Los distritos ISO 3166-2 no son códigos de placa.

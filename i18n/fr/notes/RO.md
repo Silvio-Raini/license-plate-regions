@@ -13,5 +13,5 @@
 ## Lacunes
 - Les tableaux historiques proviennent de en.wikipedia. Seule la période de l’entre-deux-guerres a été recoupée avec ru.wikipedia. Déviations là-bas : Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - L'orthographe des abréviations de 1913 (avec des espaces dans la source, par exemple « P t ») a été combinée.
-- Les abréviations de villes 1908-1913 au-delà de Bc ainsi que les panneaux éphémères de Transnistrie 1941-1944 (`Tr-Nummer-Ortskürzel`, seul Ods occupé) sont manquants.
-- Les panneaux municipaux jaunes (sans format uniforme) ne sont pas enregistrés.
+- Les abréviations de villes 1908-1913 au-delà de Bc ainsi que les plaques éphémères de Transnistrie 1941-1944 (`Tr-Nummer-Ortskürzel`, seul Ods attesté) sont manquants.
+- Les plaques municipales jaunes (sans format uniforme) ne sont pas enregistrés.

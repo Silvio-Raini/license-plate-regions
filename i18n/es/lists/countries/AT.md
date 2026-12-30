@@ -23,11 +23,11 @@
 - `BA` (Bad Aussee) estuvo cerrado de 2012 a 2025 y volvió a estar disponible desde el 7 de abril de 2025.
 - `FF`: Se rechazó una solicitud de reintegro en octubre de 2025.
 
-## Gaps / deliberately not recorded
+## Lagunas / deliberadamente no registrado
 
 - Abreviaturas no geográficas (`A` organismos federales, `BD`, `BG`, `BH`, `BP`, `FV`, `JW`, `PT`, `ZW`, etc.). En el caso de las matrículas de la policía (`BP`), el primer dígito muestra el estado federado (1 = Burgenland hasta 9 = Viena).
 - Pizarras negras 1947–1990 (aún válidas): código de país `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W`; el distrito se compone de bloques numéricos. No hay entradas separadas porque todas las asignaciones ya existen como un par de código/región. Los bloques numéricos no se registran.
-- No se incluyen sistemas anteriores a 1939. Se pueden agregar si es necesario: ​​1905–1930 `A` Viena, `B` Baja Austria, `C` Alta Austria, `D` Salzburgo, `E` Tirol, `F` Carintia, `H` Estiria, `M` Burgenland (desde 1921), `W` Vorarlberg; 1930-1939 además `K` Graz, `L` Linz.
+- No se incluyen sistemas anteriores a 1939. Se pueden agregar si es necesario: 1905–1930 `A` Viena, `B` Baja Austria, `C` Alta Austria, `D` Salzburgo, `E` Tirol, `F` Carintia, `H` Estiria, `M` Burgenland (desde 1921), `W` Vorarlberg; 1930-1939 además `K` Graz, `L` Linz.
 - Sistema alemán 1939–1945/47 no registrado.
 
 ## Fuentes
@@ -35,8 +35,8 @@
 # Fuentes AT (consultado el 30.12.2026)
 
 - KDV 1967, artículo 26 y apéndice 5d (RIS, oficial): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
-- -https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
+- https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
 - https://www.autoscout24.at/informieren/ratgeber/autorecht/autokennzeichen/
 - https://www.krone.at/3941642 (solicitud FF rechazada)
 
@@ -154,7 +154,7 @@
 | RA | prefix | letters | Radkersburg | Steiermark | no | Venciendo; desde julio de 2013 SO. |
 | FF | prefix | letters | Fürstenfeld | Steiermark | no | Venciendo; desde julio de 2013 HF. |
 | HB | prefix | letters | Hartberg | Steiermark | no | Venciendo; desde julio de 2013 HF. |
-| JU | prefix | letters | Judenburg | Steiermark | no | Venciendo; desde 2012 TM. |
-| KF | prefix | letters | Knittelfeld | Steiermark | no | Venciendo; desde 2012 TM. |
+| JU | prefix | letters | Judenburg | Steiermark | no | En extinción; desde 2012 MT. |
+| KF | prefix | letters | Knittelfeld | Steiermark | no | En extinción; desde 2012 MT. |
 | MZ | prefix | letters | Mürzzuschlag | Steiermark | no | Venciendo; desde julio de 2013 BM. |
 | WU | prefix | letters | Wien-Umgebung | Niederösterreich | no | Venciendo; Distrito disuelto a finales de 2016, sucesor BL, KO, PL, TU o, desde 2020, KG. |

@@ -14,14 +14,14 @@
 
 **Histórico:**
 - Hallazgo: 1983–2001: prefijo visible de `T` para Chad y la abreviatura de la prefectura, como `TCB`. OpenVan y kingkong llaman al formulario completo; rendszam.guru enumera sólo el juicio perfecto.
-- La lista 01-14 proviene únicamente de rendszam.guru y está numerada de manera diferente que el sistema a partir de 2001.
+- 1960: código de sufijo de dos cifras. La lista 01–14 procede solo de rendszam.guru y está numerada de forma distinta al sistema vigente desde 2001.
 - AEF: número inicial `8` y los códigos de letras BT, LT, RT y T.
 
 **No registrado:** AP, RT como abreviaturas administrativas de series posteriores, GVT, PN, GT y códigos diplomáticos.
 
 ## Lagunas
 
-El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas de licencia globales dicen que un nuevo código no está confirmado. Por lo tanto, 23 no está incluido. La lista de 1960 no tiene una segunda fuente. Se desconoce la subdivisión AEF más fina. rendszam.guru vio un cartel con 29 y duda porque este código regional no existe.
+El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas de licencia globales dicen que un nuevo código no está confirmado. Por lo tanto, 23 no está incluido. La lista de 1960 no tiene una segunda fuente. Se desconoce la subdivisión AEF más fina. rendszam.guru vio una placa con 29 y duda porque este código regional no existe.
 
 ## Fuentes
 
@@ -83,18 +83,18 @@ El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas 
 | TBET | prefix | letters | Préfecture de Borkou-Ennedi-Tibesti | Tschad | no | Histórico 1983-2001. Posteriormente, la prefectura se dividió. |
 | TBI | prefix | letters | Préfecture de Biltine | Tschad | no | Histórico 1983-2001. Posteriormente Wadi Fira. |
 | TCB | prefix | letters | Préfecture de Chari-Baguirmi | Tschad | no | Histórico 1983-2001. Las placas de licencia global muestran TCB 0009 W. |
-| TGR | prefix | letters | Préfecture de Guéra | Tschad | no | Histórico 1983-2001. |
-| TKA | prefix | letters | Préfecture de Kanem | Tschad | no | Histórico 1983-2001. |
-| TLC | prefix | letters | Préfecture de Lac | Tschad | no | Histórico 1983-2001. |
-| TLO | prefix | letters | Préfecture de Logone-Occidental | Tschad | no | Histórico 1983-2001. |
-| TLR | prefix | letters | Préfecture de Logone-Oriental | Tschad | no | Histórico 1983-2001. |
-| TMC | prefix | letters | Préfecture de Moyen-Chari | Tschad | no | Histórico 1983-2001. |
+| TGR | prefix | letters | Préfecture de Guéra | Tschad | no | Histórico 1983–2001. |
+| TKA | prefix | letters | Préfecture de Kanem | Tschad | no | Histórico 1983–2001. |
+| TLC | prefix | letters | Préfecture de Lac | Tschad | no | Histórico 1983–2001. |
+| TLO | prefix | letters | Préfecture de Logone-Occidental | Tschad | no | Histórico 1983–2001. |
+| TLR | prefix | letters | Préfecture de Logone-Oriental | Tschad | no | Histórico 1983–2001. |
+| TMC | prefix | letters | Préfecture de Moyen-Chari | Tschad | no | Histórico 1983–2001. |
 | TMK | prefix | letters | Préfecture de Mayo-Kébbi | Tschad | no | Histórico 1983-2001. Posteriormente, la prefectura se dividió. |
-| TOD | prefix | letters | Préfecture de Ouaddaï | Tschad | no | Histórico 1983-2001. |
-| TSA | prefix | letters | Préfecture de Salamat | Tschad | no | Histórico 1983-2001. |
-| TTA | prefix | letters | Préfecture de Tandjilé | Tschad | no | Histórico 1983-2001. |
+| TOD | prefix | letters | Préfecture de Ouaddaï | Tschad | no | Histórico 1983–2001. |
+| TSA | prefix | letters | Préfecture de Salamat | Tschad | no | Histórico 1983–2001. |
+| TTA | prefix | letters | Préfecture de Tandjilé | Tschad | no | Histórico 1983–2001. |
 | 8 | prefix | numbers | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF alrededor de 1950. El primer dígito marcaba a Chad. Se desconoce la subdivisión adicional. |
-| BT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Conocido únicamente como código chadiano, sin ninguna ubicación específica. |
-| LT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Sin ninguna asignación de ubicación más precisa. |
-| RT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Sin ninguna asignación de ubicación más precisa. |
-| T | prefix | letters | Tchad | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Sin ninguna asignación de ubicación más precisa. |
+| BT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Conocido solo como código chadiano, sin asignación geográfica más precisa. |
+| LT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Sin asignación geográfica más precisa. |
+| RT | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Sin asignación geográfica más precisa. |
+| T | prefix | letters | Tchad | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Sin asignación geográfica más precisa. |

@@ -1,6 +1,6 @@
 # Afghanistan (AF)
 
-**Current:** Bilingual signs since 2004. At the top left is the province name in Persian-Arabic script, at the bottom left is the three-digit Latin code. Both are recorded, so two entries per province. Then number and vehicle class.
+**Current:** Bilingual plates since 2004. At the top left is the province name in Persian-Arabic script, at the bottom left is the three-digit Latin code. Both are recorded, so two entries per province. Then number and vehicle class.
 
 ## Latin codes
 The table on the English Wikipedia for the license plate article is relevant. Where German Wikipedia, Matriculas and the “Plate code” column of the “Provinces of Afghanistan” page differ, the different code is in `notes`, not as a second entry:
@@ -16,13 +16,13 @@ Sign images confirm KBL with کابل and ZBL with زابل. The provincial tabl
 `MZR` for Mazar-i-Sharif is only available on Plate Atlas and is recorded with `is_active: false`.
 
 ## names
-Helmand is listed in the shield tables as هملند. Panjshir as پنجیشیر. Faryab in the English Wikipedia فاریاب, in German Wikipedia and at Matriculas فریاب.
+Helmand is listed in the plate tables as هملند. Panjshir as پنجیشیر. Faryab in the English Wikipedia فاریاب, in German Wikipedia and at Matriculas فریاب.
 
 ## Historical
-Before 2004, signs only showed Persian script and the province name spelled out. A complete historical list of names has not been found. The Commons photo of an older Ghor shield is too small to safely read the spelling.
+Before 2004, plates only showed Persian script and the province name spelled out. A complete historical list of names has not been found. The Commons photo of an older Ghor plate is too small to safely read the spelling.
 
 ## Not geographical
-Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL and UN. The cross-border signs from Herat since January 2026 do not carry a provincial code.
+Classes PRV, T, B, L, M, TRC, CD, TEMP, DUPL and UN. The cross-border plates from Herat since January 2026 do not carry a provincial code.
 
 ## Gaps
 - No photo found for the six disputed Latin codes.

@@ -8,7 +8,7 @@
 
 **parent_region:** municipio actual, no el distrito policial histórico.
 
-**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay signos groenlandeses en Pituffik y Qaanaaq.
+**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay placas groenlandeses en Pituffik y Qaanaaq.
 
 **Vacíos y contradicciones, por lo tanto no incluidos:**
 - `12`: las primeras listas (authorandbookinfo, nrpl.dk) mencionan Qullissat; dna.nl y la guía ROADPOL mencionan Ilulissat. La entrada sigue la lista inicial del distrito y anota la asignación posterior.

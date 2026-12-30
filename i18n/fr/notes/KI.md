@@ -1,12 +1,12 @@
 # Kiribati (KI)
 
-**Actuellement:** Deux lettres et jusqu'à quatre numéros sur Tarawa depuis 2010. La première lettre nomme le conseil local, la seconde classe de véhicule. Les signes sont souvent faits par le propriétaire lui-même.
+**Actuellement :** depuis 2010 à Tarawa, deux lettres et jusqu'à quatre chiffres. La première lettre indique le conseil local, la seconde la classe de véhicule. Les plaques sont souvent fabriquées par le détenteur lui-même.
 
 **Enregistré activement :** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa seulement d'une source secondaire.
 
 **Historique:** abréviations du Concile à trois lettres et préfixe colonial GE.
 
-**Non enregistré:** La deuxième lettre A, B, C, D, E, G est la classe de véhicule.
+**Non enregistré :** La deuxième lettre A, B, C, D, E, G correspond à la catégorie du véhicule. Un G final sur les plaques GE désigne les véhicules gouvernementaux.
 
 **Lacunes:**
 - La Wikipedia allemande appelle explicitement sa liste -Abréviations de certains conseils locaux. D'autres îles comme Abaiang ne sont pas énumérées là.

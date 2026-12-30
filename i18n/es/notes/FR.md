@@ -2,12 +2,12 @@
 
 **Actual:** SIV desde 2009 (AA-123-AA, a nivel nacional). Número de departamento de libre elección con logotipo regional en la banda azul a la derecha. 101 departamentos, incluidos los de ultramar (971–974, 976).
 
-**Registrado históricamente:**
+**Histórico registrado:**
 - `20` Corse (hasta 1976).
 - 1928-1950: bloques de dos letras por departamento (469 entradas, sufijo; el número actual en las notas). El bloque podría ir seguido de un número de serie del 1 al 9.
-- 1901-1928: Cartas de los distritos mineros (arrondissements minéralogiques).
+- 1901-1928: Letras de los distritos mineros (arrondissements minéralogiques).
 
-**Casos especiales y lagunas jurídicas:**
+**Casos especiales y lagunas:**
 - Faltan `MN` y `MS`: la tabla los enumera como asignados (59), Francoplaque como no utilizado debido a los óvalos del país.
 - La tabla imprime “TU” con un desplazamiento de una columna (en TV). Clasificado como fr.wiki y leyenda: TU reservado, TV = Seine.
 - La indicación de salida/nunca salida proviene de los colores de las celdas de la tabla.

@@ -14,7 +14,7 @@
 
 **Histórico:** Sistema propio desde 1928. Anteriormente sistema francés con la letra del distrito de Marsella (M, V); Estos códigos están en FR.json.
 
-Identificar No hay códigos regionales propios, por lo tanto `[]`.
+Sin códigos regionales propios, por lo tanto `[]`.
 
 ## Fuentes
 

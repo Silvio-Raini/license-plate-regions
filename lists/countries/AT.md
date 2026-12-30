@@ -26,8 +26,8 @@
 ## Gaps / deliberately not recorded
 
 - Non-geographical abbreviations (`A` federal bodies, `BD`, `BG`, `BH`, `BP`, `FV`, `JW`, `PT`, `ZW`, etc.). For police license plates (`BP`), the first digit shows the federal state (1 = Burgenland to 9 = Vienna).
-- Black boards 1947–1990 (still valid): country code `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W`; the district is made up of number blocks. No separate entries because all assignments already exist as a code/region pair. Number blocks are not recorded.
-- Systems before 1939 are not included. Can be added if necessary: ​​1905–1930 `A` Vienna, `B` Lower Austria, `C` Upper Austria, `D` Salzburg, `E` Tyrol, `F` Carinthia, `H` Styria, `M` Burgenland (from 1921), `W` Vorarlberg; 1930–1939 additionally `K` Graz, `L` Linz.
+- Black plates 1947–1990 (still valid): country code `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W`; the district is made up of number blocks. No separate entries because all assignments already exist as a code/region pair. Number blocks are not recorded.
+- Systems before 1939 are not included. Can be added if necessary: 1905–1930 `A` Vienna, `B` Lower Austria, `C` Upper Austria, `D` Salzburg, `E` Tyrol, `F` Carinthia, `H` Styria, `M` Burgenland (from 1921), `W` Vorarlberg; 1930–1939 additionally `K` Graz, `L` Linz.
 - German system 1939–1945/47 not recorded.
 
 ## Sources
@@ -35,8 +35,8 @@
 # Sources AT (retrieved 30.12.2026)
 
 - KDV 1967, § 26 and Appendix 5d (RIS, official): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
-- -https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
+- https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
 - https://www.autoscout24.at/informieren/ratgeber/autorecht/autokennzeichen/
 - https://www.krone.at/3941642 (FF request rejected)
 
@@ -127,7 +127,7 @@
 | WZ | prefix | letters | Weiz | Steiermark | yes | Political district. |
 | GB | prefix | letters | Gröbming | Steiermark | yes | Political exposure of the BH Liezen. |
 | LE | prefix | letters | Leoben (Stadt) | Steiermark | yes | Area of the state police headquarters for the city of Leoben. |
-| BA | prefix | letters | Bad Aussee | Steiermark | yes | Branch office of the BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf); awarded again since April 7, 2025. |
+| BA | prefix | letters | Bad Aussee | Steiermark | yes | Branch office of the BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf); assigned again since April 7, 2025. |
 | I | prefix | letters | Innsbruck | Tirol | yes | Statutory city (LPD). |
 | IL | prefix | letters | Innsbruck-Land | Tirol | yes | Political district. |
 | IM | prefix | letters | Imst | Tirol | yes | Political district. |
@@ -142,14 +142,14 @@
 | BZ | prefix | letters | Bludenz | Vorarlberg | yes | Political district. |
 | DO | prefix | letters | Dornbirn | Vorarlberg | yes | Political district. |
 | W | prefix | letters | Wien | Wien | yes | Federal capital (city and country); also identification of the Vienna state organs. |
-| B | prefix | letters | Land Burgenland | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), B was the general country code. |
-| K | prefix | letters | Land Kärnten | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system) K was the general country identifier. |
-| N | prefix | letters | Land Niederösterreich | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), N was the general country identifier. |
-| O | prefix | letters | Land Oberösterreich | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), O was the general country identifier. |
-| S | prefix | letters | Land Salzburg | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), S was the general country code. |
-| ST | prefix | letters | Land Steiermark | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), St was the general country code. |
-| T | prefix | letters | Land Tirol | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system) T was the general country identifier. |
-| V | prefix | letters | Land Vorarlberg | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black boards (1947-1990 system), V was the general country identifier. |
+| B | prefix | letters | Land Burgenland | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), B was the general country code. |
+| K | prefix | letters | Land Kärnten | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system) K was the general country identifier. |
+| N | prefix | letters | Land Niederösterreich | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), N was the general country identifier. |
+| O | prefix | letters | Land Oberösterreich | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), O was the general country identifier. |
+| S | prefix | letters | Land Salzburg | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), S was the general country code. |
+| ST | prefix | letters | Land Steiermark | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), St was the general country code. |
+| T | prefix | letters | Land Tirol | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system) T was the general country identifier. |
+| V | prefix | letters | Land Vorarlberg | Österreich | yes | Only state parliament presidents, members of the state government and the state ombudsman (Section 26 Paragraph 3 KDV). On old black plates (1947-1990 system), V was the general country identifier. |
 | FB | prefix | letters | Feldbach | Steiermark | no | Expiring; since July 2013 SO. |
 | RA | prefix | letters | Radkersburg | Steiermark | no | Expiring; since July 2013 SO. |
 | FF | prefix | letters | Fürstenfeld | Steiermark | no | Expiring; since July 2013 HF. |

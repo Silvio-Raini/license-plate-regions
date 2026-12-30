@@ -15,4 +15,4 @@ Eight historical district codes in the series from 1986, all `is_active: false`.
 
 ## Gaps
 - For al-Wusta and az-Zahira, the German Wikipedia mentions a question mark in the district table. A historical code is not documented.
-- It has not been officially confirmed whether the first letter of today's private signs still reliably shows the region.
+- It has not been officially confirmed whether the first letter of today's private plates still reliably shows the region.

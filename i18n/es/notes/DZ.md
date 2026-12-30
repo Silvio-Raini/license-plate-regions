@@ -19,5 +19,5 @@ Desde 1975 puramente numérico: número de serie, grupo de tres dígitos (clase 
 
 ## Lagunas
 - `9N` (Aumale) y `9P` (Bougie): una fuente proporciona los códigos para 1958-1959, la Wikipedia alemana dice que no fueron asignados. No grabado.
-- Las fuentes no coinciden en si la serie de cartas terminó en 1975 o sólo en 1976. El registro de datos contiene el decreto del 23 de junio de 1975.
+- Las fuentes no coinciden en si la serie de letras terminó en 1975 o sólo en 1976. El registro de datos contiene el decreto del 23 de junio de 1975.
 - A finales de 2022 y nuevamente en 2025 se estaba preparando un número unificado anunciado a nivel nacional sin wilaya; Una fecha de introducción no está documentada en las fuentes consultadas.

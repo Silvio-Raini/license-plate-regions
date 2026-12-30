@@ -7,7 +7,7 @@
 - https://rendszam.guru/data/ls/index.html
 - https://rendszam.guru/data/uk/be/bl/index.html
 - http://authorandbookinfo.com/kingkong/where/ls.htm
-- -https://www.namwheels.com/old-south-african-license-plates/
+- https://www.namwheels.com/old-south-african-license-plates/
 - https://matriculasdelmundo.com/lesotho.html
 - https://openvan.camp/en/license-plates/lesotho
 - https://plateatlas.org/countries/ls/

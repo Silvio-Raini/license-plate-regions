@@ -12,7 +12,7 @@
 
 **Sistema:** `10-AB-123`. Los primeros dos dígitos son el rayón o ciudad (`prefix`). Nombres en azerbaiyano.
 
-**Características especiales**
+**Particularidades:**
 - Bakú: 10, 77 (desde julio de 2021), 88 (desde marzo de 2026), 90.
 - 67, 75 y 85 pertenecen a la República Autónoma de Najicheván.
 - 99 (a nivel nacional), 100 (diplomáticos) y 110 (tractores) no son geográficos y faltan intencionalmente.
@@ -20,7 +20,7 @@
 
 **Contradicción en las fuentes:** Wikipedia en inglés y en azerbaiyano asigna varios números de manera diferente (incluidos 16/17, 26/27, 61, 65-72). Se incluye la lista de la policía de tránsito (dyp.gov.az), que corresponde en gran medida a la Wikipedia rusa y alemana.
 
-**lagunas**
+**Lagunas:**
 - 13 no está registrado (según fuentes libres, Xankəndi o Bərdə).
 - 73 y 74 no están en la lista policial, sólo en fuentes secundarias.
 - No se podía acceder directamente a dyp.gov.az, el contenido proviene de un extracto de una búsqueda en la web.
@@ -31,7 +31,7 @@
 
 - https://dyp.gov.az/index.php?preview%2Faz%2Fcontent%2F210%2F= (extracto de la búsqueda web)
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Aserbaidschan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Aserbaidschan)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Azerbaijan
 - https://az.wikipedia.org/wiki/Az%C9%99rbaycan_avtomobil_d%C3%B6vl%C9%99t_qeydiyyat_ni%C5%9Fanlar%C4%B1
 - https://surucu.az/nomre-desifre
@@ -118,7 +118,7 @@
 | 73 | prefix | numbers | Sədərək rayonu | Naxçıvan Muxtar Respublikası | sí | No en la lista de la policía de tránsito; de fuentes secundarias |
 | 74 | prefix | numbers | Kəngərli rayonu | Naxçıvan Muxtar Respublikası | sí | No en la lista de la policía de tránsito; de fuentes secundarias |
 | 75 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | sí | Código adicional de la República Autónoma; Algunas fuentes sólo mencionan la ciudad de Naxçıvan. |
-| 77 | prefix | numbers | Bakı şəhəri | Aserbaidschan | sí | Edición desde julio de 2021 |
+| 77 | prefix | numbers | Bakı şəhəri | Aserbaidschan | sí | Emisión desde julio de 2021 |
 | 85 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | sí |  |
-| 88 | prefix | numbers | Bakı şəhəri | Aserbaidschan | sí | Edición desde marzo de 2026 |
+| 88 | prefix | numbers | Bakı şəhəri | Aserbaidschan | sí | Emisión desde marzo de 2026 |
 | 90 | prefix | numbers | Bakı şəhəri | Aserbaidschan | sí |  |

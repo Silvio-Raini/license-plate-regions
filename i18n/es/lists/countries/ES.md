@@ -12,7 +12,7 @@
 
 **Actual:** Desde el 18 de septiembre de 2000, 0000 BBB a nivel nacional sin referencia regional. No hay códigos de región actuales.
 
-**Registrado históricamente:** 52 abreviaturas provinciales (1900–2000; números hasta 1971, luego M-0000-AA) y 11 abreviaturas reemplazadas anteriormente.
+**Histórico registrado:** 52 abreviaturas provinciales (1900–2000; números hasta 1971, luego M-0000-AA) y 11 abreviaturas reemplazadas anteriormente.
 
 **No registrado:** Abreviaturas coloniales, nunca emitidas o sólo previstas (LR, AS, CB), identificadores no geográficos.
 
@@ -35,57 +35,57 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | VI | prefix | letters | Araba/Álava | País Vasco | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Abreviatura de Vitória. |
-| AB | prefix | letters | Albacete | Castilla-La Mancha | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| A | prefix | letters | Alicante/Alacant | Comunitat Valenciana | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| AL | prefix | letters | Almería | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
+| AB | prefix | letters | Albacete | Castilla-La Mancha | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| A | prefix | letters | Alicante/Alacant | Comunitat Valenciana | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| AL | prefix | letters | Almería | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
 | O | prefix | letters | Asturias | Principado de Asturias | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Abreviatura de Oviedo. |
-| AV | prefix | letters | Ávila | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| BA | prefix | letters | Badajoz | Extremadura | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| B | prefix | letters | Barcelona | Cataluña | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| BU | prefix | letters | Burgos | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CC | prefix | letters | Cáceres | Extremadura | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CA | prefix | letters | Cádiz | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
+| AV | prefix | letters | Ávila | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| BA | prefix | letters | Badajoz | Extremadura | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| B | prefix | letters | Barcelona | Cataluña | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| BU | prefix | letters | Burgos | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CC | prefix | letters | Cáceres | Extremadura | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CA | prefix | letters | Cádiz | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
 | S | prefix | letters | Cantabria | Cantabria | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Provincia de Santander (actual Cantabria). |
-| CS | prefix | letters | Castellón/Castelló | Comunitat Valenciana | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CR | prefix | letters | Ciudad Real | Castilla-La Mancha | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CO | prefix | letters | Córdoba | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| C | prefix | letters | A Coruña | Galicia | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CU | prefix | letters | Cuenca | Castilla-La Mancha | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| GI | prefix | letters | Girona | Cataluña | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Desde 1992; anteriormente GE. |
-| GR | prefix | letters | Granada | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| GU | prefix | letters | Guadalajara | Castilla-La Mancha | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
+| CS | prefix | letters | Castellón/Castelló | Comunitat Valenciana | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CR | prefix | letters | Ciudad Real | Castilla-La Mancha | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CO | prefix | letters | Córdoba | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| C | prefix | letters | A Coruña | Galicia | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CU | prefix | letters | Cuenca | Castilla-La Mancha | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| GI | prefix | letters | Girona | Cataluña | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). Desde 1992; antes GE. |
+| GR | prefix | letters | Granada | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| GU | prefix | letters | Guadalajara | Castilla-La Mancha | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
 | SS | prefix | letters | Gipuzkoa | País Vasco | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Abreviatura de San Sebastián. |
-| H | prefix | letters | Huelva | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| HU | prefix | letters | Huesca | Aragón | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| IB | prefix | letters | Illes Balears | Illes Balears | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Desde 1997; antes de la tarde. |
-| J | prefix | letters | Jaén | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| LE | prefix | letters | León | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| L | prefix | letters | Lleida | Cataluña | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| LU | prefix | letters | Lugo | Galicia | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| M | prefix | letters | Madrid | Comunidad de Madrid | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| MA | prefix | letters | Málaga | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| MU | prefix | letters | Murcia | Región de Murcia | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| NA | prefix | letters | Navarra | Comunidad Foral de Navarra | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| OU | prefix | letters | Ourense | Galicia | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Desde 1998; antes de quirófano. |
-| P | prefix | letters | Palencia | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| GC | prefix | letters | Las Palmas | Canarias | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| PO | prefix | letters | Pontevedra | Galicia | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
+| H | prefix | letters | Huelva | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| HU | prefix | letters | Huesca | Aragón | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| IB | prefix | letters | Illes Balears | Illes Balears | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). Desde 1997; antes PM. |
+| J | prefix | letters | Jaén | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| LE | prefix | letters | León | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| L | prefix | letters | Lleida | Cataluña | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| LU | prefix | letters | Lugo | Galicia | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| M | prefix | letters | Madrid | Comunidad de Madrid | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| MA | prefix | letters | Málaga | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| MU | prefix | letters | Murcia | Región de Murcia | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| NA | prefix | letters | Navarra | Comunidad Foral de Navarra | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| OU | prefix | letters | Ourense | Galicia | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). Desde 1998; antes OR. |
+| P | prefix | letters | Palencia | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| GC | prefix | letters | Las Palmas | Canarias | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| PO | prefix | letters | Pontevedra | Galicia | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
 | LO | prefix | letters | La Rioja | La Rioja | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). Abreviatura de Logroño. |
-| SA | prefix | letters | Salamanca | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| TF | prefix | letters | Santa Cruz de Tenerife | Canarias | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| SG | prefix | letters | Segovia | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| SE | prefix | letters | Sevilla | Andalucía | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| SO | prefix | letters | Soria | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| T | prefix | letters | Tarragona | Cataluña | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| TE | prefix | letters | Teruel | Aragón | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| TO | prefix | letters | Toledo | Castilla-La Mancha | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| V | prefix | letters | Valencia/València | Comunitat Valenciana | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| VA | prefix | letters | Valladolid | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| BI | prefix | letters | Bizkaia | País Vasco | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| ZA | prefix | letters | Zamora | Castilla y León | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| Z | prefix | letters | Zaragoza | Aragón | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| CE | prefix | letters | Ceuta | Ceuta | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
-| ML | prefix | letters | Melilla | Melilla | no | Históricamente hasta septiembre de 2000 (desde sistema nacional 0000 BBB). |
+| SA | prefix | letters | Salamanca | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| TF | prefix | letters | Santa Cruz de Tenerife | Canarias | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| SG | prefix | letters | Segovia | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| SE | prefix | letters | Sevilla | Andalucía | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| SO | prefix | letters | Soria | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| T | prefix | letters | Tarragona | Cataluña | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| TE | prefix | letters | Teruel | Aragón | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| TO | prefix | letters | Toledo | Castilla-La Mancha | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| V | prefix | letters | Valencia/València | Comunitat Valenciana | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| VA | prefix | letters | Valladolid | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| BI | prefix | letters | Bizkaia | País Vasco | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| ZA | prefix | letters | Zamora | Castilla y León | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| Z | prefix | letters | Zaragoza | Aragón | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| CE | prefix | letters | Ceuta | Ceuta | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
+| ML | prefix | letters | Melilla | Melilla | no | Histórico hasta septiembre de 2000 (desde entonces sistema nacional 0000 BBB). |
 | GE | prefix | letters | Girona | Cataluña | no | Históricamente hasta 1992; reemplazado por GI. |
 | OR | prefix | letters | Ourense | Galicia | no | Históricamente hasta 1998; reemplazado por OU. |
 | PM | prefix | letters | Illes Balears | Illes Balears | no | Histórico 1900-1918 y 1926-1997 (Palma de Mallorca); reemplazado por IB. |

@@ -35,7 +35,7 @@
 | 71 | suffix | numbers | Ndzuwani (Anjouan) | Komoren | sí | Desde la serie alrededor de 1993. Los dos últimos dígitos corresponden al código de área telefónica. Fuentes: rendszam.guru, kingkong, Comoresinfos 2012. |
 | 72 | suffix | numbers | Mwali (Mohéli) | Komoren | sí | Desde la serie alrededor de 1993. Fuentes: rendszam.guru, kingkong. |
 | 73 | suffix | numbers | Ngazidja (Grande Comore) | Komoren | sí | Desde la serie alrededor de 1993. A Grande Comore le siguió la serie 001 AA 73 después del 999 Z 73. Fuentes: rendszam.guru, Comoresinfos 2012. |
-| MA | suffix | letters | Mwali (Mohéli) | Komoren | no | Serie histórica local, formato 123 W MA. rendszam.guru no menciona la fotografía. Mayotte está registrada en Francia, no aquí. |
+| MA | suffix | letters | Mwali (Mohéli) | Komoren | no | Serie local histórica, formato 123 W MA. rendszam.guru no menciona ninguna fotografía. Mayotte está registrada bajo FR, no aquí. |
 | ND | suffix | letters | Ndzuwani (Anjouan) | Komoren | no | Serie histórica local, formato 123 W ND. rendszam.guru no menciona la fotografía. |
 | NG | suffix | letters | Ngazidja (Grande Comore) | Komoren | no | Serie histórica local, formato 123 W NG. rendszam.guru no menciona la fotografía. |
 | MOC | suffix | letters | Mwali (Mohéli) | Komoren | no | Serie temporal 1978. Fuente: rendszam.guru. |

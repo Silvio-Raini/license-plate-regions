@@ -13,4 +13,4 @@
 ## Gaps / deliberately not recorded
 
 - Non-geographical: `M` (military) and other federal license plates, additions `CD`, `CC`, `AT` (diplomats; these also have the cantonal abbreviation).
-- Before 1933 there were cantonal signs without letter abbreviations (national number blocks from 1905). No historical codes.
+- Before 1933 there were cantonal plates without letter abbreviations (national number blocks from 1905). No historical codes.

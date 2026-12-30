@@ -1,20 +1,20 @@
 # Ghana (GH)
 
-**Actuellement:** Depuis janvier 2009, le préfixe à deux lettres, quatre chiffres, tiret, deux chiffres. La réforme, qui devait remplacer l'année par des codes de bureau, a été suspendue le 24 décembre 2025. En 2026, descidns avec licensing dessuffixes d'année continueront d'être émis, y compris la série XX la série `26`.
+**Actuellement :** depuis janvier 2009, préfixe de deux lettres, quatre chiffres, trait d'union, année à deux chiffres. La réforme qui devait remplacer l'année par des codes de bureau a été suspendue le 24 décembre 2025. En 2026, des plaques avec suffixe d'année continuent d'être émises, dont la série `26`.
 
-**Codes actuels :** Listes de Wikipedia et Graphic Online en anglais, août 2025. Janvier 2020 DVLA note les noms d'emplois pour `AK`, `AP`, `AC`, XXcidold3 licensing, `BW`, `EN`, `ES`, Nous avons oublié les noms d'emplois pour `VD`, `WT`. `GR` est absent des deux listes, mais est utilisé sur les panneaux dans le format de 2009 et dans l'exemple et est donc inclus.
+**Codes actuels :** listes de Wikipédia en anglais et de Graphic Online, août 2025. Noms des bureaux tirés du communiqué de la DVLA de janvier 2020 pour `AK`, `AP`, `AC`, `BT`, `BW`, `EN`, `ES`, `VD`, `WT`. `GR` manque dans les deux listes, mais est utilisé sur des plaques au format en vigueur depuis 2009 et dans l'exemple de la DVLA ; il est donc inclus.
 
-**Régions depuis 2018:** Bono, Bono East et la division Bong-Ahafo sont affichés dans les listes (`BA`, `BR`, `BW`, `BT`). Il ncidont pas licensing les de codes séparés pour Ahafo, Savannah, Nord-Est, Oti. Les abréviations non utilisées telles que `WN` ou `SR` ne sont pas incluses.
+**Régions depuis 2018:** Bono, Bono East et la division du Brong-Ahafo sont représentés dans les listes (`BA`, `BR`, `BW`, `BT`). Pour Ahafo, Savannah, North East, Oti et Western North, les listes de plaques consultées ne contiennent pas de codes propres. Les abréviations non attestées comme `WN` ou `SR` ne sont pas incluses.
 
-**Historiquement jusqu'en 2008:** Préfixes à partir de Wikipédia et d'Author and Book Info. Lorsque les deux listes coïncident, le code est adopté. Les codes qui n'ont été utilisés qu'une seule fois sontcidnés. licensing Les le sont en 2009 par rapport à la région précédente s'il a changé.
+**Historique jusqu'en 2008 :** préfixes tirés de Wikipédia en allemand et d'Author and Book Info. Lorsque les deux listes concordent, le code est repris. Les codes attestés une seule fois sont signalés dans les notes. Les codes maintenus en 2009 figurent comme actifs, avec une mention de l'ancienne région si celle-ci a changé.
 
-**Les codes de bureau programmés** tels que `AD` Adenta ou `KM` Kumasi appartiennent au système suspendu et ne sont pas dans le tableau.
+**Codes de bureau prévus** : des codes comme `AD` Adenta ou `KM` Kumasi appartiennent au système suspendu et ne figurent pas dans le tableau. `AD` était historiquement un préfixe du Grand Accra et est répertorié comme historique.
 
-**Non enregistré:** `CD`, `GA`, `GP`, `FS`, `PS`, `GV` et `GVA`–cidHOL licensing,8XX, `FZB`, `DV`, XX.
+**Non enregistré :** `CD`, `GA`, `GP`, `FS`, `PS`, `GV` et `GVA`–`GVD`, `GGV`, `FZB`, `DV`, `DP`.
 
 **Lacunes:**
-- Si `GR` sera réaffecté aujourd'hui.
-- Codes de la région 2018 à l'exception de Bono et Bono East.
-- Cartographie complète de chaque préfixe actuel à un corps DVLA. Seules les neuf positions de 2020 sont nommées.
-- `AB` et historique `GN` seulement dans l'une des deux listes historiques.
-- Matriculas del Mundo décrit un système déjà valide à partir de 2027, ce qui contredit la suspension et les plaques annuelles qui continuent d'être émises et qui n'ont pas été adoptées.
+- On ignore si `GR` est encore émis aujourd'hui pour de nouvelles immatriculations.
+- Codes propres des régions créées en 2018, hormis Bono et Bono East.
+- Attribution complète de chaque préfixe actuel à un bureau de la DVLA. Seuls les neuf bureaux de 2020 sont nommés.
+- `AB` et le `GN` historique ne figurent que dans l'une des deux listes historiques.
+- Matriculas del Mundo décrit un système prévu à partir de 2027 comme déjà en vigueur. Cela contredit la suspension et la poursuite de l'émission des plaques annuelles, et n'a pas été repris.

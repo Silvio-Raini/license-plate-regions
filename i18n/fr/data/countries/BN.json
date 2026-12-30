@@ -1,4 +1,4 @@
 [
-  {"country_code": "BN", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Brunei-Muara", "parent_region": "Brunei", "is_active": false, "notes": "Historiquement jusqu'en 2006 : Bureau d'admission Brunei-Muara. La lettre est assignée plus loin, sans référence à la région."},
-  {"country_code": "BN", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Belait", "parent_region": "Brunei", "is_active": false, "notes": "Historiquement jusqu'en 2006 : Kuala Belait Admissions Office. KA à KH exclusivement là-bas; de KJ aussi Bandar Seri Begawan."}
+  {"country_code": "BN", "code": "B", "position": "prefix", "code_type": "letters", "region_name": "Brunei-Muara", "parent_region": "Brunei", "is_active": false, "notes": "Historique jusqu'en 2006 : bureau d'immatriculation de Brunei-Muara. La lettre continue d'être émise, sans référence régionale."},
+  {"country_code": "BN", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Belait", "parent_region": "Brunei", "is_active": false, "notes": "Historique jusqu'en 2006 : bureau d'immatriculation de Kuala Belait. KA à KH exclusivement là-bas ; à partir de KJ aussi Bandar Seri Begawan."}
 ]

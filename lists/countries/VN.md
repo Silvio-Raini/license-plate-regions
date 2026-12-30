@@ -11,7 +11,7 @@
 # Vietnam (VN)
 
 ## Current system
-Approval by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). As of July 1, 2025, there are 34 provinces and centrally administered cities; the codes of the merged units remain valid and will be further assigned (Thông tư 51/2025/TT-BCA). First the code of the unit that has retained its name is assigned, then the remaining codes from low to high. Exception: An Giang scores 68 first.
+Registration by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). As of July 1, 2025, there are 34 provinces and centrally administered cities; the codes of the merged units remain valid and will be further assigned (Thông tư 51/2025/TT-BCA). First the code of the unit that has retained its name is assigned, then the remaining codes from low to high. Exception: An Giang scores 68 first.
 
 ## Dataset
 - 80 active geographic codes (11-99 excluding 13, 42, 44, 45, 46, 80, 87, 91, 96).
@@ -59,25 +59,25 @@ Approval by the Ministry of Public Security. The first two digits of the identif
 | 14 | prefix | numbers | Quảng Ninh | Vietnam | yes | Province code at the beginning of the identifier. |
 | 15 | prefix | numbers | Hải Phòng | Vietnam | yes | Province code at the beginning of the identifier. Since the merger in 2025 alongside 16 and 34. |
 | 16 | prefix | numbers | Hải Phòng | Vietnam | yes | Province code at the beginning of the identifier. Since the merger in 2025 next to 15 and 34. |
-| 17 | prefix | numbers | Hưng Yên | Vietnam | yes | Since July 1, 2025, code from Hưng Yên (previously Thái Bình). Awarded after 89. |
-| 18 | prefix | numbers | Ninh Bình | Vietnam | yes | Since July 1, 2025, code for Ninh Bình (previously Nam Định). Awarded after 35. |
-| 19 | prefix | numbers | Phú Thọ | Vietnam | yes | Province code at the beginning of the identifier. First 19 is awarded, then 28 and 88. |
+| 17 | prefix | numbers | Hưng Yên | Vietnam | yes | Since July 1, 2025, code from Hưng Yên (previously Thái Bình). Assigned after 89. |
+| 18 | prefix | numbers | Ninh Bình | Vietnam | yes | Since July 1, 2025, code for Ninh Bình (previously Nam Định). Assigned after 35. |
+| 19 | prefix | numbers | Phú Thọ | Vietnam | yes | Province code at the beginning of the identifier. First 19 is assigned, then 28 and 88. |
 | 20 | prefix | numbers | Thái Nguyên | Vietnam | yes | Province code at the beginning of the identifier. First 20 is given, then 97. |
-| 21 | prefix | numbers | Lào Cai | Vietnam | yes | Since July 1, 2025, code from Lào Cai (previously Yên Bái). Will be awarded after 24. |
+| 21 | prefix | numbers | Lào Cai | Vietnam | yes | Since July 1, 2025, code from Lào Cai (previously Yên Bái). Will be assigned after 24. |
 | 22 | prefix | numbers | Tuyên Quang | Vietnam | yes | Province code at the beginning of the identifier. First 22 is given, then 23. |
-| 23 | prefix | numbers | Tuyên Quang | Vietnam | yes | Since July 1, 2025, code from Tuyên Quang (previously Hà Giang). Will be awarded after 22. |
+| 23 | prefix | numbers | Tuyên Quang | Vietnam | yes | Since July 1, 2025, code from Tuyên Quang (previously Hà Giang). Will be assigned after 22. |
 | 24 | prefix | numbers | Lào Cai | Vietnam | yes | Province code at the beginning of the identifier. First 24 is given, then 21. |
 | 25 | prefix | numbers | Lai Châu | Vietnam | yes | Province code at the beginning of the identifier. |
 | 26 | prefix | numbers | Sơn La | Vietnam | yes | Province code at the beginning of the identifier. |
 | 27 | prefix | numbers | Điện Biên | Vietnam | yes | Province code at the beginning of the identifier. |
-| 28 | prefix | numbers | Phú Thọ | Vietnam | yes | Since July 1, 2025, code from Phú Thọ (previously Hòa Bình). Will be awarded after 19. |
+| 28 | prefix | numbers | Phú Thọ | Vietnam | yes | Since July 1, 2025, code from Phú Thọ (previously Hòa Bình). Will be assigned after 19. |
 | 29 | prefix | numbers | Hà Nội | Vietnam | yes | Province code at the beginning of the identifier. |
 | 30 | prefix | numbers | Hà Nội | Vietnam | yes | Province code at the beginning of the identifier. |
 | 31 | prefix | numbers | Hà Nội | Vietnam | yes | Province code at the beginning of the identifier. |
 | 32 | prefix | numbers | Hà Nội | Vietnam | yes | Province code at the beginning of the identifier. |
 | 33 | prefix | numbers | Hà Nội | Vietnam | yes | Since the incorporation of Hà Tây 2008 Code of Hà Nội. |
 | 34 | prefix | numbers | Hải Phòng | Vietnam | yes | Since July 1, 2025 code from Hải Phòng (previously Hải Dương). |
-| 35 | prefix | numbers | Ninh Bình | Vietnam | yes | Province code at the beginning of the identifier. First 35 is awarded, then 18 and 90. |
+| 35 | prefix | numbers | Ninh Bình | Vietnam | yes | Province code at the beginning of the identifier. First 35 is assigned, then 18 and 90. |
 | 36 | prefix | numbers | Thanh Hóa | Vietnam | yes | Province code at the beginning of the identifier. |
 | 37 | prefix | numbers | Nghệ An | Vietnam | yes | Province code at the beginning of the identifier. |
 | 38 | prefix | numbers | Hà Tĩnh | Vietnam | yes | Province code at the beginning of the identifier. |
@@ -86,7 +86,7 @@ Approval by the Ministry of Public Security. The first two digits of the identif
 | 41 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Province code at the beginning of the identifier. |
 | 43 | prefix | numbers | Đà Nẵng | Vietnam | yes | Province code at the beginning of the identifier. First 43 is given, then 92. |
 | 47 | prefix | numbers | Đắk Lắk | Vietnam | yes | Province code at the beginning of the identifier. First 47 is given, then 78. |
-| 48 | prefix | numbers | Lâm Đồng | Vietnam | yes | Since July 1, 2025, code from Lâm Đồng (previously Đắk Nông). Awarded after 49. |
+| 48 | prefix | numbers | Lâm Đồng | Vietnam | yes | Since July 1, 2025, code from Lâm Đồng (previously Đắk Nông). Assigned after 49. |
 | 49 | prefix | numbers | Lâm Đồng | Vietnam | yes | Province code at the beginning of the identifier. First 49 is given, then 48 and 86. |
 | 50 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Province code at the beginning of the identifier. |
 | 51 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Province code at the beginning of the identifier. |
@@ -100,39 +100,39 @@ Approval by the Ministry of Public Security. The first two digits of the identif
 | 59 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Province code at the beginning of the identifier. |
 | 60 | prefix | numbers | Đồng Nai | Vietnam | yes | Province code at the beginning of the identifier. |
 | 61 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Since July 1, 2025, code from Hồ Chí Minh (previously Bình Dương). |
-| 62 | prefix | numbers | Tây Ninh | Vietnam | yes | Since July 1, 2025, code from Tây Ninh (previously Long An). Awarded after 70. |
-| 63 | prefix | numbers | Đồng Tháp | Vietnam | yes | Since July 1, 2025, code from Đồng Tháp (previously Tiền Giang). Awarded after 66. |
+| 62 | prefix | numbers | Tây Ninh | Vietnam | yes | Since July 1, 2025, code from Tây Ninh (previously Long An). Assigned after 70. |
+| 63 | prefix | numbers | Đồng Tháp | Vietnam | yes | Since July 1, 2025, code from Đồng Tháp (previously Tiền Giang). Assigned after 66. |
 | 64 | prefix | numbers | Vĩnh Long | Vietnam | yes | Province code at the beginning of the identifier. First 64 is given, then 71 and 84. |
 | 65 | prefix | numbers | Cần Thơ | Vietnam | yes | Province code at the beginning of the identifier. First 65 is given, then 83 and 95. |
 | 66 | prefix | numbers | Đồng Tháp | Vietnam | yes | Province code at the beginning of the identifier. First 66 is given, then 63. |
 | 67 | prefix | numbers | An Giang | Vietnam | yes | Province code at the beginning of the identifier. An Giang first scores 68, then 67. |
-| 68 | prefix | numbers | An Giang | Vietnam | yes | Since July 1, 2025 code from An Giang (previously Kiên Giang). An Giang awards 68 first. |
+| 68 | prefix | numbers | An Giang | Vietnam | yes | Since July 1, 2025 code from An Giang (previously Kiên Giang). An Giang assigns 68 first. |
 | 69 | prefix | numbers | Cà Mau | Vietnam | yes | Province code at the beginning of the identifier. First 69 is given, then 94. |
-| 70 | prefix | numbers | Tây Ninh | Vietnam | yes | Province code at the beginning of the identifier. First 70 is awarded, then 62. |
-| 71 | prefix | numbers | Vĩnh Long | Vietnam | yes | Since July 1, 2025, code from Vĩnh Long (previously Bến Tre). Awarded after 64. |
+| 70 | prefix | numbers | Tây Ninh | Vietnam | yes | Province code at the beginning of the identifier. First 70 is assigned, then 62. |
+| 71 | prefix | numbers | Vĩnh Long | Vietnam | yes | Since July 1, 2025, code from Vĩnh Long (previously Bến Tre). Assigned after 64. |
 | 72 | prefix | numbers | Hồ Chí Minh | Vietnam | yes | Since July 1, 2025, code from Hồ Chí Minh (previously Bà Rịa-Vũng Tàu). |
-| 73 | prefix | numbers | Quảng Trị | Vietnam | yes | Since July 1, 2025, code from Quảng Trị (previously Quảng Bình). Awarded after 74. |
+| 73 | prefix | numbers | Quảng Trị | Vietnam | yes | Since July 1, 2025, code from Quảng Trị (previously Quảng Bình). Assigned after 74. |
 | 74 | prefix | numbers | Quảng Trị | Vietnam | yes | Province code at the beginning of the identifier. First 74 is given, then 73. |
 | 75 | prefix | numbers | Huế | Vietnam | yes | Huế city code. The government announcement of July 9, 2025 still mentions Thừa Thiên Huế; the later reproduction of Thông tư 51/2025/TT-BCA names TP Huế. |
 | 76 | prefix | numbers | Quảng Ngãi | Vietnam | yes | Province code at the beginning of the identifier. First 76 is given, then 82. |
-| 77 | prefix | numbers | Gia Lai | Vietnam | yes | Since July 1, 2025, code from Gia Lai (previously Bình Định). Awarded after 81. |
-| 78 | prefix | numbers | Đắk Lắk | Vietnam | yes | Since July 1, 2025, code from Đắk Lắk (previously Phú Yên). Awarded after 47. |
+| 77 | prefix | numbers | Gia Lai | Vietnam | yes | Since July 1, 2025, code from Gia Lai (previously Bình Định). Assigned after 81. |
+| 78 | prefix | numbers | Đắk Lắk | Vietnam | yes | Since July 1, 2025, code from Đắk Lắk (previously Phú Yên). Assigned after 47. |
 | 79 | prefix | numbers | Khánh Hòa | Vietnam | yes | Province code at the beginning of the identifier. First 79 is given, then 85. |
 | 81 | prefix | numbers | Gia Lai | Vietnam | yes | Province code at the beginning of the identifier. First 81 is given, then 77. |
-| 82 | prefix | numbers | Quảng Ngãi | Vietnam | yes | Since July 1, 2025, code from Quảng Ngãi (previously Kon Tum). Awarded after 76. |
-| 83 | prefix | numbers | Cần Thơ | Vietnam | yes | Since July 1, 2025, code from Cần Thơ (previously Sóc Trăng). Awarded after 65. |
-| 84 | prefix | numbers | Vĩnh Long | Vietnam | yes | Since July 1, 2025, code from Vĩnh Long (previously Trà Vinh). Awarded after 64. |
-| 85 | prefix | numbers | Khánh Hòa | Vietnam | yes | Since July 1, 2025, code from Khánh Hòa (previously Ninh Thuận). Awarded after 79. |
-| 86 | prefix | numbers | Lâm Đồng | Vietnam | yes | Since July 1, 2025, code from Lâm Đồng (previously Bình Thuận). Awarded after 49. |
-| 88 | prefix | numbers | Phú Thọ | Vietnam | yes | Since July 1, 2025, code from Phú Thọ (previously Vĩnh Phúc). Will be awarded after 19. |
+| 82 | prefix | numbers | Quảng Ngãi | Vietnam | yes | Since July 1, 2025, code from Quảng Ngãi (previously Kon Tum). Assigned after 76. |
+| 83 | prefix | numbers | Cần Thơ | Vietnam | yes | Since July 1, 2025, code from Cần Thơ (previously Sóc Trăng). Assigned after 65. |
+| 84 | prefix | numbers | Vĩnh Long | Vietnam | yes | Since July 1, 2025, code from Vĩnh Long (previously Trà Vinh). Assigned after 64. |
+| 85 | prefix | numbers | Khánh Hòa | Vietnam | yes | Since July 1, 2025, code from Khánh Hòa (previously Ninh Thuận). Assigned after 79. |
+| 86 | prefix | numbers | Lâm Đồng | Vietnam | yes | Since July 1, 2025, code from Lâm Đồng (previously Bình Thuận). Assigned after 49. |
+| 88 | prefix | numbers | Phú Thọ | Vietnam | yes | Since July 1, 2025, code from Phú Thọ (previously Vĩnh Phúc). Will be assigned after 19. |
 | 89 | prefix | numbers | Hưng Yên | Vietnam | yes | Province code at the beginning of the identifier. First 89 is given, then 17. |
-| 90 | prefix | numbers | Ninh Bình | Vietnam | yes | Since July 1, 2025, code from Ninh Bình (previously Hà Nam). Awarded after 35. |
-| 92 | prefix | numbers | Đà Nẵng | Vietnam | yes | Since July 1, 2025, code from Da Nang (previously Quang Nam). Awarded after 43. |
+| 90 | prefix | numbers | Ninh Bình | Vietnam | yes | Since July 1, 2025, code from Ninh Bình (previously Hà Nam). Assigned after 35. |
+| 92 | prefix | numbers | Đà Nẵng | Vietnam | yes | Since July 1, 2025, code from Da Nang (previously Quang Nam). Assigned after 43. |
 | 93 | prefix | numbers | Đồng Nai | Vietnam | yes | Since July 1, 2025, code from Đồng Nai (previously Bình Phước). |
-| 94 | prefix | numbers | Cà Mau | Vietnam | yes | Since July 1, 2025, code from Cà Mau (previously Bạc Liêu). Awarded after 69. |
-| 95 | prefix | numbers | Cần Thơ | Vietnam | yes | Since July 1, 2025, code from Cần Thơ (previously Hậu Giang). Awarded after 65. |
-| 97 | prefix | numbers | Thái Nguyên | Vietnam | yes | Since July 1, 2025, code from Thái Nguyên (previously Bắc Kạn). Awarded after 20. |
-| 98 | prefix | numbers | Bắc Ninh | Vietnam | yes | Since July 1, 2025, code from Bắc Ninh (previously Bắc Giang). Awarded after 99. |
+| 94 | prefix | numbers | Cà Mau | Vietnam | yes | Since July 1, 2025, code from Cà Mau (previously Bạc Liêu). Assigned after 69. |
+| 95 | prefix | numbers | Cần Thơ | Vietnam | yes | Since July 1, 2025, code from Cần Thơ (previously Hậu Giang). Assigned after 65. |
+| 97 | prefix | numbers | Thái Nguyên | Vietnam | yes | Since July 1, 2025, code from Thái Nguyên (previously Bắc Kạn). Assigned after 20. |
+| 98 | prefix | numbers | Bắc Ninh | Vietnam | yes | Since July 1, 2025, code from Bắc Ninh (previously Bắc Giang). Assigned after 99. |
 | 99 | prefix | numbers | Bắc Ninh | Vietnam | yes | Province code at the beginning of the identifier. First 99 is given, then 98. |
 | 13 | prefix | numbers | Hà Bắc | Vietnam | no | Historically until 1997: Hà Bắc Province. After the division into Bắc Ninh and Bắc Giang no longer reassigned. |
 | 17 | prefix | numbers | Thái Bình | Vietnam | no | Historically until June 30, 2025: Thái Bình Province. Since July 1, 2025 code from Hưng Yên. |

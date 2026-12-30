@@ -44,7 +44,7 @@
   {"country_code": "TR", "code": "43", "position": "prefix", "code_type": "numbers", "region_name": "Kütahya", "parent_region": "Türkei", "is_active": true, "notes": ""},
   {"country_code": "TR", "code": "44", "position": "prefix", "code_type": "numbers", "region_name": "Malatya", "parent_region": "Türkei", "is_active": true, "notes": ""},
   {"country_code": "TR", "code": "45", "position": "prefix", "code_type": "numbers", "region_name": "Manisa", "parent_region": "Türkei", "is_active": true, "notes": ""},
-  {"country_code": "TR", "code": "46", "position": "prefix", "code_type": "numbers", "region_name": "Kahramanmaraş", "parent_region": "Türkei", "is_active": true, "notes": "La province a été appelée Maraş jusqu'en 1973"},
+  {"country_code": "TR", "code": "46", "position": "prefix", "code_type": "numbers", "region_name": "Kahramanmaraş", "parent_region": "Türkei", "is_active": true, "notes": "La province s'appelait Maraş jusqu'en 1973"},
   {"country_code": "TR", "code": "47", "position": "prefix", "code_type": "numbers", "region_name": "Mardin", "parent_region": "Türkei", "is_active": true, "notes": ""},
   {"country_code": "TR", "code": "48", "position": "prefix", "code_type": "numbers", "region_name": "Muğla", "parent_region": "Türkei", "is_active": true, "notes": ""},
   {"country_code": "TR", "code": "49", "position": "prefix", "code_type": "numbers", "region_name": "Muş", "parent_region": "Türkei", "is_active": true, "notes": ""},

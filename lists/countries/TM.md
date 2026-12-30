@@ -28,7 +28,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkmenistan
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Туркменистана
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Turkmenistan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Turkmenistan)
 - https://en.wikipedia.org/wiki/Arkadag
 
 ## Codes
@@ -37,15 +37,15 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | AG | suffix | letters | Ashgabat | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. City. |
 | AH | suffix | letters | Ahal Region | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. Welayat. |
-| AK | suffix | letters | Arkadag | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. City with special status since 2023. English Wikipedia on Arkadag names the approval AK; Russian license plate Wikipedia also. The German license plate Wikipedia does not list AK. |
+| AK | suffix | letters | Arkadag | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. City with special status since 2023. English Wikipedia on Arkadag names the registration AK; Russian license plate Wikipedia also. The German license plate Wikipedia does not list AK. |
 | BN | suffix | letters | Balkan Region | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. Welayat. Not BL; BL was the Soviet abbreviation from 1991. |
 | DZ | suffix | letters | Dashoguz Region | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. Welayat. |
 | LB | suffix | letters | Lebap Region | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. Welayat. |
 | MR | suffix | letters | Mary Region | Turkmenistan | yes | At the end of the car combination since 1994. Motorcycles have the region letters on the front. Welayat. |
-| АШ | suffix | letters | Ashgabat | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet; also applied to the later Ahal. |
-| АШ | suffix | letters | Ahal Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet; same abbreviation as Ashgabat. |
-| МХ | suffix | letters | Mary Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet. |
-| НТ | suffix | letters | Balkan Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet until 1988. |
-| БЛ | suffix | letters | Balkan Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet from 1991. Russian and German Wikipedia. The English Wikipedia mentions НТ and an abbreviation ТР for the entire SSR; ТР is not included as a region code. |
-| ТЗ | suffix | letters | Dashoguz Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet. |
-| ЧР | suffix | letters | Lebap Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the shield. Soviet, Chardshou. |
+| АШ | suffix | letters | Ashgabat | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet; also applied to the later Ahal. |
+| АШ | suffix | letters | Ahal Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet; same abbreviation as Ashgabat. |
+| МХ | suffix | letters | Mary Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
+| НТ | suffix | letters | Balkan Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet until 1988. |
+| БЛ | suffix | letters | Balkan Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet from 1991. Russian and German Wikipedia. The English Wikipedia mentions НТ and an abbreviation ТР for the entire SSR; ТР is not included as a region code. |
+| ТЗ | suffix | letters | Dashoguz Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet. |
+| ЧР | suffix | letters | Lebap Region | Turkmenistan | no | Historical until 1994, Cyrillic abbreviation at the end of the plate. Soviet, Chardshou. |

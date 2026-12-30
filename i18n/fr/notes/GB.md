@@ -4,7 +4,7 @@
 
 ## Grande-Bretagne (433 actuelles + 4 abréviations historiques)
 - Format depuis 09/2001 : `AB12 CDE`. Les deux premières lettres sont la région et le district d'enregistrement (`prefix`), le numéro est la période, les autres sont aléatoires.
-- L'attribution suit le dépliant DVLA INF104 (Section 05). `region_name` = Localisation selon DVLA, `parent_region` = Région de la première lettre (K ​​n'a pas de nom).
+- L'attribution suit le dépliant DVLA INF104 (Section 05). `region_name` = Localisation selon DVLA, `parent_region` = Région de la première lettre (K n'a pas de nom).
 - Les bureaux de DVLA ont fermé en 2013 ; les abréviations continuent de s'appliquer en tant qu'informations sur la région.
 - Non attribués et donc non inclus : FO, FU, NF, MN (réservé à l'Île de Man). I, Q, Z n'apparaissent jamais dans les abréviations.
 - 21 abréviations sont réservées uniquement à la vente spéciale DVLA (marquées en `notes` ; source non officielle).
@@ -19,6 +19,6 @@
 - Aucune liste officielle des abréviations NI n'a été trouvée. Documenté par Wikipedia et oldclassiccar.co.uk (IG et VI : Wikipedia et autres sites spécialisés).
 
 ## Non inclus / lacunes
-- Les abréviations britanniques des systèmes d'avant 2001 (sans date, suffixe, préfixe), qui continuent d'apparaître sur les véhicules anciens. L'ordre indiquait le système actuel ; peut être livré plus tard.
+- Abréviations britanniques des systèmes antérieurs à 2001 (sans date, suffixe, préfixe), encore présentes sur les véhicules anciens. La commande portait sur le système actuel ; peut être fourni ultérieurement.
 - Abréviations spéciales sans référence de localisation : XA–XF (export), Q, LTZ en tant que série distincte, QNI.
 - TP07 a été signalé, mais est inoccupé et porté disparu.

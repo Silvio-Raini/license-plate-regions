@@ -1,12 +1,12 @@
 # Mali (ML)
 
-**Actuellement:** Arrêté n° 2023-5150 du 29 décembre 2023, publié au Journal officiel n° 2023. 08 du 12 avril 2024. Nouvelle signalisation depuis le 22 septembre 2024. Format `AA 001 AA`, en haut à droite la sangle régionale, comprenant arrondissement ou cercle.
+**Actuellement :** Arrêté n° 2023-5150 du 29 décembre 2023, publié au Journal officiel n° 08 du 12 avril 2024. Nouvelles plaques depuis le 22 septembre 2024. Format `AA 001 AA`, en haut à droite le sigle de la région, en dessous l'arrondissement ou le cercle.
 
-**Regionssigles :** 20 codes de `BKO` à `BGA`, dans l'Arrêté et dans Wikipédia français pareil.
+**Sigles régionaux:** 20 codes de `BKO` à `BGA`, dans l'Arrêté et dans Wikipédia français pareil.
 
 **Bamako :** Arrondissements `A1` à `A7`. Un exemple de ministère écrit `A03`. L’orthographe complétée n’est pas incluse en tant que code distinct.
 
-**Cercles :** L'arrêté appelle la plage `C01` à `C20`, mais aucun nom. Un exemple est `KAY CO2`.
+**Cercles:** L'arrêté indique la plage de `C01` à `C20`, mais aucun nom. Un exemple mentionne `KAY CO2`. Sans liste de noms, pas d'entrées pour les cercles.
 
 **Vélomoteurs :** Chiffre de première région, Bamako avec `D`. Les numéros 2 à 20 sont attribués au numéro de table de la même règle. Le numéro 1 n'apparaît qu'à titre d'exemple sans nom de région et n'est donc pas répertorié comme code Vélomoteur actuel.
 

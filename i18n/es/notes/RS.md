@@ -6,8 +6,8 @@
 
 **Histórico:** TU (Titovo Užice), KK (Kikinda). SV significó Svetozarevo hasta 1992 y hoy significa Svilajnac; esto sólo se indica en `notes`. Las antiguas abreviaturas de Kosovo DJ, TM, PJ están en XK.
 
-**Características especiales:** El código se encuentra al final de las placas del remolque. Los registros sólo contienen la posición normal `prefix`.
+**Particularidades:** El código se encuentra al final de las placas del remolque. Los registros sólo contienen la posición normal `prefix`.
 
-**lagunas**
+**Lagunas:**
 - TVS (Titov Vrbas, supuestamente unos días en 1991) no está documentado y no está incluido en Wikipedia.
 - KK sólo está documentado por de- y mk-Wikipedia.

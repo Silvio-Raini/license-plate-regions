@@ -18,11 +18,11 @@
 - 1980: prefix B or RM plus suffix N, S, CS, KN, L, WN.
 - From 1985, today's two-letter prefixes.
 
-**Not recorded:** CGGE, GAGE and GG were Spanish period administrative codes. GE on today's signs is an unofficial state abbreviation, not a provincial code.
+**Not recorded:** CGGE, GAGE and GG were Spanish period administrative codes. GE on today's plates is an unofficial state abbreviation, not a provincial code.
 
 ## Gaps
 
-Djibloho, formed in 2017 from Wele-Nzas, has no shield code in Wikipedia, OpenVan and globallicenseplates. rendszam.guru calls DJ; not accepted without second confirmation. In the 1980 system, no signs were issued on Annobón, according to rendszam.guru. matriculasdelmundo mentions an early code GE; the time is only more accurate at rendszam.guru.
+Djibloho, formed in 2017 from Wele-Nzas, has no plate code in Wikipedia, OpenVan and globallicenseplates. rendszam.guru calls DJ; not accepted without second confirmation. In the 1980 system, no plates were issued on Annobón, according to rendszam.guru. matriculasdelmundo mentions an early code GE; the time is only more accurate at rendszam.guru.
 
 ## Sources
 
@@ -45,7 +45,7 @@ Djibloho, formed in 2017 from Wele-Nzas, has no shield code in Wikipedia, OpenVa
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AN | prefix | letters | Annobón | Äquatorialguinea | yes | Prefix of ordinary signs since the 1985 system. |
+| AN | prefix | letters | Annobón | Äquatorialguinea | yes | Prefix of ordinary plates since the 1985 system. |
 | BN | prefix | letters | Bioko Norte | Äquatorialguinea | yes | Since 1985. Previously, the province was identified by the suffix N after the region prefix B. |
 | BS | prefix | letters | Bioko Sur | Äquatorialguinea | yes | Since 1985. Previously suffix S after the prefix B. |
 | CS | prefix | letters | Centro Sur | Äquatorialguinea | yes | Prefix since 1985. In the 1980 system, CS was a suffix after RM. |
@@ -58,7 +58,7 @@ Djibloho, formed in 2017 from Wele-Nzas, has no shield code in Wikipedia, OpenVa
 | MN | prefix | letters | Macías Nguema | Äquatorialguinea | no | Historical. rendszam.guru knows MN on truck plates from the 1969 series, probably short for Macías Nguema. Just this one source. |
 | FP | prefix | letters | Fernando Poo | Äquatorialguinea | no | Historical, Spanish province. Prefix from the order of June 20, 1961, previously TEG. Annobón belonged to this province and had no code of its own. |
 | TEG | prefix | letters | Territorios Españoles del Golfo de Guinea | Äquatorialguinea | no | Historical, area prefix from 1929. Split into FP and RM in 1961. |
-| GE | prefix | letters | Guinea Ecuatorial | Äquatorialguinea | no | Historical. rendszam.guru: area abbreviation from 1926 to the mid-1930s, then replaced by TEG. Today's GE on CEMAC signs is just an unofficial country abbreviation. |
+| GE | prefix | letters | Guinea Ecuatorial | Äquatorialguinea | no | Historical. rendszam.guru: area abbreviation from 1926 to the mid-1930s, then replaced by TEG. Today's GE on CEMAC plates is just an unofficial country abbreviation. |
 | N | suffix | letters | Bioko Norte | Bioko | no | Historically in the 1980 system: suffix after the prefix B. |
 | S | suffix | letters | Bioko Sur | Bioko | no | Historically in the 1980 system: suffix after the prefix B. |
 | CS | suffix | letters | Centro Sur | Río Muni | no | Historically in the 1980 system: suffix after the prefix RM. Later used as a prefix. |

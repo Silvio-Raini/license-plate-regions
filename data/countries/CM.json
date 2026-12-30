@@ -1,5 +1,5 @@
 [
-  {"country_code": "CM", "code": "AD", "position": "prefix", "code_type": "letters", "region_name": "Région de l'Adamaoua", "parent_region": "Kamerun", "is_active": true, "notes": "Since 1985 prefix of ordinary signs. Until 2008 the unit was called Province de l'Adamaoua."},
+  {"country_code": "CM", "code": "AD", "position": "prefix", "code_type": "letters", "region_name": "Région de l'Adamaoua", "parent_region": "Kamerun", "is_active": true, "notes": "Since 1985 prefix of ordinary plates. Until 2008 the unit was called Province de l'Adamaoua."},
   {"country_code": "CM", "code": "CE", "position": "prefix", "code_type": "letters", "region_name": "Région du Centre", "parent_region": "Kamerun", "is_active": true, "notes": "Since 1985. Until 2008 Province du Centre."},
   {"country_code": "CM", "code": "EN", "position": "prefix", "code_type": "letters", "region_name": "Région de l'Extrême-Nord", "parent_region": "Kamerun", "is_active": true, "notes": "Since 1985. Until 2008 Province de l'Extrême-Nord."},
   {"country_code": "CM", "code": "ES", "position": "prefix", "code_type": "letters", "region_name": "Région de l'Est", "parent_region": "Kamerun", "is_active": true, "notes": "Since 1985. Until 2008 Province de l'Est."},
@@ -15,5 +15,5 @@
   {"country_code": "CM", "code": "L", "position": "prefix", "code_type": "letters", "region_name": "Province du Littoral", "parent_region": "Kamerun", "is_active": false, "notes": "Historical, system before 1985."},
   {"country_code": "CM", "code": "N", "position": "prefix", "code_type": "letters", "region_name": "Province du Nord", "parent_region": "Kamerun", "is_active": false, "notes": "Historical, system before 1985. Europlate confirms N for the northern region."},
   {"country_code": "CM", "code": "O", "position": "prefix", "code_type": "letters", "region_name": "Province de l'Ouest", "parent_region": "Kamerun", "is_active": false, "notes": "Historical, system before 1985."},
-  {"country_code": "CM", "code": "W", "position": "prefix", "code_type": "letters", "region_name": "North-West and South-West Province", "parent_region": "Kamerun", "is_active": false, "notes": "Historically until 1985. rendszam.guru: common code of the former British territories. kingkong assigns W only to the Sud-Ouest. Europlate: W = Western Region, Buea, sign W 2326 A from 1963."}
+  {"country_code": "CM", "code": "W", "position": "prefix", "code_type": "letters", "region_name": "North-West and South-West Province", "parent_region": "Kamerun", "is_active": false, "notes": "Historically until 1985. rendszam.guru: common code of the former British territories. kingkong assigns W only to the Sud-Ouest. Europlate: W = Western Region, Buea, plate W 2326 A from 1963."}
 ]

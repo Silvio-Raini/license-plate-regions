@@ -20,7 +20,7 @@
 
 # Sources AS
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_American_Samoa
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_American_Samoa
 
 ## Codes
 

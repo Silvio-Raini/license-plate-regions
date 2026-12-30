@@ -9,7 +9,7 @@
 - Le décret n°7 de 1978 établit les abréviations BO, CA, CH, CT, ES, GR, JI, LE, MZ, MA, MY, MT, NS, RI, RJ et ZY. À l’époque, Managua s’appelait MA, toute la côte caraïbe s’appelait ZY.
 - La Prensa du 20 juin 2005 nomme M, MY, MT, CH, CT, NS, ES, JI, RN et RS pour le nouveau système. Global License Plates confirme les observations actuelles de M, GR, LE, ES, CT, JI et RS.
 - BO, CA, MZ, RI et RJ figurent dans le décret de 1978 et dans les listes secondaires actuelles, sans leur propre contrôle de plaque dans cette recherche. Ils sont répertoriés comme actifs avec cet avis.
-- La LPGA 2023 nomme Carazo CZ au lieu de CA. CZ n’est pas adopté. La même liste me répertorie comme inconnu ; MOI n’est pas inclus.
+- La LPGA 2023 indique pour Carazo CZ au lieu de CA. CZ n'est pas retenu. La même liste indique ME comme inconnu ; ME n'est pas inclus.
 - PN est une abréviation policière et n'est pas enregistré.
 
 ## Lacunes

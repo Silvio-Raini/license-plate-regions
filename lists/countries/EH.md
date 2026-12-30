@@ -24,15 +24,15 @@ Procurement Historical:
 - `1|8` Laâyoune and `2|8` Dakhla, Moroccan system 1983-2000.
 - `SH` 1961–1976, `SHA` 1951–1961, `AOE` until 1951.
 
-`88` Tarfaya is in the MA file. Tarfaya is not part of Western Sahara. Neither do `64` Guelmim, `65` Tan-Tan, `67` Assa-Zag and `87` Sidi Ifni, even if individual shield sites assign them to Western Sahara.
+`88` Tarfaya is in the MA file. Tarfaya is not part of Western Sahara. Neither do `64` Guelmim, `65` Tan-Tan, `67` Assa-Zag and `87` Sidi Ifni, even if individual plate sites assign them to Western Sahara.
 
-## Sahrawi signs
-Since 1976, private signs have had the prefix `SH` and government signs `GSH`, followed by numbers. `SH` is the country code for the Sahrawi signs and at the same time the historical Spanish provincial code. `SH` is not listed as a separate active entry because it identifies the entire area and not a sub-region.
+## Sahrawi plates
+Since 1976, private plates have had the prefix `SH` and government plates `GSH`, followed by numbers. `SH` is the country code for the Sahrawi plates and at the same time the historical Spanish provincial code. `SH` is not listed as a separate active entry because it identifies the entire area and not a sub-region.
 
 German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx`, but do not say that the first two digits are a region. Only matriculasdelmundo mentions `40` for Laâyoune and puts question marks on `10` and `30` itself. These numbers are therefore not included.
 
 ## Not recorded
-- `GSH`, Polisario military shields, `MIN` the MINURSO.
+- `GSH`, Polisario military plates, `MIN` the MINURSO.
 - `EH` as an international oval. worldlicenseplates does not name an international oval.
 
 ## Gaps
@@ -48,7 +48,7 @@ German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_marocaine
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Marruecos
 - https://ovoiture.ma/en/guides/plaque-immatriculation/
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Westsahara)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Westsahara)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Sahrawi_Arab_Democratic_Republic
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_la_Rep%C3%BAblica_%C3%81rabe_Saharaui_Democr%C3%A1tica
 - https://matriculasdelmundo.com/en/western-sahara.html
@@ -62,11 +62,11 @@ German Wikipedia and the Sahrawi Wikipedia pages describe the format `SH xx xxxx
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 63 | suffix | numbers | Es-Semara | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the sign. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
-| 68 | suffix | numbers | Laâyoune | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the sign. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
-| 69 | suffix | numbers | Boujdour | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the sign. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
-| 70 | suffix | numbers | Oued Ed-Dahab | Dakhla-Oued Ed-Dahab | yes | Moroccan prefecture code since 2000, on the right of the sign. Capital city Dakhla. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
-| 71 | suffix | numbers | Aousserd | Dakhla-Oued Ed-Dahab | yes | Moroccan prefecture code since 2000, on the right of the sign. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
+| 63 | suffix | numbers | Es-Semara | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the plate. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
+| 68 | suffix | numbers | Laâyoune | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the plate. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
+| 69 | suffix | numbers | Boujdour | Laâyoune-Sakia El Hamra | yes | Moroccan prefecture code since 2000, on the right of the plate. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
+| 70 | suffix | numbers | Oued Ed-Dahab | Dakhla-Oued Ed-Dahab | yes | Moroccan prefecture code since 2000, on the right of the plate. Capital city Dakhla. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
+| 71 | suffix | numbers | Aousserd | Dakhla-Oued Ed-Dahab | yes | Moroccan prefecture code since 2000, on the right of the plate. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
 | 89 | suffix | numbers | Lagouira | Dakhla-Oued Ed-Dahab | yes | Mentioned in the French and Spanish Wikipedia as well as in secondary lists. The code is missing in Appendix 9 of Regulation 2711-10 of 2010, which ends at 88. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
 | 1\|8 | suffix | alphanumeric | Laâyoune | Zone 8 | no | Historical 1983 to 2000, Moroccan system: City number 1, Zone 8. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |
 | 2\|8 | suffix | alphanumeric | Dakhla | Zone 8 | no | Historical 1983 to 2000, Moroccan system: City number 2, Zone 8. Issued by Morocco. Western Sahara is a disputed territory; Morocco administers most of it, and the Sahrawi Arab Democratic Republic claims the area. |

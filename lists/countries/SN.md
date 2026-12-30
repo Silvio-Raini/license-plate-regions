@@ -16,7 +16,7 @@
 - 1989–2019: same region abbreviations as prefix. The current position is `suffix` in the data set; the previous prefix position is in the notes.
 - 1960-1989: Numbers 1 to 8 after the letter S, according to Rendszam.guru. Regions renamed or divided in 1984 retained the old numerals until 1989.
 
-**Départements:** The numbers under the region code are occupied, a complete official assignment is not. Conflicting individual information (e.g. DK 01 or DK 04) was not included.
+**Départements:** The numbers under the region code are documented, a complete official assignment is not. Conflicting individual information (e.g. DK 01 or DK 04) was not included.
 
 **Not recorded:** Military, Diplomats, `SNG`.
 
@@ -30,7 +30,7 @@
 # Sources SN
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Senegal
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
 - https://rendszam.guru/data/sn/codes_1960.html
 - https://rendszam.guru/data/sn/codes_1989.html
 - https://rendszam.guru/data/sn/index.html
@@ -42,21 +42,21 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| DK | suffix | letters | Dakar | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| DB | suffix | letters | Diourbel | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| FK | suffix | letters | Fatick | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| KA | suffix | letters | Kaffrine | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. Region formed in 2008. |
-| KL | suffix | letters | Kaolack | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| KE | suffix | letters | Kédougou | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. Region formed in 2008. |
-| KD | suffix | letters | Kolda | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| LG | suffix | letters | Louga | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| MT | suffix | letters | Matam | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. Region formed in 2002. |
-| SL | suffix | letters | Saint-Louis | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| SE | suffix | letters | Sédhiou | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. Region formed in 2008. |
-| TC | suffix | letters | Tambacounda | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| TH | suffix | letters | Thiès | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue signs. |
-| 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format approximately 9999 S 1A: the region number follows the country letter S. Until 1984, Région de Cap-Vert, then Région de Dakar. On the sign as a number after the country letter S, also read as S1. |
+| DK | suffix | letters | Dakar | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| DB | suffix | letters | Diourbel | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| FK | suffix | letters | Fatick | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| KA | suffix | letters | Kaffrine | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. Region formed in 2008. |
+| KL | suffix | letters | Kaolack | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| KE | suffix | letters | Kédougou | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. Region formed in 2008. |
+| KD | suffix | letters | Kolda | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| LG | suffix | letters | Louga | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| MT | suffix | letters | Matam | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. Region formed in 2002. |
+| SL | suffix | letters | Saint-Louis | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| SE | suffix | letters | Sédhiou | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. Region formed in 2008. |
+| TC | suffix | letters | Tambacounda | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| TH | suffix | letters | Thiès | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| ZG | suffix | letters | Ziguinchor | Sénégal | yes | Region abbreviation. Since 2019 on the right above the department number. 1989–2019 the same abbreviation was at the beginning of the blue plates. |
+| 1 | embedded | numbers | Cap-Vert | Sénégal | no | Historical 1960–1989. Format approximately 9999 S 1A: the region number follows the country letter S. Until 1984, Région de Cap-Vert, then Région de Dakar. On the plate as a number after the country letter S, also read as S1. |
 | 2 | embedded | numbers | Casamance | Sénégal | no | Historical 1960–1989. Format approximately 9999 S 1A: the region number follows the country letter S. Région de Casamance. Continued use after the division in 1984, no new codes for Kolda and Ziguinchor until 1989. |
 | 3 | embedded | numbers | Diourbel | Sénégal | no | Historical 1960–1989. Format approximately 9999 S 1A: the region number follows the country letter S. Région de Diourbel. |
 | 4 | embedded | numbers | Fleuve | Sénégal | no | Historical 1960–1989. Format approximately 9999 S 1A: the region number follows the country letter S. Until 1984, Région de Fleuve, then Région de Saint-Louis. |

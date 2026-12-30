@@ -23,24 +23,24 @@
 
 # Sources TV
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tuvalu
-- -https://matriculasdelmundo.com/tuvalu.html
-- -https://matriculasdelmundo.com/en/tuvalu.html
-- -http://www.plateshack.com/y2k/Tuvalu/tuvaluy2k.html
-- -http://authorandbookinfo.com/kingkong/where/tuvalu.htm
-- -https://hdl.handle.net/1885/157782
-- -http://www.worldlicenseplates.com/world/PA_TUVA.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tuvalu
+- https://matriculasdelmundo.com/tuvalu.html
+- https://matriculasdelmundo.com/en/tuvalu.html
+- http://www.plateshack.com/y2k/Tuvalu/tuvaluy2k.html
+- http://authorandbookinfo.com/kingkong/where/tuvalu.htm
+- https://hdl.handle.net/1885/157782
+- http://www.worldlicenseplates.com/world/PA_TUVA.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| GE | prefix | letters | Gilbert and Ellice Islands | Tuvalu | non | Historique : Les îles Gilbert et Ellice ont commencé par GE. Les îles Ellice sont devenues Tuvalu en 1978. |
-| FTC | prefix | letters | Funafuti | Tuvalu | non | D'après le rapport de l'étude de l'ANU, le FTC a été utilisé pour la première fois dans le cadre de l'enquête sur les émissions de CO2 deberries (Funafuti Town Council). |
-| NGA | prefix | letters | Nanumaga | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. La série actuelle est une lettre et des chiffres. |
-| NKL | prefix | letters | Nukulaelae | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
-| NKT | prefix | letters | Nukufetau | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. La série actuelle est une lettre et des chiffres. |
-| NMA | prefix | letters | Nanumea | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
-| NTO | prefix | letters | Niutao | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
-| NUI | prefix | letters | Nui | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
-| VTP | prefix | letters | Vaitupu | Tuvalu | non | Historiquement incertain : un seul site de collection mentionne ce préfixe de l'île. Aperçu espagnol : De 1970 à 1978/79, les panneaux ont commencé à apparaître avec trois lettres qui ontberries désigné l'île sans mentionner les abréviations. |
+| GE | prefix | letters | Gilbert and Ellice Islands | Tuvalu | non | Historique : les plaques coloniales des Gilbert and Ellice Islands commençaient par GE. Les îles Ellice sont devenues les Tuvalu en 1978. |
+| FTC | prefix | letters | Funafuti | Tuvalu | non | Funafuti Town Council. plateshack et une étude de l'ANU : format du type FTC 228 98. À partir du second semestre 1999, nouvelle série de Funafuti avec A et cinq chiffres. Quelques plaques FTC sont restées en usage. |
+| NGA | prefix | letters | Nanumaga | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. Le site de collectionneur écrit Nanumanga. |
+| NKL | prefix | letters | Nukulaelae | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. |
+| NKT | prefix | letters | Nukufetau | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. Le site de collectionneur écrit Nukufetao. |
+| NMA | prefix | letters | Nanumea | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. |
+| NTO | prefix | letters | Niutao | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. |
+| NUI | prefix | letters | Nui | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. |
+| VTP | prefix | letters | Vaitupu | Tuvalu | non | Historique incertain : un seul site de collectionneur cite ce préfixe d'île. Aperçu en espagnol : de 1970 à 1978/79, les plaques commençaient par trois lettres désignant l'île, sans citer les abréviations. Les séries actuelles se composent d'une lettre et de chiffres. |

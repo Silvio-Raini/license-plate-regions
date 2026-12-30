@@ -2,10 +2,10 @@
 
 **Current:** three letters plus three characters, without regional reference (central register since 1972/73).
 
-**Historically (all `is_active: false`):** Country letters 1907–1973, with exhausted numbers with the second letter A or B. The conversion quarters in `notes` come from Transportstyrelsen.
+**Historical (all `is_active: false`):** Country letters 1907–1973, with exhausted numbers with the second letter A or B. The conversion quarters in `notes` come from Transportstyrelsen.
 
 **Special cases:**
-- `AB` meant the city of Stockholm on signs. AB has only been used as the letter of the united Stockholm County since the merger; The signs did not change as a result.
+- `AB` meant the city of Stockholm on plates. AB has only been used as the letter of the united Stockholm County since the merger; The plates did not change as a result.
 - Military plates consist only of numbers.
 
 **Gaps / uncertainties:**

@@ -10,15 +10,15 @@
 
 # North Macedonia (MK)
 
-**Aktuelles System:** The MVR regulation of 30.05.2019 (Sl. vesnik 116/2019) mentions 33; PE (Pehčevo) was added with an amendment in 2020. Code in front (`prefix`).
+**Current system:** 34 registration areas. The MVR regulation of 30.05.2019 (Sl. vesnik 116/2019) lists 33; PE (Pehčevo) was added by an amendment in 2020. Code at the front (`prefix`). Associated municipalities are given in `notes`.
 
-**Special features**
-- Since 01.02.2026 the approval can be extended in any territory (tocka.com.mk).
+**Special features:**
+- Since 01.02.2026 the registration can be extended in any territory (tocka.com.mk).
 - `region_name` is the Latin transcription of the Macedonian name.
 
 **Historical:** Historical: ŠT (Štip, until 2012), TV (Titov Veles, today VE).
 
-**gaps**
+**Gaps:**
 - Until when TV was issued is uncertain (about 1996 or 1999).
 - The amendment regulation to PE was not reviewed in the original.
 
@@ -27,16 +27,16 @@
 # Sources MK (retrieved 30.12.2026)
 
 ## Official sources
-- https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1.pdf
+- https://web.archive.org/web/20210802173226/https://mvr.gov.mk/Upload/Documents/Pravilnik(1).pdf
 
-## Find more ## More sources
-- Responsible for the establishment of the property - https://tocka.com.mk/vesti/544530/registracija-na-vozila-bez-ogranicuvanja-od-fevruari-2026-uslugata-dostapna-vo-amsm-niz-celata-drzava
+## Further sources
+- https://tocka.com.mk/vesti/544530/registracija-na-vozila-bez-ogranicuvanja-od-fevruari-2026-uslugata-dostapna-vo-amsm-niz-celata-drzava
 
 ## Wikipedia
-- Responsible for the establishment of the property - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_North_Macedonia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_North_Macedonia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Yugoslavia
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordmazedonien
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordmazedonien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_Македонија
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ
 

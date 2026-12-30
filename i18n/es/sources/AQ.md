@@ -3,7 +3,7 @@
 - https://en.wikipedia.org/wiki/Vehicle_registration_plate (sección Antártida)
 - http://worldlicenseplates.com/general/XX_ANTA.html
 - http://www.worldlicenseplates.com/general/XX_XREG.html
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
 - https://www.britishantarcticterritory.org.uk/about/legislation/
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1fz9cra/new_zealand_1963_series_plate_at_scott_base_ross/
 - https://plates.gaja.hu/aus/aat.html

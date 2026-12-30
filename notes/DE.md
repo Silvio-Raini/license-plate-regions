@@ -10,7 +10,7 @@
 769 characters: 714 active, 55 not active.
 
 - Not active: 52 expiring characters as well as OVP, UER and WBG (defined according to KBA, but not output).
-- 28 active characters also expire in an earlier circle (e.g. AM, C, L, HZ). This is in `notes`.
+- 28 active characters also expire in an earlier district (e.g. AM, C, L, HZ). This is in `notes`.
 
 ## Modeling
 
@@ -28,7 +28,7 @@
 
 - Federal, state, police, military and diplomatic license plates (BD, BP, BW, BWL, BYL, BBL, HEL, LSA, LSN, MVL, NL, NRW, RPL, SAL, SH, THL, THW, X, Y, 0).
 - ROH (Rotenburg in Hanover): completely exchanged in 1995.
-- License plates before 1956 and GDR license plates.
+- Plates before 1956 and GDR plates.
 - "AG": empty entry in a Wikipedia list, without evidence.
 
 ## Gaps

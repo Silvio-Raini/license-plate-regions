@@ -29,6 +29,6 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | sí | marca toda la isla. Actualmente, por ejemplo, B. BMN 123 A (la carta antes de la MN es una carta de serie); formularios antiguos MN 1234 y 1234 MN. |
+| MN | embedded | letters | Isle of Man | Isle of Man | sí | marca toda la isla. Actualmente, por ejemplo BMN 123 A (la letra antes de la MN es una letra de serie); formularios antiguos MN 1234 y 1234 MN. |
 | MAN | prefix | letters | Isle of Man | Isle of Man | sí | Marca toda la isla. Formas etc. MAN 1234, MAN 123 A, 1234 MAN; todavía disponible como una placa de licencia deseada. |
 | MANX | prefix | letters | Isle of Man | Isle of Man | sí | Marca toda la isla. MANX 1-999 o 1-999 MANX como su placa de licencia deseada. |

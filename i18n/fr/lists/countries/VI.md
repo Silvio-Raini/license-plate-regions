@@ -22,20 +22,20 @@ La première lettre de la série désigne l'île. Format actuel : C AB 123, T AB
 
 ## Lacunes
 
-- Aucun. Les codes des îles sont répertoriés dans leur intégralité sur la page Wikipédia sur l'histoire des boucliers.
+- Aucun. Les codes des îles sont répertoriés dans leur intégralité sur la page Wikipédia sur l'histoire des plaques.
 
 ## Sources
 
 # Sources VI
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States_Virgin_Islands
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States_Virgin_Islands
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | oui | Code de l'île depuis organizations 1939. Format actuel C AB 123. |
-| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | oui | Code de l'île depuis 1939. Aussi Saint John jusqu'en 1974; depuis 1975 seulement Saint Thomas. |
-| T | prefix | letters | Saint John | Amerikanische Jungferninseln | non | 1939-1974 Saint John partage Republic T avec Saint Thomas. |
-| J | prefix | letters | Saint John | Amerikanische Jungferninseln | oui | Code de l'île depuis Republic 1975, en vigueur. |
+| C | prefix | letters | Saint Croix | Amerikanische Jungferninseln | oui | Code de l'île depuis 1939, actuel. Format actuel C AB 123. |
+| T | prefix | letters | Saint Thomas | Amerikanische Jungferninseln | oui | Code de l'île depuis 1939. Jusqu'en 1974 également Saint John ; depuis 1975 uniquement Saint Thomas. Format actuel T AB 123. |
+| T | prefix | letters | Saint John | Amerikanische Jungferninseln | non | 1939–1974 : Saint John partageait le code T avec Saint Thomas. |
+| J | prefix | letters | Saint John | Amerikanische Jungferninseln | oui | Code de l'île depuis 1975, actuel. Format actuel J AB 123. |

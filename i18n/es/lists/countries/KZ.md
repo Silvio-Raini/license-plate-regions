@@ -10,7 +10,7 @@
 
 # Kazajistán (KZ)
 
-**Actual:** Desde finales de 2012, código numérico de tres dígitos y letras, a la derecha en el campo separado el código regional de dos dígitos (`suffix`X). Los signos de dos líneas tienen el código en la parte inferior izquierda. Códigos 01-20 según Orden del Ministerio del Interior No 484 de fecha 9 de julio de 2026, en vigor desde el 25 de julio de 2026.
+**Actual:** Desde finales de 2012, código numérico de tres dígitos y letras, a la derecha en el campo separado el código regional de dos dígitos (`suffix`). Las placas de dos líneas tienen el código en la parte inferior izquierda. Códigos 01-20 según Orden del Ministerio del Interior No 484 de fecha 9 de julio de 2026, en vigor desde el 25 de julio de 2026.
 
 **Casos especiales:**
 - 18, 19 y 20 pertenecen a los oblasts Abai, Zhetysu y Ulytau formados en 2022. Trakt.kz señala que después de los cambios de noviembre de 2026, el texto consolidado de la Orden No 1040 puede mostrar nuevamente el directorio antiguo con 18-20 como reserva; el Comando #831 no cambió el directorio de código. La lista de No. 484 es relevante.
@@ -18,10 +18,10 @@
 - Baikonur utiliza el código ruso 94 y no pertenece a este archivo.
 - El gobierno, la policía, los militares y los diplomáticos quedan fuera.
 
-** Gaps / incertidumbres:**
+**Lagunas / incertidumbres:**
 - Los decretos recuperados no dicen qué código de residentes de los nuevos oblasts recibidos entre 2022 y julio de 2026.
 - Los códigos extranjeros de tres dígitos hasta 2012 sólo están disponibles en la Wikipedia rusa. 605 y 617 se asignan cada uno a dos regiones.
-- Las abreviaturas soviéticas siguen la Wikipedia rusa y alemana. No se incluyen las Abreviaturas que difieren de la Wikipedia inglesa (incluyendo ГУ, ЗК, шК).
+- Las abreviaturas soviéticas siguen la Wikipedia en ruso y en alemán. No se incluyen las abreviaturas divergentes de la Wikipedia en inglés (entre otras ГУ, ЗК, КЩ, ЮК).
 
 ## Fuentes
 
@@ -31,77 +31,77 @@
 - https://24pdd.kz/tsifrovye-kodi/
 - https://trakt.kz/kody-regionov-na-nomerah/
 - https://ru.wikipedia.org/wiki/Индекс_автомобильных_номеров_Казахстана
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kasachstan)
 - https://www.zakon.kz/pravo/6524927-izmenilis-nekotorye-formy-gosnomerov-avto.html
 
 ## Códigos
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | suffix | numbers | Astana | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Ciudad de importancia republicana, capital. |
-| 02 | suffix | numbers | Almaty | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Ciudad de importancia republicana. |
-| 03 | suffix | numbers | Akmola Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 04 | suffix | numbers | Aktobe Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 05 | suffix | numbers | Almaty Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast; Centro administrativo desde 2022 Konaev. |
-| 06 | suffix | numbers | Atyrau Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 07 | suffix | numbers | West Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 08 | suffix | numbers | Zhambyl Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 09 | suffix | numbers | Karaganda Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 10 | suffix | numbers | Kostanay Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 11 | suffix | numbers | Kyzylorda Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 12 | suffix | numbers | Mangystau Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 13 | suffix | numbers | Turkistan Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast; Hasta 2018, en el sur de Kazajstán se mantuvo el Código 13. |
-| 14 | suffix | numbers | Pavlodar Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast. |
-| 17 | suffix | numbers | Shymkent | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Ciudad de importancia republicana desde 2018. |
-| 18 | suffix | numbers | Abai Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast, formado en 2022. Oficialmente en el directorio de códigos de la Orden No. 484 del 09/07/2026. El código 18 se utilizó temporalmente para el registro temporal de vehículos de la UEEA en 2020-2022; este uso queda extinguido y no es geográfico. |
-| 19 | suffix | numbers | Zhetysu Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast, formado en 2022. Oficialmente en el directorio de códigos de la Orden No. 484 del 09/07/2026. |
-| 20 | suffix | numbers | Ulytau Region | Kasachstan | sí | Desde finales de 2012. Línea única a la derecha en el campo separado; dos líneas en la parte inferior izquierda debajo de la bandera y el campo de concentración. Óblast, formado en 2022. Oficialmente en el directorio de códigos de la Orden No. 484 del 09/07/2026. |
-| Z | prefix | letters | Astana | Kasachstan | no | Histórico: primera carta 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| A | prefix | letters | Almaty | Kasachstan | no | Histórico: primera carta 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| C | prefix | letters | Akmola Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| D | prefix | letters | Aktobe Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| 01 | suffix | numbers | Astana | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Ciudad de importancia republicana, capital. |
+| 02 | suffix | numbers | Almaty | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Ciudad de importancia republicana. |
+| 03 | suffix | numbers | Akmola Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 04 | suffix | numbers | Aktobe Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 05 | suffix | numbers | Almaty Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast; centro administrativo Konaev desde 2022. |
+| 06 | suffix | numbers | Atyrau Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 07 | suffix | numbers | West Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 08 | suffix | numbers | Zhambyl Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 09 | suffix | numbers | Karaganda Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 10 | suffix | numbers | Kostanay Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 11 | suffix | numbers | Kyzylorda Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 12 | suffix | numbers | Mangystau Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 13 | suffix | numbers | Turkistan Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast; Kazajistán Meridional hasta 2018, se mantuvo el código 13. |
+| 14 | suffix | numbers | Pavlodar Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 15 | suffix | numbers | North Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 16 | suffix | numbers | East Kazakhstan Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast. |
+| 17 | suffix | numbers | Shymkent | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Ciudad de importancia republicana desde 2018. |
+| 18 | suffix | numbers | Abai Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast creado en 2022. Oficialmente en la lista de códigos de la Orden n.º 484 del 09.07.2026. El código 18 se usó un tiempo en 2020–2022 para la matriculación temporal de vehículos de la UEEA (EAWU); este uso terminó y no es geográfico. |
+| 19 | suffix | numbers | Zhetysu Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast creado en 2022. Oficialmente en la lista de códigos de la Orden n.º 484 del 09.07.2026. |
+| 20 | suffix | numbers | Ulytau Region | Kasachstan | sí | Desde finales de 2012. En una línea, a la derecha en el campo separado; en dos líneas, abajo a la izquierda bajo la bandera y KZ. Óblast creado en 2022. Oficialmente en la lista de códigos de la Orden n.º 484 del 09.07.2026. |
+| Z | prefix | letters | Astana | Kasachstan | no | Histórico: primera letra 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| A | prefix | letters | Almaty | Kasachstan | no | Histórico: primera letra 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| C | prefix | letters | Akmola Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| D | prefix | letters | Aktobe Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
 | B | prefix | letters | Almaty Region | Kasachstan | no | Histórico: 1993-2012. 24pdd.kz también nombra B como una letra antigua de Zhetysu Oblast, formada en 2022. La edición de la serie de letras terminó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| E | prefix | letters | Atyrau Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| L | prefix | letters | West Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| H | prefix | letters | Zhambyl Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| E | prefix | letters | Atyrau Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| L | prefix | letters | West Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| H | prefix | letters | Zhambyl Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
 | M | prefix | letters | Karaganda Region | Kasachstan | no | Histórico: 1993-2012. 24pdd.kz también nombra M para el Óblast de Ulytau, que se formó en 2022. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| P | prefix | letters | Kostanay Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| N | prefix | letters | Kyzylorda Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| R | prefix | letters | Mangystau Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| X | prefix | letters | South Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012; luego Turkestán y Shymkent. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| S | prefix | letters | Pavlodar Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| T | prefix | letters | North Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| P | prefix | letters | Kostanay Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| N | prefix | letters | Kyzylorda Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| R | prefix | letters | Mangystau Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| X | prefix | letters | South Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012; luego Turkestán y Shymkent. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| S | prefix | letters | Pavlodar Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| T | prefix | letters | North Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
 | F | prefix | letters | East Kazakhstan Region | Kasachstan | no | Histórico: 1993-2012. 24pdd.kz también nombra F para el Óblast de Abai, que se formó en 2022. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| K | prefix | letters | Zhezkazgan Region | Kasachstan | no | Histórico: 1993–1997; luego Karaganda, hoy en parte Ulytau. Ya no se le perdona. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| O | prefix | letters | Kokshetau Region | Kasachstan | no | Histórico: 1993–1997; luego Akmola y el norte de Kazajstán. Ya no se le perdona. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| W | prefix | letters | Torgay Region | Kasachstan | no | Histórico: 1993–1997; luego Kostanay y Akmola. Ya no se le perdona. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| U | prefix | letters | Semipalatinsk Region | Kasachstan | no | Histórico: 1993–1997; luego Kazajstán Oriental, hoy en parte Abai. Ya no se le perdona. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| V | prefix | letters | Taldykorgan Region | Kasachstan | no | Histórico: 1993–1997; luego la zona de Almaty, hoy en parte Zhetysu. Ya no se le perdona. La edición de la serie de cartas finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
-| АК | suffix | letters | Akmola Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; también Astaná/Zelinogrado. |
-| ЦЛ | suffix | letters | Akmola Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; también Astaná/Zelinogrado. |
-| АТ | suffix | letters | Almaty | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviética, ciudad de Alma-Ata. |
-| АП | suffix | letters | Almaty Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| АЮ | suffix | letters | Aktobe Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ГТ | suffix | letters | Atyrau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ША | suffix | letters | Atyrau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| УТ | suffix | letters | West Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ДЖ | suffix | letters | Zhambyl Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| КГ | suffix | letters | Karaganda Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| НЖ | suffix | letters | Kostanay Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| КЗ | suffix | letters | Kyzylorda Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| МШ | suffix | letters | Mangystau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ЧМ | suffix | letters | South Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; más tarde Turkestán y Shymkent. |
-| ПА | suffix | letters | Pavlodar Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| СК | suffix | letters | North Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ВА | suffix | letters | East Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ВК | suffix | letters | East Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ДК | suffix | letters | Zhezkazgan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; La Wikipedia rusa asigna ДК al actual Óblast de Ulytau. |
-| СП | suffix | letters | Semipalatinsk Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; La Wikipedia rusa asigna СП al actual Óblast de Abai. |
-| ТК | suffix | letters | Taldykorgan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet; La Wikipedia rusa asigna ТК al actual Óblast de Zhetysu. |
-| КТ | suffix | letters | Kokshetau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
-| ТГ | suffix | letters | Torgay Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final del escudo. Soviet. |
+| K | prefix | letters | Zhezkazgan Region | Kasachstan | no | Histórico: 1993–1997; luego Karaganda, hoy en parte Ulytau. Ya no se le perdona. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| O | prefix | letters | Kokshetau Region | Kasachstan | no | Histórico: 1993–1997; luego Akmola y el norte de Kazajstán. Ya no se le perdona. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| W | prefix | letters | Torgay Region | Kasachstan | no | Histórico: 1993–1997; luego Kostanay y Akmola. Ya no se le perdona. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| U | prefix | letters | Semipalatinsk Region | Kasachstan | no | Histórico: 1993–1997; luego Kazajstán Oriental, hoy en parte Abai. Ya no se le perdona. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| V | prefix | letters | Taldykorgan Region | Kasachstan | no | Histórico: 1993–1997; luego la zona de Almaty, hoy en parte Zhetysu. Ya no se le perdona. La edición de la serie de letras finalizó con el cambio en 2012; Los caracteres alternativos siguieron siendo válidos. |
+| АК | suffix | letters | Akmola Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; también Astaná/Zelinogrado. |
+| ЦЛ | suffix | letters | Akmola Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; también Astaná/Zelinogrado. |
+| АТ | suffix | letters | Almaty | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviética, ciudad de Alma-Ata. |
+| АП | suffix | letters | Almaty Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| АЮ | suffix | letters | Aktobe Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ГТ | suffix | letters | Atyrau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ША | suffix | letters | Atyrau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| УТ | suffix | letters | West Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ДЖ | suffix | letters | Zhambyl Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| КГ | suffix | letters | Karaganda Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| НЖ | suffix | letters | Kostanay Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| КЗ | suffix | letters | Kyzylorda Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| МШ | suffix | letters | Mangystau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ЧМ | suffix | letters | South Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; más tarde Turkestán y Shymkent. |
+| ПА | suffix | letters | Pavlodar Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| СК | suffix | letters | North Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ВА | suffix | letters | East Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ВК | suffix | letters | East Kazakhstan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ДК | suffix | letters | Zhezkazgan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; La Wikipedia rusa asigna ДК al actual Óblast de Ulytau. |
+| СП | suffix | letters | Semipalatinsk Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; La Wikipedia rusa asigna СП al actual Óblast de Abai. |
+| ТК | suffix | letters | Taldykorgan Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet; La Wikipedia rusa asigna ТК al actual Óblast de Zhetysu. |
+| КТ | suffix | letters | Kokshetau Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
+| ТГ | suffix | letters | Torgay Region | Kasachstan | no | Histórico hasta 1993, abreviatura cirílica al final de la placa. Soviet. |
 | 623 | embedded | numbers | Astana | Kasachstan | no | Históricamente hasta 2012: código de región de tres dígitos en placas amarillas de las series H y P (empresas conjuntas, extranjeras, de exportación). Sólo Wikipedia rusa. |
 | 745 | embedded | numbers | Astana | Kasachstan | no | Históricamente hasta 2012: código de región de tres dígitos en placas amarillas de las series H y P (empresas conjuntas, extranjeras, de exportación). Sólo Wikipedia rusa. |
 | 776 | embedded | numbers | Astana | Kasachstan | no | Históricamente hasta 2012: código de región de tres dígitos en placas amarillas de las series H y P (empresas conjuntas, extranjeras, de exportación). Sólo Wikipedia rusa. |

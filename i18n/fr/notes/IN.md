@@ -1,18 +1,18 @@
 # Inde (IN)
 
 ## Système actuel
-Depuis le 1er juillet 1989 : deux lettres pour le territoire de l'Etat ou du syndicat, puis le numéro du bureau régional des transports, des lettres de série et un numéro à quatre chiffres. Exemple sur le panneau : `MH 12 AB 1234`. Delhi écrit le numéro du bureau sans un zéro de tête (`DL 1`). Andhra Pradesh émet `AP 39` à l'échelle nationale depuis 2019 et en plus `AP 40` depuis 2023.
+Depuis le 1er juillet 1989 : deux lettres pour l'État ou le territoire de l'Union, puis le numéro du Regional Transport Office, des lettres de série et un nombre à quatre chiffres. Exemple sur la plaque : `MH 12 AB 1234`. Delhi écrit le numéro de bureau sans zéro initial (`DL 1`). L'Andhra Pradesh émet `AP 39` dans tout l'État depuis 2019 et en plus `AP 40` depuis 2023.
 
-`code` est la chaîne de caractères sur la plaque avec des espaces entre les lettres et le numéro de bureau. `parent_region` des codes de l'État est l'Inde, pour les codes officiels c'est l'État ou le territoire de l'Union.
+`code` est la chaîne de caractères figurant sur la plaque, avec une espace entre les lettres et le numéro de bureau. `parent_region` des codes d'État est « Inde », et pour les codes de bureau l'État ou le territoire de l'Union.
 
 ## Jeu de données
-- Codes actuels et précédents à deux lettres des États et des territoires syndicaux.
-- Codes RTO de la liste de Wikipedia anglaise, assortis de trafficchallan et vehiclesdb.
-- Expiré entre autres : Codes de district de l'Andhra Pradesh jusqu'en 2019, bureaux `TS` jusqu'en mars 2024, bureaux `OR` jusqu'en 2012, bureaux `UA` jusqu'en 2007, `DN 09`, `JK 07` et `JK 10`, `GA 01`/XXeighthHOLD7XX, `TN 27`, discontinué les séries du Bengale Ouest, `UP 01` à `UP 10`.
-- Codes historiques à deux lettres avant 1989. Codes historiques à trois lettres seulement pour Rajasthan et Kerala, pour autant que Wikipedia les énumère en entier.
+- Codes à deux lettres actuels et anciens des États et territoires de l'Union.
+- Codes RTO tirés de la liste de Wikipédia en anglais, comparés avec trafficchallan et vehiclesdb.
+- Codes expirés, entre autres : codes de district de l'Andhra Pradesh jusqu'en 2019, bureaux `TS` jusqu'en mars 2024, bureaux `OR` jusqu'en 2012, bureaux `UA` jusqu'en 2007, `DN 09`, `JK 07` et `JK 10`, `GA 01`/`GA 02`, `TN 27`, séries abandonnées du Bengale-Occidental, `UP 01` à `UP 10`.
+- Codes historiques à deux lettres antérieurs à 1989. Codes historiques à trois lettres uniquement pour le Rajasthan et le Kerala, dans la mesure où Wikipédia les répertorie intégralement.
 
 ## Non enregistré
-Série Bharat (`BH`), Série Vintage (`VA`), Séries Militaires, Diplomatiques, Polices, Gouverneurs et Gouvernements purs ou Transports d'État (`CG 01`–`CG 03`, `MP 01`–`MP 03`, `ML 01`/`ML 02`,eighth8XX/`AS 30`,luxHOLD10XX/`KL 90`/`KL 99`,fort13XX/`NL 10`,fort15XX). Sont également omis: `HR 70` (numéros VIP et spéciaux), `HR 99` (numéros temporaires), `PB 01` (voitures et taxis de location), `KA 09` (véhicules commerciaux seulement), non assignés `GJ 28`/`GJ 29`, réservé `TG 14`.
+Série Bharat (`BH`), série Vintage (`VA`), armée, diplomates, police, gouverneur et séries réservées au gouvernement ou aux transports de l'État (`CG 01`–`CG 03`, `MP 01`–`MP 03`, `ML 01`/`ML 02`, `AS 20`/`AS 30`, `KL 15`/`KL 90`/`KL 99`, `NL 09`/`NL 10`, `AP 18`). Également omis : `HR 70` (numéros VIP et spéciaux), `HR 99` (numéros provisoires), `PB 01` (voitures de location et taxis), `KA 09` (véhicules utilitaires uniquement), `GJ 28`/`GJ 29` non émis, `TG 14` réservé.
 
 ## Lacunes
 - La liste de Wikipédia anglaise des districts RTO ne comprend pas Andaman et Nicobar. `AN 01` et `AN 02` sont respectivement de Wikipédia Hindi et des répertoires.

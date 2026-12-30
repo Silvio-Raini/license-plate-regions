@@ -11,15 +11,15 @@
 # Moldavie (MD)
 
 ## Système actuel
-Depuis 2015 format national `ABC 123` sans référence régionale (norme aujourd'hui SM 122:2024).
+Depuis 2015, format national `ABC 123` sans référence régionale (norme actuelle SM 122:2024). Un identifiant pour la Gagaouzie (GE), qui a fait l'objet de discussions, n'a pas été introduit.
 
 ## Jeu de données
 - abréviation 1992-2015, tous inactifs. `parent_region` est la République de Moldavie (les Rayons sont le premier niveau).
-- La Transnistrie donne ses propres marques dont la première lettre mentionne la ville ou le rayon. Ces huit abréviations sont actives et non reconnues au niveau international.
+- La Transnistrie émet ses propres plaques, dont la première lettre indique la ville ou le raïon. Ces huit codes sont actifs et non reconnus internationalement. H ne vaut que pour les cyclomoteurs à Tiraspol (ro.wikipedia ne mentionne pas H).
 - DB et TG apparaissent chacun deux fois parce que l'unité désignée a changé.
 
-## Découvrir ## Contradictions et lacunes
-- Ceadîr-Lunga : en.wikipedia et ru.ruwiki CG, ro.wikipedia CE.
+## Contradictions et lacunes
+- Ceadîr-Lunga : en.wikipedia et ru.ruwiki CG, ro.wikipedia CE. CG est retenu.
 - Les missions 1999-2002 pour la DB (Unité administrative spéciale) et la TG (Ville de Bender 2002-2015) sont basées principalement sur ru.ruwiki.
 - Les séries soviétiques (par exemple МД, МВ) étaient considérées comme couvrant l'ensemble de la république et ne sont pas couvertes.
 - Les abréviations roumaines de l'entre-deux-guerres pour le territoire moldave actuel (Bț, Chș, Ch, Oh, Sor, Tgh) sont en `RO.json`.
@@ -42,62 +42,62 @@ Depuis 2015 format national `ABC 123` sans référence régionale (norme aujourd
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AN | prefix | letters | Anenii Noi | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| BE | prefix | letters | Bender | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| BL | prefix | letters | Bălți | Republik Moldau | non | Abréviations régionales dans le format 1992–2015; n'est plus disponible depuis 2015, vieux panneaux valides. Ville de Bălți; 1999–2003 également Județul Bălți. |
-| BR | prefix | letters | Briceni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| BS | prefix | letters | Basarabeasca | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| C | prefix | letters | Chișinău | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| K | prefix | letters | Chișinău | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CC | prefix | letters | Camenca | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens panneaux valides. Zone à gauche du Dniestr (Transnistrie); les plaques d'immatriculation moldaves yOUND sont rarement émises. |
-| CG | prefix | letters | Ceadîr-Lunga | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes valides. Seulement jusqu'en 1999, maintenant partie de Gagauzia. ro.wikipedia liste plutôt CEOUND. |
-| CH | prefix | letters | Cahul | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003 également Județul Cahul. |
-| CL | prefix | letters | Călărași | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CM | prefix | letters | Cimișlia | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CN | prefix | letters | Căinari | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. Seulement jusqu'en 1999; Rayon dissout. |
-| CO | prefix | letters | Comrat | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes valides. Seulement jusqu'en 1999, maintenant partie de Gagauzia. |
-| CR | prefix | letters | Criuleni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CS | prefix | letters | Căușeni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CT | prefix | letters | Cantemir | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| CU | prefix | letters | Județul Chișinău | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003. |
-| DB | prefix | letters | Dubăsari | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les vieux panneaux sont valides. Rayon en partie à gauche du Dniestr. |
-| DB | prefix | letters | Unitățile administrativ-teritoriale din stînga Nistrului | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2002 pour l'Unité administrative spéciale de Transnistrie (selon ru.ruwiki).OUND |
-| DN | prefix | letters | Dondușeni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| DR | prefix | letters | Drochia | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| ED | prefix | letters | Edineț | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; elles ne sont plus disponibles depuis 2015, les anciens signes étant valides. 1999–2003 également Județul Edineț. |
-| FL | prefix | letters | Fălești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| FR | prefix | letters | Florești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| GE | prefix | letters | Găgăuzia | Republik Moldau | non | Abréviations régionales dans le format 1992–2015; n'est plus disponible depuis 2015, vieux signes valides. A partir de 1999 pour la région autonome de Gagaouzie. |
-| GL | prefix | letters | Glodeni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| GR | prefix | letters | Grigoriopol | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens panneaux valides. Zone à gauche du Dniestr (Transnistrie); les plaques d'immatriculation moldaves yOUND sont rarement émises. |
-| HN | prefix | letters | Hîncești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| IL | prefix | letters | Ialoveni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| LP | prefix | letters | Județul Lăpușna | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003. |
-| LV | prefix | letters | Leova | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| NS | prefix | letters | Nisporeni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| OC | prefix | letters | Ocnița | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| OR | prefix | letters | Orhei | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003 également Județul Orhei. |
-| RB | prefix | letters | Rîbnița | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens panneaux valides. Zone à gauche du Dniestr (Transnistrie); les plaques d'immatriculation moldaves yOUND sont rarement émises. |
-| RS | prefix | letters | Rîșcani | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| RZ | prefix | letters | Rezina | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| SD | prefix | letters | Șoldănești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| SG | prefix | letters | Sîngerei | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| SL | prefix | letters | Slobozia | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens panneaux valides. Zone à gauche du Dniestr (Transnistrie); les plaques d'immatriculation moldaves yOUND sont rarement émises. |
-| SR | prefix | letters | Soroca | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; elles ne sont plus disponibles depuis 2015, les anciens signes étant valides. 1999–2003 également Județul Soroca. |
-| ST | prefix | letters | Strășeni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| SV | prefix | letters | Ștefan Vodă | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| TG | prefix | letters | Județul Tighina | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003. |
-| TG | prefix | letters | Bender | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; n'est plus disponible depuis 2015, les anciens panneaux valides. 2002–2015 pour la ville de Bender (selon ru.ruwiki). Zone à gauche duOUND (Transnistrie); les plaques d'immatriculation moldaves y sont rarement émises. |
-| TL | prefix | letters | Telenești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. |
-| TR | prefix | letters | Taraclia | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. 1999–2003 également Județul Taraclia. |
-| TS | prefix | letters | Tiraspol | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens panneaux valides. Zone à gauche du Dniestr (Transnistrie); les plaques d'immatriculation moldaves yOUND sont rarement émises. |
-| UN | prefix | letters | Ungheni | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; n'est plus disponible depuis 2015, les anciens signes sont valides. 1999–2003 également Județul Ungheni. |
-| VL | prefix | letters | Vulcănești | Republik Moldau | non | Les abréviations régionales dans le format 1992–2015; ne sont plus disponibles depuis 2015, les anciens signes sont valides. Seulement jusqu'en 1999, faisant maintenant partie de Gagauzia et Cahul. |
-| A | prefix | letters | Bender | Republik Moldau | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| B | prefix | letters | Grigoriopol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| E | prefix | letters | Dubăsari | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| H | prefix | letters | Tiraspol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. Seulement cyclomoteurs. |
-| K | prefix | letters | Camenca | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| P | prefix | letters | Rîbnița | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| C | prefix | letters | Slobozia | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
-| T | prefix | letters | Tiraspol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | De facto plaque d'immatriculation de Transnistrie (non internationalement reconnue), première lettre de la plaque d'immatriculation. |
+| AN | prefix | letters | Anenii Noi | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| BE | prefix | letters | Bender | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Seulement jusqu'en 1999, puis TG. |
+| BL | prefix | letters | Bălți | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Ville de Bălți ; en 1999–2003, aussi Județul Bălți. |
+| BR | prefix | letters | Briceni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| BS | prefix | letters | Basarabeasca | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| C | prefix | letters | Chișinău | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| K | prefix | letters | Chișinău | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Série supplémentaire, introduite vers 2009. |
+| CC | prefix | letters | Camenca | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| CG | prefix | letters | Ceadîr-Lunga | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Seulement jusqu'en 1999, fait aujourd'hui partie de la Gagaouzie. ro.wikipedia indique à la place CE. |
+| CH | prefix | letters | Cahul | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Cahul. |
+| CL | prefix | letters | Călărași | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| CM | prefix | letters | Cimișlia | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| CN | prefix | letters | Căinari | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Seulement jusqu'en 1999 ; raïon dissous. |
+| CO | prefix | letters | Comrat | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Seulement jusqu'en 1999, aujourd'hui partie de la Gagaouzie. |
+| CR | prefix | letters | Criuleni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| CS | prefix | letters | Căușeni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| CT | prefix | letters | Cantemir | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| CU | prefix | letters | Județul Chișinău | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. 1999–2003. |
+| DB | prefix | letters | Dubăsari | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Raïon situé en partie sur la rive gauche du Dniestr. |
+| DB | prefix | letters | Unitățile administrativ-teritoriale din stînga Nistrului | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. 1999–2002 pour l'unité administrative spéciale de Transnistrie (selon ru.ruwiki). |
+| DN | prefix | letters | Dondușeni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| DR | prefix | letters | Drochia | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| ED | prefix | letters | Edineț | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Edineț. |
+| FL | prefix | letters | Fălești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| FR | prefix | letters | Florești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| GE | prefix | letters | Găgăuzia | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. À partir de 1999 pour la région autonome de Gagaouzie. |
+| GL | prefix | letters | Glodeni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| GR | prefix | letters | Grigoriopol | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| HN | prefix | letters | Hîncești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| IL | prefix | letters | Ialoveni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| LP | prefix | letters | Județul Lăpușna | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. 1999–2003. |
+| LV | prefix | letters | Leova | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| NS | prefix | letters | Nisporeni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| OC | prefix | letters | Ocnița | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| OR | prefix | letters | Orhei | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Orhei. |
+| RB | prefix | letters | Rîbnița | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| RS | prefix | letters | Rîșcani | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| RZ | prefix | letters | Rezina | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| SD | prefix | letters | Șoldănești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| SG | prefix | letters | Sîngerei | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| SL | prefix | letters | Slobozia | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| SR | prefix | letters | Soroca | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Soroca. |
+| ST | prefix | letters | Strășeni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| SV | prefix | letters | Ștefan Vodă | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| TG | prefix | letters | Județul Tighina | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. 1999–2003. |
+| TG | prefix | letters | Bender | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. 2002–2015 pour la ville de Bender (selon ru.ruwiki). Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| TL | prefix | letters | Telenești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. |
+| TR | prefix | letters | Taraclia | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Taraclia. |
+| TS | prefix | letters | Tiraspol | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Territoire de la rive gauche du Dniestr (Transnistrie) ; les plaques moldaves y sont rarement émises. |
+| UN | prefix | letters | Ungheni | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. En 1999–2003, aussi Județul Ungheni. |
+| VL | prefix | letters | Vulcănești | Republik Moldau | non | Code régional dans le format 1992–2015 ; n'est plus émis depuis 2015, anciennes plaques valides. Seulement jusqu'en 1999, aujourd'hui partie de la Gagaouzie et de Cahul. |
+| A | prefix | letters | Bender | Republik Moldau | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| B | prefix | letters | Grigoriopol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| E | prefix | letters | Dubăsari | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| H | prefix | letters | Tiraspol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. Cyclomoteurs uniquement. |
+| K | prefix | letters | Camenca | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| P | prefix | letters | Rîbnița | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| C | prefix | letters | Slobozia | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |
+| T | prefix | letters | Tiraspol | Unitățile administrativ-teritoriale din stînga Nistrului | oui | Plaques de facto de la Transnistrie (non reconnue internationalement), première lettre de la plaque. |

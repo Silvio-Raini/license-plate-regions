@@ -11,26 +11,26 @@
 # Morocco (MA)
 
 ## Current system
-Since 2000: serial number, Arabic serial letter, to the right the code of the prefecture or province. The code remains `suffix`. List 1-88 follows Annex 9 of Regulation 2711-10. The names of the regions in `parent_region` follow the classification since 2015 and are not on the sign.
+Since 2000: serial number, Arabic serial letter, to the right the code of the prefecture or province. The code remains `suffix`. List 1-88 follows Annex 9 of Regulation 2711-10. The names of the regions in `parent_region` follow the classification since 2015 and are not on the plate.
 
 ## Dataset
 - Current and 2003 repealed prefectural codes, excluding the codes of Western Sahara.
 - Replaced and no longer reassigned: `3`, `12`, `16`, `21`, `27`, `28`.
-- Historical 1983 to 1 February 2000: city number and zone, written as on the sign with a vertical line, for example `1|5`.
+- Historical 1983 to 1 February 2000: city number and zone, written as on the plate with a vertical line, for example `1|5`.
 - Historical Spanish: `I` and `IF` for Ifni, `ME` for Spanish Morocco.
 
 ## of Western Sahara
-The Moroccan codes `63`, `68`, `69`, `70`, `71` and `89` as well as the old codes `1|8` and `2|8` are in `EH.json`. `88` Tarfaya remains here because Tarfaya does not belong to the Western Sahara. `64`, `65`, `67` and `87` are in the south of Morocco and also not in the Western Sahara, even if individual sign sides place them there.
+The Moroccan codes `63`, `68`, `69`, `70`, `71` and `89` as well as the old codes `1|8` and `2|8` are in `EH.json`. `88` Tarfaya remains here because Tarfaya does not belong to the Western Sahara. `64`, `65`, `67` and `87` are in the south of Morocco and also not in the Western Sahara, even if individual plate sides place them there.
 
 ## Not recorded
-- serial letters, `WW`, `W18`, pendants.
+- serial letters, `WW`, `W18`, trailers.
 - State, police, military, diplomats, `96`–`99`.
 - `MA` as a sign of the country.
 
 ## Gaps
-- The 1983-2000 list of towns is essentially from a collector's list. The direction of reading and individual examples (`1|5` Oujda, `1|7` Tangier, `45|2` Casablanca) are confirmed. Other city numbers apart from `1` and `11`-`19` and `45` are not fully occupied. Zone `9` is mentioned by the French Wikipedia, a list of towns is missing.
+- The 1983-2000 list of towns is essentially from a collector's list. The direction of reading and individual examples (`1|5` Oujda, `1|7` Tangier, `45|2` Casablanca) are confirmed. Other city numbers apart from `1` and `11`-`19` and `45` are not fully documented. Zone `9` is mentioned by the French Wikipedia, a list of towns is missing.
 - The codes before 1983, one or two digits to the right, are only included in the same collector list, with question marks and conflicting locations.
-- `8` is described on a collector's page as Aïn Chock-Hay Hassani; the ordinance list is called Hay Hassani.
+- `8` is described on a collector's site as Aïn Chock–Hay Hassani; the list in the regulation gives Hay Hassani. The list in the regulation is used.
 
 ## Sources
 
@@ -53,89 +53,89 @@ The Moroccan codes `63`, `68`, `69`, `70`, `71` and `89` as well as the old code
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | suffix | numbers | Rabat | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 2 | suffix | numbers | Salé | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 3 | suffix | numbers | Salé Al Jadida | Rabat-Salé-Kénitra | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 4 | suffix | numbers | Skhirat-Témara | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 5 | suffix | numbers | Khémisset | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 6 | suffix | numbers | Casablanca-Anfa | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 7 | suffix | numbers | Aïn Sebaâ-Hay Mohammadi | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 8 | suffix | numbers | Hay Hassani | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 9 | suffix | numbers | Ben M'Sick | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 10 | suffix | numbers | Moulay Rachid | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 11 | suffix | numbers | Al Fida-Mers Sultan | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 12 | suffix | numbers | Mechouar Casablanca | Casablanca-Settat | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 13 | suffix | numbers | Sidi Bernoussi | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 14 | suffix | numbers | Mohammédia | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 15 | suffix | numbers | Fès | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 16 | suffix | numbers | Fès-Médina | Fès-Meknès | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 17 | suffix | numbers | Moulay Yacoub | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 18 | suffix | numbers | Sefrou | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 19 | suffix | numbers | Boulemane | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 20 | suffix | numbers | Meknès | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 21 | suffix | numbers | Al Ismaïlia | Fès-Meknès | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 22 | suffix | numbers | El Hajeb | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 23 | suffix | numbers | Ifrane | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 24 | suffix | numbers | Khénifra | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 25 | suffix | numbers | Errachidia | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 26 | suffix | numbers | Marrakech | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 27 | suffix | numbers | Marrakech-Médina | Marrakech-Safi | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 28 | suffix | numbers | Sidi Youssef Ben Ali | Marrakech-Safi | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older signs may still show the code. |
-| 29 | suffix | numbers | Al Haouz | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 30 | suffix | numbers | Chichaoua | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 31 | suffix | numbers | El Kelâa des Sraghna | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 32 | suffix | numbers | Essaouira | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 33 | suffix | numbers | Agadir-Ida-Ou-Tanane | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 34 | suffix | numbers | Inezgane-Aït Melloul | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 35 | suffix | numbers | Chtouka-Aït Baha | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 36 | suffix | numbers | Taroudant | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 37 | suffix | numbers | Tiznit | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 38 | suffix | numbers | Ouarzazate | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 39 | suffix | numbers | Zagora | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 40 | suffix | numbers | Tanger-Assilah | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 41 | suffix | numbers | Fahs-Anjra | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 42 | suffix | numbers | Larache | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 43 | suffix | numbers | Chefchaouen | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 44 | suffix | numbers | Tétouan | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 45 | suffix | numbers | Al Hoceïma | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 46 | suffix | numbers | Taza | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 47 | suffix | numbers | Taounate | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 48 | suffix | numbers | Oujda-Angad | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 49 | suffix | numbers | Berkane | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 50 | suffix | numbers | Nador | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 51 | suffix | numbers | Taourirt | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 52 | suffix | numbers | Jerada | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 53 | suffix | numbers | Figuig | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 54 | suffix | numbers | Safi | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 55 | suffix | numbers | El Jadida | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 56 | suffix | numbers | Settat | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 57 | suffix | numbers | Khouribga | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 58 | suffix | numbers | Benslimane | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 59 | suffix | numbers | Kénitra | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 60 | suffix | numbers | Sidi Kacem | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 61 | suffix | numbers | Béni Mellal | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 62 | suffix | numbers | Azilal | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 64 | suffix | numbers | Guelmim | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 65 | suffix | numbers | Tan-Tan | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 66 | suffix | numbers | Tata | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 67 | suffix | numbers | Assa-Zag | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the sign. |
-| 72 | suffix | numbers | Aïn Chock | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. Prefecture created in 2003. |
-| 73 | suffix | numbers | Nouaceur | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 74 | suffix | numbers | Médiouna | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 75 | suffix | numbers | M'diq-Fnideq | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 76 | suffix | numbers | Driouch | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 77 | suffix | numbers | Guercif | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 78 | suffix | numbers | Ouezzane | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 79 | suffix | numbers | Sidi Slimane | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 80 | suffix | numbers | Midelt | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 81 | suffix | numbers | Berrechid | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 82 | suffix | numbers | Sidi Bennour | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 83 | suffix | numbers | Rehamna | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 84 | suffix | numbers | Fquih Ben Salah | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 85 | suffix | numbers | Youssoufia | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 86 | suffix | numbers | Tinghir | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. |
-| 87 | suffix | numbers | Sidi Ifni | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. Sidi Ifni came to Morocco from Spain in 1969. |
-| 88 | suffix | numbers | Tarfaya | Laâyoune-Sakia El Hamra | yes | Since 2000. Prefectural or provincial code on the right of the sign. Later assigned code of a newly created prefecture or province. Tarfaya is located in the Laâyoune-Sakia El Hamra region, but is part of the internationally recognized Moroccan territory and not Western Sahara. |
+| 1 | suffix | numbers | Rabat | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 2 | suffix | numbers | Salé | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 3 | suffix | numbers | Salé Al Jadida | Rabat-Salé-Kénitra | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 4 | suffix | numbers | Skhirat-Témara | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 5 | suffix | numbers | Khémisset | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 6 | suffix | numbers | Casablanca-Anfa | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 7 | suffix | numbers | Aïn Sebaâ-Hay Mohammadi | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 8 | suffix | numbers | Hay Hassani | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 9 | suffix | numbers | Ben M'Sick | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 10 | suffix | numbers | Moulay Rachid | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 11 | suffix | numbers | Al Fida-Mers Sultan | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 12 | suffix | numbers | Mechouar Casablanca | Casablanca-Settat | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 13 | suffix | numbers | Sidi Bernoussi | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 14 | suffix | numbers | Mohammédia | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 15 | suffix | numbers | Fès | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 16 | suffix | numbers | Fès-Médina | Fès-Meknès | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 17 | suffix | numbers | Moulay Yacoub | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 18 | suffix | numbers | Sefrou | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 19 | suffix | numbers | Boulemane | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 20 | suffix | numbers | Meknès | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 21 | suffix | numbers | Al Ismaïlia | Fès-Meknès | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 22 | suffix | numbers | El Hajeb | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 23 | suffix | numbers | Ifrane | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 24 | suffix | numbers | Khénifra | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 25 | suffix | numbers | Errachidia | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 26 | suffix | numbers | Marrakech | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 27 | suffix | numbers | Marrakech-Médina | Marrakech-Safi | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 28 | suffix | numbers | Sidi Youssef Ben Ali | Marrakech-Safi | no | Since 2000. The prefecture was abolished in 2003; the series will no longer be reassigned. Older plates may still show the code. |
+| 29 | suffix | numbers | Al Haouz | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 30 | suffix | numbers | Chichaoua | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 31 | suffix | numbers | El Kelâa des Sraghna | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 32 | suffix | numbers | Essaouira | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 33 | suffix | numbers | Agadir-Ida-Ou-Tanane | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 34 | suffix | numbers | Inezgane-Aït Melloul | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 35 | suffix | numbers | Chtouka-Aït Baha | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 36 | suffix | numbers | Taroudant | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 37 | suffix | numbers | Tiznit | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 38 | suffix | numbers | Ouarzazate | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 39 | suffix | numbers | Zagora | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 40 | suffix | numbers | Tanger-Assilah | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 41 | suffix | numbers | Fahs-Anjra | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 42 | suffix | numbers | Larache | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 43 | suffix | numbers | Chefchaouen | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 44 | suffix | numbers | Tétouan | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 45 | suffix | numbers | Al Hoceïma | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 46 | suffix | numbers | Taza | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 47 | suffix | numbers | Taounate | Fès-Meknès | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 48 | suffix | numbers | Oujda-Angad | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 49 | suffix | numbers | Berkane | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 50 | suffix | numbers | Nador | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 51 | suffix | numbers | Taourirt | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 52 | suffix | numbers | Jerada | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 53 | suffix | numbers | Figuig | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 54 | suffix | numbers | Safi | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 55 | suffix | numbers | El Jadida | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 56 | suffix | numbers | Settat | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 57 | suffix | numbers | Khouribga | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 58 | suffix | numbers | Benslimane | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 59 | suffix | numbers | Kénitra | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 60 | suffix | numbers | Sidi Kacem | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 61 | suffix | numbers | Béni Mellal | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 62 | suffix | numbers | Azilal | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 64 | suffix | numbers | Guelmim | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 65 | suffix | numbers | Tan-Tan | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 66 | suffix | numbers | Tata | Souss-Massa | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 67 | suffix | numbers | Assa-Zag | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the plate. |
+| 72 | suffix | numbers | Aïn Chock | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. Prefecture created in 2003. |
+| 73 | suffix | numbers | Nouaceur | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 74 | suffix | numbers | Médiouna | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 75 | suffix | numbers | M'diq-Fnideq | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 76 | suffix | numbers | Driouch | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 77 | suffix | numbers | Guercif | Oriental | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 78 | suffix | numbers | Ouezzane | Tanger-Tétouan-Al Hoceïma | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 79 | suffix | numbers | Sidi Slimane | Rabat-Salé-Kénitra | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 80 | suffix | numbers | Midelt | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 81 | suffix | numbers | Berrechid | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 82 | suffix | numbers | Sidi Bennour | Casablanca-Settat | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 83 | suffix | numbers | Rehamna | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 84 | suffix | numbers | Fquih Ben Salah | Béni Mellal-Khénifra | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 85 | suffix | numbers | Youssoufia | Marrakech-Safi | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 86 | suffix | numbers | Tinghir | Drâa-Tafilalet | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. |
+| 87 | suffix | numbers | Sidi Ifni | Guelmim-Oued Noun | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. Sidi Ifni came to Morocco from Spain in 1969. |
+| 88 | suffix | numbers | Tarfaya | Laâyoune-Sakia El Hamra | yes | Since 2000. Prefectural or provincial code on the right of the plate. Later assigned code of a newly created prefecture or province. Tarfaya is located in the Laâyoune-Sakia El Hamra region, but is part of the internationally recognized Moroccan territory and not Western Sahara. |
 | 1\|1 | suffix | alphanumeric | Rabat | Zone 1 | no | Historically 1983 to February 1, 2000. The city number before the line, then the zone. |
 | 11\|1 | suffix | alphanumeric | Rabat | Zone 1 | no | Historically 1983 to February 1, 2000. The city number before the line, then the zone. |
 | 12\|1 | suffix | alphanumeric | Rabat | Zone 1 | no | Historically 1983 to February 1, 2000. The city number before the line, then the zone. |

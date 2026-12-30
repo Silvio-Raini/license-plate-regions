@@ -12,7 +12,7 @@
 
 **Current:** Since January 2009 two-letter prefix, four digits, hyphen, two-digit year. The reform, which was supposed to replace the year with office codes, was suspended on December 24, 2025. In 2026, plates with year suffixes will continue to be issued, including the `26` series.
 
-**Current codes:** English Wikipedia and Graphic Online lists, August 2025. January 2020 DVLA notice job names for `AK`, `AP`, `AC`, `BT`, `BW`, `EN`, `ES`, `VD`, `WT`. `GR` is missing from both lists, but is used on signs in the format from 2009 and in the DVLA example and is therefore included.
+**Current codes:** English Wikipedia and Graphic Online lists, August 2025. January 2020 DVLA notice job names for `AK`, `AP`, `AC`, `BT`, `BW`, `EN`, `ES`, `VD`, `WT`. `GR` is missing from both lists, but is used on plates in the format from 2009 and in the DVLA example and is therefore included.
 
 **Regions since 2018:** Bono, Bono East and the Brong-Ahafo split are shown in the lists (`BA`, `BR`, `BW`, `BT`). There are no separate codes in the license plate lists retrieved for Ahafo, Savannah, North East, Oti and Western North. Unused abbreviations such as `WN` or `SR` are not included.
 
@@ -34,7 +34,7 @@
 # Sources GH
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ghana
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ghana)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ghana)
 - http://authorandbookinfo.com/kingkong/where/gh.htm
 - https://www.graphic.com.gh/news/general-news/dvla-to-abolish-displaying-year-of-registration-on-vehicle-number-plates-in-2026-and-replace-it-with-zonal-codes.html
 - https://www.graphic.com.gh/news/general-news/dvla-suspends-roll-out-of-new-number-plates-from-jan-2-2026.html
@@ -47,20 +47,20 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AC | prefix | letters | Obuasi | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. Historically before 2009: Greater Accra Region. Obuasi since 2020. Pre-2009 and in early 2009 lists Greater Accra. |
+| AC | prefix | letters | Obuasi | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. Historically before 2009: Greater Accra Region. Obuasi since 2020. Pre-2009 and in early 2009 lists Greater Accra. |
 | AE | prefix | letters | Ashanti Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Greater Accra Region. Currently Ashanti. Before 2009 Greater Accra. |
-| AK | prefix | letters | Bekwai-Ashanti | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. Since 2020 Bekwai. Previously and historically Ashanti. |
-| AP | prefix | letters | Mampong-Ashanti | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| AK | prefix | letters | Bekwai-Ashanti | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. Since 2020 Bekwai. Previously and historically Ashanti. |
+| AP | prefix | letters | Mampong-Ashanti | Ashanti Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | AS | prefix | letters | Ashanti Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Ashanti Region. |
 | AW | prefix | letters | Ashanti Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Ashanti Region. Wikipedia: Additional prefix of the Ashanti Region. |
 | BA | prefix | letters | Bono Region | Ghana | yes | Prefix since 2009. Wikipedia and Graphic: Bono Region, formerly Brong-Ahafo. Historically before 2009 also BA for Brong-Ahafo. |
 | BR | prefix | letters | Bono Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. |
-| BT | prefix | letters | Techiman | Bono East Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
-| BW | prefix | letters | Wenchi | Bono Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| BT | prefix | letters | Techiman | Bono East Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
+| BW | prefix | letters | Wenchi | Bono Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | CR | prefix | letters | Central Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Central Region. |
-| EN | prefix | letters | Nkawkaw | Eastern Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| EN | prefix | letters | Nkawkaw | Eastern Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | ER | prefix | letters | Eastern Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Eastern Region. |
-| ES | prefix | letters | Somanya | Eastern Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| ES | prefix | letters | Somanya | Eastern Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | GB | prefix | letters | Greater Accra Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. |
 | GC | prefix | letters | Greater Accra Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. |
 | GE | prefix | letters | Greater Accra Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Greater Accra Region. |
@@ -78,10 +78,10 @@
 | UE | prefix | letters | Upper East Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Upper East Region. |
 | UW | prefix | letters | Upper West Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Upper West Region. |
 | VA | prefix | letters | Volta Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. |
-| VD | prefix | letters | Denu | Volta Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| VD | prefix | letters | Denu | Volta Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | VR | prefix | letters | Volta Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Volta Region. |
 | WR | prefix | letters | Western Region | Ghana | yes | Prefix since January 2009, format AB 1234-YY. Historically before 2009: Western Region. |
-| WT | prefix | letters | Tarkwa | Western Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Admissions Office. |
+| WT | prefix | letters | Tarkwa | Western Region | yes | Prefix since January 2009, format AB 1234-YY. DVLA Notice January 2020: Registrations Office. |
 | GR | prefix | letters | Greater Accra Region | Ghana | yes | Greater Accra, especially Accra. The German Wikipedia shows GR 3262-10 in the format from 2009. The code lists of the English Wikipedia and Graphic Online (August 2025) do not list GR; Graphic cites GR as an example code for the Greater Accra Region in the same article. As actively managed, with this gap. |
 | AA | prefix | letters | Greater Accra Region | Ghana | no | Historically until 2008: letter prefix, then number and year letter. |
 | AB | prefix | letters | Greater Accra Region | Ghana | no | Historically until 2008: letter prefix, then number and year letter. Only in the German Wikipedia, not at Author and Book Info. |

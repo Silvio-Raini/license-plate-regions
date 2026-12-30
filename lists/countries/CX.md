@@ -44,5 +44,5 @@
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | CI | prefix | letters | Christmas Island | Weihnachtsinsel | yes | Since 2003 prefix of the general series CI•1234. Above CHRISTMAS ISLAND, below INDIAN OCEAN AUSTRALIA. |
-| XI | prefix | letters | Christmas Island | Weihnachtsinsel | no | Historical. Series 1958 in format XI-999; some signs also said CHRISTMAS ISLAND. dna.nl names XI without a date. |
+| XI | prefix | letters | Christmas Island | Weihnachtsinsel | no | Historical. Series 1958 in format XI-999; some plates also said CHRISTMAS ISLAND. dna.nl names XI without a date. |
 | CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | yes | Area name at the top of the plates of the 1972 series (numbers only) and the series since 2003. position prefix because the scheme does not recognize an upper band. |

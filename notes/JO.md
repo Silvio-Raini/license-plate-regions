@@ -5,7 +5,7 @@ Since 2007, the number before the hyphen indicates the vehicle class. ROADPOL wr
 
 ## Dataset
 - `AQ`, active.
-- `6`, historical: numerical code from 2007 for the same authority. In 2025, codes 1-9 were released for private signs.
+- `6`, historical: numerical code from 2007 for the same authority. In 2025, codes 1-9 were released for private plates.
 
 ## Not recorded
 - `PM`, `SN`, `PR`, `JC`, `GV`, `CD`, `TM` and the class numbers.
@@ -13,4 +13,4 @@ Since 2007, the number before the hyphen indicates the vehicle class. ROADPOL wr
 
 ## Gaps
 - A reliable, complete list of historical government figures before 2007 is missing. Individual unused assignments are not included.
-- It is not proven whether old signs with `6` have already been completely replaced.
+- It is not proven whether old plates with `6` have already been completely replaced.

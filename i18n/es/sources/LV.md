@@ -1,7 +1,7 @@
 # Fuentes LV
 
 - https://lv.wikipedia.org/wiki/Latvijas_transportl%C4%ABdzek%C4%BCu_numura_z%C4%ABmes
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Lettland
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Lettland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Latvia
 - https://rendszam.guru/data/lv/lr-1918/index.html
 - https://rendszam.guru/data/lv/lr-1918/codes_1926.html

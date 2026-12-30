@@ -10,13 +10,13 @@
 
 # Mali (ML)
 
-**Actual:** Arrêté n° 2023-5150 del 29 de diciembre de 2023, publicado en el Journal officiel no. 08 de 12 de abril de 2024. Nuevos carteles desde el 22 de septiembre de 2024. Formato `AA 001 AA`, arriba a la derecha el cinturón regional, incluido el distrito o círculo.
+**Actual:** Arrêté n° 2023-5150 del 29 de diciembre de 2023, publicado en el Journal officiel no. 08 de 12 de abril de 2024. Nuevas placas desde el 22 de septiembre de 2024. Formato `AA 001 AA`, arriba a la derecha el cinturón regional, incluido el distrito o círculo.
 
-**Regionssigles:** 20 códigos de `BKO` a `BGA`, en el Arrêté y en la Wikipedia francesa lo mismo.
+**Siglas regionales:** 20 códigos de `BKO` a `BGA`, en el Arrêté y en la Wikipedia francesa lo mismo.
 
 **Bamako:** Distritos `A1` a `A7`. Un ejemplo de ministerio escribe `A03`. La ortografía rellenada no se incluye como un código separado.
 
-**Círculos:** El arrêté llama al rango `C01` a `C20`, pero sin nombres. Un ejemplo es `KAY CO2`.
+**Cercles:** El Arrêté indica el rango `C01` a `C20`, pero ningún nombre. Un ejemplo indica `KAY CO2`. Sin lista de nombres no hay entradas de cercles.
 
 **Vélomoteurs:** Número de región líder, Bamako con `D`. Los números del 2 al 20 se asignan al número de tabla de la misma regla. El número 1 aparece sólo como ejemplo sin nombre de región y, por lo tanto, no figura como código Vélomoteur actual.
 
@@ -43,26 +43,26 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BKO | suffix | letters | District de Bamako | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| KAY | suffix | letters | Région de Kayes | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| KKR | suffix | letters | Région de Koulikoro | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| SKO | suffix | letters | Région de Sikasso | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| SEG | suffix | letters | Région de Ségou | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| MPT | suffix | letters | Région de Mopti | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| TBT | suffix | letters | Région de Tombouctou | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| GAO | suffix | letters | Région de Gao | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| KDL | suffix | letters | Région de Kidal | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| TDI | suffix | letters | Région de Taoudéni | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| MNK | suffix | letters | Région de Ménaka | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| NRO | suffix | letters | Région de Nioro | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| KTA | suffix | letters | Région de Kita | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| DLA | suffix | letters | Région de Dioila | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. El Arrêté escribe Dioila; la Wikipedia francesa Dioïla. |
-| NRA | suffix | letters | Région de Nara | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| BGN | suffix | letters | Région de Bougouni | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| KLA | suffix | letters | Région de Koutiala | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| SAN | suffix | letters | Région de San | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| DTZ | suffix | letters | Région de Douentza | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
-| BGA | suffix | letters | Région de Bandiagara | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha del cartel. Emisión de los nuevos carteles desde el 22 de septiembre de 2024. |
+| BKO | suffix | letters | District de Bamako | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| KAY | suffix | letters | Région de Kayes | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| KKR | suffix | letters | Région de Koulikoro | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| SKO | suffix | letters | Région de Sikasso | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| SEG | suffix | letters | Région de Ségou | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| MPT | suffix | letters | Région de Mopti | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| TBT | suffix | letters | Région de Tombouctou | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| GAO | suffix | letters | Région de Gao | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| KDL | suffix | letters | Région de Kidal | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| TDI | suffix | letters | Région de Taoudéni | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| MNK | suffix | letters | Région de Ménaka | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| NRO | suffix | letters | Région de Nioro | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| KTA | suffix | letters | Région de Kita | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| DLA | suffix | letters | Région de Dioila | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. El Arrêté escribe Dioila; la Wikipedia francesa Dioïla. |
+| NRA | suffix | letters | Région de Nara | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| BGN | suffix | letters | Région de Bougouni | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| KLA | suffix | letters | Région de Koutiala | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| SAN | suffix | letters | Région de San | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| DTZ | suffix | letters | Région de Douentza | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
+| BGA | suffix | letters | Région de Bandiagara | Mali | sí | Sigle según Arrêté 2023-5150, Diario Oficial nº 08 del 12 de abril de 2024. En la parte superior derecha de la placa. Emisión de las nuevas placas desde el 22 de septiembre de 2024. |
 | A1 | suffix | alphanumeric | 1er arrondissement | District de Bamako | sí | Código de distrito según Arrêté, A1 a A7, abajo a la derecha. Un ejemplo publicado escribe A03 en lugar de A3. |
 | A2 | suffix | alphanumeric | 2e arrondissement | District de Bamako | sí | Código de distrito según Arrêté, A1 a A7, abajo a la derecha. Un ejemplo publicado escribe A03 en lugar de A3. |
 | A3 | suffix | alphanumeric | 3e arrondissement | District de Bamako | sí | Código de distrito según Arrêté, A1 a A7, abajo a la derecha. Un ejemplo publicado escribe A03 en lugar de A3. |

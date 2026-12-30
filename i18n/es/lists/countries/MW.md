@@ -12,11 +12,11 @@
 
 **Actual:** Formato `TT 9999`, con cinta bandera desde 2010. El prefijo es código de región o distrito. Es pertinente el segundo anexo del Reglamento de circulación por carretera (registro y concesión de licencias): serie regional `B` Sur, `CA` Central, `NA` Norte, más las letras de distrito que incluyen `BT` Blantyre y `BLK` Balaka. El formulario MVRA/01-2015 y rendszam.guru también incluyen `NN` para Neno.
 
-**Histórico:** Códigos de Nyasaland de alrededor de 1926, formato `TT`X más número. Incluido son los códigos que no están en la lista de hoy, así como `CR` y `FJ`, que fueron reemplazados posteriormente. Los códigos que continúan aplicando sin cambios sólo están disponibles una vez, con una nota en las notas si el nombre ha cambiado.
+**Histórico:** Códigos de Nyasaland de alrededor de 1926, formato `TT` más número. Incluido son los códigos que no están en la lista de hoy, así como `CR` y `FJ`, que fueron reemplazados posteriormente. Los códigos que continúan aplicando sin cambios sólo están disponibles una vez, con una nota en las notas si el nombre ha cambiado.
 
-**No registrado:** **No se registra: `MG`, `MP`, `MA`, `MDF`, `MPS`, `JUD`X, `PAR`, `MY`X, `SC`X, `CD`X, `CC`X
+**No registrado:** `MG`, `MP`, `MA`, `MDF`, `MPS`, `JUD`, `PAR`, `MY`, `SC`, `CD`, `CC`, `TR`, `T`, `MT`. Los pares individuales de `BA` a `BZ` son series de la serie B, no distritos propios.
 
-**Lagunas:** Programación y rendszam.guru se contradicen entre sí en cuanto a si `CA` todavía está siendo la salida. `BT` falta de rendszam.guru. `NN`X falta de la lista recuperada. Si Lower Shire wore `LR` o `LS` es desconocido.
+**Lagunas:** Schedule y rendszam.guru se contradicen sobre si `CA` todavía se emite. `BT` falta en rendszam.guru. `NN` falta en el Schedule consultado. Se desconoce si Lower Shire llevaba `LR` o `LS`. Se desconocen los códigos de los sucesores de Upper Shire (Liwonde, Kasupe). No se encontró una segunda lista oficial completa además de Schedule y el formulario; la página de la Wikipedia en inglés está vacía.
 
 ## Fuentes
 
@@ -34,7 +34,7 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Southern Region | Malawi | sí | Serie regional oficial. La segunda carta es una carta de serie, no de un distrito separado. Catalogado como serie B en el Anexo Segundo. rendszam.guru asigna B* al distrito de Blantyre; el formulario también incluye BT para Blantyre. |
+| B | prefix | letters | Southern Region | Malawi | sí | Serie regional oficial. La segunda letra es una letra de serie, no de un distrito separado. Catalogado como serie B en el Anexo Segundo. rendszam.guru asigna B* al distrito de Blantyre; el formulario también incluye BT para Blantyre. |
 | CA | prefix | letters | Central Region | Malawi | sí | En el Segundo Horario como serie regional de la Región Central. rendszam.guru escribe que la serie se agotó y fue reemplazada por B*. El Horario continúa CA; por lo tanto catalogado como activo, la contradicción persiste. |
 | NA | prefix | letters | Northern Region | Malawi | sí | Serie Regional Región Norte. Segundo horario y rendszam.guru. |
 | CP | prefix | letters | Chitipa | Malawi | sí | Código de distrito según el Segundo Horario. |

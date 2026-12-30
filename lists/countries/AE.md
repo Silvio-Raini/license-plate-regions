@@ -11,12 +11,12 @@
 # United Arab Emirates (AE)
 
 ## Current system
-Each of the seven emirates issues its own signs. The geographical feature is the printed emirate name or an emirate abbreviation. Series letters and the red category number in Abu Dhabi (1, 4-22, 50) indicate the number series or a sales category, not a city district. Olav therefore calls the series “No coding”.
+Each of the seven emirates issues its own plates. The geographical feature is the printed emirate name or an emirate abbreviation. Series letters and the red category number in Abu Dhabi (1, 4-22, 50) indicate the number series or a sales category, not a city district. Olav therefore calls the series “No coding”.
 
-Sub-districts within an emirate are not coded on the signs.
+Sub-districts within an emirate are not coded on the plates.
 
 ## Dataset
-Recorded sign texts, as far as described in the sources as prints:
+Recorded plate texts, as far as described in the sources as prints:
 - Abu Dhabi: `A.D.`, `AbuDhabi`, `Abu Dhabi`, `أبو ظبي`
 - Dubai: `DUBAI`, `دبي`
 - Sharjah: `SHARJAH`, `الشارقة`, `SHJ`
@@ -32,8 +32,8 @@ Recorded sign texts, as far as described in the sources as prints:
 - Serial letters and category numbers.
 
 ## Gaps
-- Reference works abbreviate Fujairah as `FUJ`, Umm Al Quwain as `UAQ` and Abu Dhabi as `AD`. These abbreviations are not printed on the signs described and are therefore not included.
-- For the Trucial States period before 1971, sources list city names on hand-painted signs, without a complete list of names.
+- Reference works abbreviate Fujairah as `FUJ`, Umm Al Quwain as `UAQ` and Abu Dhabi as `AD`. These abbreviations are not printed on the plates described and are therefore not included.
+- For the Trucial States period before 1971, sources list city names on hand-painted plates, without a complete list of names.
 - Whether the design of Umm Al Quwain continues to bear the Arabic name since December 2020 is still open in the 2023 ROADPOL guidelines; The photos there mainly show the letter and number.
 
 ## Sources
@@ -49,7 +49,7 @@ Recorded sign texts, as far as described in the sources as prints:
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A.D. | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | yes | Latin abbreviation on Abu Dhabi signs, often next to أبو ظبي. The red category number is not a district number. |
+| A.D. | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | yes | Latin abbreviation on Abu Dhabi plates, often next to أبو ظبي. The red category number is not a district number. |
 | AbuDhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | yes | Wordmark of the design since 2016, without spaces. |
 | Abu Dhabi | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | yes | Latin emirate name with spaces, including on motorcycle signs. |
 | أبو ظبي | embedded | letters | Abu Dhabi | Vereinigte Arabische Emirate | yes | Arabic emirate name. Described as أبوظبي on trailer signs without spaces. |
@@ -60,9 +60,9 @@ Recorded sign texts, as far as described in the sources as prints:
 | SHJ | embedded | letters | Sharjah | Vereinigte Arabische Emirate | yes | Abbreviation on the newer taxi design, next to الشارقة. |
 | AJMAN | embedded | letters | Ajman | Vereinigte Arabische Emirate | yes | Latin emirate name, often as UAE AJMAN. The serial letter is not a district number. |
 | عجمان | embedded | letters | Ajman | Vereinigte Arabische Emirate | yes | Arabic emirate name. |
-| الفجيرة | suffix | letters | Fujairah | Vereinigte Arabische Emirate | yes | Arabic emirate name, on the described signs on the right. A Latin name FUJAIRAH is not documented on these signs. |
-| UAE.RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | yes | Latin identifier on Ras al-Khaimah signs, next to رأس الخيمة. |
+| الفجيرة | suffix | letters | Fujairah | Vereinigte Arabische Emirate | yes | Arabic emirate name, on the described plates on the right. A Latin name FUJAIRAH is not documented on these plates. |
+| UAE.RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | yes | Latin identifier on Ras al-Khaimah plates, next to رأس الخيمة. |
 | RAK | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | yes | Latin abbreviation, also known as UAE RAK or R.A.K. set. |
 | رأس الخيمة | embedded | letters | Ras Al Khaimah | Vereinigte Arabische Emirate | yes | Arabic emirate name. |
-| أم القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | yes | Arabic emirate name on the design since 2008. Older signs also show ام القيوين without Hamza. |
-| ام القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | no | Older spelling without Hamza on signs before the 2008 design. Historical to the extent that these signs have been replaced. |
+| أم القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | yes | Arabic emirate name on the design since 2008. Older plates also show ام القيوين without Hamza. |
+| ام القيوين | embedded | letters | Umm Al Quwain | Vereinigte Arabische Emirate | no | Older spelling without Hamza on plates before the 2008 design. Historical to the extent that these plates have been replaced. |

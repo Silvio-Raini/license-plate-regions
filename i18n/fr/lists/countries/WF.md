@@ -22,13 +22,13 @@
 
 # Sources WF
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wallis_and_Futuna
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
-- -https://francoplaque.fr/site_html/f_dom_f.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wallis_and_Futuna
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://francoplaque.fr/site_html/f_dom_f.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| WF | suffix | letters | Wallis-et-Futuna | Frankreich | oui | Séries courantes : chiffres suivis par WF. Depuis le 2 janvier 1977. Indique l'ensemble du territoire, pas Wallis ou Futuna séparément. |
-| WF | prefix | letters | Wallis-et-Futuna | Frankreich | non | Historique: Préfixe WF de septembre 1967 jusqu'au changement de suffixe en 1977. Francoplaque: WF 0101 à WF 0399, plus tard WF 1000 à WF 1157. |
+| WF | suffix | letters | Wallis-et-Futuna | Frankreich | oui | Série normale actuelle : chiffres suivis de WF. Depuis le 2 janvier 1977. Désigne l'ensemble du territoire, pas Wallis ou Futuna séparément. |
+| WF | prefix | letters | Wallis-et-Futuna | Frankreich | non | Historique : préfixe WF de septembre 1967 jusqu'au passage au suffixe en 1977. Francoplaque : WF 0101 à WF 0399, plus tard WF 1000 à WF 1157. |

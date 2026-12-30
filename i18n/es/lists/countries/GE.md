@@ -12,11 +12,11 @@
 
 **Sistema hoy:** desde septiembre de 2014 `AB-123-CD` sin referencia regional. No hay códigos de región actuales, todas las entradas son históricas.
 
-**Histórico:** En el formato `AAA-123` (desde 1993), la primera letra representaba el lugar de admisión. El sistema se agotó en 2004.
+**Histórico:** En el formato `AAA-123` (desde 1993), la primera letra representaba el lugar de matriculación. El sistema se agotó en 2004.
 
-**Derecho Internacional:** Abjasia y Osetia del Sur pertenecen a Georgia. Están ocupadas por rusos y las autoridades separatistas emiten sus propias matrículas sin códigos de región georgiano.
+**Derecho internacional:** Abjasia y Osetia del Sur pertenecen a Georgia. Están ocupadas por rusos y las autoridades separatistas emiten sus propias matrículas sin códigos de región georgiano.
 
-**Brechos y contradicciones**
+**Lagunas y contradicciones**
 - Abjasia: Wikipedia en inglés y alemán lo llama C, en georgiano G. El nombre registrado es C.
 - L (Poti) y M (Guria) solo están en la Wikipedia en inglés.
 - No se registran las abreviaturas soviéticas (incluidas АИ Abjasia, ЮО Osetia del Sur).
@@ -25,9 +25,9 @@
 
 # Fuentes GE
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
 - https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A0%E1%83%94%E1%83%92%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Georgien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Georgien)
 - https://en.wikipedia.org/wiki/Kutaisi
 - https://en.wikipedia.org/wiki/Rustavi
 - https://en.wikipedia.org/wiki/Zugdidi

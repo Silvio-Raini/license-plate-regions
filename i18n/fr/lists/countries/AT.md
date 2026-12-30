@@ -23,10 +23,10 @@
 - `BA` (Bad Aussee) a été fermé de 2012 à 2025 et est à nouveau disponible depuis le 7 avril 2025.
 - `FF` : Une demande de réintégration a été rejetée en octobre 2025.
 
-## Lacunes / volontairement non enregistrées
+## Lacunes / volontairement non enregistré
 
 - Abréviations non géographiques (organismes fédéraux `A`, `BD`, `BG`, `BH`, `BP`, `FV`, `JW`, `PT`, `ZW`, etc.). Pour les plaques d'immatriculation de la police (`BP`), le premier chiffre indique l'État fédéral (1 = Burgenland à 9 = Vienne).
-- Tableaux noirs 1947-1990 (toujours valables) : code pays `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W` ; le quartier est composé d'îlots numériques. Pas d'entrées séparées car toutes les affectations existent déjà sous forme de paire code/région. Les blocs de numéros ne sont pas enregistrés.
+- Plaques 1947-1990 (toujours valables) : code pays `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W` ; le quartier est composé d'îlots numériques. Pas d'entrées séparées car toutes les affectations existent déjà sous forme de paire code/région. Les blocs de numéros ne sont pas enregistrés.
 - Les systèmes antérieurs à 1939 ne sont pas inclus. Peut être ajouté si nécessaire : 1905–1930 `A` Vienne, `B` Basse-Autriche, `C` Haute-Autriche, `D` Salzbourg, `E` Tyrol, `F` Carinthie, `H` Styrie, `M` Burgenland (à partir de 1921), `W` Vorarlberg ; 1930-1939 en plus `K` Graz, `L` Linz.
 - Système allemand 1939-1945/47 non enregistré.
 
@@ -35,9 +35,9 @@
 # Sources AT (consulté le 30.12.2026)
 
 - KDV 1967, § 26 et Annexe 5d (RIS, officiel) : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
-- -https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
-- -https://www.autoscout24.at/informieren/ratgeber/autorecht/autokennzeichen/
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%96sterreich)
+- https://de.wikipedia.org/wiki/Historische_Kfz-Kennzeichen_(%C3%96sterreich)
+- https://www.autoscout24.at/informieren/ratgeber/autorecht/autokennzeichen/
 - https://www.krone.at/3941642 (demande FF rejetée)
 
 ## Codes
@@ -127,7 +127,7 @@
 | WZ | prefix | letters | Weiz | Steiermark | oui | Circonscription politique. |
 | GB | prefix | letters | Gröbming | Steiermark | oui | Exposition politique du BH Liezen. |
 | LE | prefix | letters | Leoben (Stadt) | Steiermark | oui | Zone de la préfecture de la police d'État de la ville de Leoben. |
-| BA | prefix | letters | Bad Aussee | Steiermark | oui | Succursale du BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf) ; à nouveau décerné depuis le 7 avril 2025. |
+| BA | prefix | letters | Bad Aussee | Steiermark | oui | Succursale du BH Liezen (Bad Aussee, Altaussee, Grundlsee, Bad Mitterndorf) ; à nouveau attribué depuis le 7 avril 2025. |
 | I | prefix | letters | Innsbruck | Tirol | oui | Ville statutaire (LPD). |
 | IL | prefix | letters | Innsbruck-Land | Tirol | oui | Circonscription politique. |
 | IM | prefix | letters | Imst | Tirol | oui | Circonscription politique. |
@@ -142,14 +142,14 @@
 | BZ | prefix | letters | Bludenz | Vorarlberg | oui | Circonscription politique. |
 | DO | prefix | letters | Dornbirn | Vorarlberg | oui | Circonscription politique. |
 | W | prefix | letters | Wien | Wien | oui | Capitale fédérale (ville et pays) ; également l'identification des organes de l'État de Vienne. |
-| B | prefix | letters | Land Burgenland | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), B était le code général du pays. |
-| K | prefix | letters | Land Kärnten | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), K était l'identifiant général du pays. |
-| N | prefix | letters | Land Niederösterreich | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), N était l'identifiant général du pays. |
-| O | prefix | letters | Land Oberösterreich | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), O était l'identifiant général du pays. |
-| S | prefix | letters | Land Salzburg | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), S était le code général du pays. |
-| ST | prefix | letters | Land Steiermark | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), St était l'indicatif général du pays. |
-| T | prefix | letters | Land Tirol | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), le T était l'identifiant général du pays. |
-| V | prefix | letters | Land Vorarlberg | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciens tableaux noirs (système 1947-1990), V était l'identifiant général du pays. |
+| B | prefix | letters | Land Burgenland | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), B était le code général du pays. |
+| K | prefix | letters | Land Kärnten | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), K était l'identifiant général du pays. |
+| N | prefix | letters | Land Niederösterreich | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), N était l'identifiant général du pays. |
+| O | prefix | letters | Land Oberösterreich | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), O était l'identifiant général du pays. |
+| S | prefix | letters | Land Salzburg | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), S était le code général du pays. |
+| ST | prefix | letters | Land Steiermark | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), St était l'indicatif général du pays. |
+| T | prefix | letters | Land Tirol | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), le T était l'identifiant général du pays. |
+| V | prefix | letters | Land Vorarlberg | Österreich | oui | Uniquement les présidents des parlements du Land, les membres du gouvernement du Land et le médiateur du Land (article 26, paragraphe 3 du KDV). Sur les anciennes plaques (système 1947-1990), V était l'identifiant général du pays. |
 | FB | prefix | letters | Feldbach | Steiermark | non | Expirant ; depuis juillet 2013 SO. |
 | RA | prefix | letters | Radkersburg | Steiermark | non | Expirant ; depuis juillet 2013 SO. |
 | FF | prefix | letters | Fürstenfeld | Steiermark | non | Expirant ; depuis juillet 2013 HF. |

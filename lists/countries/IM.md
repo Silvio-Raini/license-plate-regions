@@ -29,6 +29,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MN | embedded | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Currently e.g. B. BMN 123 A (the letter before MN is a serial letter); older forms MN 1234 and 1234 MN. |
-| MAN | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Shapes etc. MAN 1234, MAN 123 A, 1234 MAN; still available as a desired license plate. |
-| MANX | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. MANX 1-999 or 1-999 MANX as your desired license plate. |
+| MN | embedded | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Currently e.g. BMN 123 A (the letter before MN is a serial letter); older forms MN 1234 and 1234 MN. |
+| MAN | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. Shapes etc. MAN 1234, MAN 123 A, 1234 MAN; still available as a personalized license plate. |
+| MANX | prefix | letters | Isle of Man | Isle of Man | yes | Marks the entire island. MANX 1-999 or 1-999 MANX as your personalized license plate. |

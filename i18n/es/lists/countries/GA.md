@@ -10,7 +10,7 @@
 
 # Gabón (GA)
 
-**Actual:** Desde febrero de 2013 formato `AA-123-AA` sin código de región. Las cartas son de serie, no de provincia. Por eso los códigos históricos se registran con `is_active: false`.
+**Actual:** Desde febrero de 2013 formato `AA-123-AA` sin código de región. Las letras son de serie, no de provincia. Por eso los códigos históricos se registran con `is_active: false`.
 
 **Histórico:**
 - Hasta 2013 estaba `G` en el medio más el número provincial: G1 Estuaire, G2 Haut-Ogooué, G3 Moyen-Ogooué, G4 Ngounié, G5 Nyanga, G6 Ogooué-Ivindo, G7 Ogooué-Lolo, G8 Ogooué-Maritime, G9 Woleu-Ntem. Wikipedia, matriculasdelmundo y kingkong.

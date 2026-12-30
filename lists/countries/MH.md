@@ -10,11 +10,11 @@
 
 # Marshall Islands (MH)
 
-**Current:** Discovery **Current:** Numerical series. Wikipedia cites as the slogan of the current signs MAJURO ATOLL. This inscription is recorded as a regional reference.
+**Current:** Numeric series. Wikipedia gives MAJURO ATOLL as the slogan of the current plates. This inscription is recorded as a regional indicator.
 
-**Kwajalein:** plateshack shows a sign from the Kwajalein Atoll Local Government from 1987 to about 2006. A 2017 publication by the US Garrison describes the purchase of a KALGOV sign, but does not cite the imprint.
+**Kwajalein:** plateshack shows a plate from the Kwajalein Atoll Local Government from 1987 to about 2006. A 2017 publication by the US Garrison describes the purchase of a KALGOV plate, but does not cite the imprint.
 
-**Gaps:** Inscriptions of other atolls not occupied. Invented abbreviations such as MAJ from generator pages are not used.
+**Gaps:** Inscriptions of other atolls not documented. Invented abbreviations such as MAJ from generator pages are not used.
 
 ## Sources
 
@@ -22,11 +22,11 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Marshall_Islands
 - https://plateshack.com/y2k/Marshall_Islands/marshally2k.html
-- Responsible for the establishment of the property - https://api.army.mil/e2/c/downloads/495931.pdf
-- Responsible for the establishment of the property - http://www.worldlicenseplates.com/world/PA_MARS.html
+- https://api.army.mil/e2/c/downloads/495931.pdf
+- http://www.worldlicenseplates.com/world/PA_MARS.html
 
 ## Codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | yes | Wikipedia: current signs bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numerical. The source does not say whether every current sign bears this inscription for other atolls. |
+| MAJURO ATOLL | suffix | letters | Majuro | Marshallinseln | yes | Wikipedia: current plates bear the slogan MAJURO ATOLL. The inscription names the atoll; the series itself is numerical. The source does not say whether every current plate bears this inscription for other atolls. |

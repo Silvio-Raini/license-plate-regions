@@ -18,4 +18,4 @@ Only the Italian Wikipedia mentions the two-digit codes `JO`, `LA`, `NB`, `UN`, 
 - `WS` is documented as a suspended series, but the state is not. Not assigned to Warrap or Western Equatoria.
 - Sudan Tribune wrote in 2011 that Central Equatoria begins with `EC`. All later sources name `CE`. `EC` not included.
 - Whether all ten states actually used the form `SS` plus abbreviation announced in 2008 is not proven for each state.
-- According to reports, the 28 states from 2015 did not receive their own series; the police rejected signs with the new state names.
+- According to reports, the 28 states from 2015 did not receive their own series; the police rejected plates with the new state names.

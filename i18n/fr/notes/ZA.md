@@ -6,14 +6,14 @@
 
 **Non enregistré:** Gouvernement, police, militaires, diplomates, administration provinciale et caractères spéciaux municipaux (`GG`, `SAP`, `DC`, `B`, `G`, `M`, `PA`, `CCT` comme symbole actuel de la ville du Cap, `KDM`, `NDM`, `NPC`, gouvernement national et police). `CCT` reste le code de lieu historique de Willowmore.
 
-**lacunes**
-- NamWheels nomme d'autres abréviations du Transvaal et de la patrie qui manquent dans Wikipédia et authorandbookinfo.com : `TMD`, `TJS`, `TBV`, `TEB`, `TBR`, `TPH`, `TMA`, `THA`, `TSA`, `TBN`, `B02`, `B04`, `B06`, `B11`, `B12`, `B13`. Non adopté sans une deuxième source.
-- `VM` pour Mutale est uniquement disponible sur authorandbookinfo.com ; Wikipédia répertorie `VM` comme symbole gouvernemental de Venda.
+**Lacunes:**
+- NamWheels cite d'autres abréviations du Transvaal et des bantoustans (homelands) absentes de Wikipédia et d'authorandbookinfo.com : `TMD`, `TJS`, `TBV`, `TEB`, `TBR`, `TPH`, `TMA`, `THA`, `TSA`, `TBN`, `B02`, `B04`, `B06`, `B11`, `B12`, `B13`. Non reprises faute de deuxième source.
+- `VM` pour Mutale ne figure que chez authorandbookinfo.com ; Wikipédia répertorie `VM` comme indicatif gouvernemental du Venda.
 - Le tableau Wikipédia afrikaans de 1949 permute `CDK` et `CDN` par rapport au Wikipédia anglais.
 - Le Wikipedia afrikaans dit `GGD` au lieu de `GCD` pour Ciskei.
 - `TD` est considéré comme Standerton dans Wikipédia anglais et NamWheels, et le district de Pretoria dans Wikipédia afrikaans.
 - L'ancienne série de l'État libre d'Orange n'est documentée que via Wikipédia afrikaans (source Die Afrikanergids 1943). Plusieurs codes ont ensuite changé de sens ; c'est dans le `notes` respectif.
-- `LEB-9` et `LEB-12` sont contradictoires entre Wikipédia anglais et authorandbookinfo.com ; les deux codes sont inclus avec une note.
-- `GN` est considéré comme Hlanganani dans Wikipedia anglais et Mhala dans authorandbookinfo.com.
+- `LEB-9` et `LEB-12` sont attestés de manière contradictoire entre le Wikipédia en anglais et authorandbookinfo.com ; les deux codes sont repris avec une remarque.
+- `GN` est considéré comme Hlanganani dans le Wikipédia en anglais, comme Mhala chez authorandbookinfo.com.
 - Plate Atlas répertorie toujours `N`, `CA`, `CAW` et `CFR` sous les codes actuels en novembre 2026. Les entrées suivent les annonces et le Wikipedia anglais pour l'attribution des nouvelles inscriptions.
 - Une liste officielle complète des autorités d'enregistrement du Cap-Occidental n'était pas disponible à l'URL provinciale précédemment liée.

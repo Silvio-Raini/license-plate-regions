@@ -14,14 +14,14 @@
 
 **Contents:** Voivodeship letters, letter-digit codes, all powiat codes (380 powiats), STY, NOG, DB (expired) and the codes of the 1976-2000 system (`Polen` as parent region).
 
-**About the rule for `is_active`:** The main letter with the first code of a county as well as other codes for which wptr.pl produces an output are active. The remaining codes assigned in the regulation (especially with the second voivodeship letter) are in reserve with `false`. This is my own interpretation. LVB, ICZ, JNT, MGN, MKA and MOS are active, created at wptr.pl, but still without a recorded board.
+**About the rule for `is_active`:** The main letter with the first code of a county as well as other codes for which wptr.pl produces an output are active. The remaining codes assigned in the regulation (especially with the second voivodeship letter) are in reserve with `false`. This is my own interpretation. LVB, ICZ, JNT, MGN, MKA and MOS are active, created at wptr.pl, but still without a recorded plate.
 
-**Special cases**
+**Special cases:**
 - Codes from different eras appear twice (e.g. PL: Płock until 2000, today Leszno).
 - Warsaw has many W codes; the city districts are in `notes`.
 - The English Wikipedia names XD, VW, MO, YZ, IK, JR, AE for cities. wptr.pl does not show any output (apparently related to reduced panels), therefore listed as a reserve.
 
-**gaps**
+**Gaps:**
 - Systems before 1976 (including 1956–1976, invalid since 1983) are missing.
 - Temporary codes from 1976 (letter + number) are missing.
 - Combinations that were never used in 1976 (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV) are omitted.
@@ -45,259 +45,259 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| D | prefix | letters | województwo dolnośląskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| D0 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D1 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D2 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D3 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D4 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D5 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D6 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D7 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D8 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| D9 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V | prefix | letters | województwo dolnośląskie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| V0 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V1 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V2 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V3 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V4 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V5 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V6 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V7 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V8 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| V9 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C | prefix | letters | województwo kujawsko-pomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L | prefix | letters | województwo lubelskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| L0 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L1 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L2 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L3 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L4 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L5 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L6 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L7 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L8 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| L9 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F | prefix | letters | województwo lubuskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| F0 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F1 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F2 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F3 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F4 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F5 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F6 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F7 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F8 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| F9 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E | prefix | letters | województwo łódzkie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| E0 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E1 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E2 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E3 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E4 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E5 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E6 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E7 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E8 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| E9 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K | prefix | letters | województwo małopolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| K0 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K1 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K2 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K3 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K4 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K5 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K6 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K7 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K8 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| K9 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J | prefix | letters | województwo małopolskie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| J0 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J1 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J2 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J3 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J4 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J5 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J6 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J7 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J8 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| J9 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W | prefix | letters | województwo mazowieckie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| W0 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W1 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W2 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W3 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W4 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W5 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W6 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W7 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W8 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| W9 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A | prefix | letters | województwo mazowieckie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| A0 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A1 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A2 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A3 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A4 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A5 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A6 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A7 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A8 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| A9 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O | prefix | letters | województwo opolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| O0 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O1 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O2 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O3 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O4 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O5 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O6 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O7 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O8 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| O9 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R | prefix | letters | województwo podkarpackie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| R0 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R1 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R2 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R3 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R4 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R5 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R6 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R7 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R8 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| R9 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y | prefix | letters | województwo podkarpackie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| Y0 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y1 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y2 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y3 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y4 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y5 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y6 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y7 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y8 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Y9 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B | prefix | letters | województwo podlaskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| B0 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B1 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B2 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B3 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B4 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B5 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B6 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B7 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B8 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| B9 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G | prefix | letters | województwo pomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| G0 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G1 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G2 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G3 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G4 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G5 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G6 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G7 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G8 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| G9 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X | prefix | letters | województwo pomorskie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| X0 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X1 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X2 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X3 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X4 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X5 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X6 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X7 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X8 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| X9 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S | prefix | letters | województwo śląskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| S0 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S1 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S2 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S3 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S4 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S5 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S6 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S7 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S8 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| S9 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I | prefix | letters | województwo śląskie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| I0 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I1 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I2 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I3 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I4 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I5 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I6 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I7 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I8 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| I9 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T | prefix | letters | województwo świętokrzyskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| T0 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T1 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T2 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T3 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T4 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T5 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T6 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T7 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T8 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| T9 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N | prefix | letters | województwo warmińsko-mazurskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P | prefix | letters | województwo wielkopolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| P0 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P1 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P2 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P3 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P4 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P5 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P6 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P7 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P8 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| P9 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M | prefix | letters | województwo wielkopolskie | Polen | yes | Second voivodeship letter; among other things on reduced boards |
-| M0 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M1 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M2 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M3 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M4 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M5 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M6 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M7 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M8 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| M9 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z | prefix | letters | województwo zachodniopomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced boards |
-| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
-| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on desired license plates and temporary license plates |
+| D | prefix | letters | województwo dolnośląskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| D0 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D1 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D2 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D3 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D4 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D5 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D6 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D7 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D8 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| D9 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V | prefix | letters | województwo dolnośląskie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| V0 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V1 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V2 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V3 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V4 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V5 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V6 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V7 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V8 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| V9 | prefix | alphanumeric | województwo dolnośląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C | prefix | letters | województwo kujawsko-pomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L | prefix | letters | województwo lubelskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| L0 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L1 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L2 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L3 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L4 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L5 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L6 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L7 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L8 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| L9 | prefix | alphanumeric | województwo lubelskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F | prefix | letters | województwo lubuskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| F0 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F1 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F2 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F3 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F4 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F5 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F6 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F7 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F8 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| F9 | prefix | alphanumeric | województwo lubuskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E | prefix | letters | województwo łódzkie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| E0 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E1 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E2 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E3 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E4 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E5 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E6 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E7 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E8 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| E9 | prefix | alphanumeric | województwo łódzkie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K | prefix | letters | województwo małopolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| K0 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K1 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K2 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K3 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K4 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K5 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K6 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K7 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K8 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| K9 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J | prefix | letters | województwo małopolskie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| J0 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J1 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J2 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J3 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J4 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J5 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J6 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J7 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J8 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| J9 | prefix | alphanumeric | województwo małopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W | prefix | letters | województwo mazowieckie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| W0 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W1 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W2 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W3 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W4 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W5 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W6 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W7 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W8 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| W9 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A | prefix | letters | województwo mazowieckie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| A0 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A1 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A2 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A3 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A4 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A5 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A6 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A7 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A8 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| A9 | prefix | alphanumeric | województwo mazowieckie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O | prefix | letters | województwo opolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| O0 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O1 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O2 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O3 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O4 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O5 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O6 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O7 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O8 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| O9 | prefix | alphanumeric | województwo opolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R | prefix | letters | województwo podkarpackie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| R0 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R1 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R2 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R3 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R4 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R5 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R6 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R7 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R8 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| R9 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y | prefix | letters | województwo podkarpackie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| Y0 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y1 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y2 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y3 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y4 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y5 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y6 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y7 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y8 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Y9 | prefix | alphanumeric | województwo podkarpackie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B | prefix | letters | województwo podlaskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| B0 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B1 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B2 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B3 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B4 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B5 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B6 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B7 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B8 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| B9 | prefix | alphanumeric | województwo podlaskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G | prefix | letters | województwo pomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| G0 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G1 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G2 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G3 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G4 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G5 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G6 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G7 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G8 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| G9 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X | prefix | letters | województwo pomorskie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| X0 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X1 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X2 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X3 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X4 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X5 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X6 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X7 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X8 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| X9 | prefix | alphanumeric | województwo pomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S | prefix | letters | województwo śląskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| S0 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S1 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S2 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S3 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S4 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S5 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S6 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S7 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S8 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| S9 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I | prefix | letters | województwo śląskie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| I0 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I1 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I2 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I3 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I4 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I5 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I6 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I7 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I8 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| I9 | prefix | alphanumeric | województwo śląskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T | prefix | letters | województwo świętokrzyskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| T0 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T1 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T2 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T3 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T4 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T5 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T6 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T7 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T8 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| T9 | prefix | alphanumeric | województwo świętokrzyskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N | prefix | letters | województwo warmińsko-mazurskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P | prefix | letters | województwo wielkopolskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| P0 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P1 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P2 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P3 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P4 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P5 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P6 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P7 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P8 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| P9 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M | prefix | letters | województwo wielkopolskie | Polen | yes | Second voivodeship letter; among other things on reduced plates |
+| M0 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M1 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M2 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M3 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M4 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M5 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M6 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M7 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M8 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| M9 | prefix | alphanumeric | województwo wielkopolskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z | prefix | letters | województwo zachodniopomorskie | Polen | yes | Voivodeship letter (first letter of each license plate); only on reduced plates |
+| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
+| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | yes | Voivodeship identifier on personalized license plates and temporary license plates |
 | DJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | yes |  |
 | VJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | no | Reserve with second voivodship letter V according to the regulation; no output recorded yet |
 | DL | prefix | letters | Legnica | województwo dolnośląskie | yes |  |
@@ -401,7 +401,7 @@
 | LKR | prefix | letters | powiat kraśnicki | województwo lubelskie | yes |  |
 | LLB | prefix | letters | powiat lubartowski | województwo lubelskie | yes |  |
 | LUB | prefix | letters | powiat lubelski | województwo lubelskie | yes |  |
-| LVB | prefix | letters | powiat lubelski | województwo lubelskie | yes | Created in wptr.pl, no issued board recorded yet |
+| LVB | prefix | letters | powiat lubelski | województwo lubelskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | LLE | prefix | letters | powiat łęczyński | województwo lubelskie | yes |  |
 | LLU | prefix | letters | powiat łukowski | województwo lubelskie | yes |  |
 | LOP | prefix | letters | powiat opolski | województwo lubelskie | yes |  |
@@ -485,7 +485,7 @@
 | KNS | prefix | letters | powiat nowosądecki | województwo małopolskie | yes |  |
 | JNS | prefix | letters | powiat nowosądecki | województwo małopolskie | yes | So far only on vintage license plates |
 | KNT | prefix | letters | powiat nowotarski | województwo małopolskie | yes |  |
-| JNT | prefix | letters | powiat nowotarski | województwo małopolskie | yes | Created in wptr.pl, no issued board recorded yet |
+| JNT | prefix | letters | powiat nowotarski | województwo małopolskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | KOL | prefix | letters | powiat olkuski | województwo małopolskie | yes |  |
 | JOL | prefix | letters | powiat olkuski | województwo małopolskie | no | Reserve with second voivodship letter J according to regulation; no output recorded yet |
 | KOS | prefix | letters | powiat oświęcimski | województwo małopolskie | yes |  |
@@ -581,35 +581,35 @@
 | WSZ | prefix | letters | powiat szydłowiecki | województwo mazowieckie | yes |  |
 | ASZ | prefix | letters | powiat szydłowiecki | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded yet |
 | WA | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Bemowo, Białołęka |
-| AA | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AA | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WB | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Bemowo, Białołęka, Bielany, Mokotów |
-| AB | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AB | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WD | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Bielany, Ochota, Śródmieście |
-| AD | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AD | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WE | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Mokotów, Praga-Południe, Praga-Północ |
-| AE | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AE | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WF | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Praga-Południe, Wola, Żoliborz, Biuro Administracji i Spraw Obywatelskich |
-| AF | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AF | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WH | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Praga-Południe, Praga-Północ, Targówek, Ursus |
-| AH | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AH | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WI | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Mokotów, Praga-Północ, Śródmieście |
-| AI | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AI | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WJ | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Bemowo, Mokotów, Praga-Południe, Śródmieście, Targówek |
-| AJ | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AJ | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WK | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Ursus, Ursynów, Wawer, Wola |
-| AK | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AK | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WN | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Ochota, Ursynów, Żoliborz |
-| AN | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AN | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WT | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Targówek, Wawer, Wilanów |
-| AT | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AT | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WU | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Ochota, Praga-Południe, Ursynów, Wola, Sulejówek |
-| AU | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AU | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WW | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Białołęka, Bielany, Rembertów, Wilanów, Włochy |
-| AW | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AW | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WX | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Ursus, Wawer, Wesoła, Wilanów, Żoliborz |
-| AX | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AX | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WY | prefix | letters | m.st. Warszawa | województwo mazowieckie | yes | Used in: Rembertów, Wesoła, Wilanów, Włochy, Wola, Sulejówek, Biuro Administracji i Spraw Obywatelskich |
-| AY | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard boards |
+| AY | prefix | letters | m.st. Warszawa | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded on standard plates |
 | WZ | prefix | letters | powiat warszawski zachodni | województwo mazowieckie | yes |  |
 | AZ | prefix | letters | powiat warszawski zachodni | województwo mazowieckie | no | Reserve with second voivodship letter A according to the regulation; no output recorded yet |
 | WWE | prefix | letters | powiat węgrowski | województwo mazowieckie | yes |  |
@@ -810,9 +810,9 @@
 | SCN | prefix | letters | powiat cieszyński | województwo śląskie | yes | So far only on vintage license plates |
 | ICN | prefix | letters | powiat cieszyński | województwo śląskie | no | Reserve with second voivodeship letter I according to regulation; no output recorded yet |
 | SCZ | prefix | letters | powiat częstochowski | województwo śląskie | yes |  |
-| ICZ | prefix | letters | powiat częstochowski | województwo śląskie | yes | Created in wptr.pl, no issued board recorded yet |
+| ICZ | prefix | letters | powiat częstochowski | województwo śląskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | SGL | prefix | letters | powiat gliwicki | województwo śląskie | yes |  |
-| IGL | prefix | letters | powiat gliwicki | województwo śląskie | yes | On motorcycle boards since July 2025 |
+| IGL | prefix | letters | powiat gliwicki | województwo śląskie | yes | On motorcycle plates since July 2025 |
 | SKL | prefix | letters | powiat kłobucki | województwo śląskie | yes |  |
 | IKL | prefix | letters | powiat kłobucki | województwo śląskie | no | Reserve with second voivodeship letter I according to regulation; no output recorded yet |
 | SLU | prefix | letters | powiat lubliniecki | województwo śląskie | yes |  |
@@ -906,7 +906,7 @@
 | PCT | prefix | letters | powiat czarnkowsko-trzcianecki | województwo wielkopolskie | yes |  |
 | MCT | prefix | letters | powiat czarnkowsko-trzcianecki | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | PGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | yes |  |
-| MGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | yes | Created in wptr.pl, no issued board recorded yet |
+| MGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | PGS | prefix | letters | powiat gostyński | województwo wielkopolskie | yes |  |
 | MGS | prefix | letters | powiat gostyński | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | PGO | prefix | letters | powiat grodziski | województwo wielkopolskie | yes |  |
@@ -914,7 +914,7 @@
 | PJA | prefix | letters | powiat jarociński | województwo wielkopolskie | yes |  |
 | MJA | prefix | letters | powiat jarociński | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | PKA | prefix | letters | powiat kaliski | województwo wielkopolskie | yes |  |
-| MKA | prefix | letters | powiat kaliski | województwo wielkopolskie | yes | Created in wptr.pl, no issued board recorded yet |
+| MKA | prefix | letters | powiat kaliski | województwo wielkopolskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | PKE | prefix | letters | powiat kępiński | województwo wielkopolskie | yes |  |
 | MKE | prefix | letters | powiat kępiński | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | PKL | prefix | letters | powiat kolski | województwo wielkopolskie | yes |  |
@@ -934,7 +934,7 @@
 | POB | prefix | letters | powiat obornicki | województwo wielkopolskie | yes |  |
 | MOB | prefix | letters | powiat obornicki | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | POS | prefix | letters | powiat ostrowski | województwo wielkopolskie | yes |  |
-| MOS | prefix | letters | powiat ostrowski | województwo wielkopolskie | yes | Created in wptr.pl, no issued board recorded yet |
+| MOS | prefix | letters | powiat ostrowski | województwo wielkopolskie | yes | Created in wptr.pl, no issued plate recorded yet |
 | POT | prefix | letters | powiat ostrzeszowski | województwo wielkopolskie | yes |  |
 | MOT | prefix | letters | powiat ostrzeszowski | województwo wielkopolskie | no | Reserve with second voivodeship letter M according to regulation; no output recorded yet |
 | PP | prefix | letters | powiat pilski | województwo wielkopolskie | yes |  |
@@ -990,152 +990,152 @@
 | STY | prefix | letters | powiat tyski | województwo śląskie | no | Historically until 2001; Successor powiat bieruńsko-lędziński (SBL) |
 | NOG | prefix | letters | powiat olecko-gołdapski | województwo warmińsko-mazurskie | no | Historical 1999–2001; County divided into olecki (NOE) and gołdapski (NGO). |
 | DB | prefix | letters | powiat wałbrzyski | województwo dolnośląskie | no | Historically 2003–2012, when Wałbrzych belonged to the powiat; DB today city of Wałbrzych |
-| BP | prefix | letters | województwo bialskopodlaskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BA | prefix | letters | województwo bialskopodlaskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BK | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BT | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BI | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BB | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BL | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BO | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BY | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BG | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BD | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| BC | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CH | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CM | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CU | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CI | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CN | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CA | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CZ | prefix | letters | województwo częstochowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| CE | prefix | letters | województwo częstochowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| EL | prefix | letters | województwo elbląskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| EG | prefix | letters | województwo elbląskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GD | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GK | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GA | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GN | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GO | prefix | letters | województwo gorzowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| GW | prefix | letters | województwo gorzowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| JG | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| JE | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| JA | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KL | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KZ | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KP | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KA | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KT | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KB | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KC | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KD | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KX | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KI | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KE | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KJ | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KN | prefix | letters | województwo konińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KM | prefix | letters | województwo konińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KO | prefix | letters | województwo koszalińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KG | prefix | letters | województwo koszalińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KR | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KK | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KW | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KV | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KS | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KU | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| KH | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LG | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LC | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LI | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LE | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LS | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LN | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LU | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LL | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LB | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LO | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LM | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LA | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LD | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LZ | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LF | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| LW | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| NS | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| NO | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| NA | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OL | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ON | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OT | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OP | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OE | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OD | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OS | prefix | letters | województwo ostrołęckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| OK | prefix | letters | województwo ostrołęckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PI | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PA | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PY | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PT | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PK | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PU | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PL | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PC | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PB | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PO | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PN | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PZ | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PW | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PR | prefix | letters | województwo przemyskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| PM | prefix | letters | województwo przemyskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RA | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RO | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RD | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RZ | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RE | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| RW | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SE | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SD | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ST | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SI | prefix | letters | województwo sieradzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SA | prefix | letters | województwo sieradzkie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SK | prefix | letters | województwo skierniewickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SN | prefix | letters | województwo skierniewickie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SL | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SP | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SG | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SU | prefix | letters | województwo suwalskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SW | prefix | letters | województwo suwalskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SZ | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SC | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| SM | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TG | prefix | letters | województwo tarnobrzeskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TB | prefix | letters | województwo tarnobrzeskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TA | prefix | letters | województwo tarnowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TN | prefix | letters | województwo tarnowskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TO | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TU | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| TY | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WB | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WY | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WH | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WA | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WS | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WI | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WU | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WG | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WF | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WX | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WZ | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WT | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WP | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WL | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WK | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WE | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WR | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WO | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WC | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| WW | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ZA | prefix | letters | województwo zamojskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ZM | prefix | letters | województwo zamojskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ZG | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ZE | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
-| ZN | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black board, still valid): first two of three letters |
+| BP | prefix | letters | województwo bialskopodlaskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BA | prefix | letters | województwo bialskopodlaskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BK | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BT | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BI | prefix | letters | województwo białostockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BB | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BL | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BO | prefix | letters | województwo bielskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BY | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BG | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BD | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| BC | prefix | letters | województwo bydgoskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CH | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CM | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CU | prefix | letters | województwo chełmskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CI | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CN | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CA | prefix | letters | województwo ciechanowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CZ | prefix | letters | województwo częstochowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| CE | prefix | letters | województwo częstochowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| EL | prefix | letters | województwo elbląskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| EG | prefix | letters | województwo elbląskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GD | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GK | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GA | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GN | prefix | letters | województwo gdańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GO | prefix | letters | województwo gorzowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| GW | prefix | letters | województwo gorzowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| JG | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| JE | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| JA | prefix | letters | województwo jeleniogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KL | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KZ | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KP | prefix | letters | województwo kaliskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KA | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KT | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KB | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KC | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KD | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KX | prefix | letters | województwo katowickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KI | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KE | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KJ | prefix | letters | województwo kieleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KN | prefix | letters | województwo konińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KM | prefix | letters | województwo konińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KO | prefix | letters | województwo koszalińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KG | prefix | letters | województwo koszalińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KR | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KK | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KW | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KV | prefix | letters | województwo krakowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KS | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KU | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| KH | prefix | letters | województwo krośnieńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LG | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LC | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LI | prefix | letters | województwo legnickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LE | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LS | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LN | prefix | letters | województwo leszczyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LU | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LL | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LB | prefix | letters | województwo lubelskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LO | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LM | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LA | prefix | letters | województwo łomżyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LD | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LZ | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LF | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| LW | prefix | letters | województwo łódzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| NS | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| NO | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| NA | prefix | letters | województwo nowosądeckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OL | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ON | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OT | prefix | letters | województwo olsztyńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OP | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OE | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OD | prefix | letters | województwo opolskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OS | prefix | letters | województwo ostrołęckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| OK | prefix | letters | województwo ostrołęckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PI | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PA | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PY | prefix | letters | województwo pilskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PT | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PK | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PU | prefix | letters | województwo piotrkowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PL | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PC | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PB | prefix | letters | województwo płockie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PO | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PN | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PZ | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PW | prefix | letters | województwo poznańskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PR | prefix | letters | województwo przemyskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| PM | prefix | letters | województwo przemyskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RA | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RO | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RD | prefix | letters | województwo radomskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RZ | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RE | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| RW | prefix | letters | województwo rzeszowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SE | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SD | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ST | prefix | letters | województwo siedleckie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SI | prefix | letters | województwo sieradzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SA | prefix | letters | województwo sieradzkie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SK | prefix | letters | województwo skierniewickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SN | prefix | letters | województwo skierniewickie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SL | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SP | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SG | prefix | letters | województwo słupskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SU | prefix | letters | województwo suwalskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SW | prefix | letters | województwo suwalskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SZ | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SC | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| SM | prefix | letters | województwo szczecińskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TG | prefix | letters | województwo tarnobrzeskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TB | prefix | letters | województwo tarnobrzeskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TA | prefix | letters | województwo tarnowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TN | prefix | letters | województwo tarnowskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TO | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TU | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| TY | prefix | letters | województwo toruńskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WB | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WY | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WH | prefix | letters | województwo wałbrzyskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WA | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WS | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WI | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WU | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WG | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WF | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WX | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WZ | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WT | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WP | prefix | letters | województwo warszawskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WL | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WK | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WE | prefix | letters | województwo włocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WR | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WO | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WC | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| WW | prefix | letters | województwo wrocławskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ZA | prefix | letters | województwo zamojskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ZM | prefix | letters | województwo zamojskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ZG | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ZE | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |
+| ZN | prefix | letters | województwo zielonogórskie | Polen | no | Historical 1976–2000 (black plate, still valid): first two of three letters |

@@ -10,11 +10,11 @@
 
 # Côte d’Ivoire (CI)
 
-**Current:** Since June 1, 2023 format `AA-123-AA`. On the right is `CI`, with the two-digit zone code underneath. The official Service Public table lists ten zones, named after the capital of the zone: 01 Abidjan to 10 Odienné. The same codes have appeared at the end of the blue signs since 1992.
+**Current:** Since June 1, 2023 format `AA-123-AA`. On the right is `CI`, with the two-digit zone code underneath. The official Service Public table lists ten zones, named after the capital of the zone: 01 Abidjan to 10 Odienné. The same codes have appeared at the end of the blue plates since 1992.
 
 **Position:** The code is in its own field on the right, not in a blue band. Therefore `suffix`.
 
-**Historically before 1992:** Signs ended with `CI` and a single provincial digit, example `A 6774 CI3`. A complete, retrieved assignment of the numbers 1 to 10 is missing and is therefore not included.
+**Historically before 1992:** Plates ended with `CI` and a single provincial digit, example `A 6774 CI3`. A complete, retrieved assignment of the numbers 1 to 10 is missing and is therefore not included.
 
 **Not recorded:** `W`, `WW`, `IT`, diplomats.
 
@@ -39,13 +39,13 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | suffix | numbers | Abidjan | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Zone Sud, including Abidjan. |
-| 02 | suffix | numbers | Daloa | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Centre-Ouest. |
-| 03 | suffix | numbers | Korhogo | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone designation North. |
-| 04 | suffix | numbers | Bouaké | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Centre-Nord. |
-| 05 | suffix | numbers | Abengourou | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone designation Est. |
-| 06 | suffix | numbers | Man | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Ouest. |
-| 07 | suffix | numbers | Yamoussoukro | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Centre. |
-| 08 | suffix | numbers | Bondoukou | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Nord-Est. |
-| 09 | suffix | numbers | San-Pédro | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Official spelling of the table: SAN PEDRO. |
-| 10 | suffix | numbers | Odienné | Côte d'Ivoire | yes | Approval zone. Since June 1, 2023 on the right under CI on signs AA-123-AA. Previously suffix of the blue signs since 1992. Older zone name Nord-Ouest. |
+| 01 | suffix | numbers | Abidjan | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Zone Sud, including Abidjan. |
+| 02 | suffix | numbers | Daloa | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Centre-Ouest. |
+| 03 | suffix | numbers | Korhogo | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone designation North. |
+| 04 | suffix | numbers | Bouaké | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Centre-Nord. |
+| 05 | suffix | numbers | Abengourou | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone designation Est. |
+| 06 | suffix | numbers | Man | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Ouest. |
+| 07 | suffix | numbers | Yamoussoukro | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Centre. |
+| 08 | suffix | numbers | Bondoukou | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Nord-Est. |
+| 09 | suffix | numbers | San-Pédro | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Official spelling of the table: SAN PEDRO. |
+| 10 | suffix | numbers | Odienné | Côte d'Ivoire | yes | Registration zone. Since June 1, 2023 on the right under CI on plates AA-123-AA. Previously suffix of the blue plates since 1992. Older zone name Nord-Ouest. |

@@ -23,7 +23,7 @@ The US Territories Wikipedia page claims the format is coded by municipality, bu
 ## Not included
 
 - MUNICIPAL, ESTATAL, MOTORA, ARRASTRE and similar inscriptions indicate the type of vehicle or the authority, not a municipality.
-- licenseplates.cc shows an example MU31005 under “Municipal”. This is an authority sign, not a community list.
+- licenseplates.cc shows an example MU31005 under “Municipal”. This is an authority plate, not a community list.
 
 ## Gaps
 

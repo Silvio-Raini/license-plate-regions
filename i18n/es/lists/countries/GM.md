@@ -12,27 +12,27 @@
 
 **Actual:** Prefijo de dos o tres letras, luego cuatro dígitos y una letra serial. Códigos actuales: `BJL`, `WCR`, `NBR`, `LRR`, `CRR`, `URR`, `KM`.
 
-**Histórico:** Los códigos de división `WD`, `NBD`, `LRD`, `CRD`, `URD` estaban vigentes antes del cambio a las abreviaturas de región. La Wikipedia en inglés fecha la tabla de códigos antiguos entre 1994 y 2019, pero describe el diseño del escudo con prefijo de región solo desde 1999. Las series `GA`, `G1A`, `G2A` y `G3A` anteriores al sistema de región no tenían códigos de región.
+**Histórico:** Los códigos de división `WD`, `NBD`, `LRD`, `CRD`, `URD` estaban vigentes antes del cambio a las abreviaturas de región. La Wikipedia en inglés fecha la tabla de códigos antiguos entre 1994 y 2019, pero describe el diseño de la placa con prefijo de región solo desde 1999. Las series `GA`, `G1A`, `G2A` y `G3A` anteriores al sistema de región no tenían códigos de región.
 
-**No registrado:** `GNA` (Ejército), Diplomáticos, Letreros personalizados.
+**No registrado:** `GNA` (Ejército), Diplomáticos, Placas personalizadas.
 
-**Lagunas:** El año exacto en el que las abreviaturas de división fueron reemplazadas por abreviaturas de región no está documentado de manera consistente (reforma administrativa de 2007 según la Wikipedia en alemán, reforma del escudo de 2019 según la Wikipedia en inglés).
+**Lagunas:** El año exacto en el que las abreviaturas de división fueron reemplazadas por abreviaturas de región no está documentado de manera consistente (reforma administrativa de 2007 según la Wikipedia en alemán, reforma de la placa de 2019 según la Wikipedia en inglés).
 
 ## Fuentes
 
 # Fuentes GM
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Gambia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gambia)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gambia)
 - https://matriculasdelmundo.com/gambia.html
 
 ## Códigos
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| BJL | prefix | letters | Banjul | Gambia | sí | Capital y Gran Banjul. A menudo también premiado por vehículos de Kanifing. |
-| KM | prefix | letters | Kanifing | Gambia | sí | Kanifing Municipal or Kombo. Rarer than BJL. |
-| WCR | prefix | letters | West Coast Region | Gambia | sí | Desde que las divisiones fueron renombradas, a más tardar en las señales de 2019. Predecessor WD. |
+| BJL | prefix | letters | Banjul | Gambia | sí | Capital y Gran Banjul. A menudo también asignado por vehículos de Kanifing. |
+| KM | prefix | letters | Kanifing | Gambia | sí | Kanifing Municipal o Kombo. Menos frecuente que BJL. |
+| WCR | prefix | letters | West Coast Region | Gambia | sí | Desde que las divisiones fueron renombradas, a más tardar en las placas de 2019. Predecessor WD. |
 | NBR | prefix | letters | North Bank Region | Gambia | sí | Abreviatura de la región actual. Predecesor NBD. |
 | LRR | prefix | letters | Lower River Region | Gambia | sí | Abreviatura de la región actual. Predecesor LRD. |
 | CRR | prefix | letters | Central River Region | Gambia | sí | Abreviatura de la región actual. Predecesor CRD. |

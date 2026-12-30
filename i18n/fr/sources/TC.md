@@ -5,4 +5,4 @@
 - https://magneticmediatv.com/2022/12/new-license-plates-rolled-out-for-turks-caicos/
 - https://tcweeklynews.com/cctv-compatible-license-plates-launched-p12905-127.htm
 - https://globallicenseplates.com/en/countries/turks-and-caicos/
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories

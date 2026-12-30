@@ -10,13 +10,13 @@
 
 # Sudáfrica (ZA)
 
-**Actual:** Excepto en Western Cape, el código provincial está al final: `EC`, `FS`, `GP`, `L`, `MP`, `NC`, `NW`. KwaZulu-Natal otorga `ZN` desde diciembre de 2023; los códigos de ubicación antiguos no son válidos desde el 1 de diciembre de 2025. `WP` se encuentra al final de la placa deseada de Western Cape. Los prefijos de ubicación se siguen asignando en Western Cape. `CA` y `CAW` se agotan y se reemplazan por `CAA` y `CAG`, respectivamente. `CFR` fue reemplazado por `CF` el 24 de marzo de 2003. La intención de reemplazar todos los códigos de ubicación con `WC` (anuncio provincial del 15 de noviembre de 2019, fecha límite el 31 de enero de 2025) no se ha implementado.
+**Actual:** Excepto en Western Cape, el código provincial está al final: `EC`, `FS`, `GP`, `L`, `MP`, `NC`, `NW`. KwaZulu-Natal otorga `ZN` desde diciembre de 2023; los códigos de ubicación antiguos no son válidos desde el 1 de diciembre de 2025. `WP` se encuentra al final de la placa personalizada de Western Cape. Los prefijos de ubicación se siguen asignando en Western Cape. `CA` y `CAW` se agotan y se reemplazan por `CAA` y `CAG`, respectivamente. `CFR` fue reemplazado por `CF` el 24 de marzo de 2003. La intención de reemplazar todos los códigos de ubicación con `WC` (anuncio provincial del 15 de noviembre de 2019, fecha límite el 31 de enero de 2025) no se ha implementado.
 
 **Histórico:** Antes de 1994, prefijos de ubicación para la Provincia del Cabo, Natal, Estado Libre de Orange y Transvaal, además de códigos nacionales. Transvaal cambió a un sufijo `T` para toda la provincia alrededor de 1975. Después de 1994, se eliminaron los códigos de ubicación en Eastern Cape, Northern Cape, Free State, Gauteng, Mpumalanga, Limpopo y North West. La misma cadena puede aparecer dos veces al cambiar de posición: prefijo `NC` Camperdown y sufijo `NC` Northern Cape; Prefijo `NW` Weenen y sufijo `NW` Noroeste; Sufijo `N` Provincia del Norte y primera letra de los códigos de Natal.
 
 **No registrado:** Gobierno, policía, ejército, diplomáticos, administración provincial y caracteres especiales municipales (`GG`, `SAP`, `DC`, `B`, `G`, `M`, `PA`, `CCT` como símbolo actual de la ciudad de Ciudad del Cabo, `KDM`, `NDM`, `NPC`, gobierno nacional y policía). `CCT` sigue siendo el código de lugar histórico de Willowmore.
 
-**lagunas**
+**Lagunas:**
 - NamWheels nombra otras abreviaturas de Transvaal y Homeland que faltan en Wikipedia y Authorandbookinfo.com: `TMD`, `TJS`, `TBV`, `TEB`, `TBR`, `TPH`, `TMA`, `THA`, `TSA`, `TBN`, `B02`, `B04`, `B06`, `B11`, `B12`, `B13`. No adoptado sin una segunda fuente.
 - `VM` para Mutale solo está disponible en Authorandbookinfo.com; Wikipedia enumera `VM` como el símbolo del gobierno de Venda.
 - La tabla de Wikipedia en afrikáans de 1949 intercambia `CDK` y `CDN` en comparación con la Wikipedia en inglés.
@@ -34,7 +34,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Südafrika)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Südafrika)
 - http://www.authorandbookinfo.com/kingkong/where/za.htm
 - https://www.namwheels.com/old-south-african-license-plates/
 - http://www.kzntransport.gov.za/licencing/vehicle_licencing/RegistrationMarkRegisteringAuthorities.pdf
@@ -62,51 +62,51 @@
 | L | suffix | letters | Limpopo | Südafrika | sí | Sigla provincial al final desde el 1 de agosto de 2003 para nuevas inscripciones. Reemplazó a N después de que la Provincia del Norte pasara a llamarse Limpopo en 2002/2003. |
 | MP | suffix | letters | Mpumalanga | Südafrika | sí | Abreviatura de provincia al final. |
 | NC | suffix | letters | Northern Cape | Südafrika | sí | Abreviatura de provincia al final. No confundir con el prefijo histórico NC de Camperdown. |
-| NW | suffix | letters | North West | Südafrika | sí | Abreviatura de provincia al final. No confundir con el prefijo histórico NO de Weenen. |
-| ZN | suffix | letters | KwaZulu-Natal | Südafrika | sí | Desde el 1 de diciembre de 2023, la abreviatura provincial de todos los letreros nuevos, formato aproximado BB 00 CC ZN. Anteriormente principalmente en las matrículas deseadas. Los códigos de ubicación antiguos no son válidos a partir del 1 de diciembre de 2025. |
-| WP | suffix | letters | Western Cape | Südafrika | sí | Abreviatura al final de las matrículas deseadas. Los carteles estándar siguen llevando prefijos de ubicación, no WP. |
+| NW | suffix | letters | North West | Südafrika | sí | Abreviatura de provincia al final. No confundir con el prefijo histórico NW de Weenen. |
+| ZN | suffix | letters | KwaZulu-Natal | Südafrika | sí | Desde el 1 de diciembre de 2023, la abreviatura provincial de todas las placas nuevas, formato aproximado BB 00 CC ZN. Anteriormente principalmente en las matrículas personalizadas. Los códigos de ubicación antiguos no son válidos a partir del 1 de diciembre de 2025. |
+| WP | suffix | letters | Western Cape | Südafrika | sí | Abreviatura al final de las matrículas personalizadas. Las placas estándar siguen llevando prefijos de ubicación, no WP. |
 | N | suffix | letters | Northern Province | Südafrika | no | Histórico. Provincia del Norte, más tarde Limpopo. Reemplazado por L para nuevos registros a partir del 1 de agosto de 2003. Los plazos de conversión se han pospuesto varias veces; A partir del 24 de noviembre de 2017, NaTIS ya no emitió discos de licencia para números N. Plate Atlas todavía ejecuta N según los códigos actuales en noviembre de 2026. No debe confundirse con la primera letra de los códigos de ubicación de Natal anteriores. |
 | T | suffix | letters | Transvaal | Südafrika | no | Históricamente alrededor de 1975-1994. Sistema provincial sin código de ubicación, formato tres letras, tres dígitos, T. Se omitieron los prefijos de ubicación provincial. |
 | CAA | prefix | letters | Cape Town | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Desde el 13 de abril de 2019, luego de que se agotara la serie CA. Se continuó emitiendo; La autoridad planea reutilizar los números publicados en 2025. |
 | CAG | prefix | letters | George | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Desde finales de 2019 para George después de que se agotara CAW. Anteriormente codificaba para Barkly West, Northern Cape. |
 | CAM | prefix | letters | Caledon | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Villiersdorp, Riviersonderend y Kleinmond. |
 | CAR | prefix | letters | Clanwilliam | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Lambert's Bay, Citrusdal y Graafwater. |
-| CBL | prefix | letters | Ladismith | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CBM | prefix | letters | Laingsburg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CBR | prefix | letters | Montagu | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CBL | prefix | letters | Ladismith | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CBM | prefix | letters | Laingsburg | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CBR | prefix | letters | Montagu | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CBS | prefix | letters | Mossel Bay | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Hartenbos. Afrikáans Mosselbaai. |
-| CBT | prefix | letters | Murraysburg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CBY | prefix | letters | Piketberg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CBT | prefix | letters | Murraysburg | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CBY | prefix | letters | Piketberg | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CCA | prefix | letters | Prince Albert | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Príncipe Alberto afrikáans. |
 | CCC | prefix | letters | Riversdale | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Stilbaai. Afrikáans Riversdal. |
 | CCD | prefix | letters | Robertson | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. McGregor también. |
 | CCK | prefix | letters | Swellendam | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Barrydale también. |
-| CCM | prefix | letters | Tulbagh | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CCO | prefix | letters | Uniondale | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CCM | prefix | letters | Tulbagh | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CCO | prefix | letters | Uniondale | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CCP | prefix | letters | Vanrhynsdorp | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Klawer también. |
-| CEA | prefix | letters | Moorreesburg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CEA | prefix | letters | Moorreesburg | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CEG | prefix | letters | Heidelberg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Cabo Occidental, no Heidelberg en Gauteng. |
 | CEM | prefix | letters | Hermanus | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Gansbaai, Onrus River y Stanford. |
 | CEO | prefix | letters | Grabouw | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Elgin también. |
-| CER | prefix | letters | Bonnievale | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CES | prefix | letters | Albertinia | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CEX | prefix | letters | Porterville | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CER | prefix | letters | Bonnievale | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CES | prefix | letters | Albertinia | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CEX | prefix | letters | Porterville | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CEY | prefix | letters | Strand | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También la Bahía de Gordon. Ahora forma parte de la ciudad de Ciudad del Cabo. |
 | CF | prefix | letters | Kuils River | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Desde el 24 de marzo de 2003 para Brackenfell, Kraaifontein y Kuils River, en sustitución de CFR. Anteriormente codificaba para Grahamstown, Cabo Oriental. |
-| CFA | prefix | letters | Wolseley | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CFA | prefix | letters | Wolseley | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CFG | prefix | letters | Vredenburg | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Saldanha y Bahía de Santa Elena. Anteriormente CEI. |
 | CFM | prefix | letters | Somerset West | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Ahora forma parte de la ciudad de Ciudad del Cabo. Anteriormente CFm. |
 | CFP | prefix | letters | Velddrif | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Incluyendo Laaiplek; anteriormente para Laaiplek. |
-| CG | prefix | letters | Oudtshoorn | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
-| CJ | prefix | letters | Paarl | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CG | prefix | letters | Oudtshoorn | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
+| CJ | prefix | letters | Paarl | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CK | prefix | letters | Malmesbury | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También cariño. |
 | CL | prefix | letters | Stellenbosch | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Klapmuts y Franschhoek. |
 | CN | prefix | letters | Wellington | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Anteriormente CJo. |
 | CO | prefix | letters | Calitzdorp | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Anteriormente CGo. |
 | CR | prefix | letters | Hopefield | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Langebaan. Anteriormente CKo. |
 | CS | prefix | letters | Bredasdorp | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Municipio de Cape Agulhas, también Struisbaai, Napier y Arniston. Anteriormente CAK. |
-| CT | prefix | letters | Ceres | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. Anteriormente CAQ. |
-| CV | prefix | letters | Vredendal | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. |
+| CT | prefix | letters | Ceres | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. Antes CAQ. |
+| CV | prefix | letters | Vredendal | Western Cape | sí | Prefijo de localidad actual en Cabo Occidental. |
 | CW | prefix | letters | Worcester | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También De Doorns y Touws River. Anteriormente CI. |
 | CX | prefix | letters | Knysna | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Sedgefield y Plettenberg Bay. Anteriormente CBI. |
 | CY | prefix | letters | Bellville | Western Cape | sí | Prefijo de ubicación actual en el Cabo Occidental. También Durbanville, Parow y Goodwood. Ahora forma parte de la ciudad de Ciudad del Cabo. |
@@ -228,26 +228,26 @@
 | CWB | prefix | letters | Walvis Bay | Cape Province | no | Histórico, Provincia del Cabo. En la década de 1980, cuando Walvis Bay volvió a estar bajo el control de la Provincia del Cabo. Hoy Namibia. |
 | CAGo | prefix | letters | Klipdam | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Cerca de Windsorton, ahora una ciudad fantasma. |
 | CAK | prefix | letters | Bredasdorp | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CS. Napier también. |
-| CALo | prefix | letters | De Aar | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CM. |
-| CAQ | prefix | letters | Ceres | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CT. |
-| CAUo | prefix | letters | Adelaide | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFJ. |
-| CAVo | prefix | letters | Williston | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CEZ. |
-| CAI | prefix | letters | Beaufort West | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CZ. |
+| CALo | prefix | letters | De Aar | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CM. |
+| CAQ | prefix | letters | Ceres | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CT. |
+| CAUo | prefix | letters | Adelaide | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFJ. |
+| CAVo | prefix | letters | Williston | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CEZ. |
+| CAI | prefix | letters | Beaufort West | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CZ. |
 | CBI | prefix | letters | Knysna | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CX. También Sedgefield y Plettenberg Bay. |
-| CBQ | prefix | letters | Molteno | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFB. |
-| CDI | prefix | letters | Tsolo | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFE. |
-| CCI | prefix | letters | Stutterheim | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFC. |
-| CCQ | prefix | letters | Alice | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFD. |
-| CCSo | prefix | letters | Taung | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFN. |
-| CDo | prefix | letters | Keiskammahoek | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFK. |
-| CDQ | prefix | letters | Tsomo | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFF. |
+| CBQ | prefix | letters | Molteno | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFB. |
+| CDI | prefix | letters | Tsolo | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFE. |
+| CCI | prefix | letters | Stutterheim | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFC. |
+| CCQ | prefix | letters | Alice | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFD. |
+| CCSo | prefix | letters | Taung | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFN. |
+| CDo | prefix | letters | Keiskammahoek | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFK. |
+| CDQ | prefix | letters | Tsomo | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFF. |
 | CEI | prefix | letters | Vredenburg | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFG. También Saldanha y Bahía de Santa Elena. |
-| CFm | prefix | letters | Somerset West | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CFM. |
-| CGo | prefix | letters | Calitzdorp | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CO. |
-| CHo | prefix | letters | Sterkstroom | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CEP. |
+| CFm | prefix | letters | Somerset West | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CFM. |
+| CGo | prefix | letters | Calitzdorp | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CO. |
+| CHo | prefix | letters | Sterkstroom | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CEP. |
 | CI | prefix | letters | Worcester | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CW. La letra I fue abandonada por confusión con el número 1. |
-| CJo | prefix | letters | Wellington | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CN. |
-| CKo | prefix | letters | Hopefield | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto hasta 1950. Posteriormente CR. |
+| CJo | prefix | letters | Wellington | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CN. |
+| CKo | prefix | letters | Hopefield | Cape Province | no | Histórico, Provincia del Cabo. Obsoleto a más tardar en 1950. Después CR. |
 | TA | prefix | letters | Benoni | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Gauteng. Ahora parte de Ekurhuleni. |
 | TAA | prefix | letters | Barberton | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Mpumalanga |
 | TAB | prefix | letters | Bethal | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Mpumalanga |
@@ -270,7 +270,7 @@
 | TAS | prefix | letters | Delmas | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Mpumalanga |
 | TAT | prefix | letters | Greylingstad | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Mpumalanga |
 | TAU | prefix | letters | Fochville | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Gauteng |
-| TAV | prefix | letters | Hercules | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Gauteng. Incorporada a Pretoria en 1948. |
+| TAV | prefix | letters | Hercules | Transvaal | no | Histórico, Transvaal, hasta el sistema provincial con sufijo T. Gauteng. 1948 nach Pretoria eingemeindet. |
 | TAW | prefix | letters | Bronkhorstspruit | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Gauteng |
 | TAX | prefix | letters | Swartruggens | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con el sufijo T. Noroeste |
 | TAY | prefix | letters | Randfontein | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con sufijo T. Gauteng |
@@ -340,46 +340,46 @@
 | TZ | prefix | letters | Stilfontein | Transvaal | no | Históricamente, Transvaal, hasta el sistema provincial con el sufijo T. Noroeste |
 | NA | prefix | letters | Harding | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Distrito del condado de Alfred. |
 | NAT | prefix | letters | Amanzimtoti | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Reservado. La lista oficial de KZN incluye a Amanzimtoti bajo ND. |
-| NB | prefix | letters | Bergville | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NBA | prefix | letters | Babanango | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NB | prefix | letters | Bergville | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NBA | prefix | letters | Babanango | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NC | prefix | letters | Camperdown | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Hammarsdale. No confundir con el sufijo provincial NC. |
-| NCO | prefix | letters | Colenso | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NCO | prefix | letters | Colenso | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NCW | prefix | letters | Kokstad | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Desde 1976, anteriormente CCW. |
 | NCX | prefix | letters | Matatiele | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Desde 1976, anteriormente CCX. Falta en la tabla de códigos KZN de Wikipedia en inglés, pero aparece en la lista histórica de Natal y en la lista oficial de KZN. |
-| ND | prefix | letters | Durban | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NDE | prefix | letters | Dundee | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NDH | prefix | letters | Dannhauser | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NDW | prefix | letters | Ndwedwe | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NE | prefix | letters | Estcourt | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NES | prefix | letters | Eshowe | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| ND | prefix | letters | Durban | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NDE | prefix | letters | Dundee | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NDH | prefix | letters | Dannhauser | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NDW | prefix | letters | Ndwedwe | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NE | prefix | letters | Estcourt | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NES | prefix | letters | Eshowe | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NF | prefix | letters | Msinga | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Tugela Ferry. |
-| NGL | prefix | letters | Glencoe | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NGL | prefix | letters | Glencoe | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NH | prefix | letters | New Hanover | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. La lista oficial de KZN nombra a Wartburg. |
 | NHL | prefix | letters | Hlabisa | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Mtubatuba y Hluhluwe. La lista oficial nombra a Mtubatuba. |
-| NIM | prefix | letters | Impendle | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NIM | prefix | letters | Impendle | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NIN | prefix | letters | Ingwavuma | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. La lista oficial también menciona a Kwangwanase. |
 | NIP | prefix | letters | Bulwer | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Polela. |
-| NIX | prefix | letters | Ixopo | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NIX | prefix | letters | Ixopo | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NJ | prefix | letters | Verulam | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Inanda, Ntuzuma, KwaMashu y Tongaat. |
 | NK | prefix | letters | Richmond | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. KwaZulu Natal. |
-| NKA | prefix | letters | Nkandla | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NKK | prefix | letters | Kranskop | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NKA | prefix | letters | Nkandla | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NKK | prefix | letters | Kranskop | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NKR | prefix | letters | Ladysmith | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Distrito de Klip River. En ocasiones, la prensa llama incorrectamente a NKR Richards Bay; Richards Bay es NRB. |
-| NKU | prefix | letters | Ulundi | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NKU | prefix | letters | Ulundi | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NM | prefix | letters | Maphumulo | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Mapumulo. |
-| NMA | prefix | letters | Mahlabatini | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NMA | prefix | letters | Mahlabatini | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NMG | prefix | letters | Magudu | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Falta en la lista oficial de autoridades de registro de KZN. |
 | NMR | prefix | letters | Mooi River | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Nottingham Road. |
 | NMZ | prefix | letters | Umzimkhulu | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Desde su transferencia a KwaZulu-Natal en 2006. Anteriormente CDP y XH. |
-| NN | prefix | letters | Newcastle | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NND | prefix | letters | Nongoma | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NN | prefix | letters | Newcastle | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NND | prefix | letters | Nongoma | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NO | prefix | letters | Melmoth | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Distrito de Mtonjaneni. |
-| NP | prefix | letters | Pietermaritzburg | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NP | prefix | letters | Pietermaritzburg | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NPG | prefix | letters | Pongola | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Anteriormente Transvaal, código TAG. |
 | NPN | prefix | letters | Pinetown | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. serie agotada; luego NU. |
-| NPP | prefix | letters | Paulpietersburg | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NPP | prefix | letters | Paulpietersburg | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NR | prefix | letters | Howick | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Lions River. |
-| NRB | prefix | letters | Richards Bay | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NRB | prefix | letters | Richards Bay | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NS | prefix | letters | Ngotshe | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Louwsburg. Desaparecido de la lista oficial de KZN. |
 | NPS | prefix | letters | Port Shepstone | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Hasta el 30 de junio de 2020, luego NSC. Margate también. |
 | NSC | prefix | letters | Port Shepstone | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; Inválido desde el 1 de diciembre de 2025. A partir del 30 de junio de 2020 para la Costa Sur, en sustitución de NPS. |
@@ -388,13 +388,13 @@
 | NU | prefix | letters | Pinetown | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También New Germany, Hillcrest, Kloof y Gillitts. Más tarde también para Pinetown cuando NPN se agotó. |
 | NUB | prefix | letters | Ubombo | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. La lista oficial nombra a Mkuze/Ubombo. |
 | NUD | prefix | letters | Underberg | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Himeville también. |
-| NUF | prefix | letters | Empangeni | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
-| NUL | prefix | letters | Umbumbulu | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NUF | prefix | letters | Empangeni | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NUL | prefix | letters | Umbumbulu | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NUM | prefix | letters | Greytown | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Distrito de Umvoti. |
 | NUR | prefix | letters | Umhlanga | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Umdloti y La Lucia. |
-| NUT | prefix | letters | Utrecht | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NUT | prefix | letters | Utrecht | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NUZ | prefix | letters | Umlazi | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. Falta en la lista oficial de autoridades de registro de KZN. |
-| NV | prefix | letters | Vryheid | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
+| NV | prefix | letters | Vryheid | KwaZulu-Natal | no | Histórico. Código de localidad en Natal y luego KwaZulu-Natal. Ya no se usa para nuevas matriculaciones desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. |
 | NW | prefix | letters | Weenen | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. No confundir con el sufijo provincial NW. |
 | NX | prefix | letters | Scottburgh | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Umzinto, Mthwalume y Umkomaas. |
 | NZ | prefix | letters | Mtunzini | KwaZulu-Natal | no | Histórico. Código de ubicación en Natal y posteriormente KwaZulu-Natal. Ya no está disponible para nuevos registros desde diciembre de 2023; inválido desde el 1 de diciembre de 2025. También Gingindlovu. |
@@ -404,12 +404,12 @@
 | NG | prefix | letters | Pietermaritzburg | Natal | no | Histórico. Código de distrito. Sólo en la Wikipedia en afrikáans. |
 | NGC | prefix | letters | Glencoe | Natal | no | Histórico. Código de ciudad. Sólo en la Wikipedia en afrikáans. |
 | NGT | prefix | letters | Greytown | Natal | no | Histórico. Código de ciudad. Sólo en la Wikipedia en afrikáans. |
-| NHK | prefix | letters | Helpmekaar | Natal | no | Histórico. Sólo en la Wikipedia en afrikáans. |
-| NI | prefix | letters | Ixopo | Natal | no | Histórico. Sólo en la Wikipedia en afrikáans. Nada más tarde. |
+| NHK | prefix | letters | Helpmekaar | Natal | no | Histórico. Solo en Wikipedia en afrikáans. |
+| NI | prefix | letters | Ixopo | Natal | no | Histórico. Solo en Wikipedia en afrikáans. Después NIX. |
 | NL | prefix | letters | Ladysmith | Natal | no | Histórico. Código de ciudad. Sólo en la Wikipedia en afrikáans. |
 | NNC | prefix | letters | Newcastle | Natal | no | Histórico. Código de distrito. Sólo en la Wikipedia en afrikáans. |
-| NOW | prefix | letters | Nquthu | Natal | no | Histórico. Escrito como Noledwe en la Wikipedia en afrikáans. Sólo ocupado allí. |
-| NQ | prefix | letters | Nquthu | Natal | no | Histórico. Sólo en la Wikipedia en afrikáans. Posteriormente NTU. |
+| NOW | prefix | letters | Nquthu | Natal | no | Histórico. Escrito como Noledwe en la Wikipedia en afrikáans. Sólo documentado allí. |
+| NQ | prefix | letters | Nquthu | Natal | no | Histórico. Solo en Wikipedia en afrikáans. Después NTU. |
 | NUC | prefix | letters | Utrecht | Natal | no | Histórico. Código de distrito. Sólo en la Wikipedia en afrikáans. |
 | NUK | prefix | letters | Umzimkulu | Natal | no | Histórico. Bajo Umzimkulu. Sólo en la Wikipedia en afrikáans. |
 | NY | prefix | letters | Vryheid | Natal | no | Histórico. Código de distrito. Sólo en la Wikipedia en afrikáans. |
@@ -480,7 +480,7 @@
 | OAA | prefix | letters | Bethlehem | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OAC | prefix | letters | Reitz | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OAD | prefix | letters | Kestell | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OAE | prefix | letters | Clarens | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OAE | prefix | letters | Clarens | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OBA | prefix | letters | Bloemfontein | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Distrito. |
 | OBC | prefix | letters | Brandfort | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OBE | prefix | letters | Dewetsdorp | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
@@ -494,17 +494,17 @@
 | OFC | prefix | letters | Jagersfontein | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OFE | prefix | letters | Koffiefontein | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OFF | prefix | letters | Petrusburg | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OFG | prefix | letters | Luckhoff | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OFG | prefix | letters | Luckhoff | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OGA | prefix | letters | Ficksburg | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OGC | prefix | letters | Fouriesburg | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OGD | prefix | letters | Rosendal | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OGD | prefix | letters | Rosendal | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OHA | prefix | letters | Frankfort | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OI | prefix | letters | Harrismith | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Distrito. Más tarde SST... |
+| OI | prefix | letters | Harrismith | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. Distrito. Más tarde OHS.. |
 | OIA | prefix | letters | Harrismith | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OIB | prefix | letters | Warden | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OJA | prefix | letters | Heilbron | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OJB | prefix | letters | Viljoensdrift | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
-| OJC | prefix | letters | Oranjeville | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OJB | prefix | letters | Viljoensdrift | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
+| OJC | prefix | letters | Oranjeville | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OKA | prefix | letters | Hoopstad | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OLA | prefix | letters | Jacobsdal | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OMA | prefix | letters | Kroonstad | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
@@ -516,7 +516,7 @@
 | OOB | prefix | letters | Steynsrus | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OOC | prefix | letters | Petrus Steyn | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OPA | prefix | letters | Philippolis | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OPB | prefix | letters | Waterkloof | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OPB | prefix | letters | Waterkloof | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OQ | prefix | letters | Rouxville | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Distrito. Escrito en la fuente Rouville.. |
 | OQA | prefix | letters | Rouxville | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OQC | prefix | letters | Zastron | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
@@ -526,16 +526,16 @@
 | OT | prefix | letters | Thaba Nchu | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Distrito. |
 | OTA | prefix | letters | Thaba Nchu | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OUA | prefix | letters | Vrede | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OUC | prefix | letters | Cornelia | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OUC | prefix | letters | Cornelia | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OVA | prefix | letters | Parys | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Solo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. En la lista posterior OV.. |
 | OVC | prefix | letters | Vredefort | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OVD | prefix | letters | Koppies | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OWA | prefix | letters | Wepener | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OWB | prefix | letters | Van Stadensrus | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OWB | prefix | letters | Van Stadensrus | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | OXA | prefix | letters | Winburg | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OXB | prefix | letters | Ventersburg | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
 | OXC | prefix | letters | Excelsior | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. Ciudad. |
-| OXE | prefix | letters | Verkeerdevlei | Orange Free State | no | Serie histórica y más antigua de Orange Free State antes de una simplificación posterior. Sólo en Wikipedia en afrikáans, fuente The Afrikanergids 1943. |
+| OXE | prefix | letters | Verkeerdevlei | Orange Free State | no | Histórico, serie antigua del Estado Libre de Orange anterior a la simplificación posterior. Solo en Wikipedia en afrikáans, fuente Die Afrikanergids 1943. |
 | YBA | prefix | letters | Molopo | Bophuthatswana | no | Placas históricas de Homeland anteriores a 1994. Incluidos Mafikeng y Mmabatho. |
 | YBB | prefix | letters | Odi | Bophuthatswana | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente británica, código TAZ. |
 | YBC | prefix | letters | Moretele | Bophuthatswana | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Pretoria, código TP. |
@@ -548,14 +548,14 @@
 | YBK | prefix | letters | Thaba Nchu | Bophuthatswana | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Bloemfontein, código OB. Posteriormente Estado Libre. |
 | YBL | prefix | letters | Mankwe | Bophuthatswana | no | Matrícula histórica de la Patria anterior a 1994. Anteriormente Rustenburg, código TRB. |
 | YBM | prefix | letters | Ganyesa | Bophuthatswana | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Vryburg, código CCS. |
-| YBN | prefix | letters | Taung | Bophuthatswana | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CFN. |
+| YBN | prefix | letters | Taung | Bophuthatswana | no | Histórico, placa de homeland anterior a 1994. Antes CFN. |
 | YBX | prefix | letters | Mabopane | Bophuthatswana | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Pretoria, código TP. |
-| GCA | prefix | letters | Alice | Ciskei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CFD. |
+| GCA | prefix | letters | Alice | Ciskei | no | Histórico, placa de homeland anterior a 1994. Antes CFD. |
 | GCB | prefix | letters | Hewu | Ciskei | no | Matrícula histórica de Homeland anterior a 1994. También Whittlesea. Anteriormente CEF. |
-| GCC | prefix | letters | Keiskammahoek | Ciskei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CFK. |
-| GCD | prefix | letters | Middledrift | Ciskei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CDX. |
+| GCC | prefix | letters | Keiskammahoek | Ciskei | no | Histórico, placa de homeland anterior a 1994. Antes CFK. |
+| GCD | prefix | letters | Middledrift | Ciskei | no | Histórico, placa de homeland anterior a 1994. Antes CDX. |
 | GCE | prefix | letters | Mdantsane | Ciskei | no | Placa de matrícula histórica de Homeland anterior a 1994. Anteriormente, East London, código CE. |
-| GCF | prefix | letters | Peddie | Ciskei | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente CBW. |
+| GCF | prefix | letters | Peddie | Ciskei | no | Histórico, placa de homeland anterior a 1994. Antes CBW. |
 | GCH | prefix | letters | Mpofu | Ciskei | no | Matrícula histórica de Homeland anterior a 1994. También Seymour. Anteriormente CCH. |
 | GCJ | prefix | letters | Zwelitsha | Ciskei | no | Histórico, matrícula Patria anterior a 1994. También Bisho y Dimbaza. Anteriormente King William's Town, Código CD. |
 | GM | prefix | letters | Malamulele | Gazankulu | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Louis Trichardt, código TAJ. |
@@ -569,7 +569,7 @@
 | LEB-3 | prefix | alphanumeric | Mahwelereng | Lebowa | no | Matrícula histórica de Homeland anterior a 1994. Distrito de Mokerong. |
 | LEB-4 | prefix | alphanumeric | Seshego | Lebowa | no | Placas históricas, Patria anteriores a 1994. También Moletji, Matlala y Mashashane. |
 | LEB-5 | prefix | alphanumeric | Mapulaneng | Lebowa | no | Matrícula histórica de Homeland anterior a 1994. Bushbuckridge. |
-| LEB-6 | prefix | alphanumeric | Nebo | Lebowa | no | Matrícula Patria histórica anterior a 1994. |
+| LEB-6 | prefix | alphanumeric | Nebo | Lebowa | no | Histórico, placa de homeland anterior a 1994. |
 | LEB-7 | prefix | alphanumeric | Bopedi | Lebowa | no | Matrículas históricas de la Patria anteriores a 1994. Wikipedia en inglés: Tzaneen y Bolobedu. información del autor y del libro: Bolobedu. |
 | LEB-8 | prefix | alphanumeric | Naphuno | Lebowa | no | Matrícula histórica de la Patria anterior a 1994. También Lenyenye. |
 | LEB-9 | prefix | alphanumeric | Praktiseer | Lebowa | no | Matrículas históricas de Homeland anteriores a 1994. Wikipedia en inglés. Authorandbookinfo nombra LEB-9 Moutse y LEB-12 Praktisee. |
@@ -577,7 +577,7 @@
 | LEB-11 | prefix | alphanumeric | Bochum | Lebowa | no | Matrícula histórica de la Patria anterior a 1994. Hoy Senwabarwana. |
 | LEB-12 | prefix | alphanumeric | Praktiseer | Lebowa | no | Matrícula histórica de Homeland anterior a 1994. Sólo en Authorandbookinfo.com. La Wikipedia en inglés asigna Praxiser LEB-9. |
 | LEB-13 | prefix | alphanumeric | Phalaborwa | Lebowa | no | Matrícula histórica de la patria anterior a 1994. Authorandbookinfo: Namakgale, anteriormente Phalaborwa. |
-| KNK | prefix | letters | KwaMhlanga | KwaNdebele | no | Matrícula Patria histórica anterior a 1994. |
+| KNK | prefix | letters | KwaMhlanga | KwaNdebele | no | Histórico, placa de homeland anterior a 1994. |
 | KNE | prefix | letters | Enkangala | KwaNdebele | no | Matrícula histórica de la Patria anterior a 1994. También se escribe Ekangala. |
 | KNA | prefix | letters | Siyabuswa | KwaNdebele | no | Matrícula histórica de la Patria antes de 1994. Authorandbookinfo nombra a Mdutjana. |
 | KNB | prefix | letters | Kwaggafontein | KwaNdebele | no | Matrícula histórica de Homeland anterior a 1994. Authorandbookinfo nombra a Mkobola. |
@@ -586,17 +586,17 @@
 | KC | prefix | letters | Nkomazi | KaNgwane | no | Matrícula histórica de Homeland anterior a 1994. Solo en Authorandbookinfo.com, está Nkomati. |
 | KD | prefix | letters | Nsikazi | KaNgwane | no | Matrícula histórica de Homeland anterior a 1994. Sólo en Authorandbookinfo.com. |
 | XA | prefix | letters | Umtata | Transkei | no | Matrícula histórica de Homeland anterior a 1994. Hoy Mthatha. Anteriormente CCY. |
-| XAA | prefix | letters | Nqamakwe | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CDE. |
-| XAB | prefix | letters | Tabankulu | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CDR. |
+| XAA | prefix | letters | Nqamakwe | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDE. |
+| XAB | prefix | letters | Tabankulu | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDR. |
 | XAC | prefix | letters | Tsomo | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CFF. La Wikipedia en inglés también nombra a XAC como el sucesor de CCZ para Cala/Xalanga y al mismo tiempo XS para Xalanga. |
 | XAD | prefix | letters | Xhora | Transkei | no | Matrícula histórica de Homeland anterior a 1994. También Elliotdale. Anteriormente CDG. |
-| XAE | prefix | letters | Mqanduli | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CDH. |
+| XAE | prefix | letters | Mqanduli | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDH. |
 | XAF | prefix | letters | Bizana | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Hoy Mbizana. Anteriormente CDJ. |
 | XAG | prefix | letters | Gatyana | Transkei | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Willowvale. Anteriormente CDK. |
 | XAH | prefix | letters | Siphaqeni | Transkei | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente asta de bandera. Anteriormente CDN. |
 | XB | prefix | letters | Gcuwa | Transkei | no | Placas históricas de Homeland anteriores a 1994. Distrito de Butterworth. Anteriormente CCV. |
-| XC | prefix | letters | Lusikisiki | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CDO. |
-| XD | prefix | letters | Cofimvaba | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CDM. |
+| XC | prefix | letters | Lusikisiki | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDO. |
+| XD | prefix | letters | Cofimvaba | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDM. |
 | XE | prefix | letters | Engcobo | Transkei | no | Matrícula histórica de la Patria anterior a 1994. Hoy Ngcobo. Anteriormente CDB. |
 | XF | prefix | letters | Umzimvubu | Transkei | no | Matrícula histórica de Homeland anterior a 1994. También Port St Johns. Anteriormente CDF. |
 | XH | prefix | letters | Umzimkulu | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CDP. Desde 2006 KwaZulu-Natal, código NMZ. |
@@ -605,16 +605,16 @@
 | XL | prefix | letters | Maloti | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Wikipedia en inglés: distrito nuevo. información del autor y del libro: Matatiele. |
 | XR | prefix | letters | Cacadu | Transkei | no | Matrícula histórica de Homeland anterior a 1994. Lady Frere. Anteriormente CAX. |
 | XN | prefix | letters | Idutywa | Transkei | no | Matrícula histórica de la Patria anterior a 1994. Hoy en día Dutywa. Anteriormente CDC. |
-| XO | prefix | letters | Tsolo | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CFE. |
+| XO | prefix | letters | Tsolo | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CFE. |
 | XS | prefix | letters | Xalanga | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Incluye Cala. Anteriormente CCZ. |
-| XT | prefix | letters | Herschel | Transkei | no | Histórico, matrícula Patria anterior a 1994. Anteriormente CBD. |
-| XU | prefix | letters | Libode | Transkei | no | Matrícula histórica de la Patria anterior a 1994. Anteriormente CDU. |
-| XV | prefix | letters | Qumbu | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CDV. |
-| XW | prefix | letters | Mount Fletcher | Transkei | no | Histórico, Matrícula Patria anterior a 1994. Anteriormente CDT. |
+| XT | prefix | letters | Herschel | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CBD. |
+| XU | prefix | letters | Libode | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDU. |
+| XV | prefix | letters | Qumbu | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDV. |
+| XW | prefix | letters | Mount Fletcher | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDT. |
 | XY | prefix | letters | Centane | Transkei | no | Matrícula histórica de Homeland anterior a 1994. Anteriormente Kentani. Anteriormente CDD. |
-| XZ | prefix | letters | Ngqeleni | Transkei | no | Matrícula histórica, Patria anterior a 1994. Anteriormente CDY. |
-| VD | prefix | letters | Dzanani | Venda | no | Matrícula Patria histórica anterior a 1994. |
-| VS | prefix | letters | Tshitale | Venda | no | Matrícula Patria histórica anterior a 1994. |
-| VT | prefix | letters | Thohoyandou | Venda | no | Matrícula Patria histórica anterior a 1994. |
+| XZ | prefix | letters | Ngqeleni | Transkei | no | Histórico, placa de homeland anterior a 1994. Antes CDY. |
+| VD | prefix | letters | Dzanani | Venda | no | Histórico, placa de homeland anterior a 1994. |
+| VS | prefix | letters | Tshitale | Venda | no | Histórico, placa de homeland anterior a 1994. |
+| VT | prefix | letters | Thohoyandou | Venda | no | Histórico, placa de homeland anterior a 1994. |
 | VV | prefix | letters | Sibasa | Venda | no | Placas históricas de la Patria anteriores a 1994. Wikipedia en inglés: Dzanani, Mutale, Sibasa y Vuwani. NamWheels: Venda/Thohoyandou. |
 | Z | prefix | letters | KwaZulu | KwaZulu | no | Matrícula histórica de Homeland anterior a 1994. Prefijo de vehículos privados en KwaZulu. Sin código de ubicación dentro del territorio nacional. |

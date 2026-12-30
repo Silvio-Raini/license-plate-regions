@@ -12,18 +12,18 @@
 
 **Sistema:** `A123BC 77`. El código de región se encuentra en el campo separado a la derecha (`suffix`). `parent_region` es el distrito federal. Los nombres están transliterados del ruso.
 
-**Derecho Internacional**
+**Derecho internacional:**
 - 82 (Crimea), 92 (Sebastopol), 80/180 (Donetsk), 81/181 (Luhansk), 84/184 (Kherson), 85/185 (Zaporizhia) y 188 (Járkov) se refieren al territorio ucraniano. Están en el archivo con un nombre ucraniano y `parent_region` "Ucrania".
 - Bases: Asamblea General de las Naciones Unidas 68/262 (Crimea, Sebastopol) y ES-11/4 (Donetsk, Luhansk, Kherson, Zaporizhia).
 
-**Características especiales**
+**Particularidades:**
 - 80, 81, 82, 84, 85 aparecen intencionalmente dos veces: antigua región autónoma (inactiva) y ahora territorio ucraniano ocupado (activo).
 - 20 (Chechenia) fue reemplazado por 95 en 2000. 88 no se produce. 91 sólo está disponible en placas de tránsito metálicas.
 - 94 se aplica a zonas fuera de Rusia, principalmente Baikonur.
 - Todos los demás códigos de regiones existentes se consideran activos. No hay evidencia de que los códigos individuales hayan sido descontinuados oficialmente.
 
-**lagunas**
-- En 101, 103, 109, 111, 115, 118, 158 se enumera la tarea, pero la primera edición no está documentada (115 es la más débil).
+**Lagunas:**
+- En 101, 103, 109, 111, 115, 118, 158 se enumera la tarea, pero la primera emisión no está documentada (115 es la más débil).
 - No incluido porque sólo en tablas de medios o portales sin salida documentada: 130, 139, 169, 176, 182, 192, 222, 725, 754.
 - No se incluyen los códigos reservados no emitidos (por ejemplo, 277, 299).
 - El Decreto MVD 766 sólo menciona los códigos básicos, no los códigos adicionales de tres dígitos.
@@ -54,168 +54,168 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | suffix | numbers | Respublika Adygeya | Yuzhnyy federalnyy okrug | sí |  |
-| 101 | suffix | numbers | Respublika Adygeya | Yuzhnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 101 | suffix | numbers | Respublika Adygeya | Yuzhnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 02 | suffix | numbers | Respublika Bashkortostan | Privolzhskiy federalnyy okrug | sí |  |
-| 102 | suffix | numbers | Respublika Bashkortostan | Privolzhskiy federalnyy okrug | sí | Edición desde 2006 |
-| 702 | suffix | numbers | Respublika Bashkortostan | Privolzhskiy federalnyy okrug | sí | Edición desde 2019 |
+| 102 | suffix | numbers | Respublika Bashkortostan | Privolzhskiy federalnyy okrug | sí | Emisión desde 2006 |
+| 702 | suffix | numbers | Respublika Bashkortostan | Privolzhskiy federalnyy okrug | sí | Emisión desde 2019 |
 | 03 | suffix | numbers | Respublika Buryatiya | Dalnevostochnyy federalnyy okrug | sí |  |
-| 103 | suffix | numbers | Respublika Buryatiya | Dalnevostochnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 103 | suffix | numbers | Respublika Buryatiya | Dalnevostochnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 04 | suffix | numbers | Respublika Altay | Sibirskiy federalnyy okrug | sí |  |
 | 05 | suffix | numbers | Respublika Dagestan | Severo-Kavkazskiy federalnyy okrug | sí |  |
-| 105 | suffix | numbers | Respublika Dagestan | Severo-Kavkazskiy federalnyy okrug | sí | Edición desde abril de 2025 |
+| 105 | suffix | numbers | Respublika Dagestan | Severo-Kavkazskiy federalnyy okrug | sí | Emisión desde abril de 2025 |
 | 06 | suffix | numbers | Respublika Ingushetiya | Severo-Kavkazskiy federalnyy okrug | sí |  |
 | 07 | suffix | numbers | Kabardino-Balkarskaya Respublika | Severo-Kavkazskiy federalnyy okrug | sí |  |
 | 08 | suffix | numbers | Respublika Kalmykiya | Yuzhnyy federalnyy okrug | sí |  |
 | 09 | suffix | numbers | Karachaevo-Cherkesskaya Respublika | Severo-Kavkazskiy federalnyy okrug | sí |  |
-| 109 | suffix | numbers | Karachaevo-Cherkesskaya Respublika | Severo-Kavkazskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 109 | suffix | numbers | Karachaevo-Cherkesskaya Respublika | Severo-Kavkazskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 10 | suffix | numbers | Respublika Kareliya | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 11 | suffix | numbers | Respublika Komi | Severo-Zapadnyy federalnyy okrug | sí |  |
-| 111 | suffix | numbers | Respublika Komi | Severo-Zapadnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 111 | suffix | numbers | Respublika Komi | Severo-Zapadnyy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 12 | suffix | numbers | Respublika Mariy El | Privolzhskiy federalnyy okrug | sí |  |
 | 13 | suffix | numbers | Respublika Mordoviya | Privolzhskiy federalnyy okrug | sí |  |
 | 113 | suffix | numbers | Respublika Mordoviya | Privolzhskiy federalnyy okrug | sí | Sólo se emite en cantidades limitadas. |
 | 14 | suffix | numbers | Respublika Sakha (Yakutiya) | Dalnevostochnyy federalnyy okrug | sí |  |
 | 15 | suffix | numbers | Respublika Severnaya Osetiya - Alaniya | Severo-Kavkazskiy federalnyy okrug | sí |  |
-| 115 | suffix | numbers | Respublika Severnaya Osetiya - Alaniya | Severo-Kavkazskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 115 | suffix | numbers | Respublika Severnaya Osetiya - Alaniya | Severo-Kavkazskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 16 | suffix | numbers | Respublika Tatarstan | Privolzhskiy federalnyy okrug | sí |  |
-| 116 | suffix | numbers | Respublika Tatarstan | Privolzhskiy federalnyy okrug | sí | Edición desde 2006 |
-| 716 | suffix | numbers | Respublika Tatarstan | Privolzhskiy federalnyy okrug | sí | Edición desde 2017 |
+| 116 | suffix | numbers | Respublika Tatarstan | Privolzhskiy federalnyy okrug | sí | Emisión desde 2006 |
+| 716 | suffix | numbers | Respublika Tatarstan | Privolzhskiy federalnyy okrug | sí | Emisión desde 2017 |
 | 17 | suffix | numbers | Respublika Tyva | Sibirskiy federalnyy okrug | sí |  |
 | 18 | suffix | numbers | Udmurtskaya Respublika | Privolzhskiy federalnyy okrug | sí |  |
-| 118 | suffix | numbers | Udmurtskaya Respublika | Privolzhskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 118 | suffix | numbers | Udmurtskaya Respublika | Privolzhskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 19 | suffix | numbers | Respublika Khakasiya | Sibirskiy federalnyy okrug | sí |  |
 | 21 | suffix | numbers | Chuvashskaya Respublika | Privolzhskiy federalnyy okrug | sí |  |
 | 121 | suffix | numbers | Chuvashskaya Respublika | Privolzhskiy federalnyy okrug | sí | Sólo se emite en cantidades limitadas. |
 | 22 | suffix | numbers | Altayskiy kray | Sibirskiy federalnyy okrug | sí |  |
-| 122 | suffix | numbers | Altayskiy kray | Sibirskiy federalnyy okrug | sí | Edición desde 2019 |
+| 122 | suffix | numbers | Altayskiy kray | Sibirskiy federalnyy okrug | sí | Emisión desde 2019 |
 | 23 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí |  |
-| 93 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Edición desde 2005 |
-| 123 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Edición desde 2011 |
-| 193 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Edición desde 2019 |
-| 323 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Edición desde diciembre de 2024 |
+| 93 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Emisión desde 2005 |
+| 123 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Emisión desde 2011 |
+| 193 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Emisión desde 2019 |
+| 323 | suffix | numbers | Krasnodarskiy kray | Yuzhnyy federalnyy okrug | sí | Emisión desde diciembre de 2024 |
 | 24 | suffix | numbers | Krasnoyarskiy kray | Sibirskiy federalnyy okrug | sí |  |
-| 124 | suffix | numbers | Krasnoyarskiy kray | Sibirskiy federalnyy okrug | sí | Edición desde 2009 |
-| 224 | suffix | numbers | Krasnoyarskiy kray | Sibirskiy federalnyy okrug | sí | Edición desde octubre de 2025 |
+| 124 | suffix | numbers | Krasnoyarskiy kray | Sibirskiy federalnyy okrug | sí | Emisión desde 2009 |
+| 224 | suffix | numbers | Krasnoyarskiy kray | Sibirskiy federalnyy okrug | sí | Emisión desde octubre de 2025 |
 | 25 | suffix | numbers | Primorskiy kray | Dalnevostochnyy federalnyy okrug | sí |  |
-| 125 | suffix | numbers | Primorskiy kray | Dalnevostochnyy federalnyy okrug | sí | Edición desde 2007 |
+| 125 | suffix | numbers | Primorskiy kray | Dalnevostochnyy federalnyy okrug | sí | Emisión desde 2007 |
 | 26 | suffix | numbers | Stavropolskiy kray | Severo-Kavkazskiy federalnyy okrug | sí |  |
-| 126 | suffix | numbers | Stavropolskiy kray | Severo-Kavkazskiy federalnyy okrug | sí | Edición desde 2014 |
+| 126 | suffix | numbers | Stavropolskiy kray | Severo-Kavkazskiy federalnyy okrug | sí | Emisión desde 2014 |
 | 27 | suffix | numbers | Khabarovskiy kray | Dalnevostochnyy federalnyy okrug | sí |  |
 | 28 | suffix | numbers | Amurskaya oblast | Dalnevostochnyy federalnyy okrug | sí |  |
 | 29 | suffix | numbers | Arkhangelskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 30 | suffix | numbers | Astrakhanskaya oblast | Yuzhnyy federalnyy okrug | sí |  |
 | 31 | suffix | numbers | Belgorodskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
-| 131 | suffix | numbers | Belgorodskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde septiembre de 2025 |
+| 131 | suffix | numbers | Belgorodskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde septiembre de 2025 |
 | 32 | suffix | numbers | Bryanskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 33 | suffix | numbers | Vladimirskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
-| 133 | suffix | numbers | Vladimirskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde febrero de 2026 |
+| 133 | suffix | numbers | Vladimirskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde febrero de 2026 |
 | 34 | suffix | numbers | Volgogradskaya oblast | Yuzhnyy federalnyy okrug | sí |  |
-| 134 | suffix | numbers | Volgogradskaya oblast | Yuzhnyy federalnyy okrug | sí | Edición desde 2012 |
+| 134 | suffix | numbers | Volgogradskaya oblast | Yuzhnyy federalnyy okrug | sí | Emisión desde 2012 |
 | 35 | suffix | numbers | Vologodskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 36 | suffix | numbers | Voronezhskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
-| 136 | suffix | numbers | Voronezhskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2015 |
+| 136 | suffix | numbers | Voronezhskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2015 |
 | 37 | suffix | numbers | Ivanovskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 38 | suffix | numbers | Irkutskaya oblast | Sibirskiy federalnyy okrug | sí |  |
-| 138 | suffix | numbers | Irkutskaya oblast | Sibirskiy federalnyy okrug | sí | Edición desde 2013 |
+| 138 | suffix | numbers | Irkutskaya oblast | Sibirskiy federalnyy okrug | sí | Emisión desde 2013 |
 | 39 | suffix | numbers | Kaliningradskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 40 | suffix | numbers | Kaluzhskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 41 | suffix | numbers | Kamchatskiy kray | Dalnevostochnyy federalnyy okrug | sí |  |
 | 42 | suffix | numbers | Kemerovskaya oblast - Kuzbass | Sibirskiy federalnyy okrug | sí |  |
-| 142 | suffix | numbers | Kemerovskaya oblast - Kuzbass | Sibirskiy federalnyy okrug | sí | Edición desde 2011 |
+| 142 | suffix | numbers | Kemerovskaya oblast - Kuzbass | Sibirskiy federalnyy okrug | sí | Emisión desde 2011 |
 | 43 | suffix | numbers | Kirovskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
 | 44 | suffix | numbers | Kostromskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 45 | suffix | numbers | Kurganskaya oblast | Uralskiy federalnyy okrug | sí |  |
 | 46 | suffix | numbers | Kurskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 47 | suffix | numbers | Leningradskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
-| 147 | suffix | numbers | Leningradskaya oblast | Severo-Zapadnyy federalnyy okrug | sí | Edición desde 2019 |
+| 147 | suffix | numbers | Leningradskaya oblast | Severo-Zapadnyy federalnyy okrug | sí | Emisión desde 2019 |
 | 48 | suffix | numbers | Lipetskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 49 | suffix | numbers | Magadanskaya oblast | Dalnevostochnyy federalnyy okrug | sí |  |
 | 50 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
-| 90 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2001 |
-| 150 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2006 |
-| 190 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2009 |
-| 250 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde febrero de 2024 |
-| 550 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde febrero de 2024 |
-| 750 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2013 |
-| 790 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Edición desde 2020 |
+| 90 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2001 |
+| 150 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2006 |
+| 190 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2009 |
+| 250 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde febrero de 2024 |
+| 550 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde febrero de 2024 |
+| 750 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2013 |
+| 790 | suffix | numbers | Moskovskaya oblast | Tsentralnyy federalnyy okrug | sí | Emisión desde 2020 |
 | 51 | suffix | numbers | Murmanskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 52 | suffix | numbers | Nizhegorodskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
-| 152 | suffix | numbers | Nizhegorodskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2009 |
-| 252 | suffix | numbers | Nizhegorodskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2023 |
+| 152 | suffix | numbers | Nizhegorodskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2009 |
+| 252 | suffix | numbers | Nizhegorodskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2023 |
 | 53 | suffix | numbers | Novgorodskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 54 | suffix | numbers | Novosibirskaya oblast | Sibirskiy federalnyy okrug | sí |  |
-| 154 | suffix | numbers | Novosibirskaya oblast | Sibirskiy federalnyy okrug | sí | Edición desde 2010 |
+| 154 | suffix | numbers | Novosibirskaya oblast | Sibirskiy federalnyy okrug | sí | Emisión desde 2010 |
 | 55 | suffix | numbers | Omskaya oblast | Sibirskiy federalnyy okrug | sí |  |
-| 155 | suffix | numbers | Omskaya oblast | Sibirskiy federalnyy okrug | sí | Edición desde 2021 |
+| 155 | suffix | numbers | Omskaya oblast | Sibirskiy federalnyy okrug | sí | Emisión desde 2021 |
 | 56 | suffix | numbers | Orenburgskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
-| 156 | suffix | numbers | Orenburgskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2020 |
+| 156 | suffix | numbers | Orenburgskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2020 |
 | 57 | suffix | numbers | Orlovskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 58 | suffix | numbers | Penzenskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
-| 158 | suffix | numbers | Penzenskaya oblast | Privolzhskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera edición no documentada. |
+| 158 | suffix | numbers | Penzenskaya oblast | Privolzhskiy federalnyy okrug | sí | Código asignado según la lista de códigos de materias; Fecha de la primera emisión no documentada. |
 | 59 | suffix | numbers | Permskiy kray | Privolzhskiy federalnyy okrug | sí |  |
-| 159 | suffix | numbers | Permskiy kray | Privolzhskiy federalnyy okrug | sí | Edición desde 2011 |
+| 159 | suffix | numbers | Permskiy kray | Privolzhskiy federalnyy okrug | sí | Emisión desde 2011 |
 | 60 | suffix | numbers | Pskovskaya oblast | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 61 | suffix | numbers | Rostovskaya oblast | Yuzhnyy federalnyy okrug | sí |  |
-| 161 | suffix | numbers | Rostovskaya oblast | Yuzhnyy federalnyy okrug | sí | Edición desde 2007 |
-| 761 | suffix | numbers | Rostovskaya oblast | Yuzhnyy federalnyy okrug | sí | Edición desde 2019 |
+| 161 | suffix | numbers | Rostovskaya oblast | Yuzhnyy federalnyy okrug | sí | Emisión desde 2007 |
+| 761 | suffix | numbers | Rostovskaya oblast | Yuzhnyy federalnyy okrug | sí | Emisión desde 2019 |
 | 62 | suffix | numbers | Ryazanskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 63 | suffix | numbers | Samarskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
-| 163 | suffix | numbers | Samarskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2006 |
-| 763 | suffix | numbers | Samarskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2017 |
+| 163 | suffix | numbers | Samarskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2006 |
+| 763 | suffix | numbers | Samarskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2017 |
 | 64 | suffix | numbers | Saratovskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
-| 164 | suffix | numbers | Saratovskaya oblast | Privolzhskiy federalnyy okrug | sí | Edición desde 2013 |
+| 164 | suffix | numbers | Saratovskaya oblast | Privolzhskiy federalnyy okrug | sí | Emisión desde 2013 |
 | 65 | suffix | numbers | Sakhalinskaya oblast | Dalnevostochnyy federalnyy okrug | sí |  |
 | 66 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí |  |
-| 96 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde 2006 |
-| 166 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde junio de 2026 |
-| 196 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde 2013 |
+| 96 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde 2006 |
+| 166 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde junio de 2026 |
+| 196 | suffix | numbers | Sverdlovskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde 2013 |
 | 67 | suffix | numbers | Smolenskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 68 | suffix | numbers | Tambovskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 69 | suffix | numbers | Tverskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 70 | suffix | numbers | Tomskaya oblast | Sibirskiy federalnyy okrug | sí |  |
 | 71 | suffix | numbers | Tulskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 72 | suffix | numbers | Tyumenskaya oblast | Uralskiy federalnyy okrug | sí |  |
-| 172 | suffix | numbers | Tyumenskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde 2024 |
+| 172 | suffix | numbers | Tyumenskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde 2024 |
 | 73 | suffix | numbers | Ulyanovskaya oblast | Privolzhskiy federalnyy okrug | sí |  |
 | 173 | suffix | numbers | Ulyanovskaya oblast | Privolzhskiy federalnyy okrug | sí | Sólo se emite en cantidades limitadas. |
 | 74 | suffix | numbers | Chelyabinskaya oblast | Uralskiy federalnyy okrug | sí |  |
-| 174 | suffix | numbers | Chelyabinskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde 2007 |
-| 774 | suffix | numbers | Chelyabinskaya oblast | Uralskiy federalnyy okrug | sí | Edición desde 2020 |
+| 174 | suffix | numbers | Chelyabinskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde 2007 |
+| 774 | suffix | numbers | Chelyabinskaya oblast | Uralskiy federalnyy okrug | sí | Emisión desde 2020 |
 | 75 | suffix | numbers | Zabaykalskiy kray | Dalnevostochnyy federalnyy okrug | sí |  |
 | 76 | suffix | numbers | Yaroslavskaya oblast | Tsentralnyy federalnyy okrug | sí |  |
 | 77 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí |  |
-| 97 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2002 |
-| 99 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 1998 |
-| 177 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2005 |
-| 197 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2010 |
-| 199 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2007 |
-| 777 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2013; Marzo a julio de 2014 también emitido en Crimea ocupada |
-| 797 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2020 |
-| 799 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2017 |
-| 977 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde 2022 |
-| 997 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Edición desde junio de 2026 |
+| 97 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2002 |
+| 99 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 1998 |
+| 177 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2005 |
+| 197 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2010 |
+| 199 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2007 |
+| 777 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2013; Marzo a julio de 2014 también emitido en Crimea ocupada |
+| 797 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2020 |
+| 799 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2017 |
+| 977 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde 2022 |
+| 997 | suffix | numbers | Moskva | Tsentralnyy federalnyy okrug | sí | Emisión desde junio de 2026 |
 | 78 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí |  |
-| 98 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Edición desde 2004 |
-| 178 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Edición desde 2010 |
-| 198 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Edición desde 2018 |
-| 778 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Edición desde noviembre de 2025 |
+| 98 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Emisión desde 2004 |
+| 178 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Emisión desde 2010 |
+| 198 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Emisión desde 2018 |
+| 778 | suffix | numbers | Sankt-Peterburg | Severo-Zapadnyy federalnyy okrug | sí | Emisión desde noviembre de 2025 |
 | 79 | suffix | numbers | Evreyskaya avtonomnaya oblast | Dalnevostochnyy federalnyy okrug | sí |  |
 | 83 | suffix | numbers | Nenetskiy avtonomnyy okrug | Severo-Zapadnyy federalnyy okrug | sí |  |
 | 86 | suffix | numbers | Khanty-Mansiyskiy avtonomnyy okrug - Yugra | Uralskiy federalnyy okrug | sí |  |
-| 186 | suffix | numbers | Khanty-Mansiyskiy avtonomnyy okrug - Yugra | Uralskiy federalnyy okrug | sí | Edición desde 2012 |
+| 186 | suffix | numbers | Khanty-Mansiyskiy avtonomnyy okrug - Yugra | Uralskiy federalnyy okrug | sí | Emisión desde 2012 |
 | 87 | suffix | numbers | Chukotskiy avtonomnyy okrug | Dalnevostochnyy federalnyy okrug | sí |  |
 | 89 | suffix | numbers | Yamalo-Nenetskiy avtonomnyy okrug | Uralskiy federalnyy okrug | sí |  |
 | 95 | suffix | numbers | Chechenskaya Respublika | Severo-Kavkazskiy federalnyy okrug | sí | Desde 2000; reemplazó el Código 20 cancelado |
 | 82 | suffix | numbers | Avtonomna Respublika Krym | Ukraine | sí | Parte de Ucrania según el derecho internacional; ocupada y anexada por Rusia desde 2014, anexión no reconocida (Asamblea General de la ONU 68/262). El código lo emiten las autoridades rusas; Por falta de números, también se emite en regiones rusas desde 2016. |
 | 92 | suffix | numbers | Sevastopol | Ukraine | sí | Parte de Ucrania según el derecho internacional; ocupada y anexada por Rusia desde 2014, anexión no reconocida (Asamblea General de la ONU 68/262). El código es emitido por las autoridades rusas. |
-| 80 | suffix | numbers | Donetska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 180 | suffix | numbers | Donetska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 81 | suffix | numbers | Luhanska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 181 | suffix | numbers | Luhanska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 84 | suffix | numbers | Khersonska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 184 | suffix | numbers | Khersonska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 85 | suffix | numbers | Zaporizka oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
-| 185 | suffix | numbers | Zaporizka oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Edición desde 2022 |
+| 80 | suffix | numbers | Donetska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 180 | suffix | numbers | Donetska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 81 | suffix | numbers | Luhanska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 181 | suffix | numbers | Luhanska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 84 | suffix | numbers | Khersonska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 184 | suffix | numbers | Khersonska oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 85 | suffix | numbers | Zaporizka oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
+| 185 | suffix | numbers | Zaporizka oblast | Ukraine | sí | Parte de Ucrania según el derecho internacional; Ocupada total o parcialmente por Rusia, anexión (2022) no reconocida (Asamblea General de la ONU ES-11/4). El código lo emiten las autoridades rusas; Emisión desde 2022 |
 | 188 | suffix | numbers | Kharkivska oblast | Ukraine | no | Parte de Ucrania según el derecho internacional; Emitido recién en agosto de 2022 en territorio ocupado por Rusia, terminó con la pérdida de Kupyansk |
 | 94 | suffix | numbers | Baykonur i drugie territorii za predelami Rossii | Kasachstan | sí | Para áreas fuera de la Federación de Rusia, especialmente Baikonur (arrendada por Rusia y Kazajstán según el derecho internacional) |
 | 20 | suffix | numbers | Chechenskaya Respublika | Severo-Kavkazskiy federalnyy okrug | no | Históricamente hasta el año 2000; cancelado y reemplazado por 95 |

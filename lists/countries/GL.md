@@ -18,7 +18,7 @@
 
 **parent_region:** current municipality, not the historical police district.
 
-**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic signs in Pituffik and Qaanaaq.
+**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
 **Gaps and contradictions, therefore not included:**
 - `12`: early lists (authorandbookinfo, nrpl.dk) mention Qullissat; dna.nl and the ROADPOL guide mention Ilulissat. The entry follows the early district list and notes the later assignment.
@@ -37,7 +37,7 @@
 
 # Sources GL
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - http://nrpl.dk/grl-1968.php
 - http://www.nrpl.dk/forum/viewtopic.php?f=34&t=2114

@@ -29,9 +29,9 @@ Desde la serie de 1992 (a nivel nacional a partir de 1994, norma GA 36): el prim
 ## Lagunas
 - Los códigos de posición de dos cifras de la serie de 1986 no son completos ni uniformes; sólo se registran los nombres de las provincias y los dos códigos fronterizos.
 - En varias provincias, el primer dígito del número de secuencia identifica un condado (incluidos Changchun, Guangzhou, Changsha, Baise). Falta una lista oficial completa.
-- Las placas de los tractores utilizan el nombre completo de la provincia y una letra. Los códigos reales asignados por ciudad no se recuperaron como una lista completa de señales.
+- Las placas de los tractores utilizan el nombre completo de la provincia y una letra. Los códigos reales asignados por ciudad no se recuperaron como una lista completa de placas.
 - Kunyu: página de la ciudad, Wikipedia en chino y nombre de datos en el mapa `新R`. La Wikipedia en inglés dice `新S`. Sólo se registra `新R`.
-- Hainan antes de 1988 y su propio código civil después de la fundación de la provincia no están documentados como lista de signos.
+- Hainan antes de 1988 y su propio código civil después de la fundación de la provincia no están documentados como lista de placas.
 
 ## Fuentes
 
@@ -55,7 +55,7 @@ Desde la serie de 1992 (a nivel nacional a partir de 1994, norma GA 36): el prim
 | 京C | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
 | 京E | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
 | 京F | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
-| 京G | prefix | letters | Peking | China | no | Anteriormente suburbios; Se ha interrumpido la distribución de nuevos carteles de esta serie. |
+| 京G | prefix | letters | Peking | China | no | Anteriormente suburbios; Se ha interrumpido la distribución de nuevas placas de esta serie. |
 | 京H | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
 | 京J | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
 | 京K | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
@@ -64,7 +64,7 @@ Desde la serie de 1992 (a nivel nacional a partir de 1994, norma GA 36): el prim
 | 京N | prefix | letters | Peking | China | sí | Serie para Beijing. |
 | 京P | prefix | letters | Peking | China | sí | Serie para Beijing; Inicialmente vehículos de los Juegos Olímpicos de 2008. |
 | 京Q | prefix | letters | Peking | China | sí | Serie para Beijing, área urbana. |
-| 京Y | prefix | letters | Peking | China | no | Anteriormente suburbios; Se ha interrumpido la distribución de nuevos carteles de esta serie. |
+| 京Y | prefix | letters | Peking | China | no | Anteriormente suburbios; Se ha interrumpido la distribución de nuevas placas de esta serie. |
 | 津A | prefix | letters | Tianjin | China | sí | series para Tianjin; incluidos los autobuses. |
 | 津B | prefix | letters | Tianjin | China | sí | Serie para Tianjin. |
 | 津C | prefix | letters | Tianjin | China | sí | Serie para Tianjin. |
@@ -498,7 +498,7 @@ Desde la serie de 1992 (a nivel nacional a partir de 1994, norma GA 36): el prim
 | 湖南 | prefix | letters | Hunan | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |
 | 广东 | prefix | letters | Guangdong | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |
 | 广西 | prefix | letters | Guangxi | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |
-| 海南 | prefix | letters | Hainan | China | no | Históricamente después de la fundación de la provincia en 1988 a 1994 en carteles de la serie 1986. Anteriormente, Hainan pertenecía a Guangdong. |
+| 海南 | prefix | letters | Hainan | China | no | Históricamente después de la fundación de la provincia en 1988 a 1994 en placas de la serie 1986. Anteriormente, Hainan pertenecía a Guangdong. |
 | 四川 | prefix | letters | Sichuan | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |
 | 贵州 | prefix | letters | Guizhou | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |
 | 云南 | prefix | letters | Yunnan | China | no | Históricamente, desde 1986 hasta el cambio de julio de 1994: el nombre completo de la provincia en la línea superior, seguido de un código de dos dígitos. |

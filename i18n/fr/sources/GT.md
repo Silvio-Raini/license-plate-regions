@@ -6,4 +6,4 @@
 - https://plateatlas.org/countries/gt/
 - https://matriculasdelmundo.com/guatemala.html
 - https://www.olavsplates.com/guatemala_slow.html
-- -https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf

@@ -14,7 +14,7 @@
 
 **Dataset:** empty (`[]`). There are and were no regional codes; the communities cannot be identified by the license plate.
 
-## s ## Notes
+## Notes
 
 - `FL` represents the entire country, not a region. If you want to use `FL` like a Swiss cantonal abbreviation, you can add exactly one entry.
 - Previous country codes: `W` (Austrian system from 1906, actually Vorarlberg), `L` (1915/1919 to 1924), since 1925 `FL`.
@@ -24,7 +24,7 @@
 
 # Sources LI (retrieved 30.12.2026)
 
-- -https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
+- https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein
 
 ## Codes

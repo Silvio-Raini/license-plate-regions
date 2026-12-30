@@ -1,6 +1,6 @@
 # Panama (PA)
 
-**System:** Since 2013, AB1234 has applied to new approvals. Recent overviews from Global License Plates and Plate Atlas say today's series does not show a region. Six-digit plates on older vehicles remain valid; matriculasdelmundo writes, the first two digits named the region. Until 2007, the name of the province or place was on the plate.
+**System:** Since 2013, AB1234 has applied to new registrations. Recent overviews from Global License Plates and Plate Atlas say today's series does not show a region. Six-digit plates on older vehicles remain valid; matriculasdelmundo writes, the first two digits named the region. Until 2007, the name of the province or place was on the plate.
 
 **Dataset:** 97 entries, all historical. No code is documented as being passed on for new registrations.
 
@@ -19,4 +19,4 @@
 - Unlisted two-digit prefixes of the six-digit plates are unused.
 - Province digits 1-7 and 9 only have one list source.
 - A complete list of place and province names printed up to 2007 is missing.
-- It is not proven whether AA–AI are still being awarded today.
+- It is not proven whether AA–AI are still being assigned today.

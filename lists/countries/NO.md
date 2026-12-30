@@ -10,18 +10,18 @@
 
 # Norway (NO)
 
-**Current:** Two letters indicate the admission office, followed by five numbers.
+**Current:** Two letters indicate the registration office, followed by five numbers.
 
 **Rule for `is_active`:** `true` only for the current five-digit car series of each registration office (as of the highest sightings at olavsplates, December 29, 2026). Previous series, pure four-digit and dealer plate codes as well as historical letters are on `false`.
 
 **Special cases:**
 - Electrical series (EL family) apply nationwide; ES/EX/EY/EZ are recorded as previous region codes with `false`. According to SNL, electric cars have been able to receive district numbers again since 2025.
 - Dealer plates have been issued centrally since 2015, four-digit plates nationwide since 2017.
-- Provisional signs have had no regional reference since 2013.
+- Provisional plates have had no regional reference since 2013.
 - 1913–1971: individual letters (only vintage cars).
 - Svalbard (own ISO code SJ) is listed under NO (ZN, FH, P).
 
-**Gaps / deliberately excluded:** CD, EL, FE (military), GA, HY, JW (nationwide only), export signs with numeric police codes, place name signs 1900–1913.
+**Gaps / deliberately excluded:** CD, EL, FE (military), GA, HY, JW (nationwide only), export plates with numeric police codes, place name plates 1900–1913.
 
 ## Sources
 
@@ -33,8 +33,8 @@
 - http://olavsplates.com/norway_codelist.html
 - http://olavsplates.com/norway_highest.html
 - http://olavsplates.com/norway_codelist_old.html
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Norwegen)
-- -https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Norwegen)
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Norwegen)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Norway
 
 ## Codes
@@ -48,87 +48,87 @@
 | BS | prefix | letters | Asker og Bærum | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | BT | prefix | letters | Asker og Bærum | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | BU | prefix | letters | Asker og Bærum | Akershus | yes | Current car series from the registration office (as of the end of 2026). |
-| BV | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BX | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BY | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BZ | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CA | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CB | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| BV | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BX | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BY | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BZ | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CA | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CB | prefix | letters | Asker og Bærum | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | BC | prefix | letters | Drøbak | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | BD | prefix | letters | Drøbak | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | BE | prefix | letters | Drøbak | Akershus | yes | Current car series from the registration office (as of the end of 2026). |
-| BF | prefix | letters | Drøbak | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BH | prefix | letters | Drøbak | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BJ | prefix | letters | Drøbak | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BK | prefix | letters | Drøbak | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| BF | prefix | letters | Drøbak | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BH | prefix | letters | Drøbak | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BJ | prefix | letters | Drøbak | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BK | prefix | letters | Drøbak | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | CV | prefix | letters | Jessheim | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | CX | prefix | letters | Jessheim | Akershus | yes | Current car series from the registration office (as of the end of 2026). |
-| CY | prefix | letters | Jessheim | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CZ | prefix | letters | Jessheim | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| CY | prefix | letters | Jessheim | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CZ | prefix | letters | Jessheim | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | CU | prefix | letters | Jessheim | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Statens vegvesen also lists CU under Lillestrøm (dealer signs). |
 | CC | prefix | letters | Lillestrøm | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | CE | prefix | letters | Lillestrøm | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | CF | prefix | letters | Lillestrøm | Akershus | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | CH | prefix | letters | Lillestrøm | Akershus | yes | Current car series from the registration office (as of the end of 2026). |
-| CJ | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CK | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CL | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CN | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CP | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CR | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CS | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| CT | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| CJ | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CK | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CL | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CN | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CP | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CR | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CS | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| CT | prefix | letters | Lillestrøm | Akershus | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | KE | prefix | letters | Drammen | Buskerud | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | KF | prefix | letters | Drammen | Buskerud | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | KH | prefix | letters | Drammen | Buskerud | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | KJ | prefix | letters | Drammen | Buskerud | yes | Current car series from the registration office (as of the end of 2026). |
-| KK | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KL | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KN | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KP | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KR | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KS | prefix | letters | Drammen | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| KK | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KL | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KN | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KP | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KR | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KS | prefix | letters | Drammen | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | KB | prefix | letters | Gol | Buskerud | yes | Current car series from the registration office (as of the end of 2026). |
-| KC | prefix | letters | Gol | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KD | prefix | letters | Gol | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| KC | prefix | letters | Gol | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KD | prefix | letters | Gol | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | JU | prefix | letters | Hønefoss | Buskerud | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | JV | prefix | letters | Hønefoss | Buskerud | yes | Current car series from the registration office (as of the end of 2026). |
-| JX | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JY | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JZ | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KA | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| JX | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JY | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JZ | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KA | prefix | letters | Hønefoss | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | KT | prefix | letters | Kongsberg | Buskerud | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | KU | prefix | letters | Kongsberg | Buskerud | yes | Current car series from the registration office (as of the end of 2026). |
-| KV | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KX | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| KY | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| KV | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KX | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| KY | prefix | letters | Kongsberg | Buskerud | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AW | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Fredrikstad/Sarpsborg station district. |
-| DW | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with DW also in Stavanger. |
+| DW | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with DW also in Stavanger. |
 | FL | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with FL in Tromsø. |
 | ES | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Statens has been running vegvesen ES as a nationwide electric series since ~2025. |
 | AD | prefix | letters | Sarpsborg | Østfold | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | AE | prefix | letters | Sarpsborg | Østfold | yes | Current car series from the registration office (as of the end of 2026). |
-| AF | prefix | letters | Sarpsborg | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AH | prefix | letters | Sarpsborg | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| AF | prefix | letters | Sarpsborg | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AH | prefix | letters | Sarpsborg | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AR | prefix | letters | Fredrikstad | Østfold | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | AS | prefix | letters | Fredrikstad | Østfold | yes | Current car series from the registration office (as of the end of 2026). |
-| AT | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AU | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AV | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| AT | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AU | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AV | prefix | letters | Fredrikstad | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AA | prefix | letters | Halden | Østfold | yes | Current car series from the registration office (as of the end of 2026). |
-| AB | prefix | letters | Halden | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AC | prefix | letters | Halden | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| AB | prefix | letters | Halden | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AC | prefix | letters | Halden | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AX | prefix | letters | Moss | Østfold | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | AY | prefix | letters | Moss | Østfold | yes | Current car series from the registration office (as of the end of 2026). |
-| AZ | prefix | letters | Moss | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BA | prefix | letters | Moss | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| AZ | prefix | letters | Moss | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BA | prefix | letters | Moss | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AJ | prefix | letters | Mysen | Østfold | yes | Current car series from the registration office (as of the end of 2026). |
-| AK | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AL | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AN | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| AP | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FN | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with FN also in Moss. |
-| BW | prefix | letters | Mysen | Østfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| AK | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AL | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AN | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| AP | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FN | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with FN also in Moss. |
+| BW | prefix | letters | Mysen | Østfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | DA | prefix | letters | Oslo | Oslo | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | DB | prefix | letters | Oslo | Oslo | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | DC | prefix | letters | Oslo | Oslo | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
@@ -143,64 +143,64 @@
 | DP | prefix | letters | Oslo | Oslo | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | DR | prefix | letters | Oslo | Oslo | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | DS | prefix | letters | Oslo | Oslo | yes | Current car series from the registration office (as of the end of 2026). |
-| DT | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| DU | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| DV | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| DX | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| DY | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| DZ | prefix | letters | Oslo | Oslo | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| DT | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| DU | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| DV | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| DX | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| DY | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| DZ | prefix | letters | Oslo | Oslo | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | HB | prefix | letters | Elverum | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| HC | prefix | letters | Elverum | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HD | prefix | letters | Elverum | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HE | prefix | letters | Elverum | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HA | prefix | letters | Elverum | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with HA also in Hamar. |
+| HC | prefix | letters | Elverum | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HD | prefix | letters | Elverum | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HE | prefix | letters | Elverum | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HA | prefix | letters | Elverum | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with HA also in Hamar. |
 | JR | prefix | letters | Fagernes | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| JS | prefix | letters | Fagernes | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JT | prefix | letters | Fagernes | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| JS | prefix | letters | Fagernes | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JT | prefix | letters | Fagernes | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | JC | prefix | letters | Gjøvik | Innlandet | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | JD | prefix | letters | Gjøvik | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| JE | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JF | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JH | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JJ | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JK | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JL | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JN | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JP | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| JE | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JF | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JH | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JJ | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JK | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JL | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JN | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JP | prefix | letters | Gjøvik | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | FS | prefix | letters | Hamar | Innlandet | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | FT | prefix | letters | Hamar | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| FU | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FV | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FX | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FY | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FZ | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Statens vegvesen also runs FZ under Elverum (erroneous passenger car edition 2015). |
-| FW | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| FU | prefix | letters | Hamar | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FV | prefix | letters | Hamar | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FX | prefix | letters | Hamar | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FY | prefix | letters | Hamar | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FZ | prefix | letters | Hamar | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Statens vegvesen also runs FZ under Elverum (erroneous passenger car issuance 2015). |
+| FW | prefix | letters | Hamar | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | HJ | prefix | letters | Kongsvinger | Innlandet | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | HK | prefix | letters | Kongsvinger | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| HL | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HN | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HP | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HR | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| HL | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HN | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HP | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HR | prefix | letters | Kongsvinger | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | HS | prefix | letters | Lillehammer | Innlandet | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | HT | prefix | letters | Lillehammer | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| HU | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HV | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HX | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FB | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with FB also in Stavanger. |
+| HU | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HV | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HX | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FB | prefix | letters | Lillehammer | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with FB also in Stavanger. |
 | HZ | prefix | letters | Otta | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| JA | prefix | letters | Otta | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| JB | prefix | letters | Otta | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| JA | prefix | letters | Otta | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| JB | prefix | letters | Otta | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | HF | prefix | letters | Tynset | Innlandet | yes | Current car series from the registration office (as of the end of 2026). |
-| HH | prefix | letters | Tynset | Innlandet | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| HH | prefix | letters | Tynset | Innlandet | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | KZ | prefix | letters | Horten | Vestfold | yes | Current car series from the registration office (as of the end of 2026). |
-| LA | prefix | letters | Horten | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LB | prefix | letters | Horten | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LC | prefix | letters | Horten | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| LA | prefix | letters | Horten | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LB | prefix | letters | Horten | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LC | prefix | letters | Horten | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | LS | prefix | letters | Larvik | Vestfold | yes | Current car series from the registration office (as of the end of 2026). |
-| LT | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LU | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LV | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LX | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| LT | prefix | letters | Larvik | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LU | prefix | letters | Larvik | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LV | prefix | letters | Larvik | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LX | prefix | letters | Larvik | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | LZ | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally Sandefjord, transferred to Larvik. |
 | NA | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally Sandefjord; Statens vegvesen leads NA under Larvik and Sandefjord. |
 | NB | prefix | letters | Larvik | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally Sandefjord, transferred to Larvik. |
@@ -208,25 +208,25 @@
 | LY | prefix | letters | Sandefjord | Vestfold | yes | Current car series from the registration office (as of the end of 2026). |
 | LH | prefix | letters | Tønsberg | Vestfold | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | LJ | prefix | letters | Tønsberg | Vestfold | yes | Current car series from the registration office (as of the end of 2026). |
-| LK | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LL | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LN | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LP | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LR | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LD | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with LD also in Horten. |
+| LK | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LL | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LN | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LP | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LR | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LD | prefix | letters | Tønsberg | Vestfold | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with LD also in Horten. |
 | NV | prefix | letters | Notodden | Telemark | yes | Current car series from the registration office (as of the end of 2026). |
-| NX | prefix | letters | Notodden | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| NY | prefix | letters | Notodden | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| NZ | prefix | letters | Notodden | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| NX | prefix | letters | Notodden | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| NY | prefix | letters | Notodden | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| NZ | prefix | letters | Notodden | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | PA | prefix | letters | Rjukan | Telemark | yes | Current car series from the registration office (as of the end of 2026). |
-| PB | prefix | letters | Rjukan | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| PB | prefix | letters | Rjukan | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | ND | prefix | letters | Skien | Telemark | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | NE | prefix | letters | Skien | Telemark | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | NF | prefix | letters | Skien | Telemark | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | NH | prefix | letters | Skien | Telemark | yes | Current car series from the registration office (as of the end of 2026). |
-| NJ | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| NK | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| NL | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| NJ | prefix | letters | Skien | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| NK | prefix | letters | Skien | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| NL | prefix | letters | Skien | Telemark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | NN | prefix | letters | Skien | Telemark | no | Previous car series, used up or replaced; Vehicles retain their license plates. Originally Porsgrunn (closed in 1974). |
 | NP | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally intended for Porsgrunn. |
 | NR | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally intended for Porsgrunn. |
@@ -234,208 +234,208 @@
 | NU | prefix | letters | Skien | Telemark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Originally intended for Porsgrunn. |
 | PC | prefix | letters | Arendal | Agder | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | PD | prefix | letters | Arendal | Agder | yes | Current car series from the registration office (as of the end of 2026). |
-| PE | prefix | letters | Arendal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PF | prefix | letters | Arendal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PH | prefix | letters | Arendal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PJ | prefix | letters | Arendal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PK | prefix | letters | Arendal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| PE | prefix | letters | Arendal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PF | prefix | letters | Arendal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PH | prefix | letters | Arendal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PJ | prefix | letters | Arendal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PK | prefix | letters | Arendal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | RA | prefix | letters | Flekkefjord | Agder | yes | Current car series from the registration office (as of the end of 2026). |
-| RB | prefix | letters | Flekkefjord | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| RB | prefix | letters | Flekkefjord | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | PN | prefix | letters | Kristiansand | Agder | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | PP | prefix | letters | Kristiansand | Agder | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | PR | prefix | letters | Kristiansand | Agder | yes | Current car series from the registration office (as of the end of 2026). |
-| PS | prefix | letters | Kristiansand | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PT | prefix | letters | Kristiansand | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PU | prefix | letters | Kristiansand | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PV | prefix | letters | Kristiansand | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PW | prefix | letters | Kristiansand | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| PS | prefix | letters | Kristiansand | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PT | prefix | letters | Kristiansand | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PU | prefix | letters | Kristiansand | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PV | prefix | letters | Kristiansand | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PW | prefix | letters | Kristiansand | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | PX | prefix | letters | Mandal | Agder | yes | Current car series from the registration office (as of the end of 2026). |
-| PY | prefix | letters | Mandal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| PZ | prefix | letters | Mandal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RC | prefix | letters | Mandal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RD | prefix | letters | Mandal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| PY | prefix | letters | Mandal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| PZ | prefix | letters | Mandal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RC | prefix | letters | Mandal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RD | prefix | letters | Mandal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | PL | prefix | letters | Setesdal | Agder | yes | Current car series from the registration office (as of the end of 2026). |
-| LF | prefix | letters | Setesdal | Agder | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with LF also in Horten. |
+| LF | prefix | letters | Setesdal | Agder | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with LF also in Horten. |
 | RZ | prefix | letters | Egersund | Rogaland | yes | Current car series from the registration office (as of the end of 2026). |
-| SA | prefix | letters | Egersund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SB | prefix | letters | Egersund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| SA | prefix | letters | Egersund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SB | prefix | letters | Egersund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | SC | prefix | letters | Haugesund | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SD | prefix | letters | Haugesund | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SE | prefix | letters | Haugesund | Rogaland | yes | Current car series from the registration office (as of the end of 2026). |
-| SF | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SH | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SJ | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SK | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SL | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| SF | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SH | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SJ | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SK | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SL | prefix | letters | Haugesund | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | RE | prefix | letters | Stavanger | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | RF | prefix | letters | Stavanger | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | RH | prefix | letters | Stavanger | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | RJ | prefix | letters | Stavanger | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | RK | prefix | letters | Stavanger | Rogaland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | RL | prefix | letters | Stavanger | Rogaland | yes | Current car series from the registration office (as of the end of 2026). |
-| RN | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RP | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RR | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RS | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RT | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RU | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RV | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RX | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RY | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| RW | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| RN | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RP | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RR | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RS | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RT | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RU | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RV | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RX | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RY | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| RW | prefix | letters | Stavanger | Rogaland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | SN | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SP | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SR | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
-| SS | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Because of the Nazi association, it was never issued on five-digit car license plates, only on two- to four-digit license plates. |
+| SS | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Because of the Nazi (NS) association, never issued on five-digit car plates, only on two- to four-digit ones. |
 | ST | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SU | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SV | prefix | letters | Bergen | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | SX | prefix | letters | Bergen | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| SY | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| SZ | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TA | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TB | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TC | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TD | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TE | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| HW | prefix | letters | Bergen | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| SY | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| SZ | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TA | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TB | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TC | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TD | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TE | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| HW | prefix | letters | Bergen | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | TV | prefix | letters | Førde | Vestland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | TX | prefix | letters | Førde | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| TY | prefix | letters | Førde | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TZ | prefix | letters | Førde | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| TY | prefix | letters | Førde | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TZ | prefix | letters | Førde | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | UA | prefix | letters | Nordfjordeid | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| UB | prefix | letters | Nordfjordeid | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| UB | prefix | letters | Nordfjordeid | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | TS | prefix | letters | Odda | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| TT | prefix | letters | Odda | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TU | prefix | letters | Odda | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| TT | prefix | letters | Odda | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TU | prefix | letters | Odda | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | UC | prefix | letters | Sogndal | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| UD | prefix | letters | Sogndal | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| UD | prefix | letters | Sogndal | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | TL | prefix | letters | Stord | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| TN | prefix | letters | Stord | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TP | prefix | letters | Stord | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TR | prefix | letters | Stord | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| TN | prefix | letters | Stord | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TP | prefix | letters | Stord | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TR | prefix | letters | Stord | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | TF | prefix | letters | Voss | Vestland | yes | Current car series from the registration office (as of the end of 2026). |
-| TH | prefix | letters | Voss | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TJ | prefix | letters | Voss | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TK | prefix | letters | Voss | Vestland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| TH | prefix | letters | Voss | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TJ | prefix | letters | Voss | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TK | prefix | letters | Voss | Vestland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | UX | prefix | letters | Kristiansund | Møre og Romsdal | yes | Current car series from the registration office (as of the end of 2026). |
-| UY | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UZ | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VA | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| UY | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UZ | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VA | prefix | letters | Kristiansund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | UR | prefix | letters | Molde | Møre og Romsdal | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | US | prefix | letters | Molde | Møre og Romsdal | yes | Current car series from the registration office (as of the end of 2026). |
-| UT | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UU | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UV | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| UT | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UU | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UV | prefix | letters | Molde | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | VB | prefix | letters | Sunndalsøra | Møre og Romsdal | yes | Current car series from the registration office (as of the end of 2026). |
-| VC | prefix | letters | Sunndalsøra | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| VC | prefix | letters | Sunndalsøra | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | UN | prefix | letters | Ørsta | Møre og Romsdal | yes | Current car series from the registration office (as of the end of 2026). |
-| UP | prefix | letters | Ørsta | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| BB | prefix | letters | Ørsta | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with BB also in Moss. |
+| UP | prefix | letters | Ørsta | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| BB | prefix | letters | Ørsta | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with BB also in Moss. |
 | UE | prefix | letters | Ålesund | Møre og Romsdal | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | UF | prefix | letters | Ålesund | Møre og Romsdal | yes | Current car series from the registration office (as of the end of 2026). |
-| UH | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UJ | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UK | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UL | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| UH | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UJ | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UK | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UL | prefix | letters | Ålesund | Møre og Romsdal | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | XA | prefix | letters | Brekstad | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| XB | prefix | letters | Brekstad | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XC | prefix | letters | Brekstad | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| XB | prefix | letters | Brekstad | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XC | prefix | letters | Brekstad | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | XK | prefix | letters | Levanger | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
 | XL | prefix | letters | Levanger | Trøndelag | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
-| VW | prefix | letters | Levanger | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| VW | prefix | letters | Levanger | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | XR | prefix | letters | Namsos | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| XS | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XT | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XU | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| XS | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XT | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XU | prefix | letters | Namsos | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | VX | prefix | letters | Orkdal | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| VY | prefix | letters | Orkdal | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VZ | prefix | letters | Orkdal | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| VY | prefix | letters | Orkdal | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VZ | prefix | letters | Orkdal | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | XD | prefix | letters | Steinkjer | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| XE | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XF | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XH | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XJ | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XW | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with XW also in Levanger. |
+| XE | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XF | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XH | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XJ | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XW | prefix | letters | Steinkjer | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with XW also in Levanger. |
 | XN | prefix | letters | Stjørdal | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| XP | prefix | letters | Stjørdal | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YW | prefix | letters | Stjørdal | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| XP | prefix | letters | Stjørdal | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YW | prefix | letters | Stjørdal | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | VT | prefix | letters | Støren | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| FP | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| FP | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | VD | prefix | letters | Trondheim | Trøndelag | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | VE | prefix | letters | Trondheim | Trøndelag | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | VF | prefix | letters | Trondheim | Trøndelag | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | VH | prefix | letters | Trondheim | Trøndelag | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | VJ | prefix | letters | Trondheim | Trøndelag | yes | Current car series from the registration office (as of the end of 2026). |
-| VK | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VL | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VN | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VP | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VR | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| VS | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Also few editions in Støren (2006). |
-| VU | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with VU also in Støren. |
-| VV | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| NW | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with NW also in Notodden. |
+| VK | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VL | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VN | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VP | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VR | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| VS | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Also few issuances in Støren (2006). |
+| VU | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with VU also in Støren. |
+| VV | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| NW | prefix | letters | Trondheim | Trøndelag | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with NW also in Notodden. |
 | YE | prefix | letters | Bodø | Nordland | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | YF | prefix | letters | Bodø | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YH | prefix | letters | Bodø | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YJ | prefix | letters | Bodø | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FD | prefix | letters | Bodø | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YH | prefix | letters | Bodø | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YJ | prefix | letters | Bodø | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FD | prefix | letters | Bodø | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | EZ | prefix | letters | Bodø | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Since ~2025, Statens has been running vegvesen EZ as a nationwide electric series; Dealer signs with EZ also in Drammen. |
 | YK | prefix | letters | Fauske | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YL | prefix | letters | Fauske | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YL | prefix | letters | Fauske | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | YA | prefix | letters | Mo i Rana | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YB | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YC | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YD | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YB | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YC | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YD | prefix | letters | Mo i Rana | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | XV | prefix | letters | Mosjøen | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| XX | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XY | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| XZ | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FA | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with FA also in Nordfjordeid. |
+| XX | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XY | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| XZ | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FA | prefix | letters | Mosjøen | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with FA also in Nordfjordeid. |
 | YN | prefix | letters | Narvik | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YP | prefix | letters | Narvik | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YR | prefix | letters | Narvik | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YS | prefix | letters | Narvik | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YP | prefix | letters | Narvik | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YR | prefix | letters | Narvik | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YS | prefix | letters | Narvik | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | YU | prefix | letters | Sortland | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YV | prefix | letters | Sortland | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| YX | prefix | letters | Sortland | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YV | prefix | letters | Sortland | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| YX | prefix | letters | Sortland | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | YT | prefix | letters | Svolvær | Nordland | yes | Current car series from the registration office (as of the end of 2026). |
-| YY | prefix | letters | Svolvær | Nordland | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| YY | prefix | letters | Svolvær | Nordland | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | ZD | prefix | letters | Finnsnes | Troms | yes | Current car series from the registration office (as of the end of 2026). |
 | ZF | prefix | letters | Finnsnes | Troms | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
-| ZJ | prefix | letters | Finnsnes | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| ZJ | prefix | letters | Finnsnes | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | EX | prefix | letters | Finnsnes | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Since ~2025, Statens has been offering vegvesen EX as a nationwide electric series; SNL/Skiltregisteret also call Hammerfest. |
 | YZ | prefix | letters | Harstad | Troms | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | ZA | prefix | letters | Harstad | Troms | yes | Current car series from the registration office (as of the end of 2026). |
-| ZB | prefix | letters | Harstad | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| TW | prefix | letters | Harstad | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| ZB | prefix | letters | Harstad | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| TW | prefix | letters | Harstad | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | FK | prefix | letters | Storslett | Troms | yes | Current car series from the registration office (as of the end of 2026). |
-| SW | prefix | letters | Storslett | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| ZC | prefix | letters | Tromsø | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| SW | prefix | letters | Storslett | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| ZC | prefix | letters | Tromsø | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | ZE | prefix | letters | Tromsø | Troms | no | Previous car series, used up or replaced; Vehicles retain their license plates. |
 | ZH | prefix | letters | Tromsø | Troms | yes | Current car series from the registration office (as of the end of 2026). |
-| ZK | prefix | letters | Tromsø | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| ZL | prefix | letters | Tromsø | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| FC | prefix | letters | Tromsø | Troms | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| ZK | prefix | letters | Tromsø | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| ZL | prefix | letters | Tromsø | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| FC | prefix | letters | Tromsø | Troms | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | ZT | prefix | letters | Alta | Finnmark | yes | Current car series from the registration office (as of the end of 2026). |
-| ZU | prefix | letters | Alta | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| ZV | prefix | letters | Alta | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| ZY | prefix | letters | Alta | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| ZW | prefix | letters | Alta | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| UW | prefix | letters | Alta | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with UW also in Ålesund. |
+| ZU | prefix | letters | Alta | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| ZV | prefix | letters | Alta | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| ZY | prefix | letters | Alta | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| ZW | prefix | letters | Alta | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| UW | prefix | letters | Alta | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with UW also in Ålesund. |
 | ZX | prefix | letters | Hammerfest | Finnmark | yes | Current car series from the registration office (as of the end of 2026). |
-| FF | prefix | letters | Hammerfest | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with FF also in Lillestrøm. |
+| FF | prefix | letters | Hammerfest | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with FF also in Lillestrøm. |
 | ZS | prefix | letters | Kirkenes | Finnmark | yes | Current car series from the registration office (as of the end of 2026). |
 | EY | prefix | letters | Kirkenes | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Statens vegvesen has been running EY as a nationwide electric series since ~2025. |
 | ZZ | prefix | letters | Lakselv | Finnmark | yes | Current car series from the registration office (as of the end of 2026). |
-| CW | prefix | letters | Lakselv | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with CW also in Jessheim. |
-| FR | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| CW | prefix | letters | Lakselv | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with CW also in Jessheim. |
+| FR | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | ZP | prefix | letters | Vadsø | Finnmark | yes | Current car series from the registration office (as of the end of 2026). |
-| ZR | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
-| LE | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. Dealer signs with LE also in Horten. |
-| ZN | prefix | letters | Svalbard | Svalbard | yes | Svalbard (black signs with yellow writing); officially Tromsø station. |
-| FH | prefix | letters | Svalbard | Svalbard | no | No ongoing car series; Regional reference v. a. on four-digit license plates (motorcycle, trailer, tractor), which have been issued nationwide since 2017. |
+| ZR | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
+| LE | prefix | letters | Vadsø | Finnmark | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. Dealer plates with LE also in Horten. |
+| ZN | prefix | letters | Svalbard | Svalbard | yes | Svalbard (black plates with yellow writing); officially Tromsø station. |
+| FH | prefix | letters | Svalbard | Svalbard | no | No ongoing car series; regional link mainly on four-digit plates (motorcycle, trailer, tractor), which have been allocated nationwide since 2017. |
 | AG | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | Only on dealer license plates (red, 1971–2015; central series since 2015). |
 | DG | prefix | letters | Hafslund (Fredrikstad/Sarpsborg) | Østfold | no | Only on dealer license plates (red, 1971–2015; central series since 2015). |
 | BG | prefix | letters | Drøbak | Akershus | no | Only on dealer license plates (red, 1971–2015; central series since 2015). |

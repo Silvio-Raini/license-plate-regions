@@ -33,5 +33,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera edición ND0001 a ND0050. Señales azules de la División Oeste. |
-| LK | prefix | letters | Lautoka | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera edición LK0001 a LK0050. Señales azules de la División Oeste. |
+| ND | prefix | letters | Nadi | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera emisión ND0001 a ND0050. Placas azules de la División Oeste. |
+| LK | prefix | letters | Lautoka | Fidschi | sí | Prefijo de zona de taxi desde el 23 de abril de 2019. Primera emisión LK0001 a LK0050. Placas azules de la División Oeste. |

@@ -23,7 +23,7 @@ La page Wikipédia des territoires américains affirme que le format est codé p
 ## Non inclus
 
 - Les inscriptions MUNICIPAL, ESTATAL, MOTORA, ARRASTRE et similaires indiquent le type de véhicule ou l'autorité, et non une municipalité.
-- Licenseplates.cc montre un exemple MU31005 sous « Municipal ». Il s'agit d'un signe d'autorité, pas d'une liste de communauté.
+- Licenseplates.cc montre un exemple MU31005 sous « Municipal ». Il s'agit d'une plaque d'autorité, pas d'une liste de communauté.
 
 ## Lacunes
 
@@ -33,10 +33,10 @@ La page Wikipédia des territoires américains affirme que le format est codé p
 
 # Sources PR
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Puerto_Rico
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
-- -https://globallicenseplates.com/en/countries/puerto-rico/
-- -http://licenseplates.cc/PR
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Puerto_Rico
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_territories_of_the_United_States
+- https://globallicenseplates.com/en/countries/puerto-rico/
+- http://licenseplates.cc/PR
 
 ## Codes
 

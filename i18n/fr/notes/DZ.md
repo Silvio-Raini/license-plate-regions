@@ -18,6 +18,6 @@ Depuis 1975 purement numérique: numéro de série, groupe à trois chiffres (cl
 - Classe de véhicule et année de fabrication dans le groupe intermédiaire.
 
 ## Lacunes
-- Une source donne les codes pour 1958-1959, la Wikipédia allemande dit qu'ils n'ont pas été assignés. Pas enregistré.
+- `9N` (Aumale) et `9P` (Bougie) : une source mentionne ces codes pour 1958–1959, Wikipédia en allemand dit qu'ils n'ont pas été émis. Non inclus.
 - Que la série de lettres ait pris fin en 1975 ou seulement en 1976 n'est pas cohérente dans les sources. Le dossier contient le décret du 23 juin 1975.
 - Un numéro unifié national sans wilaya annoncé était en préparation fin 2022 et de nouveau en 2025 ; Une date d’introduction n’est pas documentée dans les sources consultées.

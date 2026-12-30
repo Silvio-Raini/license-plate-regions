@@ -20,7 +20,7 @@ Sistema propio del departamento de transporte, independiente de China continenta
 ## No registrado
 - `VV` (Vehículo de aldea): se aplica a varias islas y otras ubicaciones, no a un solo código de región.
 - Gobierno, policía, militar (`ZG`) y prefijos especiales (`AM`, `LC`, `A`, `F`).
-- Las señales transfronterizas continentales `粤Z·…港` pertenecen al sistema de la República Popular y se encuentran en el fichero CN.
+- Las placas transfronterizas continentales `粤Z·…港` pertenecen al sistema de la República Popular y se encuentran en el fichero CN.
 
 ## Lagunas
 - La Wikipedia china incluye `DB` como prefijo común. El Departamento de Transporte exige un certificado del gobierno local para Discovery Bay. Tapa. 374N requiere el número de aprobación visible y no menciona el prefijo `DB`.
@@ -39,4 +39,4 @@ Sistema propio del departamento de transporte, independiente de China continenta
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | DB | prefix | letters | Discovery Bay | Hongkong | sí | Prefijo de número de permiso común para carritos de golf y otros vehículos del pueblo en Discovery Bay (Lantau). El Departamento de Transporte requiere un certificado separado para los vehículos en Discovery Bay; el prefijo DB llama al reglamento Cap. 374N no. No es una matrícula ordinaria; el número se coloca en el vehículo. Hong Kong ha sido una región administrativa especial de la República Popular China desde 1997 y tiene su propio sistema de licencias. |
-| HK | prefix | letters | Hongkong | Hongkong | no | Histórico 1949-1960: Prefijo HK para Hong Kong porque las matrículas puras ya no eran suficientes. Sin código de distrito. Al mismo tiempo, los carteles sin prefijos siguieron publicándose hasta 1959. Posteriormente, HK no continuó como una serie ordinaria; El grupo de letras H no apareció hasta 1997, sin HK. |
+| HK | prefix | letters | Hongkong | Hongkong | no | Histórico 1949-1960: Prefijo HK para Hong Kong porque las matrículas puras ya no eran suficientes. Sin código de distrito. Al mismo tiempo, las placas sin prefijos siguieron publicándose hasta 1959. Posteriormente, HK no continuó como una serie ordinaria; El grupo de letras H no apareció hasta 1997, sin HK. |

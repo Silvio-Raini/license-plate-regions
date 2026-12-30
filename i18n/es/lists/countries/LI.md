@@ -14,7 +14,7 @@
 
 **Conjunto de datos:** vacío (`[]`). No hay ni hubo códigos regionales; las comunidades no pueden ser identificadas por la matrícula.
 
-## Hallazgos ## Notas
+## Notas
 
 - `FL` representa todo el país, no una región. Si desea utilizar `FL` como abreviatura cantonal suiza, puede agregar exactamente una entrada.
 - Códigos de países anteriores: `W` (sistema austriaco desde 1906, actualmente Vorarlberg), `L` (1915/1919 a 1924), desde 1925 `FL`.
@@ -24,7 +24,7 @@
 
 # Fuentes LI (consultado el 30.12.2026)
 
-- -https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
+- https://de.wikipedia.org/wiki/Kontrollschild_(Liechtenstein)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein
 
 ## Códigos

@@ -11,7 +11,7 @@
 # Santa Elena (SH)
 
 **Actual:** Tres registros separados dentro de un territorio de ultramar.
-- Santa Helena: señales ordinarias sólo con números, sin código de isla.
+- Santa Helena: placas ordinarias sólo con números, sin código de isla.
 - Ascensión: prefijo `A`.
 - Tristan da Cunha: Prefijo `TDC` o `T.D.C.` desde 1969. La forma sin puntuación está en el conjunto de datos; la notación con puntos es el mismo identificador.
 
@@ -31,5 +31,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | sí | Prefijo de los signos ordinarios de Ascensión, seguido de numerales. La propia Santa Elena sólo utiliza números, sin letras isleñas. |
+| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | sí | Prefijo de las placas ordinarias de Ascensión, seguido de numerales. La propia Santa Elena sólo utiliza números, sin letras isleñas. |
 | TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | sí | Prefijo desde 1969, también escrito T.D.C. Hasta tres dígitos. Una serie para toda la isla. |

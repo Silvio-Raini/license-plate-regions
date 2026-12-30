@@ -1,7 +1,7 @@
 # Sudán (SD)
 
 ## Sistema actual
-Señales bilingües desde 2009. A la izquierda hay un número y el código del estado, árabe arriba y latín abajo, y el número de secuencia a la derecha. El código de estado no está al principio, por lo tanto `embedded`. El número anterior no se explica en las fuentes.
+Placas bilingües desde 2009. A la izquierda hay un número y el código del estado, árabe arriba y latín abajo, y el número de secuencia a la derecha. El código de estado no está al principio, por lo tanto `embedded`. El número anterior no se explica en las fuentes.
 
 ## Conjunto de datos
 5 entradas, todas activas:
@@ -11,7 +11,7 @@ Señales bilingües desde 2009. A la izquierda hay un número y el código del e
 
 ## No registrado
 - Gobierno, Policía, Ejército, Diplomáticos, ONU, `GOV`, `C.D.`
-- Indique las abreviaturas ISO, como `SD-KH`. Estos no son códigos de escudo.
+- Indique las abreviaturas ISO, como `SD-KH`. Estos no son códigos de placa.
 
 ## Lagunas
 - No se encontró una lista oficial completa de códigos estatales para los 18 estados. No incluido porque solo hay evidencia incierta o contradictoria:

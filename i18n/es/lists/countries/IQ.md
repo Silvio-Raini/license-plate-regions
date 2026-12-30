@@ -11,21 +11,21 @@
 # Irak (IQ)
 
 ## Sistema actual
-Formato `GG X #####`: dos dígitos para la gobernación, una letra serial latina, hasta cinco dígitos, dígitos occidentales. Emitido en la región del Kurdistán desde abril de 2022, en el resto de Irak desde junio de 2024. Los carteles del Kurdistán también llevan `KR` bajo `IRQ`.
+Formato `GG X #####`: dos dígitos para la gobernación, una letra serial latina, hasta cinco dígitos, dígitos occidentales. Emitido en la región del Kurdistán desde abril de 2022, en el resto de Irak desde junio de 2024. Las placas del Kurdistán también llevan `KR` bajo `IRQ`.
 
 ## Conjunto de datos
 - 19 códigos de gobernación `11`–`29`, activos.
 - `KR` como identificador regional adicional.
-- 19 nombres históricos de gobernaciones árabes, `is_active: false`. `التعميم` es el antiguo nombre del escudo de Kirkuk.
+- 19 nombres históricos de gobernaciones árabes, `is_active: false`. `التعميم` es el antiguo nombre de la placa de Kirkuk.
 
 ## No registrado
-- Señales gubernamentales, policiales, militares y diplomáticas.
-- Cartas seriadas.
-- Formas kurdas de los nombres: la guía ROADPOL las enumera, los carteles mostrados muestran la forma árabe.
+- Placas gubernamentales, policiales, militares y diplomáticas.
+- Letras seriadas.
+- Formas kurdas de los nombres: la guía ROADPOL las enumera, las placas mostradas muestran la forma árabe.
 
 ## Lagunas
-- El gráfico de la dirección de tráfico de mayo de 2022 nombra a Najaf `30` y Wasit `31`. Los carteles de Najaf emitidos en junio de 2024 muestran `28`. Para Wasit, Wikipedia y las placas de licencia globales mencionan `29`; No se vio una foto de un letrero de wasit con `29` o `31`. El registro de datos dice `29`.
-- No existe un nombre de escudo árabe histórico para Halabja.
+- El gráfico de la dirección de tráfico de mayo de 2022 nombra a Najaf `30` y Wasit `31`. Las placas de Najaf emitidos en junio de 2024 muestran `28`. Para Wasit, Wikipedia y las placas de licencia globales mencionan `29`; No se vio una foto de una placa de wasit con `29` o `31`. El registro de datos dice `29`.
+- No existe un nombre de placa árabe histórica para Halabja.
 
 ## Fuentes
 
@@ -45,42 +45,42 @@ Formato `GG X #####`: dos dígitos para la gobernación, una letra serial latina
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | prefix | numbers | Baghdad | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: بctaداد. |
-| 12 | prefix | numbers | Nineveh | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: نينوى. |
-| 13 | prefix | numbers | Maysan | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: ميسان. |
-| 14 | prefix | numbers | Basra | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: البدرة. |
-| 15 | prefix | numbers | Al Anbar | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: الأنبار. |
-| 16 | prefix | numbers | Al-Qadisiyyah | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: القادسية. |
-| 17 | prefix | numbers | Muthanna | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: الم Opinionنى. |
-| 18 | prefix | numbers | Babil | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: بابل. |
-| 19 | prefix | numbers | Karbala | Irak | sí | En el Iraq federal desde junio de 2024. nombre de la provincia árabe: Аربلاי. |
-| 20 | prefix | numbers | Diyala | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: ديالى. |
-| 21 | prefix | numbers | Sulaymaniyah | Irak | sí | En la Región del Kurdistán desde abril de 2022. Nombre de la gobernación árabe: السليمانية. La tira izquierda también tiene KR escrito en ella. |
-| 22 | prefix | numbers | Erbil | Irak | sí | En la Región del Kurdistán desde abril de 2022. Nombre de la gobernación árabe: أربيل. La franja izquierda también tiene KR escrito en ella. |
-| 23 | prefix | numbers | Halabja | Irak | sí | En la Región del Kurdistán desde abril de 2022. Nombre de la gobernación árabe: حلبجة. La tira izquierda también tiene KR escrito en ella. Código propio por primera vez; No hay evidencia de un antiguo nombre de escudo árabe para Halabja. |
-| 24 | prefix | numbers | Duhok | Irak | sí | En la Región del Kurdistán desde abril 2022. Nombre de la gobernación árabe: دهو A. La tira izquierda también tiene KR escrito en ella. |
-| 25 | prefix | numbers | Kirkuk | Irak | sí | En el Iraq federal desde junio de 2024. nombre de la gobernación árabe: Аر. |
-| 26 | prefix | numbers | Saladin | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la provincia árabe: неاح الدين. |
-| 27 | prefix | numbers | Dhi Qar | Irak | sí | En el Iraq federal desde junio de 2024. nombre de la gobernación árabe: Entiendeي قار. |
-| 28 | prefix | numbers | Najaf | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: النجف. Una foto de la Agencia de Noticias Iraquí a partir de junio de 2024 muestra los signos emitidos 28 A 91581. El gráfico de la dirección de tráfico de 2022 declaró 30 para Najaf. |
-| 29 | prefix | numbers | Wasit | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: واسhor. Wikipedia y globallicenseplates lista 29. La Dirección de Transporte 2022 gráfica enumera Wasit como 31. Carzone no encontró una foto de un signo Wasit confirmando 29 o 31 hasta octubre de 2026. |
-| KR | prefix | letters | Kurdistan Region | Irak | sí | Small KR under IRQ on the left strip of signs from Sulaymaniyah, Erbil, Halabja and Dohuk. The Kurdistan Region is an autonomous region within Iraq. |
-| الأنبار | suffix | letters | Al Anbar | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| أربيل | suffix | letters | Erbil | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Los signos del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de un signo con escritura kurda no se vio aquí. |
-| بابل | suffix | letters | Babil | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| بغداد | suffix | letters | Baghdad | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| البصرة | suffix | letters | Basra | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| دهوك | suffix | letters | Duhok | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Los signos del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de un signo con escritura kurda no se vio aquí. |
-| ذي قار | suffix | letters | Dhi Qar | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| ديالى | suffix | letters | Diyala | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| كربلاء | suffix | letters | Karbala | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| كركوك | suffix | letters | Kirkuk | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| ميسان | suffix | letters | Maysan | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| المثنى | suffix | letters | Muthanna | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| النجف | suffix | letters | Najaf | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| نينوى | suffix | letters | Nineveh | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| القادسية | suffix | letters | Al-Qadisiyyah | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| صلاح الدين | suffix | letters | Saladin | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
-| السليمانية | suffix | letters | Sulaymaniyah | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Los signos del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de un signo con escritura kurda no se vio aquí. |
-| التعميم | suffix | letters | Kirkuk | Irak | no | Histórico: antiguo nombre de la provincia de Kirkuk en los signos de la serie de 2008, todavía enumerado en la guía de 2023 ROADPOL. Más tarde dice . |
-| واسط | suffix | letters | Wasit | Irak | no | Histórico: Nombre de provincia en la sección de escudo inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| 11 | prefix | numbers | Baghdad | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: بغداد. |
+| 12 | prefix | numbers | Nineveh | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: نينوى. |
+| 13 | prefix | numbers | Maysan | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: ميسان. |
+| 14 | prefix | numbers | Basra | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: البصرة. |
+| 15 | prefix | numbers | Al Anbar | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: الأنبار. |
+| 16 | prefix | numbers | Al-Qadisiyyah | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: القادسية. |
+| 17 | prefix | numbers | Muthanna | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: المثنى. |
+| 18 | prefix | numbers | Babil | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: بابل. |
+| 19 | prefix | numbers | Karbala | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: كربلاء. |
+| 20 | prefix | numbers | Diyala | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: ديالى. |
+| 21 | prefix | numbers | Sulaymaniyah | Irak | sí | Desde abril de 2022 en la Región del Kurdistán. Nombre árabe de la gobernación: السليمانية. KR figura además en la franja izquierda. |
+| 22 | prefix | numbers | Erbil | Irak | sí | Desde abril de 2022 en la Región del Kurdistán. Nombre árabe de la gobernación: أربيل. KR figura además en la franja izquierda. |
+| 23 | prefix | numbers | Halabja | Irak | sí | En la Región del Kurdistán desde abril de 2022. Nombre de la gobernación árabe: حلبجة. La tira izquierda también tiene KR escrito en ella. Código propio por primera vez; No hay evidencia de un antiguo nombre de placa árabe para Halabja. |
+| 24 | prefix | numbers | Duhok | Irak | sí | Desde abril de 2022 en la Región del Kurdistán. Nombre árabe de la gobernación: دهوك. KR figura además en la franja izquierda. |
+| 25 | prefix | numbers | Kirkuk | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: كركوك. |
+| 26 | prefix | numbers | Saladin | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: صلاح الدين. |
+| 27 | prefix | numbers | Dhi Qar | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: ذي قار. |
+| 28 | prefix | numbers | Najaf | Irak | sí | En el Iraq federal desde junio de 2024. Nombre de la gobernación árabe: النجف. Una foto de la Agencia de Noticias Iraquí a partir de junio de 2024 muestra las placas emitidas 28 A 91581. El gráfico de la dirección de tráfico de 2022 declaró 30 para Najaf. |
+| 29 | prefix | numbers | Wasit | Irak | sí | Desde junio de 2024 en el Irak federal. Nombre árabe de la gobernación: واسط. Wikipedia y globallicenseplates indican 29. El gráfico de la Dirección de Tráfico de 2022 indicaba 31 para Wasit. Hasta octubre de 2026, Carzone no encontró ninguna foto de una placa de Wasit que confirme 29 o 31. |
+| KR | prefix | letters | Kurdistan Region | Irak | sí | Pequeño KR debajo de IRQ en la franja izquierda de las placas de Solimania, Erbil, Halabja y Dohuk. La Región del Kurdistán es un territorio autónomo dentro de Irak. |
+| الأنبار | suffix | letters | Al Anbar | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| أربيل | suffix | letters | Erbil | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Las placas del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de una placa con escritura kurda no se vio aquí. |
+| بابل | suffix | letters | Babil | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| بغداد | suffix | letters | Baghdad | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| البصرة | suffix | letters | Basra | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| دهوك | suffix | letters | Duhok | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Las placas del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de una placa con escritura kurda no se vio aquí. |
+| ذي قار | suffix | letters | Dhi Qar | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| ديالى | suffix | letters | Diyala | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| كربلاء | suffix | letters | Karbala | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| كركوك | suffix | letters | Kirkuk | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| ميسان | suffix | letters | Maysan | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| المثنى | suffix | letters | Muthanna | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| النجف | suffix | letters | Najaf | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| نينوى | suffix | letters | Nineveh | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| القادسية | suffix | letters | Al-Qadisiyyah | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| صلاح الدين | suffix | letters | Saladin | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |
+| السليمانية | suffix | letters | Sulaymaniyah | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. Los signos más antiguos pueden todavía estar en circulación. Las placas del Kurdistán muestran la forma árabe. Las formas curdas de nombres se mencionan en una lista; una foto de una placa con escritura kurda no se vio aquí. |
+| التعميم | suffix | letters | Kirkuk | Irak | no | Histórico: antiguo nombre de la gobernación de Kirkuk en placas de la serie desde 2008, todavía listado en la guía ROADPOL de 2023. Más tarde figura كركوك. |
+| واسط | suffix | letters | Wasit | Irak | no | Histórico: Nombre de provincia en la sección de placa inferior de la serie desde 2008, en el resto de Iraq hasta 2024, en el Kurdistán en el formato anterior hasta 2022. serie anterior mostró el mismo nombre en otro lugar. |

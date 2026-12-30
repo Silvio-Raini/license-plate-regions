@@ -1,6 +1,6 @@
 # Kiribati (KI)
 
-**Actual:** Dos letras y hasta cuatro números en Tarawa desde 2010. La primera letra nombra al Ayuntamiento, la segunda, la clase de vehículo. Los carteles suelen ser realizados por el propio propietario.
+**Actual:** Dos letras y hasta cuatro números en Tarawa desde 2010. La primera letra nombra al Ayuntamiento, la segunda, la clase de vehículo. Las placas suelen ser realizados por el propio propietario.
 
 **Grabado activamente:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa solo de una fuente secundaria.
 

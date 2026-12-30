@@ -12,9 +12,9 @@
 
 **Actuellement:** Les plaques d'immatriculation normales commencent par Å. `ÅL` pour les véhicules automobiles (depuis 2011 ÅL + cinq chiffres ou ÅLx + quatre chiffres), `ÅS` pour les remorques, `ÅP` pour les plaques d'essai, `ÅF` pour les transferts.
 
-**Cas particuliers :**
+**Cas particuliers:**
 - Les lettres identifient Åland dans son ensemble (parfois avec le type de véhicule). Il n'y a pas de sous-régions.
-- Le symbole de nationalité « AX » (international depuis le 13 septembre 2025) ne figure pas sur le panneau.
+- Le symbole de nationalité « AX » (international depuis le 13 septembre 2025) ne figure pas sur la plaque.
 - Les plaques d'immatriculation personnalisées comportent 2 à 7 caractères librement choisis et ne sont pas enregistrées.
 
 **Lacunes:** Les anciennes séries (ÅL noir sur blanc) sont incluses dans le code `ÅL`.
@@ -23,14 +23,14 @@
 
 # Sources AX
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Finland
-- -https://sv.wikipedia.org/wiki/Registreringsskylt
-- -https://www.nyan.ax/nyheter/lokalt/bilarna-blir-femsiffriga/
-- -https://olavsplates.com/aland.html
-- -https://plateatlas.org/countries/ax/
-- -https://www.kilpimuseo.fi/Historia.html
-- -https://www.regeringen.ax/alandsk-lagstiftning/alex/199319
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Finland
+- https://sv.wikipedia.org/wiki/Registreringsskylt
+- https://www.nyan.ax/nyheter/lokalt/bilarna-blir-femsiffriga/
+- https://olavsplates.com/aland.html
+- https://plateatlas.org/countries/ax/
+- https://www.kilpimuseo.fi/Historia.html
+- https://www.regeringen.ax/alandsk-lagstiftning/alex/199319
 
 ## Codes
 

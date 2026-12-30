@@ -11,32 +11,32 @@
 # R.A.S. chinoise de Hong Kong (HK)
 
 ## Système actuel
-Le système du département des transports, indépendant de la Chine continentale et de Macao. Indicatifs communs: deux lettres et un nombre, consécutifs pour toute la région. Les lettres n'indiquent pas les districts. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997.
+Système propre du département des Transports, indépendant de la Chine continentale et de Macao. Plaques ordinaires : deux lettres et un nombre, attribués de façon consécutive pour l'ensemble du territoire. Les lettres ne désignent pas de districts. Hong Kong est depuis 1997 une région administrative spéciale de la République populaire de Chine.
 
 ## Jeu de données
-- `DB` : préfixe géographique du permis de véhicule du village à Discovery Bay.
-- `HK`: préfixe historique 1949-1960, qui a marqué Hong Kong dans son ensemble.
+- `DB` : préfixe géographique du permis de véhicule de village à Discovery Bay.
+- `HK` : préfixe historique 1949–1960, qui désignait Hong Kong dans son ensemble.
 
 ## Non enregistré
-- `VV` (Véhicule de village) : s'applique à plusieurs îles et à d'autres endroits, et non à un seul code régional.
-- Gouvernement, police, armée (`ZG`) et préfixes spéciaux (`AM`, `LC`, `A`, `F`).
-- Les panneaux transfrontaliers continentaux `粤Z·…港` appartiennent au système de la République populaire et sont dans le dossier CN.
+- `VV` (Village Vehicle) : s'applique à plusieurs îles et à d'autres localités, ce n'est pas un code régional unique.
+- Préfixes gouvernementaux, de police, militaires (`ZG`) et spéciaux (`AM`, `LC`, `A`, `F`).
+- Les plaques transfrontalières du continent `粤Z·…港` relèvent du système de la République populaire et figurent dans le fichier CN.
 
 ## Lacunes
-- Le département Represent exige un certificat de l'administration locale pour Discovery Bay. Le Cap. 374NLand exige le numéro d'approbation visible et ne mentionne pas le préfixe Euromed `DB`.
+- Wikipédia en chinois indique `DB` comme préfixe habituel. Le département des Transports exige pour Discovery Bay une attestation de l'administration locale. Le Cap. 374N exige que le numéro d'autorisation soit visible et ne mentionne pas le préfixe `DB`.
 
 ## Sources
 
 # Sources HK
 
-- XXHMulticulturalism0XX Order
-- XXHMulticulturalism0XX Order
-- XXHMulticulturalism0XX Order
-- XXHMulticulturalism0XX Order
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hong_Kong
+- https://zh.wikipedia.org/wiki/香港車輛號牌
+- https://www.hklii.hk/en/legis/reg/374N/s15
+- https://www.td.gov.hk/tc/public_services/licences_and_permits/other_permits/index.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| DB | prefix | letters | Discovery Bay | Hongkong | oui | Le ministère des Transports exige un certificat distinct pour les véhicules à Discovery Bay; le préfixe DB appelle le règlement Cap. 374N ne le fait pas. Pas une plaque d'immatriculation ordinaire; le numéro est placé sur le véhicule. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997 et dispose de son propre système de délivrance de permis. |
-| HK | prefix | letters | Hongkong | Hongkong | non | Historique 1949-1960: Préfixe HK pour Hong Kong parce que les plaques d'immatriculation pures ne sont plus suffisantes. Pas de code de district. En même temps, des panneaux sans préfixes étaient toujours en cours jusqu'en 1959. Plus tard, HK n'a pas été poursuivi comme une série ordinaire; Le groupe de lettres H n'a suivi qu'en 1997, sans HK. |
+| DB | prefix | letters | Discovery Bay | Hongkong | oui | Préfixe habituel du numéro d'autorisation pour les voiturettes de golf et autres véhicules de village à Discovery Bay (Lantau). Le département des Transports exige une attestation distincte pour les véhicules à Discovery Bay ; le règlement Cap. 374N ne mentionne pas le préfixe DB. Pas une plaque d'immatriculation ordinaire ; le numéro est apposé sur le véhicule. Hong Kong est depuis 1997 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
+| HK | prefix | letters | Hongkong | Hongkong | non | Historique 1949–1960 : préfixe HK pour Hong Kong, car les plaques purement numériques ne suffisaient plus. Pas un code de district. En parallèle, des plaques sans préfixe ont encore circulé jusqu'en 1959. Par la suite, HK n'a pas été maintenu comme série ordinaire ; le groupe de lettres H n'a suivi qu'en 1997, sans HK. |

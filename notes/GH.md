@@ -2,7 +2,7 @@
 
 **Current:** Since January 2009 two-letter prefix, four digits, hyphen, two-digit year. The reform, which was supposed to replace the year with office codes, was suspended on December 24, 2025. In 2026, plates with year suffixes will continue to be issued, including the `26` series.
 
-**Current codes:** English Wikipedia and Graphic Online lists, August 2025. January 2020 DVLA notice job names for `AK`, `AP`, `AC`, `BT`, `BW`, `EN`, `ES`, `VD`, `WT`. `GR` is missing from both lists, but is used on signs in the format from 2009 and in the DVLA example and is therefore included.
+**Current codes:** English Wikipedia and Graphic Online lists, August 2025. January 2020 DVLA notice job names for `AK`, `AP`, `AC`, `BT`, `BW`, `EN`, `ES`, `VD`, `WT`. `GR` is missing from both lists, but is used on plates in the format from 2009 and in the DVLA example and is therefore included.
 
 **Regions since 2018:** Bono, Bono East and the Brong-Ahafo split are shown in the lists (`BA`, `BR`, `BW`, `BT`). There are no separate codes in the license plate lists retrieved for Ahafo, Savannah, North East, Oti and Western North. Unused abbreviations such as `WN` or `SR` are not included.
 

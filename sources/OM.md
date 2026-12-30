@@ -1,7 +1,7 @@
 # Sources OM
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Oman
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Oman)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Oman)
 - https://francoplaque.fr/site_html/ressources/Oman.pdf
 - https://www.olavsplates.com/oman.html
 - https://globallicenseplates.com/en/countries/oman/region-codes/

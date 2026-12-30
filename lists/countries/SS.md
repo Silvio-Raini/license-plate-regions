@@ -28,7 +28,7 @@ Only the Italian Wikipedia mentions the two-digit codes `JO`, `LA`, `NB`, `UN`, 
 - `WS` is documented as a suspended series, but the state is not. Not assigned to Warrap or Western Equatoria.
 - Sudan Tribune wrote in 2011 that Central Equatoria begins with `EC`. All later sources name `CE`. `EC` not included.
 - Whether all ten states actually used the form `SS` plus abbreviation announced in 2008 is not proven for each state.
-- According to reports, the 28 states from 2015 did not receive their own series; the police rejected signs with the new state names.
+- According to reports, the 28 states from 2015 did not receive their own series; the police rejected plates with the new state names.
 
 ## Sources
 
@@ -58,8 +58,8 @@ Only the Italian Wikipedia mentions the two-digit codes `JO`, `LA`, `NB`, `UN`, 
 | SSCES | prefix | letters | Central Equatoria | Südsudan | no | Historical. In 2008, SSCES was announced by the traffic police director as the format. Later sources show predominantly CE for Central Equatoria. |
 | JO | prefix | letters | Jonglei | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. Other sources call SSJS for Jonglei. |
 | LA | prefix | letters | Lakes | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. In 2008, however, SSLS was announced. |
-| NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. The 2017 repeal calls NBGS. |
-| UN | prefix | letters | Upper Nile | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. The 2017 repeal calls US. |
+| NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Historical according to Italian Wikipedia, state series 2010–2015. The 2017 repeal names NBGS. |
+| UN | prefix | letters | Upper Nile | Südsudan | no | Historical according to Italian Wikipedia, state series 2010–2015. The 2017 repeal names UNS. |
 | US | prefix | letters | Unity | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. Not mentioned in the 2017 repeal notices. |
 | WA | prefix | letters | Warrap | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. Not mentioned in the 2017 repeal notices. |
 | WB | prefix | letters | Western Bahr el Ghazal | Südsudan | no | Historically according to Italian Wikipedia, state series 2010–2015. Not mentioned in the 2017 repeal notices. |

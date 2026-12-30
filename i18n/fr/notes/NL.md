@@ -10,12 +10,12 @@
 ## Cas particuliers
 
 - `A`, `E`, `H`, `K`, `L`, `N`, `P` signifient quelque chose de différent dans les deux systèmes.
-- Panneaux temporaires : selon Kentekenkennis, la division régionale était en vigueur de 1957/58 jusqu'au passage aux lettres mensuelles en 1998. Le Wikipédia allemand mentionne 1958-1978 ; Kentekenkennis est utilisé (plus détaillé, avec preuve de prescription).
-- La position de la lettre de zone a changé en fonction du type de bouclier ; L'enregistrement de données indique `prefix`.
+- Plaques temporaires : selon Kentekenkennis, la division régionale était en vigueur de 1957/58 jusqu'au passage aux lettres mensuelles en 1998. Le Wikipédia allemand mentionne 1958-1978 ; Kentekenkennis est utilisé (plus détaillé, avec preuve de prescription).
+- La position de la lettre de zone a changé en fonction du type de plaque ; L'enregistrement de données indique `prefix`.
 - Les plaques d'immatriculation d'un jour d'aujourd'hui utilisent des lettres similaires pour le **mois**, et non pour une région.
 
-## Lacunes / volontairement non enregistrées
+## Lacunes / volontairement non enregistré
 
 - Non géographique : `R` (Ministère ; étrangers et Néerlandais résidant à l'étranger), `X` (Export ; allocation centrale RDW pour les enseignes temporaires), `W`, `Z`, `CD`, militaire.
 - 1898-1905 : numéros nationaux sans lettres.
-- Selon la source, la division exacte du Flevoland pour les panneaux temporaires n'est pas certaine (uniquement à titre de référence pour `H`, `P`, `S`).
+- Selon la source, la division exacte du Flevoland pour les plaques temporaires n'est pas certaine (uniquement à titre de référence pour `H`, `P`, `S`).

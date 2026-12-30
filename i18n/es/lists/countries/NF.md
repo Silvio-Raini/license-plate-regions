@@ -22,7 +22,7 @@
 
 ## No registrado
 
-- Señales de moto y remolque con un `C`X líder: el `C` es un separador o símbolo tipo, la inscripción de área permanece `N·I`.
+- Señales de moto y remolque con un `C` líder: el `C` es un separador o símbolo tipo, la inscripción de área permanece `N·I`.
 - Administración `A` y `ADMR`, distribuidor `D`.
 
 ## Lagunas
@@ -45,5 +45,5 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | sí | Actualmente marcado N·I o N.I en la parte superior de las señales amarillas; el número de secuencia en sí es puramente numérico. Históricamente desde la Segunda Guerra Mundial hasta marzo de 1960 también como prefijo antes del número, se escribe NI y apilado. prefijo de posición porque el esquema no reconoce una banda superior. |
+| NI | prefix | letters | Norfolk Island | Norfolkinsel | sí | Actualmente marcado N·I o N.I en la parte superior de las placas amarillas; el número de secuencia en sí es puramente numérico. Históricamente desde la Segunda Guerra Mundial hasta marzo de 1960 también como prefijo antes del número, se escribe NI y apilado. prefijo de posición porque el esquema no reconoce una banda superior. |
 | N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Históricamente hasta marzo de 1960, formato N/I antes del número. Sólo documentado en dna.nl. |

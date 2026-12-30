@@ -2,5 +2,5 @@
 
 2 entrées, toutes deux actives.
 
-- J (standard) et JSY désignent Jersey dansection' Having.
-- Non compris: E (importations temporaires), JT (ection de Having (remorque), plaques de commerce.
+- Aucun code régional à l'intérieur de l'île. J (standard) et JSY désignent Jersey dans son ensemble.
+- Non inclus : E (importations temporaires), JT (remorques), plaques de concessionnaire.

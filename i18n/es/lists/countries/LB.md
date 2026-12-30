@@ -11,7 +11,7 @@
 # Líbano (LB)
 
 ## Sistema actual
-Desde 1998, el signo privado comienza con una letra latina de la oficina de admisión. La guía ROADPOL también muestra la letra árabe. La letra latina está en el conjunto de datos, la árabe es `notes`, por lo que la fuente lo menciona.
+Desde 1998, la placa privada comienza con una letra latina de la oficina de matriculación. La guía ROADPOL también muestra la letra árabe. La letra latina está en el conjunto de datos, la árabe es `notes`, por lo que la fuente lo menciona.
 
 ## Conjunto de datos
 - Activo: `B` Beirut, `Y` Aley, `G` Jounieh, `N` Nabatäa, `O` Ouzai, `S` Sidón, `T` Trípoli, `Z` Zahle.
@@ -40,12 +40,12 @@ Desde 1998, el signo privado comienza con una letra latina de la oficina de admi
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Beirut | Beirut | sí | Oficina de Admisiones de Beirut. El cartel también tiene la letra árabe ب. |
-| Y | prefix | letters | Aley | Mount Lebanon | sí | Oficina de Admisiones de Aley. Wikipedia y las placas de licencia globales mencionan Y. La lista de matriculas del mundo 2026 y la guía ROADPOL de 2023 no mencionan Y. No se proporciona una letra árabe para Y en las fuentes recuperadas. |
-| G | prefix | letters | Jounieh | Mount Lebanon | sí | Oficina de Admisiones de Jounieh. El letrero también tiene la letra árabe ج. |
-| N | prefix | letters | Nabatieh | Nabatieh | sí | Oficina de Admisiones de Nabatea. El letrero también tiene la letra árabe ن. |
-| O | prefix | letters | Ouzai | Mount Lebanon | sí | Oficina de admisión de Ouzai. El letrero también tiene la letra árabe و. |
-| S | prefix | letters | Sidon | South Lebanon | sí | Wikipedia y las placas de licencia globales atribuyen S a Sidón. La guía ROADPOL y las matriculasdelmundo llaman Sour/Tyre. Ambos lugares están en la gobernación del sur del Líbano. El letrero también tiene la letra árabe س. |
-| T | prefix | letters | Tripoli | North Lebanon | sí | Oficina de admisión de Trípoli. El letrero también tiene la letra árabe ط. |
+| B | prefix | letters | Beirut | Beirut | sí | Oficina de Matriculaciones de Beirut. La placa también tiene la letra árabe ب. |
+| Y | prefix | letters | Aley | Mount Lebanon | sí | Oficina de Matriculaciones de Aley. Wikipedia y las placas de licencia globales mencionan Y. La lista de matriculas del mundo 2026 y la guía ROADPOL de 2023 no mencionan Y. No se proporciona una letra árabe para Y en las fuentes recuperadas. |
+| G | prefix | letters | Jounieh | Mount Lebanon | sí | Oficina de Matriculaciones de Jounieh. La placa también tiene la letra árabe ج. |
+| N | prefix | letters | Nabatieh | Nabatieh | sí | Oficina de Matriculaciones de Nabatea. La placa también tiene la letra árabe ن. |
+| O | prefix | letters | Ouzai | Mount Lebanon | sí | Oficina de matriculación de Ouzai. La placa también tiene la letra árabe و. |
+| S | prefix | letters | Sidon | South Lebanon | sí | Wikipedia y las placas de licencia globales atribuyen S a Sidón. La guía ROADPOL y las matriculasdelmundo llaman Sour/Tyre. Ambos lugares están en la gobernación del sur del Líbano. La placa también tiene la letra árabe س. |
+| T | prefix | letters | Tripoli | North Lebanon | sí | Oficina de matriculación de Trípoli. La placa también tiene la letra árabe ط. |
 | K | prefix | letters | Baalbek | Baalbek-Hermel | no | globallicenseplates: código anterior para Baalbek, actualmente no en uso, Gobernación de Baalbek-Hermel. Wikipedia proporciona el mismo código y asigna Baalbek a la gobernación de Bekaa. Falta K en la guía ROADPOL 2023. |
-| Z | prefix | letters | Zahle | Beqaa | sí | Oficina de registro Pago. El letrero también tiene la letra árabe ز. |
+| Z | prefix | letters | Zahle | Beqaa | sí | Oficina de registro Pago. La placa también tiene la letra árabe ز. |

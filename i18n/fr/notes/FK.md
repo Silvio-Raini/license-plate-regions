@@ -8,6 +8,6 @@
 
 **Non enregistré:**
 - La Géorgie du Sud et les îles Sandwich du Sud ont leur propre code ISO GS.
-- Gaja décrit les panneaux indiquant « ISLAS MALVINAS » et les date de l'occupation argentine de 1982 à 1985. L'occupation a pris fin en juin 1982 ; la datation n'a donc pas été retenue. De tels panneaux ne seraient de toute façon pas des codes régionaux.
+- Gaja décrit les plaques indiquant « ISLAS MALVINAS » et les date de l'occupation argentine de 1982 à 1985. L'occupation a pris fin en juin 1982 ; la datation n'a donc pas été retenue. De tels plaques ne seraient de toute façon pas des codes régionaux.
 
-**Lacunes:** La page officielle des admissions décrit les frais et les formulaires, et non le format des personnages. Le format est basé sur Wikipedia, plateatlas, Danplate et Gaja.
+**Lacunes:** La page officielle des immatriculations décrit les frais et les formulaires, et non le format des caractères. Le format est basé sur Wikipedia, plateatlas, Danplate et Gaja.

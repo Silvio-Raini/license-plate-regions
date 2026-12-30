@@ -11,7 +11,7 @@
 # Israel (IL)
 
 ## Current system
-Since July 2017, eight-digit numbers without a region code. The last two digits are the serial number. ROADPOL writes that a region code does not exist. Residents of the annexed Golan Heights and Palestinian residents of East Jerusalem also receive yellow Israeli signs. The Golan Heights and East Jerusalem are controversial under international law.
+Since July 2017, eight-digit numbers without a region code. The last two digits are the serial number. ROADPOL writes that a region code does not exist. Residents of the annexed Golan Heights and Palestinian residents of East Jerusalem also receive yellow Israeli plates. The Golan Heights and East Jerusalem are controversial under international law.
 
 ## Dataset
 All 110 entries are historical.
@@ -21,7 +21,7 @@ All 110 entries are historical.
 
 ## Not recorded
 - `M` of the mandate, police `מ`, military `צ`, diplomats, postal numbers as their own codes.
-- The mandate identifier in Hebrew or Arabic transcription: the source describes changing spellings, not a fixed sign form.
+- The mandate identifier in Hebrew or Arabic transcription: the source describes changing spellings, not a fixed plate form.
 
 ## Gaps
 - For the six-digit numbers 1961-1979, the Hebrew Wikipedia only says that the number depended on the issuing district, with a reference to the source: “Document missing”. Collectors' information on the first digit contradicts each other (0–5 versus 2–4 for Tel Aviv; 6 and 9 for Jerusalem; 7–9 versus 7–8 for Haifa). These numbers are not included.
@@ -48,11 +48,11 @@ All 110 entries are historical.
 | HA | prefix | letters | Haifa | Israel | no | Historically British mandate, introduced in 1922, replaced from 1933 by the nationwide identifier M. Haifa District. The Hebrew Wikipedia gives the changeover in 1936. |
 | SM | prefix | letters | Shechem-Samaria | Israel | no | Historically British mandate, introduced in 1922, replaced from 1933 by the nationwide identifier M. Shechem-Samaria District. The mandate also included areas that are now part of the Palestinian territories. The Hebrew Wikipedia gives the changeover in 1936. |
 | GZ | prefix | letters | Gaza | Israel | no | Historically British mandate, introduced in 1922, replaced from 1933 by the nationwide identifier M. Gaza District. The mandate area also included what is now the Gaza Strip. The Hebrew Wikipedia gives the changeover in 1936. |
-| ים | prefix | letters | Jerusalem | Israel | no | Historically from 1949: Hebrew district identifier before the number. Associated name: ירושלים. |
-| ת | prefix | letters | Tel Aviv | Israel | no | Historically from 1949: Hebrew district identifier before the number. Associated name: תל אביב. |
+| ים | prefix | letters | Jerusalem | Israel | no | Historical from 1949: Hebrew district identifier before the number. Assigned name: ירושלים. |
+| ת | prefix | letters | Tel Aviv | Israel | no | Historical from 1949: Hebrew district identifier before the number. Assigned name: תל אביב. |
 | כ | prefix | letters | Haifa | Israel | no | Historically from 1949: Hebrew district identifier before the number. Associated name: כרמל, חיפה. |
 | נ | prefix | letters | Negev | Israel | no | Historically from 1949: Hebrew district identifier before the number. Associated name: נגב. The Hebrew Wikipedia does not mention this identifier; the vehicle history and a collector forum call נ for the Negev. |
-| ג | prefix | letters | Galilee | Israel | no | Historically from 1949: Hebrew district identifier before the number. Associated name: גליל. |
+| ג | prefix | letters | Galilee | Israel | no | Historical from 1949: Hebrew district identifier before the number. Assigned name: גליל. |
 | 00 | prefix | numbers | Tel Aviv | Israel | no | Historical allocation 1958: the first two digits of the five-digit number identified the Tel Aviv district. The block ranged from 00-101 to 59-999. Numbers 1 to 100 were reserved for the post office. |
 | 01 | prefix | numbers | Tel Aviv | Israel | no | Historical allocation 1958: the first two digits of the five-digit number identified the Tel Aviv district. The block ranged from 00-101 to 59-999. |
 | 02 | prefix | numbers | Tel Aviv | Israel | no | Historical allocation 1958: the first two digits of the five-digit number identified the Tel Aviv district. The block ranged from 00-101 to 59-999. |

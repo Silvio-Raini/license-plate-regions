@@ -1,11 +1,11 @@
 # Liechtenstein (LI)
 
-**Système:** White writing on a black background, `FL` (Principalité du Liechtenstein) and a number to 99999; Design like in Suisse.
+**Système :** Caractères blancs sur fond noir, `FL` (principauté de Liechtenstein) et un numéro jusqu'à 99999 ; présentation comme en Suisse.
 
 **Jeu de données:** vide (`[]`). Il n'y a pas et il n'y a pas de codes régionaux; les communautés ne peuvent pas être identifiées par la plaque d'immatriculation.
 
-## Constatations ## Notes
+## Remarques
 
-- `FL` représente l'ensemble du pays, pas une région. Si vous voulez utiliser `FL` comme une abréviation cantonale suisse, vous pouvez ajouter exactement une entrée.
-- Codes des pays précédents: `W` (système autrichien de 1906, en fait Vorarlberg), `L` (1915/1919 à 1924), depuis 1925 `FL`.
-- Les panneaux de vélo ont porté le code postal de la communauté de 1987 à 2011. Ce ne sont pas des plaques d'immatriculation et ne sont donc pas enregistrés.
+- `FL` désigne l'ensemble du pays, et non une région. Toute personne qui souhaite traiter `FL` comme une abréviation de canton suisse peut ajouter exactement une entrée.
+- Anciens identifiants nationaux : `W` (système autrichien à partir de 1906, en fait Vorarlberg), `L` (de 1915/1919 à 1924), `FL` depuis 1925.
+- Les plaques de vélo ont porté le code postal de la communauté de 1987 à 2011. Ce ne sont pas des plaques d'immatriculation et ne sont donc pas enregistrés.

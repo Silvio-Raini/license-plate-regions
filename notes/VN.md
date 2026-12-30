@@ -1,7 +1,7 @@
 # Vietnam (VN)
 
 ## Current system
-Approval by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). As of July 1, 2025, there are 34 provinces and centrally administered cities; the codes of the merged units remain valid and will be further assigned (Thông tư 51/2025/TT-BCA). First the code of the unit that has retained its name is assigned, then the remaining codes from low to high. Exception: An Giang scores 68 first.
+Registration by the Ministry of Public Security. The first two digits of the identifier are the province or city code (`position: prefix`, `code_type: numbers`). As of July 1, 2025, there are 34 provinces and centrally administered cities; the codes of the merged units remain valid and will be further assigned (Thông tư 51/2025/TT-BCA). First the code of the unit that has retained its name is assigned, then the remaining codes from low to high. Exception: An Giang scores 68 first.
 
 ## Dataset
 - 80 active geographic codes (11-99 excluding 13, 42, 44, 45, 46, 80, 87, 91, 96).

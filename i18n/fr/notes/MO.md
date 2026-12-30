@@ -10,8 +10,8 @@ Un dispositif pour l'ensemble du territoire, délivré aujourd'hui par la Direct
 ## Non enregistré
 - Séries en cours `MA` – `MZ` et `AA` suiv.
 - `CM` (cyclomoteur), `EX`/`ES` (échantillon et revendeur), `ZA` (Armée populaire de libération), `HK` (véhicules de Hong Kong), `T` actuel (importation temporaire).
-- Les panneaux transfrontaliers métropolitains `粤Z·…澳` sont dans le fichier CN.
+- Les plaques transfrontalières métropolitains `粤Z·…澳` sont dans le fichier CN.
 
 ## Lacunes
 - Il n'existe pas de préfixe historique propre pour Coloane.
-- L'année de fin exacte des panneaux Taipa n'est documentée que comme « années 1960 ».
+- L'année de fin exacte des plaques Taipa n'est documentée que comme « années 1960 ».

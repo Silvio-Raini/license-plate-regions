@@ -28,9 +28,9 @@ Since the 2018 series, the first letter of passenger cars has indicated the regi
 - Conduction stickers.
 
 ## Gaps
-- The 2014 series printed the region below; Only NCR and REGION 12 are documented photographically. The exact spelling of the other regions (e.g. REGION 1, CAR, REGION 4A) has not been checked on a sign photo and is therefore not included.
-- The complete list of area codes 1933-1960 is missing; Only Manila = 1 is occupied.
-- Place names at the bottom of signs until 1976 and place prefixes such as PS for Pasay are not fully documented.
+- The 2014 series printed the region below; Only NCR and REGION 12 are documented photographically. The exact spelling of the other regions (e.g. REGION 1, CAR, REGION 4A) has not been checked on a plate photo and is therefore not included.
+- The complete list of area codes 1933-1960 is missing; Only Manila = 1 is documented.
+- Place names at the bottom of plates until 1976 and place prefixes such as PS for Pasay are not fully documented.
 - Sources formulate differently whether W currently also applies to cars in Central Luzon. AutoIndustriya (2023) mentions W alongside C and R for Region 3; the English Wikipedia describes the new allocation for motorcycles. The entry is active, the vehicle class remains open.
 - For motorcycles, the region letter is not always at the beginning (formats like 123ABC). The entries are listed as `prefix` because the car format ABC 1234 has the letter at the front; Wikipedia says that on motorcycles the first letter counts regardless of its position.
 
@@ -82,31 +82,31 @@ Since the 2018 series, the first letter of passenger cars has indicated the regi
 | Y | prefix | letters | Central Visayas | Philippinen | no | Historical 2004–2014. |
 | Z | prefix | letters | Caraga | Philippinen | yes | Since 2016/2018. |
 | Z | prefix | letters | Metro Manila | Philippinen | no | Historical 2005–2009. |
-| A | embedded | letters | Ilocos Region | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| B | embedded | letters | Cagayan Valley | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| C | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| D | embedded | letters | Calabarzon | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| E | embedded | letters | Bicol Region | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| F | embedded | letters | Western Visayas | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| G | embedded | letters | Central Visayas | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| H | embedded | letters | Eastern Visayas | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| I | embedded | letters | Ilocos Region | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| K | embedded | letters | Northern Mindanao | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| L | embedded | letters | Davao Region | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| M | embedded | letters | Soccsksargen | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| N | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government signs, example SNA; first letter S |
-| O | embedded | letters | Calabarzon | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| P | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| Q | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| R | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| T | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| U | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| V | embedded | letters | Mimaropa | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| W | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| X | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| Y | embedded | letters | Cordillera Administrative Region | Philippinen | yes | Second letter on government signs since 2024; first letter S |
-| Z | embedded | letters | Caraga | Philippinen | yes | Second letter on government signs since 2024; first letter S |
+| A | embedded | letters | Ilocos Region | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| B | embedded | letters | Cagayan Valley | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| C | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| D | embedded | letters | Calabarzon | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| E | embedded | letters | Bicol Region | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| F | embedded | letters | Western Visayas | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| G | embedded | letters | Central Visayas | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| H | embedded | letters | Eastern Visayas | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| I | embedded | letters | Ilocos Region | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| K | embedded | letters | Northern Mindanao | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| L | embedded | letters | Davao Region | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| M | embedded | letters | Soccsksargen | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| N | embedded | letters | Metro Manila | Philippinen | yes | Since 2024, second letter on government plates, example SNA; first letter S |
+| O | embedded | letters | Calabarzon | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| P | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| Q | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| R | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| T | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| U | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| V | embedded | letters | Mimaropa | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| W | embedded | letters | Central Luzon | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| X | embedded | letters | Metro Manila | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| Y | embedded | letters | Cordillera Administrative Region | Philippinen | yes | Second letter on government plates since 2024; first letter S |
+| Z | embedded | letters | Caraga | Philippinen | yes | Second letter on government plates since 2024; first letter S |
 | NCR | suffix | letters | Metro Manila | Philippinen | no | Historical series 2014: Region abbreviation under the number. Photo ZKY 932 and TGM 803. |
 | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | no | Historical series 2014: imprint under the number. Photo ABV 1463. |
 | 01 | prefix | numbers | Ilocos Region | Philippinen | yes | First two digits of the MV file number; temporarily as a temporary number for public commercial vehicles. |

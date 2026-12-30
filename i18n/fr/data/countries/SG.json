@@ -1,4 +1,4 @@
 [
-  {"country_code": "SG", "code": "PU", "position": "prefix", "code_type": "letters", "region_name": "Pulau Ubin", "parent_region": "Singapur", "is_active": true, "notes": "Obligatoire pour tous les véhicules de l'île de Pulau Ubin depuis le 1er février 2001 (panneau vert, écriture blanche)."},
-  {"country_code": "SG", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Singapore", "parent_region": "Straits Settlements", "is_active": false, "notes": "Historiquement: S était initialement pour Singapour. Aujourd'hui S se réfère uniquement à la classe de véhicule (véhicule privé)."}
+  {"country_code": "SG", "code": "PU", "position": "prefix", "code_type": "letters", "region_name": "Pulau Ubin", "parent_region": "Singapur", "is_active": true, "notes": "Depuis le 01.02.2001, obligatoire pour tous les véhicules sur l'île de Pulau Ubin (plaque verte, caractères blancs)."},
+  {"country_code": "SG", "code": "S", "position": "prefix", "code_type": "letters", "region_name": "Singapore", "parent_region": "Straits Settlements", "is_active": false, "notes": "Historique : S signifiait à l'origine Singapour. Aujourd'hui, S ne désigne que la catégorie de véhicule (véhicule privé)."}
 ]

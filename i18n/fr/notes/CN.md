@@ -6,7 +6,7 @@ Depuis la série de 1992 (au niveau national depuis 1994, norme GA 36): le premi
 ## Jeu de données
 - Codes courants du formulaire caractère provincial plus lettre, plus `琼C·XS`, la série de motos de Shanghai et les caractères finaux `港` et `澳`.
 - Historique : noms provinciaux complets de la série de 1986, les codes frontaliers `广东02` et `广东03`, et les codes provinciaux à deux chiffres 1960-1986 incluant les suppléments plus 30 (à partir de 1975) et plus 60 (à partir de 1983).
-- O, plus `京D`, `京V`, `辽V`, `湘S`), ainsi que des codes qui, selon Wikipédia chinoise, n'ont jamais été émis (`冀K`, `冀L`, `冀M`, `冀P`, `冀Q`, `冀S`, `晋G`).
+- Exclus : police, armée, diplomates, plaques provisoires, séries des autorités et des étrangers (le plus souvent la lettre O, ainsi que par exemple `京D`, `京V`, `辽V`, `湘S`), de même que les codes qui, selon Wikipédia en chinois, n'ont jamais été émis (`冀K`, `冀L`, `冀M`, `冀P`, `冀Q`, `冀S`, `晋G`).
 - `黑R` indique le système agricole d'État (Nongken) et non un emplacement; par conséquent, non inclus.
 - `甘O` était une série spéciale de police, n'a plus été émise en 2013 et a été transformée en plaques civiles ordinaires ; non inclus comme code spécial.
 
@@ -19,6 +19,6 @@ Depuis la série de 1992 (au niveau national depuis 1994, norme GA 36): le premi
 ## Lacunes
 - Les codes de position à deux chiffres de la série 1986 ne sont ni complets ni uniformes ; seuls les noms des provinces et les deux codes frontaliers sont enregistrés.
 - Dans plusieurs provinces, le premier chiffre du numéro de séquence identifie un comté (notamment Changchun, Guangzhou, Changsha, Baise). Il manque une liste officielle complète.
-- Les plaques de tracteur utilisent le nom complet de la province et une lettre. Les codes réels attribués par ville n'ont pas été récupérés sous forme de liste complète des panneaux.
+- Les plaques de tracteur utilisent le nom complet de la province et une lettre. Les codes réels attribués par ville n'ont pas été récupérés sous forme de liste complète des plaques.
 - Kunyu : page de la ville, Wikipédia chinois et nom de la carte de données `新R`. Le Wikipedia anglais dit `新S`. Seul `新R` est enregistré.
-- Hainan avant 1988 et son propre code civil après la fondation de la province ne sont pas documentés comme liste de signes.
+- Hainan avant 1988 et son propre code civil après la fondation de la province ne sont pas documentés comme liste de plaques.

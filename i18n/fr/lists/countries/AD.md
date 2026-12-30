@@ -12,14 +12,14 @@
 
 **Actuellement:** Une lettre et quatre chiffres, à l'échelle nationale ; pas de marquage des paroisses.
 
-**Historique:** Première série « AND 1234 ». Aucun code de région occupé, donc `[]`.
+**Historique:** Première série « AND 1234 ». Aucun code de région attesté, donc `[]`.
 
 ## Sources
 
 # Sources AD
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Andorra
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_andorrane
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Andorra
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_andorrane
 
 ## Codes
 

@@ -1,4 +1,4 @@
 [
-  {"country_code": "SH", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Ascension Island", "parent_region": "St. Helena, Ascension und Tristan da Cunha", "is_active": true, "notes": "Prefijo de los signos ordinarios de Ascensión, seguido de numerales. La propia Santa Elena sólo utiliza números, sin letras isleñas."},
+  {"country_code": "SH", "code": "A", "position": "prefix", "code_type": "letters", "region_name": "Ascension Island", "parent_region": "St. Helena, Ascension und Tristan da Cunha", "is_active": true, "notes": "Prefijo de las placas ordinarias de Ascensión, seguido de numerales. La propia Santa Elena sólo utiliza números, sin letras isleñas."},
   {"country_code": "SH", "code": "TDC", "position": "prefix", "code_type": "letters", "region_name": "Tristan da Cunha", "parent_region": "St. Helena, Ascension und Tristan da Cunha", "is_active": true, "notes": "Prefijo desde 1969, también escrito T.D.C. Hasta tres dígitos. Una serie para toda la isla."}
 ]

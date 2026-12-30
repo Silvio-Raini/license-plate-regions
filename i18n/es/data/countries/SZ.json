@@ -3,6 +3,6 @@
   {"country_code": "SZ", "code": "L", "position": "suffix", "code_type": "letters", "region_name": "Lubombo", "parent_region": "Eswatini", "is_active": true, "notes": "Última letra del formato actual desde 2010. Capital regional Siteki."},
   {"country_code": "SZ", "code": "M", "position": "suffix", "code_type": "letters", "region_name": "Manzini", "parent_region": "Eswatini", "is_active": true, "notes": "Última letra del formato actual desde 2010, ejemplo JSD 136 AM."},
   {"country_code": "SZ", "code": "S", "position": "suffix", "code_type": "letters", "region_name": "Shiselweni", "parent_region": "Eswatini", "is_active": true, "notes": "Última letra del formato actual desde 2010. Capital regional Nhlangano."},
-  {"country_code": "SZ", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Hhohho", "parent_region": "Eswatini", "is_active": false, "notes": "Histórico. dna.nl: última carta para Hhohho alrededor de 1994-2010, capital regional Pigg's Peak."},
-  {"country_code": "SZ", "code": "N", "position": "suffix", "code_type": "letters", "region_name": "Manzini", "parent_region": "Eswatini", "is_active": false, "notes": "Histórico. dna.nl: última carta de Manzini alrededor de 1996-2010."}
+  {"country_code": "SZ", "code": "G", "position": "suffix", "code_type": "letters", "region_name": "Hhohho", "parent_region": "Eswatini", "is_active": false, "notes": "Histórico. dna.nl: última letra para Hhohho alrededor de 1994-2010, capital regional Pigg's Peak."},
+  {"country_code": "SZ", "code": "N", "position": "suffix", "code_type": "letters", "region_name": "Manzini", "parent_region": "Eswatini", "is_active": false, "notes": "Histórico. dna.nl: última letra de Manzini alrededor de 1996-2010."}
 ]

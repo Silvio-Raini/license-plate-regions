@@ -8,7 +8,7 @@
 
 - La ville de Corozal utilise la même abréviation CZL que le quartier.
 - San Ignacio et Santa Elena apparaissent ensemble sur la plaque Twin Towns : SI à gauche, SE à droite.
-- dna.nl assimile BZ à Belize City et appelle CRZ le vieux Corozal. Wikipédia et les plaques d'immatriculation mondiales distinguent le district BZ et la ville de Colombie-Britannique. Cette distinction a été adoptée. CRZ est uniquement disponible sur dna.nl et est marqué comme historique et simplement documenté.
+- dna.nl assimile BZ à Belize City et appelle CRZ le vieux Corozal. Wikipédia et les plaques d'immatriculation mondiales distinguent le district BZ et la ville BC. Cette distinction a été adoptée. CRZ est uniquement disponible sur dna.nl et est marqué comme historique et simplement documenté.
 - LPGA 2023 ne répertorie qu'une partie des codes et ne constitue pas la base de la liste.
 
 ## Lacunes

@@ -4,7 +4,7 @@
 
 ## Great Britain (433 current + 4 historical abbreviations)
 - Format since 09/2001: `AB12 CDE`. The first two letters are region and registration district (`prefix`), the number is the time period, the rest are random.
-- Allocation follows DVLA leaflet INF104 (Section 05). `region_name` = Location according to DVLA, `parent_region` = Region of the first letter (K ​​has no name).
+- Allocation follows DVLA leaflet INF104 (Section 05). `region_name` = Location according to DVLA, `parent_region` = Region of the first letter (K has no name).
 - The DVLA offices closed in 2013; the abbreviations continue to apply as region information.
 - Not assigned and therefore not included: FO, FU, NF, MN (reserved for the Isle of Man). I, Q, Z never appear in abbreviations.
 - 21 abbreviations are reserved only for the DVLA special sale (marked in `notes`; source not official).

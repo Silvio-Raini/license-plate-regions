@@ -1,12 +1,12 @@
 # Mali (ML)
 
-**Actual:** Arrêté n° 2023-5150 del 29 de diciembre de 2023, publicado en el Journal officiel no. 08 de 12 de abril de 2024. Nuevos carteles desde el 22 de septiembre de 2024. Formato `AA 001 AA`, arriba a la derecha el cinturón regional, incluido el distrito o círculo.
+**Actual:** Arrêté n° 2023-5150 del 29 de diciembre de 2023, publicado en el Journal officiel no. 08 de 12 de abril de 2024. Nuevas placas desde el 22 de septiembre de 2024. Formato `AA 001 AA`, arriba a la derecha el cinturón regional, incluido el distrito o círculo.
 
-**Regionssigles:** 20 códigos de `BKO` a `BGA`, en el Arrêté y en la Wikipedia francesa lo mismo.
+**Siglas regionales:** 20 códigos de `BKO` a `BGA`, en el Arrêté y en la Wikipedia francesa lo mismo.
 
 **Bamako:** Distritos `A1` a `A7`. Un ejemplo de ministerio escribe `A03`. La ortografía rellenada no se incluye como un código separado.
 
-**Círculos:** El arrêté llama al rango `C01` a `C20`, pero sin nombres. Un ejemplo es `KAY CO2`.
+**Cercles:** El Arrêté indica el rango `C01` a `C20`, pero ningún nombre. Un ejemplo indica `KAY CO2`. Sin lista de nombres no hay entradas de cercles.
 
 **Vélomoteurs:** Número de región líder, Bamako con `D`. Los números del 2 al 20 se asignan al número de tabla de la misma regla. El número 1 aparece sólo como ejemplo sin nombre de región y, por lo tanto, no figura como código Vélomoteur actual.
 

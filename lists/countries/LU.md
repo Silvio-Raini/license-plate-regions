@@ -10,11 +10,11 @@
 
 # Luxembourg (LU)
 
-**System:** Black on yellow, running series of 2 letters and 4 digits (mopeds: 2 digits); in addition desired numbers with 4 or 5 digits.
+**System:** Black on yellow, sequential series of 2 letters and 4 digits (mopeds: 2 digits); in addition, personalized numbers with 4 or 5 digits. Issued nationwide (SNCA), tied to the holder since 2023. The letters have no geographic meaning.
 
 **Dataset:** blank (`[]`). There were never any regional codes.
 
-## s ## Notes
+## Notes
 
 - Older formats (5 digits, 1 letter + 4 digits, 2 letters + 3 digits) are also without regional reference.
 - Special series (`AA` State, `CD` Diplomats, `P` Chamber of Deputies, etc.) are not geographical.
@@ -26,7 +26,7 @@
 - https://guichet.public.lu/fr/citoyens/transport/transports-individuels/vehicule-motorise/immatriculer-vehicule/numero-immatriculation.html (official)
 - https://snca.public.lu/dam-assets/publications/imm/Aspect-des-plaques.pdf (official)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Luxembourg
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Luxemburg
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Luxemburg)
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_luxembourgeoise
 
 ## Codes

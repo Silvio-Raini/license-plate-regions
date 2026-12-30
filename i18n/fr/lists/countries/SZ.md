@@ -14,35 +14,35 @@
 
 **Historique:**
 - Avant 1980 : `SD` plus chiffres, sans quartier.
-- Identifié - 1980-2011 : `SD` + trois chiffres + deux lettres. Le Wikipédia anglais indique que les lettres finales désignaient initialement le district et ont ensuite été attribuées au hasard.
+- 1980–2011 : `SD` + trois chiffres + deux lettres. Le Wikipédia en anglais indique que les lettres finales désignaient au début le district et ont ensuite été émises au hasard. Les paires de lettres concrètes de cette phase ne sont pas attestées.
 - Pour la période allant jusqu'à 2010, dna.nl mentionne les lettres finales `G` (Hhohho, vers 1994-2010) et `N` (Manzini, vers 1996-2010) ainsi que `H`, `L`, `M`, `S`. `K` et `T` ont été attribués mais non utilisés.
 
 **Non enregistré:** `GSD`/`GTS` (Gouvernement), diplomates, signes royaux, marque de souhait avec `SD` à la fin.
 
-**lacunes**
+**Lacunes:**
 - Les codes de district à deux lettres de la série jaune 1980-2011 sont manquants.
-- NamWheels nomme `HD`, `LD`, `MD` et `SD` comme codes de district ; `SD` y entre en collision avec le panneau.
-- Il n'est pas documenté si `G` et `N` apparaissent toujours sur les panneaux depuis 2010 ; ils sont répertoriés comme historiques.
+- NamWheels cite `HD`, `LD`, `MD` et `SD` comme codes de district ; `SD` y entre en conflit avec l'indicatif du pays. Non repris faute de deuxième source.
+- Il n'est pas documenté si `G` et `N` apparaissent toujours sur les plaques depuis 2010 ; ils sont répertoriés comme historiques.
 
 ## Sources
 
 # Sources SZ (consulté le 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
 - https://globallicenseplates.com/en/countries/eswatini/region-codes/
 - https://www.dna.nl/swaziland2.htm
 - http://authorandbookinfo.com/kingkong/where/sd.htm
 - https://openvan.camp/en/license-plates/eswatini
-- -https://www.namwheels.com/old-south-african-license-plates/
+- https://www.namwheels.com/old-south-african-license-plates/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | H | suffix | letters | Hhohho | Eswatini | oui | Dernière lettre du format actuel depuis 2010, exemple JSD 136 AH. Capitale régionale Mbabane. |
-| L | suffix | letters | Lubombo | Eswatini | oui | Dernière lettre du format actuel depuis 2010. capitale régionale Siteki. |
+| L | suffix | letters | Lubombo | Eswatini | oui | Dernière lettre du format actuel depuis 2010. Capitale régionale Siteki. |
 | M | suffix | letters | Manzini | Eswatini | oui | Dernière lettre du format actuel depuis 2010, exemple JSD 136 AM. |
-| S | suffix | letters | Shiselweni | Eswatini | oui | Dernière lettre du format actuel depuis 2010. capitale régionale Nhlangano. |
-| G | suffix | letters | Hhohho | Eswatini | non | Historique. dna.nl: dernière lettre pour Hhohho vers 1994–2010, pic de la capitale régionale Pig. |
-| N | suffix | letters | Manzini | Eswatini | non | Historique. dna.nl: dernière lettre pour Manzini vers 1996–2010. |
+| S | suffix | letters | Shiselweni | Eswatini | oui | Dernière lettre du format actuel depuis 2010. Capitale régionale Nhlangano. |
+| G | suffix | letters | Hhohho | Eswatini | non | Historique. dna.nl : dernière lettre pour Hhohho vers 1994–2010, capitale régionale Pigg's Peak. |
+| N | suffix | letters | Manzini | Eswatini | non | Historique. dna.nl : dernière lettre pour Manzini vers 1996–2010. |

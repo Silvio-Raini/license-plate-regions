@@ -1,6 +1,6 @@
 # Cameroon (CM)
 
-**Current:** Since 1985, two letters at the beginning of the sign stand for one of the ten regions. The codes are still active. In 2008 the provinces were renamed regions; the codes remained the same.
+**Current:** Since 1985, two letters at the beginning of the plate stand for one of the ten regions. The codes are still active. In 2008 the provinces were renamed regions; the codes remained the same.
 
 **Historical:** Before 1985 one or two initials. `C` was valid for Center-Sud until 1976, then `CS`. Europlate calls the series from 1963/64 with `W` Western Region Buea, `N` Northern Region Garoua and `C` Central Region. According to rendszam.guru, `W` stood for the joint North-West and South-West Province.
 

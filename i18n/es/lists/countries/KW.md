@@ -11,10 +11,10 @@
 # Kuwait (KW)
 
 ## Sistema actual
-Desde el 3 de febrero de 2007, sistema nacional sin nombres de gobernaciones. Las placas privadas llevan `دولة الكويت`, un número de administración y el número de serie. KUNA informó el 9 de febrero de 2007 que los nuevos carteles tenían como objetivo eliminar la distinción entre gobernaciones. El número administrativo (1-99) identifica la clase de vehículo, no un área.
+Desde el 3 de febrero de 2007, sistema nacional sin nombres de gobernaciones. Las placas privadas llevan `دولة الكويت`, un número de administración y el número de serie. KUNA informó el 9 de febrero de 2007 que las nuevas placas tenían como objetivo eliminar la distinción entre gobernaciones. El número administrativo (1-99) identifica la clase de vehículo, no un área.
 
 ## Conjunto de datos
-Seis nombres históricos de gobernaciones en la serie de diciembre de 1996, todos `is_active: false`. Una crónica kuwaití da los seis nombres y dice que el campo 2 lleva el nombre de la gobernación. La guía ROADPOL muestra el nombre en la parte superior izquierda y enumera las mismas seis gobernaciones. Los nuevos carteles sin nombres de gobernaciones se publicaron a partir de febrero de 2007; Las señales más antiguas podrían permanecer en el tráfico.
+Seis nombres históricos de gobernaciones en la serie de diciembre de 1996, todos `is_active: false`. Una crónica kuwaití da los seis nombres y dice que el campo 2 lleva el nombre de la gobernación. La guía ROADPOL muestra el nombre en la parte superior izquierda y enumera las mismas seis gobernaciones. Las nuevas placas sin nombres de gobernaciones se publicaron a partir de febrero de 2007; Las placas más antiguas podrían permanecer en el tráfico.
 
 ## No registrado
 - Números de clase 1-99, policía, gobierno, militar, diplomático, exportación, aduanas.
@@ -41,9 +41,9 @@ Seis nombres históricos de gobernaciones en la serie de diciembre de 1996, todo
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| العاصمة | prefix | letters | Al Asimah | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en el cartel. Gobernación de la Capital. |
-| حولي | prefix | letters | Hawalli | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en el cartel. Foto de una serie de 1995 a 2007 que muestra a حولي. |
-| الأحمدي | prefix | letters | Al Ahmadi | Kuwait | no | Histórico de diciembre de 1996 a febrero de 2007: nombre de la gobernación en la parte superior del cartel. |
-| الفروانية | prefix | letters | Al Farwaniyah | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en el cartel. |
-| الجهراء | prefix | letters | Al Jahra | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en el cartel. La guía ROADPOL escribe الجهرة; la ortografía habitual de la gobernación es الجهراء. |
-| مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en el cartel. |
+| العاصمة | prefix | letters | Al Asimah | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en la placa. Gobernación de la Capital. |
+| حولي | prefix | letters | Hawalli | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en la placa. Foto de una serie de 1995 a 2007 que muestra a حولي. |
+| الأحمدي | prefix | letters | Al Ahmadi | Kuwait | no | Histórico de diciembre de 1996 a febrero de 2007: nombre de la gobernación en la parte superior de la placa. |
+| الفروانية | prefix | letters | Al Farwaniyah | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en la placa. |
+| الجهراء | prefix | letters | Al Jahra | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en la placa. La guía ROADPOL escribe الجهرة; la ortografía habitual de la gobernación es الجهراء. |
+| مبارك الكبير | prefix | letters | Mubarak Al-Kabeer | Kuwait | no | Histórico Diciembre de 1996 a febrero de 2007: Nombre de la Gobernación en la placa. |

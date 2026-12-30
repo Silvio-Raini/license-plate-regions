@@ -12,18 +12,18 @@
 
 **Résultat:** `[]`. Pas de plaques d'immatriculation, pas de code régional.
 
-**Contexte :** Territoire extérieur australien inhabité et réserve naturelle stricte sans route. Les véhicules ne peuventLand être conduits qu'avec leur permission.
+**Contexte :** territoire extérieur australien inhabité et réserve naturelle intégrale sans routes. Les véhicules ne peuvent y circuler qu'avec une autorisation.
 
-**Lacunes:** Aucune déclaration officielle n'a été trouvée spécifiquement concernant les plaques d'immatriculation sur les véhiculesLand.
+**Lacunes:** aucune déclaration officielle trouvée concernant spécifiquement les plaques des véhicules d'expédition.
 
 ## Sources
 
 # Sources HM
 
-- -http://www.worldlicenseplates.com/general/XX_XREG.html
-- XXOLD0XX
-- https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/epub/OEBPS/document_2/document_2.html (plan de gestion : pas de routes)
-- XXOLD0XX
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Heard_Island_and_McDonald_Islands
+- https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/epub/OEBPS/document_2/document_2.html (plan de gestion : aucune route)
+- https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/
 
 ## Codes
 

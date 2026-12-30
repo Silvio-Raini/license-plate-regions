@@ -1,16 +1,16 @@
 # R.A.S. chinoise de Hong Kong (HK)
 
 ## Système actuel
-Le système du département des transports, indépendant de la Chine continentale et de Macao. Indicatifs communs: deux lettres et un nombre, consécutifs pour toute la région. Les lettres n'indiquent pas les districts. Hong Kong est une région administrative spéciale de la République populaire de Chine depuis 1997.
+Système propre du département des Transports, indépendant de la Chine continentale et de Macao. Plaques ordinaires : deux lettres et un nombre, attribués de façon consécutive pour l'ensemble du territoire. Les lettres ne désignent pas de districts. Hong Kong est depuis 1997 une région administrative spéciale de la République populaire de Chine.
 
 ## Jeu de données
-- `DB` : préfixe géographique du permis de véhicule du village à Discovery Bay.
-- `HK`: préfixe historique 1949-1960, qui a marqué Hong Kong dans son ensemble.
+- `DB` : préfixe géographique du permis de véhicule de village à Discovery Bay.
+- `HK` : préfixe historique 1949–1960, qui désignait Hong Kong dans son ensemble.
 
 ## Non enregistré
-- `VV` (Véhicule de village) : s'applique à plusieurs îles et à d'autres endroits, et non à un seul code régional.
-- Gouvernement, police, armée (`ZG`) et préfixes spéciaux (`AM`, `LC`, `A`, `F`).
-- Les panneaux transfrontaliers continentaux `粤Z·…港` appartiennent au système de la République populaire et sont dans le dossier CN.
+- `VV` (Village Vehicle) : s'applique à plusieurs îles et à d'autres localités, ce n'est pas un code régional unique.
+- Préfixes gouvernementaux, de police, militaires (`ZG`) et spéciaux (`AM`, `LC`, `A`, `F`).
+- Les plaques transfrontalières du continent `粤Z·…港` relèvent du système de la République populaire et figurent dans le fichier CN.
 
 ## Lacunes
-- Le département Represent exige un certificat de l'administration locale pour Discovery Bay. Le Cap. 374NLand exige le numéro d'approbation visible et ne mentionne pas le préfixe Euromed `DB`.
+- Wikipédia en chinois indique `DB` comme préfixe habituel. Le département des Transports exige pour Discovery Bay une attestation de l'administration locale. Le Cap. 374N exige que le numéro d'autorisation soit visible et ne mentionne pas le préfixe `DB`.

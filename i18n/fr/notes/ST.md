@@ -8,7 +8,7 @@ Les signes ordinaires commencent par le préfixe du pays `STP`, suivi de deux pa
 
 ## Historique
 
-À partir de 1940 environ, les panneaux portaient `ST` ou `S.T.P.` et un numéro de série. Les deux abréviations font référence à l'ensemble de la zone. Un code distinct pour Príncipe n'est pas documenté dans les sources récupérées. Les panneaux gouvernementaux sur fond rouge ne sont pas des codes régionaux et ne sont pas enregistrés.
+À partir de 1940 environ, les plaques portaient `ST` ou `S.T.P.` et un numéro de série. Les deux abréviations font référence à l'ensemble de la zone. Un code distinct pour Príncipe n'est pas documenté dans les sources récupérées. Les plaques gouvernementales sur fond rouge ne sont pas des codes régionaux et ne sont pas enregistrés.
 
 ## Lacunes
 

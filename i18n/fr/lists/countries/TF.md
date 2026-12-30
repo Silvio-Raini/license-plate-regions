@@ -10,9 +10,9 @@
 
 # Terres australes françaises (TF)
 
-Identifiez 2 entrées, toutes deux historiques : `K` et `KER`.
+2 entrées, toutes deux historiques : `K` et `KER`.
 
-**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les panneaux viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucun nouveau panneau n’est désormais émis. Cela n'a pas pu être confirmé.
+**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les plaques viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucune nouvelle plaque n’est désormais émis. Cela n'a pas pu être confirmé.
 
 **Historique:**
 - `K 000` : fin des années 1960/début des années 1970. K = Kerguelen.
@@ -33,10 +33,10 @@ Identifiez 2 entrées, toutes deux historiques : `K` et `KER`.
 
 # Sources TF
 
-- -https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html
 - http://stni.free.fr/outre_mer/TAAF/TAAFphotos.html (Photos K 102, KER CS 1301, KER MR 1289, 1309 ST KER revues)
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://globallicenseplates.com/fr/countries/french-southern-and-antarctic-lands/
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1g0rsq0/savoie_73_france_plus_local_plates_through/
 - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041887883
@@ -46,5 +46,5 @@ Identifiez 2 entrées, toutes deux historiques : `K` et `KER`.
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, documenté pour la fin des années 1960/début des années 1970. Format K 000 (premier chiffre = type de current) ; parc intérieur à Port-aux-Français. |
-| KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, années 1980 au milieu des années 1990. Format par exemple B. KER CS 0000 ou KER MR 0000 whether (0000 ST KER). |
+| K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, attesté pour la fin des années 1960/le début des années 1970. Format K 000 (premier chiffre = type de véhicule) ; flotte interne à Port-aux-Français. |
+| KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, des années 1980 au milieu des années 1990. Format p. ex. KER CS 0000 ou KER MR 0000 ; également placé à la fin (0000 ST KER). |

@@ -13,7 +13,7 @@
 - VK (Újvidék) instead of a double VI; NF (Sepsiszentgyörgy, Bus) instead of MP; CY omitted for the Budapest area (probably CU). AQ and BQ, which only follow from area information, are missing.
 - The later use of C and J series for Budapest is in `notes`, without a second entry.
 
-**gaps**
+**Gaps:**
 - Single-letter codes for state vehicles 1933–1945 (district-related), military, police and postal codes are excluded as government license plates.
 - C for Croatia-Slavonia (1910) and an uncertain M (Miskolc) are only insufficiently documented and are missing.
 - Multiple 1933 codes rely on a single source (e.g. AX, VK).

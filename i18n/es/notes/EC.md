@@ -7,7 +7,7 @@
 **Casos especiales:**
 - La segunda letra indica el tipo de uso, no la región.
 - Según el art. 125, las placas de motocicletas vigentes se expiden a nivel nacional sin letras provinciales. En 2007, las placas de las motocicletas todavía llevaban la letra provincial.
-- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, cartas gubernamentales en segundo lugar.
+- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segundo lugar.
 - El escudo de la Comisión de Tránsito del Guayas en escudos del Guayas no es un código separado.
 
 **Lagunas:**

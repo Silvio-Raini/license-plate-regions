@@ -25,14 +25,14 @@ Eight historical district codes in the series from 1986, all `is_active: false`.
 
 ## Gaps
 - For al-Wusta and az-Zahira, the German Wikipedia mentions a question mark in the district table. A historical code is not documented.
-- It has not been officially confirmed whether the first letter of today's private signs still reliably shows the region.
+- It has not been officially confirmed whether the first letter of today's private plates still reliably shows the region.
 
 ## Sources
 
 # Sources OM
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Oman
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Oman)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Oman)
 - https://francoplaque.fr/site_html/ressources/Oman.pdf
 - https://www.olavsplates.com/oman.html
 - https://globallicenseplates.com/en/countries/oman/region-codes/
@@ -42,7 +42,7 @@ Eight historical district codes in the series from 1986, all `is_active: false`.
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | embedded | letters | Muscat | Oman | no | Historical series from 1986 to 2001, old signs valid until the end of February 2002: district code in the middle. Muscat. |
+| A | embedded | letters | Muscat | Oman | no | Historical series from 1986 to 2001, old plates valid until the end of February 2002: district code in the middle. Muscat. |
 | B | embedded | letters | Batinah | Oman | no | Historical to 2001: District code in the middle. Al Batinah, capital of Sohar. |
 | D | embedded | letters | Dhakhiliya | Oman | no | Historical to 2001: District code in the middle. Ad Dakhiliyah, capital of Nizwa. The English Wikipedia list does not mention D; Moens 1998 and the German Wikipedia mention it. |
 | DH | embedded | letters | Dhahira | Oman | no | Historical to 2001: District code in the middle. Ad Dhahirah or Buraimi. |

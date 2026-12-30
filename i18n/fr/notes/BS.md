@@ -9,5 +9,5 @@
 **Lacunes:**
 - La liste complète actuelle des préfixes des îles familiales (Eleuthera, Exuma, Cat Island et autres) n'est pas officiellement publiée.
 - Autres préfixes de New Providence sauf AD, AH et AJ non documentés individuellement.
-- Orthographe exacte des signes des îles qu'OpenVan ne nomme pas.
-- Si les panneaux actuels indiquent toujours NASSAU.
+- Orthographe exacte des plaques des îles qu'OpenVan ne nomme pas.
+- Si les plaques actuelles indiquent toujours NASSAU.

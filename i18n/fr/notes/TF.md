@@ -1,8 +1,8 @@
 # Terres australes françaises (TF)
 
-Identifiez 2 entrées, toutes deux historiques : `K` et `KER`.
+2 entrées, toutes deux historiques : `K` et `KER`.
 
-**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les panneaux viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucun nouveau panneau n’est désormais émis. Cela n'a pas pu être confirmé.
+**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les plaques viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucune nouvelle plaque n’est désormais émis. Cela n'a pas pu être confirmé.
 
 **Historique:**
 - `K 000` : fin des années 1960/début des années 1970. K = Kerguelen.

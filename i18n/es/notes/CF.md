@@ -13,4 +13,4 @@
 
 ## Lagunas
 
-No se encontró ningún código de escudo para las prefecturas de Mambéré, Lim-Pendé y Ouham-Fafa, así como para una prefectura separada de Bangui alrededor de 2020/21. Se desconoce la subdivisión AEF más fina de los dígitos 5 y 6. Las fuentes discuten si NM todavía está siendo reasignado hoy.
+No se encontró ningún código de placa para las prefecturas de Mambéré, Lim-Pendé y Ouham-Fafa, así como para una prefectura separada de Bangui alrededor de 2020/21. Se desconoce la subdivisión AEF más fina de los dígitos 5 y 6. Las fuentes discuten si NM todavía está siendo reasignado hoy.

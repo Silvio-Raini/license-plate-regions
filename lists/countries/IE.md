@@ -14,7 +14,7 @@
 
 ## Current system
 - Since 2013 `261-D-12345` (year, half-year, abbreviation, serial number), before that from 1987 `87-D-12345`. The abbreviation is in the middle (`embedded`).
-- 26 current abbreviations. The Irish name is also written on the sign (in `notes`).
+- 26 current abbreviations. The Irish name is also written on the plate (in `notes`).
 - LK, TN, TS, WD: abolished in 2014, but will continue to be used for imports with initial registration until 2013, therefore `is_active: true`.
 - `parent_region` = historical province (Leinster, Munster, Connacht, Ulster).
 
@@ -99,32 +99,32 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | embedded | letters | Cork | Munster | yes | Current system (e.g. 261-C-123), sign says “Corcaigh”. City and County. |
-| CE | embedded | letters | County Clare | Munster | yes | Current system (e.g. 261-CE-123), sign says “An Clár”. |
-| CN | embedded | letters | County Cavan | Ulster | yes | Current system (e.g. 261-CN-123), sign says “An Cabhán”. |
-| CW | embedded | letters | County Carlow | Leinster | yes | Current system (e.g. 261-CW-123), sign says “Ceatharlach”. |
-| D | embedded | letters | Dublin | Leinster | yes | Current system (e.g. 261-D-123), sign says “Baile Átha Cliath”. Entire Dublin (city and the three counties). |
-| DL | embedded | letters | County Donegal | Ulster | yes | Current system (e.g. 261-DL-123), sign reads “Dún na nGall”. |
-| G | embedded | letters | Galway | Connacht | yes | Current system (e.g. 261-G-123), sign says “Gaillimh”. City and County. |
-| KE | embedded | letters | County Kildare | Leinster | yes | Current system (e.g. 261-KE-123), sign says “Cill Dara”. |
-| KK | embedded | letters | County Kilkenny | Leinster | yes | Current system (e.g. 261-KK-123), sign says “Cill Chainnigh”. |
-| KY | embedded | letters | County Kerry | Munster | yes | Current system (e.g. 261-KY-123), sign says “Ciarraí”. |
-| L | embedded | letters | Limerick | Munster | yes | Current system (e.g. 261-L-123), sign says “Luimneach”. City and County since 2014; until 2013 only Limerick City. |
-| LD | embedded | letters | County Longford | Leinster | yes | Current system (e.g. 261-LD-123), sign says “An Longfort”. |
-| LH | embedded | letters | County Louth | Leinster | yes | Current system (e.g. 261-LH-123), sign bears “Lú”. |
-| LM | embedded | letters | County Leitrim | Connacht | yes | Current system (e.g. 261-LM-123), sign says “Liatroim”. |
-| LS | embedded | letters | County Laois | Leinster | yes | Current system (e.g. 261-LS-123), sign says “Laois”. |
-| MH | embedded | letters | County Meath | Leinster | yes | Current system (e.g. 261-MH-123), sign says “An Mhí”. |
-| MN | embedded | letters | County Monaghan | Ulster | yes | Current system (e.g. 261-MN-123), sign says “Muineachán”. |
-| MO | embedded | letters | County Mayo | Connacht | yes | Current system (e.g. 261-MO-123), sign says “Maigh Eo”. |
-| OY | embedded | letters | County Offaly | Leinster | yes | Current system (e.g. 261-OY-123), sign says “Uíbh Fhailí”. |
-| RN | embedded | letters | County Roscommon | Connacht | yes | Current system (e.g. 261-RN-123), sign says “Ros Comáin”. |
-| SO | embedded | letters | County Sligo | Connacht | yes | Current system (e.g. 261-SO-123), sign says “Sligeach”. |
-| T | embedded | letters | County Tipperary | Munster | yes | Current system (e.g. 261-T-123), sign says “Tiobraid Árann”. Since 2014; replaces TN and TS. |
-| W | embedded | letters | Waterford | Munster | yes | Current system (e.g. 261-W-123), sign says “Port Láirge”. City and County since 2014; until 2013 only Waterford City. |
-| WH | embedded | letters | County Westmeath | Leinster | yes | Current system (e.g. 261-WH-123), sign says “An Iarmhí”. |
-| WW | embedded | letters | County Wicklow | Leinster | yes | Current system (e.g. 261-WW-123), sign says “Cill Mhantáin”. |
-| WX | embedded | letters | County Wexford | Leinster | yes | Current system (e.g. 261-WX-123), sign says “Loch Garman”. |
+| C | embedded | letters | Cork | Munster | yes | Current system (e.g. 261-C-123), plate says “Corcaigh”. City and County. |
+| CE | embedded | letters | County Clare | Munster | yes | Current system (e.g. 261-CE-123), plate carries “An Clár”. |
+| CN | embedded | letters | County Cavan | Ulster | yes | Current system (e.g. 261-CN-123), plate carries “An Cabhán”. |
+| CW | embedded | letters | County Carlow | Leinster | yes | Current system (e.g. 261-CW-123), plate carries “Ceatharlach”. |
+| D | embedded | letters | Dublin | Leinster | yes | Current system (e.g. 261-D-123), plate says “Baile Átha Cliath”. Entire Dublin (city and the three counties). |
+| DL | embedded | letters | County Donegal | Ulster | yes | Current system (e.g. 261-DL-123), plate carries “Dún na nGall”. |
+| G | embedded | letters | Galway | Connacht | yes | Current system (e.g. 261-G-123), plate says “Gaillimh”. City and County. |
+| KE | embedded | letters | County Kildare | Leinster | yes | Current system (e.g. 261-KE-123), plate carries “Cill Dara”. |
+| KK | embedded | letters | County Kilkenny | Leinster | yes | Current system (e.g. 261-KK-123), plate carries “Cill Chainnigh”. |
+| KY | embedded | letters | County Kerry | Munster | yes | Current system (e.g. 261-KY-123), plate carries “Ciarraí”. |
+| L | embedded | letters | Limerick | Munster | yes | Current system (e.g. 261-L-123), plate says “Luimneach”. City and County since 2014; until 2013 only Limerick City. |
+| LD | embedded | letters | County Longford | Leinster | yes | Current system (e.g. 261-LD-123), plate carries “An Longfort”. |
+| LH | embedded | letters | County Louth | Leinster | yes | Current system (e.g. 261-LH-123), plate carries “Lú”. |
+| LM | embedded | letters | County Leitrim | Connacht | yes | Current system (e.g. 261-LM-123), plate carries “Liatroim”. |
+| LS | embedded | letters | County Laois | Leinster | yes | Current system (e.g. 261-LS-123), plate carries “Laois”. |
+| MH | embedded | letters | County Meath | Leinster | yes | Current system (e.g. 261-MH-123), plate carries “An Mhí”. |
+| MN | embedded | letters | County Monaghan | Ulster | yes | Current system (e.g. 261-MN-123), plate carries “Muineachán”. |
+| MO | embedded | letters | County Mayo | Connacht | yes | Current system (e.g. 261-MO-123), plate carries “Maigh Eo”. |
+| OY | embedded | letters | County Offaly | Leinster | yes | Current system (e.g. 261-OY-123), plate carries “Uíbh Fhailí”. |
+| RN | embedded | letters | County Roscommon | Connacht | yes | Current system (e.g. 261-RN-123), plate carries “Ros Comáin”. |
+| SO | embedded | letters | County Sligo | Connacht | yes | Current system (e.g. 261-SO-123), plate carries “Sligeach”. |
+| T | embedded | letters | County Tipperary | Munster | yes | Current system (e.g. 261-T-123), plate says “Tiobraid Árann”. Since 2014; replaces TN and TS. |
+| W | embedded | letters | Waterford | Munster | yes | Current system (e.g. 261-W-123), plate says “Port Láirge”. City and County since 2014; until 2013 only Waterford City. |
+| WH | embedded | letters | County Westmeath | Leinster | yes | Current system (e.g. 261-WH-123), plate carries “An Iarmhí”. |
+| WW | embedded | letters | County Wicklow | Leinster | yes | Current system (e.g. 261-WW-123), plate carries “Cill Mhantáin”. |
+| WX | embedded | letters | County Wexford | Leinster | yes | Current system (e.g. 261-WX-123), plate carries “Loch Garman”. |
 | LK | embedded | letters | County Limerick | Munster | yes | Discontinued (system 1987–2013): since 2014 only available for imports with initial registration until December 31, 2013. |
 | TN | embedded | letters | County Tipperary North Riding | Munster | yes | Discontinued (system 1987–2013): since 2014 only available for imports with initial registration until December 31, 2013. |
 | TS | embedded | letters | County Tipperary South Riding | Munster | yes | Discontinued (system 1987–2013): since 2014 only available for imports with initial registration until December 31, 2013. |

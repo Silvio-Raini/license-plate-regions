@@ -10,14 +10,14 @@
 
 # Cocos (Keeling) Islands (CC)
 
-**Current:** Since July 1, 1992, general passenger car series with prefix `C`, format `C•123`, blue on white, bottom `COCOS (KEELING) ISLANDS`. Photos `C•400` and `C•618` show the prefix. Motorcycle signs only have numbers and the same area name.
+**Current:** Since July 1, 1992, general passenger car series with prefix `C`, format `C•123`, blue on white, bottom `COCOS (KEELING) ISLANDS`. Photos `C•400` and `C•618` show the prefix. Motorcycle plates only have numbers and the same area name.
 
 **Dataset:** 3 entries. `CO` is actively listed as a newly issued Old series.
 
 ## Historical
 
 - November 30, 1969 to February 11, 1977: `CO-12`.
-- February 11, 1977 to July 1, 1992: plates.gaja.hu mentions Commonwealth plates. dna.nl indicates red `Z` signs, without illustration.
+- February 11, 1977 to July 1, 1992: plates.gaja.hu mentions Commonwealth plates. dna.nl indicates red `Z` plates, without illustration.
 
 ## Not recorded
 
@@ -44,6 +44,6 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Since July 1, 1992, prefix of the general passenger car series, format C•123, below COCOS (KEELING) ISLANDS. Motorcycle signs only have numbers and the area name. |
+| C | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Since July 1, 1992, prefix of the general passenger car series, format C•123, below COCOS (KEELING) ISLANDS. Motorcycle plates only have numbers and the area name. |
 | CO | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | General series November 30, 1969 to February 11, 1977, format CO-12. plates.gaja.hu: 1969 series combinations can be reissued as Old series in CO-999 format. |
-| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Area name at the bottom of the signs since 1992, including on motorcycle plates without the prefix C. position prefix, because the scheme does not recognize a lower band. |
+| COCOS (KEELING) ISLANDS | prefix | letters | Cocos (Keeling) Islands | Kokosinseln | yes | Area name at the bottom of the plates since 1992, including on motorcycle plates without the prefix C. position prefix, because the scheme does not recognize a lower band. |

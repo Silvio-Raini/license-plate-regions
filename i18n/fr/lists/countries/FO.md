@@ -20,14 +20,14 @@
 
 # Sources FO
 
-- -http://nrpl.dk/fo-1930.php
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(F%C3%A4r%C3%B6er)
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
-- -https://da.wikipedia.org/wiki/Nummerplade
+- http://nrpl.dk/fo-1930.php
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(F%C3%A4r%C3%B6er)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
+- https://da.wikipedia.org/wiki/Nummerplade
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| FØ | prefix | letters | Føroyar | Dänemark | non | Historique: 1949 à vers 1976; écrit en tant que "Fø" de 1950. |
-| F | prefix | letters | Føroyar | Dänemark | non | Historique: vers 1976 à 1995. |
+| FØ | prefix | letters | Føroyar | Dänemark | non | Historique : de 1949 à environ 1976 ; écrit « Fø » à partir de 1950. |
+| F | prefix | letters | Føroyar | Dänemark | non | Historique : d'environ 1976 à 1995. |

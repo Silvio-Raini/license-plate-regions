@@ -28,7 +28,7 @@ Sólo la Wikipedia italiana menciona los códigos de dos dígitos `JO`, `LA`, `N
 - `WS` está documentado como una serie suspendida, pero el estado no. No asignado a Warrap ni a Ecuatoria Occidental.
 - Sudan Tribune escribió en 2011 que Equatoria Central comienza con `EC`. Todas las fuentes posteriores nombran `CE`. `EC` no incluido.
 - No se ha demostrado para cada estado si los diez estados realmente utilizaron el formulario `SS` más la abreviatura anunciada en 2008.
-- Según informes, los 28 estados a partir de 2015 no recibieron series propias; La policía rechazó carteles con los nuevos nombres de los estados.
+- Según informes, los 28 estados a partir de 2015 no recibieron series propias; La policía rechazó placas con los nuevos nombres de los estados.
 
 ## Fuentes
 
@@ -58,8 +58,8 @@ Sólo la Wikipedia italiana menciona los códigos de dos dígitos `JO`, `LA`, `N
 | SSCES | prefix | letters | Central Equatoria | Südsudan | no | Histórico. En 2008, el director de la policía de tránsito anunció SSCES como formato. Fuentes posteriores muestran predominantemente CE para Ecuatoria Central. |
 | JO | prefix | letters | Jonglei | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. Otras fuentes llaman SSJS a Jonglei. |
 | LA | prefix | letters | Lakes | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. Sin embargo, en 2008 se anunció SSLS. |
-| NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. La derogación de 2017 llama NBGS. |
-| UN | prefix | letters | Upper Nile | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. La derogación de 2017 nos llama. |
+| NB | prefix | letters | Northern Bahr el Ghazal | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La derogación de 2017 menciona NBGS. |
+| UN | prefix | letters | Upper Nile | Südsudan | no | Histórico según Wikipedia en italiano, serie estatal 2010–2015. La derogación de 2017 menciona UNS. |
 | US | prefix | letters | Unity | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. No mencionado en los avisos de derogación de 2017. |
 | WA | prefix | letters | Warrap | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. No mencionado en los avisos de derogación de 2017. |
 | WB | prefix | letters | Western Bahr el Ghazal | Südsudan | no | Históricamente según Wikipedia italiana, serie estatal 2010-2015. No mencionado en los avisos de derogación de 2017. |

@@ -16,23 +16,23 @@
 
 **Colonial:** La lettre `G` indiquait la Guinée portugaise dans son ensemble, pas une région intérieure.
 
-**Lacunes:** attribution actuelle des lettres; Période au cours de laquelle `CA`/`E`/`N`/`S` s'applique; noms officiels de la région portugaise sur les anciens signes.
+**Lacunes:** attribution actuelle des lettres; Période au cours de laquelle `CA`/`E`/`N`/`S` s'applique; noms officiels de la région portugaise sur les anciennes plaques.
 
 ## Sources
 
 # Sources GW
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Guinea-Bissau)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Guinea-Bissau)
 - http://authorandbookinfo.com/kingkong/where/rgb.htm
 - https://matriculasdelmundo.com/guinea-bissau.html
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal
 - https://globallicenseplates.com/en/countries/guinea-bissau/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CA | suffix | letters | Bissau | Guinea-Bissau | non | Historique: Auteur et Info Livre, Centro Autonomo Bissau. La Wikipédia allemande dit que depuis 1989 deux lettres ont représenté la région, sans liste. |
-| E | suffix | letters | Leste | Guinea-Bissau | non | Historiquement: une dernière lettre E pour l'est, capitale selon la liste des collectionneurs Bafatá. Nom administratif portugais de la source: Est. |
-| N | suffix | letters | Norte | Guinea-Bissau | non | Historique: Lettre finale N pour le nord, capitale selon la liste des collectionneurs Teixeira Pinto. |
-| S | suffix | letters | Sul | Guinea-Bissau | non | Historiquement: Lettre S finale pour le sud, capitale selon la liste des collectionneurs Bolama. |
+| CA | suffix | letters | Bissau | Guinea-Bissau | non | Historique : Author and Book Info, Centro Autónomo Bissau. Wikipédia en allemand indique que, depuis 1989, deux lettres désignent la région, sans donner de liste. |
+| E | suffix | letters | Leste | Guinea-Bissau | non | Historique : une lettre finale E pour l'est, chef-lieu Bafatá selon une liste de collectionneur. Désignation administrative portugaise donnée par la source : East. |
+| N | suffix | letters | Norte | Guinea-Bissau | non | Historique : lettre finale N pour le nord, chef-lieu Teixeira Pinto selon une liste de collectionneur. |
+| S | suffix | letters | Sul | Guinea-Bissau | non | Historique : lettre finale S pour le sud, chef-lieu Bolama selon une liste de collectionneur. |

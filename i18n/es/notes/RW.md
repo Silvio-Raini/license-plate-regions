@@ -6,4 +6,4 @@
 
 **No registrado:** `CD`, `IT`, serie gubernamental con `A`, prefijo de motocicleta `W`.
 
-**Lagunas:** La fecha exacta de finalización de las cartas de la prefectura es entre 1995 (series con sufijo) y 2007 (series nacionales). Como posible intento se describe una serie intermedia `TA` de alrededor de 2003, sin lista de códigos propia. Sólo una fuente demuestra si `K` fue realmente emitido.
+**Lagunas:** La fecha exacta de finalización de las letras de la prefectura es entre 1995 (series con sufijo) y 2007 (series nacionales). Como posible intento se describe una serie intermedia `TA` de alrededor de 2003, sin lista de códigos propia. Sólo una fuente demuestra si `K` fue realmente emitido.

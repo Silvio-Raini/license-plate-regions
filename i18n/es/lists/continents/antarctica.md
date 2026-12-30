@@ -24,18 +24,18 @@
 | Área / Operador | Encontrar |
 | --- | --- |
 | Territorio Antártico Británico | Sin matrículas. La lista de leyes publicada en el área no contiene ninguna regulación sobre el tráfico rodado o el registro de vehículos. |
-| Dependencia de Ross (Nueva Zelanda, Base Scott) | Sin aprobación propia. Una fotografía muestra un letrero de Nueva Zelanda en la Base Scott (caso aislado, solo se verifica el título de la imagen). |
+| Ross Dependency (NZ, Scott Base) | Sin matriculación propia. Una foto muestra una placa neozelandesa en la Scott Base (caso aislado, solo se comprobó el título de la imagen). |
 | Territorio Antártico Australiano | Estacionar vehículos sin placas. Según una publicación en el foro, algunas Hilux conservan su matrícula australiana. |
-| Adelialandia (FR, parte de TAAF) | Sin aprobaciones. Según ISO 3166, cuenta como AQ, no TF. |
+| Adelialandia (FR, parte de TAAF) | Sin matriculaciones. Según ISO 3166, cuenta como AQ, no TF. |
 | Chile | Vehículos del Instituto Antártico Chileno: Un decreto de 2014 denomina a una Ford F-350 con matrícula chilena ZZ8824-6. Sin código de región. |
-| Estaciones de EE. UU. | Letreros anteriormente privados de los estados de origen, prohibidos desde la década de 2000 según la publicación del foro. |
-| Argentina, Noruega (Tierra de la Reina Maud) | No se encontró evidencia confiable de señales en las estaciones. |
+| Estaciones de EE. UU. | Placas anteriormente privadas de los estados de origen, prohibidos desde la década de 2000 según la publicación del foro. |
+| Argentina, Noruega (Tierra de la Reina Maud) | No se encontró evidencia confiable de placas en las estaciones. |
 
 ## No registrado (sin códigos de región)
 
-- `ANTARCTICA 1` / `ANTARCTICA 2`: Letreros en VW Escarabajos de la Expedición Australiana (Mawson, de 1963), sin validez oficial.
+- `ANTARCTICA 1` / `ANTARCTICA 2`: Placas en VW Escarabajos de la Expedición Australiana (Mawson, de 1963), sin validez oficial.
 - `SP 90°`: Placa de recuerdo estadounidense (1963).
-- Señales del Escuadrón VXE-6 de la Armada estadounidense (1955-1999): militares.
+- Placas del Escuadrón VXE-6 de la Armada estadounidense (1955-1999): militares.
 
 ## Nota para el archivo AR
 
@@ -43,7 +43,7 @@ En el antiguo sistema argentino, `V` representaba la provincia de Tierra del Fue
 
 ## Lagunas
 
-En el caso de estaciones de otros países (p. ej. Rusia, China, Italia, India), no se documentó individualmente qué señales llevan sus vehículos. No se encontró en ninguna fuente un sistema regional AQ separado.
+En el caso de estaciones de otros países (p. ej. Rusia, China, Italia, India), no se documentó individualmente qué placas llevan sus vehículos. No se encontró en ninguna fuente un sistema regional AQ separado.
 
 Fuentes: [AQ](../../sources/AQ.md)
 
@@ -87,21 +87,21 @@ Fuentes: [HM](../../sources/HM.md)
 
 # Territorios Australes Franceses (TF)
 
-Identifique 2 entradas, ambas históricas: `K` y `KER`.
+2 entradas, ambas históricas: `K` y `KER`.
 
-**Actual:** Sólo en Kerguelen (Port-aux-Français) los vehículos están marcados, todos pertenecen a la administración TAAF. Formato desde 1996: dos dígitos para el año más los últimos cuatro dígitos del número de chasis, a menudo con barras F-Euro, porque los carteles proceden de La Reunión. Sin código regional. Un artículo del foro de 2024 dice que ahora no se emiten nuevos carteles. Esto no se pudo confirmar.
+**Actual:** Sólo en Kerguelen (Port-aux-Français) los vehículos están marcados, todos pertenecen a la administración TAAF. Formato desde 1996: dos dígitos para el año más los últimos cuatro dígitos del número de chasis, a menudo con barras F-Euro, porque las placas proceden de La Reunión. Sin código regional. Un artículo del foro de 2024 dice que ahora no se emiten nuevas placas. Esto no se pudo confirmar.
 
 **Histórico:**
 - `K 000`: finales de los años 1960/principios de los 1970. K = Kerguelén.
 - `KER CS 0000`, `KER MR 0000`, `0000 ST KER`: década de 1980 hasta mediados de la de 1990. `KER` se presenta como una entrada (prefijo), aunque también aparece recreada.
 
-**Otras áreas:** En Crozet, Ámsterdam y Adelialandia (ISO: AQ) no hay aprobaciones según francoplaque.
+**Otras áreas:** En Crozet, Ámsterdam y Adelialandia (ISO: AQ) no hay matriculaciones según francoplaque.
 
-**SIV:** Como marca territorial francesa (cinta azul derecha), solo se permiten departamentos de una región. Por lo tanto, `984` no está previsto ni cubierto según el art. 9 del Arrêté de 9 de febrero de 2009.
+**SIV:** Como identificador territorial francés (banda azul derecha) solo se admiten departamentos de una región. Por ello, `984` no está previsto según el art. 9 del Arrêté del 9 de febrero de 2009 y no está registrado. Las pegatinas correspondientes no son oficiales.
 
 ## Lagunas
 
-- el significado de `MR` y `ST` no está documentado. `CS` (Chef de Station), `AS` y `CD` corresponden a abreviaturas de función francoplaca, sin regiones.
+- el significado de `MR` y `ST` no está documentado. `CS` (Chef de Station), `AS` y `CD` corresponden a abreviaturas de función francoplaque, sin regiones.
 - Preciso: no se utilizan las fechas de inicio y finalización precisas de `K` y `KER`.
 - Para las Îles Éparses (parte del TAAF) no se encontró información sobre las marcas.
 - Hallazgo: no se encontró una fuente oficial de TAAF. La orden de 1969 citada en francoplaque no estaba disponible.
@@ -117,7 +117,7 @@ Fuentes: [TF](../../sources/TF.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plate (sección Antártida)
 - http://worldlicenseplates.com/general/XX_ANTA.html
 - http://www.worldlicenseplates.com/general/XX_XREG.html
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
 - https://www.britishantarcticterritory.org.uk/about/legislation/
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1fz9cra/new_zealand_1963_series_plate_at_scott_base_ross/
 - https://plates.gaja.hu/aus/aat.html
@@ -140,7 +140,7 @@ Fuentes: [TF](../../sources/TF.md)
 
 # Fuentes GS
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
 - http://www.worldlicenseplates.com/general/XX_XREG.html
 
 ### Islas Heard y McDonald (HM)

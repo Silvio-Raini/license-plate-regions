@@ -8,7 +8,7 @@ Ordinary signs begin with the country prefix `STP`, followed by two pairs of num
 
 ## Historical
 
-From around 1940, signs bore `ST` or `S.T.P.` and a serial number. Both abbreviations refer to the entire area. A separate code for Príncipe is not documented in the sources retrieved. Government signs with a red background are not regional codes and are not recorded.
+From around 1940, plates bore `ST` or `S.T.P.` and a serial number. Both abbreviations refer to the entire area. A separate code for Príncipe is not documented in the sources retrieved. Government plates with a red background are not regional codes and are not recorded.
 
 ## Gaps
 

@@ -22,14 +22,14 @@
 
 # Sources NC
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_Caledonia
-- -https://gouv.nc/sites/default/files/atoms/files/chiffres_vehicules.pdf
-- -https://librejustice.fr/norm/nc/code-de-la-route/partie-ii/livre-i/titre-ii/chapitre-ii/paragraphe-3
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
-- -https://francoplaque.fr/site_html/f_dom_f.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_Caledonia
+- https://gouv.nc/sites/default/files/atoms/files/chiffres_vehicules.pdf
+- https://librejustice.fr/norm/nc/code-de-la-route/partie-ii/livre-i/titre-ii/chapitre-ii/paragraphe-3
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://francoplaque.fr/site_html/f_dom_f.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NC | suffix | letters | Nouvelle-Calédonie | Frankreich | oui | Depuis le 1er avril 1953 : un à six chiffres, suivis de NC. Dénote l'ensemble le territoire entier. Code de la route, article R. 112. |
+| NC | suffix | letters | Nouvelle-Calédonie | Frankreich | oui | Depuis le 1er avril 1953 : un à six chiffres, suivis de NC. Désigne l'ensemble du territoire. Code de la route, article R. 112. |

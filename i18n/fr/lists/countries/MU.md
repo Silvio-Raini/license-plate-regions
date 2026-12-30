@@ -22,18 +22,18 @@
 
 # Sources MU
 
-- -https://rendszam.guru/data/ms/index.html
-- -https://rendszam.guru/data/ms/mauritius/index.html
-- -https://rendszam.guru/data/uk/be/bm/index.html
-- -https://plateatlas.org/countries/mu/
-- -https://globallicenseplates.com/en/countries/mauritius/
-- -https://globallicenseplates.com/en/countries/rodrigues-island/
-- -http://worldlicenseplates.com/world/IN_MAUR.html
+- https://rendszam.guru/data/ms/index.html
+- https://rendszam.guru/data/ms/mauritius/index.html
+- https://rendszam.guru/data/uk/be/bm/index.html
+- https://plateatlas.org/countries/mu/
+- https://globallicenseplates.com/en/countries/mauritius/
+- https://globallicenseplates.com/en/countries/rodrigues-island/
+- http://worldlicenseplates.com/world/IN_MAUR.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| R | embedded | letters | Rodrigues | Mauritius | oui | Depuis la série de 1992, R se situe entre le nombre et le code du mois, par exemple B. 26 R MY 16. Sur les motos de véhicules importés également RZ. Le R peut être incorrect après le code du mois et reste valide. Sources: rendszam.guru, platatlas, plaques de licence globale. |
-| RZ | embedded | letters | Rodrigues | Mauritius | oui | Rodrigues, motos importées: RZ avant l'année lettre. Source: rendszam.guru. |
-| ROD | prefix | letters | Rodrigues | Mauritius | non | Série spéciale historique ROD plus numéro, de la période coloniale à la transition. Republié en 2013 pour les numéros de l'ancienne série qui n'avaient pas encore été attribués, seulement comme une série d'achats. Source: rendszam.guru. |
+| R | embedded | letters | Rodrigues | Mauritius | oui | Depuis la série 1992, R se trouve entre le numéro et le code du mois, p. ex. 26 R MY 16. Sur les motos faisant partie des véhicules importés, aussi RZ. Le R peut figurer par erreur après le code du mois et reste valable. Sources : rendszam.guru, plateatlas, globallicenseplates. |
+| RZ | embedded | letters | Rodrigues | Mauritius | oui | Rodrigues, motos importées : RZ avant la lettre de l'année. Source : rendszam.guru. |
+| ROD | prefix | letters | Rodrigues | Mauritius | non | Série spéciale historique ROD plus numéro, de l'époque coloniale jusqu'au changement de système. Rouverte en 2013 pour les numéros non encore émis de l'ancienne série, uniquement comme série payante. Source : rendszam.guru. |

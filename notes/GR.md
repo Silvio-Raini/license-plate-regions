@@ -1,7 +1,7 @@
 # Greece (GR)
 
 ## Current system
-Since 1984 `LLL-NNNN`; the first two letters indicate the former Nomos or the admissions directorate. Codes are written in Latin homoglyphs (Ρ = P, Η = H, Χ = X). `parent_region` is the periphery.
+Since 1984 `LLL-NNNN`; the first two letters indicate the former Nomos or the registrations directorate. Codes are written in Latin homoglyphs (Ρ = P, Η = H, Χ = X). `parent_region` is the periphery.
 
 ## Active and inactive
 - 31 rows are inactive and greeklicenseplates.blogspot (as of around 2014/15) lists them as exhausted. All other assigned rows are considered active.
@@ -19,7 +19,7 @@ AO with format `AO 000 00`. The last two digits designate the holder (01-20 mona
 ## Not recorded (not geographical)
 TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, military, fire brigade, coast guard, diplomats, offshore (EY 1972–84), state (KY 1972–84), special truck series.
 
-## out ## Contradictions and gaps
+## Contradictions and gaps
 - ZE, ZI, ZO: Wikipedia Athens, Blog Thessaloniki; Athens has been taken over.
 - el.wikipedia also lists MX under Lesbos and HT under Heraklion. Neither is adopted (MX only Evros, HT Xanthi).
 - 1956–1972 based only on el.wikipedia.

@@ -12,4 +12,4 @@ La première lettre de la série désigne l'île. Format actuel : C AB 123, T AB
 
 ## Lacunes
 
-- Aucun. Les codes des îles sont répertoriés dans leur intégralité sur la page Wikipédia sur l'histoire des boucliers.
+- Aucun. Les codes des îles sont répertoriés dans leur intégralité sur la page Wikipédia sur l'histoire des plaques.

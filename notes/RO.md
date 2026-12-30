@@ -13,5 +13,5 @@
 ## Gaps
 - The historical tables come from en.wikipedia. Only the interwar period has been cross-checked with ru.wikipedia. Deviations there: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - The spelling of the abbreviations from 1913 (with spaces in the source, e.g. “P t”) has been combined.
-- City abbreviations 1908–1913 beyond Bc as well as the short-lived Transnistria signs 1941–1944 (`Tr-Nummer-Ortskürzel`, only Ods occupied) are missing.
-- Yellow municipal signs (without a uniform format) are not recorded.
+- City abbreviations 1908–1913 beyond Bc as well as the short-lived Transnistria plates 1941–1944 (`Tr-Nummer-Ortskürzel`, only Ods documented) are missing.
+- Yellow municipal plates (without a uniform format) are not recorded.

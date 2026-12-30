@@ -19,8 +19,8 @@
 **Gaps:**
 - The complete current prefix list of the Family Islands (Eleuthera, Exuma, Cat Island and others) is not officially published.
 - Other New Providence prefixes except AD, AH and AJ not individually documented.
-- Exact sign spelling of the islands that OpenVan does not name.
-- Whether current signs still say NASSAU.
+- Exact plate spelling of the islands that OpenVan does not name.
+- Whether current plates still say NASSAU.
 
 ## Sources
 
@@ -41,7 +41,7 @@
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD | prefix | letters | New Providence | Bahamas | yes | First prefix for New Providence since October 2016; additional letters if necessary. |
-| AH | prefix | letters | New Providence | Bahamas | yes | 2017 Collection of AH signs at the Stadium and Carmichael Road offices on New Providence. |
+| AH | prefix | letters | New Providence | Bahamas | yes | 2017 Collection of AH plates at the Stadium and Carmichael Road offices on New Providence. |
 | AJ | prefix | letters | New Providence | Bahamas | yes | Documented example AJ 6766 with the inscription NEW PROVIDENCE. |
 | AB | prefix | letters | Abaco | Bahamas | yes | Officially Abaco since 2016. |
 | AN | prefix | letters | Andros | Bahamas | yes | Officially Andros since 2016. |
@@ -61,14 +61,14 @@
 | INAGUA | prefix | letters | Inagua | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
 | LONG ISLAND | prefix | letters | Long Island | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
 | SPANISH WELLS | prefix | letters | Spanish Wells | Bahamas | yes | inscription at the top; Wikipedia: the text changes per island. |
-| Acklins | prefix | letters | Acklins | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| Berry Islands | prefix | letters | Berry Islands | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| Crooked Island | prefix | letters | Crooked Island | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| Mayaguana | prefix | letters | Mayaguana | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| Ragged Island | prefix | letters | Ragged Island | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| Rum Cay | prefix | letters | Rum Cay | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| San Salvador | prefix | letters | San Salvador | Bahamas | yes | Named above as an approval island since around 1990; exact sign spelling not photographed individually. |
-| NASSAU | prefix | letters | New Providence | Bahamas | no | Older signs said Nassau; current inscription NEW PROVIDENCE. |
+| Acklins | prefix | letters | Acklins | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| Berry Islands | prefix | letters | Berry Islands | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| Crooked Island | prefix | letters | Crooked Island | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| Mayaguana | prefix | letters | Mayaguana | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| Ragged Island | prefix | letters | Ragged Island | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| Rum Cay | prefix | letters | Rum Cay | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| San Salvador | prefix | letters | San Salvador | Bahamas | yes | Named above as an registration island since around 1990; exact plate spelling not photographed individually. |
+| NASSAU | prefix | letters | New Providence | Bahamas | no | Older plates said Nassau; current inscription NEW PROVIDENCE. |
 | F | prefix | letters | Grand Bahama | Bahamas | no | Historically before around 1990: Freeport. |
 | WE | prefix | letters | Grand Bahama | Bahamas | no | Historically before around 1990: West End. |
 | HI | prefix | letters | Harbour Island | Bahamas | no | Historically before around 1990. |

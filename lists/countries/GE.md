@@ -12,9 +12,9 @@
 
 **System today:** since September 2014 `AB-123-CD` without regional reference. There are no current region codes, all entries are historical.
 
-**Historical:** In the format `AAA-123` (from 1993), the first letter stood for the place of admission. The system was exhausted in 2004.
+**Historical:** In the format `AAA-123` (from 1993), the first letter stood for the place of registration. The system was exhausted in 2004.
 
-**International Law:** Abkhazia and South Ossetia belong to Georgia. They are occupied by Russians, and the breakaway authorities issue their own license plates without Georgian region codes.
+**International law:** Abkhazia and South Ossetia belong to Georgia. They are occupied by Russians, and the breakaway authorities issue their own license plates without Georgian region codes.
 
 **Gaps and contradictions**
 - Abkhazia: English and German Wikipedia call C, the Georgian G. The recorded name is C.
@@ -25,9 +25,9 @@
 
 # Sources GE
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)
 - https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A0%E1%83%94%E1%83%92%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%A0%E1%83%94%E1%83%91%E1%83%98
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Georgien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Georgien)
 - https://en.wikipedia.org/wiki/Kutaisi
 - https://en.wikipedia.org/wiki/Rustavi
 - https://en.wikipedia.org/wiki/Zugdidi

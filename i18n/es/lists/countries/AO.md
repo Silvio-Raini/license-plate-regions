@@ -12,7 +12,7 @@
 
 **Actual:** Desde el Decreto Presidencial 202/16, tres letras se ubican al inicio para la provincia. Lobito tiene su propio código LTO. Los 19 códigos del artículo 27 están activos. Wikipedia confirma la misma lista. El decreto escribe BLA y MCO; La información divergente BGA y MOC no está incluida.
 
-**Aún válida en circulación, pero ya no para nuevas matriculaciones:** Las placas negras de las series 1996 y 2004. Una comunicación de la autoridad de tránsito del 23 de enero de 2026 dice que las señales más antiguas no serán sancionadas solo por este motivo. `is_active` sigue la asignación de nuevos registros y, por tanto, es falso.
+**Aún válida en circulación, pero ya no para nuevas matriculaciones:** Las placas negras de las series 1996 y 2004. Una comunicación de la autoridad de tránsito del 23 de enero de 2026 dice que las placas más antiguas no serán sancionadas solo por este motivo. `is_active` sigue la asignación de nuevos registros y, por tanto, es falso.
 
 **Histórico:**
 - 1996-2024: dos iniciales. La lista completa proviene de rendszam.guru. LD, LB, BG, KE, CB y NB han sido avistados de forma independiente.
@@ -23,7 +23,7 @@
 
 ## Lagunas
 
-Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando Cubango la provincia de Cubango. No se encontraron nuevos códigos de escudo para esto. Sólo rendszam.guru menciona los códigos H, M, N y S de la serie de 1910 y califica la información en sí como parcialmente dudosa; no están incluidos. Si las letras después de A fueron zonas continuas o predominantemente series de 1955 a 1996 sigue siendo controvertido entre las fuentes. Europlate cita una carta de 1960 que decía que no había códigos de región. Avistamientos como ATE o AVM no encajan en las listas de zonas estrechas.
+Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando Cubango la provincia de Cubango. No se encontraron nuevos códigos de placa para esto. Sólo rendszam.guru menciona los códigos H, M, N y S de la serie de 1910 y califica la información en sí como parcialmente dudosa; no están incluidos. Si las letras después de A fueron zonas continuas o predominantemente series de 1955 a 1996 sigue siendo controvertido entre las fuentes. Europlate cita una letra de 1960 que decía que no había códigos de región. Avistamientos como ATE o AVM no encajan en las listas de zonas estrechas.
 
 ## Fuentes
 
@@ -57,7 +57,7 @@ Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando 
 | BGO | prefix | letters | Bengo | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. Código provincial. |
 | BIE | prefix | letters | Bié | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. |
 | BLA | prefix | letters | Benguela | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. Mundilas menciona a BGA de manera diferente; El decreto es decisivo. |
-| CCU | prefix | letters | Cuando Cubango | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. El 24/14 dividió la provincia en Cubango y Cuando. No se encontraron nuevos códigos de escudo. |
+| CCU | prefix | letters | Cuando Cubango | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. El 24/14 dividió la provincia en Cubango y Cuando. No se encontraron nuevos códigos de placa. |
 | CDA | prefix | letters | Cabinda | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. |
 | CNE | prefix | letters | Cunene | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. |
 | CNO | prefix | letters | Cuanza-Norte | Angola | sí | Artículo 27 del Decreto Presidencial 202/16. |
@@ -79,12 +79,12 @@ Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando 
 | CB | prefix | letters | Cabinda | Angola | no | Histórico, ya no para nuevas matriculaciones. platemania nombra a CB para la última serie con tres letras; rendszam.guru gestiona CB desde 1996. |
 | HB | prefix | letters | Huambo | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | HL | prefix | letters | Huíla | Angola | no | Histórico, ya no para nuevas matriculaciones. rendszam.guru, lista de 1996. No se accedió a ninguna revisión independiente de las otras fuentes. |
-| KE | prefix | letters | Cunene | Angola | no | Histórico, ya no para nuevas matriculaciones. Europlato: KE = Cunene, viendo la serie 1996-2004. rendszam.guru confirma KE. |
+| KE | prefix | letters | Cunene | Angola | no | Histórico, ya no para nuevas matriculaciones. Europlate: KE = Cunene, viendo la serie 1996-2004. rendszam.guru confirma KE. |
 | KK | prefix | letters | Cuando Cubango | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | KN | prefix | letters | Cuanza-Norte | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | KS | prefix | letters | Cuanza-Sul | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | LB | prefix | letters | Lobito | Benguela | no | Histórico, ya no para nuevas matriculaciones. Europlate: LB para la ciudad de Lobito, aprobada de forma independiente, serie 1996-2004. rendszam.guru confirma LB. |
-| LD | prefix | letters | Luanda | Angola | no | Histórico, ya no para nuevas matriculaciones. Ocupado varias veces para las series 1996-2004 y 2004-2024. |
+| LD | prefix | letters | Luanda | Angola | no | Histórico, ya no para nuevas matriculaciones. Documentado varias veces para las series 1996-2004 y 2004-2024. |
 | LN | prefix | letters | Lunda-Norte | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | LS | prefix | letters | Lunda-Sul | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | ML | prefix | letters | Malanje | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
@@ -92,17 +92,17 @@ Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando 
 | NB | prefix | letters | Namibe | Angola | no | Histórico, ya no para nuevas matriculaciones. platesmania nombra a NB para la última serie con tres letras; rendszam.guru ejecuta NB desde 1996. |
 | UJ | prefix | letters | Uíge | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
 | ZR | prefix | letters | Zaire | Angola | no | Histórico, ya no para nuevas matriculaciones. Sólo rendszam.guru, lista de 1996. No hay una segunda fuente. |
-| AA | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AB | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AC | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AD | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AE | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AF | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AG | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AH | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AI | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. Wikipedia portuguesa: AA a AI = Luanda. |
-| AJ | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. La Wikipedia portuguesa menciona AA a AI. Viegas complementa a AJ y AL. |
-| AL | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de aprobación. La Wikipedia portuguesa menciona AA a AI. Viegas complementa a AJ y AL. |
+| AA | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AB | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AC | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AD | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AE | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AF | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AG | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AH | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AI | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. Wikipedia portuguesa: AA a AI = Luanda. |
+| AJ | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. La Wikipedia portuguesa menciona AA a AI. Viegas complementa a AJ y AL. |
+| AL | embedded | letters | Luanda | Angola | no | Histórico, formato Axx-00-00 de alrededor de 1955. Las dos letras después de la A inicial indican la zona de matriculación. La Wikipedia portuguesa menciona AA a AI. Viegas complementa a AJ y AL. |
 | BA | embedded | letters | Benguela | Angola | no | Histórico, formato Axx-00-00. Wikipedia portuguesa: BA a BC = Benguela. Viegas nombra BA y BC. |
 | BB | embedded | letters | Benguela | Angola | no | Histórico, formato Axx-00-00. La Wikipedia portuguesa menciona el rango BA a BC. Viegas no nombra específicamente a BB. |
 | BC | embedded | letters | Benguela | Angola | no | Histórico, formato Axx-00-00. Wikipedia portuguesa: BA a BC = Benguela. Viegas nombra BA y BC. |
@@ -110,4 +110,4 @@ Lei 14/24 creó Icolo e Bengo, Moxico Leste y Cuando e hizo del resto de Cuando 
 | LD | embedded | letters | Lobito | Benguela | no | Histórico, formato Axx-00-00. Documentado en Wikipedia portuguesa, Viegas, kingkong y rendszam.guru. |
 | NL | embedded | letters | Nova Lisboa | Angola | no | Histórico, formato Axx-00-00. Documentado en Wikipedia portuguesa, Viegas, kingkong y rendszam.guru. |
 | SB | embedded | letters | Sá da Bandeira | Angola | no | Histórico, formato Axx-00-00. Documentado en Wikipedia portuguesa, Viegas, kingkong y rendszam.guru. |
-| L | prefix | letters | Luanda | Angola | no | Históricamente hasta alrededor de 1955. La Wikipedia portuguesa muestra un letrero de 1949 con L de Luanda. Viegas nombra L-22099 como Luanda. rendszam.guru enumera L para la provincia o distrito de Luanda, con cambios administrativos en 1934. La leyenda L-Lisboa en matriculasdelmundo es un error. |
+| L | prefix | letters | Luanda | Angola | no | Históricamente hasta alrededor de 1955. La Wikipedia portuguesa muestra una placa de 1949 con L de Luanda. Viegas nombra L-22099 como Luanda. rendszam.guru enumera L para la provincia o distrito de Luanda, con cambios administrativos en 1934. La leyenda L-Lisboa en matriculasdelmundo es un error. |

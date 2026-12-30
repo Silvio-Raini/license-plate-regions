@@ -9,5 +9,5 @@
 **Gaps:**
 - The complete current prefix list of the Family Islands (Eleuthera, Exuma, Cat Island and others) is not officially published.
 - Other New Providence prefixes except AD, AH and AJ not individually documented.
-- Exact sign spelling of the islands that OpenVan does not name.
-- Whether current signs still say NASSAU.
+- Exact plate spelling of the islands that OpenVan does not name.
+- Whether current plates still say NASSAU.

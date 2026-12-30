@@ -10,7 +10,7 @@
 
 # Namibia (NA)
 
-**Current:** Standard identifier `N` + serial number + location abbreviation at the end (suffix). The abbreviation refers to the registration office, not the region. 43 current positions in the German Wikipedia are filled with approval numbers up to 2023 and compared against the English Wikipedia, NamWheels and Global License Plates.
+**Current:** Standard identifier `N` + serial number + location abbreviation at the end (suffix). The abbreviation refers to the registration office, not the region. 43 current positions in the German Wikipedia are filled with registration numbers up to 2023 and compared against the English Wikipedia, NamWheels and Global License Plates.
 
 **Historical:**
 - Until 1968: one- and two-letter prefixes without country letters (W, L, R, Sd, T, Wb).
@@ -18,9 +18,9 @@
 - `AD` was the first introduced abbreviation for Arandis and was later changed to `A`.
 - `CWB` for Walvis Bay in the 1980s belongs to the South African Cape system and is in the ZA file.
 
-**Not recorded:** Government, police, military, diplomats, desired license plate with `NA` without location code.
+**Not recorded:** Government, police, military, diplomats, personalized license plate with `NA` without location code.
 
-**gaps**
+**Gaps:**
 - The English Wikipedia explicitly states that its list of places may be incomplete. The 43 codes from the German Wikipedia with inventory numbers are the most complete list found.
 - `SNA` (Aranos) is only available from NamWheels.
 - Only six abbreviations are documented for the period before 1968; other places from this era are missing.
@@ -32,7 +32,7 @@
 # Sources NA (retrieved 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Namibia)
 - https://www.namwheels.com/namibian-license-plates/
 - https://www.namwheels.com/south-west-african-license-plates/
 - https://globallicenseplates.com/en/countries/namibia/region-codes/
@@ -108,7 +108,7 @@
 | SJ | prefix | letters | Outjo | Südwestafrika | no | Historical 1968–1990. Today OJ. |
 | SK | prefix | letters | Keetmanshoop | Südwestafrika | no | Historical 1968–1990. Today K. |
 | SL | prefix | letters | Lüderitz | Südwestafrika | no | Historical 1968–1990. Today L. |
-| SM | prefix | letters | Maltahöhe | Südwestafrika | no | Historical 1968–1990. MA today. |
+| SM | prefix | letters | Maltahöhe | Südwestafrika | no | Historical 1968–1990. Today MA. |
 | SN | prefix | letters | Mariental | Südwestafrika | no | Historical 1968–1990. Today M. |
 | SNA | prefix | letters | Aranos | Südwestafrika | no | Historical. Only documented at NamWheels, not in the Wikipedia list. |
 | SO | prefix | letters | Otjiwarongo | Südwestafrika | no | Historical 1968–1990. Today OT. |
@@ -119,12 +119,12 @@
 | SU | prefix | letters | Usakos | Südwestafrika | no | Historical 1968–1990. Today U. |
 | SV | prefix | letters | Walvis Bay | Südwestafrika | no | Historical 1968–1990. Today WB. |
 | SW | prefix | letters | Windhoek | Südwestafrika | no | Historical 1968–1990. Today W. |
-| SX | prefix | letters | Gobabis | Südwestafrika | no | Historical 1968–1990. GO today. |
+| SX | prefix | letters | Gobabis | Südwestafrika | no | Historical 1968–1990. Today GO. |
 | SY | prefix | letters | Omaruru | Südwestafrika | no | Historical 1968–1990. Today OM. |
 | ECZ | prefix | letters | Caprivi Strip | Südwestafrika | no | Historical. Caprivi, today Zambezi region with the code KM. |
 | W | prefix | letters | Windhoek | Südwestafrika | no | Historically until 1968, before the S system. Prefix without country letter. |
 | L | prefix | letters | Lüderitz | Südwestafrika | no | Historically until 1968, before the S system. |
 | R | prefix | letters | Rehoboth | Südwestafrika | no | Historically until 1968, before the S system. |
-| Sd | prefix | letters | Swakopmund | Südwestafrika | no | Historically until 1968. Wikipedia writes Sd; the exact spelling on the sign has not otherwise been cross-checked. |
+| Sd | prefix | letters | Swakopmund | Südwestafrika | no | Historically until 1968. Wikipedia writes Sd; the exact spelling on the plate has not otherwise been cross-checked. |
 | T | prefix | letters | Tsumeb | Südwestafrika | no | Historically until 1968, before the S system. |
 | Wb | prefix | letters | Walvis Bay | Südwestafrika | no | Historically until 1968. Walvis Bay was long administered as part of South West Africa. |

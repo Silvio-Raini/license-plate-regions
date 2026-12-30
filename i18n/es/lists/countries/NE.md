@@ -12,7 +12,7 @@
 
 ** Pruebas actuales y contradictorias:**
 - Inglés, francés y alemán Wikipedia: desde el formato 2005 `1A2345`, el primer dígito es la región. Estos números se enumeran como activos.
-- Matriculas del Mundo: desde julio de 2017 formato dos letras, cuatro números, campo gris a la derecha con letras de la región `AZ`, `DA`, `DO`, `MI`X, `TA`X, `TI`X, `ZR`X, `NY`. Estas letras también se enumeran como activas, con referencia a la falta de Wikipedia.
+- Matriculas del Mundo: desde julio de 2017 formato dos letras, cuatro números, campo gris a la derecha con letras de la región `AZ`, `DA`, `DO`, `MI`, `TA`, `TI`, `ZR`, `NY`. Estas letras también se enumeran como activas, con referencia a la falta de Wikipedia.
 
 **Histórico:** Antes de 2005, el número de región estaba al final. Un objeto por dígito; la posición de sufijo mayor está en las notas.
 
@@ -26,7 +26,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niger
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_nig%C3%A9rienne
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Niger)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Niger)
 - https://matriculasdelmundo.com/niger.html
 
 ## Códigos

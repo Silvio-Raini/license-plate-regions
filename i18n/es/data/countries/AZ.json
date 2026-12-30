@@ -73,8 +73,8 @@
   {"country_code": "AZ", "code": "73", "position": "prefix", "code_type": "numbers", "region_name": "Sədərək rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "No en la lista de la policía de tránsito; de fuentes secundarias"},
   {"country_code": "AZ", "code": "74", "position": "prefix", "code_type": "numbers", "region_name": "Kəngərli rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "No en la lista de la policía de tránsito; de fuentes secundarias"},
   {"country_code": "AZ", "code": "75", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Código adicional de la República Autónoma; Algunas fuentes sólo mencionan la ciudad de Naxçıvan."},
-  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Edición desde julio de 2021"},
+  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Emisión desde julio de 2021"},
   {"country_code": "AZ", "code": "85", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""},
-  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Edición desde marzo de 2026"},
+  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Emisión desde marzo de 2026"},
   {"country_code": "AZ", "code": "90", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""}
 ]

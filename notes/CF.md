@@ -13,4 +13,4 @@
 
 ## Gaps
 
-No shield code was found for the prefectures of Mambéré, Lim-Pendé and Ouham-Fafa as well as a separate prefecture of Bangui from around 2020/21. The finer AEF subdivision of digits 5 and 6 is unknown. Whether NM is still being reassigned today is disputed between sources.
+No plate code was found for the prefectures of Mambéré, Lim-Pendé and Ouham-Fafa as well as a separate prefecture of Bangui from around 2020/21. The finer AEF subdivision of digits 5 and 6 is unknown. Whether NM is still being reassigned today is disputed between sources.

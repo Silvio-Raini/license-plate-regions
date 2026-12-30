@@ -23,8 +23,8 @@
 ## Lagunas
 - Las tablas históricas provienen de en.wikipedia. Sólo el período de entreguerras ha sido cotejado con ru.wikipedia. Desviaciones allí: Sb (Sibiu), Chs (Chișinău), Pn (Neamț).
 - Se ha combinado la ortografía de las abreviaturas de 1913 (con espacios en la fuente, por ejemplo “P t”).
-- Faltan las abreviaturas de las ciudades 1908-1913 más allá de Bc, así como los signos de corta duración de Transnistria 1941-1944 (`Tr-Nummer-Ortskürzel`, solo Ods está ocupado).
-- No se registran las señales municipales amarillas (sin formato uniforme).
+- Faltan las abreviaturas de las ciudades 1908-1913 más allá de Bc, así como las placas de corta duración de Transnistria 1941-1944 (`Tr-Nummer-Ortskürzel`, solo Ods está documentado).
+- No se registran las placas municipales amarillas (sin formato uniforme).
 
 ## Fuentes
 
@@ -41,7 +41,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | B | prefix | letters | București | Rumänien | sí | También entre guerras. También identificador de región 1950–1952. También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
 | AB | prefix | letters | Alba | Rumänien | sí |  |
-| AG | prefix | letters | Argeș | Rumänien | sí | También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
+| AG | prefix | letters | Argeș | Rumänien | sí | También identificador de región 1960–1968. Pospuesto hasta 1966, 1966–1968 en el formato 1-XX-1234. |
 | AR | prefix | letters | Arad | Rumänien | sí | También entre guerras (deletreando Ar). También identificador de región 1950–1952 (ortografía Ar). |
 | BC | prefix | letters | Bacău | Rumänien | sí | También período de entreguerras (ortografía Bc). También identificador de región 1950–1952 (ortografía Bc). También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
 | BH | prefix | letters | Bihor | Rumänien | sí |  |
@@ -50,7 +50,7 @@
 | BT | prefix | letters | Botoșani | Rumänien | sí | También entre guerras (ortografía Bt). También antes de la guerra (a partir de 1913) (ortografía Bt). También identificador de región 1950–1952 (ortografía Bt). |
 | BV | prefix | letters | Brașov | Rumänien | sí | También entre guerras (ortografía Bv). También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
 | BZ | prefix | letters | Buzău | Rumänien | sí | También entre guerras (ortografía Bz). También antes de la guerra (a partir de 1913) (ortografía Bz). También identificador de región 1950–1952 (ortografía Bz). |
-| CJ | prefix | letters | Cluj | Rumänien | sí | También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
+| CJ | prefix | letters | Cluj | Rumänien | sí | También identificador de región 1960–1968. Pospuesto hasta 1966, 1966–1968 en el formato 1-XX-1234. |
 | CL | prefix | letters | Călărași | Rumänien | sí |  |
 | CS | prefix | letters | Caraș-Severin | Rumänien | sí |  |
 | CT | prefix | letters | Constanța | Rumänien | sí |  |
@@ -60,11 +60,11 @@
 | GJ | prefix | letters | Gorj | Rumänien | sí |  |
 | GL | prefix | letters | Galați | Rumänien | sí | También identificador de región 1950–1952 (notación Eq). También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
 | GR | prefix | letters | Giurgiu | Rumänien | sí |  |
-| HD | prefix | letters | Hunedoara | Rumänien | sí | También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
+| HD | prefix | letters | Hunedoara | Rumänien | sí | También identificador de región 1960–1968. Pospuesto hasta 1966, 1966–1968 en el formato 1-XX-1234. |
 | HR | prefix | letters | Harghita | Rumänien | sí |  |
 | IF | prefix | letters | Ilfov | Rumänien | sí | Cancelado en 1983 (Ilfov entonces con el 9-B), concedido nuevamente desde 2005. |
 | IL | prefix | letters | Ialomița | Rumänien | sí |  |
-| IS | prefix | letters | Iași | Rumänien | sí | También identificador de región 1960–1968. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |
+| IS | prefix | letters | Iași | Rumänien | sí | También identificador de región 1960–1968. Pospuesto hasta 1966, 1966–1968 en el formato 1-XX-1234. |
 | MH | prefix | letters | Mehedinți | Rumänien | sí |  |
 | MM | prefix | letters | Maramureș | Rumänien | sí |  |
 | MS | prefix | letters | Mureș | Rumänien | sí | También identificador de región 1960–1968. En ese momento Regiunea Mureș-Autonomă Maghiară. Recreado hasta 1966, 1966-1968 en formato 1-XX-1234. |

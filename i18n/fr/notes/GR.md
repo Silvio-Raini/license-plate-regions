@@ -1,10 +1,10 @@
 # Grèce (GR)
 
 ## Système actuel
-Depuis 1984 `LLL-NNNN` ; les deux premières lettres désignent l'ancien Nomos ou la direction des admissions. Les codes sont écrits en homoglyphes latins (Ρ = P, Η = H, Χ = X). `parent_region` est la périphérie.
+Depuis 1984 `LLL-NNNN` ; les deux premières lettres désignent l'ancien Nomos ou la direction des immatriculations. Les codes sont écrits en homoglyphes latins (Ρ = P, Η = H, Χ = X). `parent_region` est la périphérie.
 
 ## Actif et inactif
-- 31 lignes sont inactives et greeklicenseplates.blogspot (vers 2014/15) les répertorie comme épuisées. Toutes les autres lignes attribuées sont considérées comme actives.
+- Sont inactives 31 séries que greeklicenseplates.blogspot (état vers 2014/15) présente comme épuisées. Toutes les autres séries attribuées sont considérées comme actives.
 - Les séries qui étaient encore des séries futures à l'époque sont actives avec une référence en `notes`. Il n'a pas été vérifié s'ils seront désormais délivrés.
 - Depuis 2015, des séries supplémentaires peuvent être épuisées (notamment Attique et Thessalonique) ; aucun aperçu officiel actuel n’a été trouvé.
 - KOH et KOK étaient des allocations temporaires vers 2004/2005.
@@ -17,9 +17,9 @@ AO au format `AO 000 00`. Les deux derniers chiffres désignent le détenteur (0
 - 1956-1972 lettres de district dans la barre supérieure, laissé en écriture grecque (`embedded`).
 
 ## Non enregistré (non géographique)
-TA, IA, EK, ΔΟΜ, ΔΔΑ, police, armée, pompiers, garde-côtes, diplomates, offshore (EY 1972-1984), État (KY 1972-1984), série spéciale de camions.
+TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, police, armée, pompiers, garde-côtes, diplomates, offshore (EY 1972–84), État (KY 1972–84), séries spéciales pour camions.
 
-## Découvrir ## Contradictions et lacunes
+## Contradictions et lacunes
 - ZE, ZI, ZO: Wikipedia Athens, Blog Thessaloniki; Athènes a été prise en charge.
 - Le MX est également classé sous les rubriques Lesbos et HT sous Héraklion. Il n'est pas non plus adopté (MX seulement Evros, HT Xanthi).
 - 1956-1972 basé uniquement sur el.wikipedia.

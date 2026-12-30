@@ -33,5 +33,5 @@ National system without regional reference: The first letter denotes the vehicle
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| PU | prefix | letters | Pulau Ubin | Singapur | yes | Mandatory for all vehicles on the island of Pulau Ubin since February 1, 2001 (green sign, white writing). |
+| PU | prefix | letters | Pulau Ubin | Singapur | yes | Mandatory for all vehicles on the island of Pulau Ubin since February 1, 2001 (green plate, white writing). |
 | S | prefix | letters | Singapore | Straits Settlements | no | Historically: S originally stood for Singapore. Today S only refers to the vehicle class (private vehicle). |

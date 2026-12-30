@@ -16,6 +16,6 @@
 ## Gaps / deliberately not recorded
 
 - Non-geographical abbreviations (`A` federal bodies, `BD`, `BG`, `BH`, `BP`, `FV`, `JW`, `PT`, `ZW`, etc.). For police license plates (`BP`), the first digit shows the federal state (1 = Burgenland to 9 = Vienna).
-- Black boards 1947–1990 (still valid): country code `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W`; the district is made up of number blocks. No separate entries because all assignments already exist as a code/region pair. Number blocks are not recorded.
-- Systems before 1939 are not included. Can be added if necessary: ​​1905–1930 `A` Vienna, `B` Lower Austria, `C` Upper Austria, `D` Salzburg, `E` Tyrol, `F` Carinthia, `H` Styria, `M` Burgenland (from 1921), `W` Vorarlberg; 1930–1939 additionally `K` Graz, `L` Linz.
+- Black plates 1947–1990 (still valid): country code `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W`; the district is made up of number blocks. No separate entries because all assignments already exist as a code/region pair. Number blocks are not recorded.
+- Systems before 1939 are not included. Can be added if necessary: 1905–1930 `A` Vienna, `B` Lower Austria, `C` Upper Austria, `D` Salzburg, `E` Tyrol, `F` Carinthia, `H` Styria, `M` Burgenland (from 1921), `W` Vorarlberg; 1930–1939 additionally `K` Graz, `L` Linz.
 - German system 1939–1945/47 not recorded.

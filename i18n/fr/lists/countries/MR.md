@@ -24,24 +24,24 @@
 
 # Sources MR
 
-- -https://finances.gov.mr/Recueil_des_textes_relatifs_a_la_mission_du_Ministere/Textes/DIDD/D%C3%A9cret%2080-104%20modif%20d%C3%A9cret%2062-143%20v%C3%A9hicules.pdf
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mauretanien)
-- -https://matriculasdelmundo.com/mauritania.html
+- https://finances.gov.mr/Recueil_des_textes_relatifs_a_la_mission_du_Ministere/Textes/DIDD/D%C3%A9cret%2080-104%20modif%20d%C3%A9cret%2062-143%20v%C3%A9hicules.pdf
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mauretanien)
+- https://matriculasdelmundo.com/mauritania.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00 | suffix | numbers | Nouakchott | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, appendice avec les codes 00 à 12. Les codes propres aux trois régions actuelles de Nouakchott ne sont pas inclus dans la liste des décrets et les sources vérifiées des plaques d'immatriculation. |
-| 01 | suffix | numbers | Hodh Ech Chargui | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Le décret écrit Hodh El Chargi; la Wikipedia allemande Hodh Ech Chargui. |
-| 02 | suffix | numbers | Hodh El Gharbi | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 03 | suffix | numbers | Assaba | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 04 | suffix | numbers | Gorgol | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 05 | suffix | numbers | Brakna | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 06 | suffix | numbers | Trarza | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 07 | suffix | numbers | Adrar | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 08 | suffix | numbers | Dakhlet Nouadhibou | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence, introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Le décret écrit Dakhlet-Nouadhibou. |
-| 09 | suffix | numbers | Tagant | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 10 | suffix | numbers | Guidimaka | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, appendice avec les codes 00 à 12. Le décret et la Wikipédia allemande écrire Guidimaka. |
-| 11 | suffix | numbers | Tiris Zemmour | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
-| 12 | suffix | numbers | Inchiri | Mauretanien | oui | Le suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 00 | suffix | numbers | Nouakchott | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Aucun code propre aux trois régions actuelles de Nouakchott ne figure dans la liste du décret ni dans les sources examinées sur les plaques. |
+| 01 | suffix | numbers | Hodh Ech Chargui | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Le décret écrit Hodh El Chargi ; Wikipédia en allemand, Hodh Ech Chargui. |
+| 02 | suffix | numbers | Hodh El Gharbi | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 03 | suffix | numbers | Assaba | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 04 | suffix | numbers | Gorgol | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 05 | suffix | numbers | Brakna | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 06 | suffix | numbers | Trarza | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 07 | suffix | numbers | Adrar | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 08 | suffix | numbers | Dakhlet Nouadhibou | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Le décret écrit Dakhlet-Nouadhibou. |
+| 09 | suffix | numbers | Tagant | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 10 | suffix | numbers | Guidimaka | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. Le décret et Wikipédia en allemand écrivent Guidimaka. |
+| 11 | suffix | numbers | Tiris Zemmour | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |
+| 12 | suffix | numbers | Inchiri | Mauretanien | oui | Suffixe, deux chiffres de la région de résidence. Introduit par le décret 80-104 du 30 juin 1980, annexe avec les codes 00 à 12. |

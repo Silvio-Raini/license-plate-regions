@@ -6,7 +6,7 @@
 
 ## Historique
 
-- 1958 : `XI-999` (plates.gaja.hu). dna.nl mentionne `XI` sans date.
+- 1958 : `XI-999` (plates.gaja.hu). dna.nl cite `XI` sans date.
 - 1972-2003 : chiffres uniquement, haut `CHRISTMAS ISLAND`, blanc sur bleu (photo 2162).
 
 ## Non enregistré

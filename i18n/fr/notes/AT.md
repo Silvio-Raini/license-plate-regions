@@ -13,9 +13,9 @@
 - `BA` (Bad Aussee) a été fermé de 2012 à 2025 et est à nouveau disponible depuis le 7 avril 2025.
 - `FF` : Une demande de réintégration a été rejetée en octobre 2025.
 
-## Lacunes / volontairement non enregistrées
+## Lacunes / volontairement non enregistré
 
 - Abréviations non géographiques (organismes fédéraux `A`, `BD`, `BG`, `BH`, `BP`, `FV`, `JW`, `PT`, `ZW`, etc.). Pour les plaques d'immatriculation de la police (`BP`), le premier chiffre indique l'État fédéral (1 = Burgenland à 9 = Vienne).
-- Tableaux noirs 1947-1990 (toujours valables) : code pays `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W` ; le quartier est composé d'îlots numériques. Pas d'entrées séparées car toutes les affectations existent déjà sous forme de paire code/région. Les blocs de numéros ne sont pas enregistrés.
+- Plaques 1947-1990 (toujours valables) : code pays `B`, `G`, `K`, `L`, `N`, `O`, `S`, `St`, `T`, `V`, `W` ; le quartier est composé d'îlots numériques. Pas d'entrées séparées car toutes les affectations existent déjà sous forme de paire code/région. Les blocs de numéros ne sont pas enregistrés.
 - Les systèmes antérieurs à 1939 ne sont pas inclus. Peut être ajouté si nécessaire : 1905–1930 `A` Vienne, `B` Basse-Autriche, `C` Haute-Autriche, `D` Salzbourg, `E` Tyrol, `F` Carinthie, `H` Styrie, `M` Burgenland (à partir de 1921), `W` Vorarlberg ; 1930-1939 en plus `K` Graz, `L` Linz.
 - Système allemand 1939-1945/47 non enregistré.

@@ -12,11 +12,11 @@
 
 **Actuellement:** Depuis 1993 format `ER` plus numéro de catégorie plus, depuis 2014 en plus d'une lettre de série. `ER` est l'identificateur du pays. Les chiffres `1` à `4` et les lettres `G`, `P`, `PR` sont des catégories de véhicules ou d'autorité, pas des régions.
 
-**Historisch erfasst:** Historiquement enregistré: colonie italienne avec `ERITREA` et, selon Wikipedia, plus tard `ER`. Afrique de l'Est italienne `ER` pour le gouvernorat. Administration militaire britannique de 1942 et la période éthiopienne avec `አሥ·`, de 1983 `አሥ`. Assab `ዓሰ` a été créé en 1981 comme sa propre région éthiopienne et est sous ET.
+**Historique enregistré:** colonie italienne avec `ERITREA` et, selon Wikipédia, plus tard `ER`. Afrique orientale italienne `ER` pour le gouvernorat. Administration militaire britannique à partir de 1942 et période éthiopienne avec `አሥ·`, à partir de 1983 `አሥ`. Assab `ዓሰ` a été créée en 1981 comme région éthiopienne distincte et figure sous ET.
 
-**Non enregistré:** Numéros de catégorie, Gouvernement, Police, Militaires, Diplomates, `B.A.E`.
+**Non enregistré :** chiffres de catégorie, gouvernement, police, armée, diplomates, `B.A.E`.
 
-**Lacunes:** rendszam.guru appelle à Massaua le code AOI `MA`, mais dit que certaines sources pensaient que l'édition n'avait jamais été faite. Par conséquent, non inclus. Si la forme courte `ER` était sur des conseils civils avant 1936, dit seulement Wikipedia, pas le site colonial de rendszam.guru. Un code régional en Érythrée n'est documenté dans aucune source récupérée.
+**Lacunes:** rendszam.guru cite le code AOI `MA` pour Massaoua, mais indique que certaines sources estiment que l'émission n'a jamais eu lieu. Il n'a donc pas été inclus. Seul Wikipédia, et non la page coloniale de rendszam.guru, indique si la forme abrégée `ER` figurait déjà avant 1936 sur des plaques civiles. Aucun code régional à l'intérieur de l'Érythrée n'est attesté dans les sources consultées.
 
 ## Sources
 
@@ -24,20 +24,20 @@
 
 - https://rendszam.guru/data/er/index.html
 - https://rendszam.guru/data/i/ri/ii/ce/index.html
-- -https://rendszam.guru/data/i/ri/ii/aoi/codes.html
+- https://rendszam.guru/data/i/ri/ii/aoi/codes.html
 - https://rendszam.guru/data/i/ri/ii/aoi/index.html
 - https://rendszam.guru/data/uk/missions/bmaer/index.html
-- -https://rendszam.guru/data/eth/ee-1942/codes.html
-- -https://rendszam.guru/data/eth/derg/codes.html
+- https://rendszam.guru/data/eth/ee-1942/codes.html
+- https://rendszam.guru/data/eth/derg/codes.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eritrea
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ethiopia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ethiopia
 - https://plateatlas.org/countries/er/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ERITREA | prefix | letters | Eritrea | Eritrea | non | Historique. Colonie italienne, nom annoncé en haut du plateau. Le nom anglais de Wikipédia est ERYTHRÉE, plus tard ER. rendszam.guru décrit l'orthographe de l'Érythrée pour la colonie jusqu'en 1936. Source : Wikipédia Érythrée et Éthiopie ; rendszam.guru, Colonia Érythrée. |
-| ER | prefix | letters | Eritrea | Eritrea | non | Historique. Afrique orientale italienne 1936-1941, Gouvernorat d'Érythrée, format avec champ AOI. La même abréviation ER est désormais utilisée comme identifiant de pays et non comme code de région. Source : rendszam.guru, table de codes AOI ; Wikipédia. |
-| አሥ· | prefix | letters | Eritrea | Eritrea | non | Historique. Code Ge'ez avec le point final. Introduit en 1942 sous l'administration militaire britannique et utilisé selon rendszam.guru jusque dans les années 1980. À partir de 1952, l’Érythrée était une région éthiopienne ; le code est donc sous ER, pas ET. Source : rendszam.guru, administration militaire britannique et tables de codes éthiopiennes. |
-| አሥ | prefix | letters | Eritrea | Äthiopien | non | La même marque érythréenne sans point final. Le tableau Derg indique que la série de 1983 n’a pas d’intérêt. Ce n'est pas le même code que አሥ·. Source : rendszam.guru, table de codes Derg. |
+| ERITREA | prefix | letters | Eritrea | Eritrea | non | Historique. Colonie italienne, nom écrit en toutes lettres au début de la plaque. Wikipédia en anglais indique ERITREA, plus tard ER. rendszam.guru décrit la graphie Eritrea pour la colonie jusqu'en 1936. Source : Wikipédia Érythrée et Éthiopie ; rendszam.guru, Colonia Eritrea. |
+| ER | prefix | letters | Eritrea | Eritrea | non | Historique. Afrique orientale italienne 1936–1941, gouvernorat d'Érythrée, format avec champ AOI. La même abréviation ER figure aujourd'hui comme indicatif de pays sur les plaques et n'est pas un code régional. Source : rendszam.guru, tableau des codes AOI ; Wikipédia. |
+| አሥ· | prefix | letters | Eritrea | Eritrea | non | Historique. Code en guèze avec un point final. Introduit en 1942 sous l'administration militaire britannique et utilisé, selon rendszam.guru, jusque dans les années 1980. À partir de 1952, l'Érythrée était une région éthiopienne ; le code figure donc sous ER, et non sous ET. Source : rendszam.guru, tableaux des codes de l'administration militaire britannique et de l'Éthiopie. |
+| አሥ | prefix | letters | Eritrea | Äthiopien | non | Historique. Le même marquage de l'Érythrée sans point final. Le tableau du Derg indique que le point manque sur la série de 1983. Pas le même code que አሥ·. Source : rendszam.guru, tableau des codes du Derg. |

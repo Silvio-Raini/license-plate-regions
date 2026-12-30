@@ -10,23 +10,23 @@
 
 # North Korea (KP)
 
-**Current:** The sign begins with the abbreviation of the province or city (13 codes), followed by numbers. Private yellow, state blue (since 2016/17, before that white). Official vehicles can have no region.
+**Current:** The plate begins with the abbreviation of the province or city (13 codes), followed by numbers. Private yellow, state blue (since 2016/17, before that white). Official vehicles can have no region.
 
-**Controversial:** Codes are provided for seven southern provinces. These areas belong to the Republic of Korea under international law; an output is not occupied (`is_active: false`).
+**Controversial:** Codes are provided for seven southern provinces. These areas belong to the Republic of Korea under international law; an output is not documented (`is_active: false`).
 
 **Special case:** 금강산 in Kumgang-san Tourism Zone.
 
 **Gaps / uncertainties:**
 - There is no official, publicly accessible source. The information comes from reference books and photo collections.
 - The southern codes are based primarily on the English Wikipedia.
-- Old signs with ㄱ, military and foreigner signs (외) are non-geographic and omitted.
+- Old plates with ㄱ, military and foreigner plates (외) are non-geographic and omitted.
 
 ## Sources
 
 # Sources KP
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_North_Korea
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
 - https://namu.wiki/w/차량%20번호판/북한
 - https://plateatlas.org/countries/kp/
 - https://globallicenseplates.com/en/countries/north-korea/
@@ -59,4 +59,4 @@
 | 경북 | prefix | letters | Kyongsang-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
 | 전남 | prefix | letters | Jolla-namdo | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
 | 전북 | prefix | letters | Jolla-bukto | Nordkorea (Gebietsanspruch) | no | Province claimed by North Korea, part of the Republic of Korea under international law. Code only prescribed, output not documented. |
-| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Special tourism zone sign, white lettering on green; Tourism suspended. |
+| 금강산 | prefix | letters | Kumgangsan (Touristenregion) | Kangwon-do | no | Special tourism zone plate, white lettering on green; Tourism suspended. |

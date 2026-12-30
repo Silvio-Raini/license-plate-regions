@@ -10,7 +10,7 @@
 - Samnaun (`GR`) tiene el bloque numérico 90001–94999. Este no es tu propio código.
 - Zúrich y Berna pueden emitir números de 7 dígitos si es necesario; nada cambia en la abreviatura.
 
-## Gaps / deliberately not recorded
+## Lagunas / deliberadamente no registrado
 
 - No geográficas: `M` (militares) y otras placas federales, adiciones `CD`, `CC`, `AT` (diplomáticas; estas también tienen la abreviatura cantonal).
-- Antes de 1933 existían signos cantonales sin abreviaturas de letras (bloques de números nacionales a partir de 1905). Sin códigos históricos.
+- Antes de 1933 existían placas cantonales sin abreviaturas de letras (bloques de números nacionales a partir de 1905). Sin códigos históricos.

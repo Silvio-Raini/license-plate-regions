@@ -19,6 +19,6 @@ Desde la serie de 1992 (a nivel nacional a partir de 1994, norma GA 36): el prim
 ## Lagunas
 - Los códigos de posición de dos cifras de la serie de 1986 no son completos ni uniformes; sólo se registran los nombres de las provincias y los dos códigos fronterizos.
 - En varias provincias, el primer dígito del número de secuencia identifica un condado (incluidos Changchun, Guangzhou, Changsha, Baise). Falta una lista oficial completa.
-- Las placas de los tractores utilizan el nombre completo de la provincia y una letra. Los códigos reales asignados por ciudad no se recuperaron como una lista completa de señales.
+- Las placas de los tractores utilizan el nombre completo de la provincia y una letra. Los códigos reales asignados por ciudad no se recuperaron como una lista completa de placas.
 - Kunyu: página de la ciudad, Wikipedia en chino y nombre de datos en el mapa `新R`. La Wikipedia en inglés dice `新S`. Sólo se registra `新R`.
-- Hainan antes de 1988 y su propio código civil después de la fundación de la provincia no están documentados como lista de signos.
+- Hainan antes de 1988 y su propio código civil después de la fundación de la provincia no están documentados como lista de placas.

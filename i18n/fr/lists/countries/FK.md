@@ -18,21 +18,21 @@
 
 **Non enregistré:**
 - La Géorgie du Sud et les îles Sandwich du Sud ont leur propre code ISO GS.
-- Gaja décrit les panneaux indiquant « ISLAS MALVINAS » et les date de l'occupation argentine de 1982 à 1985. L'occupation a pris fin en juin 1982 ; la datation n'a donc pas été retenue. De tels panneaux ne seraient de toute façon pas des codes régionaux.
+- Gaja décrit les plaques indiquant « ISLAS MALVINAS » et les date de l'occupation argentine de 1982 à 1985. L'occupation a pris fin en juin 1982 ; la datation n'a donc pas été retenue. De tels plaques ne seraient de toute façon pas des codes régionaux.
 
-**Lacunes:** La page officielle des admissions décrit les frais et les formulaires, et non le format des personnages. Le format est basé sur Wikipedia, plateatlas, Danplate et Gaja.
+**Lacunes:** La page officielle des immatriculations décrit les frais et les formulaires, et non le format des caractères. Le format est basé sur Wikipedia, plateatlas, Danplate et Gaja.
 
 ## Sources
 
 # Sources FK
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Falkland_Islands
-- -https://plateatlas.org/countries/fk/
-- -https://danplate.webnode.cz/falkland-islands/
-- -https://plates.gaja.hu/gb/falkland.html
-- -https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
-- -https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Falkland_Islands
+- https://plateatlas.org/countries/fk/
+- https://danplate.webnode.cz/falkland-islands/
+- https://plates.gaja.hu/gb/falkland.html
+- https://legislation.gov.fk/view/whole/2019-06-24/fisl-1986-5
+- https://www.gov.fk/police/licensing-bureau/vehicle-registrations/
 
 ## Codes
 

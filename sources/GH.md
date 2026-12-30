@@ -1,7 +1,7 @@
 # Sources GH
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ghana
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ghana)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Ghana)
 - http://authorandbookinfo.com/kingkong/where/gh.htm
 - https://www.graphic.com.gh/news/general-news/dvla-to-abolish-displaying-year-of-registration-on-vehicle-number-plates-in-2026-and-replace-it-with-zonal-codes.html
 - https://www.graphic.com.gh/news/general-news/dvla-suspends-roll-out-of-new-number-plates-from-jan-2-2026.html

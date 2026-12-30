@@ -21,7 +21,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 - `甘O` was a police special series, was no longer issued in 2013 and was converted into ordinary civilian plates; not included as a special code.
 
 ## Special cases
-- `青O`: publicly awarded since August 2010, first in Xining. dataonmap still runs the code as a police series.
+- `青O`: publicly assigned since August 2010, first in Xining. dataonmap still runs the code as a police series.
 - `沪R`: Chongming city page and English Wikipedia mention the island code; the Chinese list of civil license plates and dataonmap do not list it.
 - Chongqing: Since May 18, 2017, `渝A`, `渝B` and `渝D` can be selected citywide. According to Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` were no longer reassigned around 2018. The English Wikipedia, on the other hand, also mentions a free choice of these letters.
 - `30`, `60` and `90` were reserved for Taiwan. The surcharge plus 60 was mandated for provinces and cities in 1983; not every province has exhausted the series.
@@ -29,9 +29,9 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 ## Gaps
 - The two-digit position codes of the 1986 series are not complete or uniform; only the province names and the two border codes are recorded.
 - In several provinces, the first digit of the sequence number identifies a county (including Changchun, Guangzhou, Changsha, Baise). A complete official list is missing.
-- Tractor plates use the full province name and a letter. The actual codes assigned per city were not retrieved as a complete list of signs.
+- Tractor plates use the full province name and a letter. The actual codes assigned per city were not retrieved as a complete list of plates.
 - Kunyu: City page, Chinese Wikipedia and dataonmap name `新R`. The English Wikipedia says `新S`. Only `新R` is recorded.
-- Hainan before 1988 and its own civil code after the founding of the province are not documented as a sign list.
+- Hainan before 1988 and its own civil code after the founding of the province are not documented as a plate list.
 
 ## Sources
 
@@ -55,7 +55,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 | 京C | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
 | 京E | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
 | 京F | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京G | prefix | letters | Peking | China | no | Formerly suburbs; The distribution of new signs in this series has been discontinued. |
+| 京G | prefix | letters | Peking | China | no | Formerly suburbs; The distribution of new plates in this series has been discontinued. |
 | 京H | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
 | 京J | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
 | 京K | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
@@ -64,7 +64,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 | 京N | prefix | letters | Peking | China | yes | Series for Beijing. |
 | 京P | prefix | letters | Peking | China | yes | Series for Beijing; initially vehicles from the 2008 Olympic Games. |
 | 京Q | prefix | letters | Peking | China | yes | Series for Beijing, urban area. |
-| 京Y | prefix | letters | Peking | China | no | Formerly suburbs; The distribution of new signs in this series has been discontinued. |
+| 京Y | prefix | letters | Peking | China | no | Formerly suburbs; The distribution of new plates in this series has been discontinued. |
 | 津A | prefix | letters | Tianjin | China | yes | series for Tianjin; including buses. |
 | 津B | prefix | letters | Tianjin | China | yes | Series for Tianjin. |
 | 津C | prefix | letters | Tianjin | China | yes | Series for Tianjin. |
@@ -453,7 +453,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 | 青F | prefix | letters | Golog | Qinghai | yes |  |
 | 青G | prefix | letters | Yushu | Qinghai | yes |  |
 | 青H | prefix | letters | Haixi | Qinghai | yes |  |
-| 青O | prefix | letters | Xining | Qinghai | yes | Formerly a special police series. Publicly awarded to civilian vehicles since August 2010, first in Xining; a later award in Haidong was announced. The dataonmap site still lists the code as a police series. |
+| 青O | prefix | letters | Xining | Qinghai | yes | Formerly a special police series. Publicly assigned to civilian vehicles since August 2010, first in Xining; a later assignment in Haidong was announced. The dataonmap site still lists the code as a police series. |
 | 宁A | prefix | letters | Yinchuan | Ningxia | yes |  |
 | 宁B | prefix | letters | Shizuishan | Ningxia | yes |  |
 | 宁C | prefix | letters | Wuzhong | Ningxia | yes |  |
@@ -478,36 +478,36 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 | 琼C·XS | prefix | letters | Sansha | Hainan | yes | Separate number range for Sansha within the 琼C series. Sansha is located in the South China Sea; The territorial claim of the People's Republic of China is internationally controversial. |
 | 港 | suffix | letters | Hongkong | Guangdong | yes | End symbol on the mainland additional plate 粤Z for vehicles from Hong Kong. Hong Kong is a special administrative region of the People's Republic of China. |
 | 澳 | suffix | letters | Macau | Guangdong | yes | End symbol on the mainland additional plate 粤Z for vehicles from Macau. Macau is a special administrative region of the People's Republic of China. |
-| 北京 | prefix | letters | Peking | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 天津 | prefix | letters | Tianjin | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 河北 | prefix | letters | Hebei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 山西 | prefix | letters | Shanxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 内蒙古 | prefix | letters | Innere Mongolei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 辽宁 | prefix | letters | Liaoning | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 吉林 | prefix | letters | Jilin | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 黑龙江 | prefix | letters | Heilongjiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 上海 | prefix | letters | Shanghai | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 江苏 | prefix | letters | Jiangsu | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 浙江 | prefix | letters | Zhejiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 安徽 | prefix | letters | Anhui | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 福建 | prefix | letters | Fujian | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 江西 | prefix | letters | Jiangxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 山东 | prefix | letters | Shandong | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 河南 | prefix | letters | Henan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 湖北 | prefix | letters | Hubei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 湖南 | prefix | letters | Hunan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 广东 | prefix | letters | Guangdong | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 广西 | prefix | letters | Guangxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 海南 | prefix | letters | Hainan | China | no | Historically after the founding of the province in 1988 to 1994 on signs in the 1986 series. Previously, Hainan belonged to Guangdong. |
-| 四川 | prefix | letters | Sichuan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 贵州 | prefix | letters | Guizhou | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 云南 | prefix | letters | Yunnan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 西藏 | prefix | letters | Tibet | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 陕西 | prefix | letters | Shaanxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 甘肃 | prefix | letters | Gansu | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 青海 | prefix | letters | Qinghai | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 宁夏 | prefix | letters | Ningxia | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
-| 新疆 | prefix | letters | Xinjiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit digit code. |
+| 北京 | prefix | letters | Peking | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 天津 | prefix | letters | Tianjin | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 河北 | prefix | letters | Hebei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 山西 | prefix | letters | Shanxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 内蒙古 | prefix | letters | Innere Mongolei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 辽宁 | prefix | letters | Liaoning | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 吉林 | prefix | letters | Jilin | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 黑龙江 | prefix | letters | Heilongjiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 上海 | prefix | letters | Shanghai | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 江苏 | prefix | letters | Jiangsu | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 浙江 | prefix | letters | Zhejiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 安徽 | prefix | letters | Anhui | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 福建 | prefix | letters | Fujian | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 江西 | prefix | letters | Jiangxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 山东 | prefix | letters | Shandong | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 河南 | prefix | letters | Henan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 湖北 | prefix | letters | Hubei | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 湖南 | prefix | letters | Hunan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 广东 | prefix | letters | Guangdong | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 广西 | prefix | letters | Guangxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 海南 | prefix | letters | Hainan | China | no | Historically after the founding of the province in 1988 to 1994 on plates in the 1986 series. Previously, Hainan belonged to Guangdong. |
+| 四川 | prefix | letters | Sichuan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 贵州 | prefix | letters | Guizhou | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 云南 | prefix | letters | Yunnan | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 西藏 | prefix | letters | Tibet | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 陕西 | prefix | letters | Shaanxi | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 甘肃 | prefix | letters | Gansu | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 青海 | prefix | letters | Qinghai | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 宁夏 | prefix | letters | Ningxia | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
+| 新疆 | prefix | letters | Xinjiang | China | no | Historically 1986 until the changeover from July 1994: full province name on the top line, followed by a two-digit office code. |
 | 广东02 | prefix | alphanumeric | Shenzhen | Guangdong | no | Historical: 1986 series for Hong Kong vehicles issued in Shenzhen; used until 2001, then replaced by 粤Z·…港. |
 | 广东03 | prefix | alphanumeric | Zhuhai | Guangdong | no | Historical: 1986 series for Macau vehicles issued in Zhuhai; used until 2001, then replaced by 粤Z·…澳. |
 | 01 | prefix | numbers | Peking | China | no | Historical 1960 to 1986: two-digit provincial code at the beginning of the seven-digit number. |

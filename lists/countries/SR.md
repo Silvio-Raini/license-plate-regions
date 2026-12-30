@@ -14,7 +14,7 @@
 
 **Historical:** No regional license plate codes were found. Therefore `[]`.
 
-**Gaps:** Older vehicle numbers and purely numerical plates are not used as region codes. The historical class list has not been fully checked against an official source and is not geographical in any case. ISO 3166-2 districts are not shield codes.
+**Gaps:** Older vehicle numbers and purely numerical plates are not used as region codes. The historical class list has not been fully checked against an official source and is not geographical in any case. ISO 3166-2 districts are not plate codes.
 
 ## Sources
 

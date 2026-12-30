@@ -4,7 +4,7 @@
 
 **Dataset:** empty (`[]`). There are and were no regional codes; the communities cannot be identified by the license plate.
 
-## s ## Notes
+## Notes
 
 - `FL` represents the entire country, not a region. If you want to use `FL` like a Swiss cantonal abbreviation, you can add exactly one entry.
 - Previous country codes: `W` (Austrian system from 1906, actually Vorarlberg), `L` (1915/1919 to 1924), since 1925 `FL`.

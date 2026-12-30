@@ -12,4 +12,4 @@ La primera letra de la serie denota la isla. Formato actual: C AB 123, T AB 123 
 
 ## Lagunas
 
-- Ninguno. Los códigos de isla se enumeran completos en la página de Wikipedia sobre la historia del escudo.
+- Ninguno. Los códigos de isla se enumeran completos en la página de Wikipedia sobre la historia de la placa.

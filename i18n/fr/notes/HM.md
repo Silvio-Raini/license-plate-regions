@@ -2,6 +2,6 @@
 
 **Résultat:** `[]`. Pas de plaques d'immatriculation, pas de code régional.
 
-**Contexte :** Territoire extérieur australien inhabité et réserve naturelle stricte sans route. Les véhicules ne peuventLand être conduits qu'avec leur permission.
+**Contexte :** territoire extérieur australien inhabité et réserve naturelle intégrale sans routes. Les véhicules ne peuvent y circuler qu'avec une autorisation.
 
-**Lacunes:** Aucune déclaration officielle n'a été trouvée spécifiquement concernant les plaques d'immatriculation sur les véhiculesLand.
+**Lacunes:** aucune déclaration officielle trouvée concernant spécifiquement les plaques des véhicules d'expédition.

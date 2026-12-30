@@ -1,6 +1,6 @@
 # Bolivia (BO)
 
-**Current:** Since 1999 series 1234ABC or 123ABC without department letters in the series. The department letter is in the field at the top right, first as a plate, later as a sticker, and will be further assigned. The nine letters B, C, H, L, N, O, P, S, T match on Spanish and English Wikipedia, matriculasdelmundo, registronacional, OpenVan and plates.gaja.hu. Suffix is ​​set as position because the field is on the right; the permitted values ​​do not have their own field.
+**Current:** Since 1999 series 1234ABC or 123ABC without department letters in the series. The department letter is in the field at the top right, first as a plate, later as a sticker, and will be further assigned. The nine letters B, C, H, L, N, O, P, S, T match on Spanish and English Wikipedia, matriculasdelmundo, registronacional, OpenVan and plates.gaja.hu. Suffix is set as position because the field is on the right; the permitted values do not have their own field.
 
 **Historical:** In 1987-1999, the same letter was the first letter in the series; the second letter denoted the vehicle class. This is noted in the notes of the nine entries, not as a second entry.
 

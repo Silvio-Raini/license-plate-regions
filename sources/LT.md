@@ -4,5 +4,5 @@
 - https://lt.wikipedia.org/wiki/Lietuvos_transporto_valstybiniai_numeriai
 - https://plates.gaja.hu/lt/codes_historic.html
 - http://ebus.lt/transporto-priemoniu-registracijos-numeriai-tarpukario-vilniuje/
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Litauen
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Litauen)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lithuania

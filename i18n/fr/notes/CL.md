@@ -2,9 +2,9 @@
 
 **Actuellement:** Depuis 1985, la Placa nationale dépose un brevet Única, premier AA·10-00, depuis septembre 2007 BB·BB·10. Pas de code région pour les nouvelles inscriptions. Isla de Pascua utilise les mêmes plaques d'immatriculation chiliennes.
 
-**Historiquement enregistré :** 23 premières lettres des plaques d'immatriculation municipales 1981-1984. Plusieurs lettres peuvent désigner la même région ou paire de régions ; chaque lettre a sa propre entrée. Les lettres M, Ñ, Q et W sont absentes du tableau 1981-1984.
+**Historique enregistré:** 23 premières lettres des plaques d'immatriculation municipales 1981-1984. Plusieurs lettres peuvent désigner la même région ou paire de régions ; chaque lettre a sa propre entrée. Les lettres M, Ñ, Q et W sont absentes du tableau 1981-1984.
 
-**Statut de la zone :** De 1981 à 1984, les régions de la classification de 1974 ont été appliquées. Tarapacá comprenait aujourd'hui Arica y Parinacota, Bío-Bío aujourd'hui Ñuble, Los Lagos aujourd'hui Los Ríos. Les entrées mentionnent le nom de la région à l'époque ; les notes donnent les noms actuels utilisés par les sources. plates.gaja.hu attribue U et V uniquement Bío-Bío.
+**Découpage territorial:** En 1981–1984 s'appliquaient les régions du découpage de 1974. Tarapacá englobait l'actuelle Arica y Parinacota, Bío-Bío l'actuelle Ñuble, Los Lagos l'actuelle Los Ríos. Les entrées indiquent le nom de région de l'époque ; les notes indiquent les noms actuels utilisés par les sources. plates.gaja.hu n'attribue U et V qu'à Bío-Bío.
 
 **Non enregistré:**
 - Le nom de la Comuna inscrit sur les plaques d'immatriculation jusqu'en 1984 et ensuite sur les remorques municipales légères. Ce n'est pas du code.

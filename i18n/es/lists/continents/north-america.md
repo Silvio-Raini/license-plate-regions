@@ -89,7 +89,7 @@ Fuentes: [AW](../../sources/AW.md)
 
 # Barbados (BB)
 
-**Actual:** La primera letra es la Parroquia según la Ley de Tráfico Vial Cap. 295, Cuarto Anexo, Parte I. 9999 va seguido de una carta de serie (por ejemplo, MA, XF).
+**Actual:** La primera letra es la Parroquia según la Ley de Tráfico Vial Cap. 295, Cuarto Anexo, Parte I. 9999 va seguido de una letra de serie (por ejemplo, MA, XF).
 
 **Casos especiales:** B, BM, BT, C, H, HL, Z, ZM, ZR y letras similares indican el tipo de vehículo, no la parroquia, y no se registran. Tampoco se incluyen las matrículas gubernamentales, diplomáticas y oficiales.
 
@@ -101,11 +101,11 @@ Fuentes: [BB](../../sources/BB.md)
 
 # San Bartolomé (BL)
 
-**Actual:** Desde el 3 de marzo de 2008, serie propia de números y letras, sin número de departamento. Desde el 1 de julio de 2009, escudo en lugar de Eurobanda. INSEE 977 no está en el cartel.
+**Actual:** Desde el 3 de marzo de 2008, serie propia de números y letras, sin número de departamento. Desde el 1 de julio de 2009, escudo en lugar de Eurobanda. INSEE 977 no está en la placa.
 
 **Histórico:** Como parte de Guadalupe 971, así como de las series de islas SB, ZY y ZYA.
 
-**Lagunas:** * Brecha: No hay identificador regional alfanumérico vigente.
+**Lagunas:** Ningún identificador regional alfanumérico actual.
 
 Fuentes: [BL](../../sources/BL.md)
 
@@ -115,9 +115,9 @@ Fuentes: [BL](../../sources/BL.md)
 
 **Resultado:** `[]`. Sin códigos geográficos actuales ni históricos.
 
-**Actual:** Desde julio de 1975, los automóviles privados tienen cinco números negros sobre fondo blanco, delante y detrás. El número es una serie continua sin código de parroquia o año. Los vehículos no privados utilizan prefijos de letras para la clase de vehículo (por ejemplo, L, T, CL, HA), no para una región. Los carteles personalizados muestran un mapa de la isla y la palabra "Bermuda", pero ningún código parroquial.
+**Actual:** Desde julio de 1975, los automóviles privados tienen cinco números negros sobre fondo blanco, delante y detrás. El número es una serie continua sin código de parroquia o año. Los vehículos no privados utilizan prefijos de letras para la clase de vehículo (por ejemplo, L, T, CL, HA), no para una región. Las placas personalizadas muestran un mapa de la isla y la palabra "Bermuda", pero ningún código parroquial.
 
-**Histórico:** Antes de 1975, los letreros eran blancos sobre negro. Un `P` anterior indicaba vehículos privados. El Reglamento de automóviles de 1952 define la letra índice como indicadora de la clase de vehículo, no de la parroquia. Las nueve parroquias no aparecen en la matrícula.
+**Histórico:** Antes de 1975, las placas eran blancas sobre negro. Un `P` anterior indicaba vehículos privados. El Reglamento de automóviles de 1952 define la letra índice como indicadora de la clase de vehículo, no de la parroquia. Las nueve parroquias no aparecen en la matrícula.
 
 **No registrado:** Fuerzas Armadas de EE. UU. (`A 1234` desde 1975), prefijos de clase, series de motocicletas y ciclomotores.
 
@@ -129,7 +129,7 @@ Fuentes: [BM](../../sources/BM.md)
 
 # Caribe neerlandés (BQ)
 
-**Actual:** Los turismos comienzan con la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla también está en el cartel.
+**Actual:** Los turismos comienzan con la letra de la isla: B Bonaire, E Sint Eustatius, S Saba. El nombre de la isla también está en la placa.
 
 **Casos especiales:** AB, BF, D, H, MF, TX, V, Z y en Saba R o D indican el tipo de vehículo y no se registran.
 
@@ -141,7 +141,7 @@ Fuentes: [BQ](../../sources/BQ.md)
 
 # Bahamas (BS)
 
-**Actual:** Dos letras y cuatro números desde octubre de 2016. Las letras están asignadas a la isla, con el nombre de la isla o distrito en la parte superior. Documentado oficialmente: New Providence comenzó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y se aplica a New Providence y Grand Bahama, por lo que no se registra como código de isla. AH y AJ están asignados a New Providence mediante aviso de recogida y fotografía del cartel, respectivamente.
+**Actual:** Dos letras y cuatro números desde octubre de 2016. Las letras están asignadas a la isla, con el nombre de la isla o distrito en la parte superior. Documentado oficialmente: New Providence comenzó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y se aplica a New Providence y Grand Bahama, por lo que no se registra como código de isla. AH y AJ están asignados a New Providence mediante aviso de recogida y fotografía de la placa, respectivamente.
 
 **Inscripciones:** OpenVan enumera doce nombres impresos. Se han agregado islas adicionales a la lista de ubicaciones aprobadas aproximadamente desde 1990.
 
@@ -150,8 +150,8 @@ Fuentes: [BQ](../../sources/BQ.md)
 **Lagunas:**
 - La lista completa de prefijos actuales de las Islas de la Familia (Eleuthera, Exuma, Cat Island y otras) no está publicada oficialmente.
 - Otros prefijos de New Providence excepto AD, AH y AJ no documentados individualmente.
-- Ortografía exacta de los signos de las islas que OpenVan no nombra.
-- Si los carteles actuales todavía dicen NASSAU.
+- Ortografía exacta de las placas de las islas que OpenVan no nombra.
+- Si las placas actuales todavía dicen NASSAU.
 
 Fuentes: [BS](../../sources/BS.md)
 
@@ -183,11 +183,11 @@ Fuentes: [BZ](../../sources/BZ.md)
 
 129 entradas, todas históricas. No hay códigos geográficos actuales.
 
-**Actual:** Cada provincia y territorio otorga su propia serie. El nombre de la provincia o territorio que aparece en el letrero es la designación jurisdiccional, no un código de región y, por lo tanto, no se registra. Las series de turismos circulan por todo el país. Ontario, Quebec, Saskatchewan, Manitoba, Alberta, Terranova y Labrador, los Territorios del Noroeste y Nunavut no tienen códigos de ubicación actuales en las fuentes revisadas.
+**Actual:** Cada provincia y territorio otorga su propia serie. El nombre de la provincia o territorio que aparece en la placa es la designación jurisdiccional, no un código de región y, por lo tanto, no se registra. Las series de turismos circulan por todo el país. Ontario, Quebec, Saskatchewan, Manitoba, Alberta, Terranova y Labrador, los Territorios del Noroeste y Nunavut no tienen códigos de ubicación actuales en las fuentes revisadas.
 
-**Registrado históricamente:**
-- Nueva Escocia 1931-1952: primeros dígitos 2-9 = grupo de condados. Las placas de 1952 siguieron siendo válidas hasta 1956; Los nuevos letreros de 1953 comenzaron con 10.
-- Nuevo Brunswick 1931–1936: prefijo de letra = oficina emisora. En 1937 se eliminaron los prefijos; Posteriormente, las oficinas se abastecieron mediante teclados numéricos.
+**Histórico registrado:**
+- Nueva Escocia 1931-1952: primeros dígitos 2-9 = grupo de condados. Las placas de 1952 siguieron siendo válidas hasta 1956; Las nuevas placas de 1953 comenzaron con 10.
+- Nuevo Brunswick 1931–1936: prefijo de letra = oficina emisora. En 1937 se eliminaron los prefijos; Posteriormente, las oficinas se abastecieron mediante bloques de números.
 - Isla del Príncipe Eduardo 1993-1997: K, P, Q = Kings, Prince, Condado de Queens.
 - Quebec: placas de taxi con números de aglomeración 01-57 desde 1977 hasta su intercambio el 31 de marzo de 2021. Las placas de los automóviles nunca tuvieron códigos de condado.
 - Yukon 1976–1981: primera letra = lugar de emisión.
@@ -196,18 +196,18 @@ Fuentes: [BZ](../../sources/BZ.md)
 
 **Mismo código, significado diferente:** Dentro de Canadá, la misma letra aparece en varias provincias y años. Por lo tanto, `code` por sí solo no es único; `parent_region` y `notes` nombran la provincia y el período.
 
-**No registrado:** Cartas de clase, series gubernamentales, mercantiles y diplomáticas, el sufijo de Nunavut `N` (1999-2012, identificador de territorio), `TR`/`TB`/`TS` (clases de taxi sin número de aglomeración), nombres de provincias.
+**No registrado:** Letras de clase, series gubernamentales, mercantiles y diplomáticas, el sufijo de Nunavut `N` (1999-2012, identificador de territorio), `TR`/`TB`/`TS` (clases de taxi sin número de aglomeración), nombres de provincias.
 
 **Lagunas:**
-- Nueva Escocia: todos los nombres de las matrículas 1931-1971; Wikipedia y marscan muestran el final con los carteles de 1952 y la serie de 1953 respectivamente. La página del condado de allabout se contradice (“nunca usé códigos de condado”, entonces 1931–71). No está claro si los vehículos comerciales tenían el mismo número. marscan sitúa el inicio en 1930; las tablas anuales comienzan en 1931.
+- Nueva Escocia: todos los nombres de las matrículas 1931-1971; Wikipedia y marscan muestran el final con las placas de 1952 y la serie de 1953 respectivamente. La página del condado de allabout se contradice (“nunca usé códigos de condado”, entonces 1931–71). No está claro si los vehículos comerciales tenían el mismo número. marscan sitúa el inicio en 1930; las tablas anuales comienzan en 1931.
 - New Brunswick 1931: A (quizás Moncton), K, V y Z no están asignados de forma segura a las oficinas. Prefijos de vehículos comerciales `CA`–`CZ` 1932–1936: la segunda letra podría ser la oficina, no se encontró una asignación completa. Desde 1937 sólo bloques numéricos.
-- Columbia Británica 1940: A, B y F están documentados, la importancia geográfica no. En 1947 se observó un prefijo J, cuya ubicación se desconoce. 1948: H se contradice (Camp vs. Isla de Vancouver); K, P, R, S, T y U están bajo observación, las oficinas no están ocupadas. 1952-1954: El prefijo T solo llegaba al T4-000 Vancouver, el resto en stock; El segundo personaje H y S compartían varias oficinas. De 1970 a 1972, la asignación asignaba la ubicación y la oficina mediante bloques numéricos, a menudo dentro de un prefijo de tres números; Estos bloques no son códigos individuales. Las excepciones a la primera letra se encuentran en las entradas.
+- Columbia Británica 1940: A, B y F están documentados, la importancia geográfica no. En 1947 se observó un prefijo J, cuya ubicación se desconoce. 1948: H se contradice (Camp vs. Isla de Vancouver); K, P, R, S, T y U están bajo observación, las oficinas no están documentadas. 1952-1954: El prefijo T solo llegaba al T4-000 Vancouver, el resto en stock; El segundo carácter H y S compartían varias oficinas. De 1970 a 1972, la asignación asignaba la ubicación y la oficina mediante bloques numéricos, a menudo dentro de un prefijo de tres números; Estos bloques no son códigos individuales. Las excepciones a la primera letra se encuentran en las entradas.
 - Alberta: 1925-1951 y algunos años posteriores distribuyeron bloques de números o letras a las oficinas. Las listas están incompletas (“?”). Para el norte de Alberta 1965, el comunicado de prensa canadiense menciona M, allaboutlicenseplates y la serie emitida N. Por lo tanto, no hay entrada para el norte de Alberta. La serie KHH – KJH (1975, Red Deer) es un bloque, no un código único. No está documentado si J/K/L volvieron a ser regionales en 1968 y 1971.
-- Ontario: Las oficinas recibieron bloques numéricos o de serie cada año. Este no es un código fijo en el letrero. Un informe de la prensa canadiense de 1965 dice que Ontario envía ciertas series a las oficinas al comienzo de la temporada, pero eso no es una indicación fiable de la ubicación.
+- Ontario: Las oficinas recibieron bloques numéricos o de serie cada año. Este no es un código fijo en la placa. Un informe de la prensa canadiense de 1965 dice que Ontario envía ciertas series a las oficinas al comienzo de la temporada, pero eso no es una indicación fiable de la ubicación.
 - Yukon 1976:platesyukon tiene G y U como letras de automóvil de Whitehorse; allaboutlicenseplates enumera G, R y U como no automóviles. Por tanto, G y U no se registran. R permanece sin usar o sin automóvil.
-- Yukon antes de 1976: bloques de números conocidos por ubicación, sin letras de ciudad en el letrero.
-- Happy Valley (Labrador) emitió sus propios carteles pequeños hacia 1954/55-1960. La inscripción exacta y si contenía un código corto no se pudo verificar a partir de la descripción del letrero.
-- Quebec 1974–1976: Señales de taxi con prefijo `TA` sin número de aglomeración. En 1977, Montreal reemplazó la A por la M; El formato exacto y si los números de la aglomeración ya estaban escritos no están documentados en ningún cartel. Por lo tanto, `TM` no se registra.
+- Yukon antes de 1976: bloques de números conocidos por ubicación, sin letras de ciudad en la placa.
+- Happy Valley (Labrador) emitió sus propias placas pequeñas hacia 1954/55-1960. La inscripción exacta y si contenía un código corto no se pudo verificar a partir de la descripción de la placa.
+- Quebec 1974–1976: Placas de taxi con prefijo `TA` sin número de aglomeración. En 1977, Montreal reemplazó la A por la M; El formato exacto y si los números de la aglomeración ya estaban escritos no están documentados en ninguna placa. Por lo tanto, `TM` no se registra.
 - Saskatchewan, Manitoba, Territorios del Noroeste, Nunavut: no hay códigos de condado ni de ubicación en las fuentes verificadas.
 
 Fuentes: [CA](../../sources/CA.md)
@@ -237,18 +237,18 @@ Fuentes: [CR](../../sources/CR.md)
 
 # Cuba (CU)
 
-**Actual:** Desde mayo de 2013, una letra más seis dígitos. La letra indica el sector (Administración A, Diplomacia C/D/E, Ejército F, Extranjeros K, Ministerio del Interior M, Turismo T). La provincia ya no está en el cartel.
+**Actual:** Desde mayo de 2013, una letra más seis dígitos. La letra indica el sector (Administración A, Diplomacia C/D/E, Ejército F, Extranjeros K, Ministerio del Interior M, Turismo T). La provincia ya no está en la placa.
 
 **Histórico:**
 - 1978–2013: primera letra = provincia. Formatos AB 1234, de 1989 AB 12345, 2002-2013 ABC 123.
-- 1974-1978: Formato 12 AB 34, primera de las dos letras por provincia y privado/gubernamental. Están ocupados BA–BZ y HA–HZ (La Habana), RA–RZ y PA–PZ (Pinar del Río), ZA–ZZ y MA–MZ (Matanzas), VA–VZ y LA–LZ (Las Villas), YA–YZ (privado de Camagüey), TA–TZ (privado de Oriente).
+- 1974-1978: Formato 12 AB 34, primera de las dos letras por provincia y privado/gubernamental. Están documentados BA–BZ y HA–HZ (La Habana), RA–RZ y PA–PZ (Pinar del Río), ZA–ZZ y MA–MZ (Matanzas), VA–VZ y LA–LZ (Las Villas), YA–YZ (privado de Camagüey), TA–TZ (privado de Oriente).
 
 **Casos especiales:** Las placas temporales llevaban la letra provincial, cuatro dígitos y P. No se registran porque la serie era sólo temporal y utiliza la misma lista provincial.
 
 **Lagunas:**
-- Carta para Artemisa posterior a 2011: pt.wikipedia llama a B, en.wikipedia y de.wikipedia un signo de interrogación.
+- Letra para Artemisa posterior a 2011: pt.wikipedia llama a B, en.wikipedia y de.wikipedia un signo de interrogación.
 - Bloques estatales 1974-1978 para Camagüey y Oriente: la tabla de dna.nl se contradice (el estado de Camagüey una vez YA-YZ, una vez OA-OZ).
-- Antes de 1974, mayoritariamente numéricos; el nombre de la provincia escrito en los primeros carteles no está documentado como una lista completa.
+- Antes de 1974, mayoritariamente numéricos; el nombre de la provincia escrito en las primeras placas no está documentado como una lista completa.
 
 Fuentes: [CU](../../sources/CU.md)
 
@@ -280,13 +280,13 @@ Fuentes: [DM](../../sources/DM.md)
 
 # República Dominicana (DO)
 
-**Actual:** Desde 2003 (Decreto 726-03), la primera letra indica el tipo de vehículo, no la provincia. Una ley de 2008 que exigía nombres y colores provinciales no se implementa en las señales de circulación.
+**Actual:** Desde 2003 (Decreto 726-03), la primera letra indica el tipo de vehículo, no la provincia. Una ley de 2008 que exigía nombres y colores provinciales no se implementa en las placas de circulación.
 
-**Histórico:** 1996-2003, formato LA-B123. La segunda letra denotaba la Collecturía. Sólo B = Santo Domingo está ocupado. La DGII citó como ejemplos a Los Mina, La Romana y Santiago, sin letras.
+**Histórico:** 1996-2003, formato LA-B123. La segunda letra denotaba la Collecturía. Sólo B = Santo Domingo está documentado. La DGII citó como ejemplos a Los Mina, La Romana y Santiago, sin letras.
 
 **Casos especiales:** ED y EM son matrículas estatales municipales y no están registradas.
 
-**Lagunas:** Lista completa de cartas de las Collecturías 1996-2003. Series más antiguas anteriores a 1996 sin letras regionales documentadas.
+**Lagunas:** Lista completa de letras de las Collecturías 1996-2003. Series más antiguas anteriores a 1996 sin letras regionales documentadas.
 
 Fuentes: [DO](../../sources/DO.md)
 
@@ -296,9 +296,9 @@ Fuentes: [DO](../../sources/DO.md)
 
 **Actual:** La primera letra indica el tipo de vehículo, P de privado. Carriacou utiliza la misma serie.
 
-**Histórico:** Cap. 201 y Cap. 289A permite que la letra designe la clase de vehículo o parroquia del solicitante. No existe ninguna asignación de cartas a parroquias en los textos legales encontrados. Los carteles actuales utilizan letras de clase.
+**Histórico:** Cap. 201 y Cap. 289A permite que la letra designe la clase de vehículo o parroquia del solicitante. No existe ninguna asignación de letras a parroquias en los textos legales encontrados. Las placas actuales utilizan letras de clase.
 
-**Lagunas:** Cartas parroquiales, si alguna vez se emiten con una lista fija. Por lo tanto `[]`.
+**Lagunas:** Letras parroquiales, si alguna vez se emiten con una lista fija. Por lo tanto `[]`.
 
 Fuentes: [GD](../../sources/GD.md)
 
@@ -314,7 +314,7 @@ Fuentes: [GD](../../sources/GD.md)
 
 **parent_region:** municipio actual, no el distrito policial histórico.
 
-**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay signos groenlandeses en Pituffik y Qaanaaq.
+**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay placas groenlandeses en Pituffik y Qaanaaq.
 
 **Vacíos y contradicciones, por lo tanto no incluidos:**
 - `12`: las primeras listas (authorandbookinfo, nrpl.dk) mencionan Qullissat; dna.nl y la guía ROADPOL mencionan Ilulissat. La entrada sigue la lista inicial del distrito y anota la asignación posterior.
@@ -387,14 +387,14 @@ Fuentes: [HN](../../sources/HN.md)
 
 # Haití (HT)
 
-**Actual:** Desde el 1 de octubre de 2014, los carteles ya no muestran el nombre del departamento (Le Nouvelliste, 22 de octubre de 2014). El color indica el tipo de vehículo.
+**Actual:** Desde el 1 de octubre de 2014, las placas ya no muestran el nombre del departamento (Le Nouvelliste, 22 de octubre de 2014). El color indica el tipo de vehículo.
 
 **Histórico:** Serie 2006-2013, emitida a partir de 2007. El nombre del departamento estaba en la parte inferior. Se incluyen los nueve nombres de la Wikipedia en inglés más baratijas.
 
 **Lagunas:**
-- Exacto de la señal deletreando Grand Anse / Grand'Anse.
-- Faltan Nippes de la lista de Wikipedia; incluido debido a OpenVan y la edición DGI
-- Una afirmación de que los dos primeros dígitos codificaron el departamento en 2014 no se documenta como un código de escudo y no se registra.
+- Exacto de la placa deletreando Grand Anse / Grand'Anse.
+- Nippes falta en la lista de Wikipedia; incluido por OpenVan y la emisión de la DGI en Miragoâne en 2008.
+- Una afirmación de que los dos primeros dígitos codificaron el departamento en 2014 no se documenta como un código de placa y no se registra.
 
 Fuentes: [HT](../../sources/HT.md)
 
@@ -407,8 +407,8 @@ Fuentes: [HT](../../sources/HT.md)
 **Histórico:** Hasta 1973, primera letra = Parroquia. 1923-1928 el nombre de la parroquia también estaba en la parte inferior; Sólo Kingston está documentado fotográficamente.
 
 **Lagunas:**
-- 1973–1987: matriculasdelmundo nombra las letras de zona E este, J/K media, N norte, S sur, W oeste, sin asignación parroquial. rendszam.guru describe con más detalle cartas parroquiales y cartas adicionales para Kingston, Saint Andrew y Manchester sin mencionar las cartas adicionales. No registrado debido a la contradicción.
-- Nombres de parroquias escritos entre 1923 y 1928, excepto Kingston, que no está documentado como texto de signos.
+- 1973–1987: matriculasdelmundo nombra las letras de zona E este, J/K media, N norte, S sur, W oeste, sin asignación parroquial. rendszam.guru describe con más detalle letras parroquiales y letras adicionales para Kingston, Saint Andrew y Manchester sin mencionar las letras adicionales. No registrado debido a la contradicción.
+- Nombres de parroquias escritos entre 1923 y 1928, excepto Kingston, que no está documentado como texto de placas.
 
 Fuentes: [JM](../../sources/JM.md)
 
@@ -428,11 +428,11 @@ Fuentes: [KN](../../sources/KN.md)
 
 # Islas Caimán (KY)
 
-**Actual:** Los signos privados son numéricos. Colores y series identifican el tipo de vehículo, no el distrito.
+**Actual:** Las placas privadas son numéricas. Colores y series identifican el tipo de vehículo, no el distrito.
 
 **Histórico:** CI 1234 como serie anterior, código territorial, no distrito.
 
-**Lagunas:** No hay identificación de distrito en el letrero.
+**Lagunas:** No hay identificación de distrito en la placa.
 
 Fuentes: [KY](../../sources/KY.md)
 
@@ -452,11 +452,11 @@ Fuentes: [LC](../../sources/LC.md)
 
 # San Martín (MF)
 
-**Actual:** Desde el 8 de junio de 2010 Formato 0001-AAA con logo de zona, sin número. INSEE 978 no está en el cartel.
+**Actual:** Desde el 8 de junio de 2010 Formato 0001-AAA con logo de zona, sin número. INSEE 978 no está en la placa.
 
 **Histórico:** Como parte de Guadalupe 971, así como SM y las siguientes series ZA, ZZ, ZAA y ZBA.
 
-**Lagunas:** * Brecha: No hay identificador regional alfanumérico vigente.
+**Lagunas:** Ningún identificador regional alfanumérico actual.
 
 Fuentes: [MF](../../sources/MF.md)
 
@@ -480,7 +480,7 @@ Fuentes: [MQ](../../sources/MQ.md)
 
 # Montserrat (MS)
 
-**Actual:** Primera carta indica el tipo de vehículo (M privado, R alquiler, H taxi).
+**Actual:** Primera letra indica el tipo de vehículo (M privado, R alquiler, H taxi).
 
 **Histórico:** No se encontraron códigos parisinos.
 
@@ -492,7 +492,7 @@ Fuentes: [MS](../../sources/MS.md)
 
 # México (MX)
 
-**Sistema:** Cada estado tiene sus propias placas, pero la serie es única en todo el país. El nombre del estado o una abreviatura y el código fiscal de dos dígitos 01-32 aparecen en el letrero. Además, la serie de letras se asigna a un estado para cada clase de vehículo. Ciudad de México utiliza otros formatos de coche de pasajeros y ninguno de los grupos de letras de automóviles AA-ZH.
+**Sistema:** Cada estado tiene sus propias placas, pero la serie es única en todo el país. El nombre del estado o una abreviatura y el código fiscal de dos dígitos 01-32 aparecen en la placa. Además, la serie de letras se asigna a un estado para cada clase de vehículo. Ciudad de México utiliza otros formatos de coche de pasajeros y ninguno de los grupos de letras de automóviles AA-ZH.
 
 **Conjunto de datos:** 40445 entradas, de las cuales 40306 son activas y 139 son históricas. Los códigos fiscales, las abreviaturas de NOM-001-SCT-2-2016 y la serie anunciada de este estándar son activos. Las abreviaturas más antiguas y los sistemas de prefijo 1940-1965 son históricos.
 
@@ -515,8 +515,8 @@ Fuentes: [MS](../../sources/MS.md)
 ## Sistemas históricos
 
 - 1933-1939: Nombre del Estado o bloques de números, sin códigos de letra. No se registra como códigos.
-- 1940-1953: una carta como prefijo. Sólo se incluyen las asignaciones observadas en Turnbull. Las letras divididas se colocan como una entrada con varios nombres de estado. I, R y W se observan pero no se asignan a ningún estado. Baja California Sur y Tabasco son desconocidos.
-- 1954-55: dos cartas, apiladas a la izquierda. No se documenta ningún prefijo para Baja California Sur.
+- 1940-1953: una letra como prefijo. Sólo se incluyen las asignaciones observadas en Turnbull. Las letras divididas se colocan como una entrada con varios nombres de estado. I, R y W se observan pero no se asignan a ningún estado. Baja California Sur y Tabasco son desconocidos.
+- 1954-55: dos letras, apiladas a la izquierda. No se documenta ningún prefijo para Baja California Sur.
 - 1956-1959: Número de bloques en lugar de letras. No se registra como códigos.
 - 1960-61 y 1962-65: abreviaturas mnemónicas, fuente de coleccionista individual Turnbull.
 - 1966/69-1998: abreviatura estatal en placas uniformes. ME y TAM están documentados como formas más antiguas en Turnbull.
@@ -526,10 +526,10 @@ Fuentes: [MS](../../sources/MS.md)
 - Las series de motos privadas y públicas de los Estados se asignan en la NOM, pero como cadenas mixtas, no como una abreviación de letras fijas. No anunciado.
 - Placas de concesionario y placas de autobús y remolque público comparten bloques de números y letras. No anunciado.
 - Los bloques Dolly identifican el estado a través de rangos de números, no un código corto.
-- Los bloques de automóviles de pasajeros de las ediciones individuales de dos años 1966–1991 cambiaron y no se anuncian año a año.
-- Camión de la ONU-NZ no anunciada.
-- Si cada abreviatura en la NOM 2016 todavía aparece en nuevos signos hoy no se ha comprobado para cada estado. El estándar permite el nombre o abreviatura.
-- 1940-1946 el nombre del estado falta de la señal; la asignación es observación del coleccionista.
+- Los bloques de automóviles de pasajeros de las emisiones individuales de dos años 1966–1991 cambiaron y no se anuncian año a año.
+- Camiones de Morelos UN–NZ no detallados.
+- Si cada abreviatura en la NOM 2016 todavía aparece en nuevas placas hoy no se ha comprobado para cada estado. El estándar permite el nombre o abreviatura.
+- 1940-1946 el nombre del estado falta de la placa; la asignación es observación del coleccionista.
 
 Fuentes: [MX](../../sources/MX.md)
 
@@ -537,7 +537,7 @@ Fuentes: [MX](../../sources/MX.md)
 
 # Nicaragua (NI)
 
-**Sistema:** Desde abril de 2005 aparecieron cartas departamentales frente al número. Managua tiene M y seis números, las unidades restantes tienen dos cartas. De 1994 a 2004 las placas tenían seis figuras y ningún código departamental.
+**Sistema:** Desde abril de 2005 aparecieron letras departamentales frente al número. Managua tiene M y seis números, las unidades restantes tienen dos letras. De 1994 a 2004 las placas tenían seis figuras y ningún código departamental.
 
 **Conjunto de datos:** 19 entradas, de las cuales 17 son activas y 2 son históricas (MA, ZY).
 
@@ -560,13 +560,13 @@ Fuentes: [NI](../../sources/NI.md)
 
 # Panamá (PA)
 
-**Sistema:** Desde 2013, AB1234 se ha aplicado a nuevas aprobaciones. Reseñas recientes de Global License Plates y Plate Atlas dicen que la serie de hoy no muestra una región. Seis dígitos en vehículos antiguos siguen siendo válidos; matriculasdelmundo escribe, los primeros dos dígitos nombrados la región. Hasta 2007, el nombre de la provincia o lugar estaba en el plato.
+**Sistema:** Desde 2013, AB1234 se ha aplicado a nuevas matriculaciones. Reseñas recientes de Global License Plates y Plate Atlas dicen que la serie de hoy no muestra una región. Seis dígitos en vehículos antiguos siguen siendo válidos; matriculasdelmundo escribe, los primeros dos dígitos nombrados la región. Hasta 2007, el nombre de la provincia o lugar estaba en el plato.
 
 **Conjunto de datos:** 97 entradas, todas históricas. No se documenta ningún código que se transmite para nuevos registros.
 
 ## Casos especiales
 
-- 1977 - los prefijos de dos dígitos fueron precedidos por un número provincial 1-9. La lista completa viene de autorandbookinfo.com. Placas de Licencia Global confirma 8 para Panamá.
+- 1977 - los prefijos de dos dígitos fueron precedidos por un número provincial 1-9. La lista completa viene de authorandbookinfo.com. Placas de Licencia Global confirma 8 para Panamá.
 - Los prefijos de dos dígitos 00-59, 60, 62-63, 66, 70, 79, 80, 84, 90-94, 95-98 y 99 son de la lista de 2023 LPGA/ROADPOL. Los prefijos de dos dígitos no mencionados son lagunas.
 - En marzo de 2013, el RUVM afirmó que las letras identificando el distrito eran: Panamá AA0001-AG9999, San Miguelito AH y AI. Parejas posteriores como ET no se asignan a ningún distrito. Por lo tanto, AA-AI son históricas y no se marcan como subcontratadas hoy.
 - DAVID se registra como el nombre del lugar en un plato de 1968.
@@ -575,7 +575,7 @@ Fuentes: [NI](../../sources/NI.md)
 
 ## Lagunas
 
-- La asignación completa de pares de cartas según AI está desaparecida.
+- La asignación completa de pares de letras según AI está desaparecida.
 - Los prefijos de dos dígitos sin lista de las placas de seis dígitos no se utilizan.
 - Los dígitos provinciales 1-7 y 9 sólo tienen una fuente de lista.
 - Falta una lista completa de nombres de lugar y provincia impresos hasta 2007.
@@ -593,11 +593,11 @@ Fuentes: [PA](../../sources/PA.md)
 
 **Histórico:** Hasta 1952 solo números de serie sin códigos de área. Del 2 de enero de 1952 al 2000, el número fue `SPM`.
 
-**975:** El código INSEE no aparece en la serie normal. Está documentado en la serie administrativa 1992-2008 y en una serie de garaje. La Wikipedia alemana escribe que se puede insertar un campo derecho con `975`. La Wikipedia en inglés muestra un letrero norteamericano con `975`. Por lo tanto, no se demuestra una asignación coherente de `975` para nuevos registros; por lo tanto, la entrada se establece en `is_active: false`.
+**975:** El código INSEE no aparece en la serie normal. Está documentado en la serie administrativa 1992-2008 y en una serie de garaje. La Wikipedia alemana escribe que se puede insertar un campo derecho con `975`. La Wikipedia en inglés muestra una placa norteamericana con `975`. Por lo tanto, no se demuestra una asignación coherente de `975` para nuevos registros; por lo tanto, la entrada se establece en `is_active: false`.
 
-**No registrado:** `D` en la antigua serie administrativa `D 1 SPM` (carta funcional), `W` para garajes, series diplomáticas y de autoridad.
+**No registrado:** `D` en la antigua serie administrativa `D 1 SPM` (letra funcional), `W` para garajes, series diplomáticas y de autoridad.
 
-**Lagunas:** No se ha podido aclarar oficialmente si los nuevos carteles de hoy tienen regularmente un jardín derecho con `975`. La serie `SPM … W` para talleres sólo está formulada como “estaría reservada” en la Wikipedia francesa.
+**Lagunas:** No se ha podido aclarar oficialmente si las nuevas placas de hoy tienen regularmente un jardín derecho con `975`. La serie `SPM … W` para talleres sólo está formulada como “estaría reservada” en la Wikipedia francesa.
 
 Fuentes: [PM](../../sources/PM.md)
 
@@ -618,7 +618,7 @@ La página de Wikipedia de los Territorios de EE. UU. afirma que el formato est�
 ## No incluido
 
 - Las inscripciones MUNICIPAL, ESTATAL, MOTORA, ARRASTRE y similares indican el tipo de vehículo o la autoridad, no un municipio.
-- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una señal de autoridad, no una lista comunitaria.
+- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una placa de autoridad, no una lista comunitaria.
 
 ## Lagunas
 
@@ -656,9 +656,9 @@ Fuentes: [SX](../../sources/SX.md)
 
 # Islas Turcas y Caicos (TC)
 
-**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propio cartel. A la izquierda hay un motivo isleño. Para providenciales, el nombre de isla anunciado también está ocupado. El número de serie es numérico.
+**Actual:** Desde diciembre de 2022, cada isla habitada tiene su propia placa. A la izquierda hay un motivo isleño. Para providenciales, el nombre de isla anunciado también está documentado. El número de serie es numérico.
 
-**Histórico:** Prefijo TC en señales más antiguas, territorio, ninguna isla. Alrededor de 2000 pequeños símbolos de esquinas; una asignación a islas no está ocupada.
+**Histórico:** Prefijo TC en señales más antiguas, territorio, ninguna isla. Alrededor de 2000 pequeños símbolos de esquinas; una asignación a islas no está documentada.
 
 **Lagunas:**
 - si Grand Turk, Caicos del Norte, Caicos Medio, Salt Cay y Caicos del Sur imprimen el nombre de la isla además del motivo.
@@ -794,7 +794,7 @@ Fuentes: [VC](../../sources/VC.md)
 
 # Islas Vírgenes Británicas (VG)
 
-**Actual:** PV, CM, RT, TX y GV indican el tipo de vehículo. Muchos carteles dicen "Islas Vírgenes", no el nombre de las islas individuales.
+**Actual:** PV, CM, RT, TX y GV indican el tipo de vehículo. Muchas placas dicen "Islas Vírgenes", no el nombre de las islas individuales.
 
 **Histórico:** VI 1995–1996 como prefijo de territorio. Antes de eso, sólo números.
 
@@ -818,7 +818,7 @@ La primera letra de la serie denota la isla. Formato actual: C AB 123, T AB 123 
 
 ## Lagunas
 
-- Ninguno. Los códigos de isla se enumeran completos en la página de Wikipedia sobre la historia del escudo.
+- Ninguno. Los códigos de isla se enumeran completos en la página de Wikipedia sobre la historia de la placa.
 
 Fuentes: [VI](../../sources/VI.md)
 
@@ -869,7 +869,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Bermuda
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 - https://en.wikipedia.org/wiki/Administrative_divisions_of_Bermuda
-- https://www.bermudalaws.bm/Laws/Consolidated%20Law/1952/Motor%20Car%20(Examination,%20Licensing%20and%20Registration)%20Regulaciones%201952
+- https://www.bermudalaws.bm/Laws/Consolidated%20Law/1952/Motor%20Car%20(Examination,%20Licensing%20and%20Registration)%20Regulations%201952
 - https://www.bermudalaws.bm/Laws/Consolidated%20Law/1951/Motor%20Car%20Act%201951
 - https://www.safekey.gov.bm/articles/transport-control-department-update
 - https://globallicenseplates.com/en/countries/bermuda/
@@ -972,7 +972,7 @@ Fuentes: [VI](../../sources/VI.md)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cuba
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Cuba
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kuba)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kuba)
 - https://pt.wikipedia.org/wiki/Placas_de_identifica%C3%A7%C3%A3o_de_ve%C3%ADculos_em_Cuba
 - https://matriculasdelmundo.com/cuba.html
 - http://dna.nl/cuba.htm
@@ -1014,7 +1014,7 @@ Fuentes: [VI](../../sources/VI.md)
 
 # Fuentes GL
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - http://nrpl.dk/grl-1968.php
 - http://www.nrpl.dk/forum/viewtopic.php?f=34&t=2114
@@ -1128,7 +1128,7 @@ Fuentes: [VI](../../sources/VI.md)
 - https://dof.gob.mx/nota_detalle_popup.php?codigo=2049964
 - http://diariooficial.gob.mx/nota_detalle.php?codigo=2049964&fecha=07%2F02%2F2000
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mexico
-- -XHOLD0XX)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mexiko)
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_M%C3%A9xico
 - https://matriculasdelmundo.com/en/mexico.html
 - https://matriculasdelmundo.com/mexico.html
@@ -1170,8 +1170,8 @@ Fuentes: [VI](../../sources/VI.md)
 - https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
-- -https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Frankreich)
+- https://de.wikipedia.org/wiki/Systematik_der_Kfz-Kennzeichen_(Frankreich)
 - https://francoplaque.fr/site_html/spm.html
 - https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html
@@ -1346,27 +1346,27 @@ Fuentes: [VI](../../sources/VI.md)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | CN | prefix | letters | Anguilla | Vereinigtes Königreich | no | Histórico antes de 1967: Marca de la colonia de San Cristóbal y Nieves. |
 | AI | A | prefix | letters | Anguilla | Vereinigtes Königreich | no | Para Anguila desde 1967; hasta 2007, una A precedía al número. Desde entonces, la letra frontal indica el tipo de vehículo (P privado). |
-| BB | A | prefix | letters | Saint Andrew | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | E | prefix | letters | Saint Peter | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | G | prefix | letters | Saint George | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | J | prefix | letters | Saint John | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | L | prefix | letters | Saint Lucy | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | M | prefix | letters | Saint Michael | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | O | prefix | letters | Saint Joseph | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | P | prefix | letters | Saint Philip | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | S | prefix | letters | Saint James | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | T | prefix | letters | Saint Thomas | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
-| BB | X | prefix | letters | Christ Church | Barbados | sí | Carta parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | A | prefix | letters | Saint Andrew | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | E | prefix | letters | Saint Peter | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | G | prefix | letters | Saint George | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | J | prefix | letters | Saint John | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | L | prefix | letters | Saint Lucy | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | M | prefix | letters | Saint Michael | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | O | prefix | letters | Saint Joseph | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | P | prefix | letters | Saint Philip | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | S | prefix | letters | Saint James | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | T | prefix | letters | Saint Thomas | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
+| BB | X | prefix | letters | Christ Church | Barbados | sí | Letra parroquial al inicio; 9999 va seguido de una letra de serie (por ejemplo, MA, XF). |
 | BL | 971 | suffix | numbers | Saint-Barthélemy | Frankreich | no | Histórico hasta el 29 de febrero de 2008 Código departamental de Guadalupe. 1962-16. En junio de 1978 había 971 en el frente. |
-| BL | SB | embedded | letters | Saint-Barthélemy | Frankreich | no | Históricamente de 1962 a mayo de 1995. Formato 1962-1978 971 SB…; luego… SB 971. En casos individuales, la SB siguió la 971. |
+| BL | SB | embedded | letters | Saint-Barthélemy | Frankreich | no | Histórico de 1962 a mayo de 1995. 1962–1978 formato 971 SB …; después … SB 971. En casos aislados SB seguía a 971. |
 | BL | ZY | embedded | letters | Saint-Barthélemy | Frankreich | no | Histórico 15 de mayo de 1995 a 2007, serie 11 ZY 971 a 9999 ZY 971. |
 | BL | ZYA | embedded | letters | Saint-Barthélemy | Frankreich | no | Histórico 30 de abril de 2007 al 29 de febrero de 2008, última serie con 971. |
 | BQ | B | prefix | letters | Bonaire | Niederlande | sí | Los turismos comienzan con B; Los prefijos restantes (AB, BF, D, H, MF, TX, V, Z) identifican el tipo de vehículo. |
 | BQ | E | prefix | letters | Sint Eustatius | Niederlande | sí | Los turismos comienzan con E. |
 | BQ | S | prefix | letters | Saba | Niederlande | sí | Los turismos comienzan con S; R o D indican el tipo de vehículo. |
 | BS | AD | prefix | letters | New Providence | Bahamas | sí | Primer prefijo de Nueva Providencia desde octubre de 2016; letras adicionales si es necesario. |
-| BS | AH | prefix | letters | New Providence | Bahamas | sí | 2017 Colección de letreros de AH en las oficinas del Stadium y Carmichael Road en New Providence. |
-| BS | AJ | prefix | letters | New Providence | Bahamas | sí | Ejemplo documentado AJ 6766 con la inscripción NUEVA PROVIDENCIA. |
+| BS | AH | prefix | letters | New Providence | Bahamas | sí | 2017 Colección de placas de AH en las oficinas del Stadium y Carmichael Road en New Providence. |
+| BS | AJ | prefix | letters | New Providence | Bahamas | sí | Ejemplo documentado AJ 6766 con la inscripción NEW PROVIDENCE. |
 | BS | AB | prefix | letters | Abaco | Bahamas | sí | Oficialmente Abaco desde 2016. |
 | BS | AN | prefix | letters | Andros | Bahamas | sí | Oficialmente Andros desde 2016. |
 | BS | BI | prefix | letters | Bimini | Bahamas | sí | Oficialmente Bimini desde 2016. |
@@ -1385,14 +1385,14 @@ Fuentes: [VI](../../sources/VI.md)
 | BS | INAGUA | prefix | letters | Inagua | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
 | BS | LONG ISLAND | prefix | letters | Long Island | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
 | BS | SPANISH WELLS | prefix | letters | Spanish Wells | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
-| BS | Acklins | prefix | letters | Acklins | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | Berry Islands | prefix | letters | Berry Islands | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | Crooked Island | prefix | letters | Crooked Island | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | Mayaguana | prefix | letters | Mayaguana | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | Ragged Island | prefix | letters | Ragged Island | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | Rum Cay | prefix | letters | Rum Cay | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | San Salvador | prefix | letters | San Salvador | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| BS | NASSAU | prefix | letters | New Providence | Bahamas | no | Los carteles más antiguos decían Nassau; Inscripción actual NUEVA PROVIDENCIA. |
+| BS | Acklins | prefix | letters | Acklins | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | Berry Islands | prefix | letters | Berry Islands | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | Crooked Island | prefix | letters | Crooked Island | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | Mayaguana | prefix | letters | Mayaguana | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | Ragged Island | prefix | letters | Ragged Island | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | Rum Cay | prefix | letters | Rum Cay | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | San Salvador | prefix | letters | San Salvador | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| BS | NASSAU | prefix | letters | New Providence | Bahamas | no | Las placas más antiguas indicaban Nassau; inscripción actual NEW PROVIDENCE. |
 | BS | F | prefix | letters | Grand Bahama | Bahamas | no | Históricamente antes de 1990: Freeport. |
 | BS | WE | prefix | letters | Grand Bahama | Bahamas | no | Históricamente antes de 1990: West End. |
 | BS | HI | prefix | letters | Harbour Island | Bahamas | no | Históricamente antes de 1990 aproximadamente. |
@@ -1432,77 +1432,77 @@ Fuentes: [VI](../../sources/VI.md)
 | CA | R | prefix | letters | Campbellton | New Brunswick | no | Histórico 1931-1936: prefijo de la oficina emisora de Campbellton (condado de Restigouche). Emitido centralmente desde Fredericton en 1936. |
 | CA | S | prefix | letters | St. Stephen | New Brunswick | no | Histórico 1931-1936: prefijo de la oficina emisora de San Esteban. Emitido centralmente desde Fredericton en 1936. |
 | CA | W | prefix | letters | Woodstock | New Brunswick | no | Histórico 1931-1936: prefijo de la oficina emisora de Woodstock. Emitido centralmente desde Fredericton en 1936. |
-| CA | K | prefix | letters | Kings County | Prince Edward Island | no | Histórico 1993-1997: primera carta de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
-| CA | P | prefix | letters | Prince County | Prince Edward Island | no | Histórico 1993-1997: primera carta de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
-| CA | Q | prefix | letters | Queens County | Prince Edward Island | no | Histórico 1993-1997: primera carta de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
-| CA | 01 | embedded | numbers | Boucherville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 02 | embedded | numbers | Longueuil | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 04 | embedded | numbers | Cowansville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 05 | embedded | numbers | Montréal (Est) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 06 | embedded | numbers | Joliette | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 07 | embedded | numbers | Lachute | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 08 | embedded | numbers | Laval | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 09 | embedded | numbers | Matane | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 10 | embedded | numbers | Mont-Joli | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 11 | embedded | numbers | Montréal (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 12 | embedded | numbers | Montréal (Ouest) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 13 | embedded | numbers | Rivière-du-Loup | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 14 | embedded | numbers | Saint-Eustache | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 15 | embedded | numbers | Saint-Jérôme | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 16 | embedded | numbers | Sorel-Tracy | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 17 | embedded | numbers | Terrebonne | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 18 | embedded | numbers | Thetford Mines | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 19 | embedded | numbers | Victoriaville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 20 | embedded | numbers | Alma | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 21 | embedded | numbers | Baie-Comeau | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 22 | embedded | numbers | Beauharnois | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 23 | embedded | numbers | Beloeil | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 24 | embedded | numbers | Saint-Bruno-de-Montarville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 25 | embedded | numbers | Québec (Charlesbourg) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 26 | embedded | numbers | Châteauguay | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 27 | embedded | numbers | Saguenay (La Baie) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 28 | embedded | numbers | Dolbeau-Mistassini | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 29 | embedded | numbers | Drummondville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 30 | embedded | numbers | Québec (Beauport) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 31 | embedded | numbers | Gaspé | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 32 | embedded | numbers | Repentigny (Repentigny) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 33 | embedded | numbers | Granby | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 34 | embedded | numbers | Gatineau (Hull) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 35 | embedded | numbers | Lévis (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 36 | embedded | numbers | Québec (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 37 | embedded | numbers | Rimouski | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 38 | embedded | numbers | Québec (Sainte-Foy–Sillery) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 39 | embedded | numbers | Saint-Hyacinthe | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 40 | embedded | numbers | Trois-Rivières | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 41 | embedded | numbers | Saint-Jean-sur-Richelieu | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 42 | embedded | numbers | Shawinigan | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 43 | embedded | numbers | Sherbrooke | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 44 | embedded | numbers | Salaberry-de-Valleyfield | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 45 | embedded | numbers | Amos | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 46 | embedded | numbers | Chibougamau | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 47 | embedded | numbers | Matagami | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 48 | embedded | numbers | Rouyn-Noranda (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 49 | embedded | numbers | Val-d'Or | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 50 | embedded | numbers | La Tuque | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 51 | embedded | numbers | Saguenay (Jonquière) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 52 | embedded | numbers | Saguenay (Chicoutimi) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 53 | embedded | numbers | Sept-Îles | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 54 | embedded | numbers | Sainte-Thérèse | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 55 | embedded | numbers | Gatineau (Gatineau) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 56 | embedded | numbers | Repentigny (Le Gardeur) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | 57 | embedded | numbers | Vaudreuil-Dorion | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en el cartel los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
-| CA | A | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | B | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | C | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | E | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | J | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | K | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | L | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | N | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | P | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | T | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
-| CA | X | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera carta indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. Wikipedia no nombra X; todo sobre placas de licencia y placas Yukon lista X para Whitehorse. |
+| CA | K | prefix | letters | Kings County | Prince Edward Island | no | Histórico 1993-1997: primera letra de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
+| CA | P | prefix | letters | Prince County | Prince Edward Island | no | Histórico 1993-1997: primera letra de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
+| CA | Q | prefix | letters | Queens County | Prince Edward Island | no | Histórico 1993-1997: primera letra de la serie Ana de las Tejas Verdes. La designación de condado se suspendió en 1997. Después del agotamiento, Queens también utilizó formatos con una Q inicial y un número o letra adicional. |
+| CA | 01 | embedded | numbers | Boucherville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 02 | embedded | numbers | Longueuil | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 03 | embedded | numbers | Candiac et La Prairie | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 04 | embedded | numbers | Cowansville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 05 | embedded | numbers | Montréal (Est) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 06 | embedded | numbers | Joliette | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 07 | embedded | numbers | Lachute | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 08 | embedded | numbers | Laval | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 09 | embedded | numbers | Matane | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 10 | embedded | numbers | Mont-Joli | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 11 | embedded | numbers | Montréal (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 12 | embedded | numbers | Montréal (Ouest) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 13 | embedded | numbers | Rivière-du-Loup | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 14 | embedded | numbers | Saint-Eustache | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 15 | embedded | numbers | Saint-Jérôme | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 16 | embedded | numbers | Sorel-Tracy | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 17 | embedded | numbers | Terrebonne | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 18 | embedded | numbers | Thetford Mines | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 19 | embedded | numbers | Victoriaville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 20 | embedded | numbers | Alma | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 21 | embedded | numbers | Baie-Comeau | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 22 | embedded | numbers | Beauharnois | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 23 | embedded | numbers | Beloeil | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 24 | embedded | numbers | Saint-Bruno-de-Montarville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 25 | embedded | numbers | Québec (Charlesbourg) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 26 | embedded | numbers | Châteauguay | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 27 | embedded | numbers | Saguenay (La Baie) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 28 | embedded | numbers | Dolbeau-Mistassini | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 29 | embedded | numbers | Drummondville | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 30 | embedded | numbers | Québec (Beauport) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 31 | embedded | numbers | Gaspé | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 32 | embedded | numbers | Repentigny (Repentigny) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 33 | embedded | numbers | Granby | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 34 | embedded | numbers | Gatineau (Hull) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 35 | embedded | numbers | Lévis (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 36 | embedded | numbers | Québec (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 37 | embedded | numbers | Rimouski | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 38 | embedded | numbers | Québec (Sainte-Foy–Sillery) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 39 | embedded | numbers | Saint-Hyacinthe | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 40 | embedded | numbers | Trois-Rivières | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 41 | embedded | numbers | Saint-Jean-sur-Richelieu | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 42 | embedded | numbers | Shawinigan | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 43 | embedded | numbers | Sherbrooke | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 44 | embedded | numbers | Salaberry-de-Valleyfield | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 45 | embedded | numbers | Amos | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 46 | embedded | numbers | Chibougamau | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 47 | embedded | numbers | Matagami | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 48 | embedded | numbers | Rouyn-Noranda (Centre-ville) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 49 | embedded | numbers | Val-d'Or | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 50 | embedded | numbers | La Tuque | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 51 | embedded | numbers | Saguenay (Jonquière) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 52 | embedded | numbers | Saguenay (Chicoutimi) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 53 | embedded | numbers | Sept-Îles | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 54 | embedded | numbers | Sainte-Thérèse | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 55 | embedded | numbers | Gatineau (Gatineau) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 56 | embedded | numbers | Repentigny (Le Gardeur) | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | 57 | embedded | numbers | Vaudreuil-Dorion | Québec | no | Históricamente: Aglomeración de taxis. A partir de 1977 aparecieron en la placa los dos números que seguían al prefijo del taxi; desde 1979 formato T y seis dígitos. La emisión de placas T finalizó el 10 de octubre de 2020 y el intercambio se prolongó hasta el 31 de marzo de 2021. La zona a menudo incluía comunidades vecinas. |
+| CA | A | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | B | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | C | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | E | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | J | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | K | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | L | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | N | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | P | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | T | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
+| CA | X | prefix | letters | Whitehorse | Yukon | no | Histórico 1976-1981: la primera letra indicaba el lugar de emisión en Whitehorse. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. Wikipedia no nombra X; todo sobre placas de licencia y placas Yukon lista X para Whitehorse. |
 | CA | D | prefix | letters | Dawson | Yukon | no | Histórico 1976-1981: la primera letra indica el lugar de emisión. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
 | CA | F | prefix | letters | Faro | Yukon | no | Histórico 1976-1981: la primera letra indica el lugar de emisión. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
 | CA | H | prefix | letters | Haines Junction | Yukon | no | Histórico 1976-1981: la primera letra indica el lugar de emisión. 1976–1977 formato A 123, 1978–1981 formato AB-12. Desde 1982 no hay letras de lugar. |
@@ -1515,35 +1515,35 @@ Fuentes: [VI](../../sources/VI.md)
 | CA | A | prefix | letters | Victoria | British Columbia | no | Histórico 1948: Prefijo según la lista de asignación de la Rama de Vehículos Motorizados para Victoria (A1 – A3000). allaboutlicenseplates generalmente asigna A 1948 a la isla de Vancouver. |
 | CA | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1948: Prefijo según la lista de asignación de Vancouver (J1-J9999). |
 | CA | W | prefix | letters | New Westminster | British Columbia | no | Histórico 1948: Prefijo según la lista de asignación de New Westminster (W1-W2500). |
-| CA | A | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | E | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | H | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | K | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | P | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | R | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | S | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Los carteles continuaron utilizándose con pestañas en 1953 y 1954. |
-| CA | A | embedded | letters | New Westminster | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
-| CA | E | embedded | letters | New Westminster | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, oficina de New Westminster. |
-| CA | J | embedded | letters | Chilliwack | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, Oficina de Chilliwack (1J-6J). |
-| CA | K | embedded | letters | Kamloops | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, oficina de Kamloops (1K-4K-500). |
-| CA | P | embedded | letters | Abbotsford | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, Oficina de Abbotsford. |
-| CA | R | embedded | letters | Mission | British Columbia | no | Histórico 1952-1954: Carta como segundo carácter, oficina misional. |
-| CA | T | embedded | letters | Trail | British Columbia | no | Histórico 1952-1954: carta como segundo carácter, rastro de oficina. |
-| CA | A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970-1972: primera carta. Principalmente la isla de Vancouver; bloques individuales fueron a Alert Bay y Bella Coola. |
-| CA | B | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970-1972: primera carta. Principalmente la isla de Vancouver; el bloque BKA fue a Cranbrook. |
-| CA | C | prefix | letters | Central and Northern British Columbia | British Columbia | no | Histórico 1970-1972: primera carta para el centro y norte de Columbia Británica, incluido Kamloops. |
-| CA | D | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera carta para el Bajo Continente. |
-| CA | E | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera carta para el Bajo Continente. |
-| CA | F | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera carta para el Bajo Continente. |
-| CA | G | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera carta para el Bajo Continente. |
-| CA | H | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera carta para el Bajo Continente. |
+| CA | A | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | E | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | H | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | J | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | K | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | P | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | R | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | S | prefix | letters | Vancouver | British Columbia | no | Histórico 1952-1954: Prefijo de letra de la serie Totem emitido exclusivamente para Vancouver. Las placas continuaron utilizándose con pestañas en 1953 y 1954. |
+| CA | A | embedded | letters | New Westminster | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, formato 1A-1 a 9A-999, oficina de New Westminster. |
+| CA | E | embedded | letters | New Westminster | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, oficina de New Westminster. |
+| CA | J | embedded | letters | Chilliwack | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, Oficina de Chilliwack (1J-6J). |
+| CA | K | embedded | letters | Kamloops | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, oficina de Kamloops (1K-4K-500). |
+| CA | P | embedded | letters | Abbotsford | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, Oficina de Abbotsford. |
+| CA | R | embedded | letters | Mission | British Columbia | no | Histórico 1952-1954: Letra como segundo carácter, oficina misional. |
+| CA | T | embedded | letters | Trail | British Columbia | no | Histórico 1952-1954: letra como segundo carácter, rastro de oficina. |
+| CA | A | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970-1972: primera letra. Principalmente la isla de Vancouver; bloques individuales fueron a Alert Bay y Bella Coola. |
+| CA | B | prefix | letters | Vancouver Island | British Columbia | no | Histórico 1970-1972: primera letra. Principalmente la isla de Vancouver; el bloque BKA fue a Cranbrook. |
+| CA | C | prefix | letters | Central and Northern British Columbia | British Columbia | no | Histórico 1970-1972: primera letra para el centro y norte de Columbia Británica, incluido Kamloops. |
+| CA | D | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra para el Bajo Continente. |
+| CA | E | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra para el Bajo Continente. |
+| CA | F | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra para el Bajo Continente. |
+| CA | G | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra para el Bajo Continente. |
+| CA | H | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra para el Bajo Continente. |
 | CA | J | prefix | letters | Lower Mainland | British Columbia | no | Histórico 1970-1972: primera letra predominantemente en el Bajo Continente. Posteriormente, los J-Blocks se distribuyeron desde New Westminster o en todo el país. |
-| CA | K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Histórico 1970-1972: primera carta para Okanagan y Kootenays. Cranbrook recibió el bloqueo de BKA de manera diferente. |
+| CA | K | prefix | letters | Okanagan and Kootenays | British Columbia | no | Histórico 1970-1972: primera letra para Okanagan y Kootenays. Cranbrook recibió el bloqueo de BKA de manera diferente. |
 | CA | J | prefix | letters | Southern Alberta | Alberta | no | Histórico 1965: primera letra de la serie JA – JZ para el sur de Alberta. Un artículo de la prensa canadiense de 1965 confirma J para el sur de Alberta. No está demostrado si 1968 y 1971 tenían el mismo significado. |
 | CA | K | prefix | letters | Calgary | Alberta | no | Histórico 1965: primera letra de la serie KA – KZ para Calgary. Un informe de la prensa canadiense de 1965 confirma K para Calgary. No está demostrado si 1968 y 1971 tenían el mismo significado. |
 | CA | L | prefix | letters | Edmonton | Alberta | no | Histórico 1965: primera letra de la serie LA – LZ para Edmonton. Un artículo de la prensa canadiense de 1965 confirma L para Edmonton. No está demostrado si 1968 y 1971 tenían el mismo significado. |
-| CR | SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús, transporte escolar y especial: prefijo antes de B, ejemplo SJB. Taxi: después de la T, ejemplo TSJ, ahí incrustada. TAXI MARÍTIMO: hacia SE, ejemplo MAR. Las placas privadas ABC-123 no llevan código provincial. |
+| CR | SJ | prefix | letters | San José | Costa Rica | sí | Actualmente en placas de transporte público, comunicado CTP del 27 de agosto de 2025. Autobuses, transporte escolar y especial: prefijo antes de B, ejemplo SJB. Taxi: después de la T, ejemplo TSJ, intercalado allí. SEETAXI: después de SE, ejemplo SEA. Las placas privadas ABC-123 no llevan código de provincia. |
 | CR | A | prefix | letters | Alajuela | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús: prefijo antes de B, ejemplo AB. Taxi: hasta T. SEETAXI: hacia SE, ejemplo SEA. Las placas privadas ABC-123 no llevan código provincial. |
 | CR | C | prefix | letters | Cartago | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús: prefijo antes de B. Taxi: hasta T. SEETAXI: hasta SE. Las placas privadas ABC-123 no llevan código provincial. |
 | CR | H | prefix | letters | Heredia | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús: prefijo antes de B. Taxi: hasta T. SEETAXI: hasta SE. Las placas privadas ABC-123 no llevan código provincial. |
@@ -1551,21 +1551,21 @@ Fuentes: [VI](../../sources/VI.md)
 | CR | L | prefix | letters | Limón | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús: prefijo antes de B. Taxi: hasta T. SEETAXI: hasta SE. Las placas privadas ABC-123 no llevan código provincial. |
 | CR | P | prefix | letters | Puntarenas | Costa Rica | sí | Actualmente en placas de transporte público, comunicación CTP del 27 de agosto de 2025. Autobús: prefijo antes de B. Taxi: hasta T. SEETAXI: hasta SE. No confundir con el antiguo prefijo P de taxi, que Chevry describió como obsoleto en 2006. Las placas privadas ABC-123 no llevan un código provincial. |
 | CR | SJ | prefix | letters | San José | Costa Rica | no | Históricamente en registros privados, ejemplo SJ-12345 de 1961. Wikipedia: en ocasiones los primeros caracteres mostraban la ciudad de registro. Los otros códigos de ciudad en ese momento no están completamente documentados. |
-| CU | A | prefix | letters | Ciego de Ávila | Kuba | no | Histórico 1978-2013, primera carta. |
+| CU | A | prefix | letters | Ciego de Ávila | Kuba | no | Histórico 1978-2013, primera letra. |
 | CU | B | prefix | letters | La Habana | Kuba | no | Históricamente, hasta 2011, primera letra de la antigua provincia de La Habana; luego Mayabeque. La Wikipedia portuguesa también asigna B a Artemisa; la Wikipedia en inglés y en alemán dejan abierto Artemisa. 1974–1978: vehículos privados BA–BZ, letra en el medio. |
-| CU | C | prefix | letters | Camagüey | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | F | prefix | letters | Cienfuegos | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | G | prefix | letters | Granma | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | H | prefix | letters | Ciudad de La Habana | Kuba | no | Histórico 1978-2013, primera carta. Histórico 1974-1978: vehículos estatales HA – HZ. Desde 1978, H significa Ciudad de La Habana; la antigua provincia de La Habana usaba B. En el formato 1974-1978, la letra provincial estaba en el medio. |
-| CU | I | prefix | letters | Isla de la Juventud | Kuba | no | Histórico 1978-2013, primera carta. Comunidad especial. |
-| CU | M | prefix | letters | Matanzas | Kuba | no | Histórico 1978-2013, primera carta. 1974-1978 M significa Vehículos del Estado de Matanzas (MA-MZ); en formato 12 AB 34 la letra estaba en el medio. |
-| CU | N | prefix | letters | Guantánamo | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | O | prefix | letters | Holguín | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | P | prefix | letters | Pinar del Río | Kuba | no | Histórico 1978-2013, primera carta. 1974–1978 P representaba vehículos estatales de Pinar del Río (PA–PZ); en formato 12 AB 34 la letra estaba en el medio. |
-| CU | S | prefix | letters | Sancti Spíritus | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | T | prefix | letters | Las Tunas | Kuba | no | Histórico 1978-2013, primera carta. Histórico 1974-1978: vehículos privados TA – TZ. Oriente incluía las provincias orientales posteriores. Desde 1978, T significa Las Tunas. En el formato 1974-1978, la carta provincial estaba en el medio. |
-| CU | U | prefix | letters | Santiago de Cuba | Kuba | no | Histórico 1978-2013, primera carta. |
-| CU | V | prefix | letters | Villa Clara | Kuba | no | Histórico 1978-2013, primera carta. Histórico 1974-1978: vehículos privados VA – VZ. Las Villas corresponde a la posterior provincia de Villa Clara y provincias vecinas. A partir de 1978 V significa Villa Clara. En el formato 1974-1978, la carta provincial estaba en el medio. |
+| CU | C | prefix | letters | Camagüey | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | F | prefix | letters | Cienfuegos | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | G | prefix | letters | Granma | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | H | prefix | letters | Ciudad de La Habana | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos estatales HA – HZ. Desde 1978, H significa Ciudad de La Habana; la antigua provincia de La Habana usaba B. En el formato 1974-1978, la letra provincial estaba en el medio. |
+| CU | I | prefix | letters | Isla de la Juventud | Kuba | no | Histórico 1978-2013, primera letra. Comunidad especial. |
+| CU | M | prefix | letters | Matanzas | Kuba | no | Histórico 1978-2013, primera letra. 1974-1978 M significa Vehículos del Estado de Matanzas (MA-MZ); en formato 12 AB 34 la letra estaba en el medio. |
+| CU | N | prefix | letters | Guantánamo | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | O | prefix | letters | Holguín | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | P | prefix | letters | Pinar del Río | Kuba | no | Histórico 1978-2013, primera letra. 1974–1978 P representaba vehículos estatales de Pinar del Río (PA–PZ); en formato 12 AB 34 la letra estaba en el medio. |
+| CU | S | prefix | letters | Sancti Spíritus | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | T | prefix | letters | Las Tunas | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos privados TA – TZ. Oriente incluía las provincias orientales posteriores. Desde 1978, T significa Las Tunas. En el formato 1974-1978, la letra provincial estaba en el medio. |
+| CU | U | prefix | letters | Santiago de Cuba | Kuba | no | Histórico 1978-2013, primera letra. |
+| CU | V | prefix | letters | Villa Clara | Kuba | no | Histórico 1978-2013, primera letra. Histórico 1974-1978: vehículos privados VA – VZ. Las Villas corresponde a la posterior provincia de Villa Clara y provincias vecinas. A partir de 1978 V significa Villa Clara. En el formato 1974-1978, la letra provincial estaba en el medio. |
 | CU | R | embedded | letters | Pinar del Río | Kuba | no | Histórico 1974-1978: vehículos privados RA – RZ. |
 | CU | Z | embedded | letters | Matanzas | Kuba | no | Histórico 1974-1978: vehículos privados ZA-ZZ. |
 | CU | L | embedded | letters | Las Villas | Kuba | no | Histórico 1974-1978: vehículos estatales LA – LZ. |
@@ -1606,16 +1606,16 @@ Fuentes: [VI](../../sources/VI.md)
 | GL | 47 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
 | GL | 48 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
 | GL | 49 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
-| GL | 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk. Evidenciado, entre otras cosas, en autorandbookinfo, guía de ROADPOL y nrpl.dk. |
-| GL | 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historia: Serie de seguimiento para Nuuk, mencionada en autorandbookinfo y en la guía ROADPOL 2023. dna.nl omits 61. |
-| GL | 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, autorandbookinfo y en la guía ROADPOL. |
+| GL | 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk. Evidenciado, entre otras cosas, en authorandbookinfo, guía de ROADPOL y nrpl.dk. |
+| GL | 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: serie siguiente para Nuuk, mencionada en authorandbookinfo y en la guía ROADPOL 2023. dna.nl omite 61. |
+| GL | 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, authorandbookinfo y en la guía ROADPOL. |
 | GL | 63 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | GL | 64 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | GL | 65 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | GL | 66 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | GL | 67 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | GL | 68 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
-| GL | 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, autorandbookinfo y en la guía ROADPOL. |
+| GL | 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, authorandbookinfo y en la guía ROADPOL. |
 | GL | 70 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historia: serie posterior, mencionada en dna.nl y en la guía ROADPOL 2023. |
 | GL | 81 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historia: serie posterior, mencionada en dna.nl y en la guía ROADPOL 2023. |
 | GL | 82 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Histórico: Serie posterior, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
@@ -1630,39 +1630,39 @@ Fuentes: [VI](../../sources/VI.md)
 | GL | 91 | embedded | numbers | Ilulissat | Avannaata Kommunia | no | Historia: serie posterior, mencionada en dna.nl y en la guía ROADPOL 2023. |
 | GP | 971 | blue_band_right | numbers | Guadeloupe | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. Saint-Barthélemy y Saint-Martin llevaban también 971 como parte de Guadalupe. Sus propias series figuran en BL y MF. |
 | GP | 971 | suffix | numbers | Guadeloupe | Frankreich | no | Desde 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 971. Última serie normal según Francoplaque: 891 BAP 971. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
-| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. Ortografía de Wikipedia. |
-| HT | Nord | suffix | letters | Nord | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Artibonite | suffix | letters | Artibonite | Haiti | no | Serie histórica 2006-2013, emitida a partir de 2007: nombre del departamento en la parte inferior sobre una franja negra. Ejemplo: La edición en Saint-Marc llevó a Artibonite. |
-| HT | Centre | suffix | letters | Centre | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Nord-Ouest | suffix | letters | Nord-Ouest | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. Grafía de Wikipedia. |
+| HT | Nord | suffix | letters | Nord | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. |
+| HT | Nord-Est | suffix | letters | Nord-Est | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. |
+| HT | Artibonite | suffix | letters | Artibonite | Haiti | no | Serie histórica 2006-2013, emitida a partir de 2007: nombre del departamento en la parte inferior sobre una franja negra. Ejemplo: La emisión en Saint-Marc llevó a Artibonite. |
+| HT | Centre | suffix | letters | Centre | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. |
 | HT | Ouest | suffix | letters | Ouest | Haiti | no | Serie histórica 2006-2013, emitida a partir de 2007: nombre del departamento en la parte inferior sobre una franja negra. Foto 2007: Plateshack escribe “Quest”. |
-| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
-| HT | Sud | suffix | letters | Sud | Haiti | no | Historisch Serie 2006–2013, ausgegeben ab 2007: Départementsname unten auf schwarzem Streifen. |
+| HT | Sud-Est | suffix | letters | Sud-Est | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. |
+| HT | Sud | suffix | letters | Sud | Haiti | no | Serie histórica 2006–2013, emitida desde 2007: nombre del departamento abajo sobre una franja negra. |
 | HT | Grand Anse | suffix | letters | Grand Anse | Haiti | no | Serie histórica 2006-2013, emitida a partir de 2007: nombre del departamento en la parte inferior sobre una franja negra. Wikipedia escribe Grand Anse; OpenVan Grand'Anse. |
 | HT | Nippes | suffix | letters | Nippes | Haiti | no | Serie histórica 2006-2013, emitida a partir de 2007: nombre del departamento en la parte inferior sobre una franja negra. OpenVan enumera baratijas; la DGI comenzó a emitir en Miragoâne en 2008. Wikipedia no menciona a Nippes en la lista de nombres. |
-| JM | A | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | J | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | K | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | N | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | R | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | V | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | Y | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | B | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | F | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | Z | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | C | prefix | letters | Saint Thomas | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | D | prefix | letters | Portland | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | E | prefix | letters | Saint Mary | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | G | prefix | letters | Saint Ann | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | H | prefix | letters | Trelawny | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | L | prefix | letters | Saint James | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | M | prefix | letters | Hanover | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | P | prefix | letters | Westmoreland | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | S | prefix | letters | Saint Elizabeth | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | T | prefix | letters | Manchester | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | W | prefix | letters | Manchester | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | U | prefix | letters | Clarendon | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| JM | X | prefix | letters | Saint Catherine | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
+| JM | A | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | J | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | K | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | N | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | R | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | V | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | Y | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | B | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | F | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | Z | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | C | prefix | letters | Saint Thomas | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | D | prefix | letters | Portland | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | E | prefix | letters | Saint Mary | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | G | prefix | letters | Saint Ann | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | H | prefix | letters | Trelawny | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | L | prefix | letters | Saint James | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | M | prefix | letters | Hanover | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | P | prefix | letters | Westmoreland | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | S | prefix | letters | Saint Elizabeth | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | T | prefix | letters | Manchester | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | W | prefix | letters | Manchester | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | U | prefix | letters | Clarendon | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| JM | X | prefix | letters | Saint Catherine | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
 | KY | CI | prefix | letters | Cayman Islands | Vereinigtes Königreich | no | Serie anterior CI 1234. Las placas privadas actuales son numéricas; CI no es un código de distrito. |
 | MF | 971 | suffix | numbers | Saint-Martin | Frankreich | no | Histórico hasta el 31 de mayo de 2010 Código departamental de Guadalupe. Al principio el 971 estaba al frente, desde 1979 al final. |
 | MF | SM | embedded | letters | Saint-Martin | Frankreich | no | Históricamente desde aproximadamente 1950 hasta 9999 SM 971. Cambio entre 971 SM 2971 y 3999 SM 971. |
@@ -1672,98 +1672,98 @@ Fuentes: [VI](../../sources/VI.md)
 | MF | ZBA | embedded | letters | Saint-Martin | Frankreich | no | Histórico 25 de agosto de 2006 al 31 de mayo de 2010, serie 11 ZBA 971 a 500 ZBJ 971. |
 | MQ | 972 | blue_band_right | numbers | Martinique | Frankreich | sí | SIV desde el 15 de abril de 2009, formato AB-123-CD. El identificador territorial es obligatorio y de libre elección, a la derecha en la banda azul. La matrícula sigue el sistema francés. No hay identificador de municipio en la serie normal. |
 | MQ | 972 | suffix | numbers | Martinique | Frankreich | no | Desde 1950 hasta el 13 de octubre de 2009 al final del número, por ejemplo 1 A 972. Última serie normal según Francoplaque: 489 BCQ 972. Desde octubre de 1996, el 9 y el 7 podían ir uno encima del otro. En retirada en los vehículos que no se reescribieron al SIV. |
-| MX | 01 | suffix | numbers | Aguascalientes | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 01 | suffix | numbers | Aguascalientes | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | AGS | suffix | letters | Aguascalientes | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | AS | suffix | letters | Aguascalientes | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 02 | suffix | numbers | Baja California | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 02 | suffix | numbers | Baja California | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | BC | suffix | letters | Baja California | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
-| MX | 03 | suffix | numbers | Baja California Sur | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 03 | suffix | numbers | Baja California Sur | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | BCS | suffix | letters | Baja California Sur | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | BS | suffix | letters | Baja California Sur | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 04 | suffix | numbers | Campeche | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 04 | suffix | numbers | Campeche | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | CAMP | suffix | letters | Campeche | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CC | suffix | letters | Campeche | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 05 | suffix | numbers | Coahuila | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 05 | suffix | numbers | Coahuila | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | COAH | suffix | letters | Coahuila | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CL | suffix | letters | Coahuila | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 06 | suffix | numbers | Colima | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 06 | suffix | numbers | Colima | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | COL | suffix | letters | Colima | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CM | suffix | letters | Colima | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. La misma abreviatura Opción 2 está en la norma tanto para Colima como para Ciudad de México. |
-| MX | 07 | suffix | numbers | Chiapas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 07 | suffix | numbers | Chiapas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | CHIS | suffix | letters | Chiapas | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CS | suffix | letters | Chiapas | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 08 | suffix | numbers | Chihuahua | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 08 | suffix | numbers | Chihuahua | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | CHIH | suffix | letters | Chihuahua | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CH | suffix | letters | Chihuahua | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 09 | suffix | numbers | Ciudad de México | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 09 | suffix | numbers | Ciudad de México | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | CDMX | suffix | letters | Ciudad de México | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | CM | suffix | letters | Ciudad de México | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. La misma abreviatura Opción 2 está en la norma tanto para Colima como para Ciudad de México. |
-| MX | 10 | suffix | numbers | Durango | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 10 | suffix | numbers | Durango | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | DGO | suffix | letters | Durango | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | DG | suffix | letters | Durango | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 11 | suffix | numbers | Guanajuato | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 11 | suffix | numbers | Guanajuato | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | GTO | suffix | letters | Guanajuato | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | GT | suffix | letters | Guanajuato | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 12 | suffix | numbers | Guerrero | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 12 | suffix | numbers | Guerrero | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | GRO | suffix | letters | Guerrero | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | GR | suffix | letters | Guerrero | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 13 | suffix | numbers | Hidalgo | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 13 | suffix | numbers | Hidalgo | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | HGO | suffix | letters | Hidalgo | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | HG | suffix | letters | Hidalgo | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 14 | suffix | numbers | Jalisco | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 14 | suffix | numbers | Jalisco | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | JAL | suffix | letters | Jalisco | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | JC | suffix | letters | Jalisco | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 15 | suffix | numbers | Estado de México | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 15 | suffix | numbers | Estado de México | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | MEX | suffix | letters | Estado de México | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | MC | suffix | letters | Estado de México | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 16 | suffix | numbers | Michoacán | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 16 | suffix | numbers | Michoacán | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | MICH | suffix | letters | Michoacán | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | MN | suffix | letters | Michoacán | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 17 | suffix | numbers | Morelos | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 17 | suffix | numbers | Morelos | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | MOR | suffix | letters | Morelos | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | MS | suffix | letters | Morelos | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 18 | suffix | numbers | Nayarit | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 18 | suffix | numbers | Nayarit | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | NAY | suffix | letters | Nayarit | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | NT | suffix | letters | Nayarit | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 19 | suffix | numbers | Nuevo León | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 19 | suffix | numbers | Nuevo León | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | NL | suffix | letters | Nuevo León | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
-| MX | 20 | suffix | numbers | Oaxaca | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 20 | suffix | numbers | Oaxaca | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | OAX | suffix | letters | Oaxaca | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | OC | suffix | letters | Oaxaca | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 21 | suffix | numbers | Puebla | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 21 | suffix | numbers | Puebla | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | PUE | suffix | letters | Puebla | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | PL | suffix | letters | Puebla | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 22 | suffix | numbers | Querétaro | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 22 | suffix | numbers | Querétaro | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | QRO | suffix | letters | Querétaro | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | QT | suffix | letters | Querétaro | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 23 | suffix | numbers | Quintana Roo | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 23 | suffix | numbers | Quintana Roo | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | Q R | suffix | letters | Quintana Roo | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. Normalmente impreso con espacios. |
 | MX | QR | suffix | letters | Quintana Roo | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 24 | suffix | numbers | San Luis Potosí | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 24 | suffix | numbers | San Luis Potosí | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | SLP | suffix | letters | San Luis Potosí | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | SP | suffix | letters | San Luis Potosí | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 25 | suffix | numbers | Sinaloa | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 25 | suffix | numbers | Sinaloa | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | SIN | suffix | letters | Sinaloa | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | SL | suffix | letters | Sinaloa | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 26 | suffix | numbers | Sonora | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 26 | suffix | numbers | Sonora | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | SON | suffix | letters | Sonora | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | SR | suffix | letters | Sonora | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 27 | suffix | numbers | Tabasco | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 27 | suffix | numbers | Tabasco | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | TAB | suffix | letters | Tabasco | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | TC | suffix | letters | Tabasco | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 28 | suffix | numbers | Tamaulipas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 28 | suffix | numbers | Tamaulipas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | TAMP | suffix | letters | Tamaulipas | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | TS | suffix | letters | Tamaulipas | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 29 | suffix | numbers | Tlaxcala | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 29 | suffix | numbers | Tlaxcala | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | TLAX | suffix | letters | Tlaxcala | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | TL | suffix | letters | Tlaxcala | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 30 | suffix | numbers | Veracruz | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 30 | suffix | numbers | Veracruz | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | VER | suffix | letters | Veracruz | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | VZ | suffix | letters | Veracruz | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 31 | suffix | numbers | Yucatán | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 31 | suffix | numbers | Yucatán | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | YUC | suffix | letters | Yucatán | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | YN | suffix | letters | Yucatán | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
-| MX | 32 | suffix | numbers | Zacatecas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en el letrero, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
+| MX | 32 | suffix | numbers | Zacatecas | México | sí | Código Fiscal Federal. Incluido como columna D en la NOM-EM-001-SCT-2-2000, desde el sistema alrededor de 1998/2000 en la placa, generalmente en la parte inferior al lado del nombre del estado. No forma parte del número de serie. |
 | MX | ZAC | suffix | letters | Zacatecas | México | sí | NOM-001-SCT-2-2016, Tabla 5.1.4.2, Opción 1. La norma permite nombre o abreviatura. |
 | MX | ZS | suffix | letters | Zacatecas | México | sí | NOM-001-SCT-2-2016, Cuadro 5.1.4.2, Opción 2, catálogo RENAPO. La norma permite nombre o abreviatura. |
 | MX | DF | suffix | letters | Ciudad de México | México | no | Histórico. Abreviatura de Distrito Federal hasta su cambio de nombre en 2016. En la NOM del 2000 seguía siendo DF, código 09. |
@@ -1789,37 +1789,37 @@ Fuentes: [VI](../../sources/VI.md)
 | MX | OX | suffix | letters | Oaxaca | México | no | Histórico. Abreviatura columna C de la NOM-EM-001-SCT-2-2000 para nuevos cambios de placa. Reemplazada en la NOM 2016 por otra abreviatura de RENAPO, a menos que permanezca igual. |
 | MX | TX | suffix | letters | Tlaxcala | México | no | Histórico. Abreviatura columna C de la NOM-EM-001-SCT-2-2000 para nuevos cambios de placa. Reemplazada en la NOM 2016 por otra abreviatura de RENAPO, a menos que permanezca igual. |
 | MX | TB | suffix | letters | Tabasco | México | no | Histórico. Abreviatura columna C de la NOM-EM-001-SCT-2-2000 para nuevos cambios de placa. Reemplazada en la NOM 2016 por otra abreviatura de RENAPO, a menos que permanezca igual. |
-| MX | AG | prefix | letters | Aguascalientes | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | BC | prefix | letters | Baja California | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | CA | prefix | letters | Campeche | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | CH | prefix | letters | Chihuahua | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | CI | prefix | letters | Coahuila | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | CO | prefix | letters | Colima | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | CS | prefix | letters | Chiapas | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | DF | prefix | letters | Ciudad de México | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | DO | prefix | letters | Durango | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | GN | prefix | letters | Guanajuato | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | GR | prefix | letters | Guerrero | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | HD | prefix | letters | Hidalgo | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | JA | prefix | letters | Jalisco | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | MI | prefix | letters | Michoacán | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | MO | prefix | letters | Morelos | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | MX | prefix | letters | Estado de México | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | NA | prefix | letters | Nayarit | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | NL | prefix | letters | Nuevo León | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | OX | prefix | letters | Oaxaca | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | PA | prefix | letters | Puebla | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | QE | prefix | letters | Querétaro | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | QR | prefix | letters | Quintana Roo | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | SI | prefix | letters | Sinaloa | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | SL | prefix | letters | San Luis Potosí | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | SO | prefix | letters | Sonora | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | TB | prefix | letters | Tabasco | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | TS | prefix | letters | Tamaulipas | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | TX | prefix | letters | Tlaxcala | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | VZ | prefix | letters | Veracruz | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | YU | prefix | letters | Yucatán | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
-| MX | ZA | prefix | letters | Zacatecas | México | no | Histórico 1954-1955. Dos cartas, apiladas a la izquierda. Serie observada en Turnbull, comparada con la lista de prefijos del Diario Oficial. No se documenta ningún prefijo para Baja California Sur en esta edición. |
+| MX | AG | prefix | letters | Aguascalientes | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | BC | prefix | letters | Baja California | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | CA | prefix | letters | Campeche | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | CH | prefix | letters | Chihuahua | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | CI | prefix | letters | Coahuila | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | CO | prefix | letters | Colima | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | CS | prefix | letters | Chiapas | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | DF | prefix | letters | Ciudad de México | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | DO | prefix | letters | Durango | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | GN | prefix | letters | Guanajuato | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | GR | prefix | letters | Guerrero | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | HD | prefix | letters | Hidalgo | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | JA | prefix | letters | Jalisco | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | MI | prefix | letters | Michoacán | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | MO | prefix | letters | Morelos | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | MX | prefix | letters | Estado de México | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | NA | prefix | letters | Nayarit | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | NL | prefix | letters | Nuevo León | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | OX | prefix | letters | Oaxaca | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | PA | prefix | letters | Puebla | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | QE | prefix | letters | Querétaro | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | QR | prefix | letters | Quintana Roo | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | SI | prefix | letters | Sinaloa | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | SL | prefix | letters | San Luis Potosí | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | SO | prefix | letters | Sonora | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | TB | prefix | letters | Tabasco | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | TS | prefix | letters | Tamaulipas | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | TX | prefix | letters | Tlaxcala | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | VZ | prefix | letters | Veracruz | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | YU | prefix | letters | Yucatán | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
+| MX | ZA | prefix | letters | Zacatecas | México | no | Histórico 1954–55. Dos letras, apiladas a la izquierda. Serie observada en Turnbull, cotejada con la lista de prefijos del Diario Oficial. Para Baja California Sur no hay ningún prefijo documentado en esta emisión. |
 | MX | A | prefix | letters | Aguascalientes | México | no | Histórico 1960–61. Prefijo nemotécnico, aparte del Distrito Federal. Serie observada en Turnbull. Fuente de colector único. |
 | MX | A4 | prefix | alphanumeric | Baja California Sur | México | no | Histórico 1960–61. Prefijo nemotécnico, aparte del Distrito Federal. Serie observada en Turnbull. Fuente de colector único. |
 | MX | B | prefix | letters | Baja California | México | no | Histórico 1960–61. Prefijo nemotécnico, aparte del Distrito Federal. Serie observada en Turnbull. Fuente de colector único. |
@@ -1882,29 +1882,29 @@ Fuentes: [VI](../../sources/VI.md)
 | MX | V | suffix | letters | Veracruz | México | no | Históricamente 1962–63 como sufijo. Las mismas abreviaturas 1964–65 nuevamente como prefijo. Serie observada en Turnbull. Fuente de colector único. El Distrito Federal siguió siendo puramente numérico. |
 | MX | Y | suffix | letters | Yucatán | México | no | Históricamente 1962–63 como sufijo. Las mismas abreviaturas 1964–65 nuevamente como prefijo. Serie observada en Turnbull. Fuente de colector único. El Distrito Federal siguió siendo puramente numérico. |
 | MX | Z | suffix | letters | Zacatecas | México | no | Históricamente 1962–63 como sufijo. Las mismas abreviaturas 1964–65 nuevamente como prefijo. Serie observada en Turnbull. Fuente de colector único. El Distrito Federal siguió siendo puramente numérico. |
-| MX | A | prefix | letters | Aguascalientes | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1940 y 1942-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | B | prefix | letters | Baja California | México | no | Histórico 1940-1953, turismo. Observado entre 1940 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | C | prefix | letters | Coahuila | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1942, 1943, 1945 y 1947-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | D | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940-1949. A partir de 1951, el DF volvió a utilizar series de turismos puramente numéricas. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | E | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940, 1943, 1945 y 1947. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | F | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940, 1941, 1943, 1944, 1947 y 1950. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Observado para ambos estados, incluyendo: 1947-1950. El origen de un signo individual es a menudo indistinguible. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | H | prefix | letters | Hidalgo | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1941 y 1949-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | J | prefix | letters | Jalisco | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940-1942, 1944-1947 y 1950-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | K | prefix | letters | Chihuahua | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1941-1953. Este supuesto, que se asumió únicamente para 1940, no se ha adoptado. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | L | prefix | letters | Nuevo León | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1941, 1946-1950, 1952 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | M | prefix | letters | Estado de México | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1941, 1943-1945, 1947-1951 y 1953. Sólo supuesto para 1940. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | N | prefix | letters | Nayarit | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940-1942, 1944-1946 y 1949-1950. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | O | prefix | letters | Oaxaca | México | no | Histórico 1940-1953, turismo. Observado en 1947 y 1950-1951 y 1953. No visto en 1940-1946. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Se observan ambos estados con P, Puebla en el rango de números bajos, San Luis Potosí en el rango de números altos. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Querétaro observó en 1951–1952, Quintana Roo en 1952 con Q10-033. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | S | prefix | letters | Sonora | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1940-1943 y 1947-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | T | prefix | letters | Tamaulipas | México | no | Histórico 1940-1953, turismo. Observado entre 1940 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | U | prefix | letters | Durango | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1942-1953. Sólo se supone para 1940-1941. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | V | prefix | letters | Chiapas / Veracruz | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Chiapas observado en 1949, Veracruz en 1948 y 1951. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | X | prefix | letters | Sinaloa | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1942-1946 y 1949-1951. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Morelos, Colima, Yucatán y Campeche se observan con Y en años individuales. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
-| MX | Z | prefix | letters | Michoacán / Zacatecas / Tlaxcala | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Michoacán, Zacatecas y Tlaxcala se observan con Z en años individuales. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en el cartel. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | A | prefix | letters | Aguascalientes | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1940 y 1942-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | B | prefix | letters | Baja California | México | no | Histórico 1940-1953, turismo. Observado entre 1940 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | C | prefix | letters | Coahuila | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1942, 1943, 1945 y 1947-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | D | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940-1949. A partir de 1951, el DF volvió a utilizar series de turismos puramente numéricas. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | E | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940, 1943, 1945 y 1947. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | F | prefix | letters | Ciudad de México | México | no | Histórico 1940-1953, turismo. Observado para el Distrito Federal, entre otros. 1940, 1941, 1943, 1944, 1947 y 1950. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | G | prefix | letters | Guanajuato / Guerrero | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Observado para ambos estados, incluyendo: 1947-1950. El origen de una placa individual es a menudo indistinguible. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | H | prefix | letters | Hidalgo | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1941 y 1949-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | J | prefix | letters | Jalisco | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940-1942, 1944-1947 y 1950-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | K | prefix | letters | Chihuahua | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1941-1953. Este supuesto, que se asumió únicamente para 1940, no se ha adoptado. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | L | prefix | letters | Nuevo León | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940, 1941, 1946-1950, 1952 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | M | prefix | letters | Estado de México | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1941, 1943-1945, 1947-1951 y 1953. Sólo supuesto para 1940. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | N | prefix | letters | Nayarit | México | no | Histórico 1940-1953, turismo. Observado, entre otros, 1940-1942, 1944-1946 y 1949-1950. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | O | prefix | letters | Oaxaca | México | no | Histórico 1940-1953, turismo. Observado en 1947 y 1950-1951 y 1953. No visto en 1940-1946. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | P | prefix | letters | Puebla / San Luis Potosí | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Se observan ambos estados con P, Puebla en el rango de números bajos, San Luis Potosí en el rango de números altos. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | Q | prefix | letters | Querétaro / Quintana Roo | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Querétaro observó en 1951–1952, Quintana Roo en 1952 con Q10-033. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | S | prefix | letters | Sonora | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1940-1943 y 1947-1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | T | prefix | letters | Tamaulipas | México | no | Histórico 1940-1953, turismo. Observado entre 1940 y 1953. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | U | prefix | letters | Durango | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1942-1953. Sólo se supone para 1940-1941. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | V | prefix | letters | Chiapas / Veracruz | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Chiapas observado en 1949, Veracruz en 1948 y 1951. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | X | prefix | letters | Sinaloa | México | no | Histórico 1940-1953, turismo. Observado, entre otras cosas, 1942-1946 y 1949-1951. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | Y | prefix | letters | Morelos / Yucatán / Colima / Campeche | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Morelos, Colima, Yucatán y Campeche se observan con Y en años individuales. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
+| MX | Z | prefix | letters | Michoacán / Zacatecas / Tlaxcala | México | no | Histórico 1940-1953, turismo. Prefijo compartido. Michoacán, Zacatecas y Tlaxcala se observan con Z en años individuales. Fuente: Turnbull. En el período 1940-1946 faltaba el nombre del estado en la placa. Se desconocen Baja California Sur y Tabasco. I, R y W están detectados pero no asignados a ningún estado. |
 | MX | AA | prefix | letters | Aguascalientes | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
 | MX | AB | prefix | letters | Aguascalientes | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
 | MX | AC | prefix | letters | Aguascalientes | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
@@ -2419,517 +2419,517 @@ Fuentes: [VI](../../sources/VI.md)
 | MX | ZF | prefix | letters | Zacatecas | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
 | MX | ZG | prefix | letters | Zacatecas | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
 | MX | ZH | prefix | letters | Zacatecas | México | sí | Serie actual de turismos privados estatales, formato AAA-999-A. Las dos primeras letras siguen la serie asignada en la NOM-001-SCT-2-2016. Ciudad de México no utiliza estos grupos de letras. Se excluyen I, Ñ, O y Q. |
-| MX | AA | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AB | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AC | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AD | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AE | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AF | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AG | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AH | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AJ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AK | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AL | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AM | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AN | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AP | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AR | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AS | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AT | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AU | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AV | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AW | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AX | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AY | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | AZ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BA | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BB | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BC | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BD | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BE | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BF | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BG | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BH | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BJ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BK | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BL | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BM | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BN | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BP | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BR | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BS | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BT | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BU | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BV | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BW | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BX | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BY | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | BZ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CA | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CB | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CC | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CD | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CE | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CF | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CG | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CH | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CJ | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CK | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CL | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CM | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CN | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CP | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CR | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CS | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CT | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CU | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CV | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CW | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CX | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CY | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | CZ | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DA | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DB | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DC | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DD | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DE | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DF | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DG | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DH | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DJ | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DK | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DL | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DM | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DN | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DP | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DR | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DS | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DT | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DU | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DV | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DW | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DX | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DY | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | DZ | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EA | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EB | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EC | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ED | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EE | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EF | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EG | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EH | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EJ | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EK | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EL | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EM | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EN | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EP | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ER | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ES | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ET | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EU | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EV | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EW | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EX | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EY | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | EZ | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FA | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FB | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FC | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FD | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FE | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FF | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FG | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FH | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FJ | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FK | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FL | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FM | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FN | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FP | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FR | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FS | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FT | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FU | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FV | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FW | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FX | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FY | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
-| MX | FZ | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
-| MX | KL | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KT | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KU | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KV | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KW | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KX | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KY | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KZ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LA | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LB | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LC | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LD | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LE | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LF | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LG | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LH | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LJ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LK | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LL | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LT | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LU | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LV | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LW | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LX | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LY | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | LZ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MA | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MB | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MC | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MD | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ME | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MF | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MG | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MH | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MJ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MK | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ML | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | FY | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
-| MX | FZ | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
-| MX | GA | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GB | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GC | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GD | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GE | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GF | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GG | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GH | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GJ | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GK | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GL | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GM | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GN | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GP | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GR | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GS | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GT | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GU | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GV | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GW | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GX | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GY | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | GZ | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HA | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HB | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HC | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HD | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HE | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HF | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HG | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HH | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HJ | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HK | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HL | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HM | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HN | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HP | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HR | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HS | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HT | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HU | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HV | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HW | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HX | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HY | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | HZ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JA | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JB | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JC | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JD | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JE | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JF | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JG | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JH | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JJ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JK | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JL | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JM | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JN | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JP | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JR | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JS | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JT | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JU | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JV | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JW | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JX | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JY | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | JZ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KA | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KB | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KC | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KD | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KE | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KF | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KG | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KH | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KJ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | KK | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MT | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MU | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MV | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MW | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MX | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MY | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | MZ | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NA | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NB | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NC | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ND | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NE | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NF | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NG | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NH | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NJ | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NK | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NL | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NM | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NN | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NP | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NR | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NS | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | NT | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PA | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PB | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PC | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PD | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PE | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PF | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PG | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PH | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PJ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PK | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PL | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PM | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PN | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PP | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PR | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PS | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PT | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PU | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PV | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PW | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PX | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PY | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | PZ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RA | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RB | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RC | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RD | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RE | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RF | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RG | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RH | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RJ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RK | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RL | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RM | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RN | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RP | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RR | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RS | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RT | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RU | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RV | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RW | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RX | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RY | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | RZ | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SA | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SB | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SC | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SD | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SE | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SF | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SG | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SH | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SJ | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SK | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SL | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SM | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SN | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SP | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SR | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SS | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ST | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SU | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SV | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SW | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SX | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SY | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | SZ | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TA | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TB | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TC | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TD | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TE | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TF | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TG | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TH | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TJ | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TK | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TL | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TM | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TN | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TP | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TR | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TS | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TT | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TU | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TV | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TW | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TX | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TY | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | TZ | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UA | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UB | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UC | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UD | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UE | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UF | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UG | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UH | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UJ | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UK | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UL | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UM | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UN | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UP | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UR | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | US | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UT | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UU | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UV | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UW | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UX | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UY | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | UZ | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VA | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VB | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VC | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VD | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VE | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VF | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VG | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VH | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VJ | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VK | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VL | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VM | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VN | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VP | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VR | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VS | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VT | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VU | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VV | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VW | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VX | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VY | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | VZ | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WA | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WB | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WC | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WD | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WE | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WF | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WG | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WH | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WJ | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WK | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WL | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WM | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WN | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WP | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WR | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WS | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WT | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WU | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WV | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WW | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WX | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WY | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | WZ | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XA | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XB | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XC | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XD | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XE | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XF | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XG | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XH | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XJ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XK | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XL | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XM | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XN | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XP | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XR | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XS | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XT | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XU | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XV | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XW | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XX | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XY | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | XZ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YA | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YB | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YC | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YD | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YE | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YF | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YG | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YH | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YJ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YK | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YL | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YM | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YN | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YP | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YR | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YS | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YT | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YU | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YV | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YW | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YX | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YY | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | YZ | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZA | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZB | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZC | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZD | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZE | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZF | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZG | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZH | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
-| MX | ZJ | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de cartas de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AA | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AB | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AC | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AD | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AE | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AF | prefix | letters | Aguascalientes | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AG | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AH | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AJ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AK | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AL | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AM | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AN | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AP | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AR | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AS | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AT | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AU | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AV | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AW | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AX | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AY | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | AZ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BA | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BB | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BC | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BD | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BE | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BF | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BG | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BH | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BJ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BK | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BL | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BM | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BN | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BP | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BR | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BS | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BT | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BU | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BV | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BW | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BX | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BY | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | BZ | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CA | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CB | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CC | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CD | prefix | letters | Baja California | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CE | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CF | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CG | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CH | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CJ | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CK | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CL | prefix | letters | Baja California Sur | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CM | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CN | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CP | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CR | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CS | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CT | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CU | prefix | letters | Campeche | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CV | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CW | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CX | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CY | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | CZ | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DA | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DB | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DC | prefix | letters | Chiapas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DD | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DE | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DF | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DG | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DH | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DJ | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DK | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DL | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DM | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DN | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DP | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DR | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DS | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DT | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DU | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DV | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DW | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DX | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DY | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | DZ | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EA | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EB | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EC | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ED | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EE | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EF | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EG | prefix | letters | Chihuahua | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EH | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EJ | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EK | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EL | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EM | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EN | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EP | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ER | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ES | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ET | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EU | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EV | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EW | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EX | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EY | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | EZ | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FA | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FB | prefix | letters | Coahuila | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FC | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FD | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FE | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FF | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FG | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FH | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FJ | prefix | letters | Colima | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FK | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FL | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FM | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FN | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FP | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FR | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FS | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FT | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FU | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FV | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FW | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FX | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FY | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
+| MX | FZ | prefix | letters | Durango | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
+| MX | KL | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KT | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KU | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KV | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KW | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KX | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KY | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KZ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LA | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LB | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LC | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LD | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LE | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LF | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LG | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LH | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LJ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LK | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LL | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LT | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LU | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LV | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LW | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LX | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LY | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | LZ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MA | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MB | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MC | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MD | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ME | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MF | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MG | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MH | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MJ | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MK | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ML | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MM | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MN | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MP | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MR | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MS | prefix | letters | Estado de México | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | FY | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
+| MX | FZ | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. La tabla NOM asigna FY y FZ tanto a Durango (FK–FZ) como a Guanajuato (FY–GW); por lo tanto, el código por sí solo no es único. |
+| MX | GA | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GB | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GC | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GD | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GE | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GF | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GG | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GH | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GJ | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GK | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GL | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GM | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GN | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GP | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GR | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GS | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GT | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GU | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GV | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GW | prefix | letters | Guanajuato | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GX | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GY | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | GZ | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HA | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HB | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HC | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HD | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HE | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HF | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HG | prefix | letters | Guerrero | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HH | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HJ | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HK | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HL | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HM | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HN | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HP | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HR | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HS | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HT | prefix | letters | Hidalgo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HU | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HV | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HW | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HX | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HY | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | HZ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JA | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JB | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JC | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JD | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JE | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JF | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JG | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JH | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JJ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JK | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JL | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JM | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JN | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JP | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JR | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JS | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JT | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JU | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JV | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JW | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JX | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JY | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | JZ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KA | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KB | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KC | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KD | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KE | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KF | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KG | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KH | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KJ | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | KK | prefix | letters | Jalisco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MT | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MU | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MV | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MW | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MX | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MY | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | MZ | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NA | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NB | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NC | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ND | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NE | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NF | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NG | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NH | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NJ | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NK | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NL | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NM | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NN | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NP | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NR | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NS | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | NT | prefix | letters | Michoacán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PA | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PB | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PC | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PD | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PE | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PF | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PG | prefix | letters | Nayarit | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PH | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PJ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PK | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PL | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PM | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PN | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PP | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PR | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PS | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PT | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PU | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PV | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PW | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PX | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PY | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | PZ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RA | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RB | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RC | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RD | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RE | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RF | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RG | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RH | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RJ | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RK | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RL | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RM | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RN | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RP | prefix | letters | Nuevo León | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RR | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RS | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RT | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RU | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RV | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RW | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RX | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RY | prefix | letters | Oaxaca | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | RZ | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SA | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SB | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SC | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SD | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SE | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SF | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SG | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SH | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SJ | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SK | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SL | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SM | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SN | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SP | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SR | prefix | letters | Puebla | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SS | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ST | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SU | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SV | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SW | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SX | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SY | prefix | letters | Querétaro | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | SZ | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TA | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TB | prefix | letters | Quintana Roo | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TC | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TD | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TE | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TF | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TG | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TH | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TJ | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TK | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TL | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TM | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TN | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TP | prefix | letters | San Luis Potosí | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TR | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TS | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TT | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TU | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TV | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TW | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TX | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TY | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | TZ | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UA | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UB | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UC | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UD | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UE | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UF | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UG | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UH | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UJ | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UK | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UL | prefix | letters | Sinaloa | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UM | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UN | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UP | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UR | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | US | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UT | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UU | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UV | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UW | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UX | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UY | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | UZ | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VA | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VB | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VC | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VD | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VE | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VF | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VG | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VH | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VJ | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VK | prefix | letters | Sonora | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VL | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VM | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VN | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VP | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VR | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VS | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VT | prefix | letters | Tabasco | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VU | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VV | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VW | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VX | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VY | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | VZ | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WA | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WB | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WC | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WD | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WE | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WF | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WG | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WH | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WJ | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WK | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WL | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WM | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WN | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WP | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WR | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WS | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WT | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WU | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WV | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WW | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WX | prefix | letters | Tamaulipas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WY | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | WZ | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XA | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XB | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XC | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XD | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XE | prefix | letters | Tlaxcala | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XF | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XG | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XH | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XJ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XK | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XL | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XM | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XN | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XP | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XR | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XS | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XT | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XU | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XV | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XW | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XX | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XY | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | XZ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YA | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YB | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YC | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YD | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YE | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YF | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YG | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YH | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YJ | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YK | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YL | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YM | prefix | letters | Veracruz | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YN | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YP | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YR | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YS | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YT | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YU | prefix | letters | Yucatán | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YV | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YW | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YX | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YY | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | YZ | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZA | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZB | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZC | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZD | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZE | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZF | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZG | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZH | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
+| MX | ZJ | prefix | letters | Zacatecas | México | sí | Serie actual de camiones particulares, formato AA-9999-A. Par de letras de la NOM-001-SCT-2-2016. Las mismas letras pueden indicar un estado diferente en los turismos. |
 | MX | AAA | embedded | letters | Aguascalientes | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
 | MX | AAB | embedded | letters | Aguascalientes | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
 | MX | AAC | embedded | letters | Aguascalientes | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
@@ -14867,524 +14867,524 @@ Fuentes: [VI](../../sources/VI.md)
 | MX | ZNX | embedded | letters | Zacatecas | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
 | MX | ZNY | embedded | letters | Zacatecas | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
 | MX | ZNZ | embedded | letters | Zacatecas | México | sí | Serie actual de autobuses privados, formato 99-AAA-99. Las tres letras del medio siguen la NOM-001-SCT-2-2016. |
-| MX | AA | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AB | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AC | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AD | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AE | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AF | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AG | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AH | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AJ | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AK | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AL | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AM | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AN | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AP | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AR | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AS | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AT | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AU | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AV | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AW | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AX | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AY | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | AZ | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BA | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BB | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BC | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BD | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BE | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BF | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BG | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BH | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BJ | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BK | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
-| MX | BL | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
-| MX | BK | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
-| MX | BL | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
-| MX | BM | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BN | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BP | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BR | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BS | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BT | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BU | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BV | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BW | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BX | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BY | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | BZ | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CA | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CB | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CC | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CD | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CE | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CF | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CG | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CH | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CJ | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CK | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CL | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CM | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CN | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CP | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CR | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CS | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CT | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CU | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CV | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CW | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CX | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CY | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | CZ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DA | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DB | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DC | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DD | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DE | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DF | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DG | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DH | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DJ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DK | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DL | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DM | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DN | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DP | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DR | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DS | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DT | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DU | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DV | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DW | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DX | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DY | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | DZ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EA | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EB | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EC | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ED | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EE | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EF | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EG | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EH | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EJ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EK | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EL | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EM | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EN | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EP | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ER | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ES | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ET | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EU | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EV | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EW | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EX | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EY | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | EZ | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FA | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FB | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FC | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FD | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FE | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FF | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FG | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FH | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FJ | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FK | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FL | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FM | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FN | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FP | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FR | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FS | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FT | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FU | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FV | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FW | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FX | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FY | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | JZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | KZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | LZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ME | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | FZ | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GA | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GB | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GC | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GD | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GE | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GF | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GG | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GH | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GJ | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GK | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GL | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GM | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GN | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GP | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GR | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GS | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GT | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GU | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GV | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GW | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GX | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GY | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | GZ | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HA | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HB | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HC | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HD | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HE | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HF | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HG | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HH | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HJ | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HK | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HL | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HM | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HN | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HP | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HR | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HS | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | HT | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MK | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ML | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MM | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MN | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MP | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MR | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MS | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MT | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MU | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MV | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MW | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MX | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MY | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | MZ | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NA | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NB | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NC | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ND | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NE | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NF | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NG | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NH | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NJ | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NK | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NL | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NM | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NN | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NP | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NR | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NS | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NT | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NU | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NV | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NW | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NX | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NY | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | NZ | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PA | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PB | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PC | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PD | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PE | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PF | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PG | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PH | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PJ | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PK | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PL | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PM | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PN | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PP | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PR | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PS | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PT | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PU | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PV | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PW | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PX | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PY | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | PZ | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RA | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RB | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RC | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RD | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RE | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RF | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RG | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RH | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RJ | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RK | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RL | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RM | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RN | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RP | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RR | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RS | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RT | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RU | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RV | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RW | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RX | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RY | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | RZ | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SA | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SB | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SC | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SD | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SE | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SF | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SG | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SH | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SJ | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SK | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SL | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SM | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SN | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SP | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SR | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SS | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ST | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | SZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TS | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | TZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | US | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | UZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VS | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | VZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WC | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WD | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WE | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WF | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WG | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WH | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WJ | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WK | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WL | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WM | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WN | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WP | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WR | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WS | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WT | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WU | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WV | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WW | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WX | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WY | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | WZ | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XA | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XB | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XC | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XD | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XE | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XF | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XG | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XH | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XJ | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XK | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XL | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XM | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XN | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XP | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XR | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XS | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XT | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XU | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XV | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XW | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XX | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XY | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | XZ | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YA | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YB | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YC | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YD | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YE | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YF | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YG | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YH | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YJ | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YK | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YL | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YM | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YN | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YP | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YR | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YS | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YT | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YU | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YV | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YW | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YX | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YY | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | YZ | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZA | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZB | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZC | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZD | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZE | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZF | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZG | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZH | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZJ | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
-| MX | ZK | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos cartas siguen la NOM-001-SCT-2-2016. |
+| MX | AA | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AB | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AC | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AD | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AE | embedded | letters | Aguascalientes | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AF | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AG | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AH | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AJ | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AK | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AL | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AM | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AN | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AP | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AR | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AS | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AT | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AU | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AV | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AW | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AX | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AY | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | AZ | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BA | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BB | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BC | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BD | embedded | letters | Baja California | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BE | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BF | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BG | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BH | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BJ | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BK | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
+| MX | BL | embedded | letters | Baja California Sur | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
+| MX | BK | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
+| MX | BL | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. La tabla NOM asigna BK y BL tanto a Baja California Sur (BE–BL) como a Campeche (BK–BP); por lo tanto, el código por sí solo no es único. |
+| MX | BM | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BN | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BP | embedded | letters | Campeche | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BR | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BS | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BT | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BU | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BV | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BW | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BX | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BY | embedded | letters | Chiapas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | BZ | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CA | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CB | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CC | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CD | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CE | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CF | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CG | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CH | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CJ | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CK | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CL | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CM | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CN | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CP | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CR | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CS | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CT | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CU | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CV | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CW | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CX | embedded | letters | Chihuahua | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CY | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | CZ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DA | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DB | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DC | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DD | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DE | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DF | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DG | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DH | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DJ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DK | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DL | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DM | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DN | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DP | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DR | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DS | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DT | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DU | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DV | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DW | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DX | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DY | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | DZ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EA | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EB | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EC | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ED | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EE | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EF | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EG | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EH | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EJ | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EK | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EL | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EM | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EN | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EP | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ER | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ES | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ET | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EU | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EV | embedded | letters | Coahuila | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EW | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EX | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EY | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | EZ | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FA | embedded | letters | Colima | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FB | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FC | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FD | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FE | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FF | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FG | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FH | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FJ | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FK | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FL | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FM | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FN | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FP | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FR | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FS | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FT | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FU | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FV | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FW | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FX | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FY | embedded | letters | Durango | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | JZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | KZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LE | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LK | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LL | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LM | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LN | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LP | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LR | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LS | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LT | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LU | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LV | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LW | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LX | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LY | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | LZ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MA | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MB | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MC | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MD | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ME | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MF | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MG | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MH | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MJ | embedded | letters | Estado de México | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | FZ | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GA | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GB | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GC | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GD | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GE | embedded | letters | Guanajuato | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GF | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GG | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GH | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GJ | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GK | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GL | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GM | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GN | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GP | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GR | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GS | embedded | letters | Guerrero | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GT | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GU | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GV | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GW | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GX | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GY | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | GZ | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HA | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HB | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HC | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HD | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HE | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HF | embedded | letters | Hidalgo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HG | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HH | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HJ | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HK | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HL | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HM | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HN | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HP | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HR | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HS | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | HT | embedded | letters | Jalisco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MK | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ML | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MM | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MN | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MP | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MR | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MS | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MT | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MU | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MV | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MW | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MX | embedded | letters | Michoacán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MY | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | MZ | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NA | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NB | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NC | embedded | letters | Morelos | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ND | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NE | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NF | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NG | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NH | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NJ | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NK | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NL | embedded | letters | Nayarit | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NM | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NN | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NP | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NR | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NS | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NT | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NU | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NV | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NW | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NX | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NY | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | NZ | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PA | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PB | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PC | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PD | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PE | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PF | embedded | letters | Nuevo León | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PG | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PH | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PJ | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PK | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PL | embedded | letters | Oaxaca | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PM | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PN | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PP | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PR | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PS | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PT | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PU | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PV | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PW | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PX | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PY | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | PZ | embedded | letters | Puebla | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RA | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RB | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RC | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RD | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RE | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RF | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RG | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RH | embedded | letters | Querétaro | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RJ | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RK | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RL | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RM | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RN | embedded | letters | Quintana Roo | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RP | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RR | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RS | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RT | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RU | embedded | letters | San Luis Potosí | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RV | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RW | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RX | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RY | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | RZ | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SA | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SB | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SC | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SD | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SE | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SF | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SG | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SH | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SJ | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SK | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SL | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SM | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SN | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SP | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SR | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SS | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ST | embedded | letters | Sinaloa | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | SZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TS | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | TZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | US | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | UZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VC | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VD | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VE | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VF | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VG | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VH | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VJ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VK | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VL | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VM | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VN | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VP | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VR | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VS | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VT | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VU | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VV | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VW | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VX | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VY | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | VZ | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WA | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WB | embedded | letters | Sonora | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WC | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WD | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WE | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WF | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WG | embedded | letters | Tabasco | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WH | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WJ | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WK | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WL | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WM | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WN | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WP | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WR | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WS | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WT | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WU | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WV | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WW | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WX | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WY | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | WZ | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XA | embedded | letters | Tamaulipas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XB | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XC | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XD | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XE | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XF | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XG | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XH | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XJ | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XK | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XL | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XM | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XN | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XP | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XR | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XS | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XT | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XU | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XV | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XW | embedded | letters | Tlaxcala | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XX | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XY | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | XZ | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YA | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YB | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YC | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YD | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YE | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YF | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YG | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YH | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YJ | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YK | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YL | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YM | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YN | embedded | letters | Veracruz | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YP | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YR | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YS | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YT | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YU | embedded | letters | Yucatán | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YV | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YW | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YX | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YY | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | YZ | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZA | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZB | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZC | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZD | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZE | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZF | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZG | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZH | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZJ | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
+| MX | ZK | embedded | letters | Zacatecas | México | sí | Serie actual de trailers privados, formato 9AA-999-A. Las dos letras siguen la NOM-001-SCT-2-2016. |
 | MX | FA | prefix | letters | Aguascalientes | México | sí | Serie Auto Antiguo, formato AA-9-A, NOM-001-SCT-2-2016. Ciudad de México cuenta con series propias 1AA-01 a 9CL-99 sin esta asignación estatal. |
 | MX | FB | prefix | letters | Aguascalientes | México | sí | Serie Auto Antiguo, formato AA-9-A, NOM-001-SCT-2-2016. Ciudad de México cuenta con series propias 1AA-01 a 9CL-99 sin esta asignación estatal. |
 | MX | FC | prefix | letters | Aguascalientes | México | sí | Serie Auto Antiguo, formato AA-9-A, NOM-001-SCT-2-2016. Ciudad de México cuenta con series propias 1AA-01 a 9CL-99 sin esta asignación estatal. |
@@ -42145,104 +42145,104 @@ Fuentes: [VI](../../sources/VI.md)
 | PA | 7 | prefix | numbers | Los Santos | Panamá | no | Históricamente desde 1977 como dígito provincial líder, formatos como 1-23456 y 1AB2345. La lista completa del 1 al 9 sólo está disponible en Authorandbookinfo.com; allí Veraguas se prescribe como Vereguas. |
 | PA | 8 | prefix | numbers | Panamá | Panamá | no | Históricamente desde 1977 como dígito provincial líder, formatos como 1-23456 y 1AB2345. Placas Globales confirma 8 para la provincia de Panamá a partir de 1977. |
 | PA | 9 | prefix | numbers | Veraguas | Panamá | no | Históricamente desde 1977 como dígito provincial líder, formatos como 1-23456 y 1AB2345. La lista completa del 1 al 9 sólo está disponible en Authorandbookinfo.com; allí Veraguas se prescribe como Vereguas. |
-| PA | 00 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 01 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 02 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 03 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 04 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 05 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 06 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 07 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 08 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 09 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 10 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 11 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 12 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 13 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 14 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 15 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 16 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 17 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 18 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 19 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 20 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 21 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 22 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 23 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 24 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 25 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 26 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 27 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 28 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 29 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 30 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 31 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 32 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 33 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 34 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 35 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 36 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 37 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 38 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 39 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 40 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 41 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 42 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 43 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 44 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 45 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 46 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 47 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 48 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 49 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 50 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 51 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 52 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 53 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 54 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 55 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 56 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 57 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 58 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 59 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 60 | prefix | numbers | Bocas del Toro | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 62 | prefix | numbers | Coclé | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 63 | prefix | numbers | Coclé | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 66 | prefix | numbers | Colón | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 70 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 79 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 80 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 84 | prefix | numbers | Herrera | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 90 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 91 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 92 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 93 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 94 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 95 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 96 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 97 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 98 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | 99 | prefix | numbers | Darién | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de aprobación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
-| PA | AA | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AB | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AC | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AD | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AE | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AF | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AG | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AH | prefix | letters | San Miguelito | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
-| PA | AI | prefix | letters | San Miguelito | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de admisión. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | 00 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 01 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 02 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 03 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 04 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 05 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 06 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 07 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 08 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 09 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 10 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 11 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 12 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 13 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 14 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 15 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 16 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 17 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 18 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 19 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 20 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 21 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 22 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 23 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 24 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 25 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 26 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 27 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 28 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 29 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 30 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 31 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 32 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 33 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 34 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 35 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 36 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 37 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 38 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 39 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 40 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 41 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 42 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 43 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 44 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 45 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 46 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 47 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 48 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 49 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 50 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 51 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 52 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 53 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 54 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 55 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 56 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 57 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 58 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 59 | prefix | numbers | Panamá | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 60 | prefix | numbers | Bocas del Toro | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 62 | prefix | numbers | Coclé | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 63 | prefix | numbers | Coclé | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 66 | prefix | numbers | Colón | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 70 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 79 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 80 | prefix | numbers | Chiriquí | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 84 | prefix | numbers | Herrera | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 90 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 91 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 92 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 93 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 94 | prefix | numbers | Los Santos | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 95 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 96 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 97 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 98 | prefix | numbers | Veraguas | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | 99 | prefix | numbers | Darién | Panamá | no | Histórico. En placas de seis dígitos, los dos primeros dígitos indican la provincia de matriculación. Lista de LPGA/ROADPOL 2023. Ya no para nuevos registros desde 2013; Los vehículos más antiguos conservan el formato. |
+| PA | AA | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AB | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AC | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AD | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AE | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AF | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AG | prefix | letters | Panamá | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AH | prefix | letters | San Miguelito | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
+| PA | AI | prefix | letters | San Miguelito | Panamá | no | Marzo de 2013: La RUVM anunció que las letras indican el distrito de matriculación. Distrito de Panamá AA0001 a AG9999, San Miguelito AH y AI. Series posteriores como ET no están documentadas como asignadas a ningún distrito. No está confirmado si los pares serán reasignados hoy. |
 | PA | DAVID | suffix | letters | David | Chiriquí | no | Histórico. En una placa de 1968, en la parte inferior de la placa está escrito el lugar de matrícula DAVID. No está disponible una lista completa de nombres de lugares o provincias detallados hasta 2007. |
 | PM | SPM | prefix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | sí | Desde el 7 de diciembre de 2000: SPM, luego de uno a tres dígitos y una letra de serie (por ejemplo, SPM 1 A). Denota toda la autoridad local, no Saint-Pierre o Miquelon-Langlade por separado. Desviación del formato francés 000 A 975 porque los residentes querían mantener SPM. |
 | PM | SPM | suffix | letters | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Históricamente, del 2 de enero de 1952 al 2000: de uno a cuatro dígitos, luego SPM (por ejemplo, 9287 SPM). |
 | PM | 975 | embedded | numbers | Saint-Pierre-et-Miquelon | Saint-Pierre und Miquelon | no | Histórico: Código de área en serie especial, no en la serie SPM normal. Serie Administrativa del 2 de enero de 1992 al 31 de diciembre de 2008 en formato 975D-1001A. Serie de garaje con el sufijo asignado 975 (0409 W 975, observado en 2011). 975N-1265A fotografiado en Saint-Pierre. |
-| TC | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Prefijo de territorio histórico, incluido 1978 y en señales de vehículos comerciales y de alquiler más antiguas. |
-| TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo de la izquierda: cactus. |
-| TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo izquierda: playa; El letrero de ejemplo 19532 indica el nombre de la isla. |
-| TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo a la izquierda: campos verdes. |
-| TC | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo a la izquierda: cestería. |
-| TC | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo a la izquierda: salinas. |
-| TC | South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | sí | Señal específica de la isla desde diciembre de 2022; Motivo a la izquierda: langosta. |
+| TC | TC | prefix | letters | Turks and Caicos Islands | Vereinigtes Königreich | no | Prefijo de territorio histórico, incluido 1978 y en placas de vehículos comerciales y de alquiler más antiguas. |
+| TC | Grand Turk | prefix | letters | Grand Turk | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo de la izquierda: cactus. |
+| TC | Providenciales | prefix | letters | Providenciales | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo izquierda: playa; La placa de ejemplo 19532 indica el nombre de la isla. |
+| TC | North Caicos | prefix | letters | North Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: campos verdes. |
+| TC | Middle Caicos | prefix | letters | Middle Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: cestería. |
+| TC | Salt Cay | prefix | letters | Salt Cay | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: salinas. |
+| TC | South Caicos | prefix | letters | South Caicos | Turks and Caicos Islands | sí | Placa específica de la isla desde diciembre de 2022; Motivo a la izquierda: langosta. |
 | US | 1 | prefix | numbers | Jefferson County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 2 | prefix | numbers | Mobile County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |
 | US | 3 | prefix | numbers | Montgomery County | Alabama | sí | Número de condado al inicio del número de serie. Desde 1941 en uso; 1976–1981 series estatales sin número de condado, después de nuevo códigos de condado. Las placas estándar actuales siguen codificadas por condado. |

@@ -15,7 +15,7 @@ Desde 2007, el número delante del guión indica la clase de vehículo. ROADPOL 
 
 ## Conjunto de datos
 - `AQ`, activo.
-- `6`, histórico: código numérico del año 2007 para la misma autoridad. En 2025, se lanzaron los códigos 1-9 para señales privadas.
+- `6`, histórico: código numérico del año 2007 para la misma autoridad. En 2025, se lanzaron los códigos 1-9 para placas privadas.
 
 ## No registrado
 - `PM`, `SN`, `PR`, `JC`, `GV`, `CD`, `TM` y los números de clase.
@@ -23,7 +23,7 @@ Desde 2007, el número delante del guión indica la clase de vehículo. ROADPOL 
 
 ## Lagunas
 - Falta una lista confiable y completa de cifras históricas del gobierno antes de 2007. No se incluyen las tareas individuales no utilizadas.
-- No está demostrado si los carteles antiguos con `6` ya han sido sustituidos por completo.
+- No está demostrado si las placas antiguas con `6` ya han sido sustituidos por completo.
 
 ## Fuentes
 
@@ -40,5 +40,5 @@ Desde 2007, el número delante del guión indica la clase de vehículo. ROADPOL 
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| AQ | prefix | letters | Aqaba Special Economic Zone | Jordanien | sí | Desde la decisión del gabinete de julio de 2025, la identificación de los vehículos de la zona económica especial de Aqaba, con el texto سلfocة العقبة. Se aplica a los vehículos gubernamentales, no a los vehículos privados en la provincia de Aqaba. |
-| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanien | no | Históricamente desde 2007: código numérico 6 para vehículos en la zona económica especial de Aqaba. Sustituido por AQ en 2025; Los códigos número 1 a 9 han sido liberados para señales privadas. |
+| AQ | prefix | letters | Aqaba Special Economic Zone | Jordanien | sí | Desde la resolución del gabinete de julio de 2025, identificador de los vehículos de la Zona Económica Especial de Áqaba, con el texto سلطة العقبة. Se aplica a los vehículos de la autoridad, no a los vehículos privados de la gobernación de Áqaba. |
+| 6 | prefix | numbers | Aqaba Special Economic Zone | Jordanien | no | Históricamente desde 2007: código numérico 6 para vehículos en la zona económica especial de Aqaba. Sustituido por AQ en 2025; Los códigos número 1 a 9 han sido liberados para placas privadas. |

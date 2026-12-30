@@ -1,6 +1,6 @@
 # Nicaragua (NI)
 
-**Sistema:** Desde abril de 2005 aparecieron cartas departamentales frente al número. Managua tiene M y seis números, las unidades restantes tienen dos cartas. De 1994 a 2004 las placas tenían seis figuras y ningún código departamental.
+**Sistema:** Desde abril de 2005 aparecieron letras departamentales frente al número. Managua tiene M y seis números, las unidades restantes tienen dos letras. De 1994 a 2004 las placas tenían seis figuras y ningún código departamental.
 
 **Conjunto de datos:** 19 entradas, de las cuales 17 son activas y 2 son históricas (MA, ZY).
 

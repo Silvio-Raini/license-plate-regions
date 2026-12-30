@@ -1,27 +1,27 @@
 # Indonésie (ID)
 
 ## Système actuel
-Le signe a l'abréviation de la zone (1-2 lettres) devant, puis le numéro, puis les lettres de Loading Perpol 7/2021 spécifie les aliess de la zone et preservative leur Facts; l'attribution des lettres de la série à Kabupaten/Kota .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Loading. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+La plaque porte en tête l'abréviation territoriale (1–2 lettres), puis le numéro, puis les lettres de série. Le Perpol 7/2021 fixe les abréviations territoriales et l'ensemble des districts qu'elles couvrent ; l'attribution des lettres de série aux Kabupaten/Kota est « diatur oleh Kapolda » et ne figure pas dans le règlement. Les lettres de série sont donc enregistrées d'après les tableaux de Wikipédia en indonésien, séparément pour les motos et les voitures particulières, et réunies ici.
 
-Dans la plupart des cas, la première lettre de la série indique le cercle (`position: embedded`) et la dernière lettre Loading (`position: suffix`). Leslies positions se trouvent à Ke preservativea Facts (BP).
+Dans la plupart des zones, la première lettre de série identifie le district (`position: embedded`). À Jawa Tengah (G, H, K, R, AA, AD) et à Sulawesi Tenggara (DT), c'est la dernière lettre de série (`position: suffix`). À Kepulauan Riau (BP), les deux positions existent.
 
 ## Jeu de données
-- 61 abréviations actuelles d'une zone, cochées avec Perpol 7/2021, la Wikipédia Loading anglaise et pour les provinces de Papouasie contrelies Korlantas ou Pol preservativea Facts.
-- Les lettres de série régionales et les séries spéciales annoncées: BM XA–XJ et XK–XZ, Se Loading AAG–FAG, Balalies VAA–VZ preservative, Facts VAB, VBB et XLA–XLK.
-- Le préfixe correspondant est dans `notes` parce que la même lettre signifie des cercles différents sous des préfixes différents.
-- -sculpt Historique Detection: BR, DF, DS, et BP pour Belitung (1917).
-- -sculpt Non Detection: SB, YB, YK, KS, BS.
+- 61 abréviations territoriales actuelles, vérifiées par rapport au Perpol 7/2021, à Wikipédia en anglais et, pour les provinces de Papouasie, au Korlantas ou à la Polda Papua.
+- Lettres de série régionales et séries spéciales écrites en entier : BM XA–XJ et XK–XZ, Semarang AAG–FAG, Balaraja VAA–VZA, VAB, VBB et XLA–XLK.
+- `code` n'est que le caractère de série, pas le préfixe. Le préfixe correspondant figure dans `notes`, car la même lettre désigne des districts différents sous des préfixes différents.
+- Historique : BR, DF, DS, et BP pour Belitung (1917).
+- Non motorisé : SB, YB, YK, KS, BS.
 
 ## Non enregistré
-- sculpt Detection - Plaques gouvernementales, militaires, diplomatiques et officielles (RI, CD, RF, etc.).
-- sculpt - Detections - Lettres de série pures sans référence circulaire.
-- Exemples coloniaux CH, SB et SOK; SB est maintenant l'abréviation Becak de Surabaya, l'ancienne signification n'est pas documentée comme une liste complète.
+- Plaques gouvernementales, militaires, diplomatiques et officielles (RI, CD, RF et similaires).
+- Simples lettres de série sans lien avec un district.
+- Exemples coloniaux CH, SB et SOK ; SB est aujourd'hui l'abréviation des becak de Surabaya, l'ancienne signification n'est pas attestée sous forme de liste complète.
 
 ## Lacunes
-- Detik (04/25/2024, selon Daihatsu et Auto2000) ne diffère pas dans de nombreuses missions, y compris Aceh, Tapanuli, Riau Islands, Jawa Timur et les régions de Papouasie avant 2024. La Wikipédia indonésienne est adoptée, pas la liste différente.
-- Dans la table Wikipedia elle-même contradictoire et donc omis: AG K et AG O, DR D, KT J et KT S.
-- PG: Mamberamo Tengah et Yalimo sans lettres (`-*`). PS: Asmat et Mappi sans lettres.
-- Les anciennes lettres de l'AP des districts qui se sont séparés en 2024 ne sont plus énumérées dans le tableau actuel de l'AP et n'ont pas été reconstruites.
-- Le Perpol 7/2021 place Mojokerto et Jombang sous W; Les tables de bouclier et la Wikipédia anglaise sont placées sous S. Les tables de bouclier ont été adoptées.
-- Ibu Kota Nusantara n'a pas sa propre abréviation dans les sources vérifiées; la zone est en dessous de KT.
-- Il n'a pas été confirmé séparément si les abréviations Becak et carrier seront rééditées en 2026.
+- Aucune liste officielle complète des lettres de série. detik (25.04.2024, d'après Daihatsu et Auto2000) diverge sur de nombreuses attributions, notamment Aceh, Tapanuli, les îles Riau, Jawa Timur et les territoires de Papouasie avant 2024. C'est Wikipédia en indonésien qui a été repris, et non la liste divergente.
+- Contradictoires dans le tableau de Wikipédia lui-même et donc omis : AG K et AG O, DR D, KT J et KT S.
+- PG : Mamberamo Tengah et Yalimo sans lettres (`-*`). PS : Asmat et Mappi sans lettres.
+- Les anciennes lettres PA des districts détachés en 2024 ne figurent plus dans le tableau PA actuel et n'ont pas été reconstituées.
+- Le Perpol 7/2021 place Mojokerto et Jombang sous W ; les tableaux de plaques et Wikipédia en anglais les placent sous S. Les tableaux de plaques ont été repris.
+- Ibu Kota Nusantara n'a pas d'abréviation propre dans les sources vérifiées ; le territoire relève de KT.
+- Il n'est pas confirmé séparément si les abréviations des becak et des calèches sont encore nouvellement émises en 2026.

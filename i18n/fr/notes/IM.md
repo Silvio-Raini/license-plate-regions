@@ -2,6 +2,6 @@
 
 3 entrées, toutes actives.
 
-- MN, MAN et MAX caractérisent l'île dans son ensemble.
-- Format standard actuel depuis 1987 : `BMN 123 A`. Les premières et dernières lettres sont des lettres série sans référence à l'emplacement et ne sont donc pas énumérées individuellement.
-- Non inclus: MNA (plaque d'immatriculation du concessionnaire).
+- Aucune sous-région. MN, MAN et MANX désignent l'île dans son ensemble.
+- Format standard actuel depuis 1987 : `BMN 123 A`. La première et la dernière lettre sont des lettres de série sans lien géographique et ne sont donc pas répertoriées individuellement.
+- Non inclus : MNA (plaque de concessionnaire).

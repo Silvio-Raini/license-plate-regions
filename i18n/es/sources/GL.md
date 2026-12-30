@@ -1,6 +1,6 @@
 # Fuentes GL
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - http://nrpl.dk/grl-1968.php
 - http://www.nrpl.dk/forum/viewtopic.php?f=34&t=2114

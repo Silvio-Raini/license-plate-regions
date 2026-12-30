@@ -7,7 +7,7 @@
 - En las placas 2016-2025 el código está escrito encima de la bandera y KG. La bandera y el KG deberían estar encima del código desde finales de 2025. Una foto de diciembre de 2025 muestra la disposición anterior, todavía a la izquierda.
 - F de la serie 1994-2016 se aplicó únicamente a no residentes.
 
-** Gaps / incertidumbres:**
+**Lagunas / incertidumbres:**
 - Wikipedia rusa y alemana contradicen si Bishkek y Tschüi tenían БИ/ЧС o ФИ antes o después de 1991.
 - H como abreviatura anterior de Naryn solo se encuentra en la Wikipedia rusa.
 - ТЯ para el disuelto Óblast de Tian-Shan solo se encuentra en la Wikipedia en inglés.

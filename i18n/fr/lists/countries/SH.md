@@ -11,7 +11,7 @@
 # Sainte-Hélène (SH)
 
 **Actuellement:** Trois registres distincts sur un territoire d'outre-mer.
-- Sainte-Hélène : panneaux ordinaires avec uniquement des chiffres, pas de code d'île.
+- Sainte-Hélène : plaques ordinaires avec uniquement des chiffres, pas de code d'île.
 - Ascension : préfixe `A`.
 - Tristan da Cunha : Préfixe `TDC` ou `T.D.C.` depuis 1969. La forme non ponctuée est dans le jeu de données ; la notation pointée est le même identifiant.
 
@@ -23,13 +23,13 @@
 
 # Sources SH
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
-- -https://olavsplates.com/tristan_da_cunha_abroad.html
-- -https://globallicenseplates.com/en/countries/saint-helena/
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
+- https://olavsplates.com/tristan_da_cunha_abroad.html
+- https://globallicenseplates.com/en/countries/saint-helena/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe des signes ordinaires de l'Ascension, suivi de chiffres. Sainte-Hélène elle-même n'utilise que des chiffres, sans lettres insulaires. |
-| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe depuis 1969, également orthographié T.D.C. Jusqueter Jusqu'à trois chiffres. Une série pour toute l'île. |
+| A | prefix | letters | Ascension Island | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe des plaques ordinaires de l'Ascension, suivi de chiffres. Saint Helena elle-même n'utilise que des chiffres, sans lettre insulaire. |
+| TDC | prefix | letters | Tristan da Cunha | St. Helena, Ascension und Tristan da Cunha | oui | Préfixe depuis 1969, également sous la graphie T.D.C. Jusqu'à trois chiffres. Une seule série pour toute l'île. |

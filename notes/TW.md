@@ -9,12 +9,12 @@ All entries are historical (`is_active: false`):
 - around June 1946 to April 1947: provincial mark `臺` at the end of the license plate.
 - 1949-1975: Provincial codes `15` (Taiwan), `14` (Fujian, for Kinmen and Matsu), `70` (Taipei).
 - 1975-1978: `省`, `市`, `金`.
-- 1984-1995: Admissions office headers.
+- 1984-1995: Registrations office headers.
 - 1992-2006: Headers `台北市`, `台灣省`, `高雄市`, `金門縣`, `連江縣`.
 
 ## Not recorded
 - The 1978-1986 series was purely numerical and had no area information.
-- Letter blocks from series 1992 onwards are not printed region codes; A complete current assignment of the blocks to the locations is not available as a sign.
+- Letter blocks from series 1992 onwards are not printed region codes; A complete current assignment of the blocks to the locations is not available as a plate.
 - Military, diplomatic and special characters (`使`, `外`, `軍`).
 
 ## Gaps

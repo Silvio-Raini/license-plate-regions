@@ -11,7 +11,7 @@
 # Vietnam (VN)
 
 ## Sistema actual
-Aprobación del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de provincia o ciudad (`position: prefix`, `code_type: numbers`). Al 1 de julio de 2025, hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen siendo válidos y se asignarán posteriormente (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre, luego el resto de códigos de menor a mayor. Excepción: An Giang anota 68 primero.
+Matriculación del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de provincia o ciudad (`position: prefix`, `code_type: numbers`). Al 1 de julio de 2025, hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen siendo válidos y se asignarán posteriormente (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre, luego el resto de códigos de menor a mayor. Excepción: An Giang anota 68 primero.
 
 ## Conjunto de datos
 - 80 códigos geográficos activos (11-99 excluyendo 13, 42, 44, 45, 46, 80, 87, 91, 96).
@@ -61,7 +61,7 @@ Aprobación del Ministerio de Seguridad Pública. Los dos primeros dígitos del 
 | 16 | prefix | numbers | Hải Phòng | Vietnam | sí | Código de provincia al inicio del identificador. Desde la fusión en 2025 junto a 15 y 34. |
 | 17 | prefix | numbers | Hưng Yên | Vietnam | sí | Desde el 1 de julio de 2025, código de Hưng Yên (anteriormente Thái Bình). Otorgado después del 89. |
 | 18 | prefix | numbers | Ninh Bình | Vietnam | sí | Desde el 1 de julio de 2025, código para Ninh Bình (anteriormente Nam Định). Otorgado después de los 35. |
-| 19 | prefix | numbers | Phú Thọ | Vietnam | sí | Código de provincia al inicio del identificador. Primero se premia el 19, luego el 28 y el 88. |
+| 19 | prefix | numbers | Phú Thọ | Vietnam | sí | Código de provincia al inicio del identificador. Primero se asigna el 19, luego el 28 y el 88. |
 | 20 | prefix | numbers | Thái Nguyên | Vietnam | sí | Código de provincia al inicio del identificador. Primero se dan 20, luego 97. |
 | 21 | prefix | numbers | Lào Cai | Vietnam | sí | Desde el 1 de julio de 2025, código de Lào Cai (anteriormente Yên Bái). Se otorgará después del 24. |
 | 22 | prefix | numbers | Tuyên Quang | Vietnam | sí | Código de provincia al inicio del identificador. Primero se da 22, luego 23. |
@@ -77,7 +77,7 @@ Aprobación del Ministerio de Seguridad Pública. Los dos primeros dígitos del 
 | 32 | prefix | numbers | Hà Nội | Vietnam | sí | Código de provincia al inicio del identificador. |
 | 33 | prefix | numbers | Hà Nội | Vietnam | sí | Desde la incorporación del Código Hà Tây 2008 de Hà Nội. |
 | 34 | prefix | numbers | Hải Phòng | Vietnam | sí | Desde el 1 de julio de 2025, código de Hải Phòng (anteriormente Hải Dương). |
-| 35 | prefix | numbers | Ninh Bình | Vietnam | sí | Código de provincia al inicio del identificador. Primero se premia el 35, luego el 18 y el 90. |
+| 35 | prefix | numbers | Ninh Bình | Vietnam | sí | Código de provincia al inicio del identificador. Primero se asigna el 35, luego el 18 y el 90. |
 | 36 | prefix | numbers | Thanh Hóa | Vietnam | sí | Código de provincia al inicio del identificador. |
 | 37 | prefix | numbers | Nghệ An | Vietnam | sí | Código de provincia al inicio del identificador. |
 | 38 | prefix | numbers | Hà Tĩnh | Vietnam | sí | Código de provincia al inicio del identificador. |
@@ -108,7 +108,7 @@ Aprobación del Ministerio de Seguridad Pública. Los dos primeros dígitos del 
 | 67 | prefix | numbers | An Giang | Vietnam | sí | Código de provincia al inicio del identificador. An Giang primero obtiene 68 y luego 67. |
 | 68 | prefix | numbers | An Giang | Vietnam | sí | Desde el 1 de julio de 2025, código de An Giang (anteriormente Kiên Giang). An Giang otorga 68 primeros. |
 | 69 | prefix | numbers | Cà Mau | Vietnam | sí | Código de provincia al inicio del identificador. Primero se da 69, luego 94. |
-| 70 | prefix | numbers | Tây Ninh | Vietnam | sí | Código de provincia al inicio del identificador. Primero se premian 70, luego 62. |
+| 70 | prefix | numbers | Tây Ninh | Vietnam | sí | Código de provincia al inicio del identificador. Primero se asignan 70, luego 62. |
 | 71 | prefix | numbers | Vĩnh Long | Vietnam | sí | Desde el 1 de julio de 2025, código de Vĩnh Long (anteriormente Bến Tre). Otorgado después del 64. |
 | 72 | prefix | numbers | Hồ Chí Minh | Vietnam | sí | Desde el 1 de julio de 2025, código de Hồ Chí Minh (anteriormente Bà Rịa-Vũng Tàu). |
 | 73 | prefix | numbers | Quảng Trị | Vietnam | sí | Desde el 1 de julio de 2025, código de Quảng Trị (anteriormente Quảng Bình). Otorgado después del 74. |

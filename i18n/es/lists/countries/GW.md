@@ -16,13 +16,13 @@
 
 **Colonial:** La letra `G` indicaba la Guinea portuguesa en su conjunto, no una región interna. No grabado.
 
-**Lagunas:** asignación actual de letras; Período en el que se aplicó `CA`/`E`/`N`/`S`; nombres oficiales de regiones portuguesas en los carteles antiguos.
+**Lagunas:** asignación actual de letras; Período en el que se aplicó `CA`/`E`/`N`/`S`; nombres oficiales de regiones portuguesas en las placas antiguas.
 
 ## Fuentes
 
 # Fuentes GW
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Guinea-Bissau)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Guinea-Bissau)
 - http://authorandbookinfo.com/kingkong/where/rgb.htm
 - https://matriculasdelmundo.com/guinea-bissau.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal

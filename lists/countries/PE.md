@@ -23,9 +23,9 @@
 - Loreto is divided: Iquitos `L`, Yurimaguas `S`.
 
 **Gaps:**
-- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were only for motorcycles from May 18th. released by RD 0013-2026-MTC/18 until November 30, 2026. It is not documented whether signs were issued with this and whether the letters will continue to apply from December 1, 2026. Appendix II continues to list it as a reserve. Not recorded.
+- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were only for motorcycles from May 18th. released by RD 0013-2026-MTC/18 until November 30, 2026. It is not documented whether plates were issued with this and whether the letters will continue to apply from December 1, 2026. Appendix II continues to list it as a reserve. Not recorded.
 - The plan appendix from 2008 (other letters), which was never issued, is not recorded.
-- 1924–1973 many signs bore city names; a complete list is missing.
+- 1924–1973 many plates bore city names; a complete list is missing.
 - Whether `K` is already running on new car registrations today has not been confirmed independently of the regulation.
 
 ## Sources
@@ -40,18 +40,18 @@
 - https://www.sunarp.gob.pe/PDFs/ZonaRegistral-14-Ayacucho.pdf
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Peru
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Per%C3%BA
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Peru)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Peru)
 - https://matriculasdelmundo.com/peru.html
 
 ## Codes
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| B | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| C | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| D | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| F | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
+| A | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
+| B | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
+| C | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
+| D | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
+| F | prefix | letters | Callao / Lima | Peru | yes | Zone letter since January 2010. Zona Registral IX. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
 | H | prefix | letters | Áncash | Peru | yes | Zone letter since January 2010. Zona Registral VII, offices Huaraz, Chimbote and Casma. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | I | prefix | letters | Ayacucho | Peru | yes | Zona Registral XIV. In the appendix since DS 004-2014; the zone began operations at the end of 2015. Annex 2024 lists the offices of Ayacucho, Huanta and Pichari. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | K | prefix | letters | Amazonas / Cajamarca / Lambayeque | Peru | yes | Zona Registral II. Subsequent letter after exhaustion of M. Temporarily released in 2012 by Resolución 287-2012-SUNARP/SN. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
@@ -60,12 +60,12 @@
 | P | prefix | letters | Piura / Tumbes | Peru | yes | Zone letter since January 2010. Zona Registral I. Also the first letter of motorcycle signs since December 1, 2026. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | S | prefix | letters | Loreto / San Martín | Peru | yes | Zone letter since January 2010. Zona Registral III: Moyobamba, Tarapoto, Juanjuí and Yurimaguas (Loreto). Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | T | prefix | letters | La Libertad | Peru | yes | Zone letter since January 2010. Zona Registral V. Also the first letter of motorcycle signs since December 1, 2026. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| U | prefix | letters | Ucayali | Peru | yes | Zone letter since January 2010. Zona Registral VI. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| V | prefix | letters | Arequipa | Peru | yes | Zone letter since January 2010. Zona Registral XII. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
+| U | prefix | letters | Ucayali | Peru | yes | Zone letter since January 2010. Zona Registral VI. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
+| V | prefix | letters | Arequipa | Peru | yes | Zone letter since January 2010. Zona Registral XII. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
 | W | prefix | letters | Huancavelica / Huánuco / Junín / Pasco | Peru | yes | Zona Registral VIII. Since DS 004-2014 including Huancavelica; previously Huánuco, Junín and Pasco. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | X | prefix | letters | Apurímac / Cusco / Madre de Dios | Peru | yes | Zone letter since January 2010. Zona Registral X. Pichari is assigned to Zona XIV in Annex 2024. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
 | Y | prefix | letters | Ica | Peru | yes | Zona Registral XI. Since DS 004-2014 only Ica; previously also Ayacucho and Huancavelica. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
-| Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since December 1, 2026, this has also been the first letter of motorcycle plates. Previously until November 30, 2026, last letter (sixth character) for motorcycles. |
+| Z | prefix | letters | Moquegua / Puno / Tacna | Peru | yes | Zone letter since January 2010. Zona Registral XIII. Since 1.12.2026 also the first letter on motorcycle plates. Previously, until 30.11.2026, the last letter (sixth character) on motorcycles. |
 | Y | prefix | letters | Ayacucho / Huancavelica / Ica | Peru | no | Historical. First letter from January 2010; Ayacucho and Huancavelica later assigned to other zones (DS 004-2014, Zona XIV end of 2015). At that time, the last letter on motorcycles. |
 | A | embedded | letters | Tumbes | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |
 | B | embedded | letters | Piura | Peru | no | Historical 1974–2009. Second letter; the first letter indicated the type of vehicle. N in the sources as Cerro de Pasco. |

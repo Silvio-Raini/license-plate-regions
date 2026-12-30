@@ -10,7 +10,7 @@
 
 # Nauru (NR)
 
-**Actuellement:** Depuis 2015, format ABC 123. Avant cela, numérique. Pas de code région. Nauru a des districts, mais les sources consultées ne mentionnent pas les codes de district sur le panneau.
+**Actuellement:** Depuis 2015, format ABC 123. Avant cela, numérique. Pas de code région. Nauru a des districts, mais les sources consultées ne mentionnent pas les codes de district sur la plaque.
 
 **Lacunes:** Aucun identifiant de région historique trouvé.
 
@@ -18,7 +18,7 @@
 
 # Sources NR
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nauru
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nauru
 
 ## Codes
 

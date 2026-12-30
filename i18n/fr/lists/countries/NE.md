@@ -24,28 +24,28 @@
 
 # Sources NE
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niger
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_nig%C3%A9rienne
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Niger)
-- -https://matriculasdelmundo.com/niger.html
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niger
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_nig%C3%A9rienne
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Niger)
+- https://matriculasdelmundo.com/niger.html
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | prefix | numbers | Agadez | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 2 | prefix | numbers | Diffa | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 3 | prefix | numbers | Dosso | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 4 | prefix | numbers | Maradi | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 5 | prefix | numbers | Tahoua | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 6 | prefix | numbers | Tillabéri | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 7 | prefix | numbers | Zinder | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| 8 | prefix | numbers | Niamey | Niger | oui | Depuis 2005 supported dans le format 1A2345. Avant 2005, le même nombre est apparu à la fin, comme 1234 AB 5 ou AB 7074 RN8. La Wikipédia anglaise continue de lister le système numérique comme le format actuel. |
-| AZ | suffix | letters | Agadez | Niger | oui | Code lettre supported depuis juillet 2017 dans le champ gris droit, selon Matriculas del Mundo. Correspond au numéro 1. Les pages Wikipédia ne décrivent pas ce système. |
-| DA | suffix | letters | Diffa | Niger | oui | Code lettrend depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 2. Les pages Wikipedia ne décrivent pas ce système. |
-| DO | suffix | letters | Dosso | Niger | oui | Le codend depuis juillet 2017 dans le champ gris droit, selon Matriculas del Mundo. Correspond au numéro 3. Les pages Wikipedia ne décrivent pas ce système. |
-| MI | suffix | letters | Maradi | Niger | oui | Code lettrend depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 4. Les pages Wikipedia ne décrivent pas ce système. |
-| TA | suffix | letters | Tahoua | Niger | oui | Code lettrend depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 5. Les pages Wikipedia ne décrivent pas ce système. |
-| TI | suffix | letters | Tillabéri | Niger | oui | Code lettrend depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 6. Les pages Wikipedia ne décrivent pas ce système. |
-| ZR | suffix | letters | Zinder | Niger | oui | Code lettrend depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 7. Les pages Wikipedia ne décrivent pas ce système. |
-| NY | suffix | letters | Niamey | Niger | oui | Code lettre supported depuis juillet 2017 dans le champ gris droit, selon les Matriculas del Mundo. Correspond au numéro 8. Les pages Wikipedia ne décrivent pas ce système. |
+| 1 | prefix | numbers | Agadez | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 2 | prefix | numbers | Diffa | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 3 | prefix | numbers | Dosso | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 4 | prefix | numbers | Maradi | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 5 | prefix | numbers | Tahoua | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 6 | prefix | numbers | Tillabéri | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 7 | prefix | numbers | Zinder | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| 8 | prefix | numbers | Niamey | Niger | oui | Chiffre régional. Depuis 2005 au début, au format 1A2345. Avant 2005, le même chiffre figurait à la fin, par exemple 1234 AB 5 ou AB 7074 RN8. La Wikipédia en anglais continue de présenter le système numérique comme format actuel. |
+| AZ | suffix | letters | Agadez | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 1. Les pages Wikipédia ne décrivent pas ce système. |
+| DA | suffix | letters | Diffa | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 2. Les pages Wikipédia ne décrivent pas ce système. |
+| DO | suffix | letters | Dosso | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 3. Les pages Wikipédia ne décrivent pas ce système. |
+| MI | suffix | letters | Maradi | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 4. Les pages Wikipédia ne décrivent pas ce système. |
+| TA | suffix | letters | Tahoua | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 5. Les pages Wikipédia ne décrivent pas ce système. |
+| TI | suffix | letters | Tillabéri | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 6. Les pages Wikipédia ne décrivent pas ce système. |
+| ZR | suffix | letters | Zinder | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 7. Les pages Wikipédia ne décrivent pas ce système. |
+| NY | suffix | letters | Niamey | Niger | oui | Code alphabétique depuis juillet 2017 dans le champ gris de droite, selon Matriculas del Mundo. Correspond au chiffre 8. Les pages Wikipédia ne décrivent pas ce système. |

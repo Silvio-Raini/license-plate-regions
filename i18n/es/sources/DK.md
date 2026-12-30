@@ -11,7 +11,7 @@
 - http://nrpl.dk/timeline.php
 - https://da.wikipedia.org/wiki/Danske_nummerplader_1903-68
 - https://da.wikipedia.org/wiki/Nummerplade
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(D%C3%A4nemark)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(D%C3%A4nemark)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - https://da.wikipedia.org/wiki/Haslev
 - https://da.wikipedia.org/wiki/Toftlund

@@ -10,11 +10,11 @@
 
 # Îles Caïmans (KY)
 
-**Actuellement:** Les panneaux privés sont numériques. Les couleurs et les séries identifient le type de véhicule, et non le quartier.
+**Actuellement:** Les plaques privées sont numériques. Les couleurs et les séries identifient le type de véhicule, et non le quartier.
 
 **Historique:** CI 1234 comme ancienne série, code de territoire, pas de district.
 
-**Lacunes:** Pas d'identification de district sur le panneau.
+**Lacunes:** Pas d'identification de district sur la plaque.
 
 ## Sources
 
@@ -22,10 +22,10 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cayman_Islands
 - https://www.dvdl.gov.ky/licencing/registration-plates
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Cayman Islands | Vereinigtes Königreich | non | exist Les anciennes séries CI 1234. Les plaques privées actuelles sont numériques; l'IC n'est pas un code de district. |
+| CI | prefix | letters | Cayman Islands | Vereinigtes Königreich | non | Ancienne série CI 1234. Les plaques privées actuelles sont numériques ; CI n'est pas un code de district. |

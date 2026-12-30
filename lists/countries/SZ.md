@@ -14,22 +14,22 @@
 
 **Historical:**
 - Before 1980: `SD` plus digits, without district.
-- Identified - 1980-2011: `SD` + three digits + two letters. The English Wikipedia says that the final letters initially denoted the district and were later randomly assigned.
+- 1980–2011: `SD` + three digits + two letters. The English Wikipedia says the final letters initially denoted the district and were later issued at random. The specific letter pairs of this phase are not documented.
 - For the period up to 2010, dna.nl mentions the final letters `G` (Hhohho, about 1994–2010) and `N` (Manzini, about 1996–2010) as well as `H`, `L`, `M`, `S`. `K` and `T` have been assigned but not used.
 
 **Not recorded:** `GSD`/`GTS` (Government), diplomats, royal signs, wish mark with `SD` at the end.
 
-**gaps**
+**Gaps:**
 - The two-letter district codes of the yellow series 1980–2011 are missing.
-- NamWheels names `HD`, `LD`, `MD` and `SD` as district codes; `SD` collides there with the sign.
-- Whether `G` and `N` still appear on the signs since 2010 is not documented; they are listed as historical.
+- NamWheels cites `HD`, `LD`, `MD` and `SD` as district codes; there `SD` conflicts with the country code. Not adopted without a second source.
+- Whether `G` and `N` still appear on the plates since 2010 is not documented; they are listed as historical.
 
 ## Sources
 
 # Sources SZ (retrieved 30.12.2026)
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Eswatini
-- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Eswatini)
 - https://globallicenseplates.com/en/countries/eswatini/region-codes/
 - https://www.dna.nl/swaziland2.htm
 - http://authorandbookinfo.com/kingkong/where/sd.htm

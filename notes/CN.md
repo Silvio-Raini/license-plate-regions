@@ -11,7 +11,7 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 - `甘O` was a police special series, was no longer issued in 2013 and was converted into ordinary civilian plates; not included as a special code.
 
 ## Special cases
-- `青O`: publicly awarded since August 2010, first in Xining. dataonmap still runs the code as a police series.
+- `青O`: publicly assigned since August 2010, first in Xining. dataonmap still runs the code as a police series.
 - `沪R`: Chongming city page and English Wikipedia mention the island code; the Chinese list of civil license plates and dataonmap do not list it.
 - Chongqing: Since May 18, 2017, `渝A`, `渝B` and `渝D` can be selected citywide. According to Chinese Wikipedia, `渝C`, `渝F`, `渝G` and `渝H` were no longer reassigned around 2018. The English Wikipedia, on the other hand, also mentions a free choice of these letters.
 - `30`, `60` and `90` were reserved for Taiwan. The surcharge plus 60 was mandated for provinces and cities in 1983; not every province has exhausted the series.
@@ -19,6 +19,6 @@ Since the 1992 series (nationwide from 1994, standard GA 36): the first characte
 ## Gaps
 - The two-digit position codes of the 1986 series are not complete or uniform; only the province names and the two border codes are recorded.
 - In several provinces, the first digit of the sequence number identifies a county (including Changchun, Guangzhou, Changsha, Baise). A complete official list is missing.
-- Tractor plates use the full province name and a letter. The actual codes assigned per city were not retrieved as a complete list of signs.
+- Tractor plates use the full province name and a letter. The actual codes assigned per city were not retrieved as a complete list of plates.
 - Kunyu: City page, Chinese Wikipedia and dataonmap name `新R`. The English Wikipedia says `新S`. Only `新R` is recorded.
-- Hainan before 1988 and its own civil code after the founding of the province are not documented as a sign list.
+- Hainan before 1988 and its own civil code after the founding of the province are not documented as a plate list.

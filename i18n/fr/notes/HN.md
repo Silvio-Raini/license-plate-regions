@@ -1,10 +1,10 @@
 # Honduras (HN)
 
-**Système:** Depuis 2018, les voitures ont eu H et les motos ont B, puis deux lettresLand et quatre numéros. La série est à l'échelle nationale. Avant 2018 Euromed, la première lettre indiquait la classe (P privé, A commercial, N gouvernement, de majority, R remorque, PP camion léger), et non le départementcouleur.
+**Système :** depuis 2018, les voitures portent H et les motos B, suivis de deux lettres de série et de quatre chiffres. La série est nationale. Avant 2018, la première lettre indiquait la classe (P privé, A commercial, N étatique, R remorque, PP camions légers), et non le departamento.
 
-**Jeu de données:** `[]`. Ni les séries actuelles ni les anciennes ne contiennent deLandes codes régionaux.
+**Jeu de données :** `[]`. Ni la série actuelle ni l'ancienne série documentée ne contiennent de codes régionaux.
 
 ## Lacunes
 
-- Les plaques de licence anglaises Wikipedia et Global décrivent les systèmes de 1976 et 1999 respectivement. Une liste officielleLand n'a pas été trouvée.
-- Des sources avant 1976 sont manquant COMPANIES.
+- Wikipédia en anglais et Global License Plates décrivent les systèmes à partir de 1976 et de 1999 respectivement. Aucune liste officielle sans codes régionaux n'a été trouvée.
+- Les sources antérieures à 1976 manquent.

@@ -1,7 +1,7 @@
 # Grecia (GR)
 
 ## Sistema actual
-Desde 1984 `LLL-NNNN`; las dos primeras letras indican el antiguo Nomos o la dirección de admisiones. Los códigos están escritos en homoglifos latinos (Ρ = P, Η = H, Χ = X). `parent_region` es la periferia.
+Desde 1984 `LLL-NNNN`; las dos primeras letras indican el antiguo Nomos o la dirección de matriculaciones. Los códigos están escritos en homoglifos latinos (Ρ = P, Η = H, Χ = X). `parent_region` es la periferia.
 
 ## Activo e inactivo
 - 31 filas están inactivas y greeklicenseplates.blogspot (alrededor de 2014/15) las enumera como agotadas. Todas las demás filas asignadas se consideran activas.
@@ -19,7 +19,7 @@ AO con formato `AO 000 00`. Los dos últimos dígitos designan al titular (01-20
 ## No registrado (no geográfico)
 TA, IA, EK, ΔΟΚ, ΔΣ, ΞΑ, policía, ejército, bomberos, guardacostas, diplomáticos, alta mar (EY 1972–84), estado (KY 1972–84), series de camiones especiales.
 
-## Descubriendo ## Contradicciones y lagunas
+## Contradicciones y lagunas
 - ZE, ZI, ZO: Wikipedia Atenas, Blog Salónica; Atenas ha sido tomada.
 - el.wikipedia también incluye MX en Lesbos y HT en Heraklion. Ninguno de los dos se adopta (MX sólo Evros, HT Xanthi).
 - 1956–1972 basado únicamente en el.wikipedia.

@@ -1,20 +1,20 @@
 # Irlande (IE)
 
-91sculpt 91 Detectioncritères: 31 actifs, 60 historiques.
+91 entrées : 31 actives, 60 historiques.
 
 ## Système actuel
-- Depuis 2013 `261-D-12345` (année, demi-année, abréviation, numéro de série), avant 1987 `87-D-12345`. L'abréviation est au milieu (`embedded`).
-- Le nom irlandais est également écrit sur le signe (en `notes`).
-- LK, TN, TS, WD : aboli en 2014, mais continuera d'être utilisé pour les importations avec enregistrement initial jusqu'en 2013, donc `is_active: true`.
+- Depuis 2013 `261-D-12345` (année, semestre, abréviation, numéro d'ordre), auparavant à partir de 1987 `87-D-12345`. L'abréviation se trouve au milieu (`embedded`).
+- 26 abréviations actuelles. Le nom irlandais figure en outre sur la plaque (dans `notes`).
+- LK, TN, TS, WD : supprimés en 2014, mais toujours émis pour les importations dont la première immatriculation date de 2013 au plus tard, d'où `is_active: true`.
 - `parent_region` = province historique (Leinster, Munster, Connacht, Ulster).
 
 ## Avant 1987
-- 60 abréviations historiques selon le schéma britannique (`IF 1234`, `AIF 123`, `123 AIF`). Position `embedded`, pour l'abréviation à lettre unique Z `prefix`.
-- Fondement: S.I. 14/1958 (officiel) plus le SI, ZG, ZS, IV, IS, GI ajouté en 1982-1985 (Wikipedia, dereklehane.ie).
-- sculpt Detection - Les numéros de l'année dans `notes` indiquent le début approximatif.
-- Selon S.I. 14/1958, ZX appartient à Kerry (l'ancien classiccar.co.uk nomme Kildare différemment).
-- -sculpt - Detection- ZV peut maintenant être sélectionné à l'échelle nationale pour les véhicules de plus de 30 ans (`is_active: true`).
+- 60 abréviations historiques selon le schéma britannique (`IF 1234`, `AIF 123`, `123 AIF`). Position `embedded`, `prefix` pour l'abréviation à une lettre Z.
+- Base : S.I. 14/1958 (officiel) plus SI, ZG, ZS, IV, IS, GI ajoutés en 1982–1985 (Wikipédia, dereklehane.ie).
+- Les années indiquées dans `notes` donnent la date de début approximative.
+- Selon le S.I. 14/1958, ZX appartient au Kerry (oldclassiccar.co.uk diverge et indique Kildare).
+- ZV peut aujourd'hui être choisi dans tout le pays pour les véhicules de plus de 30 ans (`is_active: true`).
 
 ## Non inclus
-- Zsculpt Z Detection ZZ (enregistrement temporaire, sans référence locale), plaque d'immatriculation de concessionnaire, CD.
-- sculpt - Detection - Les abréviations d'Irlande du Nord sont en GB.json.
+- ZZ (immatriculation temporaire, sans lien géographique), plaques de concessionnaire, CD.
+- Les abréviations d'Irlande du Nord figurent dans GB.json.

@@ -8,6 +8,6 @@
 
 **Not recorded:**
 - South Georgia and the South Sandwich Islands have their own ISO code GS.
-- Gaja describes signs reading “ISLAS MALVINAS” and dates them to the 1982-1985 Argentine occupation. The occupation ended in June 1982; the dating has therefore not been adopted. Such signs would not be regional codes anyway.
+- Gaja describes plates reading “ISLAS MALVINAS” and dates them to the 1982-1985 Argentine occupation. The occupation ended in June 1982; the dating has therefore not been adopted. Such plates would not be regional codes anyway.
 
-**Gaps:** The official admissions page describes fees and forms, not the character format. The format is based on Wikipedia, plateatlas, Danplate and Gaja.
+**Gaps:** The official registrations page describes fees and forms, not the character format. The format is based on Wikipedia, plateatlas, Danplate and Gaja.

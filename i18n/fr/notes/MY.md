@@ -16,4 +16,4 @@ Péninsule : lettre d'état + lettre de série + chiffre. Sarawak : `Q` + lettr
 
 ## Lacunes
 - Codes historiques Sabah basés sur des sources de loisirs (Platehaus, Europlate) ; les dates exactes ne sont pas certaines.
-- Il n'est pas prouvé si tous les préfixes de taxi continueront à être attribués en plus des nouveaux panneaux de taxi possibles depuis 2026.
+- Il n'est pas prouvé si tous les préfixes de taxi continueront à être attribués en plus des nouvelles plaques de taxi possibles depuis 2026.

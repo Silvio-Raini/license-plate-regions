@@ -10,7 +10,7 @@
 
 # Îles Vierges britanniques (VG)
 
-**Actuellement:** PV, CM, RT, TX et GV indiquent le type de véhicule. De nombreux panneaux indiquent « Îles Vierges », et non le nom des îles individuelles.
+**Actuellement:** PV, CM, RT, TX et GV indiquent le type de véhicule. De nombreuses plaques indiquent « Îles Vierges », et non le nom des îles individuelles.
 
 **Historique:** VI 1995-1996 comme préfixe de territoire. Avant cela, juste des chiffres.
 
@@ -20,11 +20,11 @@
 
 # Sources VG
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Virgin_Islands
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Virgin_Islands
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_British_Overseas_Territories
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| VI | prefix | letters | British Virgin Islands | Vereinigtes Königreich | non | Historiquement seulement 1995-1996 comme préfixe. Dénote le territoire, pas une sous-région. |
+| VI | prefix | letters | British Virgin Islands | Vereinigtes Königreich | non | Historique, uniquement 1995–1996 comme préfixe. Désigne le territoire, pas une sous-région. |

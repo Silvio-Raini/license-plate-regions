@@ -4,4 +4,4 @@
 
 **Historique:** Système propre depuis 1928. Ancien système français avec la lettre d'arrondissement de Marseille (M, V) ; ces codes sont en FR.json.
 
-Identifier Aucun code régional propre, donc `[]`.
+Pas de codes régionaux propres, donc `[]`.

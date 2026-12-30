@@ -10,7 +10,7 @@
 
 # Afganistán (AF)
 
-**Actual:** Letreros bilingües desde 2004. En la parte superior izquierda está el nombre de la provincia en escritura persa-árabe, en la parte inferior izquierda está el código latino de tres dígitos. Ambos están registrados, por lo que dos entradas por provincia. Luego el número y la clase de vehículo.
+**Actual:** Placas bilingües desde 2004. En la parte superior izquierda está el nombre de la provincia en escritura persa-árabe, en la parte inferior izquierda está el código latino de tres dígitos. Ambos están registrados, por lo que dos entradas por provincia. Luego el número y la clase de vehículo.
 
 ## códigos latinos
 La tabla de la Wikipedia en inglés para el artículo sobre matrículas es relevante. Donde difieren la Wikipedia alemana, las Matrículas y la columna “Código de placa” de la página “Provincias de Afganistán”, el código diferente está en `notes`, no como una segunda entrada:
@@ -26,13 +26,13 @@ Las imágenes de signos confirman KBL con کابل y ZBL con زابل. La tabla 
 `MZR` para Mazar-i-Sharif solo está disponible en Plate Atlas y está registrado con `is_active: false`.
 
 ## nombres
-Helmand figura en las tablas de escudos como هملند. Panjshir como پنجیشیر. Faryab en la Wikipedia en inglés فاریاب, en la Wikipedia en alemán y en Matriculas فریاب.
+Helmand figura en las tablas de placas como هملند. Panjshir como پنجیشیر. Faryab en la Wikipedia en inglés فاریاب, en la Wikipedia en alemán y en Matriculas فریاب.
 
 ## Histórico
-Antes de 2004, los carteles sólo mostraban escritura persa y el nombre de la provincia deletreado. No se ha encontrado una lista histórica completa de nombres. La foto de Commons de un escudo Ghor más antiguo es demasiado pequeña para leer la ortografía con seguridad.
+Antes de 2004, las placas sólo mostraban escritura persa y el nombre de la provincia deletreado. No se ha encontrado una lista histórica completa de nombres. La foto de Commons de una placa Ghor más antigua es demasiado pequeña para leer la ortografía con seguridad.
 
-## No geográfica ##
-Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las señales transfronterizas de Herat desde enero de 2026 no llevan código provincial.
+## No geográfico
+Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las placas transfronterizas de Herat desde enero de 2026 no llevan código provincial.
 
 ## Lagunas
 - No se encontraron fotografías de los seis códigos latinos en disputa.
@@ -44,7 +44,7 @@ Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las señales transfronterizas 
 # Fuentes AF
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Afghanistan
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Afghanistan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Afghanistan)
 - https://matriculasdelmundo.com/en/afghanistan.html
 - https://en.wikipedia.org/wiki/Provinces_of_Afghanistan
 - https://fa.wikipedia.org/wiki/پلاک_وسایل_نقلیه_افغانستان
@@ -83,14 +83,14 @@ Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las señales transfronterizas 
 | GZN | prefix | letters | Ghazni | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia غزنی. La Wikipedia alemana, las Matriculas y la tabla provincial mencionan a GAZ de manera diferente. |
 | غور | prefix | letters | Ghor | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: GHR. Ortografía según Wikipedia en inglés. |
 | GHR | prefix | letters | Ghor | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia غور. |
-| هملند | prefix | letters | Helmand | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: HEL. Ortografía según Wikipedia en inglés. Las tablas del escudo escriben هملند; la ortografía habitual es هلمند. ROADPOL también menciona a HMD. |
-| HEL | prefix | letters | Helmand | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia هملند. Las tablas del escudo escriben هملند; la ortografía habitual es هلمند. ROADPOL también menciona a HMD. |
+| هملند | prefix | letters | Helmand | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: HEL. Ortografía según Wikipedia en inglés. Las tablas de la placa escriben هملند; la ortografía habitual es هلمند. ROADPOL también menciona a HMD. |
+| HEL | prefix | letters | Helmand | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia هملند. Las tablas de la placa escriben هملند; la ortografía habitual es هلمند. ROADPOL también menciona a HMD. |
 | هرات | prefix | letters | Herat | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: HRT. Ortografía según Wikipedia en inglés. |
 | HRT | prefix | letters | Herat | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia هرات. |
 | جوزجان | prefix | letters | Jowzjan | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: JZJ. Ortografía según Wikipedia en inglés. ROADPOL 2023 cataloga a Jowzjan como desconocido. |
 | JZJ | prefix | letters | Jowzjan | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia جوزجان. ROADPOL 2023 cataloga a Jowzjan como desconocido. |
-| کابل | prefix | letters | Kabul | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: KBL. Ortografía según Wikipedia en inglés. Una foto de un letrero de Kabul dice کابل y KBL. |
-| KBL | prefix | letters | Kabul | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia کابل. Una foto de un letrero de Kabul dice کابل y KBL. |
+| کابل | prefix | letters | Kabul | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: KBL. Ortografía según Wikipedia en inglés. Una foto de una placa de Kabul dice کابل y KBL. |
+| KBL | prefix | letters | Kabul | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia کابل. Una foto de una placa de Kabul dice کابل y KBL. |
 | کندهار | prefix | letters | Kandahar | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: KDR. Ortografía según Wikipedia en inglés. La tabla de provincias de la Wikipedia en inglés enumera KRD; los artículos de matrículas y matriculas se llaman KDR. |
 | KDR | prefix | letters | Kandahar | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia کندهار. La tabla de provincias de la Wikipedia en inglés enumera KRD; los artículos de matrículas y matriculas se llaman KDR. |
 | کپیسا | prefix | letters | Kapisa | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: KAP. Ortografía según Wikipedia en inglés. La Wikipedia alemana, las Matriculas y la tabla provincial mencionan a KPS de manera diferente. |
@@ -115,8 +115,8 @@ Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las señales transfronterizas 
 | PAK | prefix | letters | Paktia | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia پکتیا. ROADPOL 2023 convoca PKY. |
 | پکتیکا | prefix | letters | Paktika | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: PKT. Ortografía según Wikipedia en inglés. |
 | PKT | prefix | letters | Paktika | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia پکتیکا. |
-| پنجیشیر | prefix | letters | Panjshir | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: PJR. Ortografía según Wikipedia en inglés. Las tablas del escudo escriben پنجیشیر. |
-| PJR | prefix | letters | Panjshir | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia پنجیشیر. Las tablas del escudo escriben پنجیشیر. |
+| پنجیشیر | prefix | letters | Panjshir | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: PJR. Ortografía según Wikipedia en inglés. Las tablas de la placa escriben پنجیشیر. |
+| PJR | prefix | letters | Panjshir | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia پنجیشیر. Las tablas de la placa escriben پنجیشیر. |
 | پروان | prefix | letters | Parwan | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: PRN. Ortografía según Wikipedia en inglés. |
 | PRN | prefix | letters | Parwan | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia پروان. |
 | سمنگان | prefix | letters | Samangan | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: SAM. Ortografía según Wikipedia en inglés. ROADPOL 2023 convoca SGN. |
@@ -129,6 +129,6 @@ Clases PRV, T, B, L, M, TRC, CD, TEMP, DUPL y UN. Las señales transfronterizas 
 | ORZ | prefix | letters | Urozgan | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia اروزگان. |
 | وردک | prefix | letters | Wardak | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: WDK. Ortografía según Wikipedia en inglés. |
 | WDK | prefix | letters | Wardak | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia وردک. |
-| زابل | prefix | letters | Zabul | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: ZBL. Ortografía según Wikipedia en inglés. Una imagen de escudo muestra a زابل y ZBL. La tabla de provincias de la Wikipedia en inglés se llama ZAB. |
-| ZBL | prefix | letters | Zabul | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia زابل. Una imagen de escudo muestra a زابل y ZBL. La tabla de provincias de la Wikipedia en inglés se llama ZAB. |
+| زابل | prefix | letters | Zabul | Afghanistan | sí | Nombre de la provincia en escritura persa-árabe en la parte superior izquierda, sistema desde 2004. Código latino debajo: ZBL. Ortografía según Wikipedia en inglés. Una imagen de placa muestra a زابل y ZBL. La tabla de provincias de la Wikipedia en inglés se llama ZAB. |
+| ZBL | prefix | letters | Zabul | Afghanistan | sí | Código latino de tres dígitos en la parte inferior izquierda, sistema desde 2004. Arriba está el nombre de la provincia زابل. Una imagen de placa muestra a زابل y ZBL. La tabla de provincias de la Wikipedia en inglés se llama ZAB. |
 | MZR | prefix | letters | Mazar-i-Sharif | Balkh | no | Solo Plate Atlas menciona MZR como código de ciudad en las placas de la serie de 2004 junto con BLH. Los artículos de marcas registradas en Wikipedia y Matrículas no contienen MZR. No hay evidencia de una adjudicación en curso. |

@@ -1,6 +1,6 @@
 # Fuentes CC (consultado el 30.12.2026)
 
-- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islas
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Cocos_(Keeling)_Islands
 - https://matriculasdelmundo.com/cocos.html
 - https://plates.gaja.hu/aus/cki.html
 - https://www.dna.nl/cocos_islands.htm

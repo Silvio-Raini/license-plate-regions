@@ -1,7 +1,7 @@
 # Catar (QA)
 
 ## Sistema actual
-Sistema nacional sin código de región. Desde 2012: cartel blanco, números negros, a la izquierda un campo rojo vino con `QATAR`. El número de serie tiene hasta seis dígitos; Los números de un solo dígito están reservados para la familia gobernante. Desde diciembre de 2025 está en funcionamiento una nueva serie con una letra delante de los números (`Q`, más tarde `T` y `R` para vehículos privados). La carta es una extensión de serie y no un símbolo territorial.
+Sistema nacional sin código de región. Desde 2012: placa blanca, números negros, a la izquierda un campo rojo vino con `QATAR`. El número de serie tiene hasta seis dígitos; Los números de un solo dígito están reservados para la familia gobernante. Desde diciembre de 2025 está en funcionamiento una nueva serie con una letra delante de los números (`Q`, más tarde `T` y `R` para vehículos privados). La letra es una extensión de serie y no un símbolo territorial.
 
 Las series más antiguas (de la década de 1950, acuñadas entre 1997 y 2011) también solo mostraban el nombre del país y un número. Los números `01` en la parte superior izquierda de las placas de 1997 a 2011 indican la clase de vehículo (privado), no una región.
 

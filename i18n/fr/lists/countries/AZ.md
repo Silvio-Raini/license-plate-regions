@@ -12,33 +12,33 @@
 
 **Système:** `10-AB-123`. Les deux premiers chiffres correspondent au rayon ou à la ville (`prefix`). Noms en azerbaïdjanais.
 
-**Fonctionnalités spéciales**
+**Particularités:**
 - Bakou : 10, 77 (depuis juillet 2021), 88 (depuis mars 2026), 90.
 - 67-75 et 85 appartiennent à la République autonome du Nakhitchevan.
 - 99 (à l'échelle nationale), 100 (diplomates) et 110 (tracteurs) ne sont pas géographiques et manquent intentionnellement.
 - Le Haut-Karabakh et ses environs appartiennent à l'Azerbaïdjan selon le droit international (note dans `notes`). Il n'existe aucune preuve distincte quant à savoir si des plaques d'immatriculation y sont réellement délivrées aujourd'hui.
 
-**Contradiction dans les sources :** Wikipédia anglais et azerbaïdjanais attribuent plusieurs nombres différemment (dont 16/17, 26/27, 61, 65-72). La liste de la police de la circulation (dyp.gov.az), qui correspond en grande partie à Wikipédia russe et allemand, est incluse.
+**Contradiction dans les sources:** Les Wikipédia en anglais et en azerbaïdjanais attribuent plusieurs numéros différemment (entre autres 16/17, 26/27, 61, 65-72). La liste retenue est celle de la police routière (dyp.gov.az), qui concorde largement avec les Wikipédia en russe et en allemand.
 
-**lacunes**
+**Lacunes:**
 - 13 n'est pas enregistré (selon des sources libres, Xankəndi ou Bərdə).
 - 73 et 74 ne sont pas dans la liste de la police, seulement dans les sources secondaires.
-- dyp.gov.az n'était pas directement accessible, le contenu provient d'un extrait d'une recherche sur le Web.
+- dyp.gov.az n'était pas directement accessible, le contenu provient de l'extrait d'une recherche sur le Web.
 
 ## Sources
 
 # Sources AZ
 
 - https://dyp.gov.az/index.php?preview%2Faz%2Fcontent%2F210%2F= (extrait d'une recherche sur le Web)
-- -https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Aserbaidschan)
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Azerbaijan
-- -https://az.wikipedia.org/wiki/Az%C9%99rbaycan_avtomobil_d%C3%B6vl%C9%99t_qeydiyyat_ni%C5%9Fanlar%C4%B1
-- -https://surucu.az/nomre-desifre
-- -https://icma.az/news/azerbaycanda-avtomobil-qeydiyyat-nisanlari-ve-seherlerin-kodlari-380674
-- -https://caliber.az/post/voditelyam-baku-nachali-vydavat-novye-gosnomera-avtomobilej
-- -https://baki-baku.az/bakida-avtomobill%C9%99r%C9%99-yeni-nomr%C9%99-nisanlarinin-verilm%C9%99sin%C9%99-baslanilib-aciqlama/
-- -https://news.milli.az/society/945693.html
+- https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Aserbaidschan)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Azerbaijan
+- https://az.wikipedia.org/wiki/Az%C9%99rbaycan_avtomobil_d%C3%B6vl%C9%99t_qeydiyyat_ni%C5%9Fanlar%C4%B1
+- https://surucu.az/nomre-desifre
+- https://icma.az/news/azerbaycanda-avtomobil-qeydiyyat-nisanlari-ve-seherlerin-kodlari-380674
+- https://caliber.az/post/voditelyam-baku-nachali-vydavat-novye-gosnomera-avtomobilej
+- https://baki-baku.az/bakida-avtomobill%C9%99r%C9%99-yeni-nomr%C9%99-nisanlarinin-verilm%C9%99sin%C9%99-baslanilib-aciqlama/
+- https://news.milli.az/society/945693.html
 
 ## Codes
 
@@ -118,7 +118,7 @@
 | 73 | prefix | numbers | Sədərək rayonu | Naxçıvan Muxtar Respublikası | oui | Pas sur la liste de la police de la circulation ; provenant de sources secondaires |
 | 74 | prefix | numbers | Kəngərli rayonu | Naxçıvan Muxtar Respublikası | oui | Pas sur la liste de la police de la circulation ; provenant de sources secondaires |
 | 75 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | oui | Code additionnel de la République Autonome ; Certaines sources ne mentionnent que la ville de Naxçıvan |
-| 77 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Édition depuis juillet 2021 |
+| 77 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Émission depuis juillet 2021 |
 | 85 | prefix | numbers | Naxçıvan Muxtar Respublikası | Aserbaidschan | oui |  |
-| 88 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Edition depuis mars 2026 |
+| 88 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui | Émission depuis mars 2026 |
 | 90 | prefix | numbers | Bakı şəhəri | Aserbaidschan | oui |  |

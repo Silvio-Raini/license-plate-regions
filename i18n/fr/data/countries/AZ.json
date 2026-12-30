@@ -73,8 +73,8 @@
   {"country_code": "AZ", "code": "73", "position": "prefix", "code_type": "numbers", "region_name": "Sədərək rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "Pas sur la liste de la police de la circulation ; provenant de sources secondaires"},
   {"country_code": "AZ", "code": "74", "position": "prefix", "code_type": "numbers", "region_name": "Kəngərli rayonu", "parent_region": "Naxçıvan Muxtar Respublikası", "is_active": true, "notes": "Pas sur la liste de la police de la circulation ; provenant de sources secondaires"},
   {"country_code": "AZ", "code": "75", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Code additionnel de la République Autonome ; Certaines sources ne mentionnent que la ville de Naxçıvan"},
-  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Édition depuis juillet 2021"},
+  {"country_code": "AZ", "code": "77", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Émission depuis juillet 2021"},
   {"country_code": "AZ", "code": "85", "position": "prefix", "code_type": "numbers", "region_name": "Naxçıvan Muxtar Respublikası", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""},
-  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Edition depuis mars 2026"},
+  {"country_code": "AZ", "code": "88", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": "Émission depuis mars 2026"},
   {"country_code": "AZ", "code": "90", "position": "prefix", "code_type": "numbers", "region_name": "Bakı şəhəri", "parent_region": "Aserbaidschan", "is_active": true, "notes": ""}
 ]

@@ -8,7 +8,7 @@ Los signos ordinarios comienzan con el prefijo de país `STP`, seguido de dos pa
 
 ## Histórico
 
-Aproximadamente desde 1940, los carteles llevaban `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas se refieren al área completa. En las fuentes recuperadas no se documenta un código separado para Príncipe. Los carteles gubernamentales con fondo rojo no son códigos regionales y no están registrados.
+Aproximadamente desde 1940, las placas llevaban `ST` o `S.T.P.` y un número de serie. Ambas abreviaturas se refieren al área completa. En las fuentes recuperadas no se documenta un código separado para Príncipe. Las placas gubernamentales con fondo rojo no son códigos regionales y no están registrados.
 
 ## Lagunas
 

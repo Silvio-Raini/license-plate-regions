@@ -16,7 +16,7 @@
 
 ## Historique
 
-- 1958 : `XI-999` (plates.gaja.hu). dna.nl mentionne `XI` sans date.
+- 1958 : `XI-999` (plates.gaja.hu). dna.nl cite `XI` sans date.
 - 1972-2003 : chiffres uniquement, haut `CHRISTMAS ISLAND`, blanc sur bleu (photo 2162).
 
 ## Non enregistré
@@ -31,18 +31,18 @@
 
 # Sources CX (consulté le 30.12.2026)
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
-- -https://matriculasdelmundo.com/navidad.html
-- -https://matriculasdelmundo.com/en/christmas.html
-- -https://plates.gaja.hu/aus/ci.html
-- -https://www.dna.nl/christmas_island.htm
-- -https://kapo.tg.ch/public/upload/assets/139205/License%20Plate%20Guide%20Oceania%202023%20ENG%20ROADPOL.pdf
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Christmas_Island
+- https://matriculasdelmundo.com/navidad.html
+- https://matriculasdelmundo.com/en/christmas.html
+- https://plates.gaja.hu/aus/ci.html
+- https://www.dna.nl/christmas_island.htm
+- https://kapo.tg.ch/public/upload/assets/139205/License%20Plate%20Guide%20Oceania%202023%20ENG%20ROADPOL.pdf
 - Photo 1972-2003 : http://plates.lachs.net/col/cx/cx_2162.jpg
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Depuis 2003 préfixe de la série générale CI•1234. Au-dessus de l'île de CHRISTMAS, au-dessous de l'AUSTRALIE OCÉENNE INDIENNE. |
-| XI | prefix | letters | Christmas Island | Weihnachtsinsel | non | Série 1958 au format XI-999; certains signes ont également dit CHRISTMAS ISLAND. dna.nl noms XI sans date. |
-| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Le nom de zone au sommet des plaques de la série de 1972 (nombres seulement) et la série depuis 2003. position préfixe parce que le schéma ne reconnaît pas une bande supérieure. |
+| CI | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Depuis 2003, préfixe de la série générale CI•1234. En haut CHRISTMAS ISLAND, en bas INDIAN OCEAN AUSTRALIA. |
+| XI | prefix | letters | Christmas Island | Weihnachtsinsel | non | Historique. Série de 1958 au format XI-999 ; certaines plaques portaient en outre CHRISTMAS ISLAND. dna.nl cite XI sans date. |
+| CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | oui | Nom du territoire en haut des plaques de la série de 1972 (chiffres uniquement) et de la série en vigueur depuis 2003. position prefix, car le schéma ne prévoit pas de bande supérieure. |

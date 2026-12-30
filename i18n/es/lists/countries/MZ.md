@@ -14,7 +14,7 @@
 
 **Histórico:** 1930-1957 el código de distrito estaba al principio (`LM`, `B`, `CD` y otros). Desde 1957 formato `M TA-99-99`: el primer `M` es el país, la segunda letra es el área. En 1996, Maputo pasó de `L` a `M`. En 2000-2005, las placas de las ciudades capitales recibieron `A`, `E`, `F` o `H`.
 
-**No registrado:** Placa de licencia de policía con área `00`/`01`/`02`X, diplomáticos, militar `FP`X, serie de moped `CECM`X.
+**No registrado:** Placa de licencia de policía con área `00`/`01`/`02`, diplomáticos, militar `FP`, serie de moped `CECM`.
 
 **Lagunas:** El proceso exacto del cambio de 2000 a 2005 está abierto en la fuente. La fecha final está desaparecida para `PA`. No se encontró una lista de códigos antes de 1930. La información alemana de Wikipedia `CD` para Cabo Delgado contradice las listas recuperadas y no fue incluida.
 
@@ -36,17 +36,17 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| CA | suffix | letters | Província de Cabo Delgado | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| GZ | suffix | letters | Província de Gaza | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| IB | suffix | letters | Província de Inhambane | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| MC | suffix | letters | Município de Maputo | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| MP | suffix | letters | Província de Maputo | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| MN | suffix | letters | Província de Manica | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| NP | suffix | letters | Província de Nampula | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| NS | suffix | letters | Província de Niassa | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| SF | suffix | letters | Província de Sofala | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| TT | suffix | letters | Província de Tete | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
-| ZB | suffix | letters | Província de Zambézia | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. Wikipedia en inglés y rendszam.guru tienen la misma lista. Cabo Delgado es California; CD no es un código provincial. |
+| CA | suffix | letters | Província de Cabo Delgado | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| GZ | suffix | letters | Província de Gaza | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| IB | suffix | letters | Província de Inhambane | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| MC | suffix | letters | Município de Maputo | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| MP | suffix | letters | Província de Maputo | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| MN | suffix | letters | Província de Manica | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| NP | suffix | letters | Província de Nampula | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| NS | suffix | letters | Província de Niassa | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| SF | suffix | letters | Província de Sofala | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| TT | suffix | letters | Província de Tete | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
+| ZB | suffix | letters | Província de Zambézia | Mosambik | sí | Desde la serie de 2010, formato AAA 999 XX. La Wikipedia en inglés y rendszam.guru recogen la misma lista. Cabo Delgado es CA; CD no es un código de provincia. |
 | CM | suffix | letters | Município de Maputo | Mosambik | no | Recién en 2010 con las primeras matrículas negras, luego reemplazadas por MC. Fuente: rendszam.guru. |
 | B | embedded | letters | Distrito de Manica e Sofala, später Província de Manica und Província de Sofala | Mosambik | no | Histórico. 1930-2010. 1930-1942 área de la Companhia de Moçambique, código de Beira. Desde 1978, dos provincias con el mismo código. Fuente: rendszam.guru, Códigos 1930, 1957, 1990. En 1930 el código estaba al principio; a partir de 1957 fue la segunda letra después del estado M. Aquí se indica la posición incrustada posterior. |
 | CD | prefix | letters | Distrito de Cabo Delgado, zeitweise Distrito de Niassa | Mosambik | no | Histórico. 1930-1957. 1943-1954 CD aplicado al Distrito de Niassa fusionado. Porto Amélia tenía PA a veces. Reemplazado por P en 1957. Fuente: rendszam.guru, códigos 1930, 1957, 1990. Serie 1930: código al principio, formato número XX. |

@@ -8,8 +8,8 @@
 ## Wikipedia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kosovo
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Yugoslavia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kosovo)
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Kosovo)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sr.wikipedia.org/wiki/Регистарске_ознаке_у_Србији
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://mk.wikipedia.org/wiki/Автомобилски_регистарски_таблички_во_СФРЈ

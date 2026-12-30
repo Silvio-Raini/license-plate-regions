@@ -13,7 +13,7 @@
 - Loreto is divided: Iquitos `L`, Yurimaguas `S`.
 
 **Gaps:**
-- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were only for motorcycles from May 18th. released by RD 0013-2026-MTC/18 until November 30, 2026. It is not documented whether signs were issued with this and whether the letters will continue to apply from December 1, 2026. Appendix II continues to list it as a reserve. Not recorded.
+- `G` (after `S`, Zona III) and `J` (after `W`, Zona VIII) were only for motorcycles from May 18th. released by RD 0013-2026-MTC/18 until November 30, 2026. It is not documented whether plates were issued with this and whether the letters will continue to apply from December 1, 2026. Appendix II continues to list it as a reserve. Not recorded.
 - The plan appendix from 2008 (other letters), which was never issued, is not recorded.
-- 1924–1973 many signs bore city names; a complete list is missing.
+- 1924–1973 many plates bore city names; a complete list is missing.
 - Whether `K` is already running on new car registrations today has not been confirmed independently of the regulation.

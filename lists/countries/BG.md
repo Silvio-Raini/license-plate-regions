@@ -33,8 +33,8 @@ Format `X NNNN XX`, the abbreviation is at the front. Since 1992 only letters th
 # Sources BG
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Bulgaria
-- -https://bg.wikipedia.org/wiki/Регистрационен_номер_на_МПС_(България)
-- https://www.mvr.bg/sdvr/ (page «Information about the national number in ОПП - СДВР»)
+- https://bg.wikipedia.org/wiki/Регистрационен_номер_на_МПС_(България)
+- https://www.mvr.bg/sdvr/ (page «Информация за налични номера в ОПП - СДВР»)
 - https://www.24plovdiv.bg/novini/article/22398059
 - https://www.standartnews.com/balgariya-obshtestvo/ryazka-promyana-s-nomerata-za-koli-kat-vze-reshenie-618763.html
 
@@ -43,35 +43,35 @@ Format `X NNNN XX`, the abbreviation is at the front. Since 1992 only letters th
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | prefix | letters | Burgas | Bulgarien | yes |  |
-| B | prefix | letters | Varna | Bulgarien | yes | Also historically in Cyrillic spelling В (1968–1986, 1986–1992). |
+| B | prefix | letters | Varna | Bulgarien | yes | Also historical in Cyrillic spelling В (1968–1986, 1986–1992). |
 | BH | prefix | letters | Vidin | Bulgarien | yes |  |
-| BP | prefix | letters | Vratsa | Bulgarien | yes | Also historically in Cyrillic spelling Вр (1920–1944, 1944–1968, 1968–1986). Also historically in Cyrillic spelling ВР (1986–1992). |
-| BT | prefix | letters | Veliko Tarnovo | Bulgarien | yes | Also historically in Cyrillic spelling ВТ (1968–1986, 1986–1992). |
+| BP | prefix | letters | Vratsa | Bulgarien | yes | Also historical in Cyrillic spelling Вр (1920–1944, 1944–1968, 1968–1986). Also historical in Cyrillic spelling ВР (1986–1992). |
+| BT | prefix | letters | Veliko Tarnovo | Bulgarien | yes | Also historical in Cyrillic spelling ВТ (1968–1986, 1986–1992). |
 | E | prefix | letters | Blagoevgrad | Bulgarien | yes |  |
 | EB | prefix | letters | Gabrovo | Bulgarien | yes |  |
 | EH | prefix | letters | Pleven | Bulgarien | yes |  |
-| K | prefix | letters | Kardzhali | Bulgarien | yes | Also historically in Cyrillic spelling К (1968–1986, 1986–1992). |
-| KH | prefix | letters | Kyustendil | Bulgarien | yes | Also historically in Cyrillic spelling Кн (1944–1968, 1968–1986). Also historically in Cyrillic spelling КН (1986–1992). |
-| M | prefix | letters | Montana | Bulgarien | yes | Also historically in Cyrillic spelling М (1968–1986, 1986–1992). |
+| K | prefix | letters | Kardzhali | Bulgarien | yes | Also historical in Cyrillic spelling К (1968–1986, 1986–1992). |
+| KH | prefix | letters | Kyustendil | Bulgarien | yes | Also historical in Cyrillic spelling Кн (1944–1968, 1968–1986). Also historical in Cyrillic spelling КН (1986–1992). |
+| M | prefix | letters | Montana | Bulgarien | yes | Also historical in Cyrillic spelling М (1968–1986, 1986–1992). |
 | H | prefix | letters | Shumen | Bulgarien | yes |  |
 | OB | prefix | letters | Lovech | Bulgarien | yes |  |
-| P | prefix | letters | Ruse | Bulgarien | yes | Also historically in Cyrillic spelling Р (1944–1968, 1968–1986, 1986–1992). |
+| P | prefix | letters | Ruse | Bulgarien | yes | Also historical in Cyrillic spelling Р (1944–1968, 1968–1986, 1986–1992). |
 | PA | prefix | letters | Pazardzhik | Bulgarien | yes |  |
 | PB | prefix | letters | Plovdiv | Bulgarien | yes |  |
 | PK | prefix | letters | Pernik | Bulgarien | yes |  |
 | PP | prefix | letters | Razgrad | Bulgarien | yes |  |
-| C | prefix | letters | Sofia-grad | Bulgarien | no | Exhausted at the end of 2005, successor CA; old signs valid. Also historically in Cyrillic spelling С (1968–1986, 1986–1992). |
-| CA | prefix | letters | Sofia-grad | Bulgarien | no | Exhausted November 2014, successor CB; old signs valid. Also historically in Cyrillic spelling СА (series until 1986). |
+| C | prefix | letters | Sofia-grad | Bulgarien | no | Exhausted at the end of 2005, successor CA; old plates valid. Also historically in Cyrillic spelling С (1968–1986, 1986–1992). |
+| CA | prefix | letters | Sofia-grad | Bulgarien | no | Exhausted November 2014, successor CB; old plates valid. Also historically in Cyrillic spelling СА (series until 1986). |
 | CB | prefix | letters | Sofia-grad | Bulgarien | yes | Current series for the city of Sofia (since November 2014). Also historically in Cyrillic spelling СВ (series until 1986). |
 | CH | prefix | letters | Sliven | Bulgarien | yes |  |
-| CM | prefix | letters | Smolyan | Bulgarien | yes | Also historically in Cyrillic spelling См (1920–1944, 1944–1968, 1968–1986). Also historically in Cyrillic spelling СМ (1986–1992). |
-| CO | prefix | letters | Sofiyska oblast | Bulgarien | yes | Also historically in Cyrillic spelling СО (1968–1986). |
+| CM | prefix | letters | Smolyan | Bulgarien | yes | Also historical in Cyrillic spelling См (1920–1944, 1944–1968, 1968–1986). Also historical in Cyrillic spelling СМ (1986–1992). |
+| CO | prefix | letters | Sofiyska oblast | Bulgarien | yes | Also historical in Cyrillic spelling СО (1968–1986). |
 | CC | prefix | letters | Silistra | Bulgarien | yes | Red plates with CC are also used for diplomats with consular status. Also historically in Cyrillic spelling Сс (1944–1968, 1968–1986). Also historically in Cyrillic spelling СС (1986–1992). |
-| CT | prefix | letters | Stara Zagora | Bulgarien | yes | Red signs with CT are additionally used for embassy staff and accredited correspondents. |
-| T | prefix | letters | Targovishte | Bulgarien | yes | Also historically in Cyrillic spelling Т (1968–1986, 1986–1992). |
-| TX | prefix | letters | Dobrich | Bulgarien | yes | Also historically in Cyrillic spelling Тх (1944–1968, 1968–1986). Also historically in Cyrillic spelling ТХ (1986–1992). |
+| CT | prefix | letters | Stara Zagora | Bulgarien | yes | Red plates with CT are additionally used for embassy staff and accredited correspondents. |
+| T | prefix | letters | Targovishte | Bulgarien | yes | Also historical in Cyrillic spelling Т (1968–1986, 1986–1992). |
+| TX | prefix | letters | Dobrich | Bulgarien | yes | Also historical in Cyrillic spelling Тх (1944–1968, 1968–1986). Also historical in Cyrillic spelling ТХ (1986–1992). |
 | Y | prefix | letters | Yambol | Bulgarien | yes |  |
-| X | prefix | letters | Haskovo | Bulgarien | yes | Also historically in Cyrillic spelling Х (1968–1986, 1986–1992). |
+| X | prefix | letters | Haskovo | Bulgarien | yes | Also historical in Cyrillic spelling Х (1968–1986, 1986–1992). |
 | Гд | prefix | letters | Blagoevgrad | Bulgarien | no | Historical. Regional code 1944–1968. |
 | Бл | prefix | letters | Blagoevgrad | Bulgarien | no | Historical. Regional codes 1944–1968, 1968–1986. |
 | БЛ | prefix | letters | Blagoevgrad | Bulgarien | no | Historical. Regional code 1986–1992. |

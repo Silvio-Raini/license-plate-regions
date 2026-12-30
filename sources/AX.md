@@ -1,6 +1,6 @@
 # Sources AX
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Finland
 - https://sv.wikipedia.org/wiki/Registreringsskylt
 - https://www.nyan.ax/nyheter/lokalt/bilarna-blir-femsiffriga/

@@ -4,7 +4,7 @@
 
 ## Sistema actual
 - Desde 2013 `261-D-12345` (año, semestre, abreviatura, número de serie), antes desde 1987 `87-D-12345`. La abreviatura está en el medio (`embedded`).
-- 26 abreviaturas actuales. El nombre irlandés también está escrito en el cartel (en `notes`).
+- 26 abreviaturas actuales. El nombre irlandés también está escrito en la placa (en `notes`).
 - LK, TN, TS, WD: abolidos en 2014, pero seguirán utilizándose para las importaciones con registro inicial hasta 2013, por lo que `is_active: true`.
 - `parent_region` = provincia histórica (Leinster, Munster, Connacht, Ulster).
 

@@ -51,8 +51,8 @@
 | J | prefix | letters | Manus Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Wikipedia: Manus Island. |
 | JWK | prefix | letters | Jiwaka Province | Papua-Neuguinea | yes | Currently for private and commercial series, format ABC 123. Three-letter prefix, not just the first letter. |
 | K | prefix | letters | West New Britain Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. |
-| L | prefix | letters | Morobe Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. Euro flag signs often with the Morobe provincial flag. |
-| M | prefix | letters | Madang Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. Euro flag signs often with the Madang provincial flag. |
+| L | prefix | letters | Morobe Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. Euro flag plates often with the Morobe provincial flag. |
+| M | prefix | letters | Madang Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. Euro flag plates often with the Madang provincial flag. |
 | N | prefix | letters | New Ireland Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. |
 | O | prefix | letters | Oro Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. |
 | R | prefix | letters | East New Britain Province | Papua-Neuguinea | yes | Currently on private and commercial series, format ABC 123. Since around 1993. |

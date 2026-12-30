@@ -11,22 +11,22 @@
 # Laos (LA)
 
 ## Système actuel
-Depuis 2001, le nom de la province ou de la préfecture a été écrit en écriture lao sur la ligne supérieure. Ci-dessous, il y a deux lettres laotiennes et quatre numéros. La première lettre indique la classe de véhicule, pas la région. Il y a 17 provinces et la préfecture capitale de Vientiane, ainsi que 18 noms actuels.
+Depuis 2001, le nom de la province ou de la préfecture figure en écriture laotienne sur la ligne supérieure. En dessous suivent deux lettres laotiennes et quatre chiffres. La première lettre désigne la catégorie du véhicule, et non la région. Il y a 17 provinces et la préfecture de la capitale Vientiane, soit 18 noms actuels au total.
 
 ## Jeu de données
-- 18 noms actifs, `position: prefix` (ligne supérieure; les valeurs autorisées n'ont pas leur propre top).
-- Depuis lors, il a été attribué. Les anciens signes sont restés valides jusqu'à l'expiration de la licence.
+- 18 noms actifs, `position: prefix` (ligne supérieure ; les valeurs autorisées ne prévoient pas de valeur propre pour le haut).
+- 1 nom historique : ກຳແພງນະຄອນ pour la capitale, jusqu'au 1.3.2024. Depuis, c'est ນະຄອນຫຼວງວຽງຈັນ qui est émis. Les anciennes plaques restaient valables jusqu'à l'expiration de l'immatriculation.
 - `parent_region` est "Laos".
-- La province de Vientiane s'appelle "" sur le panneau et peut être distinguée de la capitale.
+- La province de Vientiane s'appelle ວຽງຈັນ sur la plaque et doit être distinguée de la capitale.
 
 ## Non enregistré
-- Lettres de série de la classe du véhicule.
-- Plaques d'immatriculation diplomatiques, de police et militaires (y compris les plaques de signalisation, les plaques de signalisation et les plaques temporaires avec les plaques de signalisation.
+- Lettres de série de la catégorie du véhicule.
+- Plaques diplomatiques, de police et militaires (entre autres ສທ, ປກສ, ກທ) ainsi que plaques temporaires avec ໝົດກຳນົດ.
 
 ## Lacunes
-- Avant 2001 : Signes de 1950 à 1970 avec préfixe latin LP, puis script lao sans noms de province d'aujourd'hui. Une liste complète des codes géographiques de cette période n'a pas été trouvée ; les exemples décrits ne montrent pas de province.
-- L'orthographe Luang Namtha: le formulaire lu à partir des photos de bouclier est ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-- Les extraits de texte du guide ROADPOL 2023 et des plaqueshack ont des caractères lao enroulés et n'ont pas été utilisés comme source d'orthographe.
+- Avant 2001 : plaques de 1950 à 1970 avec le préfixe latin LP, ensuite écriture laotienne sans les noms de province actuels. Aucune liste complète de codes géographiques de cette époque n'a été trouvée ; les exemples décrits ne montrent aucune province.
+- Graphie de Luang Namtha : la forme lue sur les photos de plaques est ຫຼວງນ້ຳທາ. plateatlas écrit ຫຼວງນໍ້າທາ et n'a pas comparé les caractères avec des photos. C'est la forme des photos qui est retenue.
+- Les extraits de texte du guide ROADPOL 2023 et de plateshack sont altérés pour les caractères laotiens et n'ont pas été utilisés comme source pour la graphie.
 
 ## Sources
 
@@ -54,22 +54,22 @@ Depuis 2001, le nom de la province ou de la préfecture a été écrit en écrit
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | oui | Nom de la préfecture de la capitale en écriture lao sur la ligne supérieure. Depuis le 1er mars 2024, pour les nouveaux enregistrements au lieu de . Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຜົ້ງສາລີ | prefix | letters | Phongsaly | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຫຼວງນ້ຳທາ | prefix | letters | Luang Namtha | Laos | oui | Nom de province en script lao sur la ligne supérieure, orthographe basé sur des photos de bouclier de lecture. Une autre source de translittération écrit -. |
-| ອຸດົມໄຊ | prefix | letters | Oudomxay | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ບໍ່ແກ້ວ | prefix | letters | Bokeo | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຫຼວງພະບາງ | prefix | letters | Luang Prabang | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຫົວພັນ | prefix | letters | Houaphanh | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ໄຊຍະບູລີ | prefix | letters | Xaignabouli | Laos | oui | Nom de province en script lao sur la ligne supérieure. Aussi Sainyabuli ou Xayabury. Préfixe de position. |
-| ຊຽງຂວາງ | prefix | letters | Xiangkhouang | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ວຽງຈັນ | prefix | letters | Vientiane | Laos | oui | Province de Vientiane, pas la capitale. Nom en script lao sur la ligne supérieure. Préfixe de position. |
-| ບໍລິຄຳໄຊ | prefix | letters | Bolikhamsai | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຄຳມ່ວນ | prefix | letters | Khammouane | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ສະຫວັນນະເຂດ | prefix | letters | Savannakhet | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ສາລະວັນ | prefix | letters | Salavan | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ເຊກອງ | prefix | letters | Sekong | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ຈຳປາສັກ | prefix | letters | Champasak | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ອັດຕະປື | prefix | letters | Attapeu | Laos | oui | Nom de province en script Lao sur la ligne supérieure. Position préfixe parce que les valeurs autorisées n'ont pas leur propre top. |
-| ໄຊສົມບູນ | prefix | letters | Xaisomboun | Laos | oui | Province depuis la restauration en 2013. Nom en script lao sur la ligne supérieure. Préfixe de position. |
-| ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | non | Historiquement jusqu'au 1er mars 2024 pour la capitale. De vieux panneaux ont été autorisés à continuer à être utilisés jusqu'à l'expiration de l'approbation; Après cela, il s'applique. Confirmé en photos. |
+| ນະຄອນຫຼວງວຽງຈັນ | prefix | letters | Vientiane Capital | Laos | oui | Nom de la préfecture de la capitale en écriture laotienne sur la ligne supérieure. Depuis le 1.3.2024 pour les nouvelles immatriculations, à la place de ກຳແພງນະຄອນ. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຜົ້ງສາລີ | prefix | letters | Phongsaly | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຫຼວງນ້ຳທາ | prefix | letters | Luang Namtha | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure, graphie d'après la lecture de photos de plaques. Une autre source de transcription écrit ຫຼວງນໍ້າທາ. Position prefix. |
+| ອຸດົມໄຊ | prefix | letters | Oudomxay | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ບໍ່ແກ້ວ | prefix | letters | Bokeo | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຫຼວງພະບາງ | prefix | letters | Luang Prabang | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຫົວພັນ | prefix | letters | Houaphanh | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ໄຊຍະບູລີ | prefix | letters | Xaignabouli | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Aussi Sainyabuli ou Xayabury. Position prefix. |
+| ຊຽງຂວາງ | prefix | letters | Xiangkhouang | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ວຽງຈັນ | prefix | letters | Vientiane | Laos | oui | Province de Vientiane, et non la capitale. Nom en écriture laotienne sur la ligne supérieure. Position prefix. |
+| ບໍລິຄຳໄຊ | prefix | letters | Bolikhamsai | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຄຳມ່ວນ | prefix | letters | Khammouane | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ສະຫວັນນະເຂດ | prefix | letters | Savannakhet | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ສາລະວັນ | prefix | letters | Salavan | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ເຊກອງ | prefix | letters | Sekong | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ຈຳປາສັກ | prefix | letters | Champasak | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ອັດຕະປື | prefix | letters | Attapeu | Laos | oui | Nom de la province en écriture laotienne sur la ligne supérieure. Position prefix, car les valeurs autorisées ne prévoient pas de valeur propre pour le haut. |
+| ໄຊສົມບູນ | prefix | letters | Xaisomboun | Laos | oui | Province depuis son rétablissement en 2013. Nom en écriture laotienne sur la ligne supérieure. Position prefix. |
+| ກຳແພງນະຄອນ | prefix | letters | Vientiane Capital | Laos | non | Historique jusqu'au 1.3.2024 pour la capitale. Les anciennes plaques pouvaient être utilisées jusqu'à l'expiration de l'immatriculation ; ensuite ນະຄອນຫຼວງວຽງຈັນ s'applique. Confirmé sur des photos. |

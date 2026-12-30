@@ -11,21 +11,21 @@
 # Irak (IQ)
 
 ## Système actuel
-Format `GG X #####`: deux chiffres pour le gouvernorat, une lettre de série latine, jusqu'à cinq chiffres, chiffres occidentaux. Émis dans la région du Kurdistan depuis avril 2022, dans le reste de l'Irak depuis juin 2024.
+Format `GG X #####` : deux chiffres pour le gouvernorat, une lettre de série latine, jusqu'à cinq chiffres, chiffres occidentaux. Émission dans la région du Kurdistan depuis avril 2022, dans le reste de l'Irak depuis juin 2024. Les plaques du Kurdistan portent en outre `KR` sous `IRQ`.
 
 ## Jeu de données
 - 19 codes de gouvernorat `11`–`29`, actifs.
-- `KR` comme identificateur régional supplémentaire.
-- `التعميم` est l'ancien nom du bouclier de Kirkouk.
+- `KR` comme identifiant régional supplémentaire.
+- 19 noms arabes historiques de gouvernorats, `is_active: false`. `التعميم` est l'ancien nom de Kirkouk sur les plaques.
 
 ## Non enregistré
-- Signes gouvernementaux, policiers, militaires et diplomatiques.
-- Lettres sérielles.
-- Formes kurdes de noms : le guide ROADPOL les énumère, les signes montrés montrent la forme arabe.
+- Plaques gouvernementales, de police, militaires et diplomatiques.
+- Lettres de série.
+- Formes kurdes des noms : le guide ROADPOL les mentionne, les plaques illustrées montrent la forme arabe.
 
 ## Lacunes
-- Le graphique de la direction de la circulation de mai 2022 nomme Najaf `30` et Wasit `31`. Les panneaux de Najaf émis de juin 2024 montrent `28`. Pour Wasit, Wikipedia et les plaques de licence globale mentionnent `29`; une photo d'un signe wasit avec `29` ou `31` n'a pas été vue.
-- Il n'y a pas de bouclier arabe historique pour Halabja.
+- Le graphique de la direction de la circulation de mai 2022 indique `30` pour Nadjaf et `31` pour Wasit. Des plaques de Nadjaf émises en juin 2024 portent `28`. Pour Wasit, Wikipédia et globallicenseplates indiquent `29` ; aucune photo d'une plaque de Wasit avec `29` ou `31` n'a été consultée. Le jeu de données retient `29`.
+- Aucun nom arabe historique sur plaque n'est attesté pour Halabja.
 
 ## Sources
 
@@ -38,49 +38,49 @@ Format `GG X #####`: deux chiffres pour le gouvernorat, une lettre de série lat
 - https://ninanews.com/website/Uploads/Images/2022/5/977300-81d7e399-ed49-4d35-90a9-5c038000d080.jpeg
 - https://ina.iq/ar/local/210189--.html
 - https://ina.iq/uploads/posts/2024-06/upload_1717492228_1401568027.jpg
-- XXOLled0XX
-- -https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
+- https://www.carzonee.iq/en/guides/iraq-number-plates-governorate-codes
+- https://kapo.tg.ch/public/upload/assets/139204/License%20Plate%20Guide%20Middle%20East%202023%20ENG%20ROADPOL.pdf
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | prefix | numbers | Baghdad | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: بшداد. |
-| 12 | prefix | numbers | Nineveh | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: نينوш. |
-| 13 | prefix | numbers | Maysan | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: ميسان. |
-| 14 | prefix | numbers | Basra | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat d'arabe: البюرш. |
-| 15 | prefix | numbers | Al Anbar | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: النبار. |
-| 16 | prefix | numbers | Al-Qadisiyyah | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: الшادسي. |
-| 17 | prefix | numbers | Muthanna | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: الممنш. |
-| 18 | prefix | numbers | Babil | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: بابل. |
-| 19 | prefix | numbers | Karbala | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: шربلا. |
-| 20 | prefix | numbers | Diyala | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: ديالш. |
-| 21 | prefix | numbers | Sulaymaniyah | Irak | oui | Dans la région du Kurdistan depuis avril 2022. Nom du gouvernorat arabe: السليماني. La bande de gauche a également écrit KR sur elle. |
-| 22 | prefix | numbers | Erbil | Irak | oui | Dans la région du Kurdistan depuis avril 2022. Nom du gouvernorat arabe: - -ربيل. La bande de gauche a également KR écrit dessus. |
-| 23 | prefix | numbers | Halabja | Irak | oui | Dans la région du Kurdistan depuis avril 2022. Nom du gouvernorat arabe: حلببш. La bande de gauche a également écrit KR sur elle. Code propre pour la première fois; Il n'y a aucune preuve d'un ancien nom de bouclier arabe pour Halabja. |
-| 24 | prefix | numbers | Duhok | Irak | oui | Dans la région du Kurdistan depuis avril 2022. Nom du gouvernorat arabe: دهوш. La bande de gauche a également KR écrit sur elle. |
-| 25 | prefix | numbers | Kirkuk | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: шرшوш. |
-| 26 | prefix | numbers | Saladin | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: шلاح الدين. |
-| 27 | prefix | numbers | Dhi Qar | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: .. |
-| 28 | prefix | numbers | Najaf | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: الننف. Une photo de l'agence de presse irakienne de juin 2024 montre émis des panneaux 28 A 91581. La direction de la circulation graphique de 2022 a déclaré 30 pour Najaf. |
-| 29 | prefix | numbers | Wasit | Irak | oui | En Irak fédéral depuis juin 2024. Nom du gouvernorat arabe: واس. Wikipedia et globallicenseplates liste 29. Le graphique de la Direction des transports de 2022 énumérait Wasit comme 31. Carzone n'a pas trouvé une photo d'un panneau Wasit confirmant 29 ou 31 jusqu'à octobre 2026. |
-| KR | prefix | letters | Kurdistan Region | Irak | oui | Petit KR sous IRQ sur la bande de gauche des panneaux de Soulaymaniyah, Erbil, Halabja et Dohouk. La région du Kurdistan est une région autonome en Irak. |
-| الأنبار | suffix | letters | Al Anbar | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| أربيل | suffix | letters | Erbil | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. Des signes plus anciens peuvent encore être en circulation. Les signes du Kurdistan montrés montrent la forme arabe. |
-| بابل | suffix | letters | Babil | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| بغداد | suffix | letters | Baghdad | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| البصرة | suffix | letters | Basra | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| دهوك | suffix | letters | Duhok | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. Des signes plus anciens peuvent encore être en circulation. Les signes du Kurdistan montrés montrent la forme arabe. |
-| ذي قار | suffix | letters | Dhi Qar | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| ديالى | suffix | letters | Diyala | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| كربلاء | suffix | letters | Karbala | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| كركوك | suffix | letters | Kirkuk | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| ميسان | suffix | letters | Maysan | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| المثنى | suffix | letters | Muthanna | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| النجف | suffix | letters | Najaf | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| نينوى | suffix | letters | Nineveh | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| القادسية | suffix | letters | Al-Qadisiyyah | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| صلاح الدين | suffix | letters | Saladin | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
-| السليمانية | suffix | letters | Sulaymaniyah | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. Des signes plus anciens peuvent encore être en circulation. Les signes du Kurdistan montrés montrent la forme arabe. |
-| التعميم | suffix | letters | Kirkuk | Irak | non | Historique : ancien nom du gouvernorat de Kirkouk sur les panneaux de la série de 2008, toujours répertorié dans le guide de ROADPOL 2023. Plus tard, il dit ". |
-| واسط | suffix | letters | Wasit | Irak | non | Historique: Nom du gouvernorat sur la partie inférieure du bouclier de la série de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur le format plus ancien jusqu'en 2022. Les séries précédentes ont montré le même nom ailleurs. |
+| 11 | prefix | numbers | Baghdad | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : بغداد. |
+| 12 | prefix | numbers | Nineveh | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : نينوى. |
+| 13 | prefix | numbers | Maysan | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : ميسان. |
+| 14 | prefix | numbers | Basra | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : البصرة. |
+| 15 | prefix | numbers | Al Anbar | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : الأنبار. |
+| 16 | prefix | numbers | Al-Qadisiyyah | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : القادسية. |
+| 17 | prefix | numbers | Muthanna | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : المثنى. |
+| 18 | prefix | numbers | Babil | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : بابل. |
+| 19 | prefix | numbers | Karbala | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : كربلاء. |
+| 20 | prefix | numbers | Diyala | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : ديالى. |
+| 21 | prefix | numbers | Sulaymaniyah | Irak | oui | Depuis avril 2022 dans la région du Kurdistan. Nom arabe du gouvernorat : السليمانية. KR figure aussi sur la bande de gauche. |
+| 22 | prefix | numbers | Erbil | Irak | oui | Depuis avril 2022 dans la région du Kurdistan. Nom arabe du gouvernorat : أربيل. KR figure aussi sur la bande de gauche. |
+| 23 | prefix | numbers | Halabja | Irak | oui | Depuis avril 2022 dans la région du Kurdistan. Nom arabe du gouvernorat : حلبجة. KR figure aussi sur la bande de gauche. Code propre pour la première fois ; aucun nom arabe plus ancien sur les plaques n'est attesté pour Halabja. |
+| 24 | prefix | numbers | Duhok | Irak | oui | Depuis avril 2022 dans la région du Kurdistan. Nom arabe du gouvernorat : دهوك. KR figure aussi sur la bande de gauche. |
+| 25 | prefix | numbers | Kirkuk | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : كركوك. |
+| 26 | prefix | numbers | Saladin | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : صلاح الدين. |
+| 27 | prefix | numbers | Dhi Qar | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : ذي قار. |
+| 28 | prefix | numbers | Najaf | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : النجف. Une photo de l'agence de presse irakienne de juin 2024 montre des plaques émises 28 A 91581. Le graphique de la direction de la circulation de 2022 indiquait 30 pour Nadjaf. |
+| 29 | prefix | numbers | Wasit | Irak | oui | Depuis juin 2024 dans l'Irak fédéral. Nom arabe du gouvernorat : واسط. Wikipédia et globallicenseplates indiquent 29. Le graphique de la direction de la circulation de 2022 indiquait 31 pour Wasit. Jusqu'en octobre 2026, Carzone n'a trouvé aucune photo d'une plaque de Wasit confirmant 29 ou 31. |
+| KR | prefix | letters | Kurdistan Region | Irak | oui | Petit KR sous IRQ sur la bande gauche des plaques de Souleimaniye, Erbil, Halabja et Dohuk. La région du Kurdistan est un territoire autonome au sein de l'Irak. |
+| الأنبار | suffix | letters | Al Anbar | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| أربيل | suffix | letters | Erbil | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. Les plaques du Kurdistan illustrées montrent la forme arabe. Des formes kurdes des noms sont mentionnées dans une liste ; aucune photo de plaque en écriture kurde n'a été consultée ici. |
+| بابل | suffix | letters | Babil | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| بغداد | suffix | letters | Baghdad | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| البصرة | suffix | letters | Basra | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| دهوك | suffix | letters | Duhok | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. Les plaques du Kurdistan illustrées montrent la forme arabe. Des formes kurdes des noms sont mentionnées dans une liste ; aucune photo de plaque en écriture kurde n'a été consultée ici. |
+| ذي قار | suffix | letters | Dhi Qar | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| ديالى | suffix | letters | Diyala | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| كربلاء | suffix | letters | Karbala | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| كركوك | suffix | letters | Kirkuk | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| ميسان | suffix | letters | Maysan | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| المثنى | suffix | letters | Muthanna | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| النجف | suffix | letters | Najaf | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| نينوى | suffix | letters | Nineveh | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| القادسية | suffix | letters | Al-Qadisiyyah | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| صلاح الدين | suffix | letters | Saladin | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |
+| السليمانية | suffix | letters | Sulaymaniyah | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. Les plaques du Kurdistan illustrées montrent la forme arabe. Des formes kurdes des noms sont mentionnées dans une liste ; aucune photo de plaque en écriture kurde n'a été consultée ici. |
+| التعميم | suffix | letters | Kirkuk | Irak | non | Historique : ancien nom du gouvernorat de Kirkouk sur les plaques de la série à partir de 2008, encore répertorié dans le guide ROADPOL de 2023. Plus tard, la plaque porte كركوك. |
+| واسط | suffix | letters | Wasit | Irak | non | Historique : nom du gouvernorat dans la partie inférieure de la plaque de la série à partir de 2008, dans le reste de l'Irak jusqu'en 2024, au Kurdistan sur l'ancien format jusqu'en 2022. Les séries antérieures montraient le même nom à un autre endroit. Des plaques plus anciennes peuvent encore être en circulation. |

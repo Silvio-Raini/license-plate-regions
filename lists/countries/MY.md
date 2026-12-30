@@ -104,7 +104,7 @@ Peninsula: state letter + series letter + number. Sarawak: `Q` + division letter
 | HT | prefix | letters | Terengganu | Malaysia | yes | Taxi prefix (H = Hire, second letter = state or territory). |
 | HW | prefix | letters | Kuala Lumpur | Malaysia | yes | Taxi prefix (H = Hire, second letter = state or territory). |
 | PK | prefix | letters | Perak | Malaysia | no | Historical. Before 1948, after A. |
-| SL | prefix | letters | Selangor | Malaysia | no | Historical. Before 1948, then B. Later awarded again for Labuan. |
+| SL | prefix | letters | Selangor | Malaysia | no | Historical. Before 1948, then B. Later assigned again for Labuan. |
 | NS | prefix | letters | Negeri Sembilan | Malaysia | no | Historical. Before 1948, after N. |
 | P | prefix | letters | Pahang | Malaysia | no | Historical. Used parallel to Penang before 1948, then C. |
 | JB | prefix | letters | Johor | Malaysia | no | Historical. Before 1948, after J. |

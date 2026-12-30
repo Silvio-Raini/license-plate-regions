@@ -1,7 +1,7 @@
 # Sudan (SD)
 
 ## Current system
-Bilingual signs since 2009. On the left there is a number and the state code, Arabic above and Latin below, and the sequence number on the right. The state code is not at the very beginning, hence `embedded`. The number before it is not explained in the sources.
+Bilingual plates since 2009. On the left there is a number and the state code, Arabic above and Latin below, and the sequence number on the right. The state code is not at the very beginning, hence `embedded`. The number before it is not explained in the sources.
 
 ## Dataset
 5 entries, all active:
@@ -11,7 +11,7 @@ Bilingual signs since 2009. On the left there is a number and the state code, Ar
 
 ## Not recorded
 - Government, Police, Army, Diplomats, UN, `GOV`, `C.D.`
-- State ISO abbreviations, such as `SD-KH`. These are not shield codes.
+- State ISO abbreviations, such as `SD-KH`. These are not plate codes.
 
 ## Gaps
 - A complete official list of state codes for all 18 states was not found. Not included because only uncertain or contradictory evidence:

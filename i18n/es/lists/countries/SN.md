@@ -16,7 +16,7 @@
 - 1989–2019: mismas abreviaturas de región que el prefijo. La posición actual es `suffix` en el conjunto de datos; la posición del prefijo anterior está en las notas.
 - 1960-1989: Números del 1 al 8 después de la letra S, según Rendszam.guru. Las regiones renombradas o divididas en 1984 conservaron los antiguos números hasta 1989.
 
-**Departamentos:** Los números bajo el código de región están ocupados, una asignación oficial completa no. No se incluyó información individual contradictoria (por ejemplo, DK 01 o DK 04).
+**Departamentos:** Los números bajo el código de región están documentados, una asignación oficial completa no. No se incluyó información individual contradictoria (por ejemplo, DK 01 o DK 04).
 
 **No registrado:** Militares, Diplomáticos, `SNG`.
 
@@ -30,7 +30,7 @@
 # Fuentes SN
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Senegal
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
 - https://rendszam.guru/data/sn/codes_1960.html
 - https://rendszam.guru/data/sn/codes_1989.html
 - https://rendszam.guru/data/sn/index.html
@@ -42,21 +42,21 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| DK | suffix | letters | Dakar | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| DB | suffix | letters | Diourbel | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| FK | suffix | letters | Fatick | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| KA | suffix | letters | Kaffrine | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. Región formada en 2008. |
-| KL | suffix | letters | Kaolack | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| KE | suffix | letters | Kédougou | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. Región formada en 2008. |
-| KD | suffix | letters | Kolda | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| LG | suffix | letters | Louga | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| MT | suffix | letters | Matam | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. Región formada en 2002. |
-| SL | suffix | letters | Saint-Louis | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| SE | suffix | letters | Sédhiou | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. Región formada en 2008. |
-| TC | suffix | letters | Tambacounda | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| TH | suffix | letters | Thiès | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| ZG | suffix | letters | Ziguinchor | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de los signos azules. |
-| 1 | embedded | numbers | Cap-Vert | Sénégal | no | Histórico 1960-1989. Formato aproximadamente 9999 S 1A: el número de región sigue a la letra del país S. Hasta 1984, Región de Cap-Vert, luego Región de Dakar. En el cartel como un número después de la letra del país S, también se lee como S1. |
+| DK | suffix | letters | Dakar | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| DB | suffix | letters | Diourbel | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| FK | suffix | letters | Fatick | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| KA | suffix | letters | Kaffrine | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. Región formada en 2008. |
+| KL | suffix | letters | Kaolack | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| KE | suffix | letters | Kédougou | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. Región formada en 2008. |
+| KD | suffix | letters | Kolda | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| LG | suffix | letters | Louga | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| MT | suffix | letters | Matam | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. Región formada en 2002. |
+| SL | suffix | letters | Saint-Louis | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| SE | suffix | letters | Sédhiou | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. Región formada en 2008. |
+| TC | suffix | letters | Tambacounda | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| TH | suffix | letters | Thiès | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| ZG | suffix | letters | Ziguinchor | Sénégal | sí | Abreviatura de región. Desde 2019 a la derecha encima del número de departamento. 1989-2019 la misma abreviatura estaba al comienzo de las placas azules. |
+| 1 | embedded | numbers | Cap-Vert | Sénégal | no | Histórico 1960-1989. Formato aproximadamente 9999 S 1A: el número de región sigue a la letra del país S. Hasta 1984, Región de Cap-Vert, luego Región de Dakar. En la placa como un número después de la letra del país S, también se lee como S1. |
 | 2 | embedded | numbers | Casamance | Sénégal | no | Histórico 1960-1989. Formato aproximadamente 9999 S 1A: el número de región sigue a la letra del país S. Région de Casamance. Uso continuo después de la división en 1984, no hubo nuevos códigos para Kolda y Ziguinchor hasta 1989. |
 | 3 | embedded | numbers | Diourbel | Sénégal | no | Histórico 1960-1989. Formato aproximadamente 9999 S 1A: el número de región sigue a la letra del país S. Région de Diourbel. |
 | 4 | embedded | numbers | Fleuve | Sénégal | no | Histórico 1960-1989. Formato aproximadamente 9999 S 1A: el número de región sigue a la letra del país S. Hasta 1984, Région de Fleuve, luego Région de Saint-Louis. |

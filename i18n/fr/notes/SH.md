@@ -1,7 +1,7 @@
 # Sainte-Hélène (SH)
 
 **Actuellement:** Trois registres distincts sur un territoire d'outre-mer.
-- Sainte-Hélène : panneaux ordinaires avec uniquement des chiffres, pas de code d'île.
+- Sainte-Hélène : plaques ordinaires avec uniquement des chiffres, pas de code d'île.
 - Ascension : préfixe `A`.
 - Tristan da Cunha : Préfixe `TDC` ou `T.D.C.` depuis 1969. La forme non ponctuée est dans le jeu de données ; la notation pointée est le même identifiant.
 

@@ -3,18 +3,18 @@
 ## Système
 
 - Le symbole distinctif (1 à 3 lettres, également avec Ä, Ö, Ü) se trouve à l'avant et indique la circonscription d'enregistrement (district ou ville indépendante).
-- Depuis le 1er novembre 2012, une commune peut délivrer plusieurs caractères (libéralisation des plaques d'immatriculation, "anciennes plaques d'immatriculation"). Un personnage peut aussi appartenir à plusieurs quartiers.
+- Depuis le 1er novembre 2012, une commune peut délivrer plusieurs caractères (libéralisation des plaques d'immatriculation, "anciennes plaques d'immatriculation"). Un caractère peut aussi appartenir à plusieurs quartiers.
 
 ## Statut des données
 
 769 caractères : 714 actifs, 55 non actifs.
 
 - Non actif : 52 caractères expirants ainsi que OVP, UER et WBG (définis selon KBA, mais pas de sortie).
-- 28 caractères actifs expirent également dans un cercle antérieur (par exemple AM, C, L, HZ). C'est dans `notes`.
+- 28 caractères actifs expirent également dans un district antérieur (par exemple AM, C, L, HZ). C'est dans `notes`.
 
 ## Modélisation
 
-- Un objet par personnage. Plusieurs districts sont séparés par des « / » dans `region_name`, et en BK il y a aussi deux pays dans `parent_region`.
+- Un objet par caractère. Plusieurs districts sont séparés par des « / » dans `region_name`, et en BK il y a aussi deux pays dans `parent_region`.
 - Les annulations antérieures d'une enseigne encore active aujourd'hui dans certains quartiers anciens (à l'exception de ceux mentionnés par la KBA) ne sont pas enregistrées.
 
 ## Cas particuliers

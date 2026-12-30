@@ -3,9 +3,9 @@
 ## Current system
 Since 1992, civilian license plates have carried a three-digit LGA code. From 1992 to 2011 it was at the bottom (`AB123-CDE`, `position: suffix`). Since the changeover in 2011, the same code has appeared at the front (`ABC-123DE`, `position: prefix`). The state appears as a name and slogan on the sign, not as its own regional code in the current civil format.
 
-Nigeria has 36 states and the Federal Capital Territory, together with 768 Local Government Areas and 6 Area Councils. The dataset contains these 774 codes plus three other FCT approval codes: RSH Karshi, RBC Rubochi and YAB Yaba. These three are not one of the six statutory Area Councils.
+Nigeria has 36 states and the Federal Capital Territory, together with 768 Local Government Areas and 6 Area Councils. The dataset contains these 774 codes plus three other FCT registration codes: RSH Karshi, RBC Rubochi and YAB Yaba. These three are not one of the six statutory Area Councils.
 
-`region_name` is the English LGA name. `parent_region` is the state or Federal Capital Territory. Where lists assign the same code to different LGAs, the occupied main town decides: Agbor = Ika South, Owa-Oyibu = Ika North East, Odo Ere = Yagba West, Isanlu = Yagba East, Eruwa = Ibarapa East, Igbo-Ora = Ibarapa Central, Ayete = Ibarapa North, Akure = Akure South, Ikare = Akoko North-East, Oka Akoko = Akoko South-West, Isua = Akoko South-East.
+`region_name` is the English LGA name. `parent_region` is the state or Federal Capital Territory. Where lists assign the same code to different LGAs, the documented main town decides: Agbor = Ika South, Owa-Oyibu = Ika North East, Odo Ere = Yagba West, Isanlu = Yagba East, Eruwa = Ibarapa East, Igbo-Ora = Ibarapa Central, Ayete = Ibarapa North, Akure = Akure South, Ikare = Akoko North-East, Oka Akoko = Akoko South-West, Isua = Akoko South-East.
 
 ## Different collection lists
 A second list family swaps letters or the assignment for several LGAs. The code that the license plate list from 2010 and the directory from 2026 use together has been adopted, provided that the main town matches it. The different codes are not listed as separate entries:
@@ -21,12 +21,12 @@ Reused codes:
 - KRF: 2010 Kurfi in Katsina, today Kirfi in Bauchi. Kurfi wears KUF.
 - SHM: 2010 Shomolu in Lagos, today Shongom in Gombe. Shomolu wears SMK.
 
-Before 1992 there were regional and city codes. Occupied and recorded are LA Lagos, ON Onitsha, BYA Jos, WD Ondo, ENC Enugu, OY and YY for Oyo, BD and BB for Bendel or Benin City and D for Ikorodu.
+Before 1992 there were regional and city codes. Documented and recorded are LA Lagos, ON Onitsha, BYA Jos, WD Ondo, ENC Enugu, OY and YY for Oyo, BD and BB for Bendel or Benin City and D for Ikorodu.
 
 ## Not recorded
-- Government, military, police, diplomatic, consular and merchant license plates.
+- Government, military, police, diplomatic, consular and dealer license plates.
 - Personalized license plates.
-- The indication BA and LA in a Wikipedia table is not adopted as a separate civil code; the state appears as the name on the sign in the current format.
+- The indication BA and LA in a Wikipedia table is not adopted as a separate civil code; the state appears as the name on the plate in the current format.
 
 ## Gaps
 - A complete code list is missing before 1992. Not adopted: OO, only assumed to be Abuja; Z, just because a vehicle was photographed in Zaria; WAC, described as an Oyo license plate but not resolved as a location code; OG…E for Ake Abeokuta, because the region and place letters are only used together; LAB, without resolution.

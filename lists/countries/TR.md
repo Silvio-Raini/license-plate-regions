@@ -12,7 +12,7 @@
 
 **System:** `34 ABC 123`. The first two digits are the province number (01-81), position `prefix`.
 
-**Special features**
+**Special features:**
 - 01-67 follow the alphabet, 68-81 are provinces founded later.
 - Letter blocks for individual districts are not recorded as separate codes.
 
@@ -24,7 +24,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
 - https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
 
 ## Codes
 

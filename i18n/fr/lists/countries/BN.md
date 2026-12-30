@@ -24,16 +24,16 @@ Seules les deux lettres de bureau historiques utilisées `B` et `K`, toutes deux
 
 # Sources BN
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Brunei
-- -https://www.agc.gov.bn/wp-content/uploads/2026/07/CAP-68-RG-14-2022-ED-ROAD-TRAFFIC-IDENTIFICATION-MARKS-REGULATIONS.pdf
-- -https://globallicenseplates.com/en/countries/brunei/
-- -https://globallicenseplates.com/en/countries/brunei/region-codes/
-- -https://openvan.camp/en/license-plates/brunei
-- -https://grokipedia.com/page/Vehicle_registration_plates_of_Brunei
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Brunei
+- https://www.agc.gov.bn/wp-content/uploads/2026/07/CAP-68-RG-14-2022-ED-ROAD-TRAFFIC-IDENTIFICATION-MARKS-REGULATIONS.pdf
+- https://globallicenseplates.com/en/countries/brunei/
+- https://globallicenseplates.com/en/countries/brunei/region-codes/
+- https://openvan.camp/en/license-plates/brunei
+- https://grokipedia.com/page/Vehicle_registration_plates_of_Brunei
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Brunei-Muara | Brunei | non | Historiquement jusqu'en 2006 : Bureau d'admission Brunei-Muara. La lettre est assignée plus loin, sans référence à la région. |
-| K | prefix | letters | Belait | Brunei | non | Historiquement jusqu'en 2006 : Kuala Belait Admissions Office. KA à KH exclusivement là-bas; de KJ aussi Bandar Seri Begawan. |
+| B | prefix | letters | Brunei-Muara | Brunei | non | Historique jusqu'en 2006 : bureau d'immatriculation de Brunei-Muara. La lettre continue d'être émise, sans référence régionale. |
+| K | prefix | letters | Belait | Brunei | non | Historique jusqu'en 2006 : bureau d'immatriculation de Kuala Belait. KA à KH exclusivement là-bas ; à partir de KJ aussi Bandar Seri Begawan. |

@@ -8,6 +8,6 @@
 
 **No registrado:**
 - Las Islas Georgias del Sur y Sandwich del Sur tienen su propio código ISO GS.
-- Gaja describe carteles que dicen “ISLAS MALVINAS” y los fecha en la ocupación argentina de 1982-1985. La ocupación terminó en junio de 1982; por lo tanto, no se ha adoptado la datación. De todos modos, tales señales no serían códigos regionales.
+- Gaja describe placas que dicen “ISLAS MALVINAS” y los fecha en la ocupación argentina de 1982-1985. La ocupación terminó en junio de 1982; por lo tanto, no se ha adoptado la datación. De todos modos, tales placas no serían códigos regionales.
 
-**Lagunas:** La página oficial de admisiones describe las tarifas y los formularios, no el formato de los personajes. El formato está basado en Wikipedia, plateatlas, Danplate y Gaja.
+**Lagunas:** La página oficial de matriculaciones describe las tarifas y los formularios, no el formato de los caracteres. El formato está basado en Wikipedia, plateatlas, Danplate y Gaja.

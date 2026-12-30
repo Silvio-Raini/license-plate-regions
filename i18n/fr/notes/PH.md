@@ -18,8 +18,8 @@ Depuis la série 2018, la première lettre des voitures particulières indique l
 - Autocollants de conduction.
 
 ## Lacunes
-- La série 2014 a imprimé la région ci-dessous ; Seules NCR et REGION 12 sont documentées photographiquement. L'orthographe exacte des autres régions (par exemple RÉGION 1, CAR, RÉGION 4A) n'a pas été vérifiée sur une photo de panneau et n'est donc pas incluse.
-- La liste complète des indicatifs régionaux 1933-1960 est manquante ; Seule Manille = 1 est occupée.
-- Les noms de lieux au bas des panneaux jusqu'en 1976 et les préfixes de lieux tels que PS pour Pasay ne sont pas entièrement documentés.
+- La série 2014 a imprimé la région ci-dessous ; Seules NCR et REGION 12 sont documentées photographiquement. L'orthographe exacte des autres régions (par exemple RÉGION 1, CAR, RÉGION 4A) n'a pas été vérifiée sur une photo de plaque et n'est donc pas incluse.
+- La liste complète des indicatifs régionaux 1933-1960 est manquante ; Seule Manille = 1 est attestée.
+- Les noms de lieux au bas des plaques jusqu'en 1976 et les préfixes de lieux tels que PS pour Pasay ne sont pas entièrement documentés.
 - Les sources formulent différemment si W s'applique actuellement également aux voitures dans le centre de Luzon. AutoIndustriya (2023) mentionne W aux côtés de C et R pour la région 3 ; le Wikipedia anglais décrit la nouvelle allocation pour les motos. L'inscription est active, la classe de véhicule reste ouverte.
 - Pour les motos, la lettre de région n'est pas toujours au début (formats comme 123ABC). Les entrées sont répertoriées comme `prefix` car le format de voiture ABC 1234 a la lettre à l'avant ; Wikipédia dit que sur les motos, la première lettre compte quelle que soit sa position.

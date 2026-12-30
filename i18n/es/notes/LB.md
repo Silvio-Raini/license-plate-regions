@@ -1,7 +1,7 @@
 # Líbano (LB)
 
 ## Sistema actual
-Desde 1998, el signo privado comienza con una letra latina de la oficina de admisión. La guía ROADPOL también muestra la letra árabe. La letra latina está en el conjunto de datos, la árabe es `notes`, por lo que la fuente lo menciona.
+Desde 1998, la placa privada comienza con una letra latina de la oficina de matriculación. La guía ROADPOL también muestra la letra árabe. La letra latina está en el conjunto de datos, la árabe es `notes`, por lo que la fuente lo menciona.
 
 ## Conjunto de datos
 - Activo: `B` Beirut, `Y` Aley, `G` Jounieh, `N` Nabatäa, `O` Ouzai, `S` Sidón, `T` Trípoli, `Z` Zahle.

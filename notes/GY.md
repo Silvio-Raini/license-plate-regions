@@ -4,6 +4,6 @@
 
 **Historical:** No regional license plate codes were found for British Guiana either. Therefore `[]`.
 
-**Special Cases:** Diplomats `DPL`/`DC`, Defense `DFB` and State Pool `CRG` are not geographical.
+**Special cases:** Diplomats `DPL`/`DC`, Defense `DFB` and State Pool `CRG` are not geographical.
 
-**Gaps:** It is not documented whether previous series ever showed a location on the sign. The serial letters indicate the time and not the region.
+**Gaps:** It is not documented whether previous series ever showed a location on the plate. The serial letters indicate the time and not the region.

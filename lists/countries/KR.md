@@ -10,9 +10,9 @@
 
 # South Korea (KR)
 
-**Current:** Private vehicles have not had any regional information since 2004. Only yellow plates on commercial vehicles (excluding rental cars) continue to bear one of the 17 provincial and city codes (`is_active: true`). Older private signs with the region are still on the road.
+**Current:** Private vehicles have not had any regional information since 2004. Only yellow plates on commercial vehicles (excluding rental cars) continue to bear one of the 17 provincial and city codes (`is_active: true`). Older private plates with the region are still on the road.
 
-**Motorcycles:** Province and district signs (e.g. 서울 강남; unit 시/군/구 omitted). Since March 20, 2026, nationwide signs without a region; the old format only exists in exceptional cases. That's why all `is_active: false`. 세종 has no district suffix and is only available as a province abbreviation in the JSON. The list of 229 districts is checked against Namuwiki and the Korean Wikipedia.
+**Motorcycles:** Province and district plates (e.g. 서울 강남; unit 시/군/구 omitted). Since March 20, 2026, nationwide plates without a region; the old format only exists in exceptional cases. That's why all `is_active: false`. 세종 has no district suffix and is only available as a province abbreviation in the JSON. The list of 229 districts is checked against Namuwiki and the Korean Wikipedia.
 
 **Special cases:**
 - Gwangju and South Jeolla have formed Jeonnam-Gwangju since July 1, 2026. The license plate announcement continues 광주 and 전남; a new abbreviation has not been specified.
@@ -21,8 +21,8 @@
 
 **Gaps:**
 - Historical district names: The renamings from 1984 to 1994 (except through city surveys from 1986 to 1989) are not completely recorded, e.g. E.g. 춘성, 원성, 천원, 의창.
-- For historical motorcycle plates, the spelling is derived from today's rule. Some old signs also had 시/군/구.
-- Signs before 1973 are not evaluated.
+- For historical motorcycle plates, the spelling is derived from today's rule. Some old plates also had 시/군/구.
+- Plates before 1973 are not evaluated.
 - Military (including US armed forces) and diplomats are left out.
 
 ## Sources
@@ -47,23 +47,23 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 서울 | prefix | letters | Seoul | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 부산 | prefix | letters | Busan | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 대구 | prefix | letters | Daegu | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 인천 | prefix | letters | Incheon | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
+| 서울 | prefix | letters | Seoul | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 부산 | prefix | letters | Busan | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 대구 | prefix | letters | Daegu | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 인천 | prefix | letters | Incheon | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
 | 광주 | prefix | letters | Gwangju | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. Part of Jeonnam-Gwangju since July 1, 2026; the license plate announcement continues 광주. |
-| 대전 | prefix | letters | Daejeon | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 울산 | prefix | letters | Ulsan | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 세종 | prefix | letters | Sejong | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. Since July 1, 2012. Even on motorcycle signs without district names. |
-| 경기 | prefix | letters | Gyeonggi-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 강원 | prefix | letters | Gangwon | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles until 2003. Officially special autonomous province of Gangwon since 2023. |
-| 충북 | prefix | letters | Chungcheongbuk-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 충남 | prefix | letters | Chungcheongnam-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 전북 | prefix | letters | Jeonbuk | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles until 2003. Officially since 2024 Jeonbuk Special Autonomous Province. |
+| 대전 | prefix | letters | Daejeon | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 울산 | prefix | letters | Ulsan | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 세종 | prefix | letters | Sejong | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles up to 2003. Since July 1, 2012. Even on motorcycle plates without district names. |
+| 경기 | prefix | letters | Gyeonggi-do | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 강원 | prefix | letters | Gangwon | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. Officially special autonomous province of Gangwon since 2023. |
+| 충북 | prefix | letters | Chungcheongbuk-do | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 충남 | prefix | letters | Chungcheongnam-do | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 전북 | prefix | letters | Jeonbuk | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. Officially since 2024 Jeonbuk Special Autonomous Province. |
 | 전남 | prefix | letters | Jeollanam-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. Part of Jeonnam-Gwangju since July 1, 2026; the license plate announcement continues 전남. |
-| 경북 | prefix | letters | Gyeongsangbuk-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 경남 | prefix | letters | Gyeongsangnam-do | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
-| 제주 | prefix | letters | Jeju | Südkorea | yes | Yellow signs of commercial vehicles; also on old private vehicles up to 2003. |
+| 경북 | prefix | letters | Gyeongsangbuk-do | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 경남 | prefix | letters | Gyeongsangnam-do | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
+| 제주 | prefix | letters | Jeju | Südkorea | yes | Yellow plates of commercial vehicles; also on old private vehicles until 2003. |
 | 서울 강남 | prefix | letters | Gangnam-gu | Seoul | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
 | 서울 강동 | prefix | letters | Gangdong-gu | Seoul | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
 | 서울 강북 | prefix | letters | Gangbuk-gu | Seoul | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
@@ -293,46 +293,46 @@
 | 강원 횡성 | prefix | letters | Hoengseong-gun | Gangwon | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
 | 제주 제주 | prefix | letters | Jeju-si | Jeju | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
 | 제주 서귀포 | prefix | letters | Seogwipo-si | Jeju | no | Motorcycles only. Expiring: since March 20, 2026 only in exceptional cases if the new format does not fit. |
-| 인천 중 | prefix | letters | Jung-gu | Incheon | no | Historical motorcycle sign. District until June 30, 2026. |
-| 인천 동 | prefix | letters | Dong-gu | Incheon | no | Historical motorcycle sign. District until June 30, 2026. |
-| 인천 서 | prefix | letters | Seo-gu | Incheon | no | Historical motorcycle sign. Since July 1, 2026 it has been called Seohae-gu (서해). |
-| 인천 남 | prefix | letters | Nam-gu | Incheon | no | Historical motorcycle sign. Since July 1, 2018 it has been called Michuhol-gu (미추홀). |
-| 인천 북 | prefix | letters | Buk-gu | Incheon | no | Historical motorcycle sign. Divided into Bupyeong-gu and Gyeyang-gu in 1995. |
-| 경북 군위 | prefix | letters | Gunwi-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. With Daegu since July 1st, 2023. |
-| 충북 청원 | prefix | letters | Cheongwon-gun | Chungcheongbuk-do | no | Historical motorcycle sign. Opened in Cheongju in 2014. |
-| 충남 연기 | prefix | letters | Yeongi-gun | Chungcheongnam-do | no | Historical motorcycle sign. Founded in Sejong in 2012. |
-| 경남 마산 | prefix | letters | Masan-si | Gyeongsangnam-do | no | Historical motorcycle sign. Established in Changwon in 2010. |
-| 경남 진해 | prefix | letters | Jinhae-si | Gyeongsangnam-do | no | Historical motorcycle sign. Established in Changwon in 2010. |
-| 제주 북제주 | prefix | letters | Bukjeju-gun | Jeju | no | Historical motorcycle sign. Established in Jeju-si in 2006. |
-| 제주 남제주 | prefix | letters | Namjeju-gun | Jeju | no | Historical motorcycle sign. Established in Seogwipo-si in 2006. |
-| 전남 여천 | prefix | letters | Yeocheon-si / Yeocheon-gun | Jeollanam-do | no | Historical motorcycle sign. Founded in Yeosu in 1998. |
-| 경기 미금 | prefix | letters | Migeum-si | Gyeonggi-do | no | Historical motorcycle sign. Founded in Namyangju in 1995. |
-| 경기 송탄 | prefix | letters | Songtan-si | Gyeonggi-do | no | Historical motorcycle sign. Founded in Pyeongtaek in 1995. |
-| 강원 명주 | prefix | letters | Myeongju-gun | Gangwon | no | Historical motorcycle sign. Incorporated into Gangneung in 1995. |
-| 충북 중원 | prefix | letters | Jungwon-gun | Chungcheongbuk-do | no | Historical motorcycle sign. Established in Chungju in 1995. |
-| 충남 대천 | prefix | letters | Daecheon-si | Chungcheongnam-do | no | Historical motorcycle sign. Founded in Boryeong in 1995. |
-| 충남 온양 | prefix | letters | Onyang-si | Chungcheongnam-do | no | Historical motorcycle sign. Founded in Asan in 1995. |
-| 전북 이리 | prefix | letters | Iri-si | Jeollabuk-do | no | Historical motorcycle sign. Founded in Iksan in 1995. |
-| 전북 정주 | prefix | letters | Jeongju-si | Jeollabuk-do | no | Historical motorcycle sign. Founded in Jeongeup in 1995. |
-| 전북 옥구 | prefix | letters | Okgu-gun | Jeollabuk-do | no | Historical motorcycle sign. Founded in Gunsan in 1995. |
-| 전남 승주 | prefix | letters | Seungju-gun | Jeollanam-do | no | Historical motorcycle sign. Founded in Suncheon in 1995. |
-| 전남 동광양 | prefix | letters | Donggwangyang-si | Jeollanam-do | no | Historical motorcycle sign. Established in Gwangyang in 1995. |
-| 경북 점촌 | prefix | letters | Jeomchon-si | Gyeongsangbuk-do | no | Historical motorcycle sign. Founded in Mungyeong in 1995. |
-| 경북 영일 | prefix | letters | Yeongil-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. Founded in Pohang in 1995. |
-| 경북 선산 | prefix | letters | Seonsan-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. Merged into Gumi in 1995. |
-| 경북 영풍 | prefix | letters | Yeongpung-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. Established in Yeongju in 1995. |
-| 경북 금릉 | prefix | letters | Geumneung-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. Founded in Gimcheon in 1995. |
-| 경남 충무 | prefix | letters | Chungmu-si | Gyeongsangnam-do | no | Historical motorcycle sign. Founded in Tongyeong in 1995. |
-| 경남 삼천포 | prefix | letters | Samcheonpo-si | Gyeongsangnam-do | no | Historical motorcycle sign. Incorporated into Sacheon in 1995. |
-| 경남 장승포 | prefix | letters | Jangseungpo-si | Gyeongsangnam-do | no | Historical motorcycle sign. Incorporated into Geoje in 1995. |
-| 경남 진양 | prefix | letters | Jinyang-gun | Gyeongsangnam-do | no | Historical motorcycle sign. Founded in Jinju in 1995. |
-| 경남 울산 | prefix | letters | Ulsan-si | Gyeongsangnam-do | no | Historical motorcycle sign. Own metropolitan city since 1997. |
-| 경남 울주 | prefix | letters | Ulju-gun | Gyeongsangnam-do | no | Historical motorcycle sign. Founded in 1995 in the city of Ulsan. |
-| 경북 달성 | prefix | letters | Dalseong-gun | Gyeongsangbuk-do | no | Historical motorcycle sign. With Daegu since 1995. |
-| 경기 강화 | prefix | letters | Ganghwa-gun | Gyeonggi-do | no | Historical motorcycle sign. With Incheon since 1995. |
-| 경기 옹진 | prefix | letters | Ongjin-gun | Gyeonggi-do | no | Historical motorcycle sign. With Incheon since 1995. |
-| 전남 광산 | prefix | letters | Gwangsan-gun | Jeollanam-do | no | Historical motorcycle sign. With Gwangju since 1988. |
-| 전남 송정 | prefix | letters | Songjeong-si | Jeollanam-do | no | Historical motorcycle sign. With Gwangju since 1988. |
-| 충남 대덕 | prefix | letters | Daedeok-gun | Chungcheongnam-do | no | Historical motorcycle sign. With Daejeon since 1989. |
-| 충남 대전 | prefix | letters | Daejeon-si | Chungcheongnam-do | no | Historical motorcycle sign. Daejeon has been its own city since 1989. |
-| 전남 광주 | prefix | letters | Gwangju-si | Jeollanam-do | no | Historical motorcycle sign. Gwangju has been its own city since 1986. |
+| 인천 중 | prefix | letters | Jung-gu | Incheon | no | Historical motorcycle plate. District until June 30, 2026. |
+| 인천 동 | prefix | letters | Dong-gu | Incheon | no | Historical motorcycle plate. District until June 30, 2026. |
+| 인천 서 | prefix | letters | Seo-gu | Incheon | no | Historical motorcycle plate. Since July 1, 2026 it has been called Seohae-gu (서해). |
+| 인천 남 | prefix | letters | Nam-gu | Incheon | no | Historical motorcycle plate. Since July 1, 2018 it has been called Michuhol-gu (미추홀). |
+| 인천 북 | prefix | letters | Buk-gu | Incheon | no | Historical motorcycle plate. Divided into Bupyeong-gu and Gyeyang-gu in 1995. |
+| 경북 군위 | prefix | letters | Gunwi-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. With Daegu since July 1st, 2023. |
+| 충북 청원 | prefix | letters | Cheongwon-gun | Chungcheongbuk-do | no | Historical motorcycle plate. Opened in Cheongju in 2014. |
+| 충남 연기 | prefix | letters | Yeongi-gun | Chungcheongnam-do | no | Historical motorcycle plate. Founded in Sejong in 2012. |
+| 경남 마산 | prefix | letters | Masan-si | Gyeongsangnam-do | no | Historical motorcycle plate. Established in Changwon in 2010. |
+| 경남 진해 | prefix | letters | Jinhae-si | Gyeongsangnam-do | no | Historical motorcycle plate. Established in Changwon in 2010. |
+| 제주 북제주 | prefix | letters | Bukjeju-gun | Jeju | no | Historical motorcycle plate. Established in Jeju-si in 2006. |
+| 제주 남제주 | prefix | letters | Namjeju-gun | Jeju | no | Historical motorcycle plate. Established in Seogwipo-si in 2006. |
+| 전남 여천 | prefix | letters | Yeocheon-si / Yeocheon-gun | Jeollanam-do | no | Historical motorcycle plate. Founded in Yeosu in 1998. |
+| 경기 미금 | prefix | letters | Migeum-si | Gyeonggi-do | no | Historical motorcycle plate. Founded in Namyangju in 1995. |
+| 경기 송탄 | prefix | letters | Songtan-si | Gyeonggi-do | no | Historical motorcycle plate. Founded in Pyeongtaek in 1995. |
+| 강원 명주 | prefix | letters | Myeongju-gun | Gangwon | no | Historical motorcycle plate. Incorporated into Gangneung in 1995. |
+| 충북 중원 | prefix | letters | Jungwon-gun | Chungcheongbuk-do | no | Historical motorcycle plate. Established in Chungju in 1995. |
+| 충남 대천 | prefix | letters | Daecheon-si | Chungcheongnam-do | no | Historical motorcycle plate. Founded in Boryeong in 1995. |
+| 충남 온양 | prefix | letters | Onyang-si | Chungcheongnam-do | no | Historical motorcycle plate. Founded in Asan in 1995. |
+| 전북 이리 | prefix | letters | Iri-si | Jeollabuk-do | no | Historical motorcycle plate. Founded in Iksan in 1995. |
+| 전북 정주 | prefix | letters | Jeongju-si | Jeollabuk-do | no | Historical motorcycle plate. Founded in Jeongeup in 1995. |
+| 전북 옥구 | prefix | letters | Okgu-gun | Jeollabuk-do | no | Historical motorcycle plate. Founded in Gunsan in 1995. |
+| 전남 승주 | prefix | letters | Seungju-gun | Jeollanam-do | no | Historical motorcycle plate. Founded in Suncheon in 1995. |
+| 전남 동광양 | prefix | letters | Donggwangyang-si | Jeollanam-do | no | Historical motorcycle plate. Established in Gwangyang in 1995. |
+| 경북 점촌 | prefix | letters | Jeomchon-si | Gyeongsangbuk-do | no | Historical motorcycle plate. Founded in Mungyeong in 1995. |
+| 경북 영일 | prefix | letters | Yeongil-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. Founded in Pohang in 1995. |
+| 경북 선산 | prefix | letters | Seonsan-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. Merged into Gumi in 1995. |
+| 경북 영풍 | prefix | letters | Yeongpung-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. Established in Yeongju in 1995. |
+| 경북 금릉 | prefix | letters | Geumneung-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. Founded in Gimcheon in 1995. |
+| 경남 충무 | prefix | letters | Chungmu-si | Gyeongsangnam-do | no | Historical motorcycle plate. Founded in Tongyeong in 1995. |
+| 경남 삼천포 | prefix | letters | Samcheonpo-si | Gyeongsangnam-do | no | Historical motorcycle plate. Incorporated into Sacheon in 1995. |
+| 경남 장승포 | prefix | letters | Jangseungpo-si | Gyeongsangnam-do | no | Historical motorcycle plate. Incorporated into Geoje in 1995. |
+| 경남 진양 | prefix | letters | Jinyang-gun | Gyeongsangnam-do | no | Historical motorcycle plate. Founded in Jinju in 1995. |
+| 경남 울산 | prefix | letters | Ulsan-si | Gyeongsangnam-do | no | Historical motorcycle plate. Own metropolitan city since 1997. |
+| 경남 울주 | prefix | letters | Ulju-gun | Gyeongsangnam-do | no | Historical motorcycle plate. Founded in 1995 in the city of Ulsan. |
+| 경북 달성 | prefix | letters | Dalseong-gun | Gyeongsangbuk-do | no | Historical motorcycle plate. With Daegu since 1995. |
+| 경기 강화 | prefix | letters | Ganghwa-gun | Gyeonggi-do | no | Historical motorcycle plate. With Incheon since 1995. |
+| 경기 옹진 | prefix | letters | Ongjin-gun | Gyeonggi-do | no | Historical motorcycle plate. With Incheon since 1995. |
+| 전남 광산 | prefix | letters | Gwangsan-gun | Jeollanam-do | no | Historical motorcycle plate. With Gwangju since 1988. |
+| 전남 송정 | prefix | letters | Songjeong-si | Jeollanam-do | no | Historical motorcycle plate. With Gwangju since 1988. |
+| 충남 대덕 | prefix | letters | Daedeok-gun | Chungcheongnam-do | no | Historical motorcycle plate. With Daejeon since 1989. |
+| 충남 대전 | prefix | letters | Daejeon-si | Chungcheongnam-do | no | Historical motorcycle plate. Daejeon has been its own city since 1989. |
+| 전남 광주 | prefix | letters | Gwangju-si | Jeollanam-do | no | Historical motorcycle plate. Gwangju has been its own city since 1986. |

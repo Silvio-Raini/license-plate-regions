@@ -13,5 +13,5 @@
 - H: Wikipedia “Provincia de las Tierras Altas”, otras listas “Tierras Altas Occidentales”. El nombre de Wikipedia está en el conjunto de datos, la contradicción se anota en las notas.
 - W: Wikipedia “Provincia de Wewak”, otras listas “East Sepik”. También se anotó.
 - Enga: no se utiliza ninguna letra separada.
-- Los signos territoriales históricos TP (Territorio de Papúa), TNG (Territorio de Nueva Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe la posición exacta del cartel. Por lo tanto, no se registra como un objeto de código.
+- Los signos territoriales históricos TP (Territorio de Papúa), TNG (Territorio de Nueva Guinea) y TP&NG se mencionan en Wikipedia, pero allí no se describe la posición exacta de la placa. Por lo tanto, no se registra como un objeto de código.
 - La Serie Especial Bougainville ABA/ABB de 2010 es una serie promocional, no un código provincial adicional además de U.

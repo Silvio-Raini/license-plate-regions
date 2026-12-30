@@ -14,7 +14,7 @@
 
 ## Sistema actual
 - Desde 2013 `261-D-12345` (año, semestre, abreviatura, número de serie), antes desde 1987 `87-D-12345`. La abreviatura está en el medio (`embedded`).
-- 26 abreviaturas actuales. El nombre irlandés también está escrito en el cartel (en `notes`).
+- 26 abreviaturas actuales. El nombre irlandés también está escrito en la placa (en `notes`).
 - LK, TN, TS, WD: abolidos en 2014, pero seguirán utilizándose para las importaciones con registro inicial hasta 2013, por lo que `is_active: true`.
 - `parent_region` = provincia histórica (Leinster, Munster, Connacht, Ulster).
 
@@ -99,32 +99,32 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| C | embedded | letters | Cork | Munster | sí | Sistema actual (por ejemplo 261-C-123), señal dice “Corcaigh”. Ciudad y condado. |
-| CE | embedded | letters | County Clare | Munster | sí | El sistema actual (por ejemplo 261-CE-123), indica “Un Clár”. |
-| CN | embedded | letters | County Cavan | Ulster | sí | El sistema actual (por ejemplo 261-CN-123), indica “Un Cabhán”. |
-| CW | embedded | letters | County Carlow | Leinster | sí | El sistema actual (por ejemplo 261-CW-123), indica “Ceatharlach”. |
-| D | embedded | letters | Dublin | Leinster | sí | Sistema actual (por ejemplo 261-D-123), señal dice “Baile Átha Cliath”. Entire Dublin (ciudad y los tres condados). |
-| DL | embedded | letters | County Donegal | Ulster | sí | Sistema actual (por ejemplo 261-DL-123), se lee “Dún na nGall”. |
+| C | embedded | letters | Cork | Munster | sí | Sistema actual (por ejemplo 261-C-123), placa dice “Corcaigh”. Ciudad y condado. |
+| CE | embedded | letters | County Clare | Munster | sí | Sistema actual (p. ej. 261-CE-123), la placa lleva «An Clár». |
+| CN | embedded | letters | County Cavan | Ulster | sí | Sistema actual (p. ej. 261-CN-123), la placa lleva «An Cabhán». |
+| CW | embedded | letters | County Carlow | Leinster | sí | Sistema actual (p. ej. 261-CW-123), la placa lleva «Ceatharlach». |
+| D | embedded | letters | Dublin | Leinster | sí | Sistema actual (por ejemplo 261-D-123), placa dice “Baile Átha Cliath”. Entire Dublin (ciudad y los tres condados). |
+| DL | embedded | letters | County Donegal | Ulster | sí | Sistema actual (p. ej. 261-DL-123), la placa lleva «Dún na nGall». |
 | G | embedded | letters | Galway | Connacht | sí | El sistema actual (por ejemplo 261-G-123), se indica “Gaillimh”. Ciudad y condado. |
-| KE | embedded | letters | County Kildare | Leinster | sí | El sistema actual (por ejemplo, 261-KE-123), firma dice “Cill Dara”. |
-| KK | embedded | letters | County Kilkenny | Leinster | sí | Sistema actual (por ejemplo 261-KK-123), se indica “Cill Chainnigh”. |
-| KY | embedded | letters | County Kerry | Munster | sí | El sistema actual (por ejemplo 261-KY-123), indica “Ciarraí”. |
+| KE | embedded | letters | County Kildare | Leinster | sí | Sistema actual (p. ej. 261-KE-123), la placa lleva «Cill Dara». |
+| KK | embedded | letters | County Kilkenny | Leinster | sí | Sistema actual (p. ej. 261-KK-123), la placa lleva «Cill Chainnigh». |
+| KY | embedded | letters | County Kerry | Munster | sí | Sistema actual (p. ej. 261-KY-123), la placa lleva «Ciarraí». |
 | L | embedded | letters | Limerick | Munster | sí | El sistema actual (por ejemplo 261-L-123), se indica “Luimneach”. Ciudad y condado desde 2014; hasta 2013 sólo Ciudad de Limerick. |
-| LD | embedded | letters | County Longford | Leinster | sí | Sistema actual (por ejemplo 261-LD-123), signo dice “An Longfort”. |
-| LH | embedded | letters | County Louth | Leinster | sí | Sistema actual (por ejemplo, 261-LH-123), osos de señal “Lú”. |
-| LM | embedded | letters | County Leitrim | Connacht | sí | El sistema actual (por ejemplo, 261-LM-123), indica “Liatroim”. |
-| LS | embedded | letters | County Laois | Leinster | sí | El sistema actual (por ejemplo 261-LS-123), indica “Laois”. |
-| MH | embedded | letters | County Meath | Leinster | sí | El sistema actual (por ejemplo, 261-MH-123), indica “An Mhí”. |
-| MN | embedded | letters | County Monaghan | Ulster | sí | El sistema actual (por ejemplo, 261-MN-123), indica “Muineachán”. |
-| MO | embedded | letters | County Mayo | Connacht | sí | El sistema actual (por ejemplo, 261-MO-123), indica “Maigh Eo”. |
-| OY | embedded | letters | County Offaly | Leinster | sí | El sistema actual (por ejemplo, 261-OY-123), indica “Uíbh Fhailí”. |
-| RN | embedded | letters | County Roscommon | Connacht | sí | Sistema actual (por ejemplo, 261-RN-123), señal dice “Ros Comáin”. |
-| SO | embedded | letters | County Sligo | Connacht | sí | El sistema actual (por ejemplo, 261-SO-123), indica “Sligeach”. |
-| T | embedded | letters | County Tipperary | Munster | sí | Sistema actual (por ejemplo, 261-T-123), señal dice “Tiobraid Árann”. Desde 2014; reemplaza TN y TS. |
-| W | embedded | letters | Waterford | Munster | sí | Sistema actual (por ejemplo, 261-W-123), señal dice “Port Láirge”. Ciudad y Condado desde 2014; hasta 2013 sólo Waterford City. |
-| WH | embedded | letters | County Westmeath | Leinster | sí | Sistema actual (por ejemplo, 261-WH-123), señal dice “An Iarmhí”. |
-| WW | embedded | letters | County Wicklow | Leinster | sí | Sistema actual (por ejemplo, 261-WW-123), se indica “Cill Mhantáin”. |
-| WX | embedded | letters | County Wexford | Leinster | sí | Sistema actual (por ejemplo, 261-WX-123), señal dice “Loch Garman”. |
+| LD | embedded | letters | County Longford | Leinster | sí | Sistema actual (p. ej. 261-LD-123), la placa lleva «An Longfort». |
+| LH | embedded | letters | County Louth | Leinster | sí | Sistema actual (p. ej. 261-LH-123), la placa lleva «Lú». |
+| LM | embedded | letters | County Leitrim | Connacht | sí | Sistema actual (p. ej. 261-LM-123), la placa lleva «Liatroim». |
+| LS | embedded | letters | County Laois | Leinster | sí | Sistema actual (p. ej. 261-LS-123), la placa lleva «Laois». |
+| MH | embedded | letters | County Meath | Leinster | sí | Sistema actual (p. ej. 261-MH-123), la placa lleva «An Mhí». |
+| MN | embedded | letters | County Monaghan | Ulster | sí | Sistema actual (p. ej. 261-MN-123), la placa lleva «Muineachán». |
+| MO | embedded | letters | County Mayo | Connacht | sí | Sistema actual (p. ej. 261-MO-123), la placa lleva «Maigh Eo». |
+| OY | embedded | letters | County Offaly | Leinster | sí | Sistema actual (p. ej. 261-OY-123), la placa lleva «Uíbh Fhailí». |
+| RN | embedded | letters | County Roscommon | Connacht | sí | Sistema actual (p. ej. 261-RN-123), la placa lleva «Ros Comáin». |
+| SO | embedded | letters | County Sligo | Connacht | sí | Sistema actual (p. ej. 261-SO-123), la placa lleva «Sligeach». |
+| T | embedded | letters | County Tipperary | Munster | sí | Sistema actual (por ejemplo, 261-T-123), placa dice “Tiobraid Árann”. Desde 2014; reemplaza TN y TS. |
+| W | embedded | letters | Waterford | Munster | sí | Sistema actual (por ejemplo, 261-W-123), placa dice “Port Láirge”. Ciudad y Condado desde 2014; hasta 2013 sólo Waterford City. |
+| WH | embedded | letters | County Westmeath | Leinster | sí | Sistema actual (p. ej. 261-WH-123), la placa lleva «An Iarmhí». |
+| WW | embedded | letters | County Wicklow | Leinster | sí | Sistema actual (p. ej. 261-WW-123), la placa lleva «Cill Mhantáin». |
+| WX | embedded | letters | County Wexford | Leinster | sí | Sistema actual (p. ej. 261-WX-123), la placa lleva «Loch Garman». |
 | LK | embedded | letters | County Limerick | Munster | sí | Discontinued (system 1987–2013): desde 2014 sólo disponible para las importaciones con registro inicial hasta el 31 de diciembre de 2013. |
 | TN | embedded | letters | County Tipperary North Riding | Munster | sí | Discontinued (system 1987–2013): desde 2014 sólo disponible para las importaciones con registro inicial hasta el 31 de diciembre de 2013. |
 | TS | embedded | letters | County Tipperary South Riding | Munster | sí | Discontinued (system 1987–2013): desde 2014 sólo disponible para las importaciones con registro inicial hasta el 31 de diciembre de 2013. |

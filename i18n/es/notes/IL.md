@@ -1,7 +1,7 @@
 # Israel (IL)
 
 ## Sistema actual
-Desde julio de 2017, números de ocho dígitos sin código de región. Los dos últimos dígitos son el número de serie. ROADPOL escribe que no existe un código de región. Los residentes de los Altos del Golán anexados y los residentes palestinos de Jerusalén Este también reciben carteles amarillos israelíes. Los Altos del Golán y Jerusalén Este son controvertidos según el derecho internacional.
+Desde julio de 2017, números de ocho dígitos sin código de región. Los dos últimos dígitos son el número de serie. ROADPOL escribe que no existe un código de región. Los residentes de los Altos del Golán anexados y los residentes palestinos de Jerusalén Este también reciben placas amarillas israelíes. Los Altos del Golán y Jerusalén Este son controvertidos según el derecho internacional.
 
 ## Conjunto de datos
 Las 110 entradas son históricas.
@@ -11,7 +11,7 @@ Las 110 entradas son históricas.
 
 ## No registrado
 - `M` del mandato, policía `מ`, militar `צ`, diplomáticos, números postales como códigos propios.
-- El identificador del mandato en la transcripción hebrea o árabe: la fuente describe cambios ortográficos, no una forma de signo fija.
+- El identificador del mandato en la transcripción hebrea o árabe: la fuente describe cambios ortográficos, no una forma de placa fija.
 
 ## Lagunas
 - Para los números de seis dígitos 1961-1979, la Wikipedia hebrea sólo dice que el número dependía del distrito emisor, con referencia a la fuente: “Documento perdido”. La información de los coleccionistas sobre el primer dígito se contradice (0–5 versus 2–4 para Tel Aviv; 6 y 9 para Jerusalén; 7–9 versus 7–8 para Haifa). Estos números no están incluidos.

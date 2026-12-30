@@ -43,6 +43,6 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| CI | prefix | letters | Christmas Island | Weihnachtsinsel | sí | Desde 2003 prefijo de la serie general CI•1234. Arriba de la ISLA DE NAVIDAD, debajo del OCÉANO ÍNDICO AUSTRALIA. |
-| XI | prefix | letters | Christmas Island | Weihnachtsinsel | no | Histórico. Serie 1958 en formato XI-999; algunos carteles también decían ISLA DE NAVIDAD. dna.nl nombra XI sin fecha. |
+| CI | prefix | letters | Christmas Island | Weihnachtsinsel | sí | Desde 2003 prefijo de la serie general CI•1234. Arriba CHRISTMAS ISLAND, abajo INDIAN OCEAN AUSTRALIA. |
+| XI | prefix | letters | Christmas Island | Weihnachtsinsel | no | Histórico. Serie de 1958 en formato XI-999; algunas placas llevaban además CHRISTMAS ISLAND. dna.nl menciona XI sin fecha. |
 | CHRISTMAS ISLAND | prefix | letters | Christmas Island | Weihnachtsinsel | sí | Nombre de área en la parte superior de las placas de la serie de 1972 (solo números) y de la serie desde 2003. Prefijo de posición porque el esquema no reconoce una banda superior. |

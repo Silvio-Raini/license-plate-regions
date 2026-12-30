@@ -18,8 +18,8 @@ Since the 2018 series, the first letter of passenger cars has indicated the regi
 - Conduction stickers.
 
 ## Gaps
-- The 2014 series printed the region below; Only NCR and REGION 12 are documented photographically. The exact spelling of the other regions (e.g. REGION 1, CAR, REGION 4A) has not been checked on a sign photo and is therefore not included.
-- The complete list of area codes 1933-1960 is missing; Only Manila = 1 is occupied.
-- Place names at the bottom of signs until 1976 and place prefixes such as PS for Pasay are not fully documented.
+- The 2014 series printed the region below; Only NCR and REGION 12 are documented photographically. The exact spelling of the other regions (e.g. REGION 1, CAR, REGION 4A) has not been checked on a plate photo and is therefore not included.
+- The complete list of area codes 1933-1960 is missing; Only Manila = 1 is documented.
+- Place names at the bottom of plates until 1976 and place prefixes such as PS for Pasay are not fully documented.
 - Sources formulate differently whether W currently also applies to cars in Central Luzon. AutoIndustriya (2023) mentions W alongside C and R for Region 3; the English Wikipedia describes the new allocation for motorcycles. The entry is active, the vehicle class remains open.
 - For motorcycles, the region letter is not always at the beginning (formats like 123ABC). The entries are listed as `prefix` because the car format ABC 1234 has the letter at the front; Wikipedia says that on motorcycles the first letter counts regardless of its position.

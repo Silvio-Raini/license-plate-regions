@@ -13,7 +13,7 @@
 1 entry, active.
 
 - No sub-regions. G indicates Gibraltar (`G 1234 A` since 2001, previously `G 12345`).
-- There are also desired license plates without G.
+- There are also personalized license plates without G.
 - Not included: GG (former tourist/duty-free registration), GT (trailer), DLR (dealer).
 
 ## Sources
@@ -28,4 +28,4 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| G | prefix | letters | Gibraltar | Gibraltar | yes | Features all of Gibraltar; since 10/2001 format G 1234 A, also desired license plates with G. There are also desired license plates without G. |
+| G | prefix | letters | Gibraltar | Gibraltar | yes | Features all of Gibraltar; since 10/2001 format G 1234 A, also personalized license plates with G. There are also personalized license plates without G. |

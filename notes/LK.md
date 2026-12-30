@@ -1,6 +1,6 @@
 # Sri Lanka (LK)
 
-**Current:** Since the provincial letters were removed, new signs do not have a geographical code. The nine province abbreviations are therefore marked `is_active: false` in the data record. They are on the left under the coat of arms (`prefix`).
+**Current:** Since the provincial letters were removed, new plates do not have a geographical code. The nine province abbreviations are therefore marked `is_active: false` in the data record. They are on the left under the coat of arms (`prefix`).
 
 ## Elimination
 - Hirantha (checked December 28, 2026, source Sri Lanka Mirror, December 30, 2022): no provincial letters on vehicles registered after January 1, 2023.
@@ -16,5 +16,5 @@ CEYLON series (CL, EY, EL and other pairs), the character ශ්‍රී, fuel 
 
 ## Gaps
 - Complete list of district letters A to Z is missing.
-- Whether `SB` instead of `SG` was ever on signs is only stated in an unreliable directory page and is not recorded.
+- Whether `SB` instead of `SG` was ever on plates is only stated in an unreliable directory page and is not recorded.
 - The exact date from which provincial letters were no longer issued contradicts itself (2023 versus 2025).

@@ -8,6 +8,6 @@
 
 **Special features:** The code is at the end of trailer license plates. The records only contain the normal position `prefix`.
 
-**gaps**
+**Gaps:**
 - TVS (Titov Vrbas, supposedly a few days in 1991) is undocumented and not included in Wikipedia.
 - KK is only documented by de- and mk-Wikipedia.

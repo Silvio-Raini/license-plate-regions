@@ -11,7 +11,7 @@
 # India (IN)
 
 ## Current system
-Since July 1, 1989: two letters for state or union territory, then the Regional Transport Office number, serial letters and a four-digit number. Example on the sign: `MH 12 AB 1234`. Delhi writes the office number without a leading zero (`DL 1`). Andhra Pradesh has been issuing `AP 39` nationwide since 2019 and additionally `AP 40` since 2023.
+Since July 1, 1989: two letters for state or union territory, then the Regional Transport Office number, serial letters and a four-digit number. Example on the plate: `MH 12 AB 1234`. Delhi writes the office number without a leading zero (`DL 1`). Andhra Pradesh has been issuing `AP 39` nationwide since 2019 and additionally `AP 40` since 2023.
 
 `code` is the character string on the plate with spaces between letters and office number. `parent_region` of the state codes is “India”, for the official codes it is the state or the Union Territory.
 
@@ -228,124 +228,124 @@ Bharat Series (`BH`), Vintage Series (`VA`), Military, Diplomatic, Police, Gover
 | PU | prefix | letters | Punjab | Indien | no | Historical two-letter code before July 1, 1989. |
 | PY | prefix | letters | Puducherry | Indien | yes | Union Territory Code since July 1, 1989. |
 | RJ | prefix | letters | Rajasthan | Indien | yes | State code since July 1, 1989. |
-| RJA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (now RJ 02). |
-| RJB | prefix | letters | Banswara | Rajasthan | no | Historical three-letter code before 1989, assigned to Banswara (now RJ 03). |
+| RJA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (today RJ 02). |
+| RJB | prefix | letters | Banswara | Rajasthan | no | Historical three-letter code before 1989, assigned to Banswara (today RJ 03). |
 | RJB | prefix | letters | Sikar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sikar (today RJ 23). |
 | RJC | prefix | letters | Barmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Barmer (today RJ 04). |
-| RJD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (now RJ 05). |
-| RJE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (now RJ 06). |
-| RJF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (now RJ 07). |
-| RJG | prefix | letters | Bundi | Rajasthan | no | Historical three-letter code before 1989, assigned to Bundi (now RJ 08). |
-| RJH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (now RJ 09). |
-| RJI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (now RJ 10). |
-| RJJ | prefix | letters | Dungarpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Dungarpur (now RJ 12). |
-| RJK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RJL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RJM | prefix | letters | Jaisalmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaisalmer (now RJ 15). |
-| RJN | prefix | letters | Jalore | Rajasthan | no | Historical three-letter code before 1989, assigned to Jalore (now RJ 16). |
-| RJO | prefix | letters | Jhalawar | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhalawar (now RJ 17). |
-| RJP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (now RJ 18). |
-| RJQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RJR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RJS | prefix | letters | Nagaur | Rajasthan | no | Historical three-letter code before 1989, assigned to Nagaur (now RJ 21). |
+| RJD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (today RJ 05). |
+| RJE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (today RJ 06). |
+| RJF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (today RJ 07). |
+| RJG | prefix | letters | Bundi | Rajasthan | no | Historical three-letter code before 1989, assigned to Bundi (today RJ 08). |
+| RJH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (today RJ 09). |
+| RJI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (today RJ 10). |
+| RJJ | prefix | letters | Dungarpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Dungarpur (today RJ 12). |
+| RJK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RJL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RJM | prefix | letters | Jaisalmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaisalmer (today RJ 15). |
+| RJN | prefix | letters | Jalore | Rajasthan | no | Historical three-letter code before 1989, assigned to Jalore (today RJ 16). |
+| RJO | prefix | letters | Jhalawar | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhalawar (today RJ 17). |
+| RJP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (today RJ 18). |
+| RJQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RJR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RJS | prefix | letters | Nagaur | Rajasthan | no | Historical three-letter code before 1989, assigned to Nagaur (today RJ 21). |
 | RJT | prefix | letters | Pali | Rajasthan | no | Historical three-letter code before 1989, assigned to Pali (today RJ 22). |
-| RJU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (now RJ 25). |
-| RJW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (now RJ 24). |
-| RJX | prefix | letters | Tonk | Rajasthan | no | Historical three-letter code before 1989, assigned to Tonk (now RJ 26). |
-| RJY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
+| RJU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (today RJ 25). |
+| RJW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (today RJ 24). |
+| RJX | prefix | letters | Tonk | Rajasthan | no | Historical three-letter code before 1989, assigned to Tonk (today RJ 26). |
+| RJY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
 | RJZ | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
 | RN | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before July 1, 1989. |
-| RNA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (now RJ 02). |
-| RNB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RND | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNE | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNH | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNI | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNJ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RNK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RNL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNM | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RNN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RNO | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RNP | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RNR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RNS | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RNT | prefix | letters | Dholpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Dholpur (now RJ 11). |
-| RNU | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RNV | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
+| RNA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (today RJ 02). |
+| RNB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RND | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNE | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNH | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNI | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNJ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RNK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RNL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNM | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RNN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RNO | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RNP | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RNR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RNS | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RNT | prefix | letters | Dholpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Dholpur (today RJ 11). |
+| RNU | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RNV | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
 | RNW | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
-| RNX | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RNY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
+| RNX | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RNY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
 | RNZ | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
 | RP | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before July 1, 1989. |
 | RPA | prefix | letters | Pali | Rajasthan | no | Historical three-letter code before 1989, assigned to Pali (today RJ 22). |
-| RPB | prefix | letters | Banswara | Rajasthan | no | Historical three-letter code before 1989, assigned to Banswara (now RJ 03). |
+| RPB | prefix | letters | Banswara | Rajasthan | no | Historical three-letter code before 1989, assigned to Banswara (today RJ 03). |
 | RPC | prefix | letters | Pali | Rajasthan | no | Historical three-letter code before 1989, assigned to Pali (today RJ 22). |
-| RPD | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (now RJ 02). |
-| RPE | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RPF | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RPH | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RPI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (now RJ 10). |
-| RPI | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RPJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
-| RPK | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RPL | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RPM | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RPN | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RPO | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
-| RPP | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
+| RPD | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (today RJ 02). |
+| RPE | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RPF | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RPH | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RPI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (today RJ 10). |
+| RPI | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RPJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
+| RPK | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RPL | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RPM | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RPN | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RPO | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
+| RPP | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
 | RPZ | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
 | RR | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before July 1, 1989. |
-| RRA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (now RJ 02). |
-| RRB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
+| RRA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (today RJ 02). |
+| RRB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
 | RRB | prefix | letters | Sikar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sikar (today RJ 23). |
-| RRC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RRD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (now RJ 05). |
-| RRE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (now RJ 06). |
-| RRF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (now RJ 07). |
-| RRG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RRH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (now RJ 09). |
-| RRJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
-| RRK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RRL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RRM | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RRN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RRP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (now RJ 18). |
-| RRQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RRQ | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RRR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RRU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (now RJ 25). |
-| RRW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (now RJ 24). |
-| RRY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
+| RRC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RRD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (today RJ 05). |
+| RRE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (today RJ 06). |
+| RRF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (today RJ 07). |
+| RRG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RRH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (today RJ 09). |
+| RRJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
+| RRK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RRL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RRM | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RRN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RRP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (today RJ 18). |
+| RRQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RRQ | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RRR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RRU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (today RJ 25). |
+| RRW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (today RJ 24). |
+| RRY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
 | RRZ | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
 | RS | prefix | letters | Rajasthan | Indien | no | Historical two-letter code before July 1, 1989. |
-| RSA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (now RJ 02). |
-| RSB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
+| RSA | prefix | letters | Alwar | Rajasthan | no | Historical three-letter code before 1989, assigned to Alwar (today RJ 02). |
+| RSB | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
 | RSB | prefix | letters | Sikar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sikar (today RJ 23). |
-| RSC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RSD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (now RJ 05). |
-| RSE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (now RJ 06). |
-| RSF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (now RJ 07). |
-| RSG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RSH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (now RJ 09). |
-| RSI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (now RJ 10). |
-| RSJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
-| RSK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (now RJ 13). |
-| RSL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RSM | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
-| RSN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RSO | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RSP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (now RJ 18). |
-| RSQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (now RJ 19). |
-| RSR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (now RJ 20). |
-| RSS | prefix | letters | Nagaur | Rajasthan | no | Historical three-letter code before 1989, assigned to Nagaur (now RJ 21). |
-| RSU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (now RJ 25). |
-| RSW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (now RJ 24). |
-| RSX | prefix | letters | Tonk | Rajasthan | no | Historical three-letter code before 1989, assigned to Tonk (now RJ 26). |
-| RSY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (now RJ 27). |
+| RSC | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RSD | prefix | letters | Bharatpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Bharatpur (today RJ 05). |
+| RSE | prefix | letters | Bhilwara | Rajasthan | no | Historical three-letter code before 1989, assigned to Bhilwara (today RJ 06). |
+| RSF | prefix | letters | Bikaner | Rajasthan | no | Historical three-letter code before 1989, assigned to Bikaner (today RJ 07). |
+| RSG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RSH | prefix | letters | Chittorgarh | Rajasthan | no | Historical three-letter code before 1989, assigned to Chittorgarh (today RJ 09). |
+| RSI | prefix | letters | Churu | Rajasthan | no | Historical three-letter code before 1989, assigned to Churu (today RJ 10). |
+| RSJ | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
+| RSK | prefix | letters | Sri Ganganagar | Rajasthan | no | Historical three-letter code before 1989, assigned to Sri Ganganagar (today RJ 13). |
+| RSL | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RSM | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
+| RSN | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RSO | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RSP | prefix | letters | Jhunjhunu | Rajasthan | no | Historical three-letter code before 1989, assigned to Jhunjhunu (today RJ 18). |
+| RSQ | prefix | letters | Jodhpur | Rajasthan | no | Historical three-letter code before 1989, assigned to Jodhpur (today RJ 19). |
+| RSR | prefix | letters | Kota | Rajasthan | no | Historical three-letter code before 1989, assigned to Kota (today RJ 20). |
+| RSS | prefix | letters | Nagaur | Rajasthan | no | Historical three-letter code before 1989, assigned to Nagaur (today RJ 21). |
+| RSU | prefix | letters | Sawai Madhopur | Rajasthan | no | Historical three-letter code before 1989, assigned to Sawai Madhopur (today RJ 25). |
+| RSW | prefix | letters | Sirohi | Rajasthan | no | Historical three-letter code before 1989, assigned to Sirohi (today RJ 24). |
+| RSX | prefix | letters | Tonk | Rajasthan | no | Historical three-letter code before 1989, assigned to Tonk (today RJ 26). |
+| RSY | prefix | letters | Udaipur | Rajasthan | no | Historical three-letter code before 1989, assigned to Udaipur (today RJ 27). |
 | RSZ | prefix | letters | Ajmer | Rajasthan | no | Historical three-letter code before 1989, assigned to Ajmer (today RJ 01). |
 | SK | prefix | letters | Sikkim | Indien | yes | State code since July 1, 1989. |
 | SS | prefix | letters | Saurashtra State | Indien | no | Historical two-letter code before July 1, 1989. |
@@ -353,14 +353,14 @@ Bharat Series (`BH`), Vintage Series (`VA`), Military, Diplomatic, Police, Gover
 | TC | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before July 1, 1989. |
 | TC | prefix | letters | Travancore / Travancore-Cochin | Indien | no | Historical code up to 1956. TC also appears as the historical code of Tamil Nadu. |
 | TD | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before July 1, 1989. |
-| TG | prefix | letters | Telangana | Indien | yes | State code since March 12, 2024; previously awarded briefly in 2014 and replaced by TS. |
+| TG | prefix | letters | Telangana | Indien | yes | State code since March 12, 2024; previously assigned briefly in 2014 and replaced by TS. |
 | TL | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before July 1, 1989. |
 | TM | prefix | letters | Tamil Nadu | Indien | no | Historical two-letter code before July 1, 1989. |
 | TN | prefix | letters | Tamil Nadu | Indien | yes | State code since July 1, 1989. |
-| TPG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (now RJ 14). |
+| TPG | prefix | letters | Jaipur (South) | Rajasthan | no | Historical three-letter code before 1989, assigned to Jaipur (South) (today RJ 14). |
 | TR | prefix | letters | Tripura | Indien | yes | State code since July 1, 1989. |
 | TS | prefix | letters | Tamil Nadu | Indien | no | Historical code of Tamil Nadu before 1989. From 2014 to 2024, TS was the code of Telangana. |
-| TS | prefix | letters | Telangana | Indien | no | Historical June 18, 2014 to March 14, 2024; new approvals again carry TG. The office numbers remained the same. |
+| TS | prefix | letters | Telangana | Indien | no | Historical June 18, 2014 to March 14, 2024; new registrations again carry TG. The office numbers remained the same. |
 | UA | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical code of the United Provinces or Uttar Pradesh before 1989. From 2000 to 2007, UA was the code of Uttaranchal. |
 | UA | prefix | letters | Uttaranchal | Indien | no | Historical November 22, 2000 to October 31, 2007; replaced by UK after renaming. |
 | UG | prefix | letters | United Provinces / Uttar Pradesh | Indien | no | Historical two-letter code before July 1, 1989. |
@@ -1596,43 +1596,43 @@ Bharat Series (`BH`), Vintage Series (`VA`), Military, Diplomatic, Police, Gover
 | TR 06 | prefix | alphanumeric | Teliamura | Tripura | yes |  |
 | TR 07 | prefix | alphanumeric | Bishramganj | Tripura | yes |  |
 | TR 08 | prefix | alphanumeric | Santirbazar | Tripura | yes |  |
-| TS 01 | prefix | alphanumeric | Adilabad | Telangana | no | Historically until March 14, 2024; same office number as TG 01. Existing TS plates remain valid. |
-| TS 02 | prefix | alphanumeric | Karimnagar | Telangana | no | Historically until March 14, 2024; same office number as TG 02. Existing TS plates remain valid. |
-| TS 03 | prefix | alphanumeric | Warangal | Telangana | no | Historically until March 14, 2024; same office number as TG 03. Existing TS plates remain valid. |
-| TS 04 | prefix | alphanumeric | Khammam | Telangana | no | Historically until March 14, 2024; same office number as TG 04. Existing TS plates remain valid. |
-| TS 05 | prefix | alphanumeric | Nalgonda | Telangana | no | Historically until March 14, 2024; same office number as TG 05. Existing TS plates remain valid. |
-| TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | no | Historically until March 14, 2024; same office number as TG 06. Existing TS plates remain valid. |
-| TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | no | Historically until March 14, 2024; same office number as TG 07. Existing TS plates remain valid. |
-| TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | no | Historically until March 14, 2024; same office number as TG 08. Existing TS plates remain valid. |
-| TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | no | Historically until March 14, 2024; same office number as TG 09. Existing TS plates remain valid. |
-| TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | no | Historically until March 14, 2024; same office number as TG 10. Existing TS plates remain valid. |
-| TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | no | Historically until March 14, 2024; same office number as TG 11. Existing TS plates remain valid. |
-| TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | no | Historically until March 14, 2024; same office number as TG 12. Existing TS plates remain valid. |
-| TS 13 | prefix | alphanumeric | Tolichowki (Hyderabad) | Telangana | no | Historically until March 14, 2024; same office number as TG 13. Existing TS plates remain valid. |
-| TS 15 | prefix | alphanumeric | Sangareddy | Telangana | no | Historically until March 14, 2024; same office number as TG 15. Existing TS plates remain valid. |
-| TS 16 | prefix | alphanumeric | Nizamabad | Telangana | no | Historically until March 14, 2024; same office number as TG 16. Existing TS plates remain valid. |
-| TS 17 | prefix | alphanumeric | Kamareddy | Telangana | no | Historically until March 14, 2024; same office number as TG 17. Existing TS plates remain valid. |
-| TS 18 | prefix | alphanumeric | Nirmal | Telangana | no | Historically until March 14, 2024; same office number as TG 18. Existing TS plates remain valid. |
-| TS 19 | prefix | alphanumeric | Mancherial | Telangana | no | Historically until March 14, 2024; same office number as TG 19. Existing TS plates remain valid. |
-| TS 20 | prefix | alphanumeric | Asifabad | Telangana | no | Historically until March 14, 2024; same office number as TG 20. Existing TS plates remain valid. |
-| TS 21 | prefix | alphanumeric | Jagtial | Telangana | no | Historically until March 14, 2024; same office number as TG 21. Existing TS plates remain valid. |
-| TS 22 | prefix | alphanumeric | Peddapalli | Telangana | no | Historically until March 14, 2024; same office number as TG 22. Existing TS plates remain valid. |
-| TS 23 | prefix | alphanumeric | Sircilla | Telangana | no | Historically until March 14, 2024; same office number as TG 23. Existing TS plates remain valid. |
-| TS 24 | prefix | alphanumeric | Warangal | Telangana | no | Historically until March 14, 2024; same office number as TG 24. Existing TS plates remain valid. |
-| TS 25 | prefix | alphanumeric | Bhupalpalle | Telangana | no | Historically until March 14, 2024; same office number as TG 25. Existing TS plates remain valid. |
-| TS 26 | prefix | alphanumeric | Mahabubabad | Telangana | no | Historically until March 14, 2024; same office number as TG 26. Existing TS plates remain valid. |
-| TS 27 | prefix | alphanumeric | Jangaon | Telangana | no | Historically until March 14, 2024; same office number as TG 27. Existing TS plates remain valid. |
-| TS 28 | prefix | alphanumeric | Kothagudem | Telangana | no | Historically until March 14, 2024; same office number as TG 28. Existing TS plates remain valid. |
-| TS 29 | prefix | alphanumeric | Suryapet | Telangana | no | Historically until March 14, 2024; same office number as TG 29. Existing TS plates remain valid. |
-| TS 30 | prefix | alphanumeric | Bhuvanagiri | Telangana | no | Historically until March 14, 2024; same office number as TG 30. Existing TS plates remain valid. |
-| TS 31 | prefix | alphanumeric | Nagarkurnool | Telangana | no | Historically until March 14, 2024; same office number as TG 31. Existing TS plates remain valid. |
-| TS 32 | prefix | alphanumeric | Wanaparthy | Telangana | no | Historically until March 14, 2024; same office number as TG 32. Existing TS plates remain valid. |
-| TS 33 | prefix | alphanumeric | Gadwal | Telangana | no | Historically until March 14, 2024; same office number as TG 33. Existing TS plates remain valid. |
-| TS 34 | prefix | alphanumeric | Vikarabad | Telangana | no | Historically until March 14, 2024; same office number as TG 34. Existing TS plates remain valid. |
-| TS 35 | prefix | alphanumeric | Medak | Telangana | no | Historically until March 14, 2024; same office number as TG 35. Existing TS plates remain valid. |
-| TS 36 | prefix | alphanumeric | Siddipet | Telangana | no | Historically until March 14, 2024; same office number as TG 36. Existing TS plates remain valid. |
-| TS 37 | prefix | alphanumeric | Mulugu | Telangana | no | Historically until March 14, 2024; same office number as TG 37. Existing TS plates remain valid. |
-| TS 38 | prefix | alphanumeric | Narayanpet | Telangana | no | Historically until March 14, 2024; same office number as TG 38. Existing TS plates remain valid. |
+| TS 01 | prefix | alphanumeric | Adilabad | Telangana | no | Historical until 14 March 2024; same office number as TG 01. Existing TS plates remain valid. |
+| TS 02 | prefix | alphanumeric | Karimnagar | Telangana | no | Historical until 14 March 2024; same office number as TG 02. Existing TS plates remain valid. |
+| TS 03 | prefix | alphanumeric | Warangal | Telangana | no | Historical until 14 March 2024; same office number as TG 03. Existing TS plates remain valid. |
+| TS 04 | prefix | alphanumeric | Khammam | Telangana | no | Historical until 14 March 2024; same office number as TG 04. Existing TS plates remain valid. |
+| TS 05 | prefix | alphanumeric | Nalgonda | Telangana | no | Historical until 14 March 2024; same office number as TG 05. Existing TS plates remain valid. |
+| TS 06 | prefix | alphanumeric | Mahbubnagar | Telangana | no | Historical until 14 March 2024; same office number as TG 06. Existing TS plates remain valid. |
+| TS 07 | prefix | alphanumeric | Attapur (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 07. Existing TS plates remain valid. |
+| TS 08 | prefix | alphanumeric | Medchal (Hyderabad)* | Telangana | no | Historical until 14 March 2024; same office number as TG 08. Existing TS plates remain valid. |
+| TS 09 | prefix | alphanumeric | TG-09-P of Hyderabad Central RTO is specifically used for Telangana Police ve | Telangana | no | Historical until 14 March 2024; same office number as TG 09. Existing TS plates remain valid. |
+| TS 10 | prefix | alphanumeric | Secunderabad (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 10. Existing TS plates remain valid. |
+| TS 11 | prefix | alphanumeric | Malakpet (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 11. Existing TS plates remain valid. |
+| TS 12 | prefix | alphanumeric | Kishanbagh (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 12. Existing TS plates remain valid. |
+| TS 13 | prefix | alphanumeric | Tolichowki (Hyderabad) | Telangana | no | Historical until 14 March 2024; same office number as TG 13. Existing TS plates remain valid. |
+| TS 15 | prefix | alphanumeric | Sangareddy | Telangana | no | Historical until 14 March 2024; same office number as TG 15. Existing TS plates remain valid. |
+| TS 16 | prefix | alphanumeric | Nizamabad | Telangana | no | Historical until 14 March 2024; same office number as TG 16. Existing TS plates remain valid. |
+| TS 17 | prefix | alphanumeric | Kamareddy | Telangana | no | Historical until 14 March 2024; same office number as TG 17. Existing TS plates remain valid. |
+| TS 18 | prefix | alphanumeric | Nirmal | Telangana | no | Historical until 14 March 2024; same office number as TG 18. Existing TS plates remain valid. |
+| TS 19 | prefix | alphanumeric | Mancherial | Telangana | no | Historical until 14 March 2024; same office number as TG 19. Existing TS plates remain valid. |
+| TS 20 | prefix | alphanumeric | Asifabad | Telangana | no | Historical until 14 March 2024; same office number as TG 20. Existing TS plates remain valid. |
+| TS 21 | prefix | alphanumeric | Jagtial | Telangana | no | Historical until 14 March 2024; same office number as TG 21. Existing TS plates remain valid. |
+| TS 22 | prefix | alphanumeric | Peddapalli | Telangana | no | Historical until 14 March 2024; same office number as TG 22. Existing TS plates remain valid. |
+| TS 23 | prefix | alphanumeric | Sircilla | Telangana | no | Historical until 14 March 2024; same office number as TG 23. Existing TS plates remain valid. |
+| TS 24 | prefix | alphanumeric | Warangal | Telangana | no | Historical until 14 March 2024; same office number as TG 24. Existing TS plates remain valid. |
+| TS 25 | prefix | alphanumeric | Bhupalpalle | Telangana | no | Historical until 14 March 2024; same office number as TG 25. Existing TS plates remain valid. |
+| TS 26 | prefix | alphanumeric | Mahabubabad | Telangana | no | Historical until 14 March 2024; same office number as TG 26. Existing TS plates remain valid. |
+| TS 27 | prefix | alphanumeric | Jangaon | Telangana | no | Historical until 14 March 2024; same office number as TG 27. Existing TS plates remain valid. |
+| TS 28 | prefix | alphanumeric | Kothagudem | Telangana | no | Historical until 14 March 2024; same office number as TG 28. Existing TS plates remain valid. |
+| TS 29 | prefix | alphanumeric | Suryapet | Telangana | no | Historical until 14 March 2024; same office number as TG 29. Existing TS plates remain valid. |
+| TS 30 | prefix | alphanumeric | Bhuvanagiri | Telangana | no | Historical until 14 March 2024; same office number as TG 30. Existing TS plates remain valid. |
+| TS 31 | prefix | alphanumeric | Nagarkurnool | Telangana | no | Historical until 14 March 2024; same office number as TG 31. Existing TS plates remain valid. |
+| TS 32 | prefix | alphanumeric | Wanaparthy | Telangana | no | Historical until 14 March 2024; same office number as TG 32. Existing TS plates remain valid. |
+| TS 33 | prefix | alphanumeric | Gadwal | Telangana | no | Historical until 14 March 2024; same office number as TG 33. Existing TS plates remain valid. |
+| TS 34 | prefix | alphanumeric | Vikarabad | Telangana | no | Historical until 14 March 2024; same office number as TG 34. Existing TS plates remain valid. |
+| TS 35 | prefix | alphanumeric | Medak | Telangana | no | Historical until 14 March 2024; same office number as TG 35. Existing TS plates remain valid. |
+| TS 36 | prefix | alphanumeric | Siddipet | Telangana | no | Historical until 14 March 2024; same office number as TG 36. Existing TS plates remain valid. |
+| TS 37 | prefix | alphanumeric | Mulugu | Telangana | no | Historical until 14 March 2024; same office number as TG 37. Existing TS plates remain valid. |
+| TS 38 | prefix | alphanumeric | Narayanpet | Telangana | no | Historical until 14 March 2024; same office number as TG 38. Existing TS plates remain valid. |
 | UA 01 | prefix | alphanumeric | Almora | Uttarakhand | no | Historically under Uttaranchal until October 31, 2007; the trunk number remained the same when switching from UA to UK. |
 | UA 02 | prefix | alphanumeric | Bageshwar | Uttarakhand | no | Historically under Uttaranchal until October 31, 2007; the trunk number remained the same when switching from UA to UK. |
 | UA 03 | prefix | alphanumeric | Champawat | Uttarakhand | no | Historically under Uttaranchal until October 31, 2007; the trunk number remained the same when switching from UA to UK. |

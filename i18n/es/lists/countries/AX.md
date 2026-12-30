@@ -14,7 +14,7 @@
 
 **Casos especiales:**
 - Las letras identifican Åland en su conjunto (a veces junto con el tipo de vehículo). No hay subregiones.
-- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en el cartel.
+- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en la placa.
 - Las matrículas personalizadas tienen entre 2 y 7 caracteres elegidos libremente y no están grabadas.
 
 **Lagunas:** Las series más antiguas (ÅL negro sobre blanco) se incluyen en el código `ÅL`.
@@ -23,7 +23,7 @@
 
 # Fuentes AX
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(%C3%85land)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Finland
 - https://sv.wikipedia.org/wiki/Registreringsskylt
 - https://www.nyan.ax/nyheter/lokalt/bilarna-blir-femsiffriga/

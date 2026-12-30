@@ -1,7 +1,7 @@
 # Vietnam (VN)
 
 ## Sistema actual
-Aprobación del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de provincia o ciudad (`position: prefix`, `code_type: numbers`). Al 1 de julio de 2025, hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen siendo válidos y se asignarán posteriormente (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre, luego el resto de códigos de menor a mayor. Excepción: An Giang anota 68 primero.
+Matriculación del Ministerio de Seguridad Pública. Los dos primeros dígitos del identificador son el código de provincia o ciudad (`position: prefix`, `code_type: numbers`). Al 1 de julio de 2025, hay 34 provincias y ciudades de administración central; los códigos de las unidades fusionadas siguen siendo válidos y se asignarán posteriormente (Thông tư 51/2025/TT-BCA). Primero se asigna el código de la unidad que ha conservado su nombre, luego el resto de códigos de menor a mayor. Excepción: An Giang anota 68 primero.
 
 ## Conjunto de datos
 - 80 códigos geográficos activos (11-99 excluyendo 13, 42, 44, 45, 46, 80, 87, 91, 96).

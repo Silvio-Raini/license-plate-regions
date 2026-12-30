@@ -4,14 +4,14 @@
 
 **Contents:** Voivodeship letters, letter-digit codes, all powiat codes (380 powiats), STY, NOG, DB (expired) and the codes of the 1976-2000 system (`Polen` as parent region).
 
-**About the rule for `is_active`:** The main letter with the first code of a county as well as other codes for which wptr.pl produces an output are active. The remaining codes assigned in the regulation (especially with the second voivodeship letter) are in reserve with `false`. This is my own interpretation. LVB, ICZ, JNT, MGN, MKA and MOS are active, created at wptr.pl, but still without a recorded board.
+**About the rule for `is_active`:** The main letter with the first code of a county as well as other codes for which wptr.pl produces an output are active. The remaining codes assigned in the regulation (especially with the second voivodeship letter) are in reserve with `false`. This is my own interpretation. LVB, ICZ, JNT, MGN, MKA and MOS are active, created at wptr.pl, but still without a recorded plate.
 
-**Special cases**
+**Special cases:**
 - Codes from different eras appear twice (e.g. PL: Płock until 2000, today Leszno).
 - Warsaw has many W codes; the city districts are in `notes`.
 - The English Wikipedia names XD, VW, MO, YZ, IK, JR, AE for cities. wptr.pl does not show any output (apparently related to reduced panels), therefore listed as a reserve.
 
-**gaps**
+**Gaps:**
 - Systems before 1976 (including 1956–1976, invalid since 1983) are missing.
 - Temporary codes from 1976 (letter + number) are missing.
 - Combinations that were never used in 1976 (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV) are omitted.

@@ -1,7 +1,7 @@
 # Israel (IL)
 
 ## Current system
-Since July 2017, eight-digit numbers without a region code. The last two digits are the serial number. ROADPOL writes that a region code does not exist. Residents of the annexed Golan Heights and Palestinian residents of East Jerusalem also receive yellow Israeli signs. The Golan Heights and East Jerusalem are controversial under international law.
+Since July 2017, eight-digit numbers without a region code. The last two digits are the serial number. ROADPOL writes that a region code does not exist. Residents of the annexed Golan Heights and Palestinian residents of East Jerusalem also receive yellow Israeli plates. The Golan Heights and East Jerusalem are controversial under international law.
 
 ## Dataset
 All 110 entries are historical.
@@ -11,7 +11,7 @@ All 110 entries are historical.
 
 ## Not recorded
 - `M` of the mandate, police `מ`, military `צ`, diplomats, postal numbers as their own codes.
-- The mandate identifier in Hebrew or Arabic transcription: the source describes changing spellings, not a fixed sign form.
+- The mandate identifier in Hebrew or Arabic transcription: the source describes changing spellings, not a fixed plate form.
 
 ## Gaps
 - For the six-digit numbers 1961-1979, the Hebrew Wikipedia only says that the number depended on the issuing district, with a reference to the source: “Document missing”. Collectors' information on the first digit contradicts each other (0–5 versus 2–4 for Tel Aviv; 6 and 9 for Jerusalem; 7–9 versus 7–8 for Haifa). These numbers are not included.

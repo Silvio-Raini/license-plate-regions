@@ -10,7 +10,7 @@
 
 # Bahamas (BS)
 
-**Actual:** Dos letras y cuatro números desde octubre de 2016. Las letras están asignadas a la isla, con el nombre de la isla o distrito en la parte superior. Documentado oficialmente: New Providence comenzó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y se aplica a New Providence y Grand Bahama, por lo que no se registra como código de isla. AH y AJ están asignados a New Providence mediante aviso de recogida y fotografía del cartel, respectivamente.
+**Actual:** Dos letras y cuatro números desde octubre de 2016. Las letras están asignadas a la isla, con el nombre de la isla o distrito en la parte superior. Documentado oficialmente: New Providence comenzó con AD, Abaco AB, Andros AN, Bimini BI, Berry Islands BR, Grand Bahama GB y GR. AA está reservado y se aplica a New Providence y Grand Bahama, por lo que no se registra como código de isla. AH y AJ están asignados a New Providence mediante aviso de recogida y fotografía de la placa, respectivamente.
 
 **Inscripciones:** OpenVan enumera doce nombres impresos. Se han agregado islas adicionales a la lista de ubicaciones aprobadas aproximadamente desde 1990.
 
@@ -19,8 +19,8 @@
 **Lagunas:**
 - La lista completa de prefijos actuales de las Islas de la Familia (Eleuthera, Exuma, Cat Island y otras) no está publicada oficialmente.
 - Otros prefijos de New Providence excepto AD, AH y AJ no documentados individualmente.
-- Ortografía exacta de los signos de las islas que OpenVan no nombra.
-- Si los carteles actuales todavía dicen NASSAU.
+- Ortografía exacta de las placas de las islas que OpenVan no nombra.
+- Si las placas actuales todavía dicen NASSAU.
 
 ## Fuentes
 
@@ -41,8 +41,8 @@
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD | prefix | letters | New Providence | Bahamas | sí | Primer prefijo de Nueva Providencia desde octubre de 2016; letras adicionales si es necesario. |
-| AH | prefix | letters | New Providence | Bahamas | sí | 2017 Colección de letreros de AH en las oficinas del Stadium y Carmichael Road en New Providence. |
-| AJ | prefix | letters | New Providence | Bahamas | sí | Ejemplo documentado AJ 6766 con la inscripción NUEVA PROVIDENCIA. |
+| AH | prefix | letters | New Providence | Bahamas | sí | 2017 Colección de placas de AH en las oficinas del Stadium y Carmichael Road en New Providence. |
+| AJ | prefix | letters | New Providence | Bahamas | sí | Ejemplo documentado AJ 6766 con la inscripción NEW PROVIDENCE. |
 | AB | prefix | letters | Abaco | Bahamas | sí | Oficialmente Abaco desde 2016. |
 | AN | prefix | letters | Andros | Bahamas | sí | Oficialmente Andros desde 2016. |
 | BI | prefix | letters | Bimini | Bahamas | sí | Oficialmente Bimini desde 2016. |
@@ -61,14 +61,14 @@
 | INAGUA | prefix | letters | Inagua | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
 | LONG ISLAND | prefix | letters | Long Island | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
 | SPANISH WELLS | prefix | letters | Spanish Wells | Bahamas | sí | inscripción en la parte superior; Wikipedia: el texto cambia por isla. |
-| Acklins | prefix | letters | Acklins | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| Berry Islands | prefix | letters | Berry Islands | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| Crooked Island | prefix | letters | Crooked Island | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| Mayaguana | prefix | letters | Mayaguana | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| Ragged Island | prefix | letters | Ragged Island | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| Rum Cay | prefix | letters | Rum Cay | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| San Salvador | prefix | letters | San Salvador | Bahamas | sí | Nombrada anteriormente como isla de aprobación desde alrededor de 1990; Ortografía de signos exacta no fotografiada individualmente. |
-| NASSAU | prefix | letters | New Providence | Bahamas | no | Los carteles más antiguos decían Nassau; Inscripción actual NUEVA PROVIDENCIA. |
+| Acklins | prefix | letters | Acklins | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| Berry Islands | prefix | letters | Berry Islands | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| Crooked Island | prefix | letters | Crooked Island | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| Mayaguana | prefix | letters | Mayaguana | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| Ragged Island | prefix | letters | Ragged Island | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| Rum Cay | prefix | letters | Rum Cay | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| San Salvador | prefix | letters | San Salvador | Bahamas | sí | Nombrada anteriormente como isla de matriculación desde alrededor de 1990; Ortografía de placas exacta no fotografiada individualmente. |
+| NASSAU | prefix | letters | New Providence | Bahamas | no | Las placas más antiguas indicaban Nassau; inscripción actual NEW PROVIDENCE. |
 | F | prefix | letters | Grand Bahama | Bahamas | no | Históricamente antes de 1990: Freeport. |
 | WE | prefix | letters | Grand Bahama | Bahamas | no | Históricamente antes de 1990: West End. |
 | HI | prefix | letters | Harbour Island | Bahamas | no | Históricamente antes de 1990 aproximadamente. |

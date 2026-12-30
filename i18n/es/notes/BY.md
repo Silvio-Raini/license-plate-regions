@@ -2,7 +2,7 @@
 
 **Sistema:** `1234 AB-5`. El último dígito es la región (`suffix`). 1-6 son las provincias, 7 y 8 la ciudad de Minsk. Nombres según la latinización oficial.
 
-**Características especiales**
+**Particularidades:**
 - Desde 2025, en Minsk se emiten regularmente 8 para automóviles, ya que se apagan 7.
 - 9 es reserva (presumiblemente Óblast de Minsk) y no está incluido.
 - 0 (militar, guardia de fronteras) no es un código geográfico y se omite intencionadamente.

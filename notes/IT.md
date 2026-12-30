@@ -4,7 +4,7 @@
 
 **Historically recorded:** Province numbers 1-76 (1905-1927), replaced provincial abbreviations, abbreviations of the provisional license plates 1927-1959, `Z` Trieste.
 
-**Special cases and loopholes:**
+**Special cases and gaps:**
 - Sardinia: new abbreviations OT, VS, OG, SU according to DPR 183/2026.
 - H3 = La Spezia, H4 = Savona according to the regulation text; it.wiki has it the other way around.
 - B12, O5, T6 only from one source (Circolazione-Stradale).

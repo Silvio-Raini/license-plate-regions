@@ -6,6 +6,6 @@
 
 **Grupos de islas** según tabla de Matrículas del Mundo: Barlavento `BV`, `SA`, `SL`, `SN`, `SV`; Sotavento `BR`, `FG`, `MA`, `ST`.
 
-**No registrado:** `FA` Militares, `CD` Diplomáticos, `CMP` Municipio de Praia, `PR CV` Presidente, `G` al final de carteles gubernamentales.
+**No registrado:** `FA` Militares, `CD` Diplomáticos, `CMP` Municipio de Praia, `PR CV` Presidente, `G` al final de placas gubernamentales.
 
 **Lagunas:** El autor y la información del libro marcan `BR` y `MA` como no seguros. No se obtuvo una lista oficial de islas de la autoridad de transporte.

@@ -18,7 +18,7 @@
 
 **parent_region:** municipio actual, no el distrito policial histórico.
 
-**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay signos groenlandeses en Pituffik y Qaanaaq.
+**No registrado:** `UA` (vehículos de aeropuerto libres de impuestos), `GS` (motos de nieve), bases de EE. UU. dna.nl: no hay placas groenlandeses en Pituffik y Qaanaaq.
 
 **Vacíos y contradicciones, por lo tanto no incluidos:**
 - `12`: las primeras listas (authorandbookinfo, nrpl.dk) mencionan Qullissat; dna.nl y la guía ROADPOL mencionan Ilulissat. La entrada sigue la lista inicial del distrito y anota la asignación posterior.
@@ -37,7 +37,7 @@
 
 # Fuentes GL
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Gr%C3%B6nland)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark
 - http://nrpl.dk/grl-1968.php
 - http://www.nrpl.dk/forum/viewtopic.php?f=34&t=2114
@@ -88,16 +88,16 @@
 | 47 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
 | 48 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
 | 49 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie subsiguiente para Nuuk, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |
-| 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk. Evidenciado, entre otras cosas, en autorandbookinfo, guía de ROADPOL y nrpl.dk. |
-| 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Historia: Serie de seguimiento para Nuuk, mencionada en autorandbookinfo y en la guía ROADPOL 2023. dna.nl omits 61. |
-| 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, autorandbookinfo y en la guía ROADPOL. |
+| 60 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk. Evidenciado, entre otras cosas, en authorandbookinfo, guía de ROADPOL y nrpl.dk. |
+| 61 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: serie siguiente para Nuuk, mencionada en authorandbookinfo y en la guía ROADPOL 2023. dna.nl omite 61. |
+| 62 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, authorandbookinfo y en la guía ROADPOL. |
 | 63 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | 64 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | 65 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | 66 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | 67 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
 | 68 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, documentada varias veces. |
-| 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, autorandbookinfo y en la guía ROADPOL. |
+| 69 | embedded | numbers | Nuuk | Kommuneqarfik Sermersooq | no | Histórico: Serie de seguimiento para Nuuk, mencionada en dna.nl, authorandbookinfo y en la guía ROADPOL. |
 | 70 | embedded | numbers | Maniitsoq | Qeqqata Kommunia | no | Historia: serie posterior, mencionada en dna.nl y en la guía ROADPOL 2023. |
 | 81 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Historia: serie posterior, mencionada en dna.nl y en la guía ROADPOL 2023. |
 | 82 | embedded | numbers | Sisimiut | Qeqqata Kommunia | no | Histórico: Serie posterior, mencionada en dna.nl, en la guía ROADPOL y en una lista de coleccionistas en nrpl.dk. |

@@ -4,7 +4,7 @@
 
 **Casos especiales:**
 - Las letras identifican Åland en su conjunto (a veces junto con el tipo de vehículo). No hay subregiones.
-- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en el cartel.
+- El símbolo de nacionalidad “AX” (internacional desde el 13 de septiembre de 2025) no está en la placa.
 - Las matrículas personalizadas tienen entre 2 y 7 caracteres elegidos libremente y no están grabadas.
 
 **Lagunas:** Las series más antiguas (ÅL negro sobre blanco) se incluyen en el código `ÅL`.

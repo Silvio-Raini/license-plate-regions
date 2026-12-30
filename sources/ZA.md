@@ -2,7 +2,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Africa
 - https://af.wikipedia.org/wiki/Motorregistrasienommerplate_van_Suid-Afrika
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Südafrika)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Südafrika)
 - http://www.authorandbookinfo.com/kingkong/where/za.htm
 - https://www.namwheels.com/old-south-african-license-plates/
 - http://www.kzntransport.gov.za/licencing/vehicle_licencing/RegistrationMarkRegisteringAuthorities.pdf

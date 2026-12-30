@@ -51,7 +51,7 @@
 | B | prefix | letters | Bolívar | Ecuador | yes | First letter of the province of first registration. |
 | C | prefix | letters | Carchi | Ecuador | yes | First letter of the province of first registration. |
 | E | prefix | letters | Esmeraldas | Ecuador | yes | First letter of the province of first registration. |
-| G | prefix | letters | Guayas | Ecuador | yes | First letter of the province of first registration. Until the founding of the province in 2007, it also covered the area of ​​today's Santa Elena. |
+| G | prefix | letters | Guayas | Ecuador | yes | First letter of the province of first registration. Until the founding of the province in 2007, it also covered the area of today's Santa Elena. |
 | H | prefix | letters | Chimborazo | Ecuador | yes | First letter of the province of first registration. |
 | I | prefix | letters | Imbabura | Ecuador | yes | First letter of the province of first registration. |
 | J | prefix | letters | Santo Domingo de los Tsáchilas | Ecuador | yes | Since the end of 2007, after the founding of the province. Previously the area used P (Pichincha). |

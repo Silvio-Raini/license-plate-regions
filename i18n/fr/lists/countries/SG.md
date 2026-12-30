@@ -25,13 +25,13 @@ Système national sans référence régionale : La première lettre désigne la 
 
 # Sources SG
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Singapore
-- -https://onemotoring.lta.gov.sg/content/dam/onemotoring/Forms/TC_PulauUbin_Veh.pdf
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malaysia
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Singapore
+- https://onemotoring.lta.gov.sg/content/dam/onemotoring/Forms/TC_PulauUbin_Veh.pdf
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malaysia
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| PU | prefix | letters | Pulau Ubin | Singapur | oui | Obligatoire pour tous les véhicules de l'île de Pulau Ubin depuis le 1er février 2001 (panneau vert, écriture blanche). |
-| S | prefix | letters | Singapore | Straits Settlements | non | Historiquement: S était initialement pour Singapour. Aujourd'hui S se réfère uniquement à la classe de véhicule (véhicule privé). |
+| PU | prefix | letters | Pulau Ubin | Singapur | oui | Depuis le 01.02.2001, obligatoire pour tous les véhicules sur l'île de Pulau Ubin (plaque verte, caractères blancs). |
+| S | prefix | letters | Singapore | Straits Settlements | non | Historique : S signifiait à l'origine Singapour. Aujourd'hui, S ne désigne que la catégorie de véhicule (véhicule privé). |

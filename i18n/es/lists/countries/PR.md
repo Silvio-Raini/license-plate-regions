@@ -23,7 +23,7 @@ La página de Wikipedia de los Territorios de EE. UU. afirma que el formato est�
 ## No incluido
 
 - Las inscripciones MUNICIPAL, ESTATAL, MOTORA, ARRASTRE y similares indican el tipo de vehículo o la autoridad, no un municipio.
-- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una señal de autoridad, no una lista comunitaria.
+- licenceplates.cc muestra un ejemplo MU31005 en "Municipal". Esta es una placa de autoridad, no una lista comunitaria.
 
 ## Lagunas
 

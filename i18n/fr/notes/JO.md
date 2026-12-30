@@ -1,16 +1,16 @@
 # Jordanie (JO)
 
 ## Système actuel
-Depuis 2007, le numéro avant le trait d'union indique la classeection de Having. ROADPOL écrit qu'il n'y a pas de codes régionaux. Depuis juillet 2025, le transport public a des codes lettres. `AQ` représente la zone économique spéciale d'Aqaba. Il s'applique aux véhicules gouvernementaux, pas aux voitures particulières dans le gouvernorat d'Aqaba.
+Depuis 2007, le nombre placé avant le tiret désigne la catégorie du véhicule. ROADPOL écrit qu'il n'existe pas de codes régionaux. Depuis juillet 2025, les véhicules des autorités portent des codes alphabétiques. `AQ` désigne la zone économique spéciale d'Aqaba. Ce code s'applique aux véhicules de l'autorité, et non aux voitures privées du gouvernorat d'Aqaba.
 
 ## Jeu de données
 - `AQ`, actif.
-- `6`, historique: code numérique de 2007 pourection la Having. En 2025, les codes 1 à 9 ont été publiés pour les panneaux privés.
+- `6`, historique : code numérique de 2007 pour la même autorité. En 2025, les codes 1–9 ont été ouverts aux plaques privées.
 
 ## Non enregistré
 - `PM`, `SN`, `PR`, `JC`, `GV`, `CD`, `TM` et les numéros de classe.
-- Le Code 9 de 2007 pour l ' entrée temporaire dans la zone d ' Aq Lifetime.
+- Le code 9 de 2007 pour l'importation temporaire dans la zone d'Aqaba.
 
 ## Lacunes
-- Une liste fiable et complète des chiffres historiques du gouvernement avant 2007 estectionée Having. Les affectations non utilisées ne sont pas incluses.
-- Il n'est pas prouvé si de vieux panneaux avec `6` ont déjà été complètement remplacés.
+- Il manque une liste fiable et complète des numéros historiques de gouvernorat antérieurs à 2007. Certaines attributions isolées non attestées ne sont pas reprises.
+- Il n'est pas prouvé si de vieilles plaques avec `6` ont déjà été complètement remplacés.

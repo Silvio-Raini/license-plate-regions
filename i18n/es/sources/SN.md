@@ -1,7 +1,7 @@
 # Fuentes SN
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Senegal
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Senegal)
 - https://rendszam.guru/data/sn/codes_1960.html
 - https://rendszam.guru/data/sn/codes_1989.html
 - https://rendszam.guru/data/sn/index.html

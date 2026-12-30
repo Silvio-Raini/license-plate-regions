@@ -16,7 +16,7 @@
 
 **Nombres:** Las ortografías de la Wikipedia alemana se aplican al conjunto de datos, complementado por el decreto diferente deletreando en las notas.
 
-**No registrado:** `CD`, `CC`, `ONU`X, `IT`, `TT`X, `IF`X, Gobierno Amarillo.
+**No registrado:** `CD`, `CC`, `ONU`, `IT`, `TT`, `IF`, Gobierno Amarillo.
 
 **Lagunas:** Si Nouakchott recibió nuevos códigos después de la división en tres regiones no está documentado en el decreto de 1980 o en las fuentes de matrícula. No se incluyeron los códigos 13 a 15 de resúmenes no corroborados.
 
@@ -25,7 +25,7 @@
 # Fuentes MR
 
 - https://finances.gov.mr/Recueil_des_textes_relatifs_a_la_mission_du_Ministere/Textes/DIDD/D%C3%A9cret%2080-104%20modif%20d%C3%A9cret%2062-143%20v%C3%A9hicules.pdf
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mauretanien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mauretanien)
 - https://matriculasdelmundo.com/mauritania.html
 
 ## Códigos

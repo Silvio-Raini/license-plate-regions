@@ -4,11 +4,11 @@
 
 **Historique:** Les mêmes lettres provinciales continuent de s'appliquer. Les nouveaux ajouts étaient `J` et `Y` fin 2007. Aucun code historique propre avec d'autres significations n'a été trouvé.
 
-**Cas particuliers :**
+**Cas particuliers:**
 - La deuxième lettre indique le type d'utilisation et non la région.
 - Conformément à l'art. 125, les plaques de motocyclettes actuelles sont délivrées dans tout le pays sans lettres provinciales. En 2007, les plaques d'immatriculation des motocyclettes portaient encore la lettre provinciale.
 - Non enregistrés : `F` militaires, diplomatiques `CC`/`CD`/`OI`/`AT`, `IT`, lettres gouvernementales en deuxième position.
-- Les armoiries de la Comisión de Tránsito del Guayas sur les boucliers de Guayas ne constituent pas un code distinct.
+- Les armoiries de la Comisión de Tránsito del Guayas sur les plaques de Guayas ne constituent pas un code distinct.
 
 **Lacunes:**
 - Les années d'introduction de `K` (1989), `Q` (1998) et `Z` (2007) ne sont disponibles que pour les Matriculas del Mundo et Plate Atlas.

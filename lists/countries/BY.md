@@ -12,7 +12,7 @@
 
 **System:** `1234 AB-5`. The last digit is the region (`suffix`). 1-6 are the oblasts, 7 and 8 the city of Minsk. Names according to the official Latinization.
 
-**Special features**
+**Special features:**
 - 8 has been issued regularly for cars in Minsk since 2025 because 7 goes out.
 - 9 is reserve (presumably Minsk Oblast) and not included.
 - 0 (military, border guard) is not a geographical code and is intentionally missing.
@@ -26,7 +26,7 @@
 # Sources BY
 
 - https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B8
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belarus)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belarus)
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belarus
 - https://belta.by/socium/view/v-gai-minska-soobschili-chto-belorusam-budut-vydavat-avtomobilnye-nomera-s-tsifroj-8-s-chem-eto-699411-2025/
 - https://belta.by/regions/view/vladeltsam-legkovushek-v-minske-skoro-budut-vydavat-nomera-s-vosmym-regionom-701419-2025/

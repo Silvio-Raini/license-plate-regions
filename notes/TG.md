@@ -8,4 +8,4 @@
 
 **Not recorded:** Government (`G`), Diplomats (`CD`).
 
-**Gaps:** Identified **Gaps:** A complete list of older series before 2007 with possible location was not found.
+**Gaps:** A complete list of older series before 2007 with a possible place indication was not found.

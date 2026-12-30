@@ -7,7 +7,7 @@
 - 1928–1950: Two-letter blocks per department (469 entries, suffix; today's number in the notes). The block could be followed by a serial number 1-9.
 - 1901–1928: Letters of the mining districts (arrondissements minéralogiques).
 
-**Special cases and loopholes:**
+**Special cases and gaps:**
 - `MN` and `MS` are missing: The table lists them as allocated (59), Francoplaque as not used due to country ovals.
 - The table prints “TU” one column offset (in TV). Rated like fr.wiki and legend: TU reserved, TV = Seine.
 - The output/never output indication comes from the cell colors of the table.

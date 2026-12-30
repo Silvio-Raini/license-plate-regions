@@ -65,6 +65,6 @@ rendszam.guru enumera 15 Léfini, 16 Mossaka, 17 N'Kéni y 18 Létili adicionale
 | 13 | suffix | numbers | Préfecture du Pool | Republik Kongo | no | Histórico, decreto de 1959. El número cambió posteriormente a 12. |
 | 14 | suffix | numbers | Préfecture de la Sangha | Republik Kongo | no | Histórico, decreto de 1959. El número cambió posteriormente a 13. |
 | 3 | prefix | numbers | Moyen-Congo | Afrique-Équatoriale française | no | Serie histórica AEF alrededor de 1950. El primer dígito marcaba el Congo Central. Se desconoce la subdivisión adicional. |
-| BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Conocido únicamente como código del Congo Medio, sin ninguna ubicación específica. |
-| BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Sin ninguna asignación de ubicación más precisa. |
-| BR | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. Sin ninguna asignación de ubicación más precisa. |
+| BA | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Conocido solo como código del Congo Medio, sin asignación geográfica más precisa. |
+| BC | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Sin asignación geográfica más precisa. |
+| BR | prefix | letters | Moyen-Congo | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. Sin asignación geográfica más precisa. |

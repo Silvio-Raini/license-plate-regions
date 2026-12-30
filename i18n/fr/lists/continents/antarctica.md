@@ -24,16 +24,16 @@
 | Zone / Opérateur | Trouver |
 | --- | --- |
 | Territoire antarctique britannique | Pas de plaques d'immatriculation. La liste des lois publiées par la région ne contient aucune réglementation concernant la circulation routière ou l'immatriculation des véhicules. |
-| Dépendance de Ross (Nouvelle-Zélande, base Scott) | Aucune propre approbation. Une photo montre un panneau néo-zélandais à la base Scott (cas isolé, seul le titre de l'image est coché). |
+| Dépendance de Ross (NZ, base Scott) | Pas d'immatriculation propre. Une photo montre une plaque néo-zélandaise à la base Scott (cas isolé, seul le titre de l'image a été vérifié). |
 | Territoire Antarctique Australien | Stationner les véhicules sans plaque d'immatriculation. Selon un post sur le forum, certains Hilux conservent leur plaque australienne. |
-| Adélieland (FR, partie des TAAF) | Aucune approbation. Selon la norme ISO 3166, cela compte comme AQ et non comme TF. |
+| Adélieland (FR, partie des TAAF) | Aucune immatriculation. Selon la norme ISO 3166, cela compte comme AQ et non comme TF. |
 | Chili | Véhicules de l'Instituto Antártico Chileno : Un décret de 2014 nomme un Ford F-350 immatriculé au Chili ZZ8824-6. Pas de code région. |
-| Stations américaines | Anciennement panneaux privés des États d'origine, interdits depuis les années 2000 selon le message du forum. |
-| Argentine, Norvège (Terre de la Reine Maud) | Aucune preuve fiable de panneaux dans les gares n'a été trouvée. |
+| Stations américaines | Anciennement plaques privées des États d'origine, interdits depuis les années 2000 selon le message du forum. |
+| Argentine, Norvège (Terre de la Reine Maud) | Aucune preuve fiable de plaques dans les gares n'a été trouvée. |
 
 ## Non enregistré (pas de codes de région)
 
-- `ANTARCTICA 1` / `ANTARCTICA 2` : Panneaux sur les VW Beetles de l'Australian Expedition (Mawson, de 1963), sans validité officielle.
+- `ANTARCTICA 1` / `ANTARCTICA 2` : Plaques sur les VW Beetles de l'Australian Expedition (Mawson, de 1963), sans validité officielle.
 - `SP 90°` : plaque souvenir américaine (1963).
 - Insignes de l'US Navy Squadron VXE-6 (1955-1999) : militaire.
 
@@ -43,7 +43,7 @@ Dans l'ancien système argentin, `V` signifiait la province de la Terre de Feu, 
 
 ## Lacunes
 
-Pour les gares situées dans d'autres pays (par exemple Russie, Chine, Italie, Inde), il n'était pas documenté individuellement quels signes portaient leurs véhicules. Aucun système régional AQ distinct n’a été trouvé dans aucune source.
+Pour les gares situées dans d'autres pays (par exemple Russie, Chine, Italie, Inde), il n'était pas documenté individuellement quels plaques portaient leurs véhicules. Aucun système régional AQ distinct n’a été trouvé dans aucune source.
 
 Sources: [AQ](../../sources/AQ.md)
 
@@ -77,9 +77,9 @@ Sources: [GS](../../sources/GS.md)
 
 **Résultat:** `[]`. Pas de plaques d'immatriculation, pas de code régional.
 
-**Contexte :** Territoire extérieur australien inhabité et réserve naturelle stricte sans route. Les véhicules ne peuventLand être conduits qu'avec leur permission.
+**Contexte :** territoire extérieur australien inhabité et réserve naturelle intégrale sans routes. Les véhicules ne peuvent y circuler qu'avec une autorisation.
 
-**Lacunes:** Aucune déclaration officielle n'a été trouvée spécifiquement concernant les plaques d'immatriculation sur les véhiculesLand.
+**Lacunes:** aucune déclaration officielle trouvée concernant spécifiquement les plaques des véhicules d'expédition.
 
 Sources: [HM](../../sources/HM.md)
 
@@ -87,9 +87,9 @@ Sources: [HM](../../sources/HM.md)
 
 # Terres australes françaises (TF)
 
-Identifiez 2 entrées, toutes deux historiques : `K` et `KER`.
+2 entrées, toutes deux historiques : `K` et `KER`.
 
-**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les panneaux viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucun nouveau panneau n’est désormais émis. Cela n'a pas pu être confirmé.
+**Actuellement:** Uniquement sur Kerguelen (Port-aux-Français) les véhicules sont marqués, tous appartiennent à l'administration TAAF. Format depuis 1996 : deux chiffres pour l'année plus les quatre derniers chiffres du numéro de châssis, souvent avec des barres F-Euro, car les plaques viennent de La Réunion. Pas de code régional. Un article du forum datant de 2024 indique qu’aucune nouvelle plaque n’est désormais émis. Cela n'a pas pu être confirmé.
 
 **Historique:**
 - `K 000` : fin des années 1960/début des années 1970. K = Kerguelen.
@@ -115,51 +115,51 @@ Sources: [TF](../../sources/TF.md)
 # Sources AQ
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plate (section Antarctique)
-- -http://worldlicenseplates.com/general/XX_ANTA.html
-- -http://www.worldlicenseplates.com/general/XX_XREG.html
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
-- -https://www.britishantarcticterritory.org.uk/about/legislation/
-- -https://www.reddit.com/r/ForeignPlatesSpotting/comments/1fz9cra/new_zealand_1963_series_plate_at_scott_base_ross/
-- -https://plates.gaja.hu/aus/aat.html
-- -https://www.reddit.com/r/antarctica/comments/uwgj7z/do_work_vehicles_in_antarctica_have_license_plates/
-- -https://francoplaque.fr/site_html/f_dom_f.html
+- http://worldlicenseplates.com/general/XX_ANTA.html
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- https://www.britishantarcticterritory.org.uk/about/legislation/
+- https://www.reddit.com/r/ForeignPlatesSpotting/comments/1fz9cra/new_zealand_1963_series_plate_at_scott_base_ross/
+- https://plates.gaja.hu/aus/aat.html
+- https://www.reddit.com/r/antarctica/comments/uwgj7z/do_work_vehicles_in_antarctica_have_license_plates/
+- https://francoplaque.fr/site_html/f_dom_f.html
 - https://en.wikipedia.org/wiki/ISO_3166-2:TF
-- -https://normatica.cl/decreto-s-n-1081275
-- -https://matriculasdelmundo.com/en/antarctica.html
-- -https://www.clubvw.org.au/vwreference/antarctic-vws
-- -https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Argentina
+- https://normatica.cl/decreto-s-n-1081275
+- https://matriculasdelmundo.com/en/antarctica.html
+- https://www.clubvw.org.au/vwreference/antarctic-vws
+- https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_Argentina
 
 ### Île Bouvet (BV)
 
 # Sources BV
 
-- -http://www.worldlicenseplates.com/general/XX_XREG.html
-- -https://www.freight-academy.com/en/information/land/bv
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://www.freight-academy.com/en/information/land/bv
 
 ### Géorgie du Sud et îles Sandwich du Sud (GS)
 
 # Sources GS
 
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
-- -http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Britische_%C3%9Cberseegebiete)
+- http://www.worldlicenseplates.com/general/XX_XREG.html
 
 ### Îles Heard et McDonald (HM)
 
 # Sources HM
 
-- -http://www.worldlicenseplates.com/general/XX_XREG.html
-- XXOLD0XX
-- https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/epub/OEBPS/document_2/document_2.html (plan de gestion : pas de routes)
-- XXOLD0XX
+- http://www.worldlicenseplates.com/general/XX_XREG.html
+- https://en.wikipedia.org/wiki/Heard_Island_and_McDonald_Islands
+- https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/epub/OEBPS/document_2/document_2.html (plan de gestion : aucune route)
+- https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/
 
 ### Terres australes françaises (TF)
 
 # Sources TF
 
-- -https://francoplaque.fr/site_html/f_dom_f.html
+- https://francoplaque.fr/site_html/f_dom_f.html
 - https://francoplaque.fr/site_html/f_dom_e.html
 - http://stni.free.fr/outre_mer/TAAF/TAAFphotos.html (Photos K 102, KER CS 1301, KER MR 1289, 1309 ST KER revues)
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_de_l%27outre-mer_fran%C3%A7ais
 - https://globallicenseplates.com/fr/countries/french-southern-and-antarctic-lands/
 - https://www.reddit.com/r/ForeignPlatesSpotting/comments/1g0rsq0/savoie_73_france_plus_local_plates_through/
 - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041887883
@@ -169,5 +169,5 @@ Sources: [TF](../../sources/TF.md)
 
 | Pays | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| TF | K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, documenté pour la fin des années 1960/début des années 1970. Format K 000 (premier chiffre = type de current) ; parc intérieur à Port-aux-Français. |
-| TF | KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, années 1980 au milieu des années 1990. Format par exemple B. KER CS 0000 ou KER MR 0000 whether (0000 ST KER). |
+| TF | K | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, attesté pour la fin des années 1960/le début des années 1970. Format K 000 (premier chiffre = type de véhicule) ; flotte interne à Port-aux-Français. |
+| TF | KER | prefix | letters | Îles Kerguelen | Terres australes et antarctiques françaises | non | Historique, des années 1980 au milieu des années 1990. Format p. ex. KER CS 0000 ou KER MR 0000 ; également placé à la fin (0000 ST KER). |

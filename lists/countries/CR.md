@@ -41,7 +41,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus, school and special transport: prefix before B, example SJB. Taxi: after the T, example TSJ, embedded there. SEA TAXI: to SE, example SEA. Private plates ABC-123 do not carry a provincial code. |
+| SJ | prefix | letters | San José | Costa Rica | yes | Currently on public transport plates, CTP notice of 27 August 2025. Bus, school and special transport: prefix before B, example SJB. Taxi: after the T, example TSJ, embedded there. SEETAXI: after SE, example SEA. Private plates ABC-123 carry no province code. |
 | A | prefix | letters | Alajuela | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B, example AB. Taxi: to T. SEETAXI: to SE, example SEA. Private plates ABC-123 do not carry a provincial code. |
 | C | prefix | letters | Cartago | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B. Taxi: to T. SEETAXI: to SE. Private plates ABC-123 do not carry a provincial code. |
 | H | prefix | letters | Heredia | Costa Rica | yes | Currently on public transport plates, CTP communication from August 27, 2025. Bus: prefix before B. Taxi: to T. SEETAXI: to SE. Private plates ABC-123 do not carry a provincial code. |

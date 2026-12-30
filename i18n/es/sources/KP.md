@@ -1,7 +1,7 @@
 # Fuentes KP
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_North_Korea
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Nordkorea)
 - https://namu.wiki/w/차량%20번호판/북한
 - https://plateatlas.org/countries/kp/
 - https://globallicenseplates.com/en/countries/north-korea/

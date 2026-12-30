@@ -15,8 +15,8 @@
 **Histórico:** Hasta 1973, primera letra = Parroquia. 1923-1928 el nombre de la parroquia también estaba en la parte inferior; Sólo Kingston está documentado fotográficamente.
 
 **Lagunas:**
-- 1973–1987: matriculasdelmundo nombra las letras de zona E este, J/K media, N norte, S sur, W oeste, sin asignación parroquial. rendszam.guru describe con más detalle cartas parroquiales y cartas adicionales para Kingston, Saint Andrew y Manchester sin mencionar las cartas adicionales. No registrado debido a la contradicción.
-- Nombres de parroquias escritos entre 1923 y 1928, excepto Kingston, que no está documentado como texto de signos.
+- 1973–1987: matriculasdelmundo nombra las letras de zona E este, J/K media, N norte, S sur, W oeste, sin asignación parroquial. rendszam.guru describe con más detalle letras parroquiales y letras adicionales para Kingston, Saint Andrew y Manchester sin mencionar las letras adicionales. No registrado debido a la contradicción.
+- Nombres de parroquias escritos entre 1923 y 1928, excepto Kingston, que no está documentado como texto de placas.
 
 ## Fuentes
 
@@ -31,26 +31,26 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| J | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| K | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| N | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| R | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| V | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| Y | prefix | letters | Kingston | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| B | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| F | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| Z | prefix | letters | Saint Andrew | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| C | prefix | letters | Saint Thomas | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| D | prefix | letters | Portland | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| E | prefix | letters | Saint Mary | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| G | prefix | letters | Saint Ann | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| H | prefix | letters | Trelawny | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| L | prefix | letters | Saint James | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| M | prefix | letters | Hanover | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| P | prefix | letters | Westmoreland | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| S | prefix | letters | Saint Elizabeth | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| T | prefix | letters | Manchester | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| W | prefix | letters | Manchester | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| U | prefix | letters | Clarendon | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
-| X | prefix | letters | Saint Catherine | Jamaika | no | • Históricamente hasta 1973, primera carta de la parroquia. Kingston, Saint Andrew y Manchester tenían múltiples cartas. |
+| A | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| J | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| K | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| N | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| R | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| V | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| Y | prefix | letters | Kingston | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| B | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| F | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| Z | prefix | letters | Saint Andrew | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| C | prefix | letters | Saint Thomas | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| D | prefix | letters | Portland | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| E | prefix | letters | Saint Mary | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| G | prefix | letters | Saint Ann | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| H | prefix | letters | Trelawny | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| L | prefix | letters | Saint James | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| M | prefix | letters | Hanover | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| P | prefix | letters | Westmoreland | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| S | prefix | letters | Saint Elizabeth | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| T | prefix | letters | Manchester | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| W | prefix | letters | Manchester | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| U | prefix | letters | Clarendon | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |
+| X | prefix | letters | Saint Catherine | Jamaika | no | Histórico hasta 1973, primera letra de la parroquia. Kingston, Saint Andrew y Manchester tenían varias letras. |

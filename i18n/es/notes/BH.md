@@ -9,7 +9,7 @@ Las series anteriores (en relieve, árabe, luego bilingüe 1993-2010) también m
 `[]`.
 
 ## No registrado
-- Policía, diplomáticos (`C.D.`), corte real, militares, exportación, identificación de motocicletas `BRN`, escudos especiales de Fórmula 1, números de clase.
+- Policía, diplomáticos (`C.D.`), corte real, militares, exportación, identificación de motocicletas `BRN`, placas especiales de Fórmula 1, números de clase.
 
 ## Lagunas
-- En una tabla de VideoEdge en Bahrein se encuentra la frase para placas de vehículos comerciales hasta 2003 con nombres de provincias o ciudades. Las siguientes filas de la misma tabla describen los signos iraníes. Por lo tanto, la frase no se adopta como código regional de Bahréin.
+- En una tabla de VideoEdge en Bahrein se encuentra la frase para placas de vehículos comerciales hasta 2003 con nombres de provincias o ciudades. Las siguientes filas de la misma tabla describen las placas iraníes. Por lo tanto, la frase no se adopta como código regional de Bahréin.

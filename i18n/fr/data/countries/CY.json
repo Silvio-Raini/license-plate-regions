@@ -1,8 +1,8 @@
 [
-  {"country_code": "CY", "code": "N", "position": "prefix", "code_type": "letters", "region_name": "Lefkosia", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."},
-  {"country_code": "CY", "code": "LL", "position": "prefix", "code_type": "letters", "region_name": "Lemesos", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."},
-  {"country_code": "CY", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Ammochostos", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."},
-  {"country_code": "CY", "code": "L", "position": "prefix", "code_type": "letters", "region_name": "Larnaka", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."},
-  {"country_code": "CY", "code": "P", "position": "prefix", "code_type": "letters", "region_name": "Pafos", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."},
-  {"country_code": "CY", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Keryneia", "parent_region": "Zypern", "is_active": false, "notes": "Historiquement jusqu'en 1930: lettre de district avant le numéro (001–999)."}
+  {"country_code": "CY", "code": "N", "position": "prefix", "code_type": "letters", "region_name": "Lefkosia", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."},
+  {"country_code": "CY", "code": "LL", "position": "prefix", "code_type": "letters", "region_name": "Lemesos", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."},
+  {"country_code": "CY", "code": "F", "position": "prefix", "code_type": "letters", "region_name": "Ammochostos", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."},
+  {"country_code": "CY", "code": "L", "position": "prefix", "code_type": "letters", "region_name": "Larnaka", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."},
+  {"country_code": "CY", "code": "P", "position": "prefix", "code_type": "letters", "region_name": "Pafos", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."},
+  {"country_code": "CY", "code": "K", "position": "prefix", "code_type": "letters", "region_name": "Keryneia", "parent_region": "Zypern", "is_active": false, "notes": "Historique jusqu'en 1930 : lettre de district avant le numéro (001–999)."}
 ]

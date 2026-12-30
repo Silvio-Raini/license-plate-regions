@@ -5,7 +5,7 @@
 - https://dof.gob.mx/nota_detalle_popup.php?codigo=2049964
 - http://diariooficial.gob.mx/nota_detalle.php?codigo=2049964&fecha=07%2F02%2F2000
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mexico
-- -XHOLD0XX)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Mexiko)
 - https://es.wikipedia.org/wiki/Matr%C3%ADculas_automovil%C3%ADsticas_de_M%C3%A9xico
 - https://matriculasdelmundo.com/en/mexico.html
 - https://matriculasdelmundo.com/mexico.html

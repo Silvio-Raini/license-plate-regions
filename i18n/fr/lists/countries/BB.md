@@ -12,7 +12,7 @@
 
 **Actuellement:** La première lettre est la paroisse selon le Road Traffic Act Cap. 295, Quatrième Annexe, Partie I. 9999 est suivi d'une lettre de série (par exemple MA, XF).
 
-**Cas particuliers :** B, BM, BT, C, H, HL, Z, ZM, ZR et les lettres similaires indiquent le type de véhicule, pas la paroisse, et ne sont pas enregistrées. Les plaques d'immatriculation gouvernementales, diplomatiques et officielles ne sont pas non plus incluses.
+**Cas particuliers:** B, BM, BT, C, H, HL, Z, ZM, ZR et les lettres similaires indiquent le type de véhicule, pas la paroisse, et ne sont pas enregistrées. Les plaques d'immatriculation gouvernementales, diplomatiques et officielles ne sont pas non plus incluses.
 
 **Lacunes:** Aucune.
 
@@ -20,9 +20,9 @@
 
 # Sources BB
 
-- -https://mtw.gov.bb/wp-content/uploads/2024/04/Road-Traffic-Act-295-consolidated-up-to-2022-21-2022-12-23-1-1.pdf
-- -https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/RoadTrafficCAP295.pdf
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Barbados
+- https://mtw.gov.bb/wp-content/uploads/2024/04/Road-Traffic-Act-295-consolidated-up-to-2022-21-2022-12-23-1-1.pdf
+- https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/RoadTrafficCAP295.pdf
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Barbados
 
 ## Codes
 

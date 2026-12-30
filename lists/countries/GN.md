@@ -43,7 +43,7 @@
 | 06 | suffix | numbers | Labé | Guinée | yes | Region code since Arrêté A/2021/1118 of May 18, 2021. Small field on the right, example 02 for Conakry. |
 | 07 | suffix | numbers | Mamou | Guinée | yes | Region code since Arrêté A/2021/1118 of May 18, 2021. Small field on the right, example 02 for Conakry. |
 | 08 | suffix | numbers | Nzérékoré | Guinée | yes | Region code since Arrêté A/2021/1118 of May 18, 2021. Small field on the right, example 02 for Conakry. |
-| RC | prefix | letters | Conakry | Guinée | no | Historical 1994–2021, red shield prefix. English and French Wikipedia only mention RC for this time. |
+| RC | prefix | letters | Conakry | Guinée | no | Historical 1994–2021, red plate prefix. English and French Wikipedia only mention RC for this time. |
 | CO | prefix | letters | Conakry | Guinée | no | Historical. Matriculas del Mundo: 1986–1994 Conakry. World License Plates also mentions CO for Conakry, without a time period. |
 | KA | prefix | letters | Haute-Guinée | Guinée | no | Historically 1986–1994 according to Matriculas del Mundo. Not confirmed by Wikipedia. |
 | KI | prefix | letters | Guinée-Maritime | Guinée | no | Historically 1986–1994 according to Matriculas del Mundo. Not confirmed by Wikipedia. |

@@ -5,7 +5,7 @@ Sistema nacional sin referencia regional: La primera letra indica la clase de ve
 
 ## Conjunto de datos
 - `PU`: código geográfico único (Pulau Ubin), documentado oficialmente (LTA).
-- `S`: históricamente como la carta de identificación de Singapur dentro de los Asentamientos del Estrecho (allí junto a `P` Penang, `M` Melaka, `W` Provincia de Wellesley, `L` Labuan; ver MY).
+- `S`: históricamente como la letra de identificación de Singapur dentro de los Asentamientos del Estrecho (allí junto a `P` Penang, `M` Melaka, `W` Provincia de Wellesley, `L` Labuan; ver MY).
 
 ## No registrado
 - Prefijos de clases de vehículos, series gubernamentales, militares y diplomáticas.

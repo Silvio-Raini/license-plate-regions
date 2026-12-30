@@ -12,9 +12,9 @@
 
 1 entrée, active.
 
-- Guernesey lui-même : seuls les nombres (jusqu'à cinq chiffres), pas de code régional.
-- Le site officiel d'Alderney ne mentionne pas le préfixe; mis en évidence par Wikipedia et les sites de collection.
-- Sark et Herm n'autorisent pas les véhicules automobiles autres que les tracteurs; aucune abréviation.
+- Guernesey même : uniquement des chiffres (jusqu'à cinq), pas de code régional.
+- Alderney : `AY 1234`. Le site officiel d'Alderney ne mentionne pas le préfixe ; attesté par Wikipédia et des sites de collectionneurs.
+- Sercq et Herm n'autorisent aucun véhicule à moteur hormis les tracteurs ; pas d'abréviation.
 
 ## Sources
 
@@ -22,13 +22,13 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Bailiwick_of_Guernsey
 - https://www.olavsplates.com/alderney.html
-- XXOLdetermination0XX
-- XXOLdetermination0XX
-- XXOLD CarstairsXX
+- https://licenseplatemania.com/landenpaginas/alderney.htm
+- https://globallicenseplates.com/en/countries/alderney/
+- https://alderney.gov.gg/article/179111/Vehicle-ownership
 - https://www.gov.gg/RegistrationNumbers
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| AY | prefix | letters | Alderney | Bailiwick of Guernsey | oui | L'île Alderney; AY plus jusqu'à quatre chiffres. Guernesey lui-même n'utilise que des nombres. |
+| AY | prefix | letters | Alderney | Bailiwick of Guernsey | oui | Île d'Aurigny ; AY suivi de quatre chiffres au maximum. Guernesey même n'utilise que des chiffres. |

@@ -20,22 +20,22 @@ Un dispositif pour l'ensemble du territoire, délivré aujourd'hui par la Direct
 ## Non enregistré
 - Séries en cours `MA` – `MZ` et `AA` suiv.
 - `CM` (cyclomoteur), `EX`/`ES` (échantillon et revendeur), `ZA` (Armée populaire de libération), `HK` (véhicules de Hong Kong), `T` actuel (importation temporaire).
-- Les panneaux transfrontaliers métropolitains `粤Z·…澳` sont dans le fichier CN.
+- Les plaques transfrontalières métropolitains `粤Z·…澳` sont dans le fichier CN.
 
 ## Lacunes
 - Il n'existe pas de préfixe historique propre pour Coloane.
-- L'année de fin exacte des panneaux Taipa n'est documentée que comme « années 1960 ».
+- L'année de fin exacte des plaques Taipa n'est documentée que comme « années 1960 ».
 
 ## Sources
 
 # Sources MO
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Macau
-- -https://zh.wikipedia.org/wiki/澳門車輛號牌
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Macau
+- https://zh.wikipedia.org/wiki/澳門車輛號牌
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | prefix | letters | Macau | Macau | non | Historiquement : M a représenté Macao (Portuguais Macao), d'abord seul, des années 1960 au format M-00-00, puis avec une deuxième lettre série (MA à MZ).Depuis 2021, de nouvelles séries ont commencé avec AA. Macao est une région administrative spéciale de la République populaire de Chine depuis 1999 et dispose de son propre système d'octroi de licences. |
-| T | prefix | letters | Taipa | Macau | non | Historiquement jusqu'aux années 1960: propre préfixe pour les véhicules sur l'île de Taipa (alors Concelho das Ilhas). Puis transféré au système M, y compris comme M-1x-xx. Ne pas confondre avec le préfixe T d'aujourd'hui pour les véhicules temporairement introduits. |
+| M | prefix | letters | Macau | Macau | non | Historique : M désignait Macao (en portugais Macau), d'abord seul, à partir des années 1960 au format M-00-00, ensuite avec une deuxième lettre de série (MA à MZ). Depuis 2021, les nouvelles séries commencent par AA. Macao est depuis 1999 une région administrative spéciale de la République populaire de Chine et dispose de son propre système d'immatriculation. |
+| T | prefix | letters | Taipa | Macau | non | Historique jusque dans les années 1960 : préfixe propre pour les véhicules de l'île de Taipa (alors Concelho das Ilhas). Transféré ensuite dans le système M, entre autres sous la forme M-1x-xx. À ne pas confondre avec l'actuel préfixe T pour les véhicules importés temporairement. |

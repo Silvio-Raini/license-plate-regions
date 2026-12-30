@@ -1,7 +1,7 @@
 # Thaïlande (TH)
 
 ## Système actuel
-Agrément par la Direction des Transports Terrestres. Voitures : lettres de série et jusqu'à quatre chiffres, y compris le nom complet de la province en écriture thaïlandaise ; sur la moto, c'est dans la rangée du milieu. Les panneaux de bus et de camions comportent également « THAÏLANDE » et un code numérique provincial.
+Immatriculation par le Department of Land Transport. Voitures particulières : lettres de série et jusqu'à quatre chiffres, en dessous le nom complet de la province en écriture thaïe ; pour les motos, il figure sur la ligne du milieu. Les plaques des bus et des camions portent en plus "THAILAND" et un code numérique de la province.
 
 ## Jeu de données
 - 77 noms de provinces (76 provinces et Bangkok) plus Betong (district de Yala), `position: suffix` (en dessous du numéro ; les quatre valeurs autorisées n'ont pas de « dessous »).
@@ -12,9 +12,9 @@ Agrément par la Direction des Transports Terrestres. Voitures : lettres de sé
 ## Cas particuliers
 - Les lettres de série indiquent la classe du véhicule, et non la région, et ne sont pas enregistrées.
 - Les codes numériques ne sont pas identiques à la norme ISO 3166-2:TH ou aux codes du Ministère de l'Intérieur.
-- Les signes étrangers (translittération latine avec « THAÏLANDE ») indiquent le code numérique de la province en bas à droite.
+- Les plaques pour l'étranger (translittération latine avec "THAILAND") affichent le code numérique de la province en bas à droite.
 
 ## Lacunes
-- Abréviations provinciales avant 1975 : seulement ก.ท. est documenté ; Une liste complète des abréviations utilisées sur les panneaux à l’époque n’a pas été trouvée.
+- Abréviations provinciales avant 1975 : seulement ก.ท. est documenté ; Une liste complète des abréviations utilisées sur les plaques à l’époque n’a pas été trouvée.
 - Des noms provinciaux abrégés étaient utilisés en 1997-1998; Seuls les exemples กทม et ชม sont documentés.
-- Codes numériques : la deuxième source est une observation de 2009 (Fuller). Pour Bueng Kan (38 ans, depuis 2011), il n’existe qu’une seule source de bouclier ; le système GPS DLT utilise un compte différent à trois chiffres (là 309).
+- Codes numériques : la deuxième source est une observation de 2009 (Fuller). Pour Bueng Kan (38 ans, depuis 2011), il n’existe qu’une seule source de plaque ; le système GPS DLT utilise un compte différent à trois chiffres (là 309).

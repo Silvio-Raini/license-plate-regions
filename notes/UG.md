@@ -2,7 +2,7 @@
 
 **Current:** Since 1978, central series without district letters, today `U` plus serial letters plus number. The digits of the registration numbers `LG` identify local administrations, but are license plates and are not registered. Government, police and military are not registered.
 
-**Historical:** Before 1952, the letter abbreviations of the district capitals. From 1952 to 1978, the second letter after `U` was the code of territory. The 1960 series is occupied by Saben with the old abbreviations in brackets.
+**Historical:** Before 1952, the letter abbreviations of the district capitals. From 1952 to 1978, the second letter after `U` was the code of territory. The 1960 series is documented by Saben with the old abbreviations in brackets.
 
 **Not recorded:** `P` series from 1952 onwards (government), `UEB`, `LG`, `UG`, diplomat, military, current dealer license plate.
 

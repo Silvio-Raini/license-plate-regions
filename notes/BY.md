@@ -2,7 +2,7 @@
 
 **System:** `1234 AB-5`. The last digit is the region (`suffix`). 1-6 are the oblasts, 7 and 8 the city of Minsk. Names according to the official Latinization.
 
-**Special features**
+**Special features:**
 - 8 has been issued regularly for cars in Minsk since 2025 because 7 goes out.
 - 9 is reserve (presumably Minsk Oblast) and not included.
 - 0 (military, border guard) is not a geographical code and is intentionally missing.

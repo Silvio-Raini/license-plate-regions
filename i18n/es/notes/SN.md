@@ -6,7 +6,7 @@
 - 1989–2019: mismas abreviaturas de región que el prefijo. La posición actual es `suffix` en el conjunto de datos; la posición del prefijo anterior está en las notas.
 - 1960-1989: Números del 1 al 8 después de la letra S, según Rendszam.guru. Las regiones renombradas o divididas en 1984 conservaron los antiguos números hasta 1989.
 
-**Departamentos:** Los números bajo el código de región están ocupados, una asignación oficial completa no. No se incluyó información individual contradictoria (por ejemplo, DK 01 o DK 04).
+**Departamentos:** Los números bajo el código de región están documentados, una asignación oficial completa no. No se incluyó información individual contradictoria (por ejemplo, DK 01 o DK 04).
 
 **No registrado:** Militares, Diplomáticos, `SNG`.
 

@@ -6,6 +6,6 @@
 
 **Island groups** according to the Matriculas del Mundo table: Barlavento `BV`, `SA`, `SL`, `SN`, `SV`; Sotavento `BR`, `FG`, `MA`, `ST`.
 
-**Not recorded:** `FA` Military, `CD` Diplomats, `CMP` Municipality of Praia, `PR CV` President, `G` at the end of government signs.
+**Not recorded:** `FA` Military, `CD` Diplomats, `CMP` Municipality of Praia, `PR CV` President, `G` at the end of government plates.
 
 **Gaps:** Author and Book Info marks `BR` and `MA` as unsafe. An official island list from the transport authority was not retrieved.

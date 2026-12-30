@@ -12,11 +12,11 @@
 
 **Sistema:** `12 AB 345`. El primer grupo de dígitos era originalmente el código de región (`prefix`).
 
-**Estado:** Desde mediados de la década de 2000, los números se asignan independientemente del lugar de admisión. Por lo tanto, todas las entradas son `is_active: false`. Los propios números siguen apareciendo en las nuevas matrículas. La Wikipedia en inglés todavía presenta los códigos como válidos.
+**Estado:** Desde mediados de la década de 2000, los números se asignan independientemente del lugar de matriculación. Por lo tanto, todas las entradas son `is_active: false`. Los propios números siguen apareciendo en las nuevas matrículas. La Wikipedia en inglés todavía presenta los códigos como válidos.
 
-**Derecho Internacional:** Nagorno-Karabaj es parte de Azerbaiyán. 22 y 90 fueron utilizados por las autoridades de la no reconocida República de Artsaj hasta 2024. Por lo tanto, 22 aparece dos veces (también Aragatsotn).
+**Derecho internacional:** Nagorno-Karabaj es parte de Azerbaiyán. 22 y 90 fueron utilizados por las autoridades de la no reconocida República de Artsaj hasta 2024. Por lo tanto, 22 aparece dos veces (también Aragatsotn).
 
-**lagunas**
+**Lagunas:**
 - En la tabla armenia faltan 01-11, 13, 19 para Ereván (solo hay 61-68). Tienen Wikipedia en alemán e inglés.
 - 20, 30, 40, 44, 50, 55, 60 y 69-99 (excepto 90) no tienen referencia regional y no están incluidos.
 
@@ -26,7 +26,7 @@
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia
 - https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%A1%D5%BE%D5%BF%D5%B8%D5%B4%D5%B8%D5%A2%D5%AB%D5%AC%D5%A1%D5%B5%D5%AB%D5%B6_%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%D5%A1%D5%B6%D5%AB%D5%B7%D5%A5%D6%80
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Armenien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Armenien)
 - https://plateatlas.org/countries/am/
 - https://globallicenseplates.com/en/countries/armenia/region-codes/
 

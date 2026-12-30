@@ -22,16 +22,16 @@
 
 # Sources FJ
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Fiji
-- -https://fijisun.com.fj/news/nation/taxis-colour-coded-number-plates-to-start-with-nadi
-- -https://fijisun.com.fj/news/nation/taxi-colour-codes-to-come-out-progressively-land-transport-authority
-- -https://fijisun.com.fj/news/nation/taxis-warned-against-illegally-operating-out-of-area-zone
-- -https://gofiji.net/useful-travel-tips-for-fiji-travellers-transport-edition/
-- -https://fijipocketguide.com/10-things-you-need-to-know-about-taxis-in-fiji/
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Fiji
+- https://fijisun.com.fj/news/nation/taxis-colour-coded-number-plates-to-start-with-nadi
+- https://fijisun.com.fj/news/nation/taxi-colour-codes-to-come-out-progressively-land-transport-authority
+- https://fijisun.com.fj/news/nation/taxis-warned-against-illegally-operating-out-of-area-zone
+- https://gofiji.net/useful-travel-tips-for-fiji-travellers-transport-edition/
+- https://fijipocketguide.com/10-things-you-need-to-know-about-taxis-in-fiji/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| ND | prefix | letters | Nadi | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première édition ND0001 à ND0050. |
-| LK | prefix | letters | Lautoka | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première édition LK0001 à LK0050. |
+| ND | prefix | letters | Nadi | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première émission de ND0001 à ND0050. Plaques bleues de la Western Division. |
+| LK | prefix | letters | Lautoka | Fidschi | oui | Préfixe de zone de taxi depuis le 23 avril 2019. Première émission de LK0001 à LK0050. Plaques bleues de la Western Division. |

@@ -8,7 +8,7 @@
 
 **parent_region:** current municipality, not the historical police district.
 
-**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic signs in Pituffik and Qaanaaq.
+**Not recorded:** `UA` (tax-free airport vehicles), `GS` (snowmobiles), US bases. dna.nl: no Greenlandic plates in Pituffik and Qaanaaq.
 
 **Gaps and contradictions, therefore not included:**
 - `12`: early lists (authorandbookinfo, nrpl.dk) mention Qullissat; dna.nl and the ROADPOL guide mention Ilulissat. The entry follows the early district list and notes the later assignment.

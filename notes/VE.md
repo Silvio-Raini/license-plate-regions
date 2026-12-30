@@ -9,11 +9,11 @@
 **Special cases:**
 - 1970–1971 the state letter came after a leading number. `prefix` remains in the data record; the discrepancy is in the notes of the entries from 1962-1981.
 - 1972-1974 only numbers, no state code.
-- Puerto Libre on Margarita: Signs ending in `O` (Nueva Esparta).
+- Puerto Libre on Margarita: Plates ending in `O` (Nueva Esparta).
 - Dependencias Federales do not have their own letter.
 
 **Gaps:**
 - The complete table 1962–1981 is only available from worldlicenseplates. Danplate confirms `F` = Bolívar, dna.nl `A` = Caracas. Therefore, these entries are marked as only listed in their entirety there.
 - worldlicenseplates: 1984–1994 first letter `X` for new registrations nationwide, Amazon only from 1995. The Spanish Wikipedia puts `W`, `X` and `Y` in the 1990s. The exact start of `X` for Amazon remains unclear.
-- 1935–1954 states issued their own signs; a national code list is missing.
+- 1935–1954 states issued their own plates; a national code list is missing.
 - 1955–1961 national plates without state license plates.

@@ -16,19 +16,19 @@
 
 **Not recorded:** `GT`, `GP`, `ST`, `SU`, `SM`, `CCM`, `DFP`, Diplomats, Military, `TX`, Dealer `TD` as of 1990, `SMZ`, 2007 Regional Commissioner Codes.
 
-**Gaps:** `MH` Mahenge is written only in Saben 1947. `RW` means Rungwe in Saben and kingkong, Rukwa in rendszam.guru from 1971; both readings are registered. `RG` Rungwe is missing in Saben and kingkong. `TZ` reads kingkong as Tanzania, rendszam.guru as Dar es Salaam and Pwani. The meaning of `MY` on Zanzibar boards of the 1970s is unknown in rendszam.guru. The codes of the regional commissioners introduced in 2007 are only partly known and no civil territorial codes.
+**Gaps:** `MH` Mahenge is written only in Saben 1947. `RW` means Rungwe in Saben and kingkong, Rukwa in rendszam.guru from 1971; both readings are registered. `RG` Rungwe is missing in Saben and kingkong. `TZ` reads kingkong as Tanzania, rendszam.guru as Dar es Salaam and Pwani. The meaning of `MY` on Zanzibar plates of the 1970s is unknown in rendszam.guru. The codes of the regional commissioners introduced in 2007 are only partly known and no civil territorial codes.
 
 ## Sources
 
 # Sources TZ
 
-- Decommissioning - https://rendszam.guru/data/eat/index.html
+- https://rendszam.guru/data/eat/index.html
 - https://rendszam.guru/data/eat/tanganyika.html
 - https://rendszam.guru/data/eat/codes.html
 - https://rendszam.guru/data/eat/zanzibar.html
-- Decommissioning - https://rendszam.guru/data/eat/eaz/index.html
-- Decommissioning - https://rendszam.guru/data/eat/eat/index.html
-- Decommissioning - https://rendszam.guru/data/uk/be/eat/codes.html
+- https://rendszam.guru/data/eat/eaz/index.html
+- https://rendszam.guru/data/eat/eat/index.html
+- https://rendszam.guru/data/uk/be/eat/codes.html
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tanzania
 - https://openvan.camp/en/license-plates/tanzania
 - https://blog.europlate.org.uk/2013/11/03/zanzibar-at-last/
@@ -40,7 +40,7 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| T | prefix | letters | Tanganyika | Tansania | yes | The leading T marks the mainland. The following number and the serial letters are not a region. Motorcycles carry the abbreviation MC instead of T. Source: rendszam.guru, Tanganyika; Wikipedia; OpenVan. |
+| T | prefix | letters | Tanganyika | Tansania | yes | Active since the 2007 series. The leading T marks the mainland. The following number and the serial letters are not a region. Motorcycles carry the abbreviation MC instead of T. Source: rendszam.guru, Tanganyika; Wikipedia; OpenVan. |
 | Z | prefix | letters | Zanzibar | Tansania | yes | Identified active since 2008, format Z plus number plus serial letters; in 2025, a third serial letter was added. The series began with Z from the 1930s onwards, followed by serial letters, no districts. Source: rendszam.guru, Zanzibar; Wikipedia. |
 | AR | prefix | letters | Arusha | Northern province | no | Historical to national series 2007. Format two letters plus number. Until 1966 Arusha division. Thereafter Arusha region. Source: rendszam.guru, Tanganyika code table; Saben 1947 as far as there named; kingkong. |
 | BK | prefix | letters | Bukoba | West Lake province | no | Historical to national series 2007. Format two letters plus number. Bukoba division until 1966. Thereafter Kagera region until 1984 West Lake region. Source: rendszam.guru, Tanganyika code table; Saben 1947 as far as there named; kingkong. |
@@ -82,4 +82,4 @@
 | UL | prefix | letters | Ulanga | Eastern province | no | Historical to national series 2007. Format two letters plus number. Not issued after 1966. Not in the Saben list 1947. Source: rendszam.guru, Tanganyika code table; Saben 1947 as far as named there; kingkong. |
 | US | prefix | letters | Usambara | Tanga province | no | Historical until the 2007 national series. Format two letters plus number. No longer issued after 1966. kingkong: Usambara Lushoto. Source: rendszam.guru, Tanganyika code table; Saben 1947 as far as mentioned there; kingkong. |
 | ZNZ | prefix | letters | Zanzibar | Tansania | no | Historically, around 1980 to 2008. rendszam.guru: ZNZ for the island of Zanzibar. Europlate: the series ran from the 1980s to 2008 and was subsequently replaced. Source: rendszam.guru, Zanzibar; Europlate blog 2013; Wikipedia. |
-| PBA | prefix | letters | Pemba | Zanzibar | no | Historical to 2008. Wikipedia: older Pemba boards with PBA and four digits. Europlate: 2008 series did not have its own Pemba label. rendszam.guru writes PBA for Pemba. Source: Wikipedia; Europlate; rendszam.guru. |
+| PBA | prefix | letters | Pemba | Zanzibar | no | Historical to 2008. Wikipedia: older Pemba plates with PBA and four digits. Europlate: 2008 series did not have its own Pemba label. rendszam.guru writes PBA for Pemba. Source: Wikipedia; Europlate; rendszam.guru. |

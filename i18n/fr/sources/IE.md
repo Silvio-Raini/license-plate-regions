@@ -4,39 +4,39 @@
 - https://www.irishstatutebook.ie/eli/1992/si/318
 - https://www.irishstatutebook.ie/eli/2013/si/452/made/en
 - https://www.irishstatutebook.ie/eli/1958/si/14/made/en/print
-- -regular - XX de 0XX
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Republic_of_Ireland
 - https://en.wikipedia.org/wiki/Provinces_of_Ireland
 - http://dereklehane.ie/?p=50
 - https://www.oldclassiccar.co.uk/registrations/ai.htm
 - https://www.oldclassiccar.co.uk/registrations/bi.htm
-- -sculpt - Detectionimprimé
-- -regular - XX DEPUIS 0XX
-- -regular - XX DEPUIS 0XX
-- -regular - XX DEPUIS 0XX
-- -regular - XX DEPUIS 0XX
-- -sculpt - Detectionimprimé
-- -sculpt - Detectionimprimé
-- -sculpt - Detectionimprimé
-- -sculpt - Detectionimprimé
-- -sculpt - Detectionimprimé
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
-- -regular - XX de 0XX
+- https://www.oldclassiccar.co.uk/registrations/ci.htm
+- https://www.oldclassiccar.co.uk/registrations/di.htm
+- https://www.oldclassiccar.co.uk/registrations/ei.htm
+- https://www.oldclassiccar.co.uk/registrations/fi.htm
+- https://www.oldclassiccar.co.uk/registrations/hi.htm
+- https://www.oldclassiccar.co.uk/registrations/ic.htm
+- https://www.oldclassiccar.co.uk/registrations/id.htm
+- https://www.oldclassiccar.co.uk/registrations/ie.htm
+- https://www.oldclassiccar.co.uk/registrations/if.htm
+- https://www.oldclassiccar.co.uk/registrations/ih.htm
+- https://www.oldclassiccar.co.uk/registrations/ik.htm
+- https://www.oldclassiccar.co.uk/registrations/im.htm
+- https://www.oldclassiccar.co.uk/registrations/in.htm
+- https://www.oldclassiccar.co.uk/registrations/io.htm
+- https://www.oldclassiccar.co.uk/registrations/ip.htm
+- https://www.oldclassiccar.co.uk/registrations/ir.htm
+- https://www.oldclassiccar.co.uk/registrations/it.htm
+- https://www.oldclassiccar.co.uk/registrations/iu.htm
+- https://www.oldclassiccar.co.uk/registrations/ix.htm
+- https://www.oldclassiccar.co.uk/registrations/iy.htm
+- https://www.oldclassiccar.co.uk/registrations/iz.htm
 - https://www.oldclassiccar.co.uk/registrations/ki.htm
 - https://www.oldclassiccar.co.uk/registrations/li.htm
 - https://www.oldclassiccar.co.uk/registrations/mi.htm
 - https://www.oldclassiccar.co.uk/registrations/ni.htm
 - https://www.oldclassiccar.co.uk/registrations/pi.htm
-- Oui, oui.
-- Oui, oui.
+- https://www.oldclassiccar.co.uk/registrations/ri.htm
+- https://www.oldclassiccar.co.uk/registrations/ti.htm
 - https://www.oldclassiccar.co.uk/registrations/wi.htm
 - https://www.oldclassiccar.co.uk/registrations/yi.htm
 - https://www.oldclassiccar.co.uk/registrations/z.htm
@@ -52,12 +52,12 @@
 - https://www.oldclassiccar.co.uk/registrations/zk.htm
 - https://www.oldclassiccar.co.uk/registrations/zl.htm
 - https://www.oldclassiccar.co.uk/registrations/zm.htm
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
-- XXOLD0XX
+- https://www.oldclassiccar.co.uk/registrations/zn.htm
+- https://www.oldclassiccar.co.uk/registrations/zo.htm
+- https://www.oldclassiccar.co.uk/registrations/zp.htm
+- https://www.oldclassiccar.co.uk/registrations/zr.htm
+- https://www.oldclassiccar.co.uk/registrations/zt.htm
+- https://www.oldclassiccar.co.uk/registrations/zu.htm
+- https://www.oldclassiccar.co.uk/registrations/zw.htm
+- https://www.oldclassiccar.co.uk/registrations/zx.htm
 - https://www.oldclassiccar.co.uk/registrations/zy.htm

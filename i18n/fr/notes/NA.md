@@ -1,6 +1,6 @@
 # Namibie (NA)
 
-**Actuellement:** Identifiant standard `N` + numéro de série + abréviation de localisation à la fin (suffixe). L'abréviation fait référence au bureau d'enregistrement et non à la région. 43 postes actuels sur Wikipédia allemand sont pourvus de numéros d'approbation jusqu'en 2023 et comparés à Wikipédia anglais, NamWheels et Global License Plates.
+**Actuellement:** Identifiant standard `N` + numéro de série + abréviation de localisation à la fin (suffixe). L'abréviation fait référence au bureau d'enregistrement et non à la région. 43 postes actuels sur Wikipédia allemand sont pourvus de numéros d'immatriculation jusqu'en 2023 et comparés à Wikipédia anglais, NamWheels et Global License Plates.
 
 **Historique:**
 - Jusqu'en 1968 : préfixes à une et deux lettres sans lettres de pays (W, L, R, Sd, T, Wb).
@@ -10,7 +10,7 @@
 
 **Non enregistré:** Gouvernement, police, militaire, diplomates, plaque d'immatriculation souhaitée avec `NA` sans code de localisation.
 
-**lacunes**
+**Lacunes:**
 - Wikipédia en anglais indique explicitement que sa liste de lieux peut être incomplète. Les 43 codes de Wikipédia allemand avec numéros d'inventaire constituent la liste la plus complète trouvée.
 - `SNA` (Aranos) est uniquement disponible chez NamWheels.
 - Seules six abréviations sont documentées pour la période antérieure à 1968 ; d'autres lieux de cette époque manquent.

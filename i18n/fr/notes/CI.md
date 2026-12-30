@@ -1,10 +1,10 @@
 # Côte d’Ivoire (CI)
 
-**Actuellement:** Depuis le 1er juin 2023 au format `AA-123-AA`. Sur la droite se trouve `CI`, avec le code de zone à deux chiffres en dessous. Le tableau officiel du Service Public répertorie dix zones, du nom du chef-lieu de zone : 01 Abidjan à 10 Odienné. Les mêmes codes apparaissent à l'extrémité des panneaux bleus depuis 1992.
+**Actuellement:** Depuis le 1er juin 2023 au format `AA-123-AA`. Sur la droite se trouve `CI`, avec le code de zone à deux chiffres en dessous. Le tableau officiel du Service Public répertorie dix zones, du nom du chef-lieu de zone : 01 Abidjan à 10 Odienné. Les mêmes codes apparaissent à l'extrémité des plaques bleues depuis 1992.
 
 **Position :** Le code est dans son propre champ à droite, pas dans une bande bleue. Donc `suffix`.
 
-**Historiquement avant 1992 :** Les panneaux se terminaient par `CI` et un seul chiffre provincial, exemple `A 6774 CI3`. Une affectation complète et récupérée des nombres 1 à 10 est manquante et n'est donc pas incluse.
+**Historiquement avant 1992 :** Les plaques se terminaient par `CI` et un seul chiffre provincial, exemple `A 6774 CI3`. Une affectation complète et récupérée des nombres 1 à 10 est manquante et n'est donc pas incluse.
 
 **Non enregistré:** `W`, `WW`, `IT`, diplomates.
 

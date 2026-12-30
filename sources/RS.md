@@ -9,8 +9,8 @@
 ## Wikipedia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Serbia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Yugoslavia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Serbien)
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Serbien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sr.wikipedia.org/wiki/Регистарске_ознаке_у_Србији
 - https://sr.wikipedia.org/wiki/Registarske_oznake_u_Jugoslaviji
 - https://sr.wikipedia.org/wiki/Управни_окрузи_Србије

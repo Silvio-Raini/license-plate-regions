@@ -1,8 +1,8 @@
 # Sources CD
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Democratic_Republic_of_the_Congo
-- -https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_congolaise_(RDC)
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Demokratische_Republik_Kongo)
+- https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_congolaise_(RDC)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Demokratische_Republik_Kongo)
 - https://leganet.cd/Legislation/DroitPenal/Roulage/D.0048.22.11.1996.htm
 - https://globallicenseplates.com/en/countries/congo-dr/region-codes/
 - https://openvan.camp/en/license-plates/dr-congo

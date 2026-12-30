@@ -18,8 +18,8 @@ Desde la serie 2018, la primera letra de los turismos indica la región de matri
 - Adhesivos de conducción.
 
 ## Lagunas
-- La serie de 2014 imprimió la siguiente región; Sólo NCR y REGIÓN 12 están documentados fotográficamente. La ortografía exacta de las otras regiones (p. ej. REGIÓN 1, CAR, REGIÓN 4A) no se ha comprobado en una fotografía del cartel y, por lo tanto, no está incluida.
-- Falta la lista completa de códigos de área 1933-1960; Sólo Manila = 1 está ocupada.
-- Los nombres de lugares en la parte inferior de los carteles hasta 1976 y los prefijos de lugares como PS para Pasay no están completamente documentados.
+- La serie de 2014 llevaba la región impresa abajo; solo NCR y REGION 12 están documentadas fotográficamente. La grafía exacta de las demás regiones (por ejemplo REGION 1, CAR, REGION 4A) no se ha comprobado en una foto de placa y por ello no se incluye.
+- Falta la lista completa de códigos de área 1933-1960; Sólo Manila = 1 está documentada.
+- Los nombres de lugares en la parte inferior de las placas hasta 1976 y los prefijos de lugares como PS para Pasay no están completamente documentados.
 - Las fuentes formulan de manera diferente si W actualmente también se aplica a los automóviles en Luzón Central. AutoIndustriya (2023) menciona W junto con C y R para la Región 3; La Wikipedia en inglés describe la nueva asignación para motocicletas. La entrada está activa, la clase de vehículo permanece abierta.
 - Para motos, la letra de región no siempre está al principio (formatos como 123ABC). Las entradas aparecen como `prefix` porque el formato de automóvil ABC 1234 tiene la letra al frente; Wikipedia dice que en las motos la primera letra cuenta independientemente de su posición.

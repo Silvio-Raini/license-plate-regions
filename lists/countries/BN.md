@@ -35,5 +35,5 @@ Only the two used historical office letters `B` and `K`, both `is_active: false`
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| B | prefix | letters | Brunei-Muara | Brunei | no | Historically until 2006: Brunei-Muara Admissions Office. The letter is assigned further, without reference to the region. |
-| K | prefix | letters | Belait | Brunei | no | Historically until 2006: Kuala Belait Admissions Office. KA to KH exclusively there; from KJ also Bandar Seri Begawan. |
+| B | prefix | letters | Brunei-Muara | Brunei | no | Historically until 2006: Brunei-Muara Registrations Office. The letter is assigned further, without reference to the region. |
+| K | prefix | letters | Belait | Brunei | no | Historically until 2006: Kuala Belait Registrations Office. KA to KH exclusively there; from KJ also Bandar Seri Begawan. |

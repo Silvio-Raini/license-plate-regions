@@ -1,10 +1,10 @@
 # Luxembourg (LU)
 
-**Système:** Noir et jaune, série courante de Username 2 lettres et 4 chiffres (motopés: 2 chiffres); en des nombres souhaités avec 4 ou 5 chiffres.
+**Système :** Noir sur jaune, série courante composée de 2 lettres et 4 chiffres (cyclomoteurs : 2 chiffres) ; à côté, des numéros personnalisés à 4 ou 5 chiffres. Émission à l'échelle nationale (SNCA), liée au titulaire depuis 2023. Les lettres n'ont aucune signification géographique.
 
-**Jeu de données:** blanc (`[]`). Il n'y a jamais eu de codes régionaux.
+**Jeu de données :** vide (`[]`). Il n'y a jamais eu de codes régionaux.
 
-## Constatations ## Notes
+## Remarques
 
-- Les formats plus outs (5 chiffres, 1 lettre + 4 chiffres, 2 lettres + 3 chiffres) sont également sans référence régionale.
-- Les séries spéciales out-size (`AA` Username State, `CD` Diplomates, `P` Chamber of Deputes, etc.) ne sont pas géographiques.
+- Les anciens formats (5 chiffres, 1 lettre + 4 chiffres, 2 lettres + 3 chiffres) sont eux aussi sans lien régional.
+- Les séries spéciales (`AA` État, `CD` diplomates, `P` Chambre des députés, etc.) ne sont pas géographiques.

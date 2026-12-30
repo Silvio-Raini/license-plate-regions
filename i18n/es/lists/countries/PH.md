@@ -28,9 +28,9 @@ Desde la serie 2018, la primera letra de los turismos indica la región de matri
 - Adhesivos de conducción.
 
 ## Lagunas
-- La serie de 2014 imprimió la siguiente región; Sólo NCR y REGIÓN 12 están documentados fotográficamente. La ortografía exacta de las otras regiones (p. ej. REGIÓN 1, CAR, REGIÓN 4A) no se ha comprobado en una fotografía del cartel y, por lo tanto, no está incluida.
-- Falta la lista completa de códigos de área 1933-1960; Sólo Manila = 1 está ocupada.
-- Los nombres de lugares en la parte inferior de los carteles hasta 1976 y los prefijos de lugares como PS para Pasay no están completamente documentados.
+- La serie de 2014 llevaba la región impresa abajo; solo NCR y REGION 12 están documentadas fotográficamente. La grafía exacta de las demás regiones (por ejemplo REGION 1, CAR, REGION 4A) no se ha comprobado en una foto de placa y por ello no se incluye.
+- Falta la lista completa de códigos de área 1933-1960; Sólo Manila = 1 está documentada.
+- Los nombres de lugares en la parte inferior de las placas hasta 1976 y los prefijos de lugares como PS para Pasay no están completamente documentados.
 - Las fuentes formulan de manera diferente si W actualmente también se aplica a los automóviles en Luzón Central. AutoIndustriya (2023) menciona W junto con C y R para la Región 3; La Wikipedia en inglés describe la nueva asignación para motocicletas. La entrada está activa, la clase de vehículo permanece abierta.
 - Para motos, la letra de región no siempre está al principio (formatos como 123ABC). Las entradas aparecen como `prefix` porque el formato de automóvil ABC 1234 tiene la letra al frente; Wikipedia dice que en las motos la primera letra cuenta independientemente de su posición.
 
@@ -64,7 +64,7 @@ Desde la serie 2018, la primera letra de los turismos indica la región de matri
 | J | prefix | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | sí | Desde 1981. Bangsamoro (BARMM) no tiene abreviatura propia y utiliza J. |
 | K | prefix | letters | Northern Mindanao | Philippinen | sí | Desde 1981. |
 | L | prefix | letters | Davao Region | Philippinen | sí | Desde 2016/2018 solo Davao; Caraga tiene Z. |
-| L | prefix | letters | Davao Region und Caraga | Philippinen | no | Histórico 1981-2014. |
+| L | prefix | letters | Davao Region und Caraga | Philippinen | no | Histórico 1981–2014. |
 | M | prefix | letters | Soccsksargen | Philippinen | sí | Desde 1981. |
 | N | prefix | letters | Metro Manila | Philippinen | sí | Región Capital Nacional. 1981–1985, 2009–2010 y desde 2016/2018. |
 | O | prefix | letters | Calabarzon | Philippinen | sí | Desde 2016/2018, especialmente motocicletas, después de que la serie D escaseara. |
@@ -74,39 +74,39 @@ Desde la serie 2018, la primera letra de los turismos indica la región de matri
 | T | prefix | letters | Metro Manila | Philippinen | sí | 1991–1995, 2011–2012 y desde 2016/2018. |
 | U | prefix | letters | Metro Manila | Philippinen | sí | 1995–1997, 2012–2013 y desde 2016/2018. |
 | V | prefix | letters | Mimaropa | Philippinen | sí | Desde 2016/2018. |
-| V | prefix | letters | Calabarzon und Mimaropa | Philippinen | no | Histórico 1999-2014. |
+| V | prefix | letters | Calabarzon und Mimaropa | Philippinen | no | Histórico 1999–2014. |
 | W | prefix | letters | Central Luzon | Philippinen | sí | Actualmente Luzón Central. AutoIndustriya (2023) menciona W junto a C y R; La Wikipedia en inglés describe la nueva asignación para motocicletas con una franja azul. |
 | W | prefix | letters | Metro Manila | Philippinen | no | Históricamente 1997–2001 y 2013–2014. |
 | X | prefix | letters | Metro Manila | Philippinen | sí | 2001-2005 y desde 2016/2018. |
 | Y | prefix | letters | Cordillera Administrative Region | Philippinen | sí | Desde 2016/2018. |
-| Y | prefix | letters | Central Visayas | Philippinen | no | Histórico 2004-2014. |
+| Y | prefix | letters | Central Visayas | Philippinen | no | Histórico 2004–2014. |
 | Z | prefix | letters | Caraga | Philippinen | sí | Desde 2016/2018. |
-| Z | prefix | letters | Metro Manila | Philippinen | no | Histórico 2005-2009. |
-| A | embedded | letters | Ilocos Region | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| B | embedded | letters | Cagayan Valley | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| C | embedded | letters | Central Luzon | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| D | embedded | letters | Calabarzon | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| E | embedded | letters | Bicol Region | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| F | embedded | letters | Western Visayas | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| G | embedded | letters | Central Visayas | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| H | embedded | letters | Eastern Visayas | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| I | embedded | letters | Ilocos Region | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| K | embedded | letters | Northern Mindanao | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| L | embedded | letters | Davao Region | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| M | embedded | letters | Soccsksargen | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| N | embedded | letters | Metro Manila | Philippinen | sí | Desde 2024, segunda carta sobre señales gubernamentales, ejemplo SNA; primera letra S |
-| O | embedded | letters | Calabarzon | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| P | embedded | letters | Metro Manila | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| Q | embedded | letters | Metro Manila | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| R | embedded | letters | Central Luzon | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| T | embedded | letters | Metro Manila | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| U | embedded | letters | Metro Manila | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| V | embedded | letters | Mimaropa | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| W | embedded | letters | Central Luzon | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| X | embedded | letters | Metro Manila | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| Y | embedded | letters | Cordillera Administrative Region | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
-| Z | embedded | letters | Caraga | Philippinen | sí | Segunda carta sobre señales gubernamentales desde 2024; primera letra S |
+| Z | prefix | letters | Metro Manila | Philippinen | no | Histórico 2005–2009. |
+| A | embedded | letters | Ilocos Region | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| B | embedded | letters | Cagayan Valley | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| C | embedded | letters | Central Luzon | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| D | embedded | letters | Calabarzon | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| E | embedded | letters | Bicol Region | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| F | embedded | letters | Western Visayas | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| G | embedded | letters | Central Visayas | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| H | embedded | letters | Eastern Visayas | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| I | embedded | letters | Ilocos Region | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| J | embedded | letters | Zamboanga Peninsula und Bangsamoro | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| K | embedded | letters | Northern Mindanao | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| L | embedded | letters | Davao Region | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| M | embedded | letters | Soccsksargen | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| N | embedded | letters | Metro Manila | Philippinen | sí | Desde 2024, segunda letra sobre placas gubernamentales, ejemplo SNA; primera letra S |
+| O | embedded | letters | Calabarzon | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| P | embedded | letters | Metro Manila | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| Q | embedded | letters | Metro Manila | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| R | embedded | letters | Central Luzon | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| T | embedded | letters | Metro Manila | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| U | embedded | letters | Metro Manila | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| V | embedded | letters | Mimaropa | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| W | embedded | letters | Central Luzon | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| X | embedded | letters | Metro Manila | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| Y | embedded | letters | Cordillera Administrative Region | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
+| Z | embedded | letters | Caraga | Philippinen | sí | Segunda letra sobre placas gubernamentales desde 2024; primera letra S |
 | NCR | suffix | letters | Metro Manila | Philippinen | no | Serie histórica 2014: Abreviatura de región bajo el número. Foto ZKY 932 y TGM 803. |
 | REGION 12 | suffix | alphanumeric | Soccsksargen | Philippinen | no | Serie histórica 2014: pie de imprenta bajo el número. Foto ABV 1463. |
 | 01 | prefix | numbers | Ilocos Region | Philippinen | sí | Primeros dos dígitos del número de archivo MV; temporalmente como número temporal para vehículos comerciales públicos. |

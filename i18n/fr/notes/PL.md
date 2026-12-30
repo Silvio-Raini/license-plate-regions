@@ -6,12 +6,12 @@
 
 **À propos de la règle pour `is_active` :** La lettre principale avec le premier code d'un comté ainsi que les autres codes pour lesquels wptr.pl produit une sortie sont actifs. Les codes restants attribués dans le règlement (notamment avec la deuxième lettre de voïvodie) sont en réserve chez `false`. C'est ma propre interprétation. LVB, ICZ, JNT, MGN, MKA et MOS sont actifs, créés sur wptr.pl, mais toujours sans carte enregistrée.
 
-**Cas particuliers**
+**Cas particuliers:**
 - Des codes de différentes époques apparaissent deux fois (par exemple PL : Płock jusqu'en 2000, aujourd'hui Leszno).
 - Varsovie possède de nombreux codes W ; les quartiers de la ville sont en `notes`.
-- Le Wikipédia anglais nomme XD, VW, MO, YZ, IK, JR, AE pour les villes. wptr.pl n'affiche aucune sortie (apparemment liée à des panneaux réduits), donc répertoriée en réserve.
+- Le Wikipédia anglais nomme XD, VW, MO, YZ, IK, JR, AE pour les villes. wptr.pl n'affiche aucune sortie (apparemment liée à des plaques réduits), donc répertoriée en réserve.
 
-**lacunes**
+**Lacunes:**
 - Les systèmes antérieurs à 1976 (y compris 1956-1976, invalides depuis 1983) sont manquants.
 - Les codes temporaires de 1976 (lettre + chiffre) sont manquants.
 - Les combinaisons qui n'ont jamais été utilisées en 1976 (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV) sont omises.

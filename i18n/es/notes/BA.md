@@ -16,9 +16,9 @@
 - DR: Derventa (de-, hr-, sr-Wikipedia, plate.gaja.hu) o Drvar (en-, bs-Wikipedia). Grabado como Derventa.
 - BU en Herceg-Bosna: Bugojno (en, bs) o Busovača (plates.gaja.hu). Grabado como Bugojno.
 - Nevesinje: NNJ/НЊ (en, sr, bs); hr-Wikipedia escribe НЕ.
-- Trebinje: La sr-Wikipedia muestra incorrectamente “ДВ” como forma latina; utilizado es la tuberculosis.
+- Trebinje: la Wikipedia en sr muestra erróneamente «ДВ» como forma latina; se usa TB.
 
-**lagunas**
+**Lagunas:**
 - No se encontró ninguna fuente oficial para códigos anteriores a 1998; Toda la información proviene de fuentes secundarias.
 - ČT (Čitluk) sólo está documentado en Wikipedia en y bs.
 - Los períodos de validez de cada código no se pueden verificar individualmente.

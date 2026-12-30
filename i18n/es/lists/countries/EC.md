@@ -17,7 +17,7 @@
 **Casos especiales:**
 - La segunda letra indica el tipo de uso, no la región.
 - Según el art. 125, las placas de motocicletas vigentes se expiden a nivel nacional sin letras provinciales. En 2007, las placas de las motocicletas todavía llevaban la letra provincial.
-- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, cartas gubernamentales en segundo lugar.
+- No registrados: `F` militar, diplomático `CC`/`CD`/`OI`/`AT`, `IT`, letras gubernamentales en segundo lugar.
 - El escudo de la Comisión de Tránsito del Guayas en escudos del Guayas no es un código separado.
 
 **Lagunas:**
@@ -55,13 +55,13 @@
 | H | prefix | letters | Chimborazo | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | I | prefix | letters | Imbabura | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | J | prefix | letters | Santo Domingo de los Tsáchilas | Ecuador | sí | Desde finales de 2007, tras la fundación de la provincia. Anteriormente el área utilizaba P (Pichincha). |
-| K | prefix | letters | Sucumbíos | Ecuador | sí | Carta de provincia. Introducción en 1989 sólo documentada en Matriculas del Mundo y Plate Atlas. |
+| K | prefix | letters | Sucumbíos | Ecuador | sí | Letra de provincia. Introducción en 1989 sólo documentada en Matriculas del Mundo y Plate Atlas. |
 | L | prefix | letters | Loja | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | M | prefix | letters | Manabí | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | N | prefix | letters | Napo | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | O | prefix | letters | El Oro | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | P | prefix | letters | Pichincha | Ecuador | sí | Primera letra de la provincia de primera inscripción. También para Santo Domingo hasta finales de 2007. |
-| Q | prefix | letters | Francisco de Orellana | Ecuador | sí | Carta de provincia. Introducido en 1998 sólo documentado en Matriculas del Mundo y Plate Atlas. Wikipedia llama a la provincia Orellana. |
+| Q | prefix | letters | Francisco de Orellana | Ecuador | sí | Letra de provincia. Introducido en 1998 sólo documentado en Matriculas del Mundo y Plate Atlas. Wikipedia llama a la provincia Orellana. |
 | R | prefix | letters | Los Ríos | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | S | prefix | letters | Pastaza | Ecuador | sí | Primera letra de la provincia de primera inscripción. |
 | T | prefix | letters | Tungurahua | Ecuador | sí | Primera letra de la provincia de primera inscripción. |

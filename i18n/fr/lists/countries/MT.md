@@ -18,13 +18,13 @@
 
 # Sources MT
 
-- -https://www.transport.gov.mt/land/vehicles/registering-and-licensing-a-motor-vehicle/number-plates-808
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malta
-- -https://plateatlas.org/countries/mt/
+- https://www.transport.gov.mt/land/vehicles/registering-and-licensing-a-motor-vehicle/number-plates-808
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malta
+- https://plateatlas.org/countries/mt/
 
 ## Codes
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| M | suffix | letters | Malta | Malta | oui | Taxis seulement: lettre île à la fin (TAXI 001 M). |
-| G | suffix | letters | Għawdex | Malta | oui | Seulement les taxis à Gozo: lettre île à la fin (TAXI 001 G). |
+| M | suffix | letters | Malta | Malta | oui | Uniquement taxis : lettre de l'île à la fin (TAXI 001 M). |
+| G | suffix | letters | Għawdex | Malta | oui | Uniquement taxis à Gozo : lettre de l'île à la fin (TAXI 001 G). |

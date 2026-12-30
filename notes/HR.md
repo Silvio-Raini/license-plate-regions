@@ -1,6 +1,6 @@
 # Croatia (HR)
 
-**Current system:** 34 approval districts (NN 130/2017, HAK list). Format `ZG 123-AB`, code at the front (`prefix`). `parent_region` is the county of the district seat; Districts do not always coincide with counties. The cities per district are in `notes` (all 128 cities are assigned).
+**Current system:** 34 registration districts (NN 130/2017, HAK list). Format `ZG 123-AB`, code at the front (`prefix`). `parent_region` is the county of the district seat; Districts do not always coincide with counties. The cities per district are in `notes` (all 128 cities are assigned).
 
 **Historical**
 - PS, SP, SI, KN, TK, DJK, ŽP: predecessors from the Yugoslavian period or the early 1990s.

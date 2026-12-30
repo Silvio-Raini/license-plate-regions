@@ -12,7 +12,7 @@
 
 ## No registrado
 
-- Señales de moto y remolque con un `C`X líder: el `C` es un separador o símbolo tipo, la inscripción de área permanece `N·I`.
+- Señales de moto y remolque con un `C` líder: el `C` es un separador o símbolo tipo, la inscripción de área permanece `N·I`.
 - Administración `A` y `ADMR`, distribuidor `D`.
 
 ## Lagunas

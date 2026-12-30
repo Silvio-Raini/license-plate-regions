@@ -1,7 +1,7 @@
 # Soudan (SD)
 
 ## Système actuel
-Panneaux bilingues depuis 2009. A gauche il y a un numéro et le code de l'état, arabe en haut et latin en bas, et à droite le numéro de séquence. Le code d'état n'est pas au tout début, donc `embedded`. Le numéro qui le précède n'est pas expliqué dans les sources.
+Plaques bilingues depuis 2009. A gauche il y a un numéro et le code de l'état, arabe en haut et latin en bas, et à droite le numéro de séquence. Le code d'état n'est pas au tout début, donc `embedded`. Le numéro qui le précède n'est pas expliqué dans les sources.
 
 ## Jeu de données
 5 entrées, toutes actives :

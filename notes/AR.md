@@ -11,7 +11,7 @@
 - Patent with the inscription “Provincia Patagonia” (1956): collector's source, without region code for the purposes of this list.
 - Million digits under B and C: no separate regions.
 - Unofficial provincial stickers on license plates from 1995.
-- Diplomatic, government, merchant and transport license plates.
+- Diplomatic, government, dealer and transport license plates.
 
 **Gaps:**
 - The Spanish Wikipedia only mentions the Sigla RNPA on motorcycle license plates from 1991, not the provincial letter. English Wikipedia, licenseplatemania and Olav’s Plates document the letter until 2010.

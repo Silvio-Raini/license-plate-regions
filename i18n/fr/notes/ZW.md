@@ -1,9 +1,9 @@
 # Zimbabwe (ZW)
 
-**Actuellement:** Depuis 2006, format trois lettres plus quatre chiffres, code central et sans code de localisation. Entre 1971 et 2006, une série de chiffres avec lettres à cocher; la dernière lettre était un chiffre à cocher, pas une région.
+**Actuellement :** Depuis 2006, format trois lettres plus quatre chiffres, centralisé et sans code local. De 1971 à 2006, une série de numéros avec lettre de contrôle ; la dernière lettre était un chiffre de contrôle, pas une région.
 
-**Historique:** Les bureaux d'admission de Rhodésie du Sud et de Rhodésie ont utilisé une lettre jusqu'à la série 1971.Avant 1959, c'était au début, à partir de 1959 après le H Facilitator.Les bureaux étaient plus grands que les districts et plus petits que les divisions; la zone exacte est inconnue à rendszam.guru.
+**Historique :** Les services d'immatriculation de Rhodésie du Sud et de Rhodésie utilisaient une lettre jusqu'à la série 1971. Avant 1959, elle figurait au début, à partir de 1959 après le `R` national. Les bureaux étaient plus grands que des districts et plus petits que des divisions ; la superficie exacte est inconnue chez rendszam.guru.
 
-**Non enregistré:** Gouvernement, `DC`, `ZRP`, `HM` de la municipalité de Harare, diplomates, militaires, HOLDTOK .
+**Non enregistré :** gouvernement, `DC`, `ZRP`, `HM` de l'administration municipale de Harare, diplomates, armée, `G` des concessionnaires.
 
-**Lacunes:** La Wikipédia anglaise énumère les années conflictuelles dans le tableau de la série avant 2006 et ne décrit que le format de 2006. La légende des dates de l'image `S` à 19 `S` Facilitator1931-1958 et `R` à 1965-1979; rendszam.guru fixe le début de la série R au 1er janvier 1959 et la fin des lettres locales à 1971. Les codes sont basés sur le tableau de rendszam.guru. Une deuxième liste complète de bureaux n'a pas été trouvée.
+**Lacunes:** Le Wikipédia en anglais donne pour la série antérieure à 2006 des années contradictoires dans le tableau et ne décrit dans le corps du texte que le format à partir de 2006. La légende de l'image date `S` de 1931–1958 et `R` de 1965–1979 ; rendszam.guru fixe le début de la série R au 1er janvier 1959 et la fin des lettres locales à 1971. C'est le tableau de rendszam.guru qui fait foi pour les codes. Aucune deuxième liste complète des bureaux n'a été trouvée.

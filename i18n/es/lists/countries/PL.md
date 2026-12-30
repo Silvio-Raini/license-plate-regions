@@ -12,16 +12,16 @@
 
 **Actual:** Los primeros dos o tres caracteres indican Voivodato (primera letra) y Powiat o ciudad independiente. La base jurídica es el Apéndice 13 del Reglamento Dz.U. 2024 pos. 1709 con los cambios 2025 poz. 939 y 2026 pos. 891. Las matrículas reducidas sólo llevan la letra de voivodato, las individuales y temporales llevan la letra más un número (0-9).
 
-**Contenido:** Cartas de voivodato, códigos de letras y dígitos, todos los códigos de powiat (380 powiats), STY, NOG, DB (caducados) y los códigos del sistema 1976-2000 (`Polen` como región principal).
+**Contenido:** Letras de voivodato, códigos de letras y dígitos, todos los códigos de powiat (380 powiats), STY, NOG, DB (caducados) y los códigos del sistema 1976-2000 (`Polen` como región principal).
 
-**Acerca de la regla para `is_active`:** La letra principal con el primer código de un condado, así como otros códigos para los cuales wptr.pl produce una salida, están activos. Los códigos restantes asignados en el reglamento (especialmente con la segunda carta de voivodato) están en reserva con `false`. Esta es mi propia interpretación. LVB, ICZ, JNT, MGN, MKA y MOS están activos, creados en wptr.pl, pero aún sin tablero grabado.
+**Acerca de la regla para `is_active`:** La letra principal con el primer código de un condado, así como otros códigos para los cuales wptr.pl produce una salida, están activos. Los códigos restantes asignados en el reglamento (especialmente con la segunda letra de voivodato) están en reserva con `false`. Esta es mi propia interpretación. LVB, ICZ, JNT, MGN, MKA y MOS están activos, creados en wptr.pl, pero aún sin placa grabada.
 
-**Casos especiales**
+**Casos especiales:**
 - Los códigos de diferentes épocas aparecen dos veces (por ejemplo, PL: Płock hasta el año 2000, hoy Leszno).
 - Varsovia tiene muchos códigos W; los distritos de la ciudad están en `notes`.
 - La Wikipedia en inglés nombra XD, VW, MO, YZ, IK, JR, AE para las ciudades. wptr.pl no muestra ningún resultado (aparentemente relacionado con paneles reducidos), por lo que figura como reserva.
 
-**lagunas**
+**Lagunas:**
 - Faltan sistemas anteriores a 1976 (incluidos los de 1956 a 1976, inválidos desde 1983).
 - Faltan códigos temporales de 1976 (letra + número).
 - Se omiten las combinaciones que nunca se utilizaron en 1976 (BS, CO, EB, GR, KF, KY, PE, TE, TW, SB, SF, SO, ZC, OR, WM, WV).
@@ -45,259 +45,259 @@
 
 | Código | Posición | Tipo | Región | Región superior | Activo | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| D | prefix | letters | województwo dolnośląskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| D0 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D1 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D2 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D3 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D4 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D5 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D6 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D7 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D8 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| D9 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V | prefix | letters | województwo dolnośląskie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| V0 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V1 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V2 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V3 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V4 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V5 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V6 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V7 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V8 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| V9 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C | prefix | letters | województwo kujawsko-pomorskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L | prefix | letters | województwo lubelskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| L0 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L1 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L2 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L3 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L4 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L5 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L6 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L7 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L8 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| L9 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F | prefix | letters | województwo lubuskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| F0 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F1 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F2 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F3 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F4 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F5 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F6 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F7 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F8 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| F9 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E | prefix | letters | województwo łódzkie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| E0 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E1 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E2 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E3 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E4 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E5 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E6 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E7 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E8 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| E9 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K | prefix | letters | województwo małopolskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| K0 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K1 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K2 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K3 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K4 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K5 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K6 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K7 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K8 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| K9 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J | prefix | letters | województwo małopolskie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| J0 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J1 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J2 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J3 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J4 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J5 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J6 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J7 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J8 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| J9 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W | prefix | letters | województwo mazowieckie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| W0 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W1 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W2 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W3 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W4 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W5 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W6 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W7 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W8 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| W9 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A | prefix | letters | województwo mazowieckie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| A0 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A1 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A2 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A3 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A4 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A5 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A6 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A7 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A8 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| A9 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O | prefix | letters | województwo opolskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| O0 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O1 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O2 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O3 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O4 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O5 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O6 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O7 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O8 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| O9 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R | prefix | letters | województwo podkarpackie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| R0 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R1 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R2 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R3 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R4 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R5 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R6 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R7 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R8 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| R9 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y | prefix | letters | województwo podkarpackie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| Y0 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y1 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y2 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y3 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y4 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y5 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y6 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y7 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y8 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Y9 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B | prefix | letters | województwo podlaskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| B0 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B1 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B2 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B3 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B4 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B5 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B6 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B7 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B8 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| B9 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G | prefix | letters | województwo pomorskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| G0 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G1 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G2 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G3 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G4 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G5 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G6 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G7 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G8 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| G9 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X | prefix | letters | województwo pomorskie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| X0 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X1 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X2 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X3 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X4 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X5 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X6 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X7 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X8 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| X9 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S | prefix | letters | województwo śląskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| S0 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S1 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S2 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S3 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S4 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S5 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S6 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S7 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S8 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| S9 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I | prefix | letters | województwo śląskie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| I0 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I1 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I2 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I3 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I4 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I5 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I6 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I7 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I8 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| I9 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T | prefix | letters | województwo świętokrzyskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| T0 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T1 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T2 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T3 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T4 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T5 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T6 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T7 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T8 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| T9 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N | prefix | letters | województwo warmińsko-mazurskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P | prefix | letters | województwo wielkopolskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| P0 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P1 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P2 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P3 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P4 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P5 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P6 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P7 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P8 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| P9 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M | prefix | letters | województwo wielkopolskie | Polen | sí | Segunda carta de voivodato; entre otras cosas en tableros reducidos |
-| M0 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M1 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M2 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M3 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M4 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M5 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M6 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M7 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M8 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| M9 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z | prefix | letters | województwo zachodniopomorskie | Polen | sí | Carta de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
-| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
-| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas deseadas y en las matrículas temporales |
+| D | prefix | letters | województwo dolnośląskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| D0 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D1 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D2 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D3 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D4 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D5 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D6 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D7 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D8 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| D9 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V | prefix | letters | województwo dolnośląskie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| V0 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V1 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V2 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V3 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V4 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V5 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V6 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V7 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V8 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| V9 | prefix | alphanumeric | województwo dolnośląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C | prefix | letters | województwo kujawsko-pomorskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| C0 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C1 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C2 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C3 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C4 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C5 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C6 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C7 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C8 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| C9 | prefix | alphanumeric | województwo kujawsko-pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L | prefix | letters | województwo lubelskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| L0 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L1 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L2 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L3 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L4 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L5 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L6 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L7 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L8 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| L9 | prefix | alphanumeric | województwo lubelskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F | prefix | letters | województwo lubuskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| F0 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F1 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F2 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F3 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F4 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F5 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F6 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F7 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F8 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| F9 | prefix | alphanumeric | województwo lubuskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E | prefix | letters | województwo łódzkie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| E0 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E1 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E2 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E3 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E4 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E5 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E6 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E7 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E8 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| E9 | prefix | alphanumeric | województwo łódzkie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K | prefix | letters | województwo małopolskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| K0 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K1 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K2 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K3 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K4 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K5 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K6 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K7 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K8 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| K9 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J | prefix | letters | województwo małopolskie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| J0 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J1 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J2 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J3 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J4 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J5 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J6 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J7 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J8 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| J9 | prefix | alphanumeric | województwo małopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W | prefix | letters | województwo mazowieckie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| W0 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W1 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W2 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W3 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W4 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W5 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W6 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W7 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W8 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| W9 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A | prefix | letters | województwo mazowieckie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| A0 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A1 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A2 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A3 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A4 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A5 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A6 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A7 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A8 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| A9 | prefix | alphanumeric | województwo mazowieckie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O | prefix | letters | województwo opolskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| O0 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O1 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O2 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O3 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O4 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O5 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O6 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O7 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O8 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| O9 | prefix | alphanumeric | województwo opolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R | prefix | letters | województwo podkarpackie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| R0 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R1 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R2 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R3 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R4 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R5 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R6 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R7 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R8 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| R9 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y | prefix | letters | województwo podkarpackie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| Y0 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y1 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y2 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y3 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y4 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y5 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y6 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y7 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y8 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Y9 | prefix | alphanumeric | województwo podkarpackie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B | prefix | letters | województwo podlaskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| B0 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B1 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B2 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B3 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B4 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B5 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B6 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B7 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B8 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| B9 | prefix | alphanumeric | województwo podlaskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G | prefix | letters | województwo pomorskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| G0 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G1 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G2 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G3 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G4 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G5 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G6 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G7 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G8 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| G9 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X | prefix | letters | województwo pomorskie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| X0 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X1 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X2 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X3 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X4 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X5 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X6 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X7 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X8 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| X9 | prefix | alphanumeric | województwo pomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S | prefix | letters | województwo śląskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| S0 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S1 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S2 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S3 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S4 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S5 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S6 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S7 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S8 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| S9 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I | prefix | letters | województwo śląskie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| I0 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I1 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I2 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I3 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I4 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I5 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I6 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I7 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I8 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| I9 | prefix | alphanumeric | województwo śląskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T | prefix | letters | województwo świętokrzyskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| T0 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T1 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T2 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T3 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T4 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T5 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T6 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T7 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T8 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| T9 | prefix | alphanumeric | województwo świętokrzyskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N | prefix | letters | województwo warmińsko-mazurskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| N0 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N1 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N2 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N3 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N4 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N5 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N6 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N7 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N8 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| N9 | prefix | alphanumeric | województwo warmińsko-mazurskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P | prefix | letters | województwo wielkopolskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| P0 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P1 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P2 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P3 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P4 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P5 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P6 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P7 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P8 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| P9 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M | prefix | letters | województwo wielkopolskie | Polen | sí | Segunda letra de voivodato; entre otras cosas en placas reducidas |
+| M0 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M1 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M2 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M3 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M4 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M5 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M6 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M7 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M8 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| M9 | prefix | alphanumeric | województwo wielkopolskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z | prefix | letters | województwo zachodniopomorskie | Polen | sí | Letra de voivodato (primera letra de cada matrícula); solo en tablas reducidas |
+| Z0 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z1 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z2 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z3 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z4 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z5 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z6 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z7 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z8 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
+| Z9 | prefix | alphanumeric | województwo zachodniopomorskie | Polen | sí | Identificador de voivodato en las matrículas personalizadas y en las matrículas temporales |
 | DJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | sí |  |
 | VJ | prefix | letters | Jelenia Góra | województwo dolnośląskie | no | Reserva con la letra V del segundo voivodato según el reglamento; aún no se ha registrado ninguna salida |
 | DL | prefix | letters | Legnica | województwo dolnośląskie | sí |  |
@@ -401,7 +401,7 @@
 | LKR | prefix | letters | powiat kraśnicki | województwo lubelskie | sí |  |
 | LLB | prefix | letters | powiat lubartowski | województwo lubelskie | sí |  |
 | LUB | prefix | letters | powiat lubelski | województwo lubelskie | sí |  |
-| LVB | prefix | letters | powiat lubelski | województwo lubelskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| LVB | prefix | letters | powiat lubelski | województwo lubelskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | LLE | prefix | letters | powiat łęczyński | województwo lubelskie | sí |  |
 | LLU | prefix | letters | powiat łukowski | województwo lubelskie | sí |  |
 | LOP | prefix | letters | powiat opolski | województwo lubelskie | sí |  |
@@ -485,7 +485,7 @@
 | KNS | prefix | letters | powiat nowosądecki | województwo małopolskie | sí |  |
 | JNS | prefix | letters | powiat nowosądecki | województwo małopolskie | sí | Hasta ahora sólo en matrículas antiguas. |
 | KNT | prefix | letters | powiat nowotarski | województwo małopolskie | sí |  |
-| JNT | prefix | letters | powiat nowotarski | województwo małopolskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| JNT | prefix | letters | powiat nowotarski | województwo małopolskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | KOL | prefix | letters | powiat olkuski | województwo małopolskie | sí |  |
 | JOL | prefix | letters | powiat olkuski | województwo małopolskie | no | Reserva con la letra J del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | KOS | prefix | letters | powiat oświęcimski | województwo małopolskie | sí |  |
@@ -810,7 +810,7 @@
 | SCN | prefix | letters | powiat cieszyński | województwo śląskie | sí | Hasta ahora sólo en matrículas antiguas. |
 | ICN | prefix | letters | powiat cieszyński | województwo śląskie | no | Reserva con segunda letra de voivodato I según reglamento; aún no se ha registrado ninguna salida |
 | SCZ | prefix | letters | powiat częstochowski | województwo śląskie | sí |  |
-| ICZ | prefix | letters | powiat częstochowski | województwo śląskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| ICZ | prefix | letters | powiat częstochowski | województwo śląskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | SGL | prefix | letters | powiat gliwicki | województwo śląskie | sí |  |
 | IGL | prefix | letters | powiat gliwicki | województwo śląskie | sí | En motos desde julio de 2025 |
 | SKL | prefix | letters | powiat kłobucki | województwo śląskie | sí |  |
@@ -906,7 +906,7 @@
 | PCT | prefix | letters | powiat czarnkowsko-trzcianecki | województwo wielkopolskie | sí |  |
 | MCT | prefix | letters | powiat czarnkowsko-trzcianecki | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | PGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | sí |  |
-| MGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| MGN | prefix | letters | powiat gnieźnieński | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | PGS | prefix | letters | powiat gostyński | województwo wielkopolskie | sí |  |
 | MGS | prefix | letters | powiat gostyński | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | PGO | prefix | letters | powiat grodziski | województwo wielkopolskie | sí |  |
@@ -914,7 +914,7 @@
 | PJA | prefix | letters | powiat jarociński | województwo wielkopolskie | sí |  |
 | MJA | prefix | letters | powiat jarociński | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | PKA | prefix | letters | powiat kaliski | województwo wielkopolskie | sí |  |
-| MKA | prefix | letters | powiat kaliski | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| MKA | prefix | letters | powiat kaliski | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | PKE | prefix | letters | powiat kępiński | województwo wielkopolskie | sí |  |
 | MKE | prefix | letters | powiat kępiński | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | PKL | prefix | letters | powiat kolski | województwo wielkopolskie | sí |  |
@@ -934,7 +934,7 @@
 | POB | prefix | letters | powiat obornicki | województwo wielkopolskie | sí |  |
 | MOB | prefix | letters | powiat obornicki | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | POS | prefix | letters | powiat ostrowski | województwo wielkopolskie | sí |  |
-| MOS | prefix | letters | powiat ostrowski | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ningún tablero emitido |
+| MOS | prefix | letters | powiat ostrowski | województwo wielkopolskie | sí | Creado en wptr.pl, aún no se ha registrado ninguna placa emitida |
 | POT | prefix | letters | powiat ostrzeszowski | województwo wielkopolskie | sí |  |
 | MOT | prefix | letters | powiat ostrzeszowski | województwo wielkopolskie | no | Reserva con la letra M del segundo voivodato según reglamento; aún no se ha registrado ninguna salida |
 | PP | prefix | letters | powiat pilski | województwo wielkopolskie | sí |  |
@@ -990,152 +990,152 @@
 | STY | prefix | letters | powiat tyski | województwo śląskie | no | Históricamente hasta 2001; Sucesor del powiat bieruńsko-lędziński (SBL) |
 | NOG | prefix | letters | powiat olecko-gołdapski | województwo warmińsko-mazurskie | no | Histórico 1999-2001; Condado dividido en olecki (NOE) y gołdapski (ONG). |
 | DB | prefix | letters | powiat wałbrzyski | województwo dolnośląskie | no | Históricamente, 2003-2012, cuando Wałbrzych pertenecía al powiat; DB hoy ciudad de Wałbrzych |
-| BP | prefix | letters | województwo bialskopodlaskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BA | prefix | letters | województwo bialskopodlaskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BK | prefix | letters | województwo białostockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BT | prefix | letters | województwo białostockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BI | prefix | letters | województwo białostockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BB | prefix | letters | województwo bielskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BL | prefix | letters | województwo bielskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BO | prefix | letters | województwo bielskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BY | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BG | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BD | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| BC | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CH | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CM | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CU | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CI | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CN | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CA | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CZ | prefix | letters | województwo częstochowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| CE | prefix | letters | województwo częstochowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| EL | prefix | letters | województwo elbląskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| EG | prefix | letters | województwo elbląskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GD | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GK | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GA | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GN | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GO | prefix | letters | województwo gorzowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| GW | prefix | letters | województwo gorzowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| JG | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| JE | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| JA | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KL | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KZ | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KP | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KA | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KT | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KB | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KC | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KD | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KX | prefix | letters | województwo katowickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KI | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KE | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KJ | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KN | prefix | letters | województwo konińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KM | prefix | letters | województwo konińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KO | prefix | letters | województwo koszalińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KG | prefix | letters | województwo koszalińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KR | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KK | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KW | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KV | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KS | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KU | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| KH | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LG | prefix | letters | województwo legnickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LC | prefix | letters | województwo legnickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LI | prefix | letters | województwo legnickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LE | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LS | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LN | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LU | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LL | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LB | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LO | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LM | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LA | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LD | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LZ | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LF | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| LW | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| NS | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| NO | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| NA | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OL | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ON | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OT | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OP | prefix | letters | województwo opolskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OE | prefix | letters | województwo opolskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OD | prefix | letters | województwo opolskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OS | prefix | letters | województwo ostrołęckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| OK | prefix | letters | województwo ostrołęckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PI | prefix | letters | województwo pilskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PA | prefix | letters | województwo pilskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PY | prefix | letters | województwo pilskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PT | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PK | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PU | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PL | prefix | letters | województwo płockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PC | prefix | letters | województwo płockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PB | prefix | letters | województwo płockie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PO | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PN | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PZ | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PW | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PR | prefix | letters | województwo przemyskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| PM | prefix | letters | województwo przemyskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RA | prefix | letters | województwo radomskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RO | prefix | letters | województwo radomskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RD | prefix | letters | województwo radomskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RZ | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RE | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| RW | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SE | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SD | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ST | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SI | prefix | letters | województwo sieradzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SA | prefix | letters | województwo sieradzkie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SK | prefix | letters | województwo skierniewickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SN | prefix | letters | województwo skierniewickie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SL | prefix | letters | województwo słupskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SP | prefix | letters | województwo słupskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SG | prefix | letters | województwo słupskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SU | prefix | letters | województwo suwalskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SW | prefix | letters | województwo suwalskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SZ | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SC | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| SM | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TG | prefix | letters | województwo tarnobrzeskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TB | prefix | letters | województwo tarnobrzeskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TA | prefix | letters | województwo tarnowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TN | prefix | letters | województwo tarnowskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TO | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TU | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| TY | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WB | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WY | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WH | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WA | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WS | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WI | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WU | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WG | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WF | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WX | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WZ | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WT | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WP | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WL | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WK | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WE | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WR | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WO | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WC | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| WW | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ZA | prefix | letters | województwo zamojskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ZM | prefix | letters | województwo zamojskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ZG | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ZE | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
-| ZN | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976-2000 (pizarra negra, aún válida): primeras dos de tres letras |
+| BP | prefix | letters | województwo bialskopodlaskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BA | prefix | letters | województwo bialskopodlaskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BK | prefix | letters | województwo białostockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BT | prefix | letters | województwo białostockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BI | prefix | letters | województwo białostockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BB | prefix | letters | województwo bielskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BL | prefix | letters | województwo bielskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BO | prefix | letters | województwo bielskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BY | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BG | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BD | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| BC | prefix | letters | województwo bydgoskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CH | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CM | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CU | prefix | letters | województwo chełmskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CI | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CN | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CA | prefix | letters | województwo ciechanowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CZ | prefix | letters | województwo częstochowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| CE | prefix | letters | województwo częstochowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| EL | prefix | letters | województwo elbląskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| EG | prefix | letters | województwo elbląskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GD | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GK | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GA | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GN | prefix | letters | województwo gdańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GO | prefix | letters | województwo gorzowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| GW | prefix | letters | województwo gorzowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| JG | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| JE | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| JA | prefix | letters | województwo jeleniogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KL | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KZ | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KP | prefix | letters | województwo kaliskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KA | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KT | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KB | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KC | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KD | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KX | prefix | letters | województwo katowickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KI | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KE | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KJ | prefix | letters | województwo kieleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KN | prefix | letters | województwo konińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KM | prefix | letters | województwo konińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KO | prefix | letters | województwo koszalińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KG | prefix | letters | województwo koszalińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KR | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KK | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KW | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KV | prefix | letters | województwo krakowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KS | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KU | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| KH | prefix | letters | województwo krośnieńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LG | prefix | letters | województwo legnickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LC | prefix | letters | województwo legnickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LI | prefix | letters | województwo legnickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LE | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LS | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LN | prefix | letters | województwo leszczyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LU | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LL | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LB | prefix | letters | województwo lubelskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LO | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LM | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LA | prefix | letters | województwo łomżyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LD | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LZ | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LF | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| LW | prefix | letters | województwo łódzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| NS | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| NO | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| NA | prefix | letters | województwo nowosądeckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OL | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ON | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OT | prefix | letters | województwo olsztyńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OP | prefix | letters | województwo opolskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OE | prefix | letters | województwo opolskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OD | prefix | letters | województwo opolskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OS | prefix | letters | województwo ostrołęckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| OK | prefix | letters | województwo ostrołęckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PI | prefix | letters | województwo pilskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PA | prefix | letters | województwo pilskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PY | prefix | letters | województwo pilskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PT | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PK | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PU | prefix | letters | województwo piotrkowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PL | prefix | letters | województwo płockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PC | prefix | letters | województwo płockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PB | prefix | letters | województwo płockie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PO | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PN | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PZ | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PW | prefix | letters | województwo poznańskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PR | prefix | letters | województwo przemyskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| PM | prefix | letters | województwo przemyskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RA | prefix | letters | województwo radomskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RO | prefix | letters | województwo radomskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RD | prefix | letters | województwo radomskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RZ | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RE | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| RW | prefix | letters | województwo rzeszowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SE | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SD | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ST | prefix | letters | województwo siedleckie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SI | prefix | letters | województwo sieradzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SA | prefix | letters | województwo sieradzkie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SK | prefix | letters | województwo skierniewickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SN | prefix | letters | województwo skierniewickie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SL | prefix | letters | województwo słupskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SP | prefix | letters | województwo słupskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SG | prefix | letters | województwo słupskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SU | prefix | letters | województwo suwalskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SW | prefix | letters | województwo suwalskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SZ | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SC | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| SM | prefix | letters | województwo szczecińskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TG | prefix | letters | województwo tarnobrzeskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TB | prefix | letters | województwo tarnobrzeskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TA | prefix | letters | województwo tarnowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TN | prefix | letters | województwo tarnowskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TO | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TU | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| TY | prefix | letters | województwo toruńskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WB | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WY | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WH | prefix | letters | województwo wałbrzyskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WA | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WS | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WI | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WU | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WG | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WF | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WX | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WZ | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WT | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WP | prefix | letters | województwo warszawskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WL | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WK | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WE | prefix | letters | województwo włocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WR | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WO | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WC | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| WW | prefix | letters | województwo wrocławskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ZA | prefix | letters | województwo zamojskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ZM | prefix | letters | województwo zamojskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ZG | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ZE | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |
+| ZN | prefix | letters | województwo zielonogórskie | Polen | no | Histórico 1976–2000 (placa negra, aún válida): dos primeras de tres letras |

@@ -1,5 +1,5 @@
 # Sources HN (consulté le 30.12.2026)
 
-- XXOLD0XX
-- XXOLD0XX
-- -https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Honduras
+- https://globallicenseplates.com/en/countries/honduras/
+- https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf

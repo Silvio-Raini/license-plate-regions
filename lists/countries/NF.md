@@ -45,5 +45,5 @@
 
 | Code | Position | Type | Region | Parent region | Active | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| NI | prefix | letters | Norfolk Island | Norfolkinsel | yes | Currently marked N·I or N.I at the top of the yellow signs; the sequence number itself is purely numerical. Historically from the Second World War to March 1960 also as a prefix before the number, spellings NI and stacked. position prefix because the scheme does not recognize an upper band. |
+| NI | prefix | letters | Norfolk Island | Norfolkinsel | yes | Currently marked N·I or N.I at the top of the yellow plates; the sequence number itself is purely numerical. Historically from the Second World War to March 1960 also as a prefix before the number, spellings NI and stacked. position prefix because the scheme does not recognize an upper band. |
 | N/I | prefix | letters | Norfolk Island | Norfolkinsel | no | Historically until March 1960, format N/I before the number. Only documented at dna.nl. |

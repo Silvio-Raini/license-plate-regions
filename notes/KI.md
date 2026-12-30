@@ -1,6 +1,6 @@
 # Kiribati (KI)
 
-**Current:** Two letters and up to four numbers on Tarawa since 2010. The first letter names the Local Council, the second the vehicle class. Signs are often made by the owner themselves.
+**Current:** Two letters and up to four numbers on Tarawa since 2010. The first letter names the Local Council, the second the vehicle class. Plates are often made by the owner themselves.
 
 **Actively recorded:** B Betio, T South Tarawa/Teinainano, X Kiritimati, E North Tarawa only from a secondary source.
 

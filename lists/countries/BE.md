@@ -10,11 +10,11 @@
 
 # Belgium (BE)
 
-**System:** Since November 2010 `1-ABC-123` or `2-ABC-123` (ruby red on white). The leading digit only counts the series. Awarded nationwide by the DIV, tied to the holder. Neither region, province nor municipality are recognizable.
+**System:** Since November 2010 `1-ABC-123` or `2-ABC-123` (ruby red on white). The leading digit only counts the series. Assigned nationwide by the DIV, tied to the holder. Neither region, province nor municipality are recognizable.
 
-**Dataset:** empty (`[]`). There used to be no region codes on the sign either.
+**Dataset:** empty (`[]`). There used to be no region codes on the plate either.
 
-## s ## Notes
+## Notes
 
 - From 1899 to 1953, the numbers were issued in blocks on a province-by-province basis (e.g. from 1900: 1-100 Antwerp, 101-400 Brabant). The blocks are heavily interleaved and not a character code; not recorded.
 - There were also annual tax stickers from the provinces; these are not signs.
@@ -30,8 +30,8 @@
 - https://nl.wikipedia.org/wiki/Belgisch_kenteken
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_belge
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belgium
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belgien,_1953%E2%80%932010)
-- -https://de.wikipedia.org/wiki/Systematik_der_Kraftfahrzeugkennzeichen_(Belgien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Belgien,_1953%E2%80%932010)
+- https://de.wikipedia.org/wiki/Systematik_der_Kraftfahrzeugkennzeichen_(Belgien)
 - https://monimmat.be/en/belgian-number-plate
 
 ## Codes

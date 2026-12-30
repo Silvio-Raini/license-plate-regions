@@ -12,11 +12,11 @@
 
 **Système:** `12 AB 345`. Le premier groupe de chiffres était à l'origine le code de région (`prefix`).
 
-**Statut :** Depuis le milieu des années 2000, les numéros sont attribués quel que soit le lieu d'admission. Par conséquent, toutes les entrées sont `is_active: false`. Les numéros eux-mêmes continuent d'apparaître sur les nouvelles plaques d'immatriculation. Le Wikipédia anglais présente toujours les codes comme valides.
+**Statut :** Depuis le milieu des années 2000, les numéros sont attribués quel que soit le lieu d'immatriculation. Par conséquent, toutes les entrées sont `is_active: false`. Les numéros eux-mêmes continuent d'apparaître sur les nouvelles plaques d'immatriculation. Le Wikipédia anglais présente toujours les codes comme valides.
 
-**Droit international :** Le Haut-Karabakh fait partie de l'Azerbaïdjan. 22 et 90 ont été utilisés par les autorités de la République non reconnue d'Artsakh jusqu'en 2024. 22 apparaît donc deux fois (également Aragatsotn).
+**Droit international:** Le Haut-Karabakh fait partie de l'Azerbaïdjan. 22 et 90 ont été utilisés par les autorités de la République non reconnue d'Artsakh jusqu'en 2024. 22 apparaît donc deux fois (également Aragatsotn).
 
-**lacunes**
+**Lacunes:**
 - 01-11, 13, 19 pour Erevan manquent au tableau arménien (là seulement 61-68). Ils ont Wikipédia en allemand et en anglais.
 - 20, 30, 40, 44, 50, 55, 60 et 69-99 (sauf 90) n'ont pas de référence régionale et ne sont pas inclus.
 
@@ -24,11 +24,11 @@
 
 # Sources AM
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia
-- -https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%A1%D5%BE%D5%BF%D5%B8%D5%B4%D5%B8%D5%A2%D5%AB%D5%AC%D5%A1%D5%B5%D5%AB%D5%B6_%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%D5%A1%D5%B6%D5%AB%D5%B7%D5%A5%D6%80
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Armenien)
-- -https://plateatlas.org/countries/am/
-- -https://globallicenseplates.com/en/countries/armenia/region-codes/
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia
+- https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%AB_%D5%A1%D5%BE%D5%BF%D5%B8%D5%B4%D5%B8%D5%A2%D5%AB%D5%AC%D5%A1%D5%B5%D5%AB%D5%B6_%D5%B0%D5%A1%D5%B4%D5%A1%D6%80%D5%A1%D5%B6%D5%AB%D5%B7%D5%A5%D6%80
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Armenien)
+- https://plateatlas.org/countries/am/
+- https://globallicenseplates.com/en/countries/armenia/region-codes/
 
 ## Codes
 

@@ -13,5 +13,5 @@
 - H : Wikipédia « Highlands Province », autres listes « Western Highlands ». Le nom Wikipédia est dans le jeu de données, la contradiction est notée dans les notes.
 - W : Wikipédia « Wewak Province », autres listes « East Sepik ». Noté également.
 - Enga : aucune lettre distincte utilisée.
-- Les panneaux territoriaux historiques TP (Territoire de Papouasie), TNG (Territoire de Nouvelle-Guinée) et TP&NG sont mentionnés dans Wikipédia, mais la position exacte sur le panneau n'y est pas décrite. Par conséquent, non enregistré comme objet de code.
+- Les plaques territoriales historiques TP (Territoire de Papouasie), TNG (Territoire de Nouvelle-Guinée) et TP&NG sont mentionnés dans Wikipédia, mais la position exacte sur la plaque n'y est pas décrite. Par conséquent, non enregistré comme objet de code.
 - La série spéciale Bougainville ABA/ABB de 2010 est une série promotionnelle, et non un code provincial supplémentaire en dehors de U.

@@ -23,7 +23,7 @@
 
 ## Lagunas
 
-No se encontró ningún código de escudo para las prefecturas de Mambéré, Lim-Pendé y Ouham-Fafa, así como para una prefectura separada de Bangui alrededor de 2020/21. Se desconoce la subdivisión AEF más fina de los dígitos 5 y 6. Las fuentes discuten si NM todavía está siendo reasignado hoy.
+No se encontró ningún código de placa para las prefecturas de Mambéré, Lim-Pendé y Ouham-Fafa, así como para una prefectura separada de Bangui alrededor de 2020/21. Se desconoce la subdivisión AEF más fina de los dígitos 5 y 6. Las fuentes discuten si NM todavía está siendo reasignado hoy.
 
 ## Fuentes
 
@@ -71,4 +71,4 @@ No se encontró ningún código de escudo para las prefecturas de Mambéré, Lim
 | OP | suffix | letters | Ouham-Pendé | Zentralafrikanische Republik | no | Histórico. kingkong y OpenVan: antes de 2006. rendszam.guru ya incluye UP para 1984. |
 | 5 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Serie histórica de la AEF alrededor de 1950. El primer dígito 5 o 6 marcaba Oubangui-Chari. Se desconoce la subdivisión adicional. |
 | 6 | prefix | numbers | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF alrededor de 1950. Segundo dígito inicial conocido de Oubangui-Chari. |
-| OC | prefix | letters | Oubangui-Chari | Afrique-Équatoriale française | no | Serie histórica AEF de los años 20. No se conoce una asignación de ubicación más precisa. |
+| OC | prefix | letters | Oubangui-Chari | Afrique-Équatoriale française | no | Histórico, serie AEF de los años 1920. No se conoce una asignación geográfica más precisa. |

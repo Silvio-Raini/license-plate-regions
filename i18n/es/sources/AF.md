@@ -1,7 +1,7 @@
 # Fuentes AF
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Afghanistan
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Afghanistan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Afghanistan)
 - https://matriculasdelmundo.com/en/afghanistan.html
 - https://en.wikipedia.org/wiki/Provinces_of_Afghanistan
 - https://fa.wikipedia.org/wiki/پلاک_وسایل_نقلیه_افغانستان

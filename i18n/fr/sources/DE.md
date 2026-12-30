@@ -10,11 +10,11 @@
 
 ## Wikipédia (fr)
 
-- -https://de.wikipedia.org/wiki/Liste_der_Kfz-Kennzeichen_in_Deutschland
-- -https://de.wikipedia.org/wiki/Liste_aller_Kfz-Kennzeichen_der_Bundesrepublik_Deutschland
-- -https://de.wikipedia.org/wiki/Liste_der_deutschen_Kfz-Kennzeichen,_die_nicht_mehr_ausgegeben_werden
-- -https://de.wikipedia.org/wiki/G%C3%BCltigkeitsbeginn_der_deutschen_Kfz-Kennzeichen
-- -https://de.wikipedia.org/wiki/Kennzeichenliberalisierung
+- https://de.wikipedia.org/wiki/Liste_der_Kfz-Kennzeichen_in_Deutschland
+- https://de.wikipedia.org/wiki/Liste_aller_Kfz-Kennzeichen_der_Bundesrepublik_Deutschland
+- https://de.wikipedia.org/wiki/Liste_der_deutschen_Kfz-Kennzeichen,_die_nicht_mehr_ausgegeben_werden
+- https://de.wikipedia.org/wiki/G%C3%BCltigkeitsbeginn_der_deutschen_Kfz-Kennzeichen
+- https://de.wikipedia.org/wiki/Kennzeichenliberalisierung
 
 ## Presse
 

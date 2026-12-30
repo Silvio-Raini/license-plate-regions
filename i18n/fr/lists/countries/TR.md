@@ -12,7 +12,7 @@
 
 **Système:** `34 ABC 123`. Les deux premiers chiffres sont le numéro de province (01-81), position `prefix`.
 
-**Fonctionnalités spéciales**
+**Particularités:**
 - 01-67 suivent l'alphabet, 68-81 sont des provinces fondées plus tard.
 - Les blocs de lettres pour les districts individuels ne sont pas enregistrés sous forme de codes distincts.
 
@@ -22,9 +22,9 @@
 
 # Sources TR
 
-- -https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
-- -https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
+- https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkey
+- https://tr.wikipedia.org/wiki/T%C3%BCrkiye_ta%C5%9F%C4%B1t_plaka_kodu
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(T%C3%BCrkei)
 
 ## Codes
 
@@ -75,7 +75,7 @@
 | 43 | prefix | numbers | Kütahya | Türkei | oui |  |
 | 44 | prefix | numbers | Malatya | Türkei | oui |  |
 | 45 | prefix | numbers | Manisa | Türkei | oui |  |
-| 46 | prefix | numbers | Kahramanmaraş | Türkei | oui | La province a été appelée Maraş jusqu'en 1973 |
+| 46 | prefix | numbers | Kahramanmaraş | Türkei | oui | La province s'appelait Maraş jusqu'en 1973 |
 | 47 | prefix | numbers | Mardin | Türkei | oui |  |
 | 48 | prefix | numbers | Muğla | Türkei | oui |  |
 | 49 | prefix | numbers | Muş | Türkei | oui |  |

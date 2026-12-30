@@ -22,7 +22,7 @@ The first letter in the series denotes the island. Current format: C AB 123, T A
 
 ## Gaps
 
-- None. The island codes are listed in full on the Wikipedia page on shield history.
+- None. The island codes are listed in full on the Wikipedia page on plate history.
 
 ## Sources
 

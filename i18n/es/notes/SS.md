@@ -18,4 +18,4 @@ Sólo la Wikipedia italiana menciona los códigos de dos dígitos `JO`, `LA`, `N
 - `WS` está documentado como una serie suspendida, pero el estado no. No asignado a Warrap ni a Ecuatoria Occidental.
 - Sudan Tribune escribió en 2011 que Equatoria Central comienza con `EC`. Todas las fuentes posteriores nombran `CE`. `EC` no incluido.
 - No se ha demostrado para cada estado si los diez estados realmente utilizaron el formulario `SS` más la abreviatura anunciada en 2008.
-- Según informes, los 28 estados a partir de 2015 no recibieron series propias; La policía rechazó carteles con los nuevos nombres de los estados.
+- Según informes, los 28 estados a partir de 2015 no recibieron series propias; La policía rechazó placas con los nuevos nombres de los estados.

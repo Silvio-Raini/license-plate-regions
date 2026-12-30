@@ -29,7 +29,7 @@ Desde 1975 puramente numérico: número de serie, grupo de tres dígitos (clase 
 
 ## Lagunas
 - `9N` (Aumale) y `9P` (Bougie): una fuente proporciona los códigos para 1958-1959, la Wikipedia alemana dice que no fueron asignados. No grabado.
-- Las fuentes no coinciden en si la serie de cartas terminó en 1975 o sólo en 1976. El registro de datos contiene el decreto del 23 de junio de 1975.
+- Las fuentes no coinciden en si la serie de letras terminó en 1975 o sólo en 1976. El registro de datos contiene el decreto del 23 de junio de 1975.
 - A finales de 2022 y nuevamente en 2025 se estaba preparando un número unificado anunciado a nivel nacional sin wilaya; Una fecha de introducción no está documentada en las fuentes consultadas.
 
 ## Fuentes
@@ -38,7 +38,7 @@ Desde 1975 puramente numérico: número de serie, grupo de tres dígitos (clase 
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Algeria
 - https://fr.wikipedia.org/wiki/Plaque_d%27immatriculation_alg%C3%A9rienne
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Algerien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Algerien)
 - https://www.joradp.dz/FTP/jo-francais/2026/F2026050.pdf
 - https://www.algerie360.com/plaques-dimmatriculation-ce-qui-change-des-le-1er-janvier-2027-journal-officiel/
 - https://algerie-eco.com/2026/07/20/immatriculation-des-vehicules-voici-les-codes-des-11-nouvelles-wilayas-qui-entreront-en-vigueur-le-1er-janvier-2027/
@@ -119,10 +119,10 @@ Desde 1975 puramente numérico: número de serie, grupo de tres dígitos (clase 
 | 67 | suffix | numbers | Ksar El Boukhari | Algerien | no | Constituido en el Diario Oficial N° 50 del 15 de julio de 2026. La adjudicación comienza el 1 de enero de 2027; Hasta entonces, se aplica el código de la Wilaya anterior. |
 | 68 | suffix | numbers | Bou Saâda | Algerien | no | Constituido en el Diario Oficial N° 50 del 15 de julio de 2026. La adjudicación comienza el 1 de enero de 2027; Hasta entonces, se aplica el código de la Wilaya anterior. |
 | 69 | suffix | numbers | El Abiodh Sidi Cheikh | Algerien | no | Constituido en el Diario Oficial N° 50 del 15 de julio de 2026. La adjudicación comienza el 1 de enero de 2027; Hasta entonces, se aplica el código de la Wilaya anterior. |
-| 91 | suffix | numbers | Alger | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final del escudo. Desde el 1 de junio de 1951 en lugar de AL. |
-| 92 | suffix | numbers | Oran | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final del escudo. Desde el 1 de junio de 1951 en lugar de AL. |
-| 93 | suffix | numbers | Constantine | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final del escudo. Desde el 1 de junio de 1951 en lugar de AL. |
-| 94 | suffix | numbers | Territoires du Sud | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final del escudo. Desde el 1 de junio de 1951 en lugar de AL. |
+| 91 | suffix | numbers | Alger | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final de la placa. Desde el 1 de junio de 1951 en lugar de AL. |
+| 92 | suffix | numbers | Oran | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final de la placa. Desde el 1 de junio de 1951 en lugar de AL. |
+| 93 | suffix | numbers | Constantine | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final de la placa. Desde el 1 de junio de 1951 en lugar de AL. |
+| 94 | suffix | numbers | Territoires du Sud | Algerien | no | Histórico 1951 a 1957: sistema francés, código departamental al final de la placa. Desde el 1 de junio de 1951 en lugar de AL. |
 | 9A | suffix | alphanumeric | Alger | Algerien | no | Históricamente 1957 a 1963, sucesor del 91. |
 | 9B | suffix | alphanumeric | Batna | Algerien | no | Históricamente 1957 a 1963. |
 | 9C | suffix | alphanumeric | Bône | Algerien | no | Históricamente de 1957 a 1963. Hoy Annaba. |
@@ -139,18 +139,18 @@ Desde 1975 puramente numérico: número de serie, grupo de tres dígitos (clase 
 | 9T | suffix | alphanumeric | Territoires du Sud | Algerien | no | Histórico de 1957 a 1958, sucesor del 94. Reemplazado por 8A y 8B en 1958. |
 | 8A | suffix | alphanumeric | Oasis | Algerien | no | Históricamente de 1958 a 1963. Departamento del Sur, zona alrededor de Laghouat. |
 | 8B | suffix | alphanumeric | Saoura | Algerien | no | Históricamente de 1958 a 1963. Departamento del Sur, entorno de Béchar. |
-| A | prefix | letters | Alger | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| B | prefix | letters | Batna | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| C | prefix | letters | Bône | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. Bône ahora se llama Annaba. |
-| D | prefix | letters | Constantine | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| E | prefix | letters | Médéa | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| F | prefix | letters | Mostaganem | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| G | prefix | letters | Oasis | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. Zona de Laghouat. |
-| H | prefix | letters | Oran | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| J | prefix | letters | Orléansville | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. Orleansville se llamó más tarde El Asnam, hoy Chlef. |
-| K | prefix | letters | Saïda | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| L | prefix | letters | Saoura | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. Zona de Béchar. |
-| M | prefix | letters | Sétif | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| R | prefix | letters | Tiaret | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| S | prefix | letters | Tizi-Ouzou | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
-| T | prefix | letters | Tlemcen | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio del cartel. |
+| A | prefix | letters | Alger | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| B | prefix | letters | Batna | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| C | prefix | letters | Bône | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. Bône ahora se llama Annaba. |
+| D | prefix | letters | Constantine | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| E | prefix | letters | Médéa | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| F | prefix | letters | Mostaganem | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| G | prefix | letters | Oasis | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. Zona de Laghouat. |
+| H | prefix | letters | Oran | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| J | prefix | letters | Orléansville | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. Orleansville se llamó más tarde El Asnam, hoy Chlef. |
+| K | prefix | letters | Saïda | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| L | prefix | letters | Saoura | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. Zona de Béchar. |
+| M | prefix | letters | Sétif | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| R | prefix | letters | Tiaret | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| S | prefix | letters | Tizi-Ouzou | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |
+| T | prefix | letters | Tlemcen | Algerien | no | Históricamente 1963 hasta la conversión a números Wilaya (Decreto del 23 de junio de 1975). Letra al inicio de la placa. |

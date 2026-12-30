@@ -109,8 +109,8 @@
   {"country_code": "AT", "code": "RA", "position": "prefix", "code_type": "letters", "region_name": "Radkersburg", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde julio de 2013 SO."},
   {"country_code": "AT", "code": "FF", "position": "prefix", "code_type": "letters", "region_name": "Fürstenfeld", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde julio de 2013 HF."},
   {"country_code": "AT", "code": "HB", "position": "prefix", "code_type": "letters", "region_name": "Hartberg", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde julio de 2013 HF."},
-  {"country_code": "AT", "code": "JU", "position": "prefix", "code_type": "letters", "region_name": "Judenburg", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde 2012 TM."},
-  {"country_code": "AT", "code": "KF", "position": "prefix", "code_type": "letters", "region_name": "Knittelfeld", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde 2012 TM."},
+  {"country_code": "AT", "code": "JU", "position": "prefix", "code_type": "letters", "region_name": "Judenburg", "parent_region": "Steiermark", "is_active": false, "notes": "En extinción; desde 2012 MT."},
+  {"country_code": "AT", "code": "KF", "position": "prefix", "code_type": "letters", "region_name": "Knittelfeld", "parent_region": "Steiermark", "is_active": false, "notes": "En extinción; desde 2012 MT."},
   {"country_code": "AT", "code": "MZ", "position": "prefix", "code_type": "letters", "region_name": "Mürzzuschlag", "parent_region": "Steiermark", "is_active": false, "notes": "Venciendo; desde julio de 2013 BM."},
   {"country_code": "AT", "code": "WU", "position": "prefix", "code_type": "letters", "region_name": "Wien-Umgebung", "parent_region": "Niederösterreich", "is_active": false, "notes": "Venciendo; Distrito disuelto a finales de 2016, sucesor BL, KO, PL, TU o, desde 2020, KG."}
 ]

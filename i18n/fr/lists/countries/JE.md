@@ -12,8 +12,8 @@
 
 2 entrées, toutes deux actives.
 
-- J (standard) et JSY désignent Jersey dansection' Having.
-- Non compris: E (importations temporaires), JT (ection de Having (remorque), plaques de commerce.
+- Aucun code régional à l'intérieur de l'île. J (standard) et JSY désignent Jersey dans son ensemble.
+- Non inclus : E (importations temporaires), JT (remorques), plaques de concessionnaire.
 
 ## Sources
 
@@ -29,5 +29,5 @@
 
 | Code | Position | Type | Région | Région parente | Actif | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| J | prefix | letters | Jersey | Jersey | oui | Caractéristiques de toute l'île; J plus jusqu'à six chiffres (depuis vers 1915). |
-| JSY | prefix | letters | Jersey | Jersey | oui | Caractéristiques de toute l'île; Série JSY 1 à JSY 999. |
+| J | prefix | letters | Jersey | Jersey | oui | Désigne l'ensemble de l'île ; J suivi d'au plus six chiffres (depuis 1915 environ). |
+| JSY | prefix | letters | Jersey | Jersey | oui | Désigne l'ensemble de l'île ; série JSY 1 à JSY 999. |

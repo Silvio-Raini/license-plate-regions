@@ -9,7 +9,7 @@ Les séries antérieures (en relief, en arabe, puis bilingues de 1993 à 2010) n
 `[]`.
 
 ## Non enregistré
-- Police, diplomates (`C.D.`), cour royale, militaire, exportation, identification moto `BRN`, boucliers spéciaux Formule 1, numéros de classe.
+- Police, diplomates (`C.D.`), cour royale, militaire, exportation, identification moto `BRN`, plaques spéciales Formule 1, numéros de classe.
 
 ## Lacunes
-- Dans un tableau VideoEdge sous Bahreïn se trouve la phrase pour les plaques de véhicules utilitaires jusqu'en 2003 avec les noms de province ou de ville. Les lignes suivantes du même tableau décrivent les signes iraniens. La phrase n’est donc pas adoptée en tant que code régional bahreïnien.
+- Dans un tableau VideoEdge sous Bahreïn se trouve la phrase pour les plaques de véhicules utilitaires jusqu'en 2003 avec les noms de province ou de ville. Les lignes suivantes du même tableau décrivent les plaques iraniennes. La phrase n’est donc pas adoptée en tant que code régional bahreïnien.

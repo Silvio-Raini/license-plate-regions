@@ -1,7 +1,7 @@
 # Fuentes BT
 
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Bhutan
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Bhutan)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Bhutan)
 - https://plateatlas.org/countries/bt/
 - https://plateatlas.org/countries/bt/1/
 - https://plateatlas.org/countries/bt/5/

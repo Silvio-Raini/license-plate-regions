@@ -10,7 +10,7 @@
 
 # Guatemala (GT)
 
-**Système:** Les plaques actuelles commencent par une lettre de classe (P privé, C commercial, Une voiture de location, M moto, O officiel, U bus, TC remorque). La série est à l'échelle nationale et ne contient pas de code départemental.
+**Système :** les plaques actuelles commencent par une lettre de classe (P privé, C commercial, A voiture de location, M moto, O officiel, U bus, TC remorque). La série est nationale et ne contient aucun code de département. Global License Plates, Plate Atlas et Wikipédia en anglais décrivent la même chose.
 
 **Jeu de données:** `[]`. Historiquement, dans les sources consultées, il n'y avait pas de codes régionaux sur les plaques civiles ordinaires depuis les plaques annuelles à partir de 1922.
 
@@ -33,7 +33,7 @@
 - https://plateatlas.org/countries/gt/
 - https://matriculasdelmundo.com/guatemala.html
 - https://www.olavsplates.com/guatemala_slow.html
-- -https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
+- https://kapo.tg.ch/public/upload/assets/139202/License%20Plate%20Guide%20Central%20America%202023%20ENG%20ROADPOL.pdf
 
 ## Codes
 

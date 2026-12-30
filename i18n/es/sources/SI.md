@@ -8,6 +8,6 @@
 ## Wikipedia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovenia
 - https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Yugoslavia
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
-- -https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Slowenien)
+- https://de.wikipedia.org/wiki/Kfz-Kennzeichen_(Jugoslawien)
 - https://sl.wikipedia.org/wiki/Registrske_tablice_Slovenije

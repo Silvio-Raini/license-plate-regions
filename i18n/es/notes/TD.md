@@ -4,11 +4,11 @@
 
 **Histórico:**
 - Hallazgo: 1983–2001: prefijo visible de `T` para Chad y la abreviatura de la prefectura, como `TCB`. OpenVan y kingkong llaman al formulario completo; rendszam.guru enumera sólo el juicio perfecto.
-- La lista 01-14 proviene únicamente de rendszam.guru y está numerada de manera diferente que el sistema a partir de 2001.
+- 1960: código de sufijo de dos cifras. La lista 01–14 procede solo de rendszam.guru y está numerada de forma distinta al sistema vigente desde 2001.
 - AEF: número inicial `8` y los códigos de letras BT, LT, RT y T.
 
 **No registrado:** AP, RT como abreviaturas administrativas de series posteriores, GVT, PN, GT y códigos diplomáticos.
 
 ## Lagunas
 
-El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas de licencia globales dicen que un nuevo código no está confirmado. Por lo tanto, 23 no está incluido. La lista de 1960 no tiene una segunda fuente. Se desconoce la subdivisión AEF más fina. rendszam.guru vio un cartel con 29 y duda porque este código regional no existe.
+El código 23 de Ennedi-Est solo menciona rendszam.guru. Wikipedia y las placas de licencia globales dicen que un nuevo código no está confirmado. Por lo tanto, 23 no está incluido. La lista de 1960 no tiene una segunda fuente. Se desconoce la subdivisión AEF más fina. rendszam.guru vio una placa con 29 y duda porque este código regional no existe.

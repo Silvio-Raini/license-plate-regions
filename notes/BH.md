@@ -9,7 +9,7 @@ Earlier series (embossed, Arabic, later bilingual 1993–2010) also only show th
 `[]`.
 
 ## Not recorded
-- Police, diplomats (`C.D.`), royal court, military, export, motorcycle identification `BRN`, Formula 1 special shields, class numbers.
+- Police, diplomats (`C.D.`), royal court, military, export, motorcycle identification `BRN`, Formula 1 special plates, class numbers.
 
 ## Gaps
-- In a VideoEdge table under Bahrain is the sentence for commercial vehicle plates up to 2003 with province or city names. The following rows of the same table describe Iranian signs. The sentence is therefore not adopted as a Bahraini regional code.
+- In a VideoEdge table under Bahrain is the sentence for commercial vehicle plates up to 2003 with province or city names. The following rows of the same table describe Iranian plates. The sentence is therefore not adopted as a Bahraini regional code.

@@ -1,18 +1,18 @@
 # Camboya (KH)
 
 ## Sistema actual
-Desde el 1 de abril de 2004, los carteles llevan el nombre de la provincia dos veces: jemer en la línea superior e inglés en letras mayúsculas en la línea inferior. En el medio se encuentra la clase de vehículo (primer dígito), una o dos letras latinas y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
+Desde el 1 de abril de 2004, las placas llevan el nombre de la provincia dos veces: jemer en la línea superior e inglés en letras mayúsculas en la línea inferior. En el medio se encuentra la clase de vehículo (primer dígito), una o dos letras latinas y cuatro dígitos. Hay 25 provincias, incluida Phnom Penh; Tboung Khmum se separó de Kampong Cham en 2013.
 
 ## Conjunto de datos
 - 25 nombres jemeres, `position: prefix` (línea superior; los valores permitidos no tienen su propia parte superior).
 - 25 nombres en inglés, `position: suffix` (línea inferior).
-- 1 abreviatura histórica: ភព de Phnom Penh, signos 1994–2004.
+- 1 abreviatura histórica: ភព de Phnom Penh, placas 1994–2004.
 - `parent_region` es "Camboya".
 
-## Ortografía en el letrero
+## Grafías en la placa
 - Banteay Meanchey: ប.មានជ័យ (abreviado).
 - Oddar Meanchey: ឧ.មានជ័យ (abreviado).
-- Pailin: ប៉ែលិន en el escudo; el nombre administrativo suele escribirse ប៉ៃលិន.
+- Pailin: ប៉ែលិន en la placa; el nombre administrativo suele escribirse ប៉ៃលិន.
 - Kandal: កណ្ដាល.
 - Inglés sin acento: KRATIE, TAKEO.
 
@@ -23,5 +23,5 @@ Desde el 1 de abril de 2004, los carteles llevan el nombre de la provincia dos v
 
 ## Lagunas
 - 1994–2004: sólo está documentada la abreviatura ភព de Phnom Penh. No se encontró una lista completa de las abreviaturas provinciales en ese momento.
-- 1990-1994: los dos primeros caracteres jemeres identificaron la provincia; los personajes en sí no están completamente documentados. Para los extranjeros, el PP se utilizaba en Phnom Penh; falta una lista completa.
-- plateatlas enumera los nombres administrativos completos (por ejemplo, បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y dice que aún no hay comparación de fotos. tenido lugar. Las formas de los escudos están tomadas de la tabla de Wikipedia y fotografías adicionales de Phnom Penh, Siem Reap y Kandal.
+- 1990-1994: los dos primeros caracteres jemeres identificaron la provincia; los caracteres en sí no están completamente documentados. Para los extranjeros, el PP se utilizaba en Phnom Penh; falta una lista completa.
+- plateatlas enumera los nombres administrativos completos (por ejemplo, បន្ទាយមានជ័យ, ឧត្ដរមានជ័យ, ប៉ៃលិន) y dice que aún no hay comparación de fotos. tenido lugar. Las formas de las placas están tomadas de la tabla de Wikipedia y fotografías adicionales de Phnom Penh, Siem Reap y Kandal.
